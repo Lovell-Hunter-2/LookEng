@@ -70,10 +70,15 @@ function fixUrlProtocol(url: unknown): string | null {
 
 async function fetchDirectDictionaryApi(word: string): Promise<ApiResult<EnLookupResponse>> {
   if (isOfflineNow()) return { ok: false, reason: 'offline' };
+  const controller = typeof AbortController !== 'undefined' ? new AbortController() : null;
+  const timer = controller ? setTimeout(() => controller.abort(), 7000) : null;
   try {
     const res = await fetch(
       `https://api.dictionaryapi.dev/api/v2/entries/en/${encodeURIComponent(word)}`,
-      { headers: { Accept: 'application/json' } }
+      {
+        headers: { Accept: 'application/json' },
+        signal: controller?.signal,
+      }
     );
     if (res.status === 404) {
       return { ok: false, reason: 'not_found', suggestions: [] };
@@ -186,30 +191,30 @@ async function fetchDirectDictionaryApi(word: string): Promise<ApiResult<EnLooku
     };
   } catch {
     return { ok: false, reason: isOfflineNow() ? 'offline' : 'unavailable' };
+  } finally {
+    if (timer) clearTimeout(timer);
   }
 }
 
 export async function lookupEnglish(word: string): Promise<ApiResult<EnLookupResponse>> {
+  // Call Free Dictionary API directly from the user's browser first so Vercel's shared
+  // serverless IPs never trigger dictionaryapi.dev rate limits / Cloudflare blocks.
+  const directRes = await fetchDirectDictionaryApi(word);
+  if (directRes.ok) {
+    return directRes;
+  }
+
+  // Fallback to server proxy (/api/en/[word] -> dictionaryapi.dev + Wiktionary EN)
   const serverRes = await fetchJson<EnLookupResponse>(`/api/en/${encodeURIComponent(word)}`);
   if (serverRes.ok) {
-    const hasPron = serverRes.data.entries.some(
-      (e) =>
-        Boolean(e.pronunciations?.uk?.ipa) ||
-        Boolean(e.pronunciations?.us?.ipa) ||
-        Boolean(e.pronunciations?.uk?.audio) ||
-        Boolean(e.pronunciations?.us?.audio)
-    );
-    if (hasPron) {
-      return serverRes;
-    }
-    const directRes = await fetchDirectDictionaryApi(word);
-    return directRes.ok ? directRes : serverRes;
+    return serverRes;
   }
-  if (serverRes.reason === 'unavailable' || serverRes.reason === 'not_found') {
-    const directRes = await fetchDirectDictionaryApi(word);
-    if (directRes.ok) return directRes;
-  }
-  return serverRes;
+
+  return directRes.reason === 'not_found' && serverRes.reason === 'not_found'
+    ? directRes
+    : serverRes.reason === 'offline'
+      ? serverRes
+      : directRes;
 }
 
 export async function lookupVietnamese(word: string): Promise<ApiResult<ViLookupResponse>> {
