@@ -1,5 +1,5 @@
 import { DICT_CACHE_HEADER, normalizeWord, sendJson, validateWord } from '../../lib/http.js';
-import { fetchDictionaryApi } from '../../lib/dictapi.js';
+import { fetchDictionaryApi, fetchEnglishWiktionary } from '../../lib/dictapi.js';
 
 export default async function handler(req, res) {
   if (req.method !== 'GET') {
@@ -29,7 +29,25 @@ export default async function handler(req, res) {
       );
     }
 
-    if (dictApiResult.status === 'not_found') {
+    const wiktResult = await fetchEnglishWiktionary(word);
+    if (wiktResult.status === 'ok' && wiktResult.entries.length > 0) {
+      return sendJson(
+        res,
+        200,
+        {
+          word,
+          entries: wiktResult.entries,
+          sources: wiktResult.source ? [wiktResult.source] : [],
+        },
+        DICT_CACHE_HEADER
+      );
+    }
+
+    if (dictApiResult.status === 'not_found' && wiktResult.status === 'not_found') {
+      return sendJson(res, 404, { error: 'not_found', suggestions: [] });
+    }
+
+    if (dictApiResult.status === 'not_found' && wiktResult.status === 'error') {
       return sendJson(res, 404, { error: 'not_found', suggestions: [] });
     }
 

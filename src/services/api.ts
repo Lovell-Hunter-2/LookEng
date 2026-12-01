@@ -59,8 +59,157 @@ async function fetchJson<T>(url: string, init?: RequestInit): Promise<ApiResult<
   }
 }
 
+function fixUrlProtocol(url: unknown): string | null {
+  if (typeof url !== 'string') return null;
+  const trimmed = url.trim();
+  if (!trimmed) return null;
+  if (trimmed.startsWith('//')) return `https:${trimmed}`;
+  if (trimmed.startsWith('http://') || trimmed.startsWith('https://')) return trimmed;
+  return null;
+}
+
+async function fetchDirectDictionaryApi(word: string): Promise<ApiResult<EnLookupResponse>> {
+  if (isOfflineNow()) return { ok: false, reason: 'offline' };
+  try {
+    const res = await fetch(
+      `https://api.dictionaryapi.dev/api/v2/entries/en/${encodeURIComponent(word)}`,
+      { headers: { Accept: 'application/json' } }
+    );
+    if (res.status === 404) {
+      return { ok: false, reason: 'not_found', suggestions: [] };
+    }
+    if (!res.ok) {
+      return { ok: false, reason: 'unavailable' };
+    }
+    const raw = (await res.json()) as Array<Record<string, unknown>>;
+    if (!Array.isArray(raw) || raw.length === 0) {
+      return { ok: false, reason: 'not_found', suggestions: [] };
+    }
+
+    let globalUkIpa: string | null = null;
+    let globalUkAudio: string | null = null;
+    let globalUsIpa: string | null = null;
+    let globalUsAudio: string | null = null;
+
+    for (const item of raw) {
+      const phonetics = Array.isArray(item.phonetics) ? item.phonetics : [];
+      for (const p of phonetics as Array<{ audio?: unknown; text?: unknown }>) {
+        const audio = fixUrlProtocol(p.audio);
+        const text = typeof p.text === 'string' && p.text.trim() ? p.text.trim() : null;
+        if (audio) {
+          if (audio.includes('-uk') || audio.includes('/uk')) {
+            if (!globalUkAudio) globalUkAudio = audio;
+            if (text && !globalUkIpa) globalUkIpa = text;
+          } else if (audio.includes('-us') || audio.includes('/us')) {
+            if (!globalUsAudio) globalUsAudio = audio;
+            if (text && !globalUsIpa) globalUsIpa = text;
+          } else {
+            if (!globalUsAudio) globalUsAudio = audio;
+            if (!globalUkAudio) globalUkAudio = audio;
+          }
+        }
+        if (text) {
+          if (!globalUkIpa) globalUkIpa = text;
+          if (!globalUsIpa) globalUsIpa = text;
+        }
+      }
+      if (typeof item.phonetic === 'string' && item.phonetic.trim()) {
+        if (!globalUkIpa) globalUkIpa = item.phonetic.trim();
+        if (!globalUsIpa) globalUsIpa = item.phonetic.trim();
+      }
+    }
+
+    const entries: EnLookupResponse['entries'] = [];
+    for (const item of raw) {
+      const meanings = Array.isArray(item.meanings) ? item.meanings : [];
+      for (const meaning of meanings as Array<{
+        partOfSpeech?: unknown;
+        synonyms?: unknown[];
+        definitions?: Array<{
+          definition?: unknown;
+          example?: unknown;
+          synonyms?: unknown[];
+        }>;
+      }>) {
+        const partOfSpeech =
+          typeof meaning.partOfSpeech === 'string' ? meaning.partOfSpeech.toLowerCase() : 'other';
+        const meaningSynonyms = Array.isArray(meaning.synonyms)
+          ? meaning.synonyms.filter((s): s is string => typeof s === 'string').slice(0, 8)
+          : [];
+        const senses: EnLookupResponse['entries'][number]['senses'] = [];
+        for (const def of meaning.definitions || []) {
+          if (typeof def.definition !== 'string' || !def.definition.trim()) continue;
+          const examples =
+            typeof def.example === 'string' && def.example.trim()
+              ? [{ en: def.example.trim(), vi: null }]
+              : [];
+          const defSyns = Array.isArray(def.synonyms)
+            ? def.synonyms.filter((s): s is string => typeof s === 'string')
+            : [];
+          senses.push({
+            definition: def.definition.trim(),
+            examples,
+            synonyms: Array.from(new Set([...defSyns, ...meaningSynonyms])).slice(0, 6),
+            labels: [],
+          });
+        }
+        if (senses.length > 0) {
+          entries.push({
+            partOfSpeech,
+            pronunciations: {
+              uk: { ipa: globalUkIpa, audio: globalUkAudio },
+              us: { ipa: globalUsIpa, audio: globalUsAudio },
+            },
+            senses,
+          });
+        }
+      }
+    }
+
+    if (entries.length === 0) {
+      return { ok: false, reason: 'not_found', suggestions: [] };
+    }
+
+    return {
+      ok: true,
+      data: {
+        word,
+        entries,
+        sources: [
+          {
+            name: 'Free Dictionary API',
+            url: 'https://dictionaryapi.dev',
+            license: 'CC BY-SA 3.0 / Wiktionary',
+          },
+        ],
+      },
+    };
+  } catch {
+    return { ok: false, reason: isOfflineNow() ? 'offline' : 'unavailable' };
+  }
+}
+
 export async function lookupEnglish(word: string): Promise<ApiResult<EnLookupResponse>> {
-  return fetchJson<EnLookupResponse>(`/api/en/${encodeURIComponent(word)}`);
+  const serverRes = await fetchJson<EnLookupResponse>(`/api/en/${encodeURIComponent(word)}`);
+  if (serverRes.ok) {
+    const hasPron = serverRes.data.entries.some(
+      (e) =>
+        Boolean(e.pronunciations?.uk?.ipa) ||
+        Boolean(e.pronunciations?.us?.ipa) ||
+        Boolean(e.pronunciations?.uk?.audio) ||
+        Boolean(e.pronunciations?.us?.audio)
+    );
+    if (hasPron) {
+      return serverRes;
+    }
+    const directRes = await fetchDirectDictionaryApi(word);
+    return directRes.ok ? directRes : serverRes;
+  }
+  if (serverRes.reason === 'unavailable' || serverRes.reason === 'not_found') {
+    const directRes = await fetchDirectDictionaryApi(word);
+    if (directRes.ok) return directRes;
+  }
+  return serverRes;
 }
 
 export async function lookupVietnamese(word: string): Promise<ApiResult<ViLookupResponse>> {
