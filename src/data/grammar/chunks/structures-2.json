@@ -1,0 +1,2449 @@
+{
+  "32": {
+    "id": "32",
+    "titleEn": "Structures with Explain",
+    "titleVi": "Cấu trúc explain",
+    "category": "Cấu trúc",
+    "level": "A2-B1",
+    "summary": "Động từ 'explain' (giải thích) rất dễ dùng sai vì không nhận tân ngữ gián tiếp đứng ngay sau động từ như 'tell' hay 'give'. Nắm vững cấu trúc 'explain + sth + to + sb' và cách nối với mệnh đề 'that / why / how' giúp bạn diễn đạt chuẩn xác trong giao tiếp và bài thi.",
+    "signals": [
+      "Giải thích cái gì cho ai: S + explain + sth + to + sb  (KHÔNG viết 'explain sb sth' ❌)",
+      "Đưa người nhận lên trước mệnh đề dài: S + explain + to + sb + that / why / how + S + V",
+      "Giải thích cách làm / lý do: explain + how / why / what + S + V  (hoặc Wh- + to V)",
+      "Danh từ đi kèm: explanation (+ for sth / of sth) — viết 'explanation' (KHÔNG có chữ 'i' sau 'a' ❌)"
+    ],
+    "sections": [
+      {
+        "heading": "1. Quy tắc vàng: Không dùng 'explain + người + vật'",
+        "body": "Khác với 'tell me the story' hay 'show me the way', động từ 'explain' KHÔNG BAO GIỜ đặt tân ngữ chỉ người trực tiếp ngay sau nó. Nếu muốn nêu người nghe, bạn bắt buộc phải dùng giới từ 'to' đứng trước người đó ('explain something to someone'). Khi phần giải thích phía sau là một mệnh đề dài, ta đặt 'to + người' lên trước rồi mới tới 'that / why / how...'.",
+        "formulas": [
+          "S + explain + Tân ngữ(vật/vấn đề) + to + Tân ngữ(người)",
+          "S + explain + to + người + that / why / how + Mệnh đề",
+          "SAI ❌: Can you explain me this rule?  →  ĐÚNG ✓: Can you explain this rule to me?"
+        ],
+        "examples": [
+          {
+            "en": "Could you explain the new library borrowing rules to the first-year students?",
+            "vi": "Bạn có thể giải thích nội quy mượn sách mới của thư viện cho các sinh viên năm nhất không?"
+          },
+          {
+            "en": "The mechanic explained to us why the scooter wouldn't start in cold weather.",
+            "vi": "Người thợ máy giải thích cho chúng tôi tại sao chiếc xe tay ga không nổ máy lúc trời lạnh."
+          }
+        ],
+        "commonMistakes": [
+          "Viết thiếu 'to' trước tân ngữ người: 'He explained me the solution' → đúng: 'He explained the solution to me'.",
+          "Dùng giới từ 'for' thay vì 'to': 'Explain it for me' ❌ → chuẩn: 'Explain it to me' ✓."
+        ]
+      },
+      {
+        "heading": "2. 'Explain' đi với Mệnh đề danh từ (that / Wh-word) và 'to V'",
+        "body": "Khi giải thích một sự việc hoặc nguyên nhân, sau 'explain' ta dùng mệnh đề 'that...' hoặc các từ để hỏi ('why, how, what, where'). Lưu ý bên trong mệnh đề sau 'explain' luôn giữ trật tự trần thuật (S + V), không đảo trợ động từ câu hỏi. Bạn cũng có thể dùng 'explain how to V' để chỉ cách thực hiện một thao tác.",
+        "formulas": [
+          "S + explain + (that) + S2 + V",
+          "S + explain + why / how / what + S2 + V  |  explain + how + to V0"
+        ],
+        "examples": [
+          {
+            "en": "This diagram clearly explains how the solar water heater works.",
+            "vi": "Sơ đồ này giải thích rõ cách máy nước nóng năng lượng mặt trời hoạt động. (KHÔNG viết 'how does it work')"
+          },
+          {
+            "en": "She explained how to back up vocabulary flashcards before changing phones.",
+            "vi": "Cô ấy giải thích cách sao lưu thẻ từ vựng trước khi đổi điện thoại."
+          }
+        ],
+        "commonMistakes": [
+          "Đảo ngữ câu hỏi sau 'explain': 'Please explain why did the flight delay' → đúng: 'Please explain why the flight was delayed'."
+        ]
+      },
+      {
+        "heading": "3. Phân biệt 'explain' với 'tell / describe' và Danh từ 'explanation'",
+        "body": "Cả 'explain' và 'describe' (miêu tả) đều dùng giới từ 'to' trước người nhận ('describe the view to us'), trái ngược với 'tell / ask / teach / show' (cho phép 'tell us a story'). Ngoài ra, danh từ của 'explain' là 'explanation' (bỏ chữ 'i' ở gốc từ — một lỗi chính tả rất hay gặp!), thường đi với động từ 'give an explanation (for sth)'.",
+        "formulas": [
+          "explain / describe + sth + to sb  ≠  tell / show / teach + sb + sth",
+          "give / offer an explanation for + N / V-ing"
+        ],
+        "examples": [
+          {
+            "en": "There was a simple explanation for the sudden drop in temperature.",
+            "vi": "Có một lời giải thích đơn giản cho sự sụt giảm nhiệt độ đột ngột đó."
+          },
+          {
+            "en": "Let me tell you the story first, and then I'll explain the grammar point to you.",
+            "vi": "Để tôi kể cho bạn nghe câu chuyện trước, rồi tôi sẽ giải thích điểm ngữ pháp cho bạn."
+          }
+        ],
+        "commonMistakes": [
+          "Viết sai chính tả danh từ: 'explaination' ❌ → đúng: 'explanation' ✓."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Trong cụm 'explain oneself', động từ mang nghĩa 'trình bày rõ ý mình' hoặc 'giải thích lý do hành động của bản thân' ('Wait — let me explain myself!').",
+      "Trong thể bị động, chỉ đưa TÂN NGỮ VẬT/MỆNH ĐỀ lên làm chủ ngữ ('The rule was explained to us' hoặc 'It was explained that...'), KHÔNG nói 'We were explained the rule' ❌.",
+      "'Explain away' là cụm động từ mang nghĩa 'biện minh, giải thích để xí xóa hoặc làm nhẹ đi một lỗi lầm'."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Explain (Dùng 'to sb')",
+      "rightLabel": "Tell / Show (Không cần 'to' khi đứng trước vật)",
+      "rows": [
+        {
+          "aspect": "Cấu trúc với người + vật",
+          "left": "explain + sth + to + sb (KHÔNG viết 'explain me it')",
+          "right": "tell + sb + sth / show + sb + sth"
+        },
+        {
+          "aspect": "Với mệnh đề 'that / why'",
+          "left": "explain (+ to sb) + that / why + S + V",
+          "right": "tell + sb + that / why + S + V"
+        },
+        {
+          "aspect": "Câu bị động",
+          "left": "The rule was explained to the class.",
+          "right": "The class was told the rule."
+        },
+        {
+          "aspect": "Ví dụ đối chiếu",
+          "left": "He explained the recipe to me.",
+          "right": "He told me the secret ingredient."
+        }
+      ]
+    },
+    "relatedTopics": [12, 98, 7],
+    "exercises": [
+      {
+        "id": "struct-32-ex1",
+        "type": "multiple-choice",
+        "question": "Could you explain the new library system ________ the first-year students?",
+        "options": ["for", "to", "with", "at"],
+        "answer": "to",
+        "explanation": "Cấu trúc chuẩn là 'explain + sth + to + sb' (giải thích cái gì cho ai) → 'to'. Không dùng 'for', 'with' hay 'at' trước người nghe sau 'explain'."
+      },
+      {
+        "id": "struct-32-ex2",
+        "type": "multiple-choice",
+        "question": "The technician ________ why the projector kept turning off during the talk.",
+        "options": [
+          "explained us",
+          "explained to us",
+          "explained for us",
+          "explained with us"
+        ],
+        "answer": "explained to us",
+        "explanation": "'Explain' không nhận tân ngữ người trực tiếp nên phải có 'to' trước 'us' khi chèn lên trước mệnh đề 'why...' → 'explained to us'."
+      },
+      {
+        "id": "struct-32-ex3",
+        "type": "multiple-choice",
+        "question": "I couldn't explain ________ the package arrived two days early.",
+        "options": ["what", "how", "whom", "which"],
+        "answer": "how",
+        "explanation": "Mệnh đề 'the package arrived two days early' đã đủ chủ ngữ và nội động từ, cần trạng từ nghi vấn chỉ cách thức 'how' (= làm sao mà gói hàng tới sớm được). 'what', 'whom', 'which' đòi hỏi vị trí danh từ còn thiếu trong mệnh đề."
+      },
+      {
+        "id": "struct-32-ex4",
+        "type": "fill-blank",
+        "question": "Please explain ________ (to / for) me how this digital flashcard mode works.",
+        "answer": "to",
+        "explanation": "Trước đại từ người nghe 'me', động từ 'explain' bắt buộc dùng giới từ 'to'."
+      },
+      {
+        "id": "struct-32-ex5",
+        "type": "fill-blank",
+        "question": "Her brief ________ (explain) helped every classmate solve the puzzle.",
+        "answer": "explanation",
+        "explanation": "Sau tính từ sở hữu 'Her' và tính từ 'brief' cần danh từ của 'explain' → 'explanation' (lưu ý không có chữ 'i')."
+      },
+      {
+        "id": "struct-32-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["rules", "She", "the", "safety", "explained", "new", "to", "volunteers", "the"],
+        "answer": "She explained the safety rules to the new volunteers",
+        "explanation": "Cấu trúc 'S (She) + explained + sth (the safety rules) + to + sb (the new volunteers)'."
+      }
+    ]
+  },
+  "34": {
+    "id": "34",
+    "titleEn": "Structures with Depend On",
+    "titleVi": "Cấu trúc depend on",
+    "category": "Cấu trúc",
+    "level": "A2-B1",
+    "summary": "Cụm động từ 'depend on' (phụ thuộc vào / tùy thuộc vào / tin cậy vào) là một trong những cấu trúc tần suất cao nhất khi thảo luận kế hoạch, nguyên nhân–kết quả hoặc mối quan hệ. Lưu ý quan trọng: 'depend' là động từ thường (KHÔNG dùng 'am/is/are depend'), đi với giới từ 'on / upon' và chia số ít với câu cửa miệng 'It depends'.",
+    "signals": [
+      "Phụ thuộc / Tùy vào cái gì: S + depend(s) on / upon + N / V-ing / Wh-clause",
+      "Tin cậy vào ai làm gì: depend on + sb + to V0 (hoặc + V-ing)",
+      "Câu đáp giao tiếp tự nhiên: It depends. / That depends (on...). (KHÔNG nói 'Depend' cộc lốc ❌)",
+      "Họ từ trái ngược giới từ: dependent ON (phụ thuộc vào)  ≠  independent OF (độc lập khỏi)"
+    ],
+    "sections": [
+      {
+        "heading": "1. Các mẫu cấu trúc chính với 'Depend on / upon'",
+        "body": "'Depend' luôn cần giới từ 'on' (hoặc 'upon' trang trọng hơn một chút) khi nối với danh từ, đại từ, danh động từ V-ing hoặc mệnh đề bắt đầu bằng 'whether, how, what, when'. Nếu mang nghĩa 'trông cậy, dựa vào ai làm việc gì', ta dùng 'depend on + sb + to V0'.",
+        "formulas": [
+          "S + depend(s) on / upon + Danh từ / V-ing",
+          "S + depend(s) on + whether / how / what / who + S + V",
+          "S + depend(s) on + O(người) + to V0  (tin tưởng ai sẽ làm gì)"
+        ],
+        "examples": [
+          {
+            "en": "Whether we eat in the garden depends on the afternoon weather.",
+            "vi": "Việc chúng tôi có ăn ở ngoài vườn hay không tùy thuộc vào thời tiết buổi chiều."
+          },
+          {
+            "en": "Our team depends on Minh to organize the presentation slides on time.",
+            "vi": "Nhóm chúng tôi tin cậy vào Minh để sắp xếp các trang trình chiếu đúng hạn."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'to be' thừa trước động từ 'depend': 'It is depend on the price' ❌ → đúng: 'It depends on the price'.",
+          "Dùng giới từ 'of' hoặc 'in' thay cho 'on': 'It depends of you' ❌ → đúng: 'It depends on you'."
+        ]
+      },
+      {
+        "heading": "2. Câu cửa miệng 'It depends' và 'Depend' là động từ trạng thái",
+        "body": "Khi ai đó hỏi bạn một câu trả lời chưa chắc chắn ('Cuối tuần bạn có đi dã ngoại không?'), cách đáp tự nhiên nhất là 'It depends' hoặc 'That depends'. Giống 'want' hay 'know', khi mang nghĩa 'phụ thuộc vào yếu tố nào đó', 'depend' là động từ trạng thái nên KHÔNG chia ở thì tiếp diễn (*It is depending on* ❌ — chỉ chia tiếp diễn khi diễn tả tình trạng nương tựa tạm thời hoặc trong cụm cố định hiếm).",
+        "formulas": [
+          "It depends. / That depends. (Còn tùy nữa.)",
+          "KHÔNG dùng tiếp diễn với nghĩa 'tùy thuộc': Everything depends on your effort. ✓"
+        ],
+        "examples": [
+          {
+            "en": "How long does the hike take? — It depends on how fast we walk.",
+            "vi": "Chuyến đi bộ đường dài mất bao lâu? — Còn tùy vào việc chúng ta đi nhanh thế nào."
+          },
+          {
+            "en": "Success in learning vocabulary depends on reviewing a little every day.",
+            "vi": "Thành công trong việc học từ vựng phụ thuộc vào việc ôn tập một chút mỗi ngày. (sau 'on' dùng V-ing)"
+          }
+        ],
+        "commonMistakes": [
+          "Nói cụt chủ ngữ hoặc thiếu '-s': 'Depend on you' ❌ → đúng: 'It depends on you' ✓."
+        ]
+      },
+      {
+        "heading": "3. Họ từ: 'Dependent on' vs. 'Independent of' và 'Dependable'",
+        "body": "Nhiều học sinh hay nhầm dạng động từ ('depend') với tính từ ('dependent' — khi đó mới cần 'to be': 'is dependent on'). Đặc biệt chú ý giới từ đổi ngược khi dùng tính từ trái nghĩa: 'dependent' đi với 'ON', nhưng 'independent' (độc lập, tự chủ) lại đi với 'OF' (hoặc 'from' trong tiếng Anh–Mỹ). Tính từ 'dependable' có nghĩa là 'đáng tin cậy' (= reliable).",
+        "formulas": [
+          "S + depend(s) on + N  =  S + be + dependent on + N",
+          "S + be + independent OF + N  (độc lập, không lệ thuộc vào)",
+          "dependable (Adj) = đáng tin cậy  |  dependence (N)  ≠  independence (N)"
+        ],
+        "examples": [
+          {
+            "en": "After finding a part-time job, he became financially independent of his family.",
+            "vi": "Sau khi tìm được việc làm thêm, anh ấy trở nên độc lập tài chính khỏi gia đình."
+          },
+          {
+            "en": "She is a dependable teammate who never misses a deadline.",
+            "vi": "Cô ấy là một đồng đội đáng tin cậy, chưa bao giờ trễ hạn."
+          }
+        ],
+        "commonMistakes": [
+          "Viết 'independent on' ❌ (bắt chước 'dependent on') → đúng: 'independent of'."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Khi đứng sau giới từ 'on', nếu muốn hỏi lựa chọn Có/Không thì BẮT BUỘC dùng 'whether' ('It depends on whether it rains'), KHÔNG dùng 'if' sau giới từ.",
+      "Cấu trúc 'depending on + N' thường đứng đầu hoặc cuối câu như một cụm giới từ mang nghĩa 'tùy theo...' ('Tickets cost from $5 to $15, depending on the seat').",
+      "Đồng nghĩa thân mật với 'depend on sb' (tin cậy/dựa vào ai) là 'rely on sb' và 'count on sb'."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Động từ 'Depend on'",
+      "rightLabel": "Tính từ 'Dependent on' & 'Independent of'",
+      "rows": [
+        {
+          "aspect": "Có dùng 'to be' không?",
+          "left": "KHÔNG (It depends on...)",
+          "right": "CÓ (It is dependent on... / She is independent of...)"
+        },
+        {
+          "aspect": "Giới từ đi kèm",
+          "left": "Luôn dùng 'on' hoặc 'upon'",
+          "right": "dependent ON  ≠  independent OF"
+        },
+        {
+          "aspect": "Dạng động từ theo sau",
+          "left": "on + V-ing  |  on + sb + to V0",
+          "right": "on + N/V-ing  |  of + N/V-ing"
+        },
+        {
+          "aspect": "Ví dụ minh họa",
+          "left": "Our schedule depends on the train arrival.",
+          "right": "Our schedule is dependent on the train arrival."
+        }
+      ]
+    },
+    "relatedTopics": [12, 76, 98],
+    "exercises": [
+      {
+        "id": "struct-34-ex1",
+        "type": "multiple-choice",
+        "question": "Whether we hold the picnic in the park or indoors depends ________ the morning weather.",
+        "options": ["in", "at", "on", "of"],
+        "answer": "on",
+        "explanation": "Động từ 'depend' mang nghĩa phụ thuộc vào luôn đi với giới từ 'on' (hoặc 'upon') → 'depends on'."
+      },
+      {
+        "id": "struct-34-ex2",
+        "type": "multiple-choice",
+        "question": "Choosing the right study plan depends on ________ you prefer short daily sessions.",
+        "options": ["whether", "what", "that", "who"],
+        "answer": "whether",
+        "explanation": "Mệnh đề 'you prefer short daily sessions' đã đầy đủ nghĩa câu hỏi Có/Không nên dùng 'whether' (liệu rằng) ngay sau giới từ 'on'. 'what' và 'who' thiếu vị trí danh từ, còn 'that' không dùng sau giới từ."
+      },
+      {
+        "id": "struct-34-ex3",
+        "type": "multiple-choice",
+        "question": "Young cyclists shouldn't depend too heavily ________ navigation apps without reading street signs.",
+        "options": ["with", "upon", "to", "for"],
+        "answer": "upon",
+        "explanation": "'Depend upon' là dạng biến thể chuẩn tương đương với 'depend on' → 'upon'. Ba giới từ 'with, to, for' không đi với 'depend'."
+      },
+      {
+        "id": "struct-34-ex4",
+        "type": "fill-blank",
+        "question": "A: 'Will the ferry leave at 8 a.m.?' — B: 'It ________ (depend) on the wind speed tomorrow.'",
+        "answer": "depends",
+        "explanation": "Chủ ngữ ngôi thứ 3 số ít 'It' ở Hiện tại đơn và 'depend' là động từ thường nên thêm '-s' → 'depends'."
+      },
+      {
+        "id": "struct-34-ex5",
+        "type": "fill-blank",
+        "question": "After graduating, Minh became financially ________ (dependent / independent) of his parents.",
+        "answer": "independent",
+        "explanation": "Phía sau có giới từ 'of' nên chọn tính từ 'independent' ('independent of' = độc lập khỏi). 'dependent' phải đi với giới từ 'on'."
+      },
+      {
+        "id": "struct-34-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["trip", "Our", "depends", "hiking", "weekend", "weather", "on", "the", "forecast"],
+        "answer": "Our weekend hiking trip depends on the weather forecast",
+        "explanation": "Chủ ngữ 'Our weekend hiking trip' + 'depends on' + tân ngữ 'the weather forecast'."
+      }
+    ]
+  },
+  "38": {
+    "id": "38",
+    "titleEn": "Structures with Can't Stand",
+    "titleVi": "Cấu trúc can't stand",
+    "category": "Cấu trúc",
+    "level": "A2-B1",
+    "summary": "Cấu trúc 'can't stand' (không thể chịu nổi / cực kỳ ghét) dùng để bày tỏ cảm giác khó chịu hoặc phản đối mạnh mẽ đối với một sự vật hay hành động. Điểm cốt lõi của cấu trúc này là ưu tiên dùng với Danh từ hoặc Danh động từ (V-ing), kể cả dạng bị động 'being + V3'.",
+    "signals": [
+      "S + can't / couldn't stand + Danh từ  (I can't stand loud noise.)",
+      "S + can't / couldn't stand + V-ing  (She can't stand waiting in traffic.)",
+      "Có người khác thực hiện hành động: S + can't stand + O(người/tính từ sở hữu) + V-ing",
+      "Bị động: S + can't stand + being + V3/ed  (He can't stand being ignored.)"
+    ],
+    "sections": [
+      {
+        "heading": "1. Công thức với Danh từ, V-ing và Quá khứ 'couldn't stand'",
+        "body": "Dù động từ 'stand' đứng một mình mang nghĩa 'đứng', nhưng cụm cố định 'can't stand' lại có nghĩa hoàn toàn khác là 'không thể chịu đựng nổi' (tương đương 'hate very much'). Trong tiếng Anh chuẩn thông dụng, sau 'can't stand' dùng Danh từ hoặc Danh động từ V-ing (ở thì quá khứ đổi 'can't' thành 'couldn't').",
+        "formulas": [
+          "Hiện tại: S + can't / cannot stand + N / V-ing",
+          "Quá khứ: S + couldn't stand + N / V-ing"
+        ],
+        "examples": [
+          {
+            "en": "My sister can't stand waiting in long checkout lines on Saturday afternoons.",
+            "vi": "Chị gái tôi không thể chịu nổi việc xếp hàng dài thanh toán vào các chiều thứ Bảy."
+          },
+          {
+            "en": "When he worked downtown, he couldn't stand the humid morning rush hour.",
+            "vi": "Hồi làm việc ở trung tâm, anh ấy không chịu nổi giờ cao điểm buổi sáng oi bức."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng V0 sau 'can't stand': 'I can't stand wake up early' → đúng: 'I can't stand waking up early'."
+        ]
+      },
+      {
+        "heading": "2. 'Can't stand + sb + V-ing' và Dạng bị động 'being + V3'",
+        "body": "Khi điều khiến bạn bực bội là hành động do NGƯỜI KHÁC gây ra, ta chèn tân ngữ (hoặc tính từ sở hữu trong văn viết trang trọng) vào ngay trước V-ing ('can't stand people talking...'). Nếu chính bản thân chủ ngữ bị người khác làm điều gì khó chịu (bị chê bai, bị ngắt lời, bị giữ chờ), ta dùng danh động từ bị động 'being + V3'.",
+        "formulas": [
+          "Khó chịu hành vi của ai: S + can't stand + sb / tính từ sở hữu + V-ing",
+          "Khó chịu khi bị làm gì: S + can't stand + being + V3/ed"
+        ],
+        "examples": [
+          {
+            "en": "I can't stand people talking loudly on speakerphone inside a quiet café.",
+            "vi": "Tôi không chịu nổi cảnh mọi người bật loa ngoài nói chuyện oang oang trong quán cà phê yên tĩnh."
+          },
+          {
+            "en": "Tuan can't stand being interrupted while he is explaining an idea.",
+            "vi": "Tuấn không thể chịu được việc bị ngắt lời trong lúc đang giải thích một ý tưởng."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng dạng chủ động V-ing khi mang nghĩa bị động: 'Nobody can't stand laughing at' ❌ → đúng: 'Nobody can stand being laughed at' ✓ (lưu ý không lặp phủ định 'nobody + can't')."
+        ]
+      },
+      {
+        "heading": "3. Phân biệt 'can't stand' với 'can't help' và 'can't bear'",
+        "body": "Người học rất dễ nhầm hai cụm cùng bắt đầu bằng 'can't + V-ing': 'can't stand + V-ing' là KHÔNG CHỊU NỔI (ghét lắm), còn 'can't help + V-ing' là KHÔNG NHỊN ĐƯỢC / KHÔNG TRÁNH KHỎI việc làm gì (như không nhịn được cười). Trong khi đó, 'can't bear' gần nghĩa với 'can't stand' nhưng dùng linh hoạt được với cả V-ing lẫn 'to V'.",
+        "formulas": [
+          "can't stand + V-ing = ghét cay ghét đắng, không chịu nổi",
+          "can't help + V-ing = không kìm được (couldn't help laughing)",
+          "can't bear + V-ing / to V = không chịu đựng nổi (hơi trang trọng hơn)"
+        ],
+        "examples": [
+          {
+            "en": "I can't stand burnt toast, yet I couldn't help laughing when Dad accidentally toasted it twice.",
+            "vi": "Tôi ghét bánh mì nướng cháy, thế mà vẫn không nhịn được cười khi bố lỡ nướng nó hai lần."
+          },
+          {
+            "en": "She can't bear seeing stray puppies shivering in the rain.",
+            "vi": "Cô ấy không nỡ nhìn những chú chó con đi lạc run rẩy dưới mưa."
+          }
+        ],
+        "commonMistakes": [
+          "Nhầm 'can't stand' với nghĩa đen 'không đứng được': nếu nói chân đau không đứng nổi phải dùng 'can't stand up'."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Trong văn nói thân mật hoặc tiếng Anh–Mỹ đôi khi gặp 'can't stand + to V' ('I can't stand to see her cry'), nhưng ở đa số bài tập ngữ pháp phổ thông, 'can't stand + V-ing' là lựa chọn chuẩn được ưu tiên.",
+      "Không dùng 'can't stand' ở câu hỏi/khẳng định thông thường (*Do you stand...?* ❌ mang nghĩa khác); chỉ dùng chủ yếu ở dạng phủ định ('can't / couldn't stand') hoặc câu hỏi phủ định/với 'How can you stand...?' ('Làm sao bạn chịu nổi...?').",
+      "Trong câu đã có chủ ngữ phủ định như 'Nobody' hoặc 'No one', phải bỏ 'n't': 'Nobody can stand waiting an hour' (KHÔNG viết 'Nobody can't stand' ❌)."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Can't stand (+ N / V-ing)",
+      "rightLabel": "Can't help (+ V-ing) & Can't bear",
+      "rows": [
+        {
+          "aspect": "Ý nghĩa cốt lõi",
+          "left": "Cực kỳ ghét, không thể chịu nổi điều gì",
+          "right": "can't help: không nhịn/tránh được | can't bear: không chịu/nỡ lòng"
+        },
+        {
+          "aspect": "Dạng động từ theo sau",
+          "left": "Ưu tiên Danh động từ V-ing (hoặc being + V3)",
+          "right": "can't help + V-ing | can't bear + V-ing hoặc to V"
+        },
+        {
+          "aspect": "Dùng ở câu khẳng định?",
+          "left": "Không (chỉ dùng can't / couldn't hoặc How can you stand...?)",
+          "right": "Tương tự (dạng phủ định + động từ thường)"
+        },
+        {
+          "aspect": "Ví dụ đối chiếu",
+          "left": "I can't stand waking up to a loud alarm.",
+          "right": "I couldn't help smiling at the cute puppy."
+        }
+      ]
+    },
+    "relatedTopics": [2, 93, 6],
+    "exercises": [
+      {
+        "id": "struct-38-ex1",
+        "type": "multiple-choice",
+        "question": "My sister can't stand ________ in long checkout lines on Saturday afternoons.",
+        "options": ["wait", "to waiting", "waiting", "waited"],
+        "answer": "waiting",
+        "explanation": "Cấu trúc 'can't stand + V-ing' diễn tả không thể chịu nổi việc gì → 'waiting'. 'wait', 'to waiting' và 'waited' đều sai dạng thức."
+      },
+      {
+        "id": "struct-38-ex2",
+        "type": "multiple-choice",
+        "question": "I can't stand ________ loudly next to me while I am reading at the library.",
+        "options": [
+          "people talking",
+          "people talk",
+          "to people talk",
+          "people talked"
+        ],
+        "answer": "people talking",
+        "explanation": "Khi nêu chủ thể khác thực hiện hành động gây khó chịu sau 'can't stand', ta dùng cấu trúc 'can't stand + O + V-ing' → 'people talking'."
+      },
+      {
+        "id": "struct-38-ex3",
+        "type": "multiple-choice",
+        "question": "Although he tries to stay polite, Tuan can't stand ________ interrupted during a presentation.",
+        "options": ["be", "being", "to being", "been"],
+        "answer": "being",
+        "explanation": "Chủ ngữ 'Tuan' chịu tác động bị động (bị ngắt lời) sau 'can't stand' nên dùng danh động từ bị động 'being + V3' → 'being'."
+      },
+      {
+        "id": "struct-38-ex4",
+        "type": "fill-blank",
+        "question": "She can't stand ________ (listen) to loud traffic noise outside her window.",
+        "answer": "listening",
+        "explanation": "Động từ theo sau 'can't stand' chia ở dạng danh động từ V-ing → 'listening'."
+      },
+      {
+        "id": "struct-38-ex5",
+        "type": "fill-blank",
+        "question": "Nobody in the study group can ________ (stand / help) rude comments during discussions.",
+        "answer": "stand",
+        "explanation": "'Can't stand + N' mang nghĩa không thể chịu nổi những lời bình luận khiếm nhã (phù hợp với 'Nobody can stand'). 'can't help' đi với V-ing mang nghĩa không nhịn được làm gì."
+      },
+      {
+        "id": "struct-38-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["can't", "I", "missing", "stand", "bus", "the", "morning", "weather", "in", "rainy"],
+        "answer": "I can't stand missing the morning bus in rainy weather",
+        "explanation": "Cấu trúc 'I can't stand + V-ing (missing the morning bus) + cụm thời tiết (in rainy weather)'."
+      }
+    ]
+  },
+  "39": {
+    "id": "39",
+    "titleEn": "Structures with Mean",
+    "titleVi": "Cấu trúc mean",
+    "category": "Cấu trúc",
+    "level": "A2-B1",
+    "summary": "Động từ bất quy tắc 'mean – meant – meant' thay đổi hẳn nghĩa tùy theo dạng động từ đi kèm: 'mean + to V' là 'có ý định / cố ý làm gì', còn 'mean + V-ing' là 'đồng nghĩa với / kéo theo hệ quả phải làm gì'. Ngoài ra, 'mean' còn dùng để hỏi giải thích từ vựng ('What does X mean?').",
+    "signals": [
+      "Có ý định (Intend): S + mean + to V0  (phủ định quá khứ: I didn't mean to hurt you = tôi không cố ý)",
+      "Đòi hỏi / Kéo theo (Involve): S(việc/hành động) + mean(s) + V-ing  (Catching that bus means waking up at 5 a.m.)",
+      "Hỏi định nghĩa: What does '...' mean?  (= What is the meaning of '...'?)",
+      "Quá khứ chưa làm được: was/were meant to V0 (được dự định/lẽ ra phải) | meant to have V3"
+    ],
+    "sections": [
+      {
+        "heading": "1. Phân biệt 'mean + to V' (Ý định) và 'mean + V-ing' (Hệ quả / Đòi hỏi)",
+        "body": "Khi chủ ngữ là NGƯỜI bày tỏ mục đích hay dự định ('Tôi định gọi cho bạn' hoặc 'Tôi không cố ý làm vỡ'), ta dùng 'mean + to V0'. Ngược lại, khi nói một sự lựa chọn hay tình huống ĐÒI HỎI hoặc KÉO THEO một việc khác tất yếu xảy ra ('Làm A đồng nghĩa với việc phải làm B'), ta dùng 'mean + V-ing'.",
+        "formulas": [
+          "mean + (not) + to V0 = có ý định / cố tình làm gì",
+          "mean + V-ing = có nghĩa là / kéo theo việc phải làm gì"
+        ],
+        "examples": [
+          {
+            "en": "Sorry, I didn't mean to knock over your coffee mug — it was an accident.",
+            "vi": "Xin lỗi, tôi không cố ý làm đổ cốc cà phê của bạn đâu — đó là tai nạn thôi. (ý định → to knock)"
+          },
+          {
+            "en": "Taking the early train means leaving the house before sunrise.",
+            "vi": "Đi chuyến tàu sớm đồng nghĩa với việc phải rời khỏi nhà trước lúc mặt trời mọc. (hệ quả kéo theo → leaving)"
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'V-ing' khi nói 'tôi định làm gì': 'I meant calling you' ❌ → đúng: 'I meant to call you' ✓."
+        ]
+      },
+      {
+        "heading": "2. Dùng 'mean' để hỏi nghĩa từ vựng và 'mean + that...'",
+        "body": "Khi tra nghĩa từ hoặc giải thích ý nghĩa câu nói, dùng câu hỏi 'What does [từ/cụm từ] mean?' (KHÔNG nói 'What does it meaning?' hay 'What is it mean?' ❌). Để trả lời, dùng 'It means...' hoặc 'It means that...'. Trong giao tiếp, cụm 'I mean...' còn dùng để diễn đạt lại cho rõ ý hoặc tự sửa lời vừa nói.",
+        "formulas": [
+          "What does '...' mean?  ⇔  What is the meaning of '...'?",
+          "It means (that) + S + V  (Điều đó có nghĩa là...)"
+        ],
+        "examples": [
+          {
+            "en": "What does the idiom 'once in a blue moon' mean? — It means very rarely.",
+            "vi": "Thành ngữ 'once in a blue moon' nghĩa là gì? — Nó có nghĩa là rất hiếm khi."
+          },
+          {
+            "en": "The green light on the charger means that the battery is completely full.",
+            "vi": "Đèn xanh trên cục sạc có nghĩa là pin đã sạc đầy hoàn toàn."
+          }
+        ],
+        "commonMistakes": [
+          "Viết 'What is this word mean?' ❌ (lẫn giữa động từ 'mean' và danh từ 'meaning') → đúng: 'What does this word mean?'."
+        ]
+      },
+      {
+        "heading": "3. Cấu trúc bị động 'be meant to V' và 'mean + O + to V'",
+        "body": "Cấu trúc 'be meant to V' cực kỳ phổ biến trong giao tiếp với hai sắc thái: (1) theo quy định/kế hoạch thì phải làm gì ('Students are meant to sign in at the desk'), và (2) được thiết kế/tạo ra với mục đích gì ('This shelf is meant for dictionaries' hoặc 'wasn't meant to be'). Khi muốn nói dự định cho AI làm gì, dùng 'mean + sb + to V'.",
+        "formulas": [
+          "S + be + meant + to V0 = được kỳ vọng / theo quy định phải làm gì  (≈ supposed to)",
+          "S + be + meant for + N = được thiết kế dành cho ai / mục đích gì"
+        ],
+        "examples": [
+          {
+            "en": "Is this quiet study zone meant for group discussions? — No, it is meant for silent reading.",
+            "vi": "Khu học tập yên tĩnh này có phải dành cho thảo luận nhóm không? — Không, nó dành cho việc đọc thầm."
+          },
+          {
+            "en": "I meant you to hand in the draft on Thursday, not Friday.",
+            "vi": "Ý của tôi là muốn bạn nộp bản nháp vào thứ Năm cơ, không phải thứ Sáu."
+          }
+        ],
+        "commonMistakes": [
+          "Quên dạng bất quy tắc của 'mean' ở quá khứ: V2 và V3 là 'meant' (/ment/, đọc âm /e/ ngắn), không phải 'meaned' ❌."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Đừng nhầm động từ 'mean' (nghĩa là / có ý định) với tính từ 'mean' (keo kiệt hoặc xấu tính: 'Don't be mean to your little brother!'), hoặc danh từ số nhiều 'means' (phương tiện/cách thức: 'a means of transport' — chú ý 'means' kết thúc bằng -s nhưng dùng được cho cả số ít!).",
+      "Trong văn nói, 'What do you mean (by that)?' dùng để hỏi lại khi chưa hiểu ý đối phương; còn 'I didn't mean it' = tôi không cố ý nói/làm vậy đâu.",
+      "'By all means' (chắc chắn rồi / cứ tự nhiên) và 'by no means' (hoàn toàn không — kéo theo đảo ngữ khi đứng đầu câu) là hai cụm cố định rất hay gặp."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Mean + to V0",
+      "rightLabel": "Mean + V-ing",
+      "rows": [
+        {
+          "aspect": "Ý nghĩa",
+          "left": "Có ý định, dự tính làm gì (= intend to V)",
+          "right": "Đồng nghĩa với, kéo theo kết quả tất yếu là (= involve)"
+        },
+        {
+          "aspect": "Chủ ngữ thường gặp",
+          "left": "Thường là Người (I meant to call you.)",
+          "right": "Thường là Sự việc / Hành động (Working there means traveling a lot.)"
+        },
+        {
+          "aspect": "Dạng phủ định phổ biến",
+          "left": "didn't mean to V0 (không cố ý làm gì)",
+          "right": "doesn't mean + V-ing / that... (không có nghĩa là)"
+        },
+        {
+          "aspect": "Ví dụ đối chiếu",
+          "left": "She meant to bring her notes, but left them on the desk.",
+          "right": "Forgetting her notes meant rewriting the whole outline."
+        }
+      ]
+    },
+    "relatedTopics": [2, 26, 50],
+    "exercises": [
+      {
+        "id": "struct-39-ex1",
+        "type": "multiple-choice",
+        "question": "Sorry, I didn't mean ________ your coffee mug when I reached for the notebook.",
+        "options": ["knock", "knocking", "to knock", "knocked"],
+        "answer": "to knock",
+        "explanation": "'Didn't mean + to V0' mang nghĩa không cố ý làm việc gì → 'to knock'. 'knocking' mang nghĩa hệ quả kéo theo nên sai ngữ cảnh."
+      },
+      {
+        "id": "struct-39-ex2",
+        "type": "multiple-choice",
+        "question": "Taking the night train means ________ an hour earlier, so we should pack tonight.",
+        "options": ["leave", "to leave", "leaving", "left"],
+        "answer": "leaving",
+        "explanation": "Chủ ngữ là hành động 'Taking the night train' mang nghĩa 'đồng nghĩa / kéo theo việc phải làm gì' nên dùng 'mean + V-ing' → 'leaving'."
+      },
+      {
+        "id": "struct-39-ex3",
+        "type": "multiple-choice",
+        "question": "What does the phrase 'break the ice' ________ in everyday English?",
+        "options": ["means", "meaning", "mean", "meant"],
+        "answer": "mean",
+        "explanation": "Trong câu hỏi Hiện tại đơn đã mượn trợ động từ 'does', động từ chính trở về nguyên mẫu V0 → 'mean'."
+      },
+      {
+        "id": "struct-39-ex4",
+        "type": "fill-blank",
+        "question": "Moving to a bigger city often means ________ (spend) more time commuting.",
+        "answer": "spending",
+        "explanation": "Diễn tả hệ quả tất yếu của việc chuyển tới thành phố lớn dùng 'mean + V-ing' → 'spending'."
+      },
+      {
+        "id": "struct-39-ex5",
+        "type": "fill-blank",
+        "question": "I meant ________ (call) you after class yesterday, but my phone battery died.",
+        "answer": "to call",
+        "explanation": "Diễn tả ý định trong quá khứ ('đã định gọi cho bạn nhưng không làm được') dùng 'meant + to V0' → 'to call'."
+      },
+      {
+        "id": "struct-39-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["language", "Learning", "means", "a", "a", "practicing", "every", "little", "day"],
+        "answer": "Learning a language means practicing a little every day",
+        "explanation": "Chủ ngữ danh động từ 'Learning a language' + 'means' + V-ing 'practicing a little every day'."
+      }
+    ]
+  },
+  "40": {
+    "id": "40",
+    "titleEn": "Structures with The Last Time",
+    "titleVi": "Cấu trúc the last time",
+    "category": "Cấu trúc",
+    "level": "A2-B1",
+    "summary": "Cấu trúc 'The last time...' (lần cuối cùng ai đó làm gì) là cầu nối ngữ pháp kinh điển giúp chuyển đổi linh hoạt giữa thì Quá khứ đơn (nhắc lại lần cuối hành động xảy ra) và thì Hiện tại hoàn thành phủ định (kể từ đó tới nay đã không làm nữa).",
+    "signals": [
+      "Mẫu gốc (Quá khứ đơn): The last time + S + V2/ed + was + (in + năm / ... ago / when + S + V2)",
+      "Viết lại (HTHT phủ định): S + haven't / hasn't + V3/ed + for + khoảng thời gian / since + mốc",
+      "Viết lại (It is / has been): It is / has been + khoảng thời gian + since + S + (last) + V2/ed",
+      "Câu hỏi: When was the last time + S + V2/ed?  ⇔  How long haven't you + V3/ed? (hoặc How long is it since...)"
+    ],
+    "sections": [
+      {
+        "heading": "1. Công thức chuẩn với 'The last time' (Luôn chia Quá khứ đơn)",
+        "body": "Vì 'lần cuối cùng' đã xảy ra tại một thời điểm xác định trong quá khứ và chấm dứt ở đó, cả động từ trong mệnh đề 'The last time + S + V' lẫn động từ nối 'was' phía sau ĐỀU phải chia ở thì Quá khứ đơn (V2/ed), tuyệt đối KHÔNG dùng Hiện tại hoàn thành trong mệnh đề 'The last time...'.",
+        "formulas": [
+          "The last time + S + V2/ed + was + mốc thời gian quá khứ (... ago / in 2021 / last month)",
+          "S + last + V2/ed + mốc thời gian quá khứ  (rút gọn: I last saw him two years ago.)"
+        ],
+        "examples": [
+          {
+            "en": "The last time I visited my uncle's orchard was three years ago.",
+            "vi": "Lần cuối cùng tôi đến thăm vườn cây ăn quả của chú tôi là cách đây ba năm."
+          },
+          {
+            "en": "When was the last time you backed up your study notes?",
+            "vi": "Lần cuối cùng bạn sao lưu ghi chú học tập là khi nào?"
+          }
+        ],
+        "commonMistakes": [
+          "Chia Hiện tại hoàn thành sau 'The last time': 'The last time I have seen her was in May' ❌ → đúng: 'The last time I saw her was in May' ✓.",
+          "Quên chia 'was' ở giữa câu: 'The last time we met two weeks ago' ❌ → thiếu 'was' ('...met was two weeks ago')."
+        ]
+      },
+      {
+        "heading": "2. Công thức viết lại tương đương sang Hiện tại hoàn thành",
+        "body": "Nói 'Lần cuối tôi làm A là 2 năm trước' hoàn toàn đồng nghĩa với 'Tôi đã KHÔNG làm A được 2 năm rồi' hoặc 'Đã 2 năm trôi qua kể từ lần cuối tôi làm A'. Khi chuyển sang Hiện tại hoàn thành, nhớ kiểm tra kỹ từ đi kèm: dùng 'for' trước khoảng thời gian (two years), dùng 'since' trước mốc thời gian (2022, last June).",
+        "formulas": [
+          "The last time + S + V2/ed + was + [khoảng thời gian] ago  ⇔  S + haven't/hasn't + V3/ed + for + [khoảng thời gian]",
+          "The last time + S + V2/ed + was + in [năm] / on [ngày]  ⇔  S + haven't/hasn't + V3/ed + since + [năm/ngày]",
+          "⇔  It is / has been + [khoảng thời gian] + since + S + (last) + V2/ed"
+        ],
+        "examples": [
+          {
+            "en": "The last time Lan rode a bicycle was five months ago. ⇔ Lan hasn't ridden a bicycle for five months.",
+            "vi": "Lần cuối Lan đi xe đạp là 5 tháng trước ⇔ Lan đã không đi xe đạp được 5 tháng rồi."
+          },
+          {
+            "en": "It is nearly ten years since we last gathered at the old schoolyard.",
+            "vi": "Đã gần mười năm trôi qua kể từ lần cuối chúng tôi tụ họp tại sân trường cũ."
+          }
+        ],
+        "commonMistakes": [
+          "Giữ lại chữ 'ago' khi chuyển sang Hiện tại hoàn thành: 'I haven't seen him for two years ago' ❌ → phải bỏ 'ago': 'for two years'.",
+          "Thêm 'not' sai vào mệnh đề sau 'since': 'It is two years since I didn't see him' ❌ → đúng: 'since I last saw him'."
+        ]
+      },
+      {
+        "heading": "3. Phân biệt 'The last time' với 'The first time' và 'By the time'",
+        "body": "Cẩn thận để không trộn lẫn ba cụm chứa 'time' này: 'The last time' (lần cuối cùng) đi với Quá khứ đơn; trong khi 'This is the first / second / last time...' (Đây là lần đầu/thứ hai/cuối cùng...) lại đi với thì Hiện tại hoàn thành ('This is the first time I have tried pho'). Còn 'By the time' mang nghĩa 'trước lúc' và đi với Quá khứ hoàn thành hoặc Tương lai hoàn thành.",
+        "formulas": [
+          "The last time + S + V2/ed + was... (kể lại trong quá khứ → QKĐ)",
+          "This / It is the first (second) time + S + have / has + V3/ed (trải nghiệm tính đến hiện tại → HTHT)"
+        ],
+        "examples": [
+          {
+            "en": "This is the first time I have visited the museum, whereas the last time my sister came here was in 2020.",
+            "vi": "Đây là lần đầu tiên tôi tới thăm bảo tàng (HTHT), trong khi lần cuối chị tôi tới đây là vào năm 2020 (QKĐ)."
+          },
+          {
+            "en": "I last ate homemade mooncakes during last year's festival.",
+            "vi": "Lần cuối tôi ăn bánh trung thu nhà làm là vào dịp lễ năm ngoái."
+          }
+        ],
+        "commonMistakes": [
+          "Nhầm 'This is the first time I visit...' (chia HTĐ) → chuẩn ngữ pháp: 'This is the first time I have visited...'."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Khi thời gian ở dạng 'when + mệnh đề quá khứ' ('The last time I saw Minh was when we graduated'), viết lại thành Hiện tại hoàn thành phải dùng 'since + mệnh đề' ('I haven't seen Minh since we graduated').",
+      "Nếu dùng trạng từ 'last' đứng trực tiếp trước động từ ('I last saw her in May'), câu trở nên gọn hơn và KHÔNG cần 'was'.",
+      "Trong văn nói, sau 'It's ages / years / a long time since...' cũng giữ động từ vế sau ở dạng khẳng định Quá khứ đơn ('It's been ages since we talked')."
+    ],
+    "comparisonTable": {
+      "leftLabel": "The last time (Quá khứ đơn)",
+      "rightLabel": "Viết lại bằng HTHT / Since",
+      "rows": [
+        {
+          "aspect": "Thì của động từ chính",
+          "left": "Quá khứ đơn (V2/ed) + was",
+          "right": "Hiện tại hoàn thành phủ định (haven't/hasn't + V3)"
+        },
+        {
+          "aspect": "Từ chỉ thời gian",
+          "left": "... ago / in + năm / last + thời gian / when...",
+          "right": "for + khoảng thời gian / since + mốc / mệnh đề QKĐ"
+        },
+        {
+          "aspect": "Mẫu dùng 'It is...'",
+          "left": "The last time + S + V2 + was + 2 years ago.",
+          "right": "It is / has been 2 years since + S + (last) + V2."
+        },
+        {
+          "aspect": "Ví dụ đối chiếu",
+          "left": "The last time he swam was last July.",
+          "right": "He hasn't swum since last July."
+        }
+      ]
+    },
+    "relatedTopics": [52, 73, 1],
+    "exercises": [
+      {
+        "id": "struct-40-ex1",
+        "type": "multiple-choice",
+        "question": "The last time I ________ Aunt Lien was at the Mid-Autumn gathering two years ago.",
+        "options": ["have seen", "saw", "see", "had seen"],
+        "answer": "saw",
+        "explanation": "Mệnh đề 'The last time + S + V' nhắc lại lần cuối cùng hành động xảy ra trong quá khứ ('two years ago') nên bắt buộc chia Quá khứ đơn → 'saw'."
+      },
+      {
+        "id": "struct-40-ex2",
+        "type": "multiple-choice",
+        "question": "The last time our club ________ a coastal cleanup was three months ago.",
+        "options": [
+          "organized",
+          "has organized",
+          "organizes",
+          "was organizing"
+        ],
+        "answer": "organized",
+        "explanation": "Cụm 'The last time ... was three months ago' xác định thời điểm quá khứ hoàn tất nên chia Quá khứ đơn → 'organized'."
+      },
+      {
+        "id": "struct-40-ex3",
+        "type": "multiple-choice",
+        "question": "It is nearly six months ________ Minh last rode his mountain bike.",
+        "options": ["for", "when", "since", "ago"],
+        "answer": "since",
+        "explanation": "Cấu trúc tương đương 'It is / has been + khoảng thời gian + since + S + (last) + V2' dùng liên từ 'since' để nối với mốc quá khứ."
+      },
+      {
+        "id": "struct-40-ex4",
+        "type": "fill-blank",
+        "question": "The last time she visited Hoi An ________ (be) in the spring of 2021.",
+        "answer": "was",
+        "explanation": "Chủ ngữ 'The last time she visited Hoi An' là số ít và ở mốc quá khứ 'in 2021' nên động từ 'to be' chia Quá khứ đơn → 'was'."
+      },
+      {
+        "id": "struct-40-ex5",
+        "type": "fill-blank",
+        "question": "They haven't eaten spicy street noodles ________ (for / since) last summer.",
+        "answer": "since",
+        "explanation": "'last summer' là một mốc thời gian bắt đầu trong quá khứ nên dùng 'since' (không dùng 'for', vốn đi với khoảng thời gian đếm được)."
+      },
+      {
+        "id": "struct-40-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["last", "The", "we", "time", "was", "met", "months", "five", "ago"],
+        "answer": "The last time we met was five months ago",
+        "explanation": "Cấu trúc 'The last time + S (we) + V2 (met) + was + five months ago'."
+      }
+    ]
+  },
+  "41": {
+    "id": "41",
+    "titleEn": "Structures with Waste Time",
+    "titleVi": "Cấu trúc waste time",
+    "category": "Cấu trúc",
+    "level": "A2-B1",
+    "summary": "Cấu trúc 'waste time / money + V-ing' (lãng phí thời gian/tiền bạc làm gì) hoạt động song song với 'spend time + V-ing'. Người học cần nhớ động từ đi sau luôn là V-ing (KHÔNG dùng 'to V'), danh từ đi sau dùng giới từ 'on', và phân biệt dạng chủ ngữ giả 'It's a waste of time...'.",
+    "signals": [
+      "Lãng phí làm hành động gì: S + waste + time / money / energy + V-ing  (KHÔNG dùng 'to V' ❌)",
+      "Lãng phí vào đồ vật/việc gì (danh từ): S + waste + time / money + ON + Danh từ",
+      "Chủ ngữ giả cảm thán: It is a waste of time / money + V-ing (hoặc to V0)",
+      "Trái nghĩa hiệu quả: save time (+ by V-ing)  |  trung tính: spend time + V-ing / on N"
+    ],
+    "sections": [
+      {
+        "heading": "1. Công thức 'waste + thời gian / tiền bạc + V-ing' và '+ on + N'",
+        "body": "Giống như 'spend time + V-ing', khi nói ai đó bỏ phí thời gian, tiền bạc hay công sức vào một hành động vô ích, động từ theo sau bắt buộc chia ở dạng Danh động từ (V-ing) (thực chất là lược bỏ giới từ 'in' trước V-ing). Nếu đối tượng phía sau là một Danh từ hoặc Cụm danh từ, ta dùng giới từ 'on'.",
+        "formulas": [
+          "S + waste(s)/wasted + time / money / energy + (in) + V-ing",
+          "S + waste(s)/wasted + time / money + ON + Danh từ"
+        ],
+        "examples": [
+          {
+            "en": "Stop wasting time watching random clips when your essay is due tomorrow.",
+            "vi": "Đừng lãng phí thời gian xem các đoạn video linh tinh nữa khi ngày mai phải nộp bài luận rồi."
+          },
+          {
+            "en": "He regrets wasting so much money on overpriced gadgets he never uses.",
+            "vi": "Anh ấy hối tiếc vì đã phung phí quá nhiều tiền vào những món đồ công nghệ đắt đỏ mà chẳng bao giờ dùng."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'to V' sau 'waste time': 'Don't waste time to argue' ❌ → đúng: 'Don't waste time arguing' ✓.",
+          "Dùng giới từ 'for' trước danh từ: 'wasted money for snacks' ❌ → đúng: 'wasted money on snacks' ✓."
+        ]
+      },
+      {
+        "heading": "2. Cấu trúc 'It is a waste of time / money...'",
+        "body": "Khi muốn nhận xét rằng bản thân một hoạt động nào đó thật vô ích, tốn thời gian hoặc tốn tiền một cách tổng quát, ta dùng danh từ 'waste' trong cấu trúc chủ ngữ giả 'It is a waste of time / money + V-ing' (hoặc '+ to V0'). Lưu ý chữ 'a' trước 'waste of' rất quan trọng vì trong cụm này 'waste' được dùng như danh từ đếm được số ít.",
+        "formulas": [
+          "It is a (complete) waste of time / money + V-ing / to V0",
+          "V-ing + is a waste of time.  (Waiting two hours for a five-minute talk is a waste of time.)"
+        ],
+        "examples": [
+          {
+            "en": "It is a waste of time trying to memorize isolated words without example sentences.",
+            "vi": "Thật phí thời gian khi cố học thuộc lòng các từ rời rạc mà không có câu ví dụ."
+          },
+          {
+            "en": "Don't throw away your old notebooks; that would be a waste of good paper.",
+            "vi": "Đừng vứt những quyển vở cũ đi; như vậy sẽ lãng phí giấy tốt đấy."
+          }
+        ],
+        "commonMistakes": [
+          "Quên mạo từ 'a' hoặc chữ 'of': 'It is waste time to wait' ❌ → đúng: 'It is a waste of time waiting / to wait' ✓."
+        ]
+      },
+      {
+        "heading": "3. Phân biệt 'Waste time' với 'Spend time' và 'Take time'",
+        "body": "Ba cấu trúc chỉ thời gian này khác nhau ở sắc thái nghĩa và ngữ pháp: 'spend time + V-ing' mang nghĩa trung tính (dành thời gian làm gì); 'waste time + V-ing' mang nghĩa tiêu cực (phí phạm thời gian vô ích); còn 'It takes (+ sb) + time + to V0' nhấn mạnh độ dài thời gian đòi hỏi và đi với 'to V0'.",
+        "formulas": [
+          "Spend (tích cực/trung tính): S + spend + time + V-ing  |  spend + time + on + N",
+          "Waste (tiêu cực): S + waste + time + V-ing  |  waste + time + on + N",
+          "Take (tốn bao lâu): It takes + (sb) + time + to V0"
+        ],
+        "examples": [
+          {
+            "en": "She spent an hour organizing her flashcards, so she didn't waste any time looking for notes later.",
+            "vi": "Cô ấy dành một giờ sắp xếp thẻ từ vựng, nhờ vậy sau này không phí chút thời gian nào để tìm ghi chú."
+          },
+          {
+            "en": "It takes fifteen minutes to walk there, which is faster than wasting thirty minutes in traffic.",
+            "vi": "Đi bộ tới đó mất 15 phút, nhanh hơn là lãng phí 30 phút kẹt xe."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'take + time + V-ing': 'It took me an hour finding the file' ❌ → đúng: 'to find the file' ✓."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Trong câu khẳng định/phủ định bình thường, từ 'waste' là danh từ KHÔNG đếm được khi nói về rác thải ('plastic waste, food waste'), nhưng trong cụm cố định 'a waste of time / money / energy' thì LUÔN có 'a' đứng trước.",
+      "Tính từ của 'waste' là 'wasteful' (lãng phí, phung phí: 'a wasteful habit').",
+      "Khi nói phí phạm vào việc dùng phương tiện/cách thức nào đó để làm việc khác, có thể kết hợp giới từ 'by + V-ing' ('You waste electricity by leaving the fan on in an empty room')."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Waste / Spend (+ time/money)",
+      "rightLabel": "It is a waste of... & It takes...",
+      "rows": [
+        {
+          "aspect": "Chủ ngữ",
+          "left": "Người (S + waste / spend + time...)",
+          "right": "Chủ ngữ giả 'It' (It is a waste of... / It takes...)"
+        },
+        {
+          "aspect": "Dạng động từ theo sau",
+          "left": "BẮT BUỘC V-ing (waste time scrolling)",
+          "right": "It is a waste of time + V-ing/to V | It takes + to V"
+        },
+        {
+          "aspect": "Giới từ với Danh từ",
+          "left": "Dùng 'on' (waste money on snacks)",
+          "right": "Dùng 'of' sau 'waste' (a waste of time/effort)"
+        },
+        {
+          "aspect": "Ví dụ",
+          "left": "Don't waste your weekend worrying.",
+          "right": "It's a waste of time worrying about rumors."
+        }
+      ]
+    },
+    "relatedTopics": [93, 2, 55],
+    "exercises": [
+      {
+        "id": "struct-41-ex1",
+        "type": "multiple-choice",
+        "question": "Stop wasting time ________ random videos when your science report is due tomorrow.",
+        "options": ["watch", "to watch", "watching", "watched"],
+        "answer": "watching",
+        "explanation": "Cấu trúc 'waste + time + V-ing' luôn dùng danh động từ V-ing sau cụm thời gian → 'watching'."
+      },
+      {
+        "id": "struct-41-ex2",
+        "type": "multiple-choice",
+        "question": "He felt he had wasted too much money ________ gadgets he rarely used.",
+        "options": ["on", "for", "at", "with"],
+        "answer": "on",
+        "explanation": "Khi theo sau là danh từ ('gadgets'), cấu trúc chuẩn là 'waste money/time ON something' → 'on'."
+      },
+      {
+        "id": "struct-41-ex3",
+        "type": "multiple-choice",
+        "question": "It is a complete waste of time ________ with someone who refuses to listen.",
+        "options": ["argue", "arguing", "argued", "to arguing"],
+        "answer": "arguing",
+        "explanation": "Cấu trúc 'It is a waste of time + V-ing' dùng danh động từ 'arguing'. 'argue', 'argued' và 'to arguing' đều sai dạng thức."
+      },
+      {
+        "id": "struct-41-ex4",
+        "type": "fill-blank",
+        "question": "Don't waste your afternoon ________ (scroll) through old chat messages.",
+        "answer": "scrolling",
+        "explanation": "Sau 'waste + khoảng thời gian (your afternoon)' bắt buộc chia động từ V-ing → 'scrolling'."
+      },
+      {
+        "id": "struct-41-ex5",
+        "type": "fill-blank",
+        "question": "We shouldn't waste electricity ________ (by / on) leaving empty rooms brightly lit.",
+        "answer": "by",
+        "explanation": "Diễn đạt cách thức gây lãng phí bằng một hành động V-ing ('bằng việc để phòng trống sáng đèn') dùng giới từ 'by' ('by leaving...'). 'on' chỉ đi với danh từ trực tiếp."
+      },
+      {
+        "id": "struct-41-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["time", "Don't", "worrying", "waste", "small", "about", "mistakes", "past"],
+        "answer": "Don't waste time worrying about small past mistakes",
+        "explanation": "Câu mệnh lệnh phủ định 'Don't waste time' + V-ing 'worrying about' + cụm danh từ 'small past mistakes'."
+      }
+    ]
+  },
+  "45": {
+    "id": "45",
+    "titleEn": "Structures with It Is Necessary",
+    "titleVi": "Cấu trúc it is necessary",
+    "category": "Cấu trúc",
+    "level": "A2-B1",
+    "summary": "Cấu trúc 'It is necessary (for sb) to V' dùng để nhấn mạnh tính cần thiết khách quan của một hành động hoặc quy định. Điểm cần chú ý nhất là phân biệt thể phủ định 'It is not necessary' (= không cần thiết / needn't / don't have to) với sắc thái cấm đoán 'mustn't', cùng dạng thức giả định trang trọng 'It is necessary that + S + V0'.",
+    "signals": [
+      "Cấu trúc phổ thông: It is / was + necessary + (for sb) + to V0",
+      "Chuyển đổi tương đương: It is necessary for sb to V  ⇔  S + need(s) to V / have (has) to V / must + V0",
+      "Thể phủ định ('không cần thiết'): It isn't necessary for sb to V  ⇔  S + don't/doesn't have to V / needn't V  (KHÔNG dùng 'mustn't' ❌)",
+      "Thức giả định trang trọng: It is necessary that + S + (should) + V0 (hoặc 'be')"
+    ],
+    "sections": [
+      {
+        "heading": "1. Công thức 'It is necessary (for sb) + to V' và Từ loại liên quan",
+        "body": "Tính từ 'necessary' (cần thiết) đánh giá tính chất khách quan của hành động chứ không đánh giá tính cách con người, nên khi nêu đối tượng thực hiện ta LUÔN dùng giới từ 'for' (It is necessary FOR students to...), tuyệt đối không dùng 'of'. Nếu dùng chủ ngữ giả, động từ theo sau là nguyên mẫu có 'to' ('to V0').",
+        "formulas": [
+          "It is + (not) + necessary + (for + O) + to V0",
+          "N + be + necessary + for + N / V-ing  (Sleep is necessary for good health.)"
+        ],
+        "examples": [
+          {
+            "en": "It is necessary for all lab visitors to wear safety goggles near the chemicals.",
+            "vi": "Việc tất cả khách vào phòng thí nghiệm đeo kính bảo hộ gần hóa chất là điều cần thiết."
+          },
+          {
+            "en": "Regular practice is necessary for building confidence in speaking English.",
+            "vi": "Việc luyện tập đều đặn là cần thiết để xây dựng sự tự tin khi nói tiếng Anh."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng giới từ 'of' thay vì 'for': 'It is necessary of you to come early' ❌ → đúng: 'It is necessary for you to come early' ✓.",
+          "Dùng 'It is necessary' như động từ hoặc quên 'to be': 'You necessary to bring an ID' ❌ → đúng: 'It is necessary for you to bring an ID' hoặc 'You need to bring an ID'."
+        ]
+      },
+      {
+        "heading": "2. Phân biệt 'It isn't necessary' (Không cần) với 'Mustn't' (Cấm)",
+        "body": "Trong các bài viết lại câu, 'It is not necessary (for sb) to V' (cũng như 'unnecessary') mang nghĩa KHÔNG BẮT BUỘC — tức bạn làm cũng được, không làm cũng chẳng sao. Vì thế, nó tương đương với 'don't / doesn't need to V', 'don't / doesn't have to V' hoặc 'needn't + V0'. Tuyệt đối KHÔNG viết lại thành 'mustn't' (bị cấm).",
+        "formulas": [
+          "It isn't necessary for you to V  ⇔  You don't have to V  =  You don't need to V  =  You needn't V0",
+          "It wasn't necessary for you to V  ⇔  You didn't need to V  (chưa làm vì không cần)"
+        ],
+        "examples": [
+          {
+            "en": "It isn't necessary for participants to bring their own laptops; tablets are provided.",
+            "vi": "Người tham dự không nhất thiết phải mang máy tính riêng; máy tính bảng đã được chuẩn bị sẵn. (= Participants don't have to bring...)"
+          },
+          {
+            "en": "It is unnecessary to memorize every rare word in the reading passage.",
+            "vi": "Không cần thiết phải học thuộc lòng mọi từ hiếm gặp trong bài đọc."
+          }
+        ],
+        "commonMistakes": [
+          "Viết lại 'It is not necessary to bring a ticket' thành 'You mustn't bring a ticket' ❌ (sai nghĩa hoàn toàn sang 'cấm mang vé')."
+        ]
+      },
+      {
+        "heading": "3. Thức giả định 'It is necessary that + S + V0' và 'If necessary'",
+        "body": "Trong văn bản quy định hoặc văn viết trang trọng, ta dùng mệnh đề 'that' với động từ nguyên mẫu không 'to' (V0) cho mọi ngôi, bất chấp chủ ngữ số ít hay thì quá khứ ('It is necessary that he arrive on time'). Trong giao tiếp và hướng dẫn, cụm rút gọn 'if necessary' (nếu cần thiết) và 'when necessary' (khi cần) rất gọn và tự nhiên.",
+        "formulas": [
+          "It is necessary + that + S + (should) + (not) + V0",
+          "Cụm rút gọn tiện dụng: if necessary (nếu cần)  |  only when necessary (chỉ khi cần)"
+        ],
+        "examples": [
+          {
+            "en": "It is necessary that every applicant sign the attendance sheet upon arrival.",
+            "vi": "Mỗi ứng viên cần thiết phải ký vào phiếu điểm danh ngay khi tới nơi. (giả định V0 'sign', KHÔNG thêm -s)"
+          },
+          {
+            "en": "Use a bilingual dictionary if necessary, but try guessing from context first.",
+            "vi": "Hãy dùng từ điển song ngữ nếu cần, nhưng trước tiên hãy thử đoán nghĩa qua ngữ cảnh."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng trạng từ 'necessarily' thay tính từ 'necessary' sau 'to be': 'It is necessarily to check...' ❌ → đúng: 'It is necessary to check...' ✓."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Phân biệt họ từ: 'necessary' (tính từ: cần thiết) — 'unnecessary' (không cần thiết) — 'necessarily' (trạng từ: nhất thiết, thường dùng trong 'not necessarily' = không hẳn là) — 'necessity' (danh từ: sự cần thiết / nhu yếu phẩm).",
+      "Cụm 'not necessarily' mang nghĩa 'chưa chắc / không hẳn là' chứ KHÔNG phải 'không cần thiết': 'Expensive courses are not necessarily better' (Các khóa học đắt tiền chưa chắc đã tốt hơn).",
+      "Với cấu trúc đồng nghĩa dùng danh từ: 'There is no need (for sb) to V0' = 'It is not necessary (for sb) to V0'."
+    ],
+    "comparisonTable": {
+      "leftLabel": "It is (not) necessary...",
+      "rightLabel": "Cấu trúc tương đương & Dễ nhầm",
+      "rows": [
+        {
+          "aspect": "Khẳng định (+ to V)",
+          "left": "It is necessary for sb to V0.",
+          "right": "S + need(s) to V0 / has to V0 / must + V0"
+        },
+        {
+          "aspect": "Phủ định (Không cần)",
+          "left": "It isn't necessary for sb to V0.",
+          "right": "S + don't have to V0 / needn't V0 (KHÔNG dùng mustn't)"
+        },
+        {
+          "aspect": "Với mệnh đề 'that'",
+          "left": "It is necessary that + S + (should) + V0",
+          "right": "Giữ nguyên V0 cho he/she/it (that she attend)"
+        },
+        {
+          "aspect": "Ví dụ phân biệt 'necessarily'",
+          "left": "Practice is necessary to improve.",
+          "right": "Longer hours do not necessarily mean better results."
+        }
+      ]
+    },
+    "relatedTopics": [8, 55, 14],
+    "exercises": [
+      {
+        "id": "struct-45-ex1",
+        "type": "multiple-choice",
+        "question": "It is necessary for all lab visitors ________ safety goggles near the chemicals.",
+        "options": ["wear", "wearing", "to wear", "wore"],
+        "answer": "to wear",
+        "explanation": "Cấu trúc 'It is necessary + for + O + to V0' bắt buộc dùng nguyên mẫu có 'to' → 'to wear'."
+      },
+      {
+        "id": "struct-45-ex2",
+        "type": "multiple-choice",
+        "question": "It is ________ that every applicant sign the attendance sheet upon arrival.",
+        "options": ["necessary", "necessarily", "necessity", "need"],
+        "answer": "necessary",
+        "explanation": "Sau động từ nối 'It is' cần tính từ 'necessary' (làm bổ ngữ chủ ngữ trước mệnh đề giả định 'that every applicant sign...'). 'necessarily' là trạng từ, 'necessity' là danh từ, 'need' sai loại từ."
+      },
+      {
+        "id": "struct-45-ex3",
+        "type": "multiple-choice",
+        "question": "You ________ print the boarding pass on paper; the digital QR code works fine.",
+        "options": [
+          "mustn't",
+          "needn't",
+          "aren't necessary",
+          "don't necessary"
+        ],
+        "answer": "needn't",
+        "explanation": "Ngữ cảnh mang nghĩa 'không cần thiết phải in giấy' (= It isn't necessary to print) nên chọn 'needn't + V0'. 'mustn't' nghĩa là 'bị cấm'; 'aren't necessary' và 'don't necessary' sai cấu trúc chủ ngữ người."
+      },
+      {
+        "id": "struct-45-ex4",
+        "type": "fill-blank",
+        "question": "Is it necessary ________ (for / of) us to reserve seats before Friday?",
+        "answer": "for",
+        "explanation": "Tính từ 'necessary' chỉ mức độ cần thiết của sự việc nên đi với giới từ 'for' ('necessary for sb to V'), không dùng 'of'."
+      },
+      {
+        "id": "struct-45-ex5",
+        "type": "fill-blank",
+        "question": "Warm-up exercises are ________ (necessary / necessarily) before any long run.",
+        "answer": "necessary",
+        "explanation": "Sau động từ nối 'are' cần tính từ 'necessary', không dùng trạng từ 'necessarily'."
+      },
+      {
+        "id": "struct-45-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["necessary", "It", "back", "is", "to", "important", "up", "files", "study"],
+        "answer": "It is necessary to back up important study files",
+        "explanation": "Cấu trúc 'It is necessary + to V (to back up) + cụm danh từ (important study files)'."
+      }
+    ]
+  },
+  "47": {
+    "id": "47",
+    "titleEn": "Structures with Different",
+    "titleVi": "Cấu trúc different",
+    "category": "Cấu trúc",
+    "level": "A2-B1",
+    "summary": "Tính từ 'different' (khác biệt) dùng để đối chiếu hai đối tượng không giống nhau, chuẩn nhất đi với giới từ 'from' ('be different from'). Người học cần phân biệt rõ tính từ 'different', động từ 'differ (from)' và danh từ 'difference (between)', đồng thời tránh nhầm giới từ với 'similar to' và 'the same as'.",
+    "signals": [
+      "Khác với cái gì: S + be + different FROM + N / V-ing / Pronoun  (tiếng Anh–Anh đôi khi dùng 'to'; Anh–Mỹ hay dùng 'than' trước mệnh đề)",
+      "Động từ: A differs from B (about / in + khía cạnh)  (KHÔNG có 'to be' trước 'differ' ❌)",
+      "Danh từ: the difference between A and B  |  make a difference (tạo nên sự khác biệt tích cực)",
+      "Đối chiếu cặp hay nhầm: different FROM  ≠  similar TO  ≠  the same AS"
+    ],
+    "sections": [
+      {
+        "heading": "1. Cấu trúc chuẩn 'be different from' và Nhấn mạnh mức độ khác biệt",
+        "body": "Giới từ chuẩn mực và được chấp nhận rộng rãi nhất ở mọi kỳ thi quốc tế sau 'different' là 'from' ('A is different from B'). Để nhấn mạnh mức độ khác nhau ít hay nhiều, ta đặt trạng từ phía trước 'different' như 'slightly different' (hơi khác), 'quite / very different' (khá khác) hoặc 'completely / totally different' (khác hoàn toàn).",
+        "formulas": [
+          "S + be / look / feel / sound + (completely / slightly) + different FROM + N / V-ing",
+          "Cẩn thận: không dùng 'different with' ❌"
+        ],
+        "examples": [
+          {
+            "en": "The pronunciation of this northern dialect is quite different from the southern one.",
+            "vi": "Cách phát âm của phương ngữ miền Bắc này khá khác với phương ngữ miền Nam."
+          },
+          {
+            "en": "Reading aloud feels completely different from reading silently in your head.",
+            "vi": "Đọc thành tiếng mang lại cảm giác hoàn toàn khác so với đọc thầm trong đầu. (sau 'from' dùng V-ing)"
+          }
+        ],
+        "commonMistakes": [
+          "Dùng giới từ 'with' theo thói quen tiếng Việt ('khác với'): 'My opinion is different with yours' ❌ → đúng: 'different from yours' ✓."
+        ]
+      },
+      {
+        "heading": "2. Họ từ: 'Different' (Adj) – 'Differ' (V) – 'Difference' (N)",
+        "body": "Trong bài tập từ loại và viết lại câu, ba dạng này thường hoán đổi cho nhau: (1) Dùng tính từ 'different' sau 'to be / feel / seem'; (2) Dùng động từ 'differ' (chia theo ngôi, cũng đi với giới từ 'from'); (3) Dùng danh từ 'difference' đi với 'between A and B' hoặc cụm thành ngữ 'make a big difference' (tạo ra thay đổi tích cực).",
+        "formulas": [
+          "A is different from B  ⇔  A differs from B  ⇔  There is a difference between A and B",
+          "make a (big / huge) difference (to sb/sth) = tạo ra sự khác biệt đáng kể"
+        ],
+        "examples": [
+          {
+            "en": "Although the twins look alike, their daily study habits differ greatly from each other.",
+            "vi": "Dù hai bạn sinh đôi trông giống nhau, thói quen học tập hằng ngày của họ khác nhau rất nhiều."
+          },
+          {
+            "en": "Could you explain the main difference between 'among' and 'between'?",
+            "vi": "Bạn có thể giải thích sự khác biệt chính giữa 'among' và 'between' không?"
+          }
+        ],
+        "commonMistakes": [
+          "Nhầm vị trí tính từ 'different' và danh từ 'difference': 'There are many different between them' ❌ → đúng: 'There are many differences between them'."
+        ]
+      },
+      {
+        "heading": "3. Phân biệt bộ ba giới từ so sánh: 'Different from', 'Similar to', 'The same as'",
+        "body": "Ba cấu trúc đối chiếu phổ biến nhất đều đi với ba giới từ hoàn toàn khác nhau! Ghi nhớ thành một cụm 3 vế sẽ giúp bạn không bao giờ chọn nhầm giới từ trong câu trắc nghiệm hay khi viết câu so sánh.",
+        "formulas": [
+          "different FROM (khác với)",
+          "similar TO (tương tự như)",
+          "the same ... AS (giống hệt như)  — luôn có 'the' trước 'same'!"
+        ],
+        "examples": [
+          {
+            "en": "My backpack is the same size as yours, though its color is different from yours.",
+            "vi": "Ba-lô của tôi cùng kích cỡ với của bạn ('the same ... as'), dù màu sắc khác với của bạn ('different from')."
+          },
+          {
+            "en": "This grammar quiz format is very similar to the one we practiced last week.",
+            "vi": "Định dạng bài trắc nghiệm ngữ pháp này rất giống với bài chúng ta luyện tuần trước."
+          }
+        ],
+        "commonMistakes": [
+          "Quên 'the' trước 'same' hoặc dùng 'same with': 'Her bag is same with mine' ❌ → đúng: 'the same as mine' ✓."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Trong tiếng Anh–Mỹ giao tiếp thường gặp 'different than' khi theo sau là một mệnh đề ('The result was different than I expected'), nhưng trong các kỳ thi chuẩn hóa và khi theo sau là danh từ/đại từ, 'different from' luôn là đáp án an toàn nhất.",
+      "Đừng dùng 'more different' trừ trường hợp hiếm cần nhấn mạnh; thông thường dùng trạng từ mức độ như 'very / quite / totally / slightly different' hoặc 'much more different' trong văn nói.",
+      "Đứng trước danh từ số nhiều, 'different' mang nghĩa 'nhiều loại khác nhau / đa dạng' ('We tried different dishes at the market')."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Different / Differ / Difference",
+      "rightLabel": "Similar to & The same as",
+      "rows": [
+        {
+          "aspect": "Tính từ + Giới từ",
+          "left": "different FROM (+ N / V-ing)",
+          "right": "similar TO (+ N)  |  the same (+ N) AS (+ N)"
+        },
+        {
+          "aspect": "Động từ tương ứng",
+          "left": "differ from (khác với)",
+          "right": "resemble (giống — KHÔNG có giới từ)"
+        },
+        {
+          "aspect": "Danh từ tương ứng",
+          "left": "a difference between A and B",
+          "right": "a similarity between A and B"
+        },
+        {
+          "aspect": "Ví dụ đối chiếu",
+          "left": "Life in Hue is different from life in Hanoi.",
+          "right": "My pencil case is similar to yours."
+        }
+      ]
+    },
+    "relatedTopics": [5, 70, 76],
+    "exercises": [
+      {
+        "id": "struct-47-ex1",
+        "type": "multiple-choice",
+        "question": "The pronunciation of this northern dialect is quite different ________ the southern one.",
+        "options": ["with", "of", "from", "as"],
+        "answer": "from",
+        "explanation": "Giới từ chuẩn mực theo sau tính từ 'different' là 'from' → 'different from'. Không dùng 'different with', 'of' hay 'as' ('as' đi với 'the same')."
+      },
+      {
+        "id": "struct-47-ex2",
+        "type": "multiple-choice",
+        "question": "Although the twins look alike, their study habits differ ________ each other.",
+        "options": ["from", "with", "to", "for"],
+        "answer": "from",
+        "explanation": "Động từ 'differ' (khác với) luôn đi với giới từ 'from' → 'differ from'."
+      },
+      {
+        "id": "struct-47-ex3",
+        "type": "multiple-choice",
+        "question": "Could you explain the main ________ between 'make' and 'do'?",
+        "options": ["different", "differently", "difference", "differ"],
+        "answer": "difference",
+        "explanation": "Sau mạo từ 'the' và tính từ 'main' cần một danh từ → 'difference'. 'different' là tính từ, 'differently' là trạng từ, 'differ' là động từ."
+      },
+      {
+        "id": "struct-47-ex4",
+        "type": "fill-blank",
+        "question": "Living in a quiet village feels completely ________ (difference) from living downtown.",
+        "answer": "different",
+        "explanation": "Sau động từ nối 'feels' và trạng từ 'completely' cần tính từ 'different' (phù hợp với giới từ 'from' phía sau)."
+      },
+      {
+        "id": "struct-47-ex5",
+        "type": "fill-blank",
+        "question": "My notebook cover looks similar ________ (from / to) yours, so I wrote my name inside.",
+        "answer": "to",
+        "explanation": "Khác với 'different from', tính từ 'similar' (tương tự) luôn đi với giới từ 'to' → 'similar to'."
+      },
+      {
+        "id": "struct-47-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["updated", "This", "is", "edition", "different", "very", "the", "from", "one", "old"],
+        "answer": "This updated edition is very different from the old one",
+        "explanation": "Chủ ngữ 'This updated edition' + 'is very different from' + 'the old one'."
+      }
+    ]
+  },
+  "50": {
+    "id": "50",
+    "titleEn": "Structures with Intend",
+    "titleVi": "Cấu trúc intend",
+    "category": "Cấu trúc",
+    "level": "A2-B1",
+    "summary": "Động từ 'intend' (dự định / có ý định) trang trọng và rõ ràng hơn 'want' hoặc 'plan' khi diễn đạt kế hoạch tương lai hoặc ý định trong quá khứ chưa thực hiện được. Trọng tâm gồm 'intend + (not) to V0', cấu trúc bị động 'be intended for / to V', và cụm danh từ 'have no intention of + V-ing'.",
+    "signals": [
+      "Dự định làm gì: S + intend(s)/intended + (not) + to V0  (phổ biến nhất)",
+      "Kế hoạch trong quá khứ nhưng KHÔNG thành: S + had intended + to V0 (hoặc intended to have V3)",
+      "Được thiết kế/dành cho ai: S + be + intended + FOR + N  |  be intended + to V0",
+      "Cụm danh từ đồng nghĩa: have + (an / no) + intention + OF + V-ing"
+    ],
+    "sections": [
+      {
+        "heading": "1. Cấu trúc 'Intend + (not) to V' và Dự định quá khứ không thành",
+        "body": "Để nói ai đó dự định làm gì trong tương lai, ta dùng 'intend + to V0' (thể phủ định: 'intend + not to V0' hoặc dùng trợ động từ 'don't / didn't intend to V0'). Khi muốn kể về một kế hoạch từng dự định trong quá khứ nhưng cuối cùng không thực hiện được vì trở ngại, dùng Quá khứ hoàn thành 'had intended to V0' (hoặc 'intended to V0, but...').",
+        "formulas": [
+          "Hiện tại: S + intend(s) + to V0  |  S + don't/doesn't intend + to V0",
+          "Dự định bất thành: S + had intended + to V0, but ..."
+        ],
+        "examples": [
+          {
+            "en": "Mai intends to start a bilingual reading club at her high school next semester.",
+            "vi": "Mai dự định mở một câu lạc bộ đọc sách song ngữ ở trường cấp ba vào học kỳ tới."
+          },
+          {
+            "en": "We had intended to cross by ferry, but high winds forced us to take the bridge.",
+            "vi": "Chúng tôi đã định đi qua bằng phà, nhưng gió lớn buộc chúng tôi phải đi đường cầu."
+          }
+        ],
+        "commonMistakes": [
+          "Quên 'to' trước động từ sau 'intend': 'I intend visit Da Lat next month' ❌ → đúng: 'I intend to visit Da Lat next month' ✓."
+        ]
+      },
+      {
+        "heading": "2. Thể bị động 'Be intended for' và 'Be intended to V'",
+        "body": "Trong các bài đọc mô tả sản phẩm, sách vở, khóa học hay quy định, dạng bị động 'be intended for + người/mục đích' (được biên soạn/thiết kế dành cho...) và 'be intended to V0' (nhằm mục đích để...) xuất hiện rất thường xuyên.",
+        "formulas": [
+          "S(vật) + be + intended FOR + đối tượng / mục đích  (This guide is intended for beginners.)",
+          "S(vật) + be + intended + to V0  (These notes are intended to clarify common errors.)"
+        ],
+        "examples": [
+          {
+            "en": "This pocket handbook is intended for learners who prefer offline grammar practice.",
+            "vi": "Cuốn sổ tay bỏ túi này được biên soạn dành cho người học thích luyện ngữ pháp ngoại tuyến."
+          },
+          {
+            "en": "The extra quiz section is intended to help students test their memory right away.",
+            "vi": "Phần bài kiểm tra thêm nhằm giúp học sinh tự kiểm tra trí nhớ ngay lập tức."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng nhầm giới từ 'to' trước người hưởng lợi ở thể bị động: 'This book is intended to beginners' ❌ → đúng: 'intended for beginners' ✓."
+        ]
+      },
+      {
+        "heading": "3. Chuyển đổi sang danh từ 'Intention' và 'Intend + sb + to V'",
+        "body": "Động từ 'intend' có danh từ tương ứng là 'intention'. Trong viết lại câu, cấu trúc 'S + intend(s) + to V' thường được đổi sang 'S + have/has + the/an intention of + V-ing' (hoặc phủ định 'have no intention of + V-ing' = hoàn toàn không có ý định...). Khi muốn nói định cho NGƯỜI KHÁC làm gì, dùng 'intend + sb + to V0'.",
+        "formulas": [
+          "S + don't/doesn't intend + to V0  ⇔  S + have/has + NO intention OF + V-ing",
+          "S + intend + O(người) + to V0  (I didn't intend him to hear that.)"
+        ],
+        "examples": [
+          {
+            "en": "She has no intention of giving up on this grammar challenge.",
+            "vi": "Cô ấy hoàn toàn không có ý định bỏ cuộc trước thử thách ngữ pháp này. (sau 'of' dùng V-ing)"
+          },
+          {
+            "en": "Do you have any intention of applying for the summer exchange program?",
+            "vi": "Bạn có ý định nộp đơn cho chương trình trao đổi mùa hè không?"
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'to V' sau 'intention of': 'I have no intention of to move away' ❌ → đúng: 'of moving away' ✓."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Lưu ý 'intend' là động từ trạng thái chỉ ý định nên hầu như KHÔNG chia thì tiếp diễn (*I am intending to go* ít tự nhiên; hãy dùng 'I intend to go' hoặc 'I am planning to go' / 'I am going to go').",
+      "Trong văn phong trang trọng, đôi khi bắt gặp 'intend + V-ing' (tiếng Anh–Anh), nhưng 'intend + to V0' vẫn là cấu trúc chuẩn mực và phổ biến nhất ở mọi cấp độ.",
+      "Tính từ trái nghĩa 'unintentional' (vô ý, không cố tình) và trạng từ 'intentionally' (cố ý) ↔ 'unintentionally' (vô tình) rất hữu ích khi mô tả hành động."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Động từ 'Intend'",
+      "rightLabel": "Bị động & Danh từ 'Intention'",
+      "rows": [
+        {
+          "aspect": "Chủ động dự định",
+          "left": "S + intend + (not) to V0",
+          "right": "S + have (an/no) intention of + V-ing"
+        },
+        {
+          "aspect": "Dành cho đối tượng",
+          "left": "S + intend + O + for + sb / to V0",
+          "right": "S + be + intended for + N  |  be intended to V0"
+        },
+        {
+          "aspect": "Giới từ đi kèm",
+          "left": "Thường không cần giới từ khi đi thẳng 'to V0'",
+          "right": "intended FOR (ai)  |  intention OF (+ V-ing)"
+        },
+        {
+          "aspect": "Ví dụ đối chiếu",
+          "left": "He doesn't intend to quit his job.",
+          "right": "He has no intention of quitting his job."
+        }
+      ]
+    },
+    "relatedTopics": [2, 23, 39],
+    "exercises": [
+      {
+        "id": "struct-50-ex1",
+        "type": "multiple-choice",
+        "question": "Mai intends ________ a bilingual reading club at her high school next semester.",
+        "options": ["start", "to start", "started", "to starting"],
+        "answer": "to start",
+        "explanation": "Cấu trúc chuẩn diễn tả dự định tương lai là 'intend + to V0' → 'to start'."
+      },
+      {
+        "id": "struct-50-ex2",
+        "type": "multiple-choice",
+        "question": "This pocket guide is intended ________ beginners who want quick offline grammar notes.",
+        "options": ["to", "for", "with", "at"],
+        "answer": "for",
+        "explanation": "Cấu trúc bị động chỉ đối tượng sử dụng sản phẩm/tài liệu là 'be intended for + danh từ' → 'for'."
+      },
+      {
+        "id": "struct-50-ex3",
+        "type": "multiple-choice",
+        "question": "We had intended ________ by ferry, but high winds forced us to take the bridge.",
+        "options": ["cross", "to cross", "crossed", "to crossing"],
+        "answer": "to cross",
+        "explanation": "Dự định trong quá khứ không thành dùng 'had intended + to V0' → 'to cross'."
+      },
+      {
+        "id": "struct-50-ex4",
+        "type": "fill-blank",
+        "question": "Do you have any ________ (intend) of applying for the summer exchange program?",
+        "answer": "intention",
+        "explanation": "Sau từ hạn định 'any' trong cụm 'have any ... of + V-ing' cần danh từ của 'intend' → 'intention'."
+      },
+      {
+        "id": "struct-50-ex5",
+        "type": "fill-blank",
+        "question": "They intended ________ (not / stay) out past midnight on a school night.",
+        "answer": "not to stay",
+        "explanation": "Thể phủ định của 'intend + to V0' đặt 'not' ngay trước 'to' → 'not to stay'."
+      },
+      {
+        "id": "struct-50-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["to", "We", "visit", "intend", "Lat", "Da", "the", "during", "season", "cool"],
+        "answer": "We intend to visit Da Lat during the cool season",
+        "explanation": "Chủ ngữ 'We' + 'intend to visit Da Lat' + cụm thời gian 'during the cool season'."
+      }
+    ]
+  },
+  "62": {
+    "id": "62",
+    "titleEn": "Structures with Unless",
+    "titleVi": "Cấu trúc unless",
+    "category": "Cấu trúc",
+    "level": "A2-B1",
+    "summary": "'Unless' là liên từ điều kiện mang nghĩa phủ định 'trừ phi / nếu ... không' (tương đương 'If ... not'). Vì bản thân 'unless' đã chứa nghĩa phủ định, động từ ngay trong mệnh đề 'unless' hầu như luôn ở dạng KHẲNG ĐỊNH và tuân thủ đúng quy tắc chia thì của các loại câu điều kiện (không dùng 'will' sau 'unless').",
+    "signals": [
+      "Unless + S + V(khẳng định)  ⇔  If + S + V(phủ định: don't / doesn't / didn't...)",
+      "Không đặt 'not' hoặc 'will / would' ngay trong mệnh đề 'Unless' trong các câu điều kiện thông thường",
+      "Áp dụng được cho Điều kiện Loại 1 (HTĐ), Loại 2 (V2/were) và Loại 3 (had + V3)",
+      "Đứng đầu câu có dấu phẩy ngăn cách: Unless you hurry, you will miss the ferry."
+    ],
+    "sections": [
+      {
+        "heading": "1. Quy đổi tương đương giữa 'Unless' và 'If ... not'",
+        "body": "Để biến câu 'If ... not' sang 'Unless', bạn thay 'If' bằng 'Unless', đồng thời BỎ trợ động từ phủ định ('don't, doesn't, didn't, isn't...') để đưa động từ về thể khẳng định (nhớ giữ đúng chia ngôi số ít '-s/-es' nếu ở Hiện tại đơn!), và giữ nguyên mệnh đề chính. Nếu câu 'If' gốc ở thể khẳng định mà muốn đổi sang 'Unless', ta phải đổi chiều khẳng định/phủ định của mệnh đề chính cho hợp nghĩa.",
+        "formulas": [
+          "If + S + don't/doesn't + V0, Mệnh đề chính  ⇔  Unless + S + V(HTĐ khẳng định), Mệnh đề chính",
+          "If + S + V(khẳng định), Mệnh đề chính(khẳng định)  ⇔  Unless + S + V(khẳng định), Mệnh đề chính(PHỦ ĐỊNH)"
+        ],
+        "examples": [
+          {
+            "en": "Unless you water these herbs regularly, they will dry out. (= If you don't water...)",
+            "vi": "Nếu bạn không tưới các cây rau thơm này đều đặn, chúng sẽ bị khô héo."
+          },
+          {
+            "en": "If she practices daily, she will pass the speaking test. ⇔ Unless she practices daily, she won't pass the speaking test.",
+            "vi": "Nếu cô ấy không luyện tập hằng ngày, cô ấy sẽ không qua bài thi nói. (đảo chiều mệnh đề chính)"
+          }
+        ],
+        "commonMistakes": [
+          "Lặp phủ định sau 'Unless': 'Unless you don't wear a helmet, you'll be fined' ❌ → đúng: 'Unless you wear a helmet...' ✓.",
+          "Quên thêm '-s/-es' khi bỏ 'doesn't': 'Unless he hurry...' ❌ → đúng: 'Unless he hurries...' ✓."
+        ]
+      },
+      {
+        "heading": "2. 'Unless' trong Câu điều kiện Loại 1, Loại 2 và Loại 3",
+        "body": "'Unless' không chỉ dùng ở Điều kiện Loại 1 mà còn dùng tự nhiên trong Điều kiện Loại 2 và Loại 3 để nêu điều kiện ngoại lệ giả định ('nếu đã không...'). Chỉ lưu ý: với những tình huống không thật mà mang sắc thái ngạc nhiên hoặc điều kiện trái ngược chung chung không mang nghĩa 'trừ phi/ngoại lệ', người bản xứ vẫn chuộng 'If ... not' hơn.",
+        "formulas": [
+          "Loại 1: Unless + S + V(HTĐ), S + will / won't / can + V0",
+          "Loại 2: Unless + S + V2/were, S + would / wouldn't + V0",
+          "Loại 3: Unless + S + had + V3, S + would / wouldn't + have + V3"
+        ],
+        "examples": [
+          {
+            "en": "I wouldn't take that steep mountain shortcut unless I had an experienced guide with me.",
+            "vi": "Tôi sẽ không đi đường tắt dốc núi đó trừ phi có một người dẫn đường giàu kinh nghiệm đi cùng. (Loại 2)"
+          },
+          {
+            "en": "Unless they leave within ten minutes, they won't catch the last ferry.",
+            "vi": "Nếu họ không rời đi trong vòng mười phút nữa, họ sẽ không kịp chuyến phà cuối. (Loại 1)"
+          }
+        ],
+        "commonMistakes": [
+          "Chia 'will' ngay sau 'unless': 'Unless it will rain, we'll go cycling' ❌ → đúng: 'Unless it rains...' ✓."
+        ]
+      },
+      {
+        "heading": "3. Phân biệt 'Unless' với 'If', 'Otherwise' và 'In case'",
+        "body": "'Unless' nối hai mệnh đề trong cùng một câu ('trừ phi'). Trong khi đó, 'otherwise' (nếu không thì) thường đứng đầu câu sau hoặc sau dấu chấm phẩy (;) để chỉ hậu quả xấu nếu không làm mệnh đề trước ('Hurry up; otherwise, you'll be late'). Còn 'in case' (phòng khi) mang nghĩa chuẩn bị trước chứ không phải điều kiện ngoại lệ.",
+        "formulas": [
+          "Unless + điều kiện (trừ phi...)",
+          "Mệnh lệnh / Nên làm A; otherwise, hậu quả B  (nếu không thì...)",
+          "Take an umbrella in case it rains. (mang ô phòng khi trời mưa)"
+        ],
+        "examples": [
+          {
+            "en": "Write down the confirmation code; otherwise, you might forget it before boarding.",
+            "vi": "Hãy ghi lại mã xác nhận; nếu không thì bạn có thể quên mất trước khi lên tàu đấy."
+          },
+          {
+            "en": "The museum stays open until 7 p.m. unless there is a private evening event.",
+            "vi": "Bảo tàng mở cửa tới 7 giờ tối, trừ phi có sự kiện riêng vào buổi tối."
+          }
+        ],
+        "commonMistakes": [
+          "Nhầm 'unless' với 'in case': 'Take a jacket unless it gets cold' ❌ (không lẽ mang áo khoác trừ phi trời lạnh?) → phải dùng 'in case it gets cold' ✓."
+        ]
+      }
+    ],
+    "specialCases": [
+      "'Unless' KHÔNG dùng trong câu hỏi dạng 'What will you do unless...?': khi đặt câu hỏi điều kiện phủ định, bắt buộc dùng 'If ... not' ('What will you do if he doesn't arrive?').",
+      "Trong trường hợp nhấn mạnh cảm xúc 'trừ phi thật sự là không...', rất hiếm khi dùng 'unless ... not', nhưng ở trình độ A2–B1 và mọi bài kiểm tra, mệnh đề 'unless' LUÔN dùng thể khẳng định.",
+      "Có thể rút gọn mệnh đề 'unless' với tính từ/quá khứ phân từ khi cùng chủ ngữ hoặc chủ ngữ chung ('Don't open the lid unless instructed to do so')."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Unless (= If ... not)",
+      "rightLabel": "If & Otherwise & In case",
+      "rows": [
+        {
+          "aspect": "Nghĩa tiếng Việt",
+          "left": "Trừ phi / Nếu ... không",
+          "right": "If: Nếu | Otherwise: Nếu không thì | In case: Phòng khi"
+        },
+        {
+          "aspect": "Thể của động từ đi kèm",
+          "left": "Thể KHẲNG ĐỊNH (tự nó đã mang nghĩa phủ định)",
+          "right": "If: cả khẳng định/phủ định | Otherwise đứng sau mệnh đề trước"
+        },
+        {
+          "aspect": "Dùng trong câu hỏi?",
+          "left": "KHÔNG (What if he doesn't call? ✓)",
+          "right": "If dùng tự do trong câu hỏi"
+        },
+        {
+          "aspect": "Ví dụ đối chiếu",
+          "left": "Unless you leave now, you'll be late.",
+          "right": "Leave now; otherwise, you'll be late."
+        }
+      ]
+    },
+    "relatedTopics": [59, 72, 12],
+    "exercises": [
+      {
+        "id": "struct-62-ex1",
+        "type": "multiple-choice",
+        "question": "________ we leave for the station right now, we will miss the 7:30 express train.",
+        "options": ["If", "Unless", "Provided", "Without"],
+        "answer": "Unless",
+        "explanation": "Nghĩa của câu là 'NẾU KHÔNG rời đi ngay bây giờ, chúng ta sẽ trễ tàu' nên chọn 'Unless'. 'If' và 'Provided' mang nghĩa 'nếu/miễn là' làm ngược logic câu; 'Without' là giới từ đi với danh từ chứ không đi với mệnh đề S + V."
+      },
+      {
+        "id": "struct-62-ex2",
+        "type": "multiple-choice",
+        "question": "Unless you ________ more sleep tonight, you will feel exhausted during tomorrow's match.",
+        "options": ["get", "don't get", "will get", "got"],
+        "answer": "get",
+        "explanation": "Trong mệnh đề 'Unless' của Điều kiện Loại 1, dùng Hiện tại đơn khẳng định → 'get'. 'don't get' bị lặp phủ định; 'will get' sai quy tắc không dùng 'will' sau 'unless'; 'got' sai thì."
+      },
+      {
+        "id": "struct-62-ex3",
+        "type": "multiple-choice",
+        "question": "I wouldn't take that steep mountain shortcut unless I ________ an experienced guide with me.",
+        "options": ["have", "had", "would have", "will have"],
+        "answer": "had",
+        "explanation": "Mệnh đề chính dùng 'wouldn't take' (Điều kiện Loại 2 giả định hiện tại) nên mệnh đề 'unless' lùi về Quá khứ đơn → 'had'."
+      },
+      {
+        "id": "struct-62-ex4",
+        "type": "fill-blank",
+        "question": "The outdoor concert will go ahead as planned ________ (if / unless) heavy rain starts.",
+        "answer": "unless",
+        "explanation": "Ngữ cảnh: 'Buổi hòa nhạc ngoài trời vẫn diễn ra theo kế hoạch TRỪ PHI trời bắt đầu mưa to' → 'unless'."
+      },
+      {
+        "id": "struct-62-ex5",
+        "type": "fill-blank",
+        "question": "Unless she ________ (practice) speaking every day, her fluency won't improve quickly.",
+        "answer": "practices",
+        "explanation": "Mệnh đề 'Unless' chia Hiện tại đơn khẳng định theo chủ ngữ ngôi thứ 3 số ít 'she' → 'practices'."
+      },
+      {
+        "id": "struct-62-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["won't", "You", "the", "pass", "unless", "test", "review", "you", "regularly"],
+        "answer": "You won't pass the test unless you review regularly",
+        "explanation": "Mệnh đề chính phủ định 'You won't pass the test' + 'unless you review regularly'."
+      }
+    ]
+  },
+  "64": {
+    "id": "64",
+    "titleEn": "Structures with Agree",
+    "titleVi": "Cấu trúc agree",
+    "category": "Cấu trúc",
+    "level": "A2-B1",
+    "summary": "Động từ 'agree' (đồng ý / tán thành / thống nhất) thay đổi giới từ rất cụ thể tùy đối tượng đi kèm: đồng tình với AI đó dùng 'agree with', đồng thuận về MỘT CHỦ ĐỀ/KẾ HOẠCH CHUNG dùng 'agree on', chấp thuận MỘT ĐỀ NGHỊ dùng 'agree to', và đồng ý LÀM GÌ dùng 'agree + to V0'.",
+    "signals": [
+      "Đồng tình với người hoặc ý kiến: agree WITH + sb / someone's opinion",
+      "Cùng thống nhất về chủ đề/ngày giờ/giá cả: agree ON / ABOUT + N (date, price, plan)",
+      "Chấp thuận yêu cầu/đề nghị/điều khoản: agree TO + sth (a proposal, the terms)  |  agree TO V0",
+      "Lưu ý cực quan trọng: 'agree' là ĐỘNG TỪ THƯỜNG — KHÔNG nói 'I am agree' ❌"
+    ],
+    "sections": [
+      {
+        "heading": "1. Bốn giới từ quan trọng: 'with', 'on', 'to' và động từ '+ to V0'",
+        "body": "Lỗi phổ biến của người học là dùng một giới từ duy nhất cho mọi tình huống với 'agree'. Hãy tách rõ: khi đứng về phía MỘT NGƯỜI hay quan điểm của ai, dùng 'agree with'; khi cả hai bên bàn bạc rồi chốt được một ĐỊNH MỨC/NGÀY GIỜ/CHỦ ĐỀ chung, dùng 'agree on'; khi đồng ý gật đầu trước một ĐỀ XUẤT hay hành động, dùng 'agree to + N' hoặc 'agree + to V0'.",
+        "formulas": [
+          "agree WITH + người / ý kiến  (I completely agree with you.)",
+          "agree ON + ngày / giá / kế hoạch (cùng thống nhất: We agreed on a fair price.)",
+          "agree TO + đề nghị / điều kiện (chấp thuận: He agreed to the new schedule.)",
+          "agree + (not) + to V0 (đồng ý làm việc gì: She agreed to help us.)"
+        ],
+        "examples": [
+          {
+            "en": "I completely agree with you that daily listening makes a huge difference.",
+            "vi": "Tôi hoàn toàn đồng ý với bạn rằng việc nghe hằng ngày tạo nên khác biệt rất lớn. (với người → with)"
+          },
+          {
+            "en": "All six members finally agreed on a date for the charity book fair.",
+            "vi": "Cả sáu thành viên cuối cùng đã thống nhất được ngày tổ chức hội chợ sách từ thiện. (chốt ngày chung → on)"
+          },
+          {
+            "en": "After a short discussion, the landlord agreed to repair the leaky kitchen faucet.",
+            "vi": "Sau một hồi trao đổi ngắn, chủ nhà đã đồng ý sửa vòi nước bếp bị rò rỉ. (chấp nhận làm → to repair)"
+          }
+        ],
+        "commonMistakes": [
+          "Viết 'I am agree with you' ❌ (lỗi dịch từ tính từ) → đúng: 'I agree with you' ✓.",
+          "Dùng V-ing sau 'agree': 'He agreed helping me' ❌ → đúng: 'He agreed to help me' ✓."
+        ]
+      },
+      {
+        "heading": "2. 'Agree + (that) + Mệnh đề' và Thể phủ định 'Disagree / Don't agree'",
+        "body": "Khi nêu nội dung điều hai bên đồng tình hoặc thỏa thuận, ta dùng 'agree + (that) + S + V'. Để diễn tả không đồng ý, ta dùng trợ động từ phủ định ('I don't agree with you') hoặc động từ trái nghĩa 'disagree (with)', tuyệt đối không viết 'I am not agree' ❌.",
+        "formulas": [
+          "S + agree(s)/agreed + (that) + S2 + V",
+          "Phủ định: S + don't/doesn't/didn't + agree  hoặc  S + disagree(s) + with..."
+        ],
+        "examples": [
+          {
+            "en": "Most teachers agree that reading aloud improves both rhythm and confidence.",
+            "vi": "Hầu hết giáo viên đồng ý rằng đọc thành tiếng cải thiện cả ngữ điệu lẫn sự tự tin."
+          },
+          {
+            "en": "We respectfully disagreed with his first proposal, so we suggested a simpler option.",
+            "vi": "Chúng tôi lịch sự không đồng tình với đề xuất đầu tiên của anh ấy, nên đã gợi ý một phương án đơn giản hơn."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'to be' với 'agree / disagree': 'She isn't agree with the plan' ❌ → đúng: 'She doesn't agree with...' hoặc 'She disagrees with...' ✓."
+        ]
+      },
+      {
+        "heading": "3. Danh từ 'Agreement' và Tính từ 'Agreeable'",
+        "body": "Danh từ của 'agree' là 'agreement' (sự đồng ý / thỏa thuận / sự hòa hợp ngữ pháp). Trong giao tiếp trang trọng hay bài viết, cụm 'reach an agreement' (đạt được thỏa thuận) và 'be in agreement with' (cùng quan điểm với) rất thông dụng. Ngoài ra, 'agree with' khi nói về đồ ăn hoặc thời tiết mang nghĩa 'hợp với (cơ thể/sức khỏe)'.",
+        "formulas": [
+          "reach / come to + an agreement (+ on sth / to V0)",
+          "be in agreement with + sb / sth",
+          "Thức ăn/khí hậu + doesn't agree with + sb = không hợp bụng / làm khó chịu"
+        ],
+        "examples": [
+          {
+            "en": "They reached a friendly agreement to share the studio space equally.",
+            "vi": "Họ đã đạt được một thỏa thuận thân thiện để chia sẻ không gian phòng tập công bằng."
+          },
+          {
+            "en": "Very spicy seafood doesn't always agree with me.",
+            "vi": "Hải sản quá cay không phải lúc nào cũng hợp với bụng tôi."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'agreed' thiếu 'to be' trong cụm 'Are we agreed?' (tính từ: Đã thống nhất chưa?) hoặc ngược lại thêm 'am' trước động từ 'agree'."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Lưu ý câu giao tiếp 'I couldn't agree more!' (Tôi hoàn toàn tán thành!) — tuy có 'couldn't' nhưng mang nghĩa khẳng định 100% ('không thể nào đồng ý hơn được nữa').",
+      "Sự khác biệt tinh tế giữa 'agree to a plan' (chấp thuận một kế hoạch do người khác đưa ra) và 'agree on a plan' (cùng nhau bàn bạc và thống nhất về một kế hoạch).",
+      "Với cấu trúc bị động khi bàn bạc chung, thường dùng 'It was agreed that...' ('It was agreed that the meeting would start at 9 a.m.')."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Agree + Giới từ (with / on / to)",
+      "rightLabel": "Agree + to V / that & Lỗi thường gặp",
+      "rows": [
+        {
+          "aspect": "Với người / ý kiến",
+          "left": "agree WITH + sb / someone's view",
+          "right": "KHÔNG dùng 'am/is/are agree' ❌"
+        },
+        {
+          "aspect": "Với chủ đề / ngày / giá",
+          "left": "agree ON + a date / price / topic",
+          "right": "Cả hai bên cùng thống nhất chốt lại"
+        },
+        {
+          "aspect": "Với đề nghị / hành động",
+          "left": "agree TO + proposal / request",
+          "right": "agree + (not) to V0 (không dùng V-ing)"
+        },
+        {
+          "aspect": "Ví dụ minh họa",
+          "left": "We agreed on Monday; she agreed to bring snacks.",
+          "right": "I agree with Minh that we should leave early."
+        }
+      ]
+    },
+    "relatedTopics": [2, 36, 76],
+    "exercises": [
+      {
+        "id": "struct-64-ex1",
+        "type": "multiple-choice",
+        "question": "I completely agree ________ you that daily listening makes a huge difference.",
+        "options": ["to", "with", "on", "for"],
+        "answer": "with",
+        "explanation": "Đồng tình với một người ('you') luôn dùng giới từ 'with' → 'agree with you'."
+      },
+      {
+        "id": "struct-64-ex2",
+        "type": "multiple-choice",
+        "question": "All six members finally agreed ________ a date for the charity book fair.",
+        "options": ["with", "on", "to", "for"],
+        "answer": "on",
+        "explanation": "Khi nhiều người cùng bàn bạc để đi đến thống nhất về một ngày cụ thể ('a date'), ta dùng 'agree on' → 'on'."
+      },
+      {
+        "id": "struct-64-ex3",
+        "type": "multiple-choice",
+        "question": "After a short discussion, the landlord agreed ________ the leaky kitchen faucet.",
+        "options": ["repair", "repairing", "to repair", "repaired"],
+        "answer": "to repair",
+        "explanation": "Động từ 'agree' đi với hành động luôn dùng nguyên mẫu có 'to' ('agree + to V0') → 'to repair'."
+      },
+      {
+        "id": "struct-64-ex4",
+        "type": "fill-blank",
+        "question": "After three hours of talks, both sides agreed ________ (on / with) a fair price.",
+        "answer": "on",
+        "explanation": "Đạt được sự thống nhất chung về một mức giá ('a fair price') sau thương lượng dùng giới từ 'on' → 'agreed on'."
+      },
+      {
+        "id": "struct-64-ex5",
+        "type": "fill-blank",
+        "question": "They reached a friendly ________ (agree) to share the studio space equally.",
+        "answer": "agreement",
+        "explanation": "Sau mạo từ 'a' và tính từ 'friendly' cần danh từ của 'agree' → 'agreement'."
+      },
+      {
+        "id": "struct-64-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["agreed", "Everyone", "meet", "to", "the", "outside", "at", "library", "noon"],
+        "answer": "Everyone agreed to meet outside the library at noon",
+        "explanation": "Chủ ngữ 'Everyone' + 'agreed to meet' + nơi chốn 'outside the library' + thời gian 'at noon'."
+      }
+    ]
+  },
+  "67": {
+    "id": "67",
+    "titleEn": "Structures with Try",
+    "titleVi": "Cấu trúc try",
+    "category": "Cấu trúc",
+    "level": "A2-B1",
+    "summary": "Động từ 'try' là cặp đổi nghĩa kinh điển giữa 'try + to V' (cố gắng nỗ lực làm điều khó) và 'try + V-ing' (thử làm một cách mới để xem kết quả ra sao). Ngoài ra, 'try' còn xuất hiện rất nhiều trong cụm động từ như 'try on' (thử đồ), 'try out' (dùng thử) và thành ngữ 'try one's best'.",
+    "signals": [
+      "Nỗ lực vượt khó: S + try / tried + to V0  (có thể thành công hoặc thất bại dù đã gắng sức)",
+      "Thử nghiệm giải pháp: S + try / tried + V-ing  (làm thử xem có hiệu quả hay hợp ý không)",
+      "Thử quần áo/giày dép: try on + N  (tách được: try it on / try them on)",
+      "Nỗ lực hết sức: try one's best (+ to V0)  |  give it a try (thử một lần xem sao)"
+    ],
+    "sections": [
+      {
+        "heading": "1. Phân biệt 'try + to V' (Cố gắng) và 'try + V-ing' (Thử nghiệm)",
+        "body": "Mẹo nhớ nhanh bằng tiếng Việt: 'try TO V' = CỐ GẮNG (hành động đòi hỏi sức lực hoặc sự kiên trì, đôi khi không làm nổi); còn 'try V-ING' = THỬ XEM SAO (gợi ý một mẹo hay phương án dễ làm để kiểm tra kết quả). Trong bài tập chia động từ, nếu ngữ cảnh nói về lỗi máy móc, công thức nấu ăn hoặc gợi ý chữa cháy ('sao bạn không thử...?'), gần như chắc chắn dùng V-ing.",
+        "formulas": [
+          "try + (not) + to V0 = cố gắng (không) làm gì",
+          "try + V-ing = thử làm gì xem kết quả thế nào"
+        ],
+        "examples": [
+          {
+            "en": "She tried to lift the heavy suitcase onto the top rack, but needed someone taller to help.",
+            "vi": "Cô ấy đã cố nhấc chiếc va-li nặng lên giá cao, nhưng cần người cao hơn giúp đỡ. (nỗ lực → to lift)"
+          },
+          {
+            "en": "If the app feels sluggish, try closing unnecessary background tabs to see if it speeds up.",
+            "vi": "Nếu ứng dụng chạy hơi chậm, hãy thử đóng các thẻ chạy ngầm không cần thiết xem có nhanh hơn không. (thử giải pháp → closing)"
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'to V' khi khuyên ai thử mẹo vặt: 'Try to add more lemon if the soup tastes bland' ❌ → tự nhiên: 'Try adding more lemon...' ✓."
+        ]
+      },
+      {
+        "heading": "2. Cụm động từ 'Try on' và 'Try out'",
+        "body": "'Try on' nghĩa là mặc thử quần áo, đội thử mũ hoặc đi thử giày để xem vừa vặn hay không. 'Try out' nghĩa là dùng thử một thiết bị, phần mềm, công thức mới hoặc tham gia thi tuyển thử cho một đội thể thao/nhóm nhạc ('try out for the school team'). Cả hai cụm đều TÁCH ĐƯỢC khi tân ngữ là đại từ ('try it on', 'try them out').",
+        "formulas": [
+          "try on + quần áo / giày dép  |  try it/them on (đại từ đặt ở giữa)",
+          "try out + thiết bị / ý tưởng mới  |  try out for + đội / vai diễn"
+        ],
+        "examples": [
+          {
+            "en": "Before buying those hiking boots, you should try them on with thick socks.",
+            "vi": "Trước khi mua đôi giày leo núi đó, bạn nên xỏ thử chúng cùng với tất dày."
+          },
+          {
+            "en": "Let's try out the new offline quiz feature during our afternoon study session.",
+            "vi": "Hãy dùng thử tính năng trắc nghiệm ngoại tuyến mới trong buổi học chiều nay nhé."
+          }
+        ],
+        "commonMistakes": [
+          "Đặt đại từ tân ngữ sau tiểu từ: 'try on them' ❌ → đúng: 'try them on' ✓."
+        ]
+      },
+      {
+        "heading": "3. Thành ngữ 'Try one's best', 'Try hard' và Danh từ 'Try'",
+        "body": "Khi nói 'cố hết sức mình', cấu trúc chuẩn là 'try + tính từ sở hữu + best + (to V0)' (khớp ngôi với chủ ngữ: 'I'll try my best', 'She tried her best'). Khi dùng trạng từ với 'try', nhớ dùng 'try hard' (cố gắng chăm chỉ), KHÔNG dùng 'try hardly' (vì 'hardly' mang nghĩa 'hầu như không'!). Danh từ 'a try' hay gặp trong 'have a try / give it a try' (thử một phen).",
+        "formulas": [
+          "S + try / tried + my / your / his / her / our / their + best + (to V0)",
+          "try hard (cố gắng nhiều)  ≠  hardly try (hầu như chẳng cố gắng)"
+        ],
+        "examples": [
+          {
+            "en": "Although the math problem looked tough, Minh tried his best to solve it alone.",
+            "vi": "Dù bài toán trông hóc búa, Minh vẫn cố hết sức tự giải một mình."
+          },
+          {
+            "en": "You never know if you'll enjoy chess until you give it a try.",
+            "vi": "Bạn chẳng thể biết mình có thích cờ vua hay không cho tới khi thử chơi một lần."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'try the best' thiếu sở hữu hoặc sai ngôi: 'He tried the best' / 'He tried my best' ❌ → đúng: 'He tried his best' ✓.",
+          "Nhầm 'try hardly' (sai) với 'try hard' (đúng)."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Trong văn nói thân mật Anh–Mỹ đôi khi nghe thấy 'try and + V0' thay cho 'try to + V0' ('Try and finish before noon'), nhưng trong văn viết chuẩn và thi cử nên luôn dùng 'try to + V0', và lưu ý 'try and' KHÔNG dùng ở quá khứ ('*tried and finished*' mang nghĩa khác hẳn!).",
+      "Chú ý chính tả quá khứ và ngôi thứ 3 của 'try': 'try → tries → tried' (đổi 'y' thành 'i'), nhưng dạng V-ing vẫn giữ nguyên 'y' → 'trying'.",
+      "'Have a go (at sth/V-ing)' là cụm đồng nghĩa rất tự nhiên trong tiếng Anh–Anh của 'give it a try'."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Try + to V0",
+      "rightLabel": "Try + V-ing & Cụm 'Try on / out'",
+      "rows": [
+        {
+          "aspect": "Ý nghĩa chính",
+          "left": "Cố gắng nỗ lực làm điều khó khăn",
+          "right": "Thử nghiệm giải pháp xem kết quả ra sao"
+        },
+        {
+          "aspect": "Ngữ cảnh nhận biết",
+          "left": "Có trở ngại, gắng sức nhưng có thể thất bại",
+          "right": "Gợi ý giải pháp, nấu ăn, thử đồ ('try on'), thử máy ('try out')"
+        },
+        {
+          "aspect": "Thành ngữ đi kèm",
+          "left": "try one's best to V0 / try hard to V0",
+          "right": "give it a try / have a try"
+        },
+        {
+          "aspect": "Ví dụ đối chiếu",
+          "left": "We tried to open the jammed window, but it wouldn't move.",
+          "right": "Try putting a little oil on the hinge to open the window."
+        }
+      ]
+    },
+    "relatedTopics": [2, 13, 93],
+    "exercises": [
+      {
+        "id": "struct-67-ex1",
+        "type": "multiple-choice",
+        "question": "If the app feels sluggish, try ________ unnecessary background tabs to see if it speeds up.",
+        "options": ["close", "to close", "closing", "closed"],
+        "answer": "closing",
+        "explanation": "Đưa ra một giải pháp thử nghiệm ('đóng bớt thẻ chạy ngầm xem máy có nhanh hơn không') dùng 'try + V-ing' → 'closing'."
+      },
+      {
+        "id": "struct-67-ex2",
+        "type": "multiple-choice",
+        "question": "She tried ________ the heavy suitcase onto the top rack, but she needed someone taller to help.",
+        "options": ["lift", "lifting", "to lift", "lifted"],
+        "answer": "to lift",
+        "explanation": "Hành động đòi hỏi nỗ lực thể chất và không tự làm nổi ('needed someone taller to help') dùng 'try + to V0' → 'to lift'."
+      },
+      {
+        "id": "struct-67-ex3",
+        "type": "multiple-choice",
+        "question": "Before buying those hiking boots, you should try them ________ with thick socks.",
+        "options": ["out", "on", "up", "for"],
+        "answer": "on",
+        "explanation": "Thử quần áo hoặc giày dép để kiểm tra kích cỡ dùng cụm động từ 'try on' → 'try them on'."
+      },
+      {
+        "id": "struct-67-ex4",
+        "type": "fill-blank",
+        "question": "Although the math problem looked tough, Minh tried ________ (he) best to solve it alone.",
+        "answer": "his",
+        "explanation": "Thành ngữ 'try one's best' phải đổi đại từ sở hữu khớp với chủ ngữ 'Minh' (nam giới số ít) → 'his'."
+      },
+      {
+        "id": "struct-67-ex5",
+        "type": "fill-blank",
+        "question": "We tried ________ (push) the stuck window open, but the wooden frame wouldn't budge.",
+        "answer": "to push",
+        "explanation": "Cố gắng đẩy chiếc cửa sổ bị kẹt nhưng không nhúc nhích ('wouldn't budge') diễn tả nỗ lực gặp trở ngại → 'to push'."
+      },
+      {
+        "id": "struct-67-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["adding", "Try", "pinch", "a", "salt", "of", "the", "to", "soup"],
+        "answer": "Try adding a pinch of salt to the soup",
+        "explanation": "Câu gợi ý thử nghiệm 'Try + V-ing (adding a pinch of salt) + to the soup'."
+      }
+    ]
+  },
+  "85": {
+    "id": "85",
+    "titleEn": "Degree & Result: Enough To, Too To, So That, Such That",
+    "titleVi": "Cấu trúc enough to, too to, so that, such that",
+    "category": "Cấu trúc",
+    "level": "A2-B1",
+    "summary": "Bộ bốn cấu trúc 'too...to', 'enough...to', 'so...that' và 'such...that' là xương sống để diễn đạt mức độ và quan hệ nguyên nhân–kết quả trong tiếng Anh. Nắm vững vị trí của tính từ/danh từ quanh chữ 'enough' và sự khác biệt giữa 'so' (+ Adj/Adv) với 'such' (+ Cụm danh từ) giúp bạn viết lại câu chuẩn xác tuyệt đối.",
+    "signals": [
+      "Quá đến mức KHÔNG thể: too + Adj/Adv + (for sb) + to V0  (không thêm 'not' vào to V)",
+      "Đủ để có thể: Adj/Adv + ENOUGH + (for sb) + to V0  |  ENOUGH + Danh từ + (for sb) + to V0",
+      "Quá/rất đến nỗi mà (+ Mệnh đề): so + Adj/Adv + that + S + V",
+      "Quá/rất đến nỗi mà (+ Cụm danh từ + Mệnh đề): such + (a/an) + Adj + N + that + S + V"
+    ],
+    "sections": [
+      {
+        "heading": "1. 'Too ... to' (Quá đến nỗi không thể) và 'Enough ... to' (Đủ để làm gì)",
+        "body": "'Too + Adj/Adv + to V0' tự thân đã mang nghĩa PHỦ ĐỊNH ('quá... nên không thể'), vì vậy tuyệt đối KHÔNG thêm 'not' hay lặp tân ngữ ở cuối ('too heavy to carry it' ❌ → đúng: 'too heavy to carry' ✓). Trong khi đó, 'enough' đứng SAU tính từ/trạng từ ('tall enough') nhưng lại đứng TRƯỚC danh từ ('enough chairs'). Nếu hành động 'to V' do đối tượng khác thực hiện, thêm 'for + sb' ngay trước 'to V'.",
+        "formulas": [
+          "S + be/V + TOO + Adj/Adv + (for sb) + to V0  (quá... không thể...)",
+          "S + be/V + Adj/Adv + ENOUGH + (for sb) + to V0  (đủ... để...)",
+          "S + V + ENOUGH + Danh từ + (for sb) + to V0  (đủ cái gì để...)"
+        ],
+        "examples": [
+          {
+            "en": "The hilltop trail was too steep for beginners to climb without trekking poles.",
+            "vi": "Con đường mòn lên đỉnh đồi quá dốc đối với người mới nên họ không thể leo mà thiếu gậy."
+          },
+          {
+            "en": "Is the living room large enough for twelve guests to sit comfortably?",
+            "vi": "Phòng khách có đủ rộng cho mười hai vị khách ngồi thoải mái không? ('large' đứng TRƯỚC 'enough')"
+          }
+        ],
+        "commonMistakes": [
+          "Đặt 'enough' trước tính từ: 'enough strong to lift' ❌ → đúng: 'strong enough to lift' ✓.",
+          "Lặp lại đại từ tân ngữ cuối câu 'too...to / enough...to': 'The coffee is too hot to drink it' ❌ → bỏ 'it': 'too hot to drink' ✓."
+        ]
+      },
+      {
+        "heading": "2. 'So ... that' và 'Such ... that' (Đến nỗi mà + Mệnh đề)",
+        "body": "Khi phía sau chữ 'that' là một MỆNH ĐỀ ĐẦY ĐỦ (S + V — lưu ý lúc này CÓ giữ lại tân ngữ 'it / them' ở cuối mệnh đề sau!), ta chọn 'so' nếu từ nhấn mạnh là Tính từ/Trạng từ đứng một mình, và chọn 'such' nếu theo sau là một Cụm danh từ (có danh từ làm trung tâm). Chú ý dùng 'a/an' sau 'such' nếu danh từ đếm được số ít.",
+        "formulas": [
+          "S + be/V + SO + Adj / Adv + that + S2 + V2",
+          "S + V + SUCH + (a / an) + Adj + N + that + S2 + V2"
+        ],
+        "examples": [
+          {
+            "en": "The soup was so hot that we had to wait five minutes before tasting it.",
+            "vi": "Món súp nóng đến nỗi chúng tôi phải đợi năm phút trước khi nếm nó. (tính từ 'hot' → dùng 'so')"
+          },
+          {
+            "en": "It was such a clear explanation that even first-time learners understood immediately.",
+            "vi": "Đó là một lời giải thích rõ ràng đến nỗi ngay cả người mới học cũng hiểu lập tức. (cụm N 'a clear explanation' → dùng 'such')"
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'so' trước cụm danh từ có 'a/an': 'so a good movie that...' ❌ → đúng: 'such a good movie that...' ✓.",
+          "Quên 'a/an' sau 'such' với danh từ đếm được số ít: 'such cold day that...' ❌ → đúng: 'such a cold day that...' ✓."
+        ]
+      },
+      {
+        "heading": "3. Quy tắc chuyển đổi tương đương giữa 4 cấu trúc",
+        "body": "Trong viết lại câu, 'too + Adj + to V' đổi sang 'not + Adj(trái nghĩa) + enough + to V' hoặc 'so + Adj + that + S + can't/couldn't + V (+ tân ngữ)'. Khi chuyển từ 'so...that' sang 'such...that', biến đổi tính từ đứng lẻ thành cụm '(a/an) + Adj + N' đứng sau 'such'.",
+        "formulas": [
+          "too + Adj + to V  ⇔  not + Adj(trái nghĩa) + enough + to V",
+          "too + Adj + (for O) + to V  ⇔  so + Adj + that + S + can't / couldn't + V + (tân ngữ!)",
+          "Mẹo ngoại lệ: so + many / much / few / little + N + that  (dù có Danh từ, vẫn dùng SO với 4 từ định lượng này!)"
+        ],
+        "examples": [
+          {
+            "en": "The box was too heavy for me to lift. ⇔ The box was so heavy that I couldn't lift it.",
+            "vi": "Chiếc hộp quá nặng nên tôi không nhấc nổi. (chú ý thêm lại 'it' ở cuối mệnh đề 'that')"
+          },
+          {
+            "en": "There were so many useful examples that everyone understood the lesson.",
+            "vi": "Có nhiều ví dụ hữu ích đến nỗi mọi người đều hiểu bài. ('so many + N', KHÔNG viết 'such many' ❌)"
+          }
+        ],
+        "commonMistakes": [
+          "Quên thêm đại từ tân ngữ ('it / them') khi chuyển từ 'too...to' sang 'so...that': 'The bag was so heavy that I couldn't carry' ❌ → thiếu 'it' ở cuối!"
+        ]
+      }
+    ],
+    "specialCases": [
+      "Ngoại lệ cực hay thi: bình thường 'such + cụm danh từ', NHƯNG nếu cụm danh từ mở đầu bằng 'many, much, few, little' thì BẮT BUỘC dùng 'so' ('so much noise', 'so few people'), tuyệt đối không dùng 'such much' ❌ (nhưng với 'a lot of' vẫn dùng 'such a lot of').",
+      "Với 'too + Adj + a/an + N' trong văn viết trang trọng, mạo từ đặt sau tính từ ('It was too difficult a question for us to answer').",
+      "Phân biệt 'too' (quá mức → tiêu cực/vượt ngưỡng) với 'very' (rất → mức độ cao nhưng không mang nghĩa 'không làm được'): không nói 'Thank you too much' ❌ mà nói 'Thank you very much' ✓."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Too ... to & Enough ... to (+ Cụm to-V)",
+      "rightLabel": "So ... that & Such ... that (+ Mệnh đề)",
+      "rows": [
+        {
+          "aspect": "Thành phần sau từ nối",
+          "left": "(for sb) + to V0 (KHÔNG lặp tân ngữ ở cuối)",
+          "right": "that + Mệnh đề hoàn chỉnh S + V (CÓ tân ngữ nếu cần)"
+        },
+        {
+          "aspect": "Vị trí tính từ / danh từ",
+          "left": "too + Adj | Adj + enough | enough + N",
+          "right": "so + Adj/Adv | such + (a/an) + Adj + N"
+        },
+        {
+          "aspect": "Ngoại lệ định lượng",
+          "left": "too much / too many + N + to V0",
+          "right": "so much / many / few / little + N + that..."
+        },
+        {
+          "aspect": "Ví dụ đối chiếu",
+          "left": "He spoke too quietly for us to hear.",
+          "right": "He spoke so quietly that we couldn't hear him."
+        }
+      ]
+    },
+    "relatedTopics": [77, 83, 5],
+    "exercises": [
+      {
+        "id": "struct-85-ex1",
+        "type": "multiple-choice",
+        "question": "The hilltop trail was ________ steep for beginners to climb without trekking poles.",
+        "options": ["enough", "too", "so", "such"],
+        "answer": "too",
+        "explanation": "Cấu trúc 'too + Adj (steep) + for sb + to V' mang nghĩa quá dốc đến mức không thể leo dễ dàng → 'too'. 'enough' phải đứng sau 'steep'; 'so' và 'such' đi với mệnh đề 'that...'."
+      },
+      {
+        "id": "struct-85-ex2",
+        "type": "multiple-choice",
+        "question": "Is the living room ________ for twelve guests to sit comfortably?",
+        "options": [
+          "enough large",
+          "large enough",
+          "too large",
+          "so large"
+        ],
+        "answer": "large enough",
+        "explanation": "'Enough' luôn đứng SAU tính từ ('Adj + enough + for sb + to V') → 'large enough'. 'enough large' sai vị trí; 'too large' mang nghĩa quá rộng (tiêu cực); 'so large' thiếu 'that'."
+      },
+      {
+        "id": "struct-85-ex3",
+        "type": "multiple-choice",
+        "question": "It was ________ a clear explanation that even first-time learners understood immediately.",
+        "options": ["so", "too", "such", "enough"],
+        "answer": "such",
+        "explanation": "Phía sau là cụm danh từ đếm được số ít 'a clear explanation' + mệnh đề 'that...' nên bắt buộc dùng 'such' ('such + a/an + Adj + N + that')."
+      },
+      {
+        "id": "struct-85-ex4",
+        "type": "fill-blank",
+        "question": "The soup was ________ (so / such) hot that we had to wait five minutes before tasting it.",
+        "answer": "so",
+        "explanation": "Đứng ngay trước tính từ đơn 'hot' và theo sau bởi mệnh đề 'that...' dùng 'so' ('so + Adj + that')."
+      },
+      {
+        "id": "struct-85-ex5",
+        "type": "fill-blank",
+        "question": "Do we have ________ (enough / too) chairs for everyone attending the reading circle?",
+        "answer": "enough",
+        "explanation": "Trước danh từ số nhiều 'chairs' để hỏi có đủ số lượng hay không dùng 'enough + N' ('too' không đứng trực tiếp trước danh từ số nhiều không có 'many')."
+      },
+      {
+        "id": "struct-85-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["was", "The", "heavy", "too", "box", "me", "for", "lift", "to"],
+        "answer": "The box was too heavy for me to lift",
+        "explanation": "Cấu trúc 'S (The box) + was + too + Adj (heavy) + for me + to lift'."
+      }
+    ]
+  },
+  "90": {
+    "id": "90",
+    "titleEn": "Polite Requests: Would You Mind / Do You Mind",
+    "titleVi": "Cấu trúc would you mind, do you mind",
+    "category": "Cấu trúc",
+    "level": "A2-B1",
+    "summary": "Cặp cấu trúc 'Would you mind...' và 'Do you mind...' (Bạn có phiền không nếu...) là mẫu câu nhờ vả và xin phép lịch sự bậc nhất trong tiếng Anh giao tiếp. Hai điểm bẫy lớn nhất người học cần nắm vững là sự khác biệt về thì trong câu xin phép ('Do you mind if I + HTĐ' vs. 'Would you mind if I + QKĐ') và cách trả lời ĐỒNG Ý bằng phủ định ('Not at all / No, go ahead').",
+    "signals": [
+      "Nhờ người khác làm gì: Would / Do you mind + (not) + V-ing...?  (KHÔNG dùng 'to V' ❌)",
+      "Xin phép tự mình làm gì (thân mật/hiện tại): Do you mind if + S + V(Hiện tại đơn)...?",
+      "Xin phép tự mình làm gì (lịch sự hơn): Would you mind if + S + V2/ed (Quá khứ đơn)...?",
+      "Cách trả lời ĐỒNG Ý giúp/cho phép: Not at all. / No, not at all. / No problem. / Of course not."
+    ],
+    "sections": [
+      {
+        "heading": "1. Nhờ người khác làm giúp: 'Would / Do you mind + (not) V-ing?'",
+        "body": "Khi bạn nhờ người đối diện thực hiện (hoặc ngừng làm) một hành động giúp mình, cả 'Do you mind' và 'Would you mind' đều đi trực tiếp với Danh động từ (V-ing), trong đó 'Would you mind' nghe mềm mỏng và lịch sự hơn một bậc. Để nhờ ai ĐỪNG làm gì, đặt 'not' ngay trước V-ing ('Would you mind not smoking here?').",
+        "formulas": [
+          "Would / Do you mind + V-ing + ...?  (Bạn có phiền làm... giúp tôi không?)",
+          "Phủ định: Would / Do you mind + NOT + V-ing + ...?  (Bạn có phiền đừng... không?)"
+        ],
+        "examples": [
+          {
+            "en": "Would you mind increasing the projector brightness slightly so the back row can read?",
+            "vi": "Bạn có phiền tăng nhẹ độ sáng máy chiếu lên một chút để hàng ghế sau đọc được không?"
+          },
+          {
+            "en": "Do you mind not speaking so loudly during the listening test?",
+            "vi": "Bạn có phiền đừng nói to quá trong lúc làm bài thi nghe không?"
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'to V' sau 'mind': 'Would you mind to close the door?' ❌ → đúng: 'Would you mind closing the door?' ✓.",
+          "Đặt 'don't' trong câu nhờ vả: 'Do you mind don't park here?' ❌ → đúng: 'Do you mind not parking here?' ✓."
+        ]
+      },
+      {
+        "heading": "2. Xin phép tự làm gì: Phân biệt thì giữa 'Do you mind if...' và 'Would you mind if...'",
+        "body": "Khi bạn xin phép để TỰ MÌNH (hoặc người thứ ba) làm việc gì ('Tôi mở cửa sổ được chứ?'), ta thêm mệnh đề 'if + S + V'. Hãy nhớ quy tắc vàng: sau 'Do you mind if...', động từ chia ở HIỆN TẠI ĐƠN; còn sau 'Would you mind if...', động từ phải lùi về QUÁ KHỨ ĐƠN (V2/ed) như dạng giả định lịch sự.",
+        "formulas": [
+          "Do you mind if + S + V(Hiện tại đơn)...?  →  Do you mind if I open the window?",
+          "Would you mind if + S + V2/ed (Quá khứ đơn)...?  →  Would you mind if I opened the window?"
+        ],
+        "examples": [
+          {
+            "en": "Do you mind if I borrow your bilingual dictionary for two minutes?",
+            "vi": "Bạn có phiền không nếu tôi mượn cuốn từ điển song ngữ của bạn hai phút? ('Do' → HTĐ 'borrow')"
+          },
+          {
+            "en": "Would you mind if I sat in this empty chair by the window?",
+            "vi": "Bạn có phiền không nếu tôi ngồi ở chiếc ghế trống cạnh cửa sổ này? ('Would' → QKĐ 'sat')"
+          }
+        ],
+        "commonMistakes": [
+          "Quên lùi thì quá khứ sau 'Would you mind if...': 'Would you mind if I turn off the fan?' → chuẩn ngữ pháp thi cử: 'Would you mind if I turned off the fan?' ✓."
+        ]
+      },
+      {
+        "heading": "3. Cách trả lời ĐÚNG Ý cho câu hỏi có 'Mind'",
+        "body": "Đây là bẫy giao tiếp kinh điển! Chữ 'mind' nghĩa là 'phiền / bận lòng'. Vì thế, nếu bạn VUI LÒNG giúp hoặc đồng ý cho phép, bạn phải nói KHÔNG PHIỀN ('No, not at all', 'No, go right ahead', 'Of course not', 'I'd be happy to'). Ngược lại, nếu nói 'Yes' ('Yes, I do'), nghĩa là BẠN THẤY PHIỀN (từ chối)! Khi từ chối lịch sự, nên kèm lý do ('Actually, I'd rather you didn't, because...').",
+        "formulas": [
+          "ĐỒNG Ý (Không phiền): Not at all. / No, not at all. / No, of course not. / No, go ahead.",
+          "TỪ CHỐI lịch sự: Actually, I'd rather you didn't... / I'm afraid that seat is taken."
+        ],
+        "examples": [
+          {
+            "en": "A: 'Would you mind helping me carry this stack of books?' — B: 'Not at all! Let me take half.'",
+            "vi": "A: 'Bạn có phiền giúp mình bê chồng sách này không?' — B: 'Không hề gì! Để mình cầm giúp một nửa.'"
+          },
+          {
+            "en": "A: 'Do you mind if I turn down the air conditioner?' — B: 'No, go ahead. It is chilly in here.'",
+            "vi": "A: 'Bạn có phiền nếu mình chỉnh nhỏ điều hòa không?' — B: 'Không đâu, cứ tự nhiên. Trong này lạnh thật đấy.'"
+          }
+        ],
+        "commonMistakes": [
+          "Trả lời 'Yes, of course' khi muốn đồng ý cho phép sau 'Do you mind...?': người nghe sẽ hiểu nhầm là 'Vâng, tôi thấy phiền lắm!' — hãy dùng 'No, not at all' hoặc 'Certainly, go ahead' (tránh chữ 'Yes' đứng một mình)."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Nếu muốn chỉ rõ người thực hiện hành động trong dạng không dùng 'if', có thể dùng 'Do / Would you mind + tân ngữ / tính từ sở hữu + V-ing' ('Do you mind my / me opening the door?').",
+      "Trong giao tiếp tự nhiên, để tránh gây hiểu nhầm khi trả lời 'No' dễ bị nghe nhầm là từ chối, nhiều người nói rõ 'No, not at all — please go ahead!' hoặc 'Sure, no problem!' (nêu rõ thái độ vui vẻ).",
+      "Khi trả lời 'I don't mind' (Tôi thế nào cũng được, không bận tâm), chú ý phân biệt với 'Never mind' (Thôi bỏ qua đi / Đừng bận tâm — dùng an ủi khi ai đó xin lỗi)."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Do you mind...?",
+      "rightLabel": "Would you mind...?",
+      "rows": [
+        {
+          "aspect": "Nhờ người khác làm giúp",
+          "left": "Do you mind + (not) V-ing?",
+          "right": "Would you mind + (not) V-ing? (lịch sự hơn)"
+        },
+        {
+          "aspect": "Xin phép với 'if'",
+          "left": "Do you mind if + S + V(Hiện tại đơn)?",
+          "right": "Would you mind if + S + V2/ed (Quá khứ đơn)?"
+        },
+        {
+          "aspect": "Đáp lại khi ĐỒNG Ý",
+          "left": "No, not at all. / No, go ahead.",
+          "right": "Not at all. / Of course not. / I'd be glad to."
+        },
+        {
+          "aspect": "Ví dụ đối chiếu",
+          "left": "Do you mind if I use your pen?",
+          "right": "Would you mind if I used your pen?"
+        }
+      ]
+    },
+    "relatedTopics": [88, 15, 93],
+    "exercises": [
+      {
+        "id": "struct-90-ex1",
+        "type": "multiple-choice",
+        "question": "Would you mind ________ the projector brightness slightly so the back row can read?",
+        "options": ["increase", "to increase", "increasing", "increased"],
+        "answer": "increasing",
+        "explanation": "Cấu trúc nhờ vả trực tiếp luôn dùng 'Would you mind + V-ing' → 'increasing'."
+      },
+      {
+        "id": "struct-90-ex2",
+        "type": "multiple-choice",
+        "question": "Do you mind if I ________ your dictionary for a couple of minutes?",
+        "options": ["borrowed", "borrow", "borrowing", "to borrow"],
+        "answer": "borrow",
+        "explanation": "Sau 'Do you mind if + S', động từ chia ở thì Hiện tại đơn → 'borrow'. (Chỉ sau 'Would you mind if...' mới lùi về Quá khứ đơn 'borrowed')."
+      },
+      {
+        "id": "struct-90-ex3",
+        "type": "multiple-choice",
+        "question": "A: 'Would you mind helping me carry this stack of books?' — B: '________. Let me take half of them.'",
+        "options": [
+          "Yes, please",
+          "Not at all",
+          "Yes, I would",
+          "Never mind"
+        ],
+        "answer": "Not at all",
+        "explanation": "Vế sau 'Để tôi cầm giúp một nửa' cho thấy B sẵn lòng giúp (không thấy phiền), nên chọn 'Not at all' (= Không hề phiền đâu). 'Yes, I would' nghĩa là có phiền; 'Never mind' dùng để xí xóa lời xin lỗi."
+      },
+      {
+        "id": "struct-90-ex4",
+        "type": "fill-blank",
+        "question": "Would you mind if I ________ (open) this window to let some fresh air in?",
+        "answer": "opened",
+        "explanation": "Sau 'Would you mind if + S', động từ phải lùi về Quá khứ đơn giả định lịch sự → 'opened'."
+      },
+      {
+        "id": "struct-90-ex5",
+        "type": "fill-blank",
+        "question": "Would you mind ________ (not / speak) so fast during the recording?",
+        "answer": "not speaking",
+        "explanation": "Để nhờ ai đừng làm gì với 'Would you mind', đặt 'not' ngay trước V-ing → 'not speaking'."
+      },
+      {
+        "id": "struct-90-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["you", "Would", "lowering", "mind", "voice", "your", "the", "in", "library"],
+        "answer": "Would you mind lowering your voice in the library",
+        "explanation": "Mẫu câu nhờ lịch sự 'Would you mind + V-ing (lowering your voice) + nơi chốn (in the library)'."
+      }
+    ]
+  },
+  "96": {
+    "id": "96",
+    "titleEn": "Time Clauses with When and While",
+    "titleVi": "Cấu trúc when, while",
+    "category": "Cấu trúc",
+    "level": "A2-B1",
+    "summary": "Cặp liên từ thời gian 'when' (khi) và 'while' (trong khi) dùng để nối hai sự việc diễn ra cùng lúc hoặc nối tiếp nhau. Điểm cốt lõi để chọn đúng giữa 'when' và 'while' nằm ở độ dài của hành động (điểm thời gian ngắn vs. quá trình đang kéo dài) và quy tắc phối hợp thì ở Quá khứ cũng như Tương lai.",
+    "signals": [
+      "Hành động dài (tiếp diễn) đang diễn ra + Hành động ngắn cắt ngang (đơn): While + QKTD, QKĐ  |  QKTD + when + QKĐ",
+      "Hai hành động dài diễn ra SONG SONG cùng lúc: While + S + was/were V-ing, S + was/were V-ing",
+      "Rút gọn cùng chủ ngữ: While + V-ing, S + V...  (KHÔNG dùng mệnh đề rút gọn sau 'during')",
+      "Trong mệnh đề 'when / while' chỉ tương lai: chia Hiện tại đơn / Hiện tại tiếp diễn, KHÔNG dùng 'will'"
+    ],
+    "sections": [
+      {
+        "heading": "1. Hành động đang diễn ra bị cắt ngang (Quá khứ tiếp diễn vs. Quá khứ đơn)",
+        "body": "Khi một hành động nền đang diễn ra liên tục trong quá khứ (như đang nấu ăn, đang đi bộ, đang ôn bài) thì bất ngờ có một sự việc ngắn chen vào (điện thoại reo, trời đổ mưa, đèn tắt): hành động NỀN kéo dài chia Quá khứ tiếp diễn ('was/were + V-ing') và thường đi sau 'while' (hoặc 'when'); còn sự việc NGẮN cắt ngang chia Quá khứ đơn ('V2/ed') và thường đi sau 'when'.",
+        "formulas": [
+          "While + S + was/were + V-ing (nền dài), S + V2/ed (cắt ngang)",
+          "S + was/were + V-ing + WHEN + S + V2/ed",
+          "Hai việc ngắn nối tiếp nhau nhanh: When + S + V2/ed, S + V2/ed (When he opened the door, the cat ran out.)"
+        ],
+        "examples": [
+          {
+            "en": "While I was watering the balcony herbs, a colorful butterfly landed on my sleeve.",
+            "vi": "Trong lúc tôi đang tưới rau thơm ngoài ban công (nền dài), một chú bướm sặc sỡ đậu lên tay áo tôi (ngắn)."
+          },
+          {
+            "en": "We were reviewing our dialogue notes when the classroom lights suddenly went out.",
+            "vi": "Chúng tôi đang ôn ghi chú hội thoại thì đèn lớp học bỗng nhiên tắt phụt."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'while' cho hành động ngắn mang tính khoảnh khắc: 'While the phone rang, I was cooking' → tự nhiên & chuẩn: 'When the phone rang, I was cooking' hoặc 'While I was cooking, the phone rang'."
+        ]
+      },
+      {
+        "heading": "2. Hai hành động song song, Dạng rút gọn 'While + V-ing' và Mệnh đề tương lai",
+        "body": "Khi hai hành động kéo dài CÙNG LÚC mà không cái nào cắt ngang cái nào, dùng 'While' nối hai mệnh đề tiếp diễn. Khi hai mệnh đề có CÙNG chủ ngữ, ta có thể rút gọn 'While + S + be + V-ing' thành 'While + V-ing'. Lưu ý thêm: nếu câu nói về TƯƠNG LAI, mệnh đề chứa 'when / while' KHÔNG được dùng 'will' mà phải chia Hiện tại.",
+        "formulas": [
+          "Song song: While I was sketching the map, my partner was writing the captions.",
+          "Rút gọn cùng chủ ngữ: While + V-ing, S + V  (While walking home, she found a coin.)",
+          "Tương lai: When + S + V(HTĐ), S + will + V0  (Call me when you arrive.)"
+        ],
+        "examples": [
+          {
+            "en": "While walking through the old town, they noticed a tiny traditional bookstore.",
+            "vi": "Trong lúc đang đi bộ qua phố cổ, họ chú ý thấy một hiệu sách truyền thống nhỏ xíu."
+          },
+          {
+            "en": "Please send me a quick text when your bus reaches the central station.",
+            "vi": "Hãy nhắn cho tôi một tin ngắn khi xe buýt của bạn tới bến trung tâm nhé. (HTĐ 'reaches', KHÔNG dùng 'will reach')"
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'will' sau 'when / while': 'When I will finish dinner, I'll call you' ❌ → đúng: 'When I finish dinner, I'll call you' ✓."
+        ]
+      },
+      {
+        "heading": "3. Phân biệt 'While' (Mệnh đề / V-ing) với 'During' (Danh từ) và Nghĩa tương phản",
+        "body": "Như đã học ở bài 'during', 'while' là LIÊN TỪ đi với mệnh đề (S + V) hoặc V-ing, còn 'during' là GIỚI TỪ chỉ đi với cụm danh từ. Bên cạnh nghĩa thời gian, 'while' (hoặc 'whereas') đặt giữa hoặc đầu câu còn dùng để ĐỐI CHIẾU hai ý trái ngược nhau ('trong khi mà...').",
+        "formulas": [
+          "while + S + V / V-ing  ≠  during + Cụm danh từ",
+          "Đối chiếu tương phản: My brother prefers tea, while I prefer black coffee."
+        ],
+        "examples": [
+          {
+            "en": "My brother prefers listening to calm music while he is studying math.",
+            "vi": "Anh trai tôi thích nghe nhạc êm dịu trong lúc đang học toán. (mệnh đề → dùng 'while')"
+          },
+          {
+            "en": "North Vietnam has cool winters, while the South stays warm all year round.",
+            "vi": "Miền Bắc Việt Nam có mùa đông mát lạnh, trong khi miền Nam ấm áp quanh năm. (nghĩa tương phản)"
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'during' trước mệnh đề S + V: 'During he was sleeping, the rain stopped' ❌ → đúng: 'While he was sleeping...' ✓."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Động từ chỉ trạng thái (be, know, like, own) không chia tiếp diễn nên vẫn dùng với 'when' hoặc 'while' ở thì đơn ('While I was in Da Lat, I visited the flower garden').",
+      "Với cấu trúc rút gọn 'While + V-ing', phải chắc chắn chủ ngữ của mệnh đề chính chính là người thực hiện hành động V-ing đó ('While waiting for the train, I read a magazine' ✓; KHÔNG viết 'While waiting for the train, a bird flew by' ❌).",
+      "'When' đặt đầu câu hỏi vừa là từ để hỏi thời gian ('When does it open?'), còn 'while' KHÔNG dùng làm từ để hỏi."
+    ],
+    "comparisonTable": {
+      "leftLabel": "When (Khi / Vào lúc)",
+      "rightLabel": "While (Trong lúc / Trong khi)",
+      "rows": [
+        {
+          "aspect": "Loại hành động ưu tiên",
+          "left": "Mốc điểm ngắn cắt ngang, tuổi tác, sự kiện nối tiếp",
+          "right": "Quá trình kéo dài (thường chia Tiếp diễn) hoặc hai việc song song"
+        },
+        {
+          "aspect": "Dạng rút gọn V-ing",
+          "left": "Ít rút gọn trực tiếp (chủ yếu dùng mệnh đề đầy đủ)",
+          "right": "Rất phổ biến: While + V-ing (While studying...)"
+        },
+        {
+          "aspect": "Nghĩa mở rộng",
+          "left": "Làm từ để hỏi 'Khi nào?'",
+          "right": "Chỉ sự tương phản (= whereas: 'trong khi ngược lại...')"
+        },
+        {
+          "aspect": "Ví dụ đối chiếu",
+          "left": "I was reading when the doorbell rang.",
+          "right": "The doorbell rang while I was reading."
+        }
+      ]
+    },
+    "relatedTopics": [1, 21, 29],
+    "exercises": [
+      {
+        "id": "struct-96-ex1",
+        "type": "multiple-choice",
+        "question": "________ I was watering the balcony herbs, a colorful butterfly landed on my sleeve.",
+        "options": ["During", "While", "For", "Until"],
+        "answer": "While",
+        "explanation": "Mệnh đề nền đang diễn ra ở Quá khứ tiếp diễn ('I was watering...') trước khi hành động ngắn 'landed' xen vào, dùng liên từ 'While'. 'During' và 'For' là giới từ nên không đi với mệnh đề S + V; 'Until' (cho tới khi) sai nghĩa."
+      },
+      {
+        "id": "struct-96-ex2",
+        "type": "multiple-choice",
+        "question": "We were reviewing our dialogue notes when the classroom lights suddenly ________ out.",
+        "options": ["were going", "go", "went", "had gone"],
+        "answer": "went",
+        "explanation": "Hành động ngắn bất ngờ cắt ngang ('suddenly') hành động nền Quá khứ tiếp diễn phải chia Quá khứ đơn → 'went'."
+      },
+      {
+        "id": "struct-96-ex3",
+        "type": "multiple-choice",
+        "question": "My brother prefers listening to calm lo-fi music ________ he is studying math.",
+        "options": ["during", "while", "for", "since"],
+        "answer": "while",
+        "explanation": "Phía sau là mệnh đề đang diễn ra 'he is studying math' nên phải dùng liên từ 'while'. 'during' và 'for' không đi với mệnh đề S + V."
+      },
+      {
+        "id": "struct-96-ex4",
+        "type": "fill-blank",
+        "question": "Please text me ________ (when / while) your bus reaches the central station.",
+        "answer": "when",
+        "explanation": "'Your bus reaches the central station' là sự kiện diễn ra tại một điểm thời gian (tới bến) nên dùng 'when', không dùng 'while' (vốn chỉ quá trình kéo dài)."
+      },
+      {
+        "id": "struct-96-ex5",
+        "type": "fill-blank",
+        "question": "While ________ (walk) through the old town, they noticed a tiny traditional bookstore.",
+        "answer": "walking",
+        "explanation": "Mệnh đề rút gọn cùng chủ ngữ ('they') sau 'While' dùng hiện tại phân từ V-ing → 'walking'."
+      },
+      {
+        "id": "struct-96-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["rang", "The", "while", "phone", "was", "I", "dinner", "cooking"],
+        "answer": "The phone rang while I was cooking dinner",
+        "explanation": "Hành động ngắn 'The phone rang' + 'while' + hành động nền Quá khứ tiếp diễn 'I was cooking dinner'."
+      }
+    ]
+  }
+}

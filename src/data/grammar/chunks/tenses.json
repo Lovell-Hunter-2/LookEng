@@ -1,0 +1,1298 @@
+{
+  "1": {
+    "id": "1",
+    "titleEn": "English Tenses (12 Core Tenses)",
+    "titleVi": "Các thì trong tiếng Anh",
+    "category": "Thì",
+    "level": "A1-C1",
+    "summary": "Hệ thống 12 thì tiếng Anh được xây dựng từ 3 mốc thời gian (Hiện tại, Quá khứ, Tương lai) kết hợp với 4 thể (Đơn, Tiếp diễn, Hoàn thành, Hoàn thành tiếp diễn). Nắm vững bản chất từng thì giúp bạn diễn đạt chính xác thời điểm, tính liên tục và mối liên hệ nhân quả giữa các sự việc.",
+    "signals": [
+      "Hiện tại đơn: always, usually, often, sometimes, seldom, never, every day/week",
+      "Hiện tại tiếp diễn: now, right now, at the moment, at present, Look!, Listen!",
+      "Hiện tại hoàn thành: just, already, yet, ever, never, since, for, so far, recently",
+      "Hiện tại hoàn thành tiếp diễn: all morning/day, for two hours, since 8 a.m.",
+      "Quá khứ đơn: yesterday, ... ago, last night/week/year, in 2020",
+      "Quá khứ tiếp diễn: at this time yesterday, at 8 p.m. last night, while, when",
+      "Quá khứ hoàn thành: before, after, by the time, until (trong ngữ cảnh quá khứ)",
+      "Quá khứ hoàn thành tiếp diễn: for ... before/when + S + V2/ed",
+      "Tương lai đơn / Gần: tomorrow, next week, in the future, tonight, soon",
+      "Tương lai tiếp diễn: at this time tomorrow, at 9 a.m. next Monday",
+      "Tương lai hoàn thành: by tomorrow, by next week, by the end of this year",
+      "Tương lai hoàn thành tiếp diễn: by ... for + khoảng thời gian"
+    ],
+    "sections": [
+      {
+        "heading": "0. Tổng quan hệ thống 12 thì tiếng Anh",
+        "body": "Thể Đơn (Simple) mô tả thói quen, sự thật hoặc sự kiện trọn vẹn tại một mốc thời gian. Thể Tiếp diễn (Continuous) nhấn mạnh hành động đang diễn ra tại một thời điểm cụ thể. Thể Hoàn thành (Perfect) kết nối hành động trước một mốc thời gian với kết quả tại mốc đó. Thể Hoàn thành tiếp diễn (Perfect Continuous) nhấn mạnh độ dài liên tục của quá trình dẫn tới một mốc thời gian.",
+        "formulas": [
+          "Đơn: V(s/es) [HT] | V2/ed [QK] | will + V [TL]",
+          "Tiếp diễn: am/is/are + V-ing [HT] | was/were + V-ing [QK] | will be + V-ing [TL]",
+          "Hoàn thành: have/has + V3/ed [HT] | had + V3/ed [QK] | will have + V3/ed [TL]",
+          "Hoàn thành tiếp diễn: have/has been + V-ing [HT] | had been + V-ing [QK] | will have been + V-ing [TL]"
+        ],
+        "examples": [
+          {
+            "en": "I study English every evening.",
+            "vi": "Tôi học tiếng Anh mỗi tối. (Thói quen – Hiện tại đơn)"
+          },
+          {
+            "en": "I have studied English for three years.",
+            "vi": "Tôi đã học tiếng Anh được ba năm rồi. (Kéo dài từ quá khứ tới hiện tại – Hiện tại hoàn thành)"
+          },
+          {
+            "en": "By next December, I will have studied English for four years.",
+            "vi": "Tính đến tháng 12 năm tới, tôi sẽ học tiếng Anh được bốn năm. (Hoàn tất trước mốc tương lai – Tương lai hoàn thành)"
+          }
+        ],
+        "commonMistakes": [
+          "Dùng thì theo thói quen dịch từng chữ tiếng Việt (như 'đã' luôn dùng Quá khứ đơn) mà bỏ qua mối liên hệ với hiện tại hoặc mốc thời gian khác.",
+          "Quên biến đổi trợ động từ khi chuyển sang phủ định hoặc câu hỏi."
+        ]
+      },
+      {
+        "heading": "1. Thì Hiện tại đơn (Present Simple)",
+        "body": "Dùng để diễn tả: (1) thói quen hoặc hành động lặp đi lặp lại; (2) sự thật hiển nhiên, chân lý khoa học; (3) lịch trình cố định của tàu xe, lớp học, rạp phim; (4) trạng thái, cảm xúc, nhận thức lâu dài. Với chủ ngữ ngôi thứ ba số ít (he, she, it, danh từ số ít), động từ thường thêm -s hoặc -es (thêm -es sau -o, -s, -x, -z, -ch, -sh; đổi phụ âm + y thành -ies).",
+        "formulas": [
+          "(+) Động từ thường: S + V(nguyên mẫu / s / es) | To be: S + am/is/are + ...",
+          "(-) Động từ thường: S + do/does + not + V(nguyên mẫu) | To be: S + am/is/are + not + ...",
+          "(?) Động từ thường: Do/Does + S + V(nguyên mẫu)? | To be: Am/Is/Are + S + ...?"
+        ],
+        "examples": [
+          {
+            "en": "Water boils at 100 degrees Celsius.",
+            "vi": "Nước sôi ở 100 độ C."
+          },
+          {
+            "en": "The train to Hue leaves at 6:30 a.m. every day.",
+            "vi": "Chuyến tàu đi Huế khởi hành lúc 6 giờ 30 sáng hằng ngày."
+          },
+          {
+            "en": "Does your brother work in a software company?",
+            "vi": "Anh trai của bạn có làm việc ở một công ty phần mềm không?"
+          }
+        ],
+        "commonMistakes": [
+          "Quên thêm -s/-es với chủ ngữ số ít: 'She teach English' → đúng: 'She teaches English'.",
+          "Vẫn giữ đuôi -s sau trợ động từ does/doesn't: 'He doesn't likes coffee' → đúng: 'He doesn't like coffee'.",
+          "Dùng do/does với động từ to be: 'Do you be tired?' → đúng: 'Are you tired?'."
+        ]
+      },
+      {
+        "heading": "2. Thì Hiện tại tiếp diễn (Present Continuous)",
+        "body": "Dùng để diễn tả: (1) hành động đang xảy ra ngay tại thời điểm nói; (2) tình huống tạm thời xung quanh hiện tại; (3) kế hoạch cá nhân đã lên lịch chắc chắn trong tương lai gần; (4) sự phàn nàn về thói quen lặp lại gây khó chịu khi đi với 'always/constantly'. Quy tắc thêm -ing: bỏ -e câm cuối (write → writing), đổi -ie thành -y (lie → lying), gấp đôi phụ âm cuối ở từ 1 âm tiết tận cùng phụ âm–nguyên âm–phụ âm (sit → sitting).",
+        "formulas": [
+          "(+) S + am/is/are + V-ing",
+          "(-) S + am/is/are + not + V-ing",
+          "(?) Am/Is/Are + S + V-ing?"
+        ],
+        "examples": [
+          {
+            "en": "Please be quiet; the students are taking a listening test.",
+            "vi": "Xin giữ trật tự; các học viên đang làm bài kiểm tra nghe."
+          },
+          {
+            "en": "I am staying with my aunt this week while my house is painted.",
+            "vi": "Tuần này tôi đang ở tạm nhà dì trong lúc nhà tôi được sơn lại."
+          },
+          {
+            "en": "We are meeting our project mentor tomorrow afternoon.",
+            "vi": "Chúng tôi sẽ gặp người hướng dẫn dự án vào chiều mai (đã hẹn trước)."
+          }
+        ],
+        "commonMistakes": [
+          "Chia tiếp diễn cho động từ trạng thái (know, believe, belong, understand, seem, want): 'I am knowing the answer' → đúng: 'I know the answer'.",
+          "Quên động từ to be trước V-ing: 'She reading a book' → đúng: 'She is reading a book'."
+        ]
+      },
+      {
+        "heading": "3. Thì Hiện tại hoàn thành (Present Perfect)",
+        "body": "Dùng để diễn tả: (1) hành động bắt đầu trong quá khứ và kéo dài đến hiện tại (thường đi với since/for); (2) trải nghiệm trong đời không nêu thời điểm cụ thể (ever, never); (3) hành động vừa mới xảy ra (just, recently); (4) hành động quá khứ có kết quả trực tiếp ở hiện tại hoặc lặp lại nhiều lần tính đến nay (so far, several times).",
+        "formulas": [
+          "(+) S + have/has + V3/ed",
+          "(-) S + have/has + not + V3/ed",
+          "(?) Have/Has + S + V3/ed?"
+        ],
+        "examples": [
+          {
+            "en": "She has worked at this hospital since 2019.",
+            "vi": "Cô ấy đã làm việc ở bệnh viện này từ năm 2019 (đến nay vẫn đang làm)."
+          },
+          {
+            "en": "Have you ever tried making pho at home?",
+            "vi": "Bạn đã bao giờ thử nấu phở tại nhà chưa?"
+          },
+          {
+            "en": "I have lost my house keys, so I cannot get inside.",
+            "vi": "Tôi làm mất chìa khóa nhà rồi nên bây giờ không vào nhà được."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng Hiện tại hoàn thành kèm mốc thời gian quá khứ đã đóng kín như yesterday, last week, in 2021.",
+          "Nhầm lẫn giữa 'have gone to' (đã đi và hiện chưa về) với 'have been to' (đã từng đến và đã về)."
+        ]
+      },
+      {
+        "heading": "4. Thì Hiện tại hoàn thành tiếp diễn (Present Perfect Continuous)",
+        "body": "Nhấn mạnh tính liên tục và thời lượng của một hành động bắt đầu trong quá khứ, kéo dài liên tiếp đến hiện tại (và có thể vẫn tiếp diễn), hoặc vừa mới ngừng lại nhưng để lại dấu hiệu rõ rệt ngay trước mắt (mồ hôi, mệt mỏi, mặt đất ướt). Khác với Hiện tại hoàn thành thường chú trọng kết quả/số lượng hoàn thành, thì này chú trọng quá trình.",
+        "formulas": [
+          "(+) S + have/has + been + V-ing",
+          "(-) S + have/has + not + been + V-ing",
+          "(?) Have/Has + S + been + V-ing?"
+        ],
+        "examples": [
+          {
+            "en": "It has been raining heavily all morning.",
+            "vi": "Trời mưa tầm tã suốt cả buổi sáng nay rồi."
+          },
+          {
+            "en": "Why are your hands dirty? — I have been gardening.",
+            "vi": "Sao tay bạn dính đất thế? — Tôi vừa làm vườn suốt nãy giờ."
+          },
+          {
+            "en": "How long have they been waiting for the bus?",
+            "vi": "Họ đã đứng đợi xe buýt được bao lâu rồi?"
+          }
+        ],
+        "commonMistakes": [
+          "Dùng Hiện tại hoàn thành tiếp diễn khi câu nêu rõ số lần hoặc số lượng kết quả hoàn thành: 'I have been writing three emails' → đúng: 'I have written three emails'.",
+          "Dùng dạng tiếp diễn với động từ trạng thái: 'I have been knowing him for ten years' → đúng: 'I have known him for ten years'."
+        ]
+      },
+      {
+        "heading": "5. Thì Quá khứ đơn (Past Simple)",
+        "body": "Dùng để diễn tả: (1) hành động đã xảy ra và chấm dứt hoàn toàn tại một mốc thời gian xác định trong quá khứ (yesterday, ago, last month, in 2018); (2) chuỗi hành động xảy ra nối tiếp nhau trong quá khứ; (3) thói quen trong quá khứ nay không còn nữa. Động từ có quy tắc thêm -ed; động từ bất quy tắc dùng cột V2.",
+        "formulas": [
+          "(+) Động từ thường: S + V2/ed | To be: S + was/were + ...",
+          "(-) Động từ thường: S + did + not + V(nguyên mẫu) | To be: S + was/were + not + ...",
+          "(?) Động từ thường: Did + S + V(nguyên mẫu)? | To be: Was/Were + S + ...?"
+        ],
+        "examples": [
+          {
+            "en": "We visited the Museum of History last Sunday.",
+            "vi": "Chủ nhật tuần trước chúng tôi đã đến thăm Bảo tàng Lịch sử."
+          },
+          {
+            "en": "He opened the notebook, picked up a pen, and wrote down the formula.",
+            "vi": "Anh ấy mở vở ra, cầm bút lên và ghi lại công thức."
+          },
+          {
+            "en": "Did you attend the English workshop yesterday afternoon?",
+            "vi": "Chiều hôm qua bạn có tham dự buổi hội thảo tiếng Anh không?"
+          }
+        ],
+        "commonMistakes": [
+          "Chia V2/ed sau trợ động từ did/didn't: 'She didn't went home' → đúng: 'She didn't go home'.",
+          "Dùng was/were kết hợp cùng động từ thường nguyên mẫu: 'I was go there' → đúng: 'I went there'."
+        ]
+      },
+      {
+        "heading": "6. Thì Quá khứ tiếp diễn (Past Continuous)",
+        "body": "Dùng để diễn tả: (1) hành động đang diễn ra tại một thời điểm chính xác trong quá khứ (at 8 p.m. last night); (2) một hành động đang diễn ra làm nền thì có hành động khác xen vào (hành động nền dùng Quá khứ tiếp diễn, hành động xen vào dùng Quá khứ đơn); (3) hai hay nhiều hành động diễn ra song song trong quá khứ (thường nối bằng while).",
+        "formulas": [
+          "(+) S + was/were + V-ing",
+          "(-) S + was/were + not + V-ing",
+          "(?) Was/Were + S + V-ing?"
+        ],
+        "examples": [
+          {
+            "en": "At 9 p.m. yesterday, I was reviewing vocabulary flashcards.",
+            "vi": "Lúc 9 giờ tối hôm qua, tôi đang ôn thẻ từ vựng."
+          },
+          {
+            "en": "While Linh was cooking dinner, the power suddenly went out.",
+            "vi": "Trong lúc Linh đang nấu bữa tối thì bất ngờ mất điện."
+          },
+          {
+            "en": "My sister was practicing the piano while I was reading nearby.",
+            "vi": "Em gái tôi đang tập đàn piano trong lúc tôi đọc sách gần đó."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng Quá khứ tiếp diễn cho hành động ngắn cắt ngang: 'When I was seeing him, he ran' → đúng: 'When I saw him, he was running'.",
+          "Nhầm ngôi was (I/he/she/it) với were (you/we/they)."
+        ]
+      },
+      {
+        "heading": "7. Thì Quá khứ hoàn thành (Past Perfect)",
+        "body": "Diễn tả một hành động đã xảy ra và hoàn tất TRƯỚC một hành động hoặc một mốc thời gian khác trong quá khứ. Thì này giúp thiết lập thứ tự trước – sau rõ ràng giữa hai sự kiện quá khứ ('quá khứ của quá khứ'). Hành động xảy ra trước dùng had + V3/ed; hành động xảy ra sau dùng Quá khứ đơn.",
+        "formulas": [
+          "(+) S + had + V3/ed",
+          "(-) S + had + not + V3/ed",
+          "(?) Had + S + V3/ed?"
+        ],
+        "examples": [
+          {
+            "en": "By the time we arrived at the cinema, the film had already started.",
+            "vi": "Lúc chúng tôi đến rạp chiếu phim thì bộ phim đã bắt đầu mất rồi."
+          },
+          {
+            "en": "After she had finished her homework, she went out for a walk.",
+            "vi": "Sau khi làm xong bài tập về nhà, cô ấy mới ra ngoài đi dạo."
+          },
+          {
+            "en": "Had you studied any French before you moved to Paris?",
+            "vi": "Trước khi chuyển đến Paris, bạn đã từng học tiếng Pháp chưa?"
+          }
+        ],
+        "commonMistakes": [
+          "Dùng Quá khứ hoàn thành cho một câu chỉ có duy nhất một sự kiện quá khứ mà không có mốc đối chiếu trước–sau.",
+          "Đảo ngược thì sau before/after: sau 'after' ưu tiên hành động xảy ra trước (QKHT), trước 'before' là hành động xảy ra trước (QKHT)."
+        ]
+      },
+      {
+        "heading": "8. Thì Quá khứ hoàn thành tiếp diễn (Past Perfect Continuous)",
+        "body": "Diễn tả một hành động đã diễn ra liên tục trong một khoảng thời gian trước khi một hành động hoặc mốc thời gian khác trong quá khứ xảy ra. Thì này thường dùng để giải thích nguyên nhân của một tình trạng trong quá khứ hoặc nhấn mạnh thời lượng chờ đợi/nỗ lực kéo dài trước mốc quá khứ.",
+        "formulas": [
+          "(+) S + had + been + V-ing",
+          "(-) S + had + not + been + V-ing",
+          "(?) Had + S + been + V-ing?"
+        ],
+        "examples": [
+          {
+            "en": "They had been driving for four hours before they found a gas station.",
+            "vi": "Họ đã lái xe liên tục bốn tiếng đồng hồ trước khi tìm thấy một trạm xăng."
+          },
+          {
+            "en": "Her eyes were red because she had been crying.",
+            "vi": "Mắt cô ấy đỏ hoe vì trước đó cô ấy đã khóc suốt."
+          },
+          {
+            "en": "How long had you been living in Da Nang before moving to Hanoi?",
+            "vi": "Bạn đã sống ở Đà Nẵng bao lâu trước khi chuyển ra Hà Nội?"
+          }
+        ],
+        "commonMistakes": [
+          "Quên 'been' giữa had và V-ing.",
+          "Dùng Quá khứ tiếp diễn thay cho Quá khứ hoàn thành tiếp diễn khi có khoảng thời gian 'for + time' tính tới một mốc quá khứ."
+        ]
+      },
+      {
+        "heading": "9. Thì Tương lai đơn (Future Simple) & Tương lai gần (Be going to)",
+        "body": "Tương lai đơn (will + V) diễn tả quyết định bộc phát ngay lúc nói, dự đoán không có bằng chứng cụ thể, lời hứa, lời đề nghị hoặc yêu cầu. Ngược lại, 'be going to + V' diễn tả dự định/kế hoạch đã suy nghĩ từ trước lúc nói hoặc dự đoán dựa trên dấu hiệu rõ ràng ở hiện tại (mây đen sắp mưa).",
+        "formulas": [
+          "(+) Tương lai đơn: S + will + V(nguyên mẫu) | Tương lai gần: S + am/is/are + going to + V",
+          "(-) S + will not (won't) + V | S + am/is/are + not + going to + V",
+          "(?) Will + S + V? | Am/Is/Are + S + going to + V?"
+        ],
+        "examples": [
+          {
+            "en": "The phone is ringing. — I will answer it!",
+            "vi": "Điện thoại đang reo kìa. — Để tôi nghe máy cho! (Quyết định tức thời)"
+          },
+          {
+            "en": "Look at those dark clouds! It is going to rain soon.",
+            "vi": "Nhìn những đám mây đen kia kìa! Trời sắp mưa đến nơi rồi. (Dự đoán có căn cứ)"
+          },
+          {
+            "en": "I promise I won't tell anyone your secret.",
+            "vi": "Tôi hứa sẽ không kể bí mật của bạn cho ai đâu."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'will' ngay trong mệnh đề thời gian (when, before, after, until, as soon as) hoặc mệnh đề If loại 1: 'When I will arrive, I will call you' → đúng: 'When I arrive, I will call you'.",
+          "Thêm 'to' sau will: 'She will to come' → đúng: 'She will come'."
+        ]
+      },
+      {
+        "heading": "10. Thì Tương lai tiếp diễn (Future Continuous)",
+        "body": "Dùng để diễn tả một hành động sẽ đang diễn ra tại một thời điểm xác định trong tương lai (at 8 p.m. tonight, at this time next week), hoặc một sự việc sẽ diễn ra theo lộ trình tự nhiên trong tương lai mà không mang ý chí ép buộc.",
+        "formulas": [
+          "(+) S + will + be + V-ing",
+          "(-) S + will + not + be + V-ing",
+          "(?) Will + S + be + V-ing?"
+        ],
+        "examples": [
+          {
+            "en": "At this time tomorrow, we will be flying over the Pacific Ocean.",
+            "vi": "Vào giờ này ngày mai, chúng tôi sẽ đang bay qua Thái Bình Dương."
+          },
+          {
+            "en": "Don't call me at 7 p.m. tonight; I will be having dinner with my family.",
+            "vi": "Đừng gọi cho tôi lúc 7 giờ tối nay nhé; lúc đó tôi sẽ đang ăn tối cùng gia đình."
+          },
+          {
+            "en": "Will you be using the computer this afternoon?",
+            "vi": "Chiều nay bạn có dùng máy tính không? (Hỏi lịch sự)"
+          }
+        ],
+        "commonMistakes": [
+          "Quên 'be' giữa will và V-ing: 'I will waiting for you at 9' → đúng: 'I will be waiting for you at 9'."
+        ]
+      },
+      {
+        "heading": "11. Thì Tương lai hoàn thành (Future Perfect)",
+        "body": "Dùng để diễn tả một hành động sẽ được hoàn tất TRƯỚC một thời điểm hoặc trước một hành động khác trong tương lai. Dấu hiệu kinh điển gồm 'by + mốc thời gian tương lai' (by 2030, by the end of this month, by tomorrow) và 'before + mệnh đề Hiện tại đơn'.",
+        "formulas": [
+          "(+) S + will + have + V3/ed",
+          "(-) S + will + not + have + V3/ed",
+          "(?) Will + S + have + V3/ed?"
+        ],
+        "examples": [
+          {
+            "en": "By next Friday, she will have completed all 12 grammar lessons.",
+            "vi": "Trước thứ Sáu tuần tới, cô ấy sẽ hoàn thành xong cả 12 bài ngữ pháp."
+          },
+          {
+            "en": "The guests will have left before you get home.",
+            "vi": "Khách sẽ về trước khi bạn về tới nhà."
+          },
+          {
+            "en": "Will they have repaired the bridge by the end of the year?",
+            "vi": "Họ sẽ sửa xong cây cầu trước cuối năm nay chứ?"
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'has' thay cho 'have' ở ngôi thứ ba số ít sau will: 'He will has finished' → đúng: 'He will have finished'.",
+          "Nhầm 'by + mốc thời gian' với 'at + mốc thời gian' (at 8 p.m. tomorrow dùng Tương lai tiếp diễn; by 8 p.m. tomorrow dùng Tương lai hoàn thành)."
+        ]
+      },
+      {
+        "heading": "12. Thì Tương lai hoàn thành tiếp diễn (Future Perfect Continuous)",
+        "body": "Nhấn mạnh khoảng thời gian liên tục mà một hành động sẽ đã kéo dài tính cho đến một mốc xác định trong tương lai. Câu thường xuất hiện đồng thời cả 'by + mốc tương lai' và 'for + khoảng thời gian'.",
+        "formulas": [
+          "(+) S + will + have + been + V-ing",
+          "(-) S + will + not + have + been + V-ing",
+          "(?) Will + S + have + been + V-ing?"
+        ],
+        "examples": [
+          {
+            "en": "By next month, Mr. Minh will have been teaching here for twenty years.",
+            "vi": "Tính đến tháng tới, thầy Minh sẽ giảng dạy ở đây liên tục được hai mươi năm."
+          },
+          {
+            "en": "When the plane lands, we will have been flying for eleven hours.",
+            "vi": "Khi máy bay hạ cánh, chúng tôi sẽ đã bay liên tục được mười một tiếng đồng hồ."
+          },
+          {
+            "en": "She will have been working on this project for six months by June.",
+            "vi": "Đến tháng Sáu là cô ấy sẽ theo đuổi dự án này liên tục được sáu tháng."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng thì này với động từ trạng thái (know, own, love): 'By June, I will have been knowing him for a year' → đúng: 'By June, I will have known him for a year'."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Mệnh đề trạng ngữ chỉ thời gian (when, while, before, after, until, as soon as, by the time) KHÔNG dùng 'will'; thay bằng Hiện tại đơn (nghĩa tương lai đơn) hoặc Hiện tại hoàn thành (nhấn mạnh xong trước).",
+      "Động từ trạng thái (stative verbs: know, believe, understand, remember, own, belong, seem, hate, love) hiếm khi dùng ở các thì tiếp diễn, trừ khi mang nghĩa hành động tạm thời (ví dụ: 'I am thinking about the plan' = đang cân nhắc).",
+      "Phân biệt 'have been to' (đã từng tới và đã trở về) với 'have gone to' (đã đi tới đó và hiện vẫn chưa về)."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Hiện tại hoàn thành (have/has + V3)",
+      "rightLabel": "Quá khứ đơn (V2/ed)",
+      "rows": [
+        {
+          "aspect": "Thời gian",
+          "left": "Không nêu mốc quá khứ đã kết thúc, hoặc kéo dài đến hiện tại",
+          "right": "Xảy ra và chấm dứt hoàn toàn tại mốc quá khứ cụ thể"
+        },
+        {
+          "aspect": "Liên hệ hiện tại",
+          "left": "Còn kết quả / ảnh hưởng hoặc vẫn tiếp diễn ở hiện tại",
+          "right": "Đã khép lại, không còn nối dài tới hiện tại"
+        },
+        {
+          "aspect": "Từ khóa tiêu biểu",
+          "left": "since, for, already, yet, just, ever, never, so far",
+          "right": "yesterday, ... ago, last week, in 2020, when I was young"
+        },
+        {
+          "aspect": "Ví dụ đối chiếu",
+          "left": "I have lived in Hue for 5 years. (Hiện vẫn đang sống ở Huế)",
+          "right": "I lived in Hue for 5 years. (Hiện đã chuyển đi nơi khác)"
+        }
+      ]
+    },
+    "relatedTopics": [21, 52, 56, 73],
+    "exercises": [
+      {
+        "id": "tenses-1-ex1",
+        "type": "multiple-choice",
+        "question": "Listen! Someone ________ the violin in the next room.",
+        "options": ["plays", "is playing", "played", "has played"],
+        "answer": "is playing",
+        "explanation": "Từ cảm thán 'Listen!' báo hiệu hành động đang xảy ra ngay lúc nói nên dùng Hiện tại tiếp diễn (is playing)."
+      },
+      {
+        "id": "tenses-1-ex2",
+        "type": "multiple-choice",
+        "question": "She ________ in this neighborhood since she graduated from college.",
+        "options": ["lives", "lived", "has lived", "is living"],
+        "answer": "has lived",
+        "explanation": "Cấu trúc 'since + mệnh đề Quá khứ đơn' đi với mệnh đề chính chia Hiện tại hoàn thành (has lived)."
+      },
+      {
+        "id": "tenses-1-ex3",
+        "type": "multiple-choice",
+        "question": "By the time the rescue team arrived, the hikers ________ shelter in a cave.",
+        "options": ["found", "were finding", "had found", "have found"],
+        "answer": "had found",
+        "explanation": "Hành động tìm nơi trú ẩn xảy ra trước khi đội cứu hộ tới (arrived - QKĐ), nên dùng Quá khứ hoàn thành (had found)."
+      },
+      {
+        "id": "tenses-1-ex4",
+        "type": "multiple-choice",
+        "question": "At 8 p.m. tomorrow, our team ________ the final presentation.",
+        "options": ["will rehearse", "will be rehearsing", "rehearses", "rehearsed"],
+        "answer": "will be rehearsing",
+        "explanation": "'At 8 p.m. tomorrow' là một thời điểm xác định trong tương lai → dùng Tương lai tiếp diễn (will be rehearsing)."
+      },
+      {
+        "id": "tenses-1-ex5",
+        "type": "multiple-choice",
+        "question": "By the end of this year, they ________ the new bridge.",
+        "options": ["will complete", "will be completing", "will have completed", "completed"],
+        "answer": "will have completed",
+        "explanation": "Cụm 'By the end of this year' chỉ mốc hoàn thành trước thời điểm tương lai → dùng Tương lai hoàn thành (will have completed)."
+      },
+      {
+        "id": "tenses-1-ex6",
+        "type": "multiple-choice",
+        "question": "While we ________ through the park, it suddenly started to rain.",
+        "options": ["walked", "were walking", "had walked", "are walking"],
+        "answer": "were walking",
+        "explanation": "Hành động đi dạo đang diễn ra làm nền (Quá khứ tiếp diễn: were walking) thì trời đổ mưa xen vào (started - Quá khứ đơn)."
+      },
+      {
+        "id": "tenses-1-ex7",
+        "type": "fill-blank",
+        "question": "My father ________ (not / drink) coffee in the evening because it keeps him awake.",
+        "answer": "does not drink",
+        "explanation": "Diễn tả thói quen ở hiện tại với chủ ngữ ngôi thứ ba số ít 'My father' → dùng phủ định Hiện tại đơn: does not drink (hoặc doesn't drink)."
+      },
+      {
+        "id": "tenses-1-ex8",
+        "type": "fill-blank",
+        "question": "Look at how tired they are! They ________ (run) for nearly an hour.",
+        "answer": "have been running",
+        "explanation": "Nhấn mạnh quá trình liên tục kéo dài ('for nearly an hour') để lại dấu hiệu rõ rệt ngay lúc nói ('how tired they are') → Hiện tại hoàn thành tiếp diễn: have been running."
+      },
+      {
+        "id": "tenses-1-ex9",
+        "type": "fill-blank",
+        "question": "I will call you as soon as I ________ (arrive) at the airport tomorrow.",
+        "answer": "arrive",
+        "explanation": "Sau liên từ thời gian 'as soon as' mang nghĩa tương lai không dùng 'will', mà chia Hiện tại đơn: arrive."
+      },
+      {
+        "id": "tenses-1-ex10",
+        "type": "fill-blank",
+        "question": "By next September, she ________ (work) at this school for ten years.",
+        "answer": "will have been working",
+        "explanation": "Có đồng thời 'By next September' (mốc tương lai) và 'for ten years' (độ dài liên tục) → Tương lai hoàn thành tiếp diễn: will have been working."
+      },
+      {
+        "id": "tenses-1-ex11",
+        "type": "sentence-order",
+        "question": "Sắp xếp thành câu hoàn chỉnh ở thì Quá khứ tiếp diễn:",
+        "tokens": ["was", "I", "when", "cooking", "rang.", "the", "phone"],
+        "answer": "I was cooking when the phone rang.",
+        "explanation": "Hành động đang nấu ăn (was cooking) bị cắt ngang bởi tiếng chuông điện thoại (rang)."
+      },
+      {
+        "id": "tenses-1-ex12",
+        "type": "sentence-order",
+        "question": "Sắp xếp thành câu hoàn chỉnh ở thì Hiện tại hoàn thành:",
+        "tokens": ["English", "has", "for", "studied", "five", "She", "years."],
+        "answer": "She has studied English for five years.",
+        "explanation": "Cấu trúc Hiện tại hoàn thành khẳng định: S + has + V3/ed + O + for + khoảng thời gian."
+      }
+    ]
+  },
+  "21": {
+    "id": "21",
+    "titleEn": "Sequence of Tenses",
+    "titleVi": "Sự phù hợp về thời gian giữa hai vế của một câu",
+    "category": "Thì",
+    "level": "B1-B2",
+    "summary": "Sự hòa hợp (phối hợp) thì quy định cách chọn thì chính xác giữa mệnh đề chính và mệnh đề phụ để đảm bảo logic thời gian nhất quán trong tiếng Anh.",
+    "signals": [
+      "when, while, as, before, after, until / till, as soon as, by the time, since",
+      "Động từ tường thuật quá khứ: said, told, thought, believed, knew, realized"
+    ],
+    "sections": [
+      {
+        "heading": "1. Nguyên tắc phối hợp giữa hai vùng thời gian",
+        "body": "Trong câu phức, động từ ở mệnh đề chính và mệnh đề phụ thường nằm cùng một vùng thời gian: (1) Vùng Hiện tại/Tương lai đi cùng nhau; (2) Vùng Quá khứ đi cùng nhau. Tuy nhiên, nếu nghĩa thực tế yêu cầu đối chiếu quá khứ với hiện tại (ví dụ: since), hai vế vẫn có thể khác vùng thời gian theo công thức cố định.",
+        "formulas": [
+          "Hiện tại đơn / Tương lai đơn ⇔ Hiện tại đơn / Hiện tại hoàn thành",
+          "Quá khứ đơn ⇔ Quá khứ đơn / Quá khứ tiếp diễn / Quá khứ hoàn thành",
+          "Hiện tại hoàn thành + since + Quá khứ đơn"
+        ],
+        "examples": [
+          {
+            "en": "She says that she feels much more confident now.",
+            "vi": "Cô ấy nói rằng bây giờ cô ấy cảm thấy tự tin hơn nhiều. (Cùng vùng hiện tại)"
+          },
+          {
+            "en": "He told me that he had misplaced his notebook.",
+            "vi": "Cậu ấy bảo tôi rằng cậu ấy đã làm thất lạc cuốn vở. (Vùng quá khứ)"
+          },
+          {
+            "en": "We have become close friends since we met in high school.",
+            "vi": "Chúng tôi đã trở thành bạn thân kể từ khi gặp nhau hồi cấp ba."
+          }
+        ],
+        "commonMistakes": [
+          "Đặt động từ mệnh đề phụ ở Hiện tại đơn khi mệnh đề chính chia quá khứ cho một sự kiện đã qua: 'He knew that she is busy' → đúng: 'He knew that she was busy'."
+        ]
+      },
+      {
+        "heading": "2. Phối thì trong mệnh đề trạng ngữ chỉ thời gian",
+        "body": "Mệnh đề chỉ thời gian bắt đầu bằng when, while, before, after, until, as soon as, by the time KHÔNG BAO GIỜ dùng thì tương lai (will / be going to). Khi diễn tả tương lai, dùng Hiện tại đơn hoặc Hiện tại hoàn thành trong mệnh đề thời gian.",
+        "formulas": [
+          "When / As soon as + S + V(HTĐ / HTHT), S + will + V",
+          "By the time + S + V(HTĐ), S + will have + V3/ed",
+          "By the time + S + V2/ed(QKĐ), S + had + V3/ed"
+        ],
+        "examples": [
+          {
+            "en": "As soon as the rain stops, we will head to the bookstore.",
+            "vi": "Ngay khi trời tạnh mưa, chúng ta sẽ đi tới hiệu sách."
+          },
+          {
+            "en": "By the time she arrives tonight, I will have prepared dinner.",
+            "vi": "Trước lúc cô ấy tới tối nay, tôi sẽ chuẩn bị xong bữa tối."
+          },
+          {
+            "en": "By the time the police got there, the thief had escaped.",
+            "vi": "Lúc cảnh sát tới nơi thì tên trộm đã tẩu thoát rồi."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'will' ngay sau 'when / as soon as / before / until': 'Wait here until I will come back' → đúng: 'Wait here until I come back'."
+        ]
+      },
+      {
+        "heading": "3. Phối thì với when, while, before và after trong quá khứ",
+        "body": "Trong ngữ cảnh quá khứ: 'while' thường đi với hành động kéo dài (Quá khứ tiếp diễn); 'when' đi với hành động ngắn xen vào (Quá khứ đơn) hoặc nối hai sự kiện xảy ra trước–sau (QKHT vs QKĐ). Với 'after', hành động đứng sau 'after' xảy ra trước nên dùng QKHT; với 'before', hành động đứng trước 'before' xảy ra trước nên dùng QKHT.",
+        "formulas": [
+          "While + S + was/were + V-ing, S + V2/ed",
+          "S + had + V3/ed + before + S + V2/ed",
+          "S + V2/ed + after + S + had + V3/ed"
+        ],
+        "examples": [
+          {
+            "en": "While I was checking my email, my friend knocked on the door.",
+            "vi": "Trong lúc tôi đang kiểm tra email thì bạn tôi gõ cửa."
+          },
+          {
+            "en": "She had locked all the windows before she left the house.",
+            "vi": "Cô ấy đã khóa hết các cửa sổ trước khi rời khỏi nhà."
+          },
+          {
+            "en": "After they had discussed the problem, they reached an agreement.",
+            "vi": "Sau khi thảo luận xong vấn đề, họ đã đi đến thống nhất."
+          }
+        ],
+        "commonMistakes": [
+          "Đặt Quá khứ hoàn thành vào cả hai vế của câu có before/after."
+        ]
+      },
+      {
+        "heading": "4. Ngoại lệ trong câu gián tiếp và chân lý hiển nhiên",
+        "body": "Khi động từ tường thuật ở quá khứ (said, explained, taught), mệnh đề phụ thường lùi thì về quá khứ. Tuy nhiên, nếu nội dung được thuật lại là sự thật hiển nhiên, quy luật tự nhiên hoặc thói quen vẫn đúng ở hiện tại, ta có thể giữ nguyên thì Hiện tại đơn.",
+        "formulas": [
+          "S + said/explained + (that) + S + V(Hiện tại đơn nếu là chân lý hiển nhiên)"
+        ],
+        "examples": [
+          {
+            "en": "Our science teacher explained that the Earth orbits the Sun.",
+            "vi": "Giáo viên khoa học của chúng tôi giải thích rằng Trái Đất quay quanh Mặt Trời."
+          },
+          {
+            "en": "She reminded us that practice makes perfect.",
+            "vi": "Cô ấy nhắc chúng tôi rằng có công mài sắt có ngày nên kim."
+          }
+        ],
+        "commonMistakes": [
+          "Lùi thì máy móc đối với các định luật vật lý/toán học trong câu gián tiếp."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Khi mệnh đề 'When' dùng để hỏi trực tiếp hoặc làm mệnh đề danh ngữ tân ngữ ('I don't know when he will return'), từ 'when' vẫn dùng được với 'will' bình thường vì đây không phải mệnh đề trạng ngữ chỉ thời gian.",
+      "Hai hành động liên tiếp cực nhanh nối với 'when' đều chia Quá khứ đơn (ví dụ: 'When I heard the bell, I opened the door')."
+    ],
+    "comparisonTable": {
+      "leftLabel": "By the time + Hiện tại đơn",
+      "rightLabel": "By the time + Quá khứ đơn",
+      "rows": [
+        {
+          "aspect": "Thì của mệnh đề chính",
+          "left": "Tương lai hoàn thành (will have + V3/ed)",
+          "right": "Quá khứ hoàn thành (had + V3/ed)"
+        },
+        {
+          "aspect": "Bối cảnh thời gian",
+          "left": "Tương lai",
+          "right": "Quá khứ"
+        },
+        {
+          "aspect": "Ví dụ",
+          "left": "By the time you wake up, I will have left.",
+          "right": "By the time you woke up, I had left."
+        }
+      ]
+    },
+    "relatedTopics": [1, 52, 73, 96],
+    "exercises": [
+      {
+        "id": "tenses-21-ex1",
+        "type": "multiple-choice",
+        "question": "Please let me know as soon as you ________ the test results.",
+        "options": ["receive", "will receive", "received", "are receiving"],
+        "answer": "receive",
+        "explanation": "Mệnh đề thời gian bắt đầu bằng 'as soon as' mang nghĩa tương lai không dùng 'will', phải chia Hiện tại đơn (receive)."
+      },
+      {
+        "id": "tenses-21-ex2",
+        "type": "multiple-choice",
+        "question": "By the time he got to the station, the last bus ________.",
+        "options": ["already left", "has already left", "had already left", "would leave"],
+        "answer": "had already left",
+        "explanation": "'By the time + QKĐ (got)' đi với mệnh đề chính chia Quá khứ hoàn thành (had already left)."
+      },
+      {
+        "id": "tenses-21-ex3",
+        "type": "multiple-choice",
+        "question": "By the time next semester starts, she ________ all the required modules.",
+        "options": ["completes", "completed", "will have completed", "had completed"],
+        "answer": "will have completed",
+        "explanation": "'By the time + HTĐ (starts)' đi với mệnh đề chính chia Tương lai hoàn thành (will have completed)."
+      },
+      {
+        "id": "tenses-21-ex4",
+        "type": "multiple-choice",
+        "question": "Our geography teacher told us that the Red River ________ into the Gulf of Tonkin.",
+        "options": ["flows", "flowed", "was flowing", "had flowed"],
+        "answer": "flows",
+        "explanation": "Sự thật địa lý hiển nhiên vẫn đúng ở hiện tại, nên sau 'told us that' giữ nguyên thì Hiện tại đơn (flows)."
+      },
+      {
+        "id": "tenses-21-ex5",
+        "type": "fill-blank",
+        "question": "We ________ (not / see) each other since we finished the summer camp.",
+        "answer": "have not seen",
+        "explanation": "Công thức chuẩn: S + Hiện tại hoàn thành + since + Quá khứ đơn (finished) → have not seen (hoặc haven't seen)."
+      },
+      {
+        "id": "tenses-21-ex6",
+        "type": "fill-blank",
+        "question": "After I ________ (save) the document, I turned off the laptop.",
+        "answer": "had saved",
+        "explanation": "Hành động lưu tài liệu xảy ra trước hành động tắt máy (turned off - QKĐ) → dùng Quá khứ hoàn thành: had saved."
+      },
+      {
+        "id": "tenses-21-ex7",
+        "type": "fill-blank",
+        "question": "Don't leave the classroom until the teacher ________ (dismiss) everyone.",
+        "answer": "dismisses",
+        "explanation": "Sau 'until' chỉ thời gian tương lai dùng Hiện tại đơn; chủ ngữ 'the teacher' ngôi thứ ba số ít → dismisses."
+      },
+      {
+        "id": "tenses-21-ex8",
+        "type": "sentence-order",
+        "question": "Sắp xếp câu phối thì với 'By the time':",
+        "tokens": ["arrived,", "By", "time", "the", "we", "had", "started.", "the", "meeting"],
+        "answer": "By the time we arrived, the meeting had started.",
+        "explanation": "Cấu trúc 'By the time + S + V2/ed, S + had + V3/ed'."
+      }
+    ]
+  },
+  "52": {
+    "id": "52",
+    "titleEn": "Since and For",
+    "titleVi": "Cấu trúc since và for",
+    "category": "Thì",
+    "level": "A2-B1",
+    "summary": "'Since' và 'for' đều chỉ khoảng thời gian hành động diễn ra, nhưng 'since' đi với mốc khởi đầu (kể từ khi) còn 'for' đi với tổng độ dài thời gian (trong khoảng). Hiểu đúng hai từ này giúp chia đúng thì hoàn thành và viết lại câu chính xác.",
+    "signals": [
+      "since + mốc thời gian: since 2020, since Monday, since last month, since 7 a.m., since I was a child",
+      "for + khoảng thời gian: for 3 days, for two weeks, for a long time, for ages, for many years"
+    ],
+    "sections": [
+      {
+        "heading": "1. Cách dùng 'for' + khoảng thời gian",
+        "body": "'For' đứng trước một khoảng/độ dài thời gian để trả lời câu hỏi 'How long?'. Khi hành động bắt đầu trong quá khứ và vẫn kéo dài đến hiện tại, ta dùng Hiện tại hoàn thành hoặc Hiện tại hoàn thành tiếp diễn. Nếu hành động đã chấm dứt hoàn toàn trong quá khứ, vẫn có thể dùng 'for' với Quá khứ đơn.",
+        "formulas": [
+          "S + have/has + (been) + V3/ed / V-ing + for + khoảng thời gian",
+          "S + V2/ed + for + khoảng thời gian (hành động đã kết thúc hẳn)"
+        ],
+        "examples": [
+          {
+            "en": "They have known each other for ten years.",
+            "vi": "Họ đã quen biết nhau được mười năm rồi (hiện vẫn quen)."
+          },
+          {
+            "en": "I have been studying English vocabulary for forty minutes.",
+            "vi": "Tôi đã ngồi học từ vựng tiếng Anh liên tục được bốn mươi phút rồi."
+          },
+          {
+            "en": "My uncle lived in Can Tho for three years before moving to Saigon.",
+            "vi": "Chú tôi từng sống ở Cần Thơ ba năm trước khi chuyển lên Sài Gòn."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'for' với mốc thời gian cụ thể: 'for 2019' hoặc 'for last Tuesday' → sai, phải dùng 'since'.",
+          "Quên 'for' hoặc nhầm dùng 'since' trước 'three hours': 'since three hours' → đúng: 'for three hours' hoặc 'since three hours ago'."
+        ]
+      },
+      {
+        "heading": "2. Cách dùng 'since' + mốc thời gian hoặc mệnh đề",
+        "body": "'Since' đánh dấu điểm khởi đầu trong quá khứ cho đến hiện tại. Sau 'since' có thể là một mốc thời gian (since 2015, since yesterday, since morning) hoặc một mệnh đề chia Quá khứ đơn (since + S + V2/ed). Vế chính đi kèm luôn chia Hiện tại hoàn thành (hoặc HTHTTD).",
+        "formulas": [
+          "S + have/has + V3/ed + since + mốc thời gian",
+          "S + have/has + V3/ed + since + S + V2/ed"
+        ],
+        "examples": [
+          {
+            "en": "We haven't met each other since last Tet.",
+            "vi": "Chúng tôi chưa gặp lại nhau kể từ Tết năm ngoái."
+          },
+          {
+            "en": "Her pronunciation has improved a lot since she joined the speaking club.",
+            "vi": "Phát âm của cô ấy tiến bộ rất nhiều kể từ khi tham gia câu lạc bộ nói."
+          },
+          {
+            "en": "He has worked from home since 2021.",
+            "vi": "Anh ấy đã làm việc tại nhà từ năm 2021."
+          }
+        ],
+        "commonMistakes": [
+          "Chia Hiện tại hoàn thành ở cả mệnh đề sau 'since': 'since I have arrived' → đúng: 'since I arrived'.",
+          "Dùng Quá khứ đơn cho mệnh đề chính khi muốn nói việc kéo dài tới hiện tại: 'I lived here since 2020' → đúng: 'I have lived here since 2020'."
+        ]
+      },
+      {
+        "heading": "3. Cấu trúc biến đổi câu với 'It is / It has been ... since'",
+        "body": "Trong bài tập viết lại câu, cấu trúc 'It is / has been + khoảng thời gian + since + S + (last) + V2/ed' thường được dùng để chuyển đổi qua lại với Hiện tại hoàn thành phủ định hoặc Quá khứ đơn với 'last / ago'.",
+        "formulas": [
+          "It is / has been + khoảng thời gian + since + S + (last) + V2/ed",
+          "⇔ S + have/has + not + V3/ed + for + khoảng thời gian",
+          "⇔ S + last + V2/ed + ... + khoảng thời gian + ago"
+        ],
+        "examples": [
+          {
+            "en": "It is two years since I last visited Da Lat.",
+            "vi": "Đã hai năm rồi kể từ lần cuối tôi đi Đà Lạt."
+          },
+          {
+            "en": "I haven't visited Da Lat for two years.",
+            "vi": "Tôi đã không đi Đà Lạt được hai năm rồi."
+          },
+          {
+            "en": "I last visited Da Lat two years ago.",
+            "vi": "Lần cuối tôi đi Đà Lạt là cách đây hai năm."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng thì hiện tại hoàn thành phủ định sau 'since' trong mẫu câu này: 'It is two years since I haven't seen him' → đúng: 'It is two years since I last saw him'."
+        ]
+      },
+      {
+        "heading": "4. Phân biệt since, for, during, ago và from...to",
+        "body": "Người học hay nhầm 'for' với 'during' và 'ago'. 'During' đi với danh từ chỉ sự kiện/giai đoạn (during the summer, during the meeting) để nói việc xảy ra trong thời gian đó; 'ago' đứng sau khoảng thời gian và dùng với Quá khứ đơn; 'from ... to' chỉ hai đầu mốc đóng kín.",
+        "formulas": [
+          "for + số đếm / khoảng thời gian (for two weeks)",
+          "during + danh từ chỉ giai đoạn/sự kiện (during the holiday)",
+          "khoảng thời gian + ago → đi với Quá khứ đơn"
+        ],
+        "examples": [
+          {
+            "en": "Please turn off your phone during the exam.",
+            "vi": "Vui lòng tắt điện thoại trong suốt giờ thi."
+          },
+          {
+            "en": "I moved to this city five years ago.",
+            "vi": "Tôi chuyển đến thành phố này cách đây năm năm."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'during three hours' thay cho 'for three hours' khi nói tổng thời lượng kéo dài."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Khi kết hợp với 'ago', 'since' có thể đứng trước cụm có 'ago' để biến khoảng thời gian thành mốc khởi đầu (ví dụ: 'since two weeks ago' = kể từ hai tuần trước).",
+      "Trong văn phong trang trọng hoặc câu nhấn mạnh nguyên nhân, 'since' còn mang nghĩa 'bởi vì' (Since it was raining, we stayed home) — cần đọc ngữ cảnh để không nhầm với nghĩa thời gian."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Since",
+      "rightLabel": "For",
+      "rows": [
+        {
+          "aspect": "Ý nghĩa",
+          "left": "Kể từ một mốc khởi đầu trong quá khứ",
+          "right": "Trong suốt một khoảng thời gian"
+        },
+        {
+          "aspect": "Thành phần theo sau",
+          "left": "Mốc thời gian (2020, Monday) hoặc mệnh đề QKĐ",
+          "right": "Khoảng thời gian (3 hours, 5 years, a long time)"
+        },
+        {
+          "aspect": "Câu hỏi tương ứng",
+          "left": "Since when...?",
+          "right": "How long...?"
+        },
+        {
+          "aspect": "Ví dụ",
+          "left": "She has lived here since 2018.",
+          "right": "She has lived here for six years."
+        }
+      ]
+    },
+    "relatedTopics": [1, 21, 56, 73],
+    "exercises": [
+      {
+        "id": "tenses-52-ex1",
+        "type": "multiple-choice",
+        "question": "Lan has collected English idioms ________ more than two years.",
+        "options": ["since", "for", "during", "ago"],
+        "answer": "for",
+        "explanation": "'More than two years' là một khoảng thời gian (độ dài), nên dùng 'for'."
+      },
+      {
+        "id": "tenses-52-ex2",
+        "type": "multiple-choice",
+        "question": "My brother has worked as an engineer ________ he graduated in 2021.",
+        "options": ["for", "since", "during", "while"],
+        "answer": "since",
+        "explanation": "Theo sau là một mệnh đề Quá khứ đơn ('he graduated in 2021') đánh dấu mốc khởi đầu → dùng 'since'."
+      },
+      {
+        "id": "tenses-52-ex3",
+        "type": "multiple-choice",
+        "question": "I haven't heard any news from Nam ________ last October.",
+        "options": ["for", "ago", "since", "in"],
+        "answer": "since",
+        "explanation": "'Last October' là mốc thời gian xác định → dùng 'since'."
+      },
+      {
+        "id": "tenses-52-ex4",
+        "type": "multiple-choice",
+        "question": "Nobody spoke a word ________ the final presentation.",
+        "options": ["since", "for", "during", "ago"],
+        "answer": "during",
+        "explanation": "'The final presentation' là danh từ chỉ sự kiện → dùng 'during'."
+      },
+      {
+        "id": "tenses-52-ex5",
+        "type": "fill-blank",
+        "question": "It has been three months since I last ________ (visit) my grandparents.",
+        "answer": "visited",
+        "explanation": "Mẫu câu 'It is / has been + time + since + S + last + V2/ed' → động từ chia Quá khứ đơn: visited."
+      },
+      {
+        "id": "tenses-52-ex6",
+        "type": "fill-blank",
+        "question": "We ________ (wait) at the station for forty minutes, and the bus still hasn't come.",
+        "answer": "have been waiting",
+        "explanation": "Hành động chờ đợi liên tục tới hiện tại với 'for forty minutes' → Hiện tại hoàn thành tiếp diễn: have been waiting (hoặc have waited)."
+      },
+      {
+        "id": "tenses-52-ex7",
+        "type": "fill-blank",
+        "question": "They first met each other five years ________.",
+        "answer": "ago",
+        "explanation": "Đứng cuối cụm thời gian với động từ Quá khứ đơn 'met' → dùng 'ago'."
+      },
+      {
+        "id": "tenses-52-ex8",
+        "type": "sentence-order",
+        "question": "Sắp xếp thành câu hoàn chỉnh với 'since':",
+        "tokens": ["since", "has", "rained", "It", "morning.", "this"],
+        "answer": "It has rained since this morning.",
+        "explanation": "'this morning' là mốc thời gian khởi đầu nên dùng 'since' cùng Hiện tại hoàn thành."
+      }
+    ]
+  },
+  "56": {
+    "id": "56",
+    "titleEn": "Using 'So Far'",
+    "titleVi": "Cấu trúc so far",
+    "category": "Thì",
+    "level": "B1",
+    "summary": "Cụm trạng từ 'so far' có nghĩa là 'cho đến nay / tính tới lúc này', là dấu hiệu đặc trưng của thì Hiện tại hoàn thành để tổng kết kết quả đạt được tính từ quá khứ đến thời điểm hiện tại.",
+    "signals": [
+      "so far, up to now, until now, up to the present",
+      "Thường đi cùng số lượng, tiến độ hoặc câu hỏi 'How many / How much ... so far?'"
+    ],
+    "sections": [
+      {
+        "heading": "1. Ý nghĩa và thì sử dụng với 'so far'",
+        "body": "'So far' nhấn mạnh kết quả hoặc tiến độ tính đến thời điểm hiện tại, hàm ý sự việc vẫn có thể tiếp tục hoặc thay đổi thêm trong tương lai. Vì nối khoảng thời gian từ quá khứ tới ngay lúc nói, câu chứa 'so far' thường chia Hiện tại hoàn thành (hoặc Hiện tại hoàn thành tiếp diễn nếu nhấn mạnh sự liên tục).",
+        "formulas": [
+          "S + have/has + V3/ed + ... + so far.",
+          "So far, S + have/has + V3/ed + ..."
+        ],
+        "examples": [
+          {
+            "en": "So far, we have learned twenty irregular verbs.",
+            "vi": "Cho đến nay, chúng tôi đã học được hai mươi động từ bất quy tắc."
+          },
+          {
+            "en": "How many pages have you read so far?",
+            "vi": "Tính tới lúc này bạn đã đọc được bao nhiêu trang rồi?"
+          },
+          {
+            "en": "Everything has gone smoothly so far.",
+            "vi": "Mọi thứ cho đến giờ vẫn diễn ra suôn sẻ."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng thì Quá khứ đơn hoặc Hiện tại đơn với 'so far' khi muốn tổng kết kết quả tới hiện tại: 'So far, I read 3 chapters' (ý hiện tại) → đúng: 'So far, I have read 3 chapters'."
+        ]
+      },
+      {
+        "heading": "2. Vị trí của 'so far' và các cụm đồng nghĩa",
+        "body": "'So far' linh hoạt nhất khi đặt ở cuối câu hoặc đầu câu (có dấu phẩy ngăn cách ở đầu câu), đôi khi đứng giữa câu sau trợ động từ để nhấn mạnh nhẹ. Các cụm đồng nghĩa gồm 'up to now', 'until now', 'up to the present'.",
+        "formulas": [
+          "Đầu câu: So far, + S + have/has + V3/ed ...",
+          "Cuối câu: S + have/has + V3/ed + ... + so far.",
+          "Đồng nghĩa: up to now = until now = so far"
+        ],
+        "examples": [
+          {
+            "en": "We haven't received any complaints so far.",
+            "vi": "Cho đến nay chúng tôi chưa nhận được lời phàn nàn nào."
+          },
+          {
+            "en": "So far this month, the weather has been quite mild.",
+            "vi": "Tính từ đầu tháng tới giờ, thời tiết khá ôn hòa."
+          },
+          {
+            "en": "Up to now, the team has completed three out of five stages.",
+            "vi": "Cho tới lúc này, cả nhóm đã hoàn tất ba trên năm giai đoạn."
+          }
+        ],
+        "commonMistakes": [
+          "Đặt 'so far' chen giữa động từ và tân ngữ trực tiếp một cách gượng gạo: 'I have read so far five stories' → đúng: 'I have read five stories so far'."
+        ]
+      },
+      {
+        "heading": "3. Phân biệt 'so far' với 'already', 'yet' và nghĩa chỉ khoảng cách",
+        "body": "'So far' tổng kết tiến độ tạm thời ('tới lúc này đã được chừng này'); 'already' nhấn mạnh việc xong sớm hơn dự kiến; 'yet' dùng trong phủ định/nghi vấn ('vẫn chưa / đã ... chưa'). Ngoài ra, đừng nhầm 'so far' (tới nay) với 'so far away' (xa tít tắp) hay 'as far as I know' (theo như tôi biết).",
+        "formulas": [
+          "so far = tiến độ tính tới hiện tại (có thể tăng thêm)",
+          "so far (away) = quá xa về khoảng cách địa lý",
+          "as far as I know = theo như tôi được biết"
+        ],
+        "examples": [
+          {
+            "en": "She has finished five exercises so far, and she plans to do three more.",
+            "vi": "Cho đến giờ cô ấy đã làm xong năm bài tập, và dự định làm thêm ba bài nữa."
+          },
+          {
+            "en": "Why did you park the car so far from the entrance?",
+            "vi": "Sao bạn lại đỗ xe xa lối vào đến thế?"
+          }
+        ],
+        "commonMistakes": [
+          "Nhầm cấu trúc 'as far as' (theo như) thành 'so far as' hoặc dịch nhầm 'so far' thành 'rất xa' trong câu Hiện tại hoàn thành."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Trong văn kể chuyện ở quá khứ, 'so far' đôi khi đi với Quá khứ hoàn thành (hoặc được thay bằng 'up to that point / until then') để nói 'cho tới thời điểm quá khứ đó'.",
+      "Trong câu phủ định, 'so far' hoàn toàn tự nhiên: 'It hasn't rained so far this week' (Tuần này tới giờ vẫn chưa mưa)."
+    ],
+    "comparisonTable": {
+      "leftLabel": "So far",
+      "rightLabel": "Yet",
+      "rows": [
+        {
+          "aspect": "Loại câu sử dụng",
+          "left": "Khẳng định, phủ định và câu hỏi số lượng",
+          "right": "Chủ yếu phủ định và câu hỏi Yes/No"
+        },
+        {
+          "aspect": "Sắc thái nghĩa",
+          "left": "Tổng kết tiến độ tính từ đầu cho tới hiện tại",
+          "right": "Sự việc được mong chờ xảy ra nhưng đến giờ chưa xong"
+        },
+        {
+          "aspect": "Ví dụ",
+          "left": "We have saved $200 so far.",
+          "right": "We haven't bought the ticket yet."
+        }
+      ]
+    },
+    "relatedTopics": [1, 52, 73],
+    "exercises": [
+      {
+        "id": "tenses-56-ex1",
+        "type": "multiple-choice",
+        "question": "So far this week, I ________ four bilingual short stories.",
+        "options": ["read", "have read", "am reading", "will read"],
+        "answer": "have read",
+        "explanation": "'So far this week' tổng kết kết quả từ đầu tuần đến hiện tại → dùng Hiện tại hoàn thành (have read)."
+      },
+      {
+        "id": "tenses-56-ex2",
+        "type": "multiple-choice",
+        "question": "How many new words ________ you memorized so far?",
+        "options": ["did", "do", "have", "are"],
+        "answer": "have",
+        "explanation": "Câu hỏi Hiện tại hoàn thành với 'so far': How many + N + have/has + S + V3/ed + so far?"
+      },
+      {
+        "id": "tenses-56-ex3",
+        "type": "multiple-choice",
+        "question": "________, the new offline learning app has received positive feedback.",
+        "options": ["So far", "Yesterday", "Next month", "Ago"],
+        "answer": "So far",
+        "explanation": "Mệnh đề dùng Hiện tại hoàn thành 'has received', cụm đứng đầu câu hợp nghĩa nhất là 'So far'."
+      },
+      {
+        "id": "tenses-56-ex4",
+        "type": "fill-blank",
+        "question": "She ________ (not / make) any spelling mistakes in her essay so far.",
+        "answer": "has not made",
+        "explanation": "Chủ ngữ 'She' ở câu phủ định Hiện tại hoàn thành với 'so far' → has not made (hoặc hasn't made)."
+      },
+      {
+        "id": "tenses-56-ex5",
+        "type": "fill-blank",
+        "question": "Up to ________, our class has raised enough money for twenty new books.",
+        "answer": "now",
+        "explanation": "Cụm cố định đồng nghĩa với 'so far' là 'up to now' (cho đến nay)."
+      },
+      {
+        "id": "tenses-56-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp thành câu hoàn chỉnh với 'so far':",
+        "tokens": ["gone", "Everything", "far.", "well", "so", "has"],
+        "answer": "Everything has gone well so far.",
+        "explanation": "Chủ ngữ 'Everything' đi với trợ động từ số ít 'has' + V3 'gone' + trạng từ 'well' + 'so far'."
+      }
+    ]
+  },
+  "73": {
+    "id": "73",
+    "titleEn": "Tense Signals and Usage Guide",
+    "titleVi": "Dấu hiệu nhận biết và cách sử dụng các thì",
+    "category": "Thì",
+    "level": "A2-B2",
+    "summary": "Hệ thống đầy đủ các từ khóa nhận biết (time markers) và mẹo xử lý bẫy ngữ cảnh cho cả 12 thì tiếng Anh, giúp chọn thì nhanh và chính xác trong giao tiếp lẫn bài kiểm tra.",
+    "signals": [
+      "Hiện tại: always, every day | now, at the moment | just, already, yet, since, for, so far",
+      "Quá khứ: yesterday, ago, last ... | at + giờ + yesterday, while | before, after, by the time + QKĐ",
+      "Tương lai: tomorrow, next ... | at + giờ + tomorrow | by + mốc tương lai"
+    ],
+    "sections": [
+      {
+        "heading": "1. Bộ dấu hiệu nhóm thì Hiện tại",
+        "body": "Quan sát trạng từ đi kèm để phân biệt thói quen (HTĐ), sự việc đang diễn ra (HTTD) và sự việc nối từ quá khứ tới hiện tại (HTHT / HTHTTD).",
+        "formulas": [
+          "Hiện tại đơn: always, usually, often, sometimes, rarely, never, every day/week, once a week",
+          "Hiện tại tiếp diễn: now, right now, at the moment, at present, today, this week, Look!, Listen!",
+          "Hiện tại hoàn thành: just, already, yet, ever, never, recently, lately, so far, since, for, It is the first time..."
+        ],
+        "examples": [
+          {
+            "en": "This is the first time I have tasted authentic Hue beef noodle soup.",
+            "vi": "Đây là lần đầu tiên tôi được thưởng thức món bún bò Huế chuẩn vị."
+          },
+          {
+            "en": "Listen! The neighbors are practicing a new song.",
+            "vi": "Nghe kìa! Hàng xóm đang tập một bài hát mới."
+          },
+          {
+            "en": "He rarely drinks iced tea in the winter.",
+            "vi": "Anh ấy hiếm khi uống trà đá vào mùa đông."
+          }
+        ],
+        "commonMistakes": [
+          "Thấy 'since' hoặc 'for' nhưng lại chọn Hiện tại đơn thay vì Hiện tại hoàn thành.",
+          "Quên mẫu 'This is the first/second time + S + have/has + V3/ed'."
+        ]
+      },
+      {
+        "heading": "2. Bộ dấu hiệu nhóm thì Quá khứ",
+        "body": "Cần phân biệt giữa mốc quá khứ thông thường (QKĐ), mốc giờ cụ thể trong quá khứ (QKTD) và mốc quá khứ làm điểm đối chiếu trước–sau (QKHT / QKHTTD).",
+        "formulas": [
+          "Quá khứ đơn: yesterday, ... ago, last night/week/year, in + năm quá khứ (in 2015), when I was young",
+          "Quá khứ tiếp diễn: at 8 p.m. yesterday, at this time last Sunday, all day yesterday, while",
+          "Quá khứ hoàn thành: before, after, by the time + QKĐ, prior to + mốc quá khứ, until + QKĐ"
+        ],
+        "examples": [
+          {
+            "en": "At 10 a.m. last Saturday, we were planting trees in the schoolyard.",
+            "vi": "Vào 10 giờ sáng thứ Bảy tuần trước, chúng tôi đang trồng cây ở sân trường."
+          },
+          {
+            "en": "By 2018, she had published two bilingual workbooks.",
+            "vi": "Tính đến trước năm 2018, cô ấy đã xuất bản xong hai cuốn sách bài tập song ngữ."
+          },
+          {
+            "en": "They moved to Quy Nhon four years ago.",
+            "vi": "Họ chuyển đến Quy Nhơn cách đây bốn năm."
+          }
+        ],
+        "commonMistakes": [
+          "Thấy 'in 2018' chọn QKHT dù câu không hề có ý 'trước năm 2018' (in 2018 dùng QKĐ; by 2018 mới dùng QKHT)."
+        ]
+      },
+      {
+        "heading": "3. Bộ dấu hiệu nhóm thì Tương lai",
+        "body": "Chú ý giới từ đứng trước mốc tương lai: không có giờ cụ thể dùng Tương lai đơn/Gần; có 'at + giờ' dùng Tương lai tiếp diễn; có 'by + mốc tương lai' dùng Tương lai hoàn thành (hoặc TLHTTD nếu kèm 'for + khoảng thời gian').",
+        "formulas": [
+          "Tương lai đơn: tomorrow, next week/year, soon, tonight, I think / hope / expect / promise",
+          "Tương lai tiếp diễn: at this time tomorrow, at 9 a.m. next Tuesday, all next week",
+          "Tương lai hoàn thành: by tomorrow, by next month, by the end of ..., before + S + V(HTĐ)"
+        ],
+        "examples": [
+          {
+            "en": "At this time next week, I will be sitting on the beach in Nha Trang.",
+            "vi": "Vào giờ này tuần sau, tôi sẽ đang ngồi trên bãi biển ở Nha Trang."
+          },
+          {
+            "en": "I hope the package will arrive before noon.",
+            "vi": "Tôi hy vọng kiện hàng sẽ tới trước trưa."
+          },
+          {
+            "en": "By midnight, they will have finished decorating the hall.",
+            "vi": "Trước nửa đêm, họ sẽ trang trí xong hội trường."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng Tương lai đơn thay cho Tương lai hoàn thành khi câu có cụm 'by the end of next week'."
+        ]
+      },
+      {
+        "heading": "4. Bốn bẫy dấu hiệu trùng lặp dễ mất điểm",
+        "body": "Một số từ khóa có thể xuất hiện ở nhiều thì khác nhau tùy ngữ cảnh: (1) 'always' đi với HTĐ cho thói quen tốt/trung tính, nhưng đi với HTTD để phàn nàn; (2) 'for' đi với HTHT nếu còn tiếp diễn, nhưng đi với QKĐ nếu đã chấm dứt; (3) 'this morning / today' chia HTĐ/HTTD nếu buổi sáng chưa hết, chia QKĐ nếu đã sang chiều/tối; (4) 'by' quá khứ dùng QKHT, 'by' tương lai dùng TLHT.",
+        "formulas": [
+          "always + HTĐ (thói quen) ≠ always + HTTD (phàn nàn)",
+          "by + mốc quá khứ (QKHT) ≠ by + mốc tương lai (TLHT)",
+          "this morning (còn trong buổi sáng → HTHT) ≠ (đã qua buổi sáng → QKĐ)"
+        ],
+        "examples": [
+          {
+            "en": "He is always leaving his wet umbrella on the sofa! (Phàn nàn)",
+            "vi": "Cậu ấy cứ vứt chiếc ô ướt lên ghế sofa mãi thôi! (Khó chịu)"
+          },
+          {
+            "en": "Have you seen Mai this morning? (Vẫn đang là buổi sáng)",
+            "vi": "Sáng nay bạn có gặp Mai không?"
+          },
+          {
+            "en": "Did you see Mai this morning? (Hỏi vào buổi chiều hoặc tối)",
+            "vi": "Sáng nay bạn có gặp Mai không?"
+          }
+        ],
+        "commonMistakes": [
+          "Học vẹt 'thấy always là chia Hiện tại đơn' mà không đọc sắc thái phàn nàn hoặc bối cảnh quá khứ ('When I was a kid, I always walked to school')."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Cấu trúc 'It is the first / second / best time + S + have/has + V3/ed' luôn chia Hiện tại hoàn thành ở mệnh đề sau.",
+      "Với 'Recently / Lately': Hiện tại hoàn thành là lựa chọn chuẩn trong câu khẳng định, phủ định và nghi vấn; đôi khi Quá khứ đơn cũng gặp trong tiếng Anh-Mỹ nhưng không dùng được với Hiện tại đơn."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Always + Hiện tại đơn",
+      "rightLabel": "Always + Hiện tại tiếp diễn",
+      "rows": [
+        {
+          "aspect": "Sắc thái",
+          "left": "Thói quen bình thường, sự thật lặp lại",
+          "right": "Lời phàn nàn, bực bội vì lặp lại quá mức"
+        },
+        {
+          "aspect": "Công thức",
+          "left": "S + always + V(s/es)",
+          "right": "S + am/is/are + always + V-ing"
+        },
+        {
+          "aspect": "Ví dụ",
+          "left": "She always arrives at 7:30 a.m.",
+          "right": "She is always forgetting her keys!"
+        }
+      ]
+    },
+    "relatedTopics": [1, 21, 52, 56],
+    "exercises": [
+      {
+        "id": "tenses-73-ex1",
+        "type": "multiple-choice",
+        "question": "This is the second time he ________ his smartphone this month.",
+        "options": ["loses", "lost", "has lost", "is losing"],
+        "answer": "has lost",
+        "explanation": "Mẫu 'This is the first/second time + S + have/has + V3/ed' yêu cầu Hiện tại hoàn thành (has lost)."
+      },
+      {
+        "id": "tenses-73-ex2",
+        "type": "multiple-choice",
+        "question": "Why are you ________ leaving dirty dishes in the sink? It's really annoying!",
+        "options": ["never", "always", "yesterday", "already"],
+        "answer": "always",
+        "explanation": "Sắc thái phàn nàn ('It's really annoying!') dùng Hiện tại tiếp diễn kết hợp với 'always'."
+      },
+      {
+        "id": "tenses-73-ex3",
+        "type": "multiple-choice",
+        "question": "By 2015, the town ________ two new public libraries.",
+        "options": ["built", "has built", "had built", "will have built"],
+        "answer": "had built",
+        "explanation": "'By 2015' = trước một mốc thời gian trong quá khứ → dùng Quá khứ hoàn thành (had built)."
+      },
+      {
+        "id": "tenses-73-ex4",
+        "type": "multiple-choice",
+        "question": "At 10 a.m. tomorrow, our manager ________ a presentation to the clients.",
+        "options": ["gives", "will give", "will be giving", "will have given"],
+        "answer": "will be giving",
+        "explanation": "'At 10 a.m. tomorrow' là giờ cụ thể ở tương lai (hành động đang diễn ra tại thời điểm đó) → Tương lai tiếp diễn (will be giving)."
+      },
+      {
+        "id": "tenses-73-ex5",
+        "type": "multiple-choice",
+        "question": "Have you finished reading the article ________?",
+        "options": ["already", "yet", "ago", "yesterday"],
+        "answer": "yet",
+        "explanation": "Cuối câu hỏi Yes/No ở thì Hiện tại hoàn thành dùng 'yet' ('đã ... chưa?')."
+      },
+      {
+        "id": "tenses-73-ex6",
+        "type": "fill-blank",
+        "question": "Look at the dark clouds! I think it ________ (rain) in a few minutes.",
+        "answer": "is going to rain",
+        "explanation": "Dự đoán tương lai có bằng chứng rõ rệt ngay trước mắt ('Look at the dark clouds!') → dùng 'be going to': is going to rain."
+      },
+      {
+        "id": "tenses-73-ex7",
+        "type": "fill-blank",
+        "question": "When I was in primary school, I always ________ (walk) to school with my neighbor.",
+        "answer": "walked",
+        "explanation": "Mặc dù có 'always', nhưng vế đầu 'When I was in primary school' đặt bối cảnh ở quá khứ đã chấm dứt → chia Quá khứ đơn: walked."
+      },
+      {
+        "id": "tenses-73-ex8",
+        "type": "fill-blank",
+        "question": "By next Friday, the students ________ (submit) all their assignments.",
+        "answer": "will have submitted",
+        "explanation": "'By next Friday' là mốc hoàn tất trước một thời điểm tương lai → Tương lai hoàn thành: will have submitted."
+      },
+      {
+        "id": "tenses-73-ex9",
+        "type": "sentence-order",
+        "question": "Sắp xếp câu nhận biết dấu hiệu thì Hiện tại hoàn thành:",
+        "tokens": ["just", "the", "We", "finished", "lesson.", "have"],
+        "answer": "We have just finished the lesson.",
+        "explanation": "Trạng từ 'just' đứng giữa trợ động từ 'have' và động từ V3/ed 'finished'."
+      },
+      {
+        "id": "tenses-73-ex10",
+        "type": "sentence-order",
+        "question": "Sắp xếp câu phối dấu hiệu thì Quá khứ tiếp diễn:",
+        "tokens": ["at", "yesterday.", "studying", "was", "8 p.m.", "She"],
+        "answer": "She was studying at 8 p.m. yesterday.",
+        "explanation": "'at 8 p.m. yesterday' là mốc giờ cụ thể trong quá khứ nên dùng 'was studying'."
+      }
+    ]
+  }
+}

@@ -1,0 +1,177 @@
+[
+  {
+    "id": "pos-1",
+    "order": 1,
+    "title": "Bảng động từ bất quy tắc",
+    "subtitle": "Irregular Verbs Reference",
+    "linkToIrregular": true,
+    "explanation": "Tổng hợp 360 động từ bất quy tắc thông dụng (V1 – nguyên mẫu, V2 – quá khứ đơn, V3 – quá khứ phân từ) kèm nghĩa tiếng Việt và phát âm chuẩn. Nhấn nút bên dưới để mở toàn bộ bảng tra cứu.",
+    "examples": [
+      { "en": "go → went → gone (đi)", "vi": "She went to Hanoi yesterday.", "focusWord": "went" },
+      { "en": "write → wrote → written (viết)", "vi": "He has written three books.", "focusWord": "written" },
+      { "en": "see → saw → seen (nhìn thấy)", "vi": "Have you seen my notebook?", "focusWord": "seen" }
+    ]
+  },
+  {
+    "id": "pos-2",
+    "order": 2,
+    "title": "Danh từ (Nouns)",
+    "subtitle": "Đếm được, không đếm được & quy tắc số nhiều",
+    "explanation": "Danh từ dùng để gọi tên người, vật, địa điểm hoặc khái niệm. Danh từ đếm được (countable) có dạng số ít và số nhiều (thêm -s/-es, hoặc bất quy tắc như child → children, tooth → teeth). Danh từ không đếm được (uncountable: water, advice, information, luggage) không dùng với a/an và luôn chia động từ số ít.",
+    "patterns": [
+      { "rule": "Danh từ tận cùng -s, -sh, -ch, -x, -z → thêm -es", "examples": ["boxes", "watches", "buses"] },
+      { "rule": "Phụ âm + y → đổi y thành -ies", "examples": ["cities", "stories", "babies"] },
+      { "rule": "Tận cùng -f/-fe → thường đổi thành -ves", "examples": ["leaves", "knives", "wolves"] },
+      { "rule": "Danh từ số nhiều bất quy tắc", "examples": ["children", "men", "women", "feet", "mice"] }
+    ],
+    "examples": [
+      { "en": "She gave me useful advice before the exam.", "vi": "Cô ấy cho tôi lời khuyên hữu ích trước kỳ thi (advice không đếm được).", "focusWord": "advice" },
+      { "en": "Two children are playing in the garden.", "vi": "Hai đứa trẻ đang chơi trong vườn (số nhiều bất quy tắc).", "focusWord": "children" },
+      { "en": "Please put these books into the boxes.", "vi": "Vui lòng đặt những quyển sách này vào các hộp.", "focusWord": "boxes" }
+    ]
+  },
+  {
+    "id": "pos-3",
+    "order": 3,
+    "title": "Động từ (Verbs)",
+    "subtitle": "Khiếm khuyết, trợ động từ, nội động từ & ngoại động từ",
+    "explanation": "Động từ diễn tả hành động hoặc trạng thái. Động từ khiếm khuyết (can, could, may, might, must, should) đi với V nguyên mẫu. Trợ động từ (be, do, have) hỗ trợ chia thì, phủ định và nghi vấn. Ngoại động từ (transitive: buy, make, love) cần tân ngữ trực tiếp, còn nội động từ (intransitive: sleep, arrive, laugh) không cần tân ngữ.",
+    "patterns": [
+      { "rule": "Modal verbs + V nguyên mẫu (không chia -s/-ed)", "examples": ["must go", "should study", "might rain"] },
+      { "rule": "Auxiliary verbs (be / do / have)", "examples": ["do not know", "have finished", "is working"] },
+      { "rule": "Transitive vs. Intransitive", "examples": ["read a book", "arrive early", "sleep peacefully"] }
+    ],
+    "examples": [
+      { "en": "You should review new vocabulary every day.", "vi": "Bạn nên ôn lại từ vựng mới mỗi ngày (should là động từ khiếm khuyết).", "focusWord": "should" },
+      { "en": "The train arrived at six o'clock.", "vi": "Chuyến tàu đã đến lúc 6 giờ (arrived là nội động từ, không cần tân ngữ).", "focusWord": "arrived" },
+      { "en": "He bought a fresh loaf of bread.", "vi": "Anh ấy đã mua một ổ bánh mì tươi (bought là ngoại động từ).", "focusWord": "bought" }
+    ]
+  },
+  {
+    "id": "pos-4",
+    "order": 4,
+    "title": "Tính từ (Adjectives)",
+    "subtitle": "Vị trí & phân biệt đuôi -ed / -ing",
+    "explanation": "Tính từ bổ nghĩa cho danh từ hoặc đại từ. Tính từ thường đứng trước danh từ (a bright room) hoặc sau động từ nối như be, seem, feel, look (feel tired). Đuôi -ing mô tả bản chất sự vật/sự việc gây ra cảm xúc, còn đuôi -ed diễn tả cảm xúc của người hoặc sinh vật.",
+    "patterns": [
+      { "rule": "Tính từ -ing (gây ra cảm giác)", "examples": ["interesting", "boring", "exciting", "tiring"] },
+      { "rule": "Tính từ -ed (cảm thấy như thế nào)", "examples": ["interested", "bored", "excited", "tired"] },
+      { "rule": "Trật tự OSASCOMP trước danh từ", "examples": ["a lovely small old wooden box"] }
+    ],
+    "examples": [
+      { "en": "The documentary was very interesting.", "vi": "Bộ phim tài liệu rất thú vị (tính chất của bộ phim).", "focusWord": "interesting" },
+      { "en": "I am interested in learning English history.", "vi": "Tôi hứng thú với việc học lịch sử nước Anh (cảm xúc của tôi).", "focusWord": "interested" },
+      { "en": "She wore a beautiful silk scarf.", "vi": "Cô ấy quàng một chiếc khăn lụa đẹp.", "focusWord": "beautiful" }
+    ]
+  },
+  {
+    "id": "pos-5",
+    "order": 5,
+    "title": "Trạng từ (Adverbs)",
+    "subtitle": "Vị trí & các loại trạng từ thường gặp",
+    "explanation": "Trạng từ bổ nghĩa cho động từ, tính từ, trạng từ khác hoặc cả câu. Gồm: trạng từ chỉ cách thức (carefully, fast), tần suất (always, often), thời gian (yesterday, now), nơi chốn (here, outside) và mức độ (very, quite). Trạng từ tần suất thường đứng trước động từ thường và sau động từ 'to be'.",
+    "patterns": [
+      { "rule": "Cách thức (Manner) – thường đứng cuối câu", "examples": ["carefully", "fluently", "well"] },
+      { "rule": "Tần suất (Frequency) – trước V thường, sau 'to be'", "examples": ["always", "usually", "seldom", "never"] },
+      { "rule": "Mức độ (Degree) – đứng trước Adj/Adv", "examples": ["extremely", "quite", "nearly"] }
+    ],
+    "examples": [
+      { "en": "She speaks English fluently.", "vi": "Cô ấy nói tiếng Anh lưu loát (trạng từ cách thức).", "focusWord": "fluently" },
+      { "en": "They always arrive on time.", "vi": "Họ luôn đến đúng giờ (trạng từ tần suất đứng trước V thường).", "focusWord": "always" },
+      { "en": "This exercise is surprisingly easy.", "vi": "Bài tập này dễ một cách đáng ngạc nhiên.", "focusWord": "surprisingly" }
+    ]
+  },
+  {
+    "id": "pos-6",
+    "order": 6,
+    "title": "Giới từ (Prepositions)",
+    "subtitle": "Định nghĩa, cách dùng & các nhóm giới từ chính",
+    "explanation": "Giới từ liên kết danh từ/cụm danh từ hoặc V-ing với các thành phần khác để chỉ thời gian (at, on, in, since, for), nơi chốn (in, on, at, under, between), phương hướng (to, into, across) hoặc mục đích/phương tiện (by, with, for). Sau giới từ luôn là danh từ, đại từ tân ngữ hoặc V-ing.",
+    "patterns": [
+      { "rule": "Thời gian: at (giờ) · on (ngày/thứ) · in (tháng/năm/buổi)", "examples": ["at 7 a.m.", "on Monday", "in May"] },
+      { "rule": "Nơi chốn: at (điểm) · on (bề mặt) · in (không gian kín)", "examples": ["at the door", "on the desk", "in the room"] },
+      { "rule": "Giới từ + V-ing", "examples": ["interested in reading", "good at cooking"] }
+    ],
+    "examples": [
+      { "en": "Our meeting starts at nine on Friday morning.", "vi": "Cuộc họp bắt đầu lúc 9 giờ sáng thứ Sáu.", "focusWord": "Friday" },
+      { "en": "The keys are lying on the kitchen table.", "vi": "Chìa khóa đang nằm trên bàn bếp.", "focusWord": "kitchen" },
+      { "en": "Thank you for helping me with my project.", "vi": "Cảm ơn bạn đã giúp tôi làm dự án.", "focusWord": "project" }
+    ]
+  },
+  {
+    "id": "pos-7",
+    "order": 7,
+    "title": "Quy tắc trọng âm (Word Stress)",
+    "subtitle": "10 quy tắc trọng âm phổ biến nhất",
+    "explanation": "Đặt đúng trọng âm giúp nói tiếng Anh tự nhiên và nghe rõ hơn. Dưới đây là 10 quy tắc cốt lõi áp dụng cho danh từ, động từ, tính từ 2 âm tiết và các hậu tố phổ biến.",
+    "patterns": [
+      { "rule": "1. Danh từ & tính từ 2 âm tiết: thường nhấn âm 1", "examples": ["'table", "'happy", "'center"] },
+      { "rule": "2. Động từ 2 âm tiết: thường nhấn âm 2", "examples": ["be'gin", "de'cide", "in'vite"] },
+      { "rule": "3. Đuôi -tion, -sion, -ic, -ical: nhấn ngay trước hậu tố", "examples": ["infor'mation", "eco'nomic", "de'cision"] },
+      { "rule": "4. Đuôi -ity, -ety, -graphy, -logy: nhấn âm thứ 3 từ cuối lên", "examples": ["u'niversity", "bi'ology", "pho'tography"] },
+      { "rule": "5. Đuôi -ee, -eer, -ese, -oo, -ique: nhấn chính âm tiết đó", "examples": ["emplo'yee", "engi'neer", "Vietna'mese"] },
+      { "rule": "6. Đuôi -ate, -ize, -ise (3+ âm tiết): nhấn âm 3 từ cuối lên", "examples": ["'educate", "'organize", "'recognize"] },
+      { "rule": "7. Hậu tố không đổi trọng âm (-ment, -ness, -ful, -less, -ly)", "examples": ["'happiness", "'careful", "'quickly"] },
+      { "rule": "8. Tiền tố thường không nhận trọng âm (un-, im-, dis-, re-)", "examples": ["un'happy", "im'possible", "dis'like"] },
+      { "rule": "9. Danh từ ghép: nhấn ở thành phần đầu", "examples": ["'blackboard", "'notebook", "'airport"] },
+      { "rule": "10. Từ vừa là danh từ vừa là động từ: N nhấn 1, V nhấn 2", "examples": ["'record / re'cord", "'present / pre'sent"] }
+    ],
+    "examples": [
+      { "en": "She works as an engineer in a big company.", "vi": "Cô ấy làm kỹ sư trong một công ty lớn (engi'neer nhấn âm 3).", "focusWord": "engineer" },
+      { "en": "Education opens doors to opportunity.", "vi": "Giáo dục mở ra cánh cửa cơ hội (edu'cation nhấn trước -tion).", "focusWord": "education" },
+      { "en": "I received a birthday present yesterday.", "vi": "Hôm qua tôi nhận được một món quà sinh nhật ('present danh từ nhấn âm 1).", "focusWord": "present" }
+    ]
+  },
+  {
+    "id": "pos-8",
+    "order": 8,
+    "title": "Cách phát âm đuôi \"s / es\"",
+    "subtitle": "3 cách đọc /s/, /z/ và /ɪz/",
+    "explanation": "Đuôi -s/-es ở danh từ số nhiều hoặc động từ chia ngôi thứ 3 số ít có 3 cách phát âm tùy theo âm cuối của từ gốc: /ɪz/ sau âm xuýt, /s/ sau âm vô thanh, và /z/ sau âm hữu thanh và nguyên âm.",
+    "patterns": [
+      { "rule": "/ɪz/: sau âm /s/, /z/, /ʃ/, /tʃ/, /dʒ/, /ʒ/ (chữ -s, -ss, -x, -sh, -ch, -ge, -ce)", "examples": ["watches", "boxes", "passes", "changes"] },
+      { "rule": "/s/: sau phụ âm vô thanh /p/, /t/, /k/, /f/, /θ/", "examples": ["books", "cups", "cats", "laughs"] },
+      { "rule": "/z/: sau nguyên âm và các phụ âm hữu thanh còn lại", "examples": ["dogs", "pens", "plays", "trees"] }
+    ],
+    "examples": [
+      { "en": "He watches English news every evening.", "vi": "Anh ấy xem tin tức tiếng Anh mỗi tối (watches đọc /ˈwɒtʃɪz/).", "focusWord": "watches" },
+      { "en": "There are three books on the desk.", "vi": "Có ba quyển sách trên bàn (books đọc /bʊks/).", "focusWord": "books" },
+      { "en": "She plays the piano very well.", "vi": "Cô ấy chơi đàn piano rất hay (plays đọc /pleɪz/).", "focusWord": "plays" }
+    ]
+  },
+  {
+    "id": "pos-9",
+    "order": 9,
+    "title": "Cách phát âm đuôi \"ed\"",
+    "subtitle": "3 cách đọc /ɪd/, /t/ và /d/",
+    "explanation": "Đuôi -ed ở động từ quá khứ có quy tắc hoặc phân từ II có 3 cách phát âm dựa trên âm cuối của động từ nguyên mẫu (lưu ý xét theo âm phát ra, không phải mặt chữ).",
+    "patterns": [
+      { "rule": "/ɪd/: sau âm /t/ hoặc /d/", "examples": ["wanted", "needed", "decided", "started"] },
+      { "rule": "/t/: sau âm vô thanh /p/, /k/, /f/, /s/, /ʃ/, /tʃ/, /θ/", "examples": ["worked", "watched", "washed", "laughed", "stopped"] },
+      { "rule": "/d/: sau nguyên âm và các âm hữu thanh còn lại", "examples": ["played", "cleaned", "loved", "opened"] }
+    ],
+    "examples": [
+      { "en": "We decided to stay home because of the rain.", "vi": "Chúng tôi quyết định ở nhà vì trời mưa (decided đọc /ɪd/).", "focusWord": "decided" },
+      { "en": "They watched a classic film last night.", "vi": "Họ đã xem một bộ phim kinh điển tối qua (watched đọc /t/).", "focusWord": "watched" },
+      { "en": "I cleaned my desk before going to bed.", "vi": "Tôi đã dọn bàn làm việc trước khi đi ngủ (cleaned đọc /d/).", "focusWord": "cleaned" }
+    ]
+  },
+  {
+    "id": "pos-10",
+    "order": 10,
+    "title": "Vị trí của tính từ, danh từ và các thành phần trong câu",
+    "subtitle": "Cấu trúc trật tự từ chuẩn trong câu tiếng Anh",
+    "explanation": "Câu trần thuật tiếng Anh tuân theo trật tự S + V + O (+ Manner + Place + Time). Danh từ đóng vai trò chủ ngữ (đứng đầu câu), tân ngữ (sau ngoại động từ hoặc giới từ) hoặc bổ ngữ. Tính từ đứng trước danh từ để bổ nghĩa hoặc sau động từ nối (be, look, seem, become). Trạng từ cách thức – nơi chốn – thời gian thường xếp cuối câu theo thứ tự đó.",
+    "patterns": [
+      { "rule": "Chủ ngữ (N/NP) + Động từ (V) + Tân ngữ (N/NP)", "examples": ["Students read books."] },
+      { "rule": "Tính từ + Danh từ | Linking Verb + Tính từ", "examples": ["a quiet library", "The library is quiet."] },
+      { "rule": "Trật tự trạng ngữ cuối câu: Cách thức → Nơi chốn → Thời gian", "examples": ["studied hard at the library yesterday"] },
+      { "rule": "Danh từ làm chủ ngữ sau mạo từ / từ hạn định (a, an, the, my, this)", "examples": ["My new laptop works smoothly."] }
+    ],
+    "examples": [
+      { "en": "The diligent student solved the problem quickly in class this morning.", "vi": "Người học sinh chăm chỉ đã giải bài toán nhanh chóng trong lớp sáng nay (Adj+N, V+O, Cách thức + Nơi chốn + Thời gian).", "focusWord": "diligent" },
+      { "en": "Her new apartment looks spacious and bright.", "vi": "Căn hộ mới của cô ấy trông rộng rãi và sáng sủa (Adj đứng trước N và sau linking verb).", "focusWord": "spacious" },
+      { "en": "Reading good books builds a strong vocabulary.", "vi": "Đọc sách hay giúp xây dựng vốn từ vựng vững chắc (Cụm danh động từ làm chủ ngữ).", "focusWord": "vocabulary" }
+    ]
+  }
+]

@@ -1,0 +1,1384 @@
+{
+  "4": {
+    "id": "4",
+    "titleEn": "Parts of Speech (Word Classes)",
+    "titleVi": "Các loại từ",
+    "category": "Từ loại",
+    "level": "A1-B2",
+    "summary": "Tiếng Anh phân chia từ vựng thành 8 từ loại chính (Danh từ, Động từ, Tính từ, Trạng từ, Đại từ, Giới từ, Liên từ, Thán từ), cộng thêm Từ hạn định (mạo từ a/an/the, this/my...). Nắm rõ chức năng và vị trí của từng loại từ giúp bạn đặt câu đúng ngữ pháp và làm tốt bài tập điền từ.",
+    "signals": [
+      "Danh từ (Noun): đứng sau mạo từ (a/an/the), tính từ sở hữu (my/your), tính từ; làm S hoặc O.",
+      "Động từ (Verb): đứng sau chủ ngữ, chia thì hoặc đứng sau động từ khiếm khuyết (can, must, should).",
+      "Tính từ (Adjective): đứng trước danh từ hoặc sau động từ nối (be, seem, become, feel, look).",
+      "Trạng từ (Adverb): bổ nghĩa cho động từ, tính từ, trạng từ khác hoặc cả câu; thường kết thúc bằng -ly.",
+      "Giới từ (Preposition): đứng trước danh từ, đại từ tân ngữ hoặc V-ing (in, on, at, for, with).",
+      "Liên từ (Conjunction): nối từ, cụm từ hoặc mệnh đề (and, but, or, because, although)."
+    ],
+    "sections": [
+      {
+        "heading": "1. Nhóm từ mang nghĩa chính (Danh từ, Động từ, Tính từ, Trạng từ)",
+        "body": "Đây là 4 từ loại mở (content words) truyền tải nội dung chính của câu. Danh từ gọi tên người/vật/ý niệm; Động từ biểu thị hành động hoặc trạng thái; Tính từ miêu tả tính chất của danh từ; Trạng từ chỉ cách thức, mức độ, thời gian, tần suất hoặc nơi chốn của hành động/tính chất.",
+        "formulas": [
+          "Cấu trúc nòng cốt: S (Danh từ/Đại từ) + V (Động từ) + O (Danh từ/Đại từ)",
+          "Cụm danh từ: Determiner + Adv + Adj + Noun (a very bright student)",
+          "Động từ nối + Tính từ: S + be / feel / look / seem / become + Adj"
+        ],
+        "examples": [
+          {
+            "en": "The diligent student speaks English confidently.",
+            "vi": "Người học sinh chăm chỉ nói tiếng Anh một cách tự tin. (student: N, diligent: Adj, speaks: V, confidently: Adv)"
+          },
+          {
+            "en": "Her explanation sounded extremely clear to everyone.",
+            "vi": "Lời giải thích của cô ấy nghe cực kỳ rõ ràng với mọi người. (sounded: V nối, extremely: Adv, clear: Adj)"
+          },
+          {
+            "en": "Regular practice leads to steady improvement.",
+            "vi": "Việc luyện tập đều đặn dẫn đến sự tiến bộ vững chắc."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng tính từ thay cho trạng từ để bổ nghĩa cho động từ thường: 'She sings beautiful' → đúng: 'She sings beautifully'.",
+          "Dùng trạng từ sau động từ nối (look, feel, taste, smell, sound): 'You look happily' → đúng: 'You look happy'."
+        ]
+      },
+      {
+        "heading": "2. Đại từ (Pronouns) và Từ hạn định (Determiners)",
+        "body": "Đại từ thay thế cho danh từ đã biết để tránh lặp từ (I, me, mine, myself, someone, which). Từ hạn định đứng trước danh từ để xác định danh từ đó thuộc về ai, số lượng bao nhiêu hay đã xác định chưa (a, an, the, this, that, my, your, some, any, many).",
+        "formulas": [
+          "Đại từ chủ ngữ (I/you/he/she/it/we/they) + V + Đại từ tân ngữ (me/you/him/her/it/us/them)",
+          "Tính từ sở hữu (my/her/our...) + Danh từ  ≠  Đại từ sở hữu (mine/hers/ours...) đứng độc lập"
+        ],
+        "examples": [
+          {
+            "en": "This notebook is mine, and that one on the desk is yours.",
+            "vi": "Quyển vở này là của tôi, còn quyển kia trên bàn là của bạn."
+          },
+          {
+            "en": "Someone left their umbrella near the front door.",
+            "vi": "Ai đó đã để quên chiếc ô gần cửa trước."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng đại từ sở hữu ngay trước danh từ: 'This is mine bag' → đúng: 'This is my bag' hoặc 'This bag is mine'.",
+          "Nhầm 'it's' (viết tắt của it is / it has) với tính từ sở hữu 'its'."
+        ]
+      },
+      {
+        "heading": "3. Giới từ (Prepositions), Liên từ (Conjunctions) và Thán từ (Interjections)",
+        "body": "Giới từ (in, on, at, by, with, about, despite) kết nối danh từ/cụm danh từ/V-ing với phần còn lại để chỉ thời gian, vị trí, nguyên nhân hoặc phương tiện. Liên từ nối đẳng lập (and, but, so, yet) hoặc nối phụ thuộc (because, although, when, if). Thán từ bộc lộ cảm xúc tức thời (Oh!, Wow!, Alas!).",
+        "formulas": [
+          "Giới từ + Noun / Pronoun (tân ngữ) / V-ing",
+          "Liên từ phụ thuộc (because / although / since) + Mệnh đề (S + V)",
+          "Giới từ (because of / despite / in spite of) + Cụm danh từ / V-ing"
+        ],
+        "examples": [
+          {
+            "en": "Despite the heavy rain, they arrived on time because they left early.",
+            "vi": "Mặc dù trời mưa to, họ vẫn đến đúng giờ vì đã xuất phát sớm."
+          },
+          {
+            "en": "She is keen on reading historical novels.",
+            "vi": "Cô ấy rất thích đọc tiểu thuyết lịch sử. (on + V-ing)"
+          }
+        ],
+        "commonMistakes": [
+          "Dùng mệnh đề ngay sau giới từ 'despite / because of': 'Despite he was tired' → đúng: 'Despite being tired' hoặc 'Although he was tired'.",
+          "Chia động từ nguyên mẫu có 'to' thay vì V-ing sau giới từ: 'look forward to meet' → đúng: 'look forward to meeting'."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Một từ có thể thuộc nhiều từ loại tùy ngữ cảnh: 'water' vừa là danh từ (nước), vừa là động từ (tưới cây); 'fast' vừa là tính từ (a fast car) vừa là trạng từ (run fast, không có 'fastly').",
+      "Các động từ chỉ giác quan/trạng thái như 'look, feel, smell, taste, sound' đi với tính từ khi chỉ trạng thái ('The soup tastes delicious'), nhưng đi với trạng từ khi diễn tả hành động có chủ đích ('She looked carefully at the map').",
+      "Sau danh từ ở dạng danh từ ghép (noun adjunct), danh từ đứng trước đóng vai trò bổ nghĩa và thường ở dạng số ít ('a shoe store', không dùng 'shoes store'; trừ một số danh từ có -s cố định như 'a sports car', 'a clothes shop', 'a savings account')."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Tính từ (Adjective)",
+      "rightLabel": "Trạng từ (Adverb)",
+      "rows": [
+        {
+          "aspect": "Chức năng chính",
+          "left": "Bổ nghĩa cho danh từ hoặc đại từ",
+          "right": "Bổ nghĩa cho động từ, tính từ, trạng từ khác hoặc cả câu"
+        },
+        {
+          "aspect": "Vị trí thường gặp",
+          "left": "Trước danh từ (a smart idea) hoặc sau V nối (seem smart)",
+          "right": "Sau V thường (speak clearly), trước Adj (very smart), đầu/cuối câu"
+        },
+        {
+          "aspect": "Từ dễ nhầm",
+          "left": "good (tốt), friendly (thân thiện - đuôi -ly nhưng là Adj)",
+          "right": "well (tốt/giỏi), hard (chăm chỉ; hardly = hầu như không)"
+        }
+      ]
+    },
+    "relatedTopics": [9, 31, 76, 84],
+    "exercises": [
+      {
+        "id": "pos-4-ex1",
+        "type": "multiple-choice",
+        "question": "The new employee adapted ________ to the fast-paced working environment.",
+        "options": ["quick", "quickly", "quickness", "quicker"],
+        "answer": "quickly",
+        "explanation": "Cần trạng từ 'quickly' để bổ nghĩa cho động từ thường 'adapted' (thích nghi như thế nào). 'quick' và 'quicker' là tính từ (không bổ nghĩa cho động từ thường ở đây), còn 'quickness' là danh từ."
+      },
+      {
+        "id": "pos-4-ex2",
+        "type": "multiple-choice",
+        "question": "Your suggestion sounds very ________ for our upcoming campaign.",
+        "options": ["practical", "practically", "practice", "practicality"],
+        "answer": "practical",
+        "explanation": "Sau động từ nối 'sounds' (nghe có vẻ) + 'very' cần tính từ 'practical' (thực tế). 'practically' là trạng từ (sai sau động từ nối chỉ trạng thái), còn 'practice' và 'practicality' là danh từ."
+      },
+      {
+        "id": "pos-4-ex3",
+        "type": "multiple-choice",
+        "question": "Before ________ a final decision, please review all the data carefully.",
+        "options": ["make", "making", "made", "to make"],
+        "answer": "making",
+        "explanation": "Sau giới từ 'Before' (khi không có chủ ngữ theo sau) phải dùng danh động từ 'making' (V-ing). Không dùng động từ nguyên mẫu 'make / to make' hay quá khứ phân từ 'made' ngay sau giới từ."
+      },
+      {
+        "id": "pos-4-ex4",
+        "type": "fill-blank",
+        "question": "He plays the violin very ________ (good / well).",
+        "answer": "well",
+        "explanation": "'Plays' là động từ thường nên cần trạng từ 'well' để bổ nghĩa. 'good' là tính từ nên không dùng để bổ nghĩa cho động từ thường."
+      },
+      {
+        "id": "pos-4-ex5",
+        "type": "fill-blank",
+        "question": "Is this umbrella yours, or did someone else leave ________ (they / their / theirs) here?",
+        "answer": "theirs",
+        "explanation": "Vị trí tân ngữ đứng độc lập (không có danh từ theo sau) cần đại từ sở hữu 'theirs' (= their umbrella). 'they' là đại từ chủ ngữ, còn 'their' là tính từ sở hữu bắt buộc phải có danh từ đứng sau."
+      },
+      {
+        "id": "pos-4-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["explained", "The", "teacher", "the", "grammar", "rule", "clearly"],
+        "answer": "The teacher explained the grammar rule clearly",
+        "explanation": "Trật tự chuẩn: Chủ ngữ (The teacher) + Động từ (explained) + Tân ngữ (the grammar rule) + Trạng từ chỉ cách thức (clearly). Không đặt trạng từ 'clearly' chen giữa động từ và tân ngữ."
+      }
+    ]
+  },
+  "9": {
+    "id": "9",
+    "titleEn": "Word Formation (Affixation & Conversion)",
+    "titleVi": "Cấu tạo từ",
+    "category": "Từ loại",
+    "level": "A2-C1",
+    "summary": "Cấu tạo từ (Word Formation) là cách tạo ra từ mới hoặc chuyển đổi từ loại từ một từ gốc (root) thông qua việc thêm tiền tố (prefix), hậu tố (suffix), ghép từ (compounding) hoặc chuyển loại (conversion). Hiểu quy tắc hậu tố giúp bạn đoán nhanh từ loại và nghĩa của hàng nghìn từ mới.",
+    "signals": [
+      "Hậu tố Danh từ: -tion/-sion, -ment, -ness, -ity/-ty, -ance/-ence, -ship, -er/-or/-ist",
+      "Hậu tố Động từ: -ize/-ise, -ify, -ate, -en (widen, strengthen)",
+      "Hậu tố Tính từ: -ful, -less, -able/-ible, -ive, -ous, -al, -ic, -ed/-ing",
+      "Hậu tố Trạng từ: -ly (thêm vào tính từ), -ward(s), -wise",
+      "Tiền tố phủ định / trái nghĩa: un-, in-/im-/il-/ir-, dis-, non-, mis- (sai)"
+    ],
+    "sections": [
+      {
+        "heading": "1. Hậu tố chuyển đổi từ loại (Suffixes)",
+        "body": "Hậu tố gắn vào cuối từ gốc và thường làm thay đổi từ loại của từ đó. Nhờ hậu tố, từ gốc động từ hoặc tính từ có thể chuyển thành danh từ chỉ người/vật/khái niệm, tính từ hoặc trạng từ.",
+        "formulas": [
+          "Verb + -tion / -ment / -ance / -er → Noun (educate → education, develop → development)",
+          "Adjective + -ness / -ity → Noun (kind → kindness, creative → creativity)",
+          "Noun + -ful / -less / -ous / -al → Adjective (care → careful/careless, danger → dangerous)",
+          "Adjective + -en / -ize / -ify → Verb (wide → widen, modern → modernize, simple → simplify)"
+        ],
+        "examples": [
+          {
+            "en": "Good communication skills help build strong teamwork.",
+            "vi": "Kỹ năng giao tiếp tốt giúp xây dựng tinh thần làm việc nhóm vững mạnh. (communicate → communication)"
+          },
+          {
+            "en": "They decided to widen the narrow bridge last year.",
+            "vi": "Họ đã quyết định mở rộng cây cầu hẹp vào năm ngoái. (wide → widen)"
+          },
+          {
+            "en": "Her kindness left a deep impression on the visitors.",
+            "vi": "Sự tử tế của cô ấy đã để lại ấn tượng sâu sắc cho du khách."
+          }
+        ],
+        "commonMistakes": [
+          "Nhầm hậu tố danh từ chỉ người với chỉ vật/hành động: 'He is an active participate' → đúng: 'participant' (người tham gia).",
+          "Thêm -ly bừa bãi để tạo trạng từ cho các từ đã là tính từ tận cùng bằng -ly: 'friendlyly' (sai) → dùng 'in a friendly way'."
+        ]
+      },
+      {
+        "heading": "2. Tiền tố thay đổi nghĩa (Prefixes)",
+        "body": "Tiền tố gắn vào đầu từ gốc và chủ yếu làm thay đổi ý nghĩa (phủ định, lặp lại, quá mức, trước/sau) mà thường giữ nguyên từ loại của từ gốc.",
+        "formulas": [
+          "Phủ định: un- (unhappy), dis- (disagree), in-/im-/il-/ir- (incorrect, impossible, illegal, irregular)",
+          "Làm sai: mis- (misunderstand, misspell)",
+          "Làm lại: re- (rewrite, rebuild) | Quá mức: over- (overcook) | Dưới mức: under- (underestimate)"
+        ],
+        "examples": [
+          {
+            "en": "It is impossible to master a language overnight without practice.",
+            "vi": "Không thể nào thành thạo một ngôn ngữ chỉ sau một đêm mà không luyện tập."
+          },
+          {
+            "en": "Please rewrite the second paragraph to make your argument clearer.",
+            "vi": "Vui lòng viết lại đoạn thứ hai để lập luận của bạn rõ ràng hơn."
+          },
+          {
+            "en": "Never underestimate the value of daily reading.",
+            "vi": "Đừng bao giờ đánh giá thấp giá trị của việc đọc sách hằng ngày."
+          }
+        ],
+        "commonMistakes": [
+          "Chọn sai tiền tố phủ định trong nhóm 'in-': dùng 'inpossible' thay vì 'impossible' (với tiền tố gốc 'in-': trước p/b/m đổi thành im-, trước l thành il-, trước r thành ir-; tuy nhiên vẫn có nhiều từ dùng tiền tố 'un-' như unlucky, unpleasant, unreasonable).",
+          "Nhầm nghĩa tiền tố 'dis-' (ngược lại/không) với 'mis-' (làm sai cách)."
+        ]
+      },
+      {
+        "heading": "3. Quy tắc chính tả khi thêm hậu tố",
+        "body": "Khi gắn hậu tố, cần chú ý quy tắc chính tả: bỏ -e câm trước hậu tố bắt đầu bằng nguyên âm (create → creative), đổi phụ âm + y thành i (happy → happiness), hoặc nhân đôi phụ âm cuối ở âm tiết có trọng âm tận cùng phụ âm–nguyên âm–phụ âm (begin → beginning).",
+        "formulas": [
+          "Tận cùng -ble/-tle + -ly → bỏ -e thêm -y (comfortable → comfortably, simple → simply)",
+          "Tận cùng -ic + -ly → thêm -ally (basic → basically, automatic → automatically)",
+          "Phụ âm + y + hậu tố (trừ -ing) → đổi y thành i (beauty → beautiful, happy → happily)"
+        ],
+        "examples": [
+          {
+            "en": "The software updates automatically every Sunday night.",
+            "vi": "Phần mềm tự động cập nhật vào mỗi tối Chủ nhật."
+          },
+          {
+            "en": "She sat comfortably in the quiet reading corner.",
+            "vi": "Cô ấy ngồi thoải mái trong góc đọc sách yên tĩnh."
+          }
+        ],
+        "commonMistakes": [
+          "Viết sai chính tả trạng từ của tính từ đuôi -ic: 'basicly' → đúng: 'basically' (ngoại lệ duy nhất hay gặp: public → publicly).",
+          "Quên giữ 'y' trước hậu tố '-ing': 'studing' → đúng: 'studying'."
+        ]
+      },
+      {
+        "heading": "4. Chuyển loại (Conversion) và Đổi trọng âm theo từ loại",
+        "body": "Chuyển loại (Conversion / Zero derivation) là hiện tượng giữ nguyên hình thức của một từ nhưng sử dụng ở một từ loại khác (ví dụ: email vừa là danh từ vừa là động từ; clean vừa là tính từ vừa là động từ). Với một số từ 2 âm tiết có thể vừa làm danh từ/tính từ vừa làm động từ (như record, present, export, increase), trọng âm thường rơi vào âm tiết 1 khi là Danh từ và âm tiết 2 khi là Động từ.",
+        "formulas": [
+          "Danh từ ↔ Động từ giữ nguyên chính tả: to email, to water, to google, a walk / to walk",
+          "Đổi trọng âm: 'record (N: bản ghi) ↔ re'cord (V: ghi âm) | 'present (N: món quà) ↔ pre'sent (V: trình bày)"
+        ],
+        "examples": [
+          {
+            "en": "Please email me the updated schedule before noon.",
+            "vi": "Vui lòng gửi email cho tôi lịch trình cập nhật trước buổi trưa. (email dùng như động từ)"
+          },
+          {
+            "en": "We need to clean the lab before the next class arrives.",
+            "vi": "Chúng ta cần dọn sạch phòng thí nghiệm trước khi lớp tiếp theo tới. (clean dùng như động từ)"
+          }
+        ],
+        "commonMistakes": [
+          "Đọc nhầm trọng âm khi chuyển từ danh từ sang động từ đối với các cặp từ 2 âm tiết (ví dụ đọc động từ 're-CORD' thành 'RE-cord')."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Tiền tố 'in-' trong 'inflammable' không mang nghĩa phủ định mà bắt nguồn từ động từ 'inflame' (dễ bốc cháy). Để nói 'không cháy', tiếng Anh dùng 'non-flammable'.",
+      "Tiền tố 'en-' / 'em-' là tiền tố hiếm gặp chuyển danh từ/tính từ thành động từ: 'large → enlarge', 'rich → enrich', 'able → enable', 'power → empower'.",
+      "Một số tính từ đuôi '-ly' như 'friendly, lovely, lonely, lively, silly, elderly' KHÔNG phải trạng từ; khi cần dạng trạng từ phải dùng cụm 'in a + Adj + way/manner'."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Tiền tố (Prefix)",
+      "rightLabel": "Hậu tố (Suffix)",
+      "rows": [
+        {
+          "aspect": "Vị trí gắn vào từ gốc",
+          "left": "Đứng trước từ gốc (un + kind)",
+          "right": "Đứng sau từ gốc (kind + ness)"
+        },
+        {
+          "aspect": "Ảnh hưởng tới từ loại",
+          "left": "Thường giữ nguyên từ loại (trừ en-/em-)",
+          "right": "Thường làm đổi từ loại (Adj → N, V → Adj...)"
+        },
+        {
+          "aspect": "Ảnh hưởng tới nghĩa",
+          "left": "Thay đổi rõ rệt sắc thái nghĩa (phủ định, lặp lại, mức độ)",
+          "right": "Giữ nghĩa cốt lõi nhưng đổi vai trò ngữ pháp"
+        },
+        {
+          "aspect": "Ví dụ tiêu biểu",
+          "left": "unhappy, rewrite, misunderstand, enrich",
+          "right": "happiness, improvement, careful, simplify"
+        }
+      ]
+    },
+    "relatedTopics": [4, 30, 68],
+    "exercises": [
+      {
+        "id": "pos-9-ex1",
+        "type": "multiple-choice",
+        "question": "Regular exercise brings noticeable ________ to both physical and mental health.",
+        "options": ["improve", "improvement", "improving", "improved"],
+        "answer": "improvement",
+        "explanation": "Sau tính từ 'noticeable' cần một danh từ làm tân ngữ cho động từ 'brings' → 'improvement'. 'improve' là động từ nguyên mẫu, 'improving' (đang cải thiện) và 'improved' (được cải thiện) không đóng vai trò danh từ chỉ sự tiến bộ ở vị trí này."
+      },
+      {
+        "id": "pos-9-ex2",
+        "type": "multiple-choice",
+        "question": "It would be ________ to drive through the flooded street without checking the water depth.",
+        "options": ["irresponsible", "unresponsible", "disresponsible", "inresponsible"],
+        "answer": "irresponsible",
+        "explanation": "Từ gốc 'responsible' đi với nhóm tiền tố 'in-' và bắt đầu bằng chữ 'r' nên biến đổi thành 'ir-' → 'irresponsible' (vô trách nhiệm). Các dạng 'unresponsible', 'disresponsible', 'inresponsible' đều không tồn tại."
+      },
+      {
+        "id": "pos-9-ex3",
+        "type": "multiple-choice",
+        "question": "The new policy aims to ________ rural schools with modern science equipment.",
+        "options": ["rich", "richness", "enrich", "richly"],
+        "answer": "enrich",
+        "explanation": "Sau 'aims to' cần một động từ nguyên mẫu nên chọn 'enrich' (làm giàu, tăng cường). 'rich' là tính từ, 'richness' là danh từ, và 'richly' là trạng từ nên đều sai từ loại."
+      },
+      {
+        "id": "pos-9-ex4",
+        "type": "fill-blank",
+        "question": "The instructions were ________ (basic) easy to follow for beginners.",
+        "answer": "basically",
+        "explanation": "Tính từ tận cùng bằng '-ic' ('basic') khi chuyển thành trạng từ phải thêm '-ally' → 'basically' (không viết 'basicly' hay giữ nguyên tính từ 'basic')."
+      },
+      {
+        "id": "pos-9-ex5",
+        "type": "fill-blank",
+        "question": "I think you ________ (understand) my message; I meant Tuesday, not Thursday.",
+        "answer": "misunderstood",
+        "explanation": "Ngữ cảnh cho thấy người nghe hiểu nhầm ('Tuesday, not Thursday') nên cần tiền tố 'mis-' (sai/nhầm), kết hợp với vế sau chia quá khứ ('meant') nên phải chia động từ quá khứ 'misunderstood' (không dùng hiện tại 'misunderstand' hay nghĩa gốc 'understood')."
+      },
+      {
+        "id": "pos-9-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["Technological", "innovation", "has", "greatly", "simplified", "daily", "communication"],
+        "answer": "Technological innovation has greatly simplified daily communication",
+        "explanation": "Cụm danh từ chủ ngữ (Technological innovation) + thì HTHT với trạng từ đứng giữa trợ động từ và phân từ (has greatly simplified) + cụm tân ngữ (daily communication)."
+      }
+    ]
+  },
+  "19": {
+    "id": "19",
+    "titleEn": "Expressions of Quantity (Partitives & Quantifiers)",
+    "titleVi": "Các cụm từ diễn tả số lượng",
+    "category": "Từ loại",
+    "level": "A2-B2",
+    "summary": "Các cụm từ diễn tả số lượng giúp đo lường danh từ đếm được số nhiều và danh từ không đếm được một cách chính xác (ví dụ: a cup of tea, a piece of advice, a number of students, the majority of people). Đặc biệt, cần phân biệt cách chia động từ số ít hay số nhiều đi sau các cụm từ này.",
+    "signals": [
+      "A number of + N(số nhiều) + V(số nhiều)  ≠  The number of + N(số nhiều) + V(số ít)",
+      "A large amount of / A great deal of + N(không đếm được) + V(số ít)",
+      "Đơn vị quy ước cho N không đếm được: a piece of, a slice of, a bar of, a bottle of, an item of",
+      "Tỉ lệ / Phần trăm: X percent / Half / Most / All of + N → động từ chia theo N sau 'of'; riêng 'The percentage of + N' luôn chia V(số ít)"
+    ],
+    "sections": [
+      {
+        "heading": "1. Phân biệt 'A number of' và 'The number of'",
+        "body": "Cả hai cụm đều đi với danh từ đếm được số nhiều, nhưng ý nghĩa và cách chia động từ hoàn toàn khác nhau. 'A number of' có nghĩa là 'nhiều / một số' (tương đương several/many) nên động từ chia số nhiều. 'The number of' có nghĩa là 'con số / số lượng của...' nên danh từ chính là 'number' và động từ chia số ít.",
+        "formulas": [
+          "A (large) number of + N(số nhiều) + V(số nhiều)",
+          "The number of + N(số nhiều) + V(số ít)"
+        ],
+        "examples": [
+          {
+            "en": "A number of students are volunteering at the community library.",
+            "vi": "Một số học sinh đang làm tình nguyện tại thư viện cộng đồng. (chia V số nhiều: are)"
+          },
+          {
+            "en": "The number of participants in this workshop has doubled.",
+            "vi": "Số lượng người tham gia hội thảo này đã tăng gấp đôi. (chia V số ít: has)"
+          }
+        ],
+        "commonMistakes": [
+          "Chia động từ số nhiều sau 'The number of': 'The number of cars are increasing' → đúng: 'The number of cars is increasing'."
+        ]
+      },
+      {
+        "heading": "2. Cụm từ định lượng cho danh từ không đếm được",
+        "body": "Vì danh từ không đếm được (advice, information, luggage, bread, water, money) không đi trực tiếp với số đếm hoặc 'a/an', ta phải dùng các danh từ đơn vị (partitives) đứng trước 'of'. Khi muốn đếm số lượng lớn hơn 1, ta thêm số nhiều vào từ chỉ đơn vị chứ không thêm vào danh từ gốc.",
+        "formulas": [
+          "a piece of + advice / information / news / furniture / paper / cake",
+          "two pieces of advice (KHÔNG dùng two advices)",
+          "a great deal of / a large amount of + N(không đếm được) + V(số ít)"
+        ],
+        "examples": [
+          {
+            "en": "My mentor gave me two valuable pieces of advice before the interview.",
+            "vi": "Người hướng dẫn đã cho tôi hai lời khuyên quý giá trước buổi phỏng vấn."
+          },
+          {
+            "en": "A great deal of effort is required to master academic writing.",
+            "vi": "Cần rất nhiều nỗ lực để thành thạo kỹ năng viết học thuật."
+          },
+          {
+            "en": "Would you like a glass of fresh orange juice or a cup of green tea?",
+            "vi": "Bạn muốn một ly nước cam tươi hay một tách trà xanh?"
+          }
+        ],
+        "commonMistakes": [
+          "Thêm '-s' vào danh từ không đếm được sau cụm chỉ đơn vị: 'three pieces of informations' → đúng: 'three pieces of information'."
+        ]
+      },
+      {
+        "heading": "3. Cụm từ chỉ tỉ lệ, tập hợp và cặp (Majority, Percentage, Couple, Pair)",
+        "body": "Với các cụm từ chỉ phần trăm/tỉ lệ như 'most of, half of, all of, the majority of, 40% of', động từ chia theo danh từ đứng ngay sau 'of': nếu là N số nhiều → V số nhiều; nếu là N số ít/không đếm được → V số ít. Riêng cụm 'The percentage of + N' có danh từ trung tâm là 'percentage' (số ít) nên động từ LUÔN chia số ít ('The percentage of students is rising'). Ngoài ra, 'a pair of' (một đôi/cái kéo/quần/kính) cũng luôn chia động từ số ít.",
+        "formulas": [
+          "Most of / Half of / X% of / The majority of + N(số nhiều) + V(số nhiều)",
+          "Most of / Half of / X% of + N(không đếm được) + V(số ít)",
+          "The percentage of + N(số ít / số nhiều) + V(số ít)",
+          "A pair of (shoes / scissors / glasses) + V(số ít)"
+        ],
+        "examples": [
+          {
+            "en": "Most of the budget was spent on upgrading classroom equipment.",
+            "vi": "Phần lớn ngân sách đã được chi cho việc nâng cấp thiết bị lớp học."
+          },
+          {
+            "en": "Nearly 70 percent of the villagers work in agriculture.",
+            "vi": "Gần 70 phần trăm dân làng làm việc trong ngành nông nghiệp."
+          },
+          {
+            "en": "This pair of running shoes fits me perfectly.",
+            "vi": "Đôi giày chạy bộ này vừa khít với tôi."
+          }
+        ],
+        "commonMistakes": [
+          "Chia động từ số nhiều cho 'a pair of + danh từ luôn ở số nhiều': 'A pair of glasses are on the table' → đúng: 'A pair of glasses is on the table'."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Cụm 'plenty of', 'a lot of', 'lots of' dùng được cho cả danh từ đếm được số nhiều lẫn danh từ không đếm được; động từ chia theo danh từ theo sau.",
+      "'A couple of' nghĩa thông dụng là 'vài / hai ba' (a couple of days), đi với danh từ đếm được số nhiều và động từ số nhiều ('A couple of friends are coming over').",
+      "Trong văn phong trang trọng, 'a large quantity of' có thể dùng với N không đếm được hoặc N số nhiều, nhưng khi dùng 'quantities of' ở số nhiều thì động từ luôn chia số nhiều."
+    ],
+    "comparisonTable": {
+      "leftLabel": "A number of + N(số nhiều)",
+      "rightLabel": "The number of + N(số nhiều)",
+      "rows": [
+        {
+          "aspect": "Ý nghĩa",
+          "left": "Một vài / nhiều người hoặc vật",
+          "right": "Tổng số lượng / con số thống kê"
+        },
+        {
+          "aspect": "Động từ đi kèm",
+          "left": "Chia số nhiều (are, were, have)",
+          "right": "Chia số ít (is, was, has)"
+        },
+        {
+          "aspect": "Ví dụ",
+          "left": "A number of books are missing.",
+          "right": "The number of books is 300."
+        }
+      ]
+    },
+    "relatedTopics": [20, 84, 87, 104],
+    "exercises": [
+      {
+        "id": "pos-19-ex1",
+        "type": "multiple-choice",
+        "question": "The number of people using public bicycles in the city ________ rapidly this year.",
+        "options": ["is growing", "are growing", "were growing", "have grown"],
+        "answer": "is growing",
+        "explanation": "Chủ ngữ là 'The number of + N(số nhiều)' (số lượng người) nên động từ phải chia số ít, kết hợp 'this year' dùng 'is growing'. Các lựa chọn 'are growing', 'were growing', 'have grown' đều chia số nhiều nên sai."
+      },
+      {
+        "id": "pos-19-ex2",
+        "type": "multiple-choice",
+        "question": "A large ________ of water is wasted when taps are left dripping.",
+        "options": ["number", "amount", "many", "few"],
+        "answer": "amount",
+        "explanation": "'Water' là danh từ không đếm được nên phải dùng 'a large amount of'. 'number', 'many' và 'few' chỉ đi với danh từ đếm được số nhiều (và 'many/few' không đi trong cấu trúc 'a large ___ of')."
+      },
+      {
+        "id": "pos-19-ex3",
+        "type": "multiple-choice",
+        "question": "Could you give me a ________ of advice on how to prepare my presentation?",
+        "options": ["piece", "item", "pair", "slice"],
+        "answer": "piece",
+        "explanation": "Danh từ không đếm được 'advice' kết hợp tự nhiên với đơn vị 'a piece of advice' (một lời khuyên). 'item' dùng cho đồ vật/mục tin tức, 'pair' dùng cho đồ vật có 2 phần (shoes, glasses), còn 'slice' dùng cho lát cắt (bread, pizza)."
+      },
+      {
+        "id": "pos-19-ex4",
+        "type": "fill-blank",
+        "question": "A number of local volunteers ________ (be) helping clean the park today.",
+        "answer": "are",
+        "explanation": "'A number of + N(số nhiều)' mang nghĩa 'một số/nhiều tình nguyện viên' và có 'today' nên chia động từ số nhiều hiện tại 'are' (không chia số ít 'is' như 'The number of')."
+      },
+      {
+        "id": "pos-19-ex5",
+        "type": "fill-blank",
+        "question": "That pair of scissors ________ (belong) to the art teacher.",
+        "answer": "belongs",
+        "explanation": "Cụm 'That pair of scissors' có danh từ trung tâm là số ít 'pair' nên động từ chia số ít 'belongs' (không chia số nhiều 'belong' theo 'scissors')."
+      },
+      {
+        "id": "pos-19-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["A", "great", "deal", "of", "time", "was", "saved", "thanks", "to", "automation"],
+        "answer": "A great deal of time was saved thanks to automation",
+        "explanation": "Cụm 'A great deal of + N không đếm được (time)' đi với động từ bị động chia số ít 'was saved', theo sau bởi cụm giới từ chỉ nguyên nhân 'thanks to automation'."
+      }
+    ]
+  },
+  "20": {
+    "id": "20",
+    "titleEn": "Much, Many, A Lot Of, and Lots Of",
+    "titleVi": "Much, many, a lot of và lots of",
+    "category": "Từ loại",
+    "level": "A1-B1",
+    "summary": "Much, many, a lot of và lots of đều mang nghĩa 'nhiều', nhưng khác nhau về loại danh từ đi kèm (đếm được hay không đếm được) và ngữ cảnh câu (khẳng định, phủ định, nghi vấn hoặc văn phong trang trọng/thân mật).",
+    "signals": [
+      "Many + Danh từ đếm được số nhiều (many books, many people)",
+      "Much + Danh từ không đếm được (much time, much sugar)",
+      "A lot of / Lots of + cả N đếm được số nhiều lẫn N không đếm được",
+      "Trong câu khẳng định thông thường ưu tiên 'a lot of' thay vì 'much/many' (trừ khi đi với so, too, very, how)"
+    ],
+    "sections": [
+      {
+        "heading": "1. Cách dùng Much và Many",
+        "body": "'Many' đi với danh từ đếm được số nhiều, còn 'Much' đi với danh từ không đếm được. Cả hai được dùng phổ biến nhất trong câu phủ định, câu hỏi (How many / How much) hoặc sau các phó từ chỉ mức độ như 'too, so, as, very'. Trong câu khẳng định giao tiếp hằng ngày, người bản xứ thường tránh dùng 'much' đứng một mình mà thay bằng 'a lot of'.",
+        "formulas": [
+          "many + N(đếm được số nhiều) → How many students...? / not many chairs",
+          "much + N(không đếm được) → How much money...? / not much time",
+          "so many / too many + N(số nhiều) | so much / too much + N(không đếm được)"
+        ],
+        "examples": [
+          {
+            "en": "How many pages do you still have to read tonight?",
+            "vi": "Tối nay bạn còn phải đọc bao nhiêu trang nữa?"
+          },
+          {
+            "en": "We don't have much time left before the train departs.",
+            "vi": "Chúng ta không còn nhiều thời gian trước khi tàu khởi hành."
+          },
+          {
+            "en": "There is too much salt in this bowl of soup.",
+            "vi": "Có quá nhiều muối trong tô súp này."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'much' cho danh từ đếm được hoặc 'many' cho danh từ không đếm được: 'many informations / much friends' → đúng: 'much information / many friends'.",
+          "Dùng 'much' trơ trọi trong câu khẳng định tự nhiên: 'I have much work today' → tự nhiên hơn: 'I have a lot of work today'."
+        ]
+      },
+      {
+        "heading": "2. Cách dùng A lot of, Lots of và A lot",
+        "body": "'A lot of' và 'lots of' đều dùng được cho cả danh từ đếm được số nhiều lẫn danh từ không đếm được, đặc biệt phổ biến trong câu khẳng định giao tiếp thân mật ('lots of' thân mật hơn 'a lot of' một chút). Lưu ý phân biệt với trạng từ 'a lot' (không có 'of'), đứng sau động từ để chỉ mức độ ('I travel a lot').",
+        "formulas": [
+          "a lot of / lots of + N(đếm được số nhiều) + V(số nhiều)",
+          "a lot of / lots of + N(không đếm được) + V(số ít)",
+          "S + V + a lot (KHÔNG dùng 'of' khi không có danh từ theo sau)"
+        ],
+        "examples": [
+          {
+            "en": "She has a lot of friends from different countries.",
+            "vi": "Cô ấy có rất nhiều bạn bè đến từ các quốc gia khác nhau."
+          },
+          {
+            "en": "Lots of patience is needed when teaching young learners.",
+            "vi": "Cần rất nhiều sự kiên nhẫn khi dạy người học nhỏ tuổi."
+          },
+          {
+            "en": "My listening skills have improved a lot this semester.",
+            "vi": "Kỹ năng nghe của tôi đã cải thiện rất nhiều trong học kỳ này."
+          }
+        ],
+        "commonMistakes": [
+          "Viết sai thành 'a lots of' hoặc 'lot of': chỉ có hai dạng đúng là 'a lot of' và 'lots of'.",
+          "Thêm 'of' vào cuối câu khi không có danh từ theo sau: 'Thank you a lot of' → đúng: 'Thanks a lot'."
+        ]
+      },
+      {
+        "heading": "3. Sử dụng trong văn phong trang trọng (Plenty of, Numerous, A great deal of)",
+        "body": "Trong bài viết học thuật hoặc trang trọng, 'a lot of / lots of' thường được thay bằng 'many / a large number of' (cho danh từ đếm được) hoặc 'much / a great deal of / a large amount of' (cho danh từ không đếm được). Ngoài ra, 'many' và 'much' có thể đứng đầu câu làm chủ ngữ trong văn viết trang trọng ('Many researchers agree that...').",
+        "formulas": [
+          "Trang trọng (đếm được): Many / Numerous / A large number of + N(số nhiều)",
+          "Trang trọng (không đếm được): Much / A great deal of + N(không đếm được)"
+        ],
+        "examples": [
+          {
+            "en": "Many experts believe that early reading habits shape lifelong learning.",
+            "vi": "Nhiều chuyên gia tin rằng thói quen đọc sớm định hình việc học suốt đời."
+          },
+          {
+            "en": "We still have plenty of fresh fruit in the fridge.",
+            "vi": "Chúng ta vẫn còn rất nhiều trái cây tươi trong tủ lạnh."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'lots of' trong bài luận học thuật quá trang trọng khi có thể dùng 'numerous' hoặc 'a considerable amount of'."
+        ]
+      }
+    ],
+    "specialCases": [
+      "'Much' và 'many' hoàn toàn dùng được trong câu khẳng định khi đi sau 'so, too, as, very' (ví dụ: 'I have so much work to do', 'There are too many cars').",
+      "'Much of' và 'many of' cần có từ hạn định (the, my, these, those) hoặc đại từ đứng sau: 'Many of the students passed', 'Much of this land is forest' (KHÔNG viết 'Many of students').",
+      "Khi không nhắc lại danh từ đã rõ nghĩa trước đó, 'a lot' (khẳng định) và 'many/much' (phủ định/hỏi) có thể đứng làm đại từ: 'Did you buy apples? — Yes, I bought a lot. / No, not many.'."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Many / Much",
+      "rightLabel": "A lot of / Lots of",
+      "rows": [
+        {
+          "aspect": "Loại danh từ đi kèm",
+          "left": "Many (+ N đếm được số nhiều); Much (+ N không đếm được)",
+          "right": "Dùng cho cả N đếm được số nhiều và N không đếm được"
+        },
+        {
+          "aspect": "Loại câu phổ biến",
+          "left": "Chủ yếu câu phủ định, nghi vấn, hoặc sau too/so/as",
+          "right": "Chủ yếu câu khẳng định (cũng dùng được trong phủ định/nghi vấn)"
+        },
+        {
+          "aspect": "Văn phong",
+          "left": "Trung tính đến trang trọng",
+          "right": "Tự nhiên, thân mật trong giao tiếp hằng ngày"
+        }
+      ]
+    },
+    "relatedTopics": [19, 84, 87],
+    "exercises": [
+      {
+        "id": "pos-20-ex1",
+        "type": "multiple-choice",
+        "question": "How ________ luggage are you allowed to carry onto the plane?",
+        "options": ["many", "much", "a lot", "few"],
+        "answer": "much",
+        "explanation": "'Luggage' (hành lý) là danh từ không đếm được nên câu hỏi số lượng phải dùng 'How much'. 'many' và 'few' chỉ đi với danh từ đếm được số nhiều, còn 'a lot' không đi sau 'How' và thiếu 'of'."
+      },
+      {
+        "id": "pos-20-ex2",
+        "type": "multiple-choice",
+        "question": "There were ________ tourists visiting the lantern festival last night.",
+        "options": ["a lots of", "lot of", "a lot of", "much"],
+        "answer": "a lot of",
+        "explanation": "Dạng đúng là 'a lot of' (hoặc 'lots of'). 'a lots of' và 'lot of' đều sai chính tả/ngữ pháp, còn 'much' chỉ đi với danh từ không đếm được (trong khi 'tourists' đếm được số nhiều)."
+      },
+      {
+        "id": "pos-20-ex3",
+        "type": "multiple-choice",
+        "question": "________ of the books in this corner belong to the history department.",
+        "options": ["Much", "Many", "A lot", "Lot"],
+        "answer": "Many",
+        "explanation": "'The books' là danh từ đếm được số nhiều xác định nên dùng 'Many of the books'. 'Much' chỉ dùng cho danh từ không đếm được, còn 'A lot' và 'Lot' đều thiếu cấu trúc đúng ('A lot of' mới đi với danh từ, nhưng cũng không phổ biến bằng 'Many of' ở đầu câu trang trọng)."
+      },
+      {
+        "id": "pos-20-ex4",
+        "type": "fill-blank",
+        "question": "I don't drink ________ (many / much) coffee in the evening because it keeps me awake.",
+        "answer": "much",
+        "explanation": "'Coffee' là danh từ không đếm được trong câu phủ định → dùng 'much'. 'many' sai vì chỉ dùng với danh từ đếm được số nhiều."
+      },
+      {
+        "id": "pos-20-ex5",
+        "type": "fill-blank",
+        "question": "She practices speaking every morning, so her pronunciation has improved ________ (a lot / a lot of).",
+        "answer": "a lot",
+        "explanation": "Phía sau không có danh từ nên phải dùng trạng từ 'a lot' để bổ nghĩa cho động từ 'improved'. 'a lot of' sai vì bắt buộc phải có danh từ đứng ngay sau 'of'."
+      },
+      {
+        "id": "pos-20-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["There", "are", "too", "many", "motorbikes", "on", "this", "street"],
+        "answer": "There are too many motorbikes on this street",
+        "explanation": "Cấu trúc 'There are + too many + N đếm được số nhiều (motorbikes) + trạng ngữ nơi chốn (on this street)'."
+      }
+    ]
+  },
+  "27": {
+    "id": "27",
+    "titleEn": "Prepositions of Time and Place: In, On, At",
+    "titleVi": "Cách dùng in, on và at",
+    "category": "Từ loại",
+    "level": "A1-B2",
+    "summary": "Ba giới từ in, on, at là nền tảng quan trọng nhất khi diễn đạt thời gian và địa điểm trong tiếng Anh. Nguyên tắc cốt lõi đi theo hình phễu từ rộng đến hẹp: IN (khoảng rộng/bên trong không gian kín), ON (ngày cụ thể/bề mặt), AT (thời điểm chính xác/điểm cụ thể).",
+    "signals": [
+      "Thời gian: IN (tháng, năm, mùa, thế kỷ, buổi) > ON (ngày, thứ, ngày lễ có Day) > AT (giờ chính xác, dịp lễ chung)",
+      "Địa điểm: IN (quốc gia, thành phố, phòng kín) > ON (bề mặt, tên đường, tầng lầu) > AT (địa chỉ có số nhà, điểm cụ thể)",
+      "Không dùng in/on/at trước: today, tomorrow, yesterday, last/next/this/every + thời gian"
+    ],
+    "sections": [
+      {
+        "heading": "1. Giới từ chỉ thời gian: In – On – At",
+        "body": "Dùng IN cho khoảng thời gian dài (tháng, năm, mùa, thập kỷ, thế kỷ) và các buổi trong ngày (in the morning/afternoon/evening). Dùng ON cho thứ trong tuần, ngày tháng cụ thể và các ngày có chữ 'Day' hoặc buổi của một ngày cụ thể (on Monday morning). Dùng AT cho giờ giấc chính xác và các mốc thời gian ngắn trong ngày (at noon, at night, at midnight).",
+        "formulas": [
+          "IN: in May, in 2026, in winter, in the 21st century, in the morning, in 10 minutes (sau 10 phút nữa)",
+          "ON: on Tuesday, on May 15th, on New Year's Day, on Friday evening, on my birthday",
+          "AT: at 7:30 a.m., at noon, at night, at midnight, at Christmas, at the weekend (UK)"
+        ],
+        "examples": [
+          {
+            "en": "Our school year usually begins in September.",
+            "vi": "Năm học của chúng tôi thường bắt đầu vào tháng Chín."
+          },
+          {
+            "en": "We have an English presentation on Wednesday morning.",
+            "vi": "Chúng tôi có một buổi thuyết trình tiếng Anh vào sáng thứ Tư."
+          },
+          {
+            "en": "The library closes at 9 p.m. and reopens at 7:30 a.m.",
+            "vi": "Thư viện đóng cửa lúc 9 giờ tối và mở cửa lại lúc 7 giờ 30 sáng."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'in' cho buổi đi kèm thứ/ngày cụ thể: 'in Sunday morning' → đúng: 'on Sunday morning'.",
+          "Dùng giới từ trước 'this, next, last, every': 'on next Friday' → đúng: 'next Friday'."
+        ]
+      },
+      {
+        "heading": "2. Giới từ chỉ địa điểm: In – On – At",
+        "body": "Dùng IN khi đối tượng nằm bên trong không gian có ranh giới ba chiều hoặc khu vực địa lý lớn (in a box, in Hanoi, in Vietnam). Dùng ON khi đối tượng tiếp xúc trên bề mặt (on the table, on the wall), trên đường/phố (on Le Loi Street), tầng lầu (on the 3rd floor) hoặc phương tiện công cộng lớn (on the bus/train/plane). Dùng AT cho vị trí điểm (at the bus stop, at the entrance) hoặc địa chỉ đầy đủ có số nhà.",
+        "formulas": [
+          "IN: in the kitchen, in Da Nang, in a car/taxi, in the newspaper",
+          "ON: on the wall, on the second floor, on Nguyen Hue Street, on a bus/train/bicycle",
+          "AT: at 25 Tran Phu Street, at the airport, at the top/bottom of, at home/work/school"
+        ],
+        "examples": [
+          {
+            "en": "She lives in a small apartment on the fourth floor.",
+            "vi": "Cô ấy sống trong một căn hộ nhỏ ở tầng bốn."
+          },
+          {
+            "en": "Let's meet at the main gate at 4 o'clock.",
+            "vi": "Chúng ta hãy gặp nhau ở cổng chính lúc 4 giờ nhé."
+          },
+          {
+            "en": "He read an interesting article on the train this morning.",
+            "vi": "Sáng nay anh ấy đã đọc một bài báo thú vị trên tàu hỏa."
+          }
+        ],
+        "commonMistakes": [
+          "Nhầm phương tiện: dùng 'on a car' → đúng: 'in a car/taxi' (không gian nhỏ phải ngồi cúi người vào); còn xe buýt, tàu, máy bay (đi lại được bên trong) dùng 'on'.",
+          "Dùng 'in' cho địa chỉ có số nhà cụ thể: 'in 120 Hai Ba Trung Street' → đúng: 'at 120 Hai Ba Trung Street'."
+        ]
+      },
+      {
+        "heading": "3. Các cặp dễ nhầm: In time vs On time; In the end vs At the end",
+        "body": "Một số cụm cố định với in/on/at có sắc thái nghĩa khác hẳn nhau. 'On time' nghĩa là đúng giờ theo lịch trình; 'In time' nghĩa là kịp lúc (trước khi quá muộn). 'At the end of + N' chỉ điểm cuối của một sự vật/thời gian cụ thể; 'In the end' đứng độc lập nghĩa là 'cuối cùng thì' (sau nhiều diễn biến).",
+        "formulas": [
+          "on time = đúng giờ quy định  ≠  in time (for / to V) = kịp giờ, vừa kịp",
+          "at the end of + Noun = ở phần cuối của...  ≠  in the end = rốt cuộc, cuối cùng"
+        ],
+        "examples": [
+          {
+            "en": "The flight departed on time despite the windy weather.",
+            "vi": "Chuyến bay cất cánh đúng giờ bất chấp thời tiết có gió."
+          },
+          {
+            "en": "We ran fast and reached the station just in time to catch the train.",
+            "vi": "Chúng tôi chạy nhanh và đến ga vừa kịp để bắt chuyến tàu."
+          },
+          {
+            "en": "At the end of the lesson, the teacher summarized the key rules.",
+            "vi": "Vào cuối buổi học, giáo viên đã tóm tắt lại các quy tắc chính."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'in the end of the month' → đúng: 'at the end of the month'."
+        ]
+      }
+    ],
+    "specialCases": [
+      "'In the morning / afternoon / evening' dùng IN, nhưng 'at night' lại dùng AT (trừ khi nói một đêm cụ thể có tính từ/ngày đi kèm: 'on a rainy night', 'on Friday night').",
+      "'In the corner of a room' (góc bên trong căn phòng kín) dùng IN, còn 'at/on the corner of a street' (góc ngã tư đường phố) dùng AT hoặc ON.",
+      "Trong giao tiếp số và truyền thông: 'on TV, on the radio, on the internet, on social media, on the phone' dùng ON, nhưng 'in a book, in a newspaper, in a photo' dùng IN."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Thời gian (Time)",
+      "rightLabel": "Địa điểm (Place)",
+      "rows": [
+        {
+          "aspect": "IN (Rộng / Bên trong)",
+          "left": "Tháng, năm, mùa, buổi (in July, in 2025, in the morning)",
+          "right": "Thành phố, quốc gia, không gian kín (in Hue, in a room, in a car)"
+        },
+        {
+          "aspect": "ON (Ngày / Bề mặt)",
+          "left": "Thứ, ngày cụ thể (on Monday, on June 1st, on Sunday night)",
+          "right": "Bề mặt, tầng lầu, tên đường, xe buýt (on the desk, on the bus)"
+        },
+        {
+          "aspect": "AT (Điểm chính xác)",
+          "left": "Giờ cụ thể, mốc ngắn (at 8:00, at noon, at midnight)",
+          "right": "Điểm cụ thể, số nhà (at the door, at 10 Le Loi St., at home)"
+        }
+      ]
+    },
+    "relatedTopics": [76, 31],
+    "exercises": [
+      {
+        "id": "pos-27-ex1",
+        "type": "multiple-choice",
+        "question": "The cultural festival will take place ________ Saturday afternoon.",
+        "options": ["in", "on", "at", "by"],
+        "answer": "on",
+        "explanation": "Buổi của một ngày/thứ cụ thể (Saturday afternoon) luôn đi với giới từ 'on'. 'in' chỉ dùng cho buổi đứng một mình (in the afternoon), 'at' dùng cho giờ/mốc ngắn, còn 'by' mang nghĩa 'trước/muộn nhất là'."
+      },
+      {
+        "id": "pos-27-ex2",
+        "type": "multiple-choice",
+        "question": "My aunt's office is located ________ the fifth floor of that green building.",
+        "options": ["in", "at", "on", "under"],
+        "answer": "on",
+        "explanation": "Chỉ tầng lầu trong tòa nhà dùng giới từ 'on' (on the fifth floor). Không dùng 'in' (bên trong không gian kín) hay 'at' (điểm/địa chỉ), còn 'under' sai nghĩa ('ở dưới')."
+      },
+      {
+        "id": "pos-27-ex3",
+        "type": "multiple-choice",
+        "question": "Although we were stuck in traffic, we got to the theater just ________ for the opening scene.",
+        "options": ["on time", "in time", "at time", "by time"],
+        "answer": "in time",
+        "explanation": "'Just in time for...' có nghĩa là vừa kịp lúc để không bỏ lỡ cảnh mở màn (hợp ngữ cảnh suýt trễ do tắc đường). 'on time' mang nghĩa đúng giờ theo lịch trình, còn 'at time' và 'by time' không phải cụm đúng."
+      },
+      {
+        "id": "pos-27-ex4",
+        "type": "fill-blank",
+        "question": "Many students prefer studying quietly ________ (in / on / at) night.",
+        "answer": "at",
+        "explanation": "Cụm cố định chỉ ban đêm nói chung là 'at night'. 'in' dùng cho 'in the morning/afternoon/evening', còn 'on' chỉ dùng khi nói một đêm cụ thể (ví dụ 'on Friday night')."
+      },
+      {
+        "id": "pos-27-ex5",
+        "type": "fill-blank",
+        "question": "We are going to review all the chapters ________ (in / on / at) the end of this week.",
+        "answer": "at",
+        "explanation": "Cụm 'at the end of + danh từ/khoảng thời gian' có nghĩa là vào cuối tuần này. 'in the end' đứng độc lập không đi với 'of', và 'on' không đi với cụm 'the end of'."
+      },
+      {
+        "id": "pos-27-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["The", "conference", "starts", "at", "nine", "o'clock", "on", "Monday"],
+        "answer": "The conference starts at nine o'clock on Monday",
+        "explanation": "Dùng 'at' trước giờ chính xác (at nine o'clock) và 'on' trước thứ trong tuần (on Monday), tuân theo trật tự mốc thời gian nhỏ đứng trước mốc lớn."
+      }
+    ]
+  },
+  "30": {
+    "id": "30",
+    "titleEn": "Compound Words (Nouns, Adjectives & Verbs)",
+    "titleVi": "Các cặp từ ghép",
+    "category": "Từ loại",
+    "level": "A2-B2",
+    "summary": "Từ ghép (Compound Words) được hình thành bằng cách kết hợp hai hay nhiều từ độc lập để tạo thành một đơn vị nghĩa mới. Chúng xuất hiện ở cả ba hình thức viết: viết liền (closed: notebook), có gạch nối (hyphenated: well-known) và viết tách (open: bus stop).",
+    "signals": [
+      "Danh từ ghép đóng: blackboard, sunrise, toothpaste, homework, airport",
+      "Danh từ ghép tách rời: post office, swimming pool, ice cream, high school",
+      "Tính từ ghép có gạch nối trước danh từ: a five-year-old boy, a well-known author, a 10-minute break",
+      "Trọng âm danh từ ghép thường rơi vào thành phần đầu ('bookstore, 'notebook)"
+    ],
+    "sections": [
+      {
+        "heading": "1. Danh từ ghép (Compound Nouns)",
+        "body": "Danh từ ghép được tạo từ các cặp kết hợp phổ biến như Noun + Noun (classroom, bus stop), Adj + Noun (blackboard, software), V-ing + Noun (washing machine, swimming pool) hoặc Noun + V-ing (sightseeing, handwriting). Thành phần đứng sau xác định loại vật/khái niệm chính, còn thành phần đứng trước bổ nghĩa cho nó.",
+        "formulas": [
+          "Noun + Noun: tooth + paste → toothpaste | coffee + shop → coffee shop",
+          "V-ing + Noun (chỉ công dụng): washing machine (máy giặt), reading room (phòng đọc)",
+          "Số nhiều danh từ ghép: thêm -s vào danh từ chính (passers-by, mothers-in-law, toothbrushes)"
+        ],
+        "examples": [
+          {
+            "en": "Every student should bring a notebook to the language lab.",
+            "vi": "Mỗi học sinh nên mang theo một quyển vở tới phòng thực hành ngôn ngữ."
+          },
+          {
+            "en": "There is a modern swimming pool behind the high school.",
+            "vi": "Có một bể bơi hiện đại phía sau trường trung học."
+          },
+          {
+            "en": "Several passers-by stopped to help the elderly man.",
+            "vi": "Một vài người qua đường đã dừng lại giúp đỡ cụ ông."
+          }
+        ],
+        "commonMistakes": [
+          "Chia số nhiều cả hai thành phần hoặc đặt sai vị trí '-s': 'mother-in-laws' → đúng: 'mothers-in-law'; 'teethbrush' → đúng: 'toothbrush / toothbrushes'."
+        ]
+      },
+      {
+        "heading": "2. Tính từ ghép (Compound Adjectives)",
+        "body": "Tính từ ghép thường có dấu gạch nối (-) khi đứng trước danh từ để làm rõ chúng kết hợp thành một ý duy nhất (a well-written essay). Khi kết hợp số đếm với danh từ chỉ thời gian/đơn vị đo lường để làm tính từ trước danh từ, danh từ đơn vị luôn ở dạng số ít (a three-day trip, KHÔNG viết three-days).",
+        "formulas": [
+          "Số đếm + Noun(số ít): a ten-minute walk, a two-hour movie, a five-star hotel",
+          "Adv + V3/ed hoặc Adj + V-ing: well-known, brightly-lit, hard-working, English-speaking",
+          "Adj + Noun-ed: warm-hearted (tốt bụng), open-minded (cởi mở), short-sighted (cận thị)"
+        ],
+        "examples": [
+          {
+            "en": "We took a three-day trip to the coastal town last month.",
+            "vi": "Tháng trước chúng tôi đã có chuyến đi ba ngày tới thị trấn ven biển."
+          },
+          {
+            "en": "She is a hard-working and open-minded team leader.",
+            "vi": "Cô ấy là một trưởng nhóm chăm chỉ và cởi mở."
+          },
+          {
+            "en": "The city has many English-speaking tour guides.",
+            "vi": "Thành phố có nhiều hướng dẫn viên du lịch nói tiếng Anh."
+          }
+        ],
+        "commonMistakes": [
+          "Thêm '-s' vào danh từ đơn vị trong tính từ ghép: 'a five-years plan' → đúng: 'a five-year plan'.",
+          "Dùng dấu gạch nối khi cụm từ đứng sau động từ nối (không đứng trước danh từ): 'He is ten-years-old' → đúng: 'He is ten years old' (chỉ gạch nối khi viết 'a ten-year-old boy')."
+        ]
+      },
+      {
+        "heading": "3. Động từ ghép và Trạng từ ghép (Compound Verbs & Adverbs)",
+        "body": "Một số cặp từ ghép đóng vai trò động từ (overcome, understand, babysit, daydream, proofread) hoặc trạng từ (meanwhile, anywhere, upstairs, forever). Khi chia thì cho động từ ghép tạo từ các động từ bất quy tắc, phần động từ gốc ở cuối vẫn chia bất quy tắc theo gốc đó (understand → understood, babysit → babysat).",
+        "formulas": [
+          "Tiền tố/Từ phụ + Động từ gốc: proof + read → proofread | day + dream → daydream",
+          "Chia quá khứ/phân từ theo động từ gốc: overcome → overcame → overcome"
+        ],
+        "examples": [
+          {
+            "en": "Always proofread your essay before submitting it online.",
+            "vi": "Luôn đọc soát lại bài luận trước khi nộp trực tuyến."
+          },
+          {
+            "en": "She overcame many challenges during her first year abroad.",
+            "vi": "Cô ấy đã vượt qua nhiều thử thách trong năm đầu tiên ở nước ngoài."
+          }
+        ],
+        "commonMistakes": [
+          "Chia sai động từ ghép bất quy tắc thành có quy tắc: 'overcomed', 'understanded' → đúng: 'overcame', 'understood'."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Chú ý sự khác biệt giữa viết tách và viết liền: 'a greenhouse' (nhà kính trồng cây) ≠ 'a green house' (ngôi nhà sơn màu xanh lá); 'a darkroom' (phòng tối rửa ảnh) ≠ 'a dark room' (căn phòng tối).",
+      "Với tính từ ghép bắt đầu bằng trạng từ tận cùng '-ly' (ví dụ: 'a widely recognized scholar', 'a carefully planned event'), KHÔNG dùng dấu gạch nối giữa trạng từ '-ly' và phân từ.",
+      "Cụm từ ghép 'everyday' (viết liền = tính từ nghĩa 'hằng ngày, thông thường': everyday life) khác với 'every day' (viết tách = trạng ngữ chỉ tần suất: I study every day). Ngoài ra, các tính từ ghép như 'well-known' có gạch nối khi đứng trước danh từ ('a well-known writer'), nhưng thường viết tách không gạch nối khi đứng sau động từ nối ('She is well known for her novels')."
+    ],
+    "comparisonTable": {
+      "leftLabel": "everyday (Tính từ - viết liền)",
+      "rightLabel": "every day (Trạng ngữ - viết tách)",
+      "rows": [
+        {
+          "aspect": "Từ loại",
+          "left": "Tính từ (đứng trước danh từ)",
+          "right": "Cụm trạng từ chỉ tần suất"
+        },
+        {
+          "aspect": "Ý nghĩa",
+          "left": "Thông thường, thường nhật",
+          "right": "Mỗi ngày, hằng ngày"
+        },
+        {
+          "aspect": "Ví dụ",
+          "left": "Learn useful words for everyday conversation.",
+          "right": "We practice English every day."
+        }
+      ]
+    },
+    "relatedTopics": [4, 9, 111],
+    "exercises": [
+      {
+        "id": "pos-30-ex1",
+        "type": "multiple-choice",
+        "question": "After the meeting, everyone enjoyed a ________ coffee break.",
+        "options": ["fifteen-minutes", "fifteen-minute", "fifteen minutes", "fifteens-minute"],
+        "answer": "fifteen-minute",
+        "explanation": "Tính từ ghép chỉ thời lượng đứng trước danh từ 'coffee break' phải dùng gạch nối và giữ danh từ đơn vị 'minute' ở số ít → 'fifteen-minute'. 'fifteen-minutes' và 'fifteens-minute' sai vì thêm '-s', còn 'fifteen minutes' là cụm danh từ chứ không phải tính từ ghép."
+      },
+      {
+        "id": "pos-30-ex2",
+        "type": "multiple-choice",
+        "question": "Reading short news articles is part of my ________ routine.",
+        "options": ["every day", "everyday", "every-day", "everydays"],
+        "answer": "everyday",
+        "explanation": "Đứng trước danh từ 'routine' cần tính từ viết liền 'everyday' (thường nhật). 'every day' (viết tách) là cụm trạng ngữ chỉ tần suất, còn 'every-day' và 'everydays' đều sai hình thức."
+      },
+      {
+        "id": "pos-30-ex3",
+        "type": "multiple-choice",
+        "question": "It is helpful to ask ________ colleagues to review your presentation slides.",
+        "options": ["open-mind", "open-minded", "opening-mind", "opened-mind"],
+        "answer": "open-minded",
+        "explanation": "Tính từ ghép miêu tả tính cách theo mẫu 'Adj + Noun-ed' → 'open-minded' (cởi mở). 'open-mind' thiếu '-ed', còn 'opening-mind' và 'opened-mind' sai cấu trúc."
+      },
+      {
+        "id": "pos-30-ex4",
+        "type": "fill-blank",
+        "question": "There were many ________ (passer-by) watching the street musicians.",
+        "answer": "passers-by",
+        "explanation": "Số nhiều của danh từ ghép có giới từ là thêm '-s' vào danh từ chính 'passer' → 'passers-by' (không thêm '-s' vào cuối thành 'passer-bys')."
+      },
+      {
+        "id": "pos-30-ex5",
+        "type": "fill-blank",
+        "question": "Yesterday I ________ (babysit) my little nephew for three hours.",
+        "answer": "babysat",
+        "explanation": "'Babysit' là động từ ghép có gốc bất quy tắc 'sit', nên quá khứ đơn phải chia thành 'babysat' (không thêm '-ed' thành 'babysitted')."
+      },
+      {
+        "id": "pos-30-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["He", "is", "a", "well-known", "author", "of", "children's", "books"],
+        "answer": "He is a well-known author of children's books",
+        "explanation": "Tính từ ghép 'well-known' có gạch nối đứng ngay trước danh từ 'author' để bổ nghĩa trong cụm danh từ 'a well-known author of children's books'."
+      }
+    ]
+  },
+  "31": {
+    "id": "31",
+    "titleEn": "Order and Position of Adverbs",
+    "titleVi": "Trật tự trạng từ",
+    "category": "Từ loại",
+    "level": "A2-B2",
+    "summary": "Trật tự trạng từ (Order of Adverbs) quy định vị trí tự nhiên khi một câu có một hoặc nhiều loại trạng từ đứng cùng nhau. Khi có nhiều trạng từ đứng cuối câu, tiếng Anh tuân theo trật tự chuẩn M–P–T: Manner (Cách thức) → Place (Nơi chốn) → Time (Thời gian).",
+    "signals": [
+      "Cuối câu (khi nhiều trạng từ đi cùng): Cách thức (Manner) → Nơi chốn (Place) → Thời gian (Time)",
+      "Với động từ di chuyển (go, come, walk, travel): Nơi chốn → Cách thức → Thời gian",
+      "Trạng từ tần suất (always, often, never): trước động từ thường, sau động từ 'to be' và trợ động từ thứ nhất",
+      "Trạng từ mức độ (very, quite, extremely): đứng ngay trước tính từ hoặc trạng từ mà nó bổ nghĩa"
+    ],
+    "sections": [
+      {
+        "heading": "1. Trật tự chuẩn cuối câu: Cách thức → Nơi chốn → Thời gian (M-P-T)",
+        "body": "Khi nhiều trạng từ cùng xuất hiện ở cuối câu, thứ tự tự nhiên nhất là: (1) Trạng từ chỉ cách thức (như thế nào: carefully, well, loudly), (2) Trạng từ chỉ nơi chốn (ở đâu: in the library, at home), (3) Trạng từ chỉ thời gian (khi nào: yesterday, at 8 a.m.). Trạng từ thời gian cũng có thể đưa lên đầu câu để nhấn mạnh.",
+        "formulas": [
+          "S + V + (O) + Manner (Cách thức) + Place (Nơi chốn) + Time (Thời gian)",
+          "Mức độ chi tiết trong cùng nhóm (Place / Time): Nhỏ đứng trước → Lớn đứng sau (at a café in District 1; at 7 a.m. yesterday)"
+        ],
+        "examples": [
+          {
+            "en": "She practiced her speech quietly in her room last night.",
+            "vi": "Tối qua cô ấy đã tập bài phát biểu một cách lặng lẽ trong phòng của mình. (Manner: quietly → Place: in her room → Time: last night)"
+          },
+          {
+            "en": "The students worked hard in the science lab all afternoon.",
+            "vi": "Các học sinh đã làm việc chăm chỉ trong phòng thí nghiệm suốt cả buổi chiều."
+          },
+          {
+            "en": "Our flight arrives at 6:30 a.m. tomorrow.",
+            "vi": "Chuyến bay của chúng tôi hạ cánh lúc 6 giờ 30 sáng mai. (Thời gian nhỏ '6:30 a.m.' trước thời gian lớn 'tomorrow')"
+          }
+        ],
+        "commonMistakes": [
+          "Đặt trạng từ chỉ cách thức chen vào giữa động từ và tân ngữ trực tiếp: 'She speaks fluently English' → đúng: 'She speaks English fluently'.",
+          "Đặt trạng từ thời gian trước trạng từ nơi chốn ở cuối câu: 'We met yesterday at the library' → tự nhiên hơn: 'We met at the library yesterday'."
+        ]
+      },
+      {
+        "heading": "2. Vị trí của Trạng từ tần suất và Trạng từ mức độ",
+        "body": "Trạng từ tần suất (always, usually, often, sometimes, rarely, never) đứng ở vị trí giữa câu: đứng sau 'to be', đứng giữa trợ động từ đầu tiên và động từ chính (have always loved, will never forget), và đứng trước động từ thường. Riêng trạng từ mức độ (very, extremely, rather, fairly) luôn đứng ngay trước từ cần nhấn mạnh.",
+        "formulas": [
+          "S + always/often/never + V(thường)",
+          "S + am/is/are + always/often/never + ...",
+          "S + Trợ động từ 1 (can/have/will/do) + always/never + V(chính)",
+          "enough (trạng từ) đứng SAU tính từ/trạng từ: strong enough, fast enough"
+        ],
+        "examples": [
+          {
+            "en": "He has never forgotten his first English teacher.",
+            "vi": "Anh ấy chưa bao giờ quên người thầy dạy tiếng Anh đầu tiên của mình."
+          },
+          {
+            "en": "They are usually busy on Monday mornings.",
+            "vi": "Họ thường bận rộn vào các sáng thứ Hai."
+          },
+          {
+            "en": "Is this explanation clear enough for everyone to follow?",
+            "vi": "Lời giải thích này đã đủ rõ ràng để mọi người theo dõi chưa?"
+          }
+        ],
+        "commonMistakes": [
+          "Đặt 'always / never' trước 'to be': 'She always is late' → đúng: 'She is always late'.",
+          "Đặt 'enough' trước tính từ: 'enough warm' → đúng: 'warm enough' (chỉ đứng trước danh từ: enough time)."
+        ]
+      },
+      {
+        "heading": "3. Ngoại lệ với động từ chuyển động (Go, Come, Walk, Drive)",
+        "body": "Với các động từ chỉ sự di chuyển (go, come, walk, travel, arrive), vị trí đích đến (Place) gắn chặt với động từ nên thường đứng TRƯỚC trạng từ chỉ cách thức (Manner), rồi mới đến thời gian (Time).",
+        "formulas": [
+          "S + go/come/walk/arrive + Place (Nơi chốn) + Manner (Cách thức) + Time (Thời gian)"
+        ],
+        "examples": [
+          {
+            "en": "They walked to school slowly in the cool morning air.",
+            "vi": "Họ đi bộ đến trường chầm chậm trong bầu không khí buổi sáng mát mẻ. (Place: to school → Manner: slowly)"
+          },
+          {
+            "en": "She goes to the office by bike every morning.",
+            "vi": "Cô ấy đi đến văn phòng bằng xe đạp mỗi sáng."
+          }
+        ],
+        "commonMistakes": [
+          "Áp dụng máy móc M-P-T cho động từ di chuyển khiến câu gượng: 'They walked slowly to school' vẫn chấp nhận được khi nhấn mạnh cách đi, nhưng chuẩn tự nhiên sau động từ chuyển động là 'walked to school slowly' hoặc 'went home quickly'."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Khi có hơn một trạng từ trong câu, nếu trạng từ thời gian quá dài hoặc muốn giữ nhịp câu gọn, ta thường chuyển cụm thời gian lên đầu câu ('Yesterday evening, she practiced her speech quietly in her room').",
+      "Các trạng từ tần suất mang nghĩa phủ định như 'never, seldom, rarely, hardly' khi đưa lên đầu câu để nhấn mạnh sẽ gây đảo ngữ ('Never have I seen such a clear chart').",
+      "'Sometimes, usually, often, occasionally' có thể đứng đầu câu hoặc cuối câu ngoài vị trí giữa câu, nhưng 'always' và 'never' hiếm khi đứng đầu câu trần thuật thông thường (trừ câu mệnh lệnh: 'Always wear a seatbelt').",
+      "Trạng từ tập trung (focusing adverbs) như 'only, even, also' thường đứng ngay trước từ/cụm từ mà chúng muốn nhấn mạnh; đổi vị trí sẽ đổi nghĩa câu ('Only he saw her' = chỉ mình anh ấy nhìn thấy cô ấy ≠ 'He only saw her' = anh ấy chỉ nhìn thấy chứ không nói chuyện)."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Động từ thường (Read, Work, Speak)",
+      "rightLabel": "Động từ di chuyển (Go, Walk, Arrive)",
+      "rows": [
+        {
+          "aspect": "Thứ tự cuối câu",
+          "left": "Cách thức → Nơi chốn → Thời gian (M - P - T)",
+          "right": "Nơi chốn → Cách thức → Thời gian (P - M - T)"
+        },
+        {
+          "aspect": "Vị trí với tân ngữ",
+          "left": "Không đặt trạng từ cách thức giữa V và O",
+          "right": "Thường đi trực tiếp + giới từ nơi chốn (go home, walk to work)"
+        },
+        {
+          "aspect": "Ví dụ",
+          "left": "He read the letter carefully in his office yesterday.",
+          "right": "He drove to the airport carefully at 5 a.m."
+        }
+      ]
+    },
+    "relatedTopics": [4, 27, 83],
+    "exercises": [
+      {
+        "id": "pos-31-ex1",
+        "type": "multiple-choice",
+        "question": "The choir sang ________.",
+        "options": [
+          "beautifully in the concert hall last night",
+          "last night beautifully in the concert hall",
+          "in the concert hall last night beautifully",
+          "beautifully last night in the concert hall"
+        ],
+        "answer": "beautifully in the concert hall last night",
+        "explanation": "Áp dụng trật tự chuẩn Manner (beautifully) → Place (in the concert hall) → Time (last night). Ba lựa chọn còn lại đều đảo sai thứ tự khi đưa Time ('last night') lên trước Manner hoặc Place."
+      },
+      {
+        "id": "pos-31-ex2",
+        "type": "multiple-choice",
+        "question": "My grandparents ________ after dinner.",
+        "options": [
+          "usually take a walk",
+          "take usually a walk",
+          "take a walk usually",
+          "usually are taking a walk"
+        ],
+        "answer": "usually take a walk",
+        "explanation": "Trạng từ tần suất 'usually' đứng trước động từ thường 'take' trong thì Hiện tại đơn. 'take usually a walk' sai vì đặt trạng từ giữa V và O, 'take a walk usually' kém tự nhiên, còn 'usually are taking' đặt trước 'to be' và sai thì diễn tả thói quen."
+      },
+      {
+        "id": "pos-31-ex3",
+        "type": "multiple-choice",
+        "question": "She has ________ late for any team meeting this year.",
+        "options": ["never been", "been never", "never be", "is never"],
+        "answer": "never been",
+        "explanation": "Trong thì Hiện tại hoàn thành ('has + V3'), trạng từ tần suất đứng sau trợ động từ 'has' và trước phân từ 'been' → 'has never been'. 'been never' sai vị trí trạng từ, 'never be' sai dạng V3 sau 'has', còn 'is never' sai vì lặp động từ sau 'has'."
+      },
+      {
+        "id": "pos-31-ex4",
+        "type": "fill-blank",
+        "question": "She speaks ________ (English / fluently) during international meetings.",
+        "answer": "English fluently",
+        "explanation": "Không đặt trạng từ cách thức xen vào giữa động từ 'speaks' và tân ngữ 'English' → phải viết 'speaks English fluently' (không viết 'fluently English')."
+      },
+      {
+        "id": "pos-31-ex5",
+        "type": "fill-blank",
+        "question": "Is the coffee ________ (hot / enough) for you to drink right now?",
+        "answer": "hot enough",
+        "explanation": "Trạng từ mức độ 'enough' luôn đứng SAU tính từ mà nó bổ nghĩa → 'hot enough' (không đặt trước thành 'enough hot'; chỉ đứng trước danh từ như 'enough money')."
+      },
+      {
+        "id": "pos-31-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh theo trật tự P-M-T:",
+        "tokens": ["They", "drove", "to", "the", "coast", "safely", "yesterday"],
+        "answer": "They drove to the coast safely yesterday",
+        "explanation": "Với động từ di chuyển 'drove', dùng trật tự Nơi chốn (to the coast) → Cách thức (safely) → Thời gian (yesterday)."
+      }
+    ]
+  },
+  "68": {
+    "id": "68",
+    "titleEn": "Irregular Plural Nouns",
+    "titleVi": "Danh từ số nhiều không có quy tắc",
+    "category": "Từ loại",
+    "level": "A1-B2",
+    "summary": "Hầu hết danh từ đếm được tiếng Anh tạo số nhiều bằng cách thêm -s hoặc -es. Tuy nhiên, có một nhóm danh từ số nhiều bất quy tắc biến đổi nguyên âm gốc, thêm đuôi cổ (-en), giữ nguyên dạng giữa số ít và số nhiều, hoặc biến đổi theo gốc Latinh/Hy Lạp.",
+    "signals": [
+      "Biến đổi nguyên âm: man → men, woman → women, foot → feet, tooth → teeth, goose → geese, mouse → mice",
+      "Thêm -en / -ren: child → children, ox → oxen",
+      "Đổi -f/-fe thành -ves: leaf → leaves, knife → knives, wolf → wolves, life → lives, shelf → shelves",
+      "Số ít và số nhiều giống hệt nhau: sheep, deer, fish, series, species, aircraft",
+      "Gốc Latinh/Hy Lạp: criterion → criteria, phenomenon → phenomena, analysis → analyses, datum → data"
+    ],
+    "sections": [
+      {
+        "heading": "1. Nhóm biến đổi nguyên âm gốc và thêm -en",
+        "body": "Đây là những danh từ tiếng Anh cổ rất thông dụng trong đời sống hằng ngày. Thay vì thêm -s, chúng thay đổi nguyên âm bên trong từ hoặc thêm đuôi -en/-ren. Lưu ý phát âm của 'woman' (/ˈwʊmən/) đổi thành 'women' (/ˈwɪmɪn/) ở cả hai âm tiết.",
+        "formulas": [
+          "man → men | woman → women | person → people",
+          "foot → feet | tooth → teeth | goose → geese",
+          "mouse → mice | louse → lice | child → children | ox → oxen"
+        ],
+        "examples": [
+          {
+            "en": "Five children and three women are waiting at the museum entrance.",
+            "vi": "Năm đứa trẻ và ba người phụ nữ đang đợi ở lối vào bảo tàng."
+          },
+          {
+            "en": "Remember to brush your teeth twice a day.",
+            "vi": "Hãy nhớ đánh răng hai lần mỗi ngày."
+          },
+          {
+            "en": "We walked until our feet started to ache.",
+            "vi": "Chúng tôi đã đi bộ cho tới khi chân bắt đầu đau nhức."
+          }
+        ],
+        "commonMistakes": [
+          "Thêm -s vào dạng đã là số nhiều: 'childrens, mens, peoples, teeths' → sai hoàn toàn.",
+          "Dùng 'persons' trong giao tiếp thông thường (chỉ dùng 'persons' trong văn bản pháp lý/biển báo trang trọng như 'maximum 6 persons'; thông thường luôn dùng 'people')."
+        ]
+      },
+      {
+        "heading": "2. Nhóm tận cùng -f / -fe và nhóm giữ nguyên dạng",
+        "body": "Nhiều danh từ tận cùng bằng -f hoặc -fe khi sang số nhiều đổi thành -ves (knife → knives, leaf → leaves, life → lives, thief → thieves, half → halves). Bên cạnh đó, một số danh từ chỉ động vật hoặc vật thể có dạng số ít và số nhiều hoàn toàn giống nhau; ta dựa vào mạo từ 'a/an', số đếm hoặc động từ để biết số ít hay số nhiều.",
+        "formulas": [
+          "-f / -fe → -ves: wolf → wolves, shelf → shelves, loaf → loaves (ngoại lệ giữ -s: roof → roofs, belief → beliefs, chief → chiefs, chef → chefs)",
+          "Không đổi dạng (Zero plural): a sheep → ten sheep | a deer → five deer | a species → many species | a series → two series"
+        ],
+        "examples": [
+          {
+            "en": "Autumn leaves fell gently across the garden path.",
+            "vi": "Những chiếc lá mùa thu rơi nhẹ xuống lối đi trong vườn."
+          },
+          {
+            "en": "A flock of sheep was grazing near the wooden fence, and several deer were nearby.",
+            "vi": "Một đàn cừu đang gặm cỏ gần hàng rào gỗ, và vài con hươu ở gần đó."
+          },
+          {
+            "en": "This rare species lives only in high mountain forests.",
+            "vi": "Loài quý hiếm này chỉ sống ở các khu rừng núi cao. (số ít → lives)"
+          }
+        ],
+        "commonMistakes": [
+          "Thêm -s vào từ không đổi dạng: 'three sheeps, two aircrafts, many specieses' → đúng: 'three sheep, two aircraft, many species'.",
+          "Đổi 'roof / chief / chef / proof' thành '-ves': các từ này chỉ thêm '-s' (roofs, chiefs, chefs, proofs)."
+        ]
+      },
+      {
+        "heading": "3. Danh từ số nhiều gốc Latinh và Hy Lạp (Học thuật)",
+        "body": "Trong văn viết khoa học, học thuật hoặc thi IELTS/TOEIC, rất hay gặp các danh từ mượn từ tiếng Latinh và Hy Lạp giữ nguyên quy tắc biến đổi số nhiều của ngôn ngữ gốc.",
+        "formulas": [
+          "-is → -es: analysis → analyses | basis → bases | crisis → crises | thesis → theses",
+          "-on / -um → -a: phenomenon → phenomena | criterion → criteria | curriculum → curricula | medium → media",
+          "-us → -i: cactus → cacti | fungus → fungi | focus → foci (hoặc focuses)",
+          "-ex / -ix → -ices: index → indices | appendix → appendices"
+        ],
+        "examples": [
+          {
+            "en": "These criteria are used to evaluate every scholarship application.",
+            "vi": "Những tiêu chí này được dùng để đánh giá mọi hồ sơ học bổng. (criteria là số nhiều → are)"
+          },
+          {
+            "en": "Astronomers are studying several unusual phenomena in deep space.",
+            "vi": "Các nhà thiên văn đang nghiên cứu một vài hiện tượng bất thường ngoài không gian sâu."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'criterias' hoặc 'phenomenons' — 'criteria' và 'phenomena' bản thân đã là số nhiều (số ít là criterion, phenomenon).",
+          "Chia động từ số ít với 'criteria / phenomena': 'This criteria is strict' → đúng: 'These criteria are strict' hoặc 'This criterion is strict'."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Từ 'fish': dùng 'fish' khi chỉ nhiều con cá nói chung ('I caught three fish'); chỉ dùng 'fishes' trong sinh học hoặc khi nói về nhiều loài cá khác nhau ('the fishes of the Mekong River').",
+      "Các danh từ chỉ luôn ở dạng số nhiều (pluralia tantum) như 'scissors, glasses, trousers, jeans, clothes, goods, thanks' luôn đi với động từ số nhiều ('My glasses are on the desk'). Để đếm, dùng 'a pair of...'.",
+      "Các danh từ tận cùng bằng '-s' nhưng thực chất là số ít (tên môn học, bệnh tật, tin tức): 'news, mathematics, physics, economics, measles' luôn chia động từ số ít ('The news is encouraging').",
+      "Một vài từ đuôi '-f' chấp nhận cả hai dạng số nhiều trong từ điển hiện đại: 'scarf → scarves/scarfs', 'hoof → hooves/hoofs', 'dwarf → dwarves/dwarfs'. Riêng 'data' (số nhiều của datum) chia số nhiều trong văn bản học thuật ('These data show...') nhưng thường dùng như danh từ không đếm được số ít trong tin học/đời sống ('The data is saved')."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Số ít (Singular)",
+      "rightLabel": "Số nhiều (Plural)",
+      "rows": [
+        {
+          "aspect": "Biến đổi nguyên âm / gốc",
+          "left": "child, person, tooth, mouse",
+          "right": "children, people, teeth, mice"
+        },
+        {
+          "aspect": "Đổi -f / -fe → -ves",
+          "left": "knife, leaf, shelf, life",
+          "right": "knives, leaves, shelves, lives"
+        },
+        {
+          "aspect": "Không đổi dạng",
+          "left": "a sheep, one deer, this species",
+          "right": "two sheep, many deer, these species"
+        },
+        {
+          "aspect": "Gốc học thuật",
+          "left": "criterion, phenomenon, analysis",
+          "right": "criteria, phenomena, analyses"
+        }
+      ]
+    },
+    "relatedTopics": [4, 19, 104],
+    "exercises": [
+      {
+        "id": "pos-68-ex1",
+        "type": "multiple-choice",
+        "question": "Several ________ were seen drinking from the clear mountain stream.",
+        "options": ["deer", "deers", "deeres", "a deer"],
+        "answer": "deer",
+        "explanation": "'Deer' là danh từ giữ nguyên dạng ở cả số ít và số nhiều ('several deer'). 'deers' và 'deeres' sai vì không được thêm '-s/-es', còn 'a deer' sai vì mâu thuẫn với 'several' và động từ số nhiều 'were'."
+      },
+      {
+        "id": "pos-68-ex2",
+        "type": "multiple-choice",
+        "question": "The ________ for selecting the winner ________ announced on the website yesterday.",
+        "options": [
+          "criteria / were",
+          "criterias / were",
+          "criterion / were",
+          "criteria / was"
+        ],
+        "answer": "criteria / were",
+        "explanation": "'Criteria' là dạng số nhiều của 'criterion' nên đi với động từ số nhiều 'were'. 'criterias' sai vì thêm '-s' vào từ đã là số nhiều; 'criterion / were' lệch số ít–số nhiều; còn 'criteria / was' chia sai động từ số ít cho chủ ngữ số nhiều."
+      },
+      {
+        "id": "pos-68-ex3",
+        "type": "multiple-choice",
+        "question": "Please put these heavy books back onto the top ________.",
+        "options": ["shelfs", "shelves", "shelfes", "shelve"],
+        "answer": "shelves",
+        "explanation": "Danh từ 'shelf' tận cùng bằng '-f' đổi thành '-ves' ở số nhiều → 'shelves'. 'shelfs' và 'shelfes' sai chính tả, còn 'shelve' là động từ (xếp lên kệ/hoãn lại), không phải danh từ."
+      },
+      {
+        "id": "pos-68-ex4",
+        "type": "fill-blank",
+        "question": "The gardener swept up all the dry ________ (leaf) in the courtyard.",
+        "answer": "leaves",
+        "explanation": "Số nhiều của 'leaf' đổi '-f' thành '-ves' → 'leaves' (không thêm '-s' thành 'leafs')."
+      },
+      {
+        "id": "pos-68-ex5",
+        "type": "fill-blank",
+        "question": "A cat ran into the barn chasing three little ________ (mouse).",
+        "answer": "mice",
+        "explanation": "Danh từ bất quy tắc 'mouse' có dạng số nhiều biến đổi nguyên âm là 'mice' (không thêm '-s' thành 'mouses')."
+      },
+      {
+        "id": "pos-68-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["Scientists", "observed", "two", "rare", "phenomena", "during", "the", "eclipse"],
+        "answer": "Scientists observed two rare phenomena during the eclipse",
+        "explanation": "'Phenomena' là dạng số nhiều của 'phenomenon', nên đi hợp lý sau số đếm 'two' ('two rare phenomena')."
+      }
+    ]
+  }
+}

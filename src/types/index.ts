@@ -1,0 +1,336 @@
+export type DictTab = 'en' | 'vi';
+export type ThemeMode = 'light' | 'dark' | 'system';
+export type FontSizeMode = 'S' | 'M' | 'L';
+export type AiProvider = 'gemini' | 'groq' | 'openrouter';
+
+export interface DictSource {
+  name: string;
+  url: string;
+  license: string;
+}
+
+export interface PronunciationInfo {
+  ipa: string | null;
+  audio: string | null;
+}
+
+export interface EnExample {
+  en: string;
+  vi: string | null;
+}
+
+export interface EnSense {
+  definition: string;
+  examples: EnExample[];
+  synonyms: string[];
+  labels: string[];
+}
+
+export interface EnEntry {
+  partOfSpeech: string;
+  pronunciations: {
+    uk: PronunciationInfo;
+    us: PronunciationInfo;
+  };
+  senses: EnSense[];
+}
+
+export interface EnLookupResponse {
+  word: string;
+  entries: EnEntry[];
+  sources: DictSource[];
+}
+
+export interface ViExample {
+  en: string;
+  vi: string;
+}
+
+export interface ViSense {
+  partOfSpeech: string;
+  meaningVi: string;
+  examples: ViExample[];
+}
+
+export interface ViLookupResponse {
+  word: string;
+  senses: ViSense[];
+  sources: DictSource[];
+}
+
+export interface AiExplainWord {
+  simple: string;
+  vi: string;
+  examples: Array<{ en: string; vi: string }>;
+  provider?: string;
+}
+
+export interface AiMoreExamples {
+  examples: Array<{ en: string; vi: string }>;
+  provider?: string;
+}
+
+export type GrammarExerciseType = 'multiple-choice' | 'fill-blank' | 'sentence-order';
+
+export interface GrammarExercise {
+  id: string;
+  type: GrammarExerciseType;
+  question: string;
+  options?: string[];
+  tokens?: string[];
+  answer: string;
+  explanation: string;
+}
+
+export interface GrammarComparisonRow {
+  aspect: string;
+  left: string;
+  right: string;
+}
+
+export interface GrammarComparisonTable {
+  leftLabel: string;
+  rightLabel: string;
+  rows: GrammarComparisonRow[];
+}
+
+export interface GrammarSection {
+  heading: string;
+  body: string;
+  formulas: string[];
+  examples: Array<{ en: string; vi: string }>;
+  commonMistakes: string[];
+}
+
+export interface GrammarContent {
+  id?: string;
+  titleEn?: string;
+  titleVi?: string;
+  category?: string;
+  level?: string;
+  summary: string;
+  signals?: string[];
+  sections: GrammarSection[];
+  specialCases?: string[];
+  comparisonTable?: GrammarComparisonTable;
+  relatedTopics?: number[];
+  exercises?: GrammarExercise[];
+  provider?: string;
+  isAi?: boolean;
+}
+
+export interface GrammarTopicMeta {
+  id: number;
+  title: string;
+  category: string;
+}
+
+export interface SentencePatternMeta {
+  order: number;
+  id: string;
+  title: string;
+  topicIds?: number[];
+  coreId?: string;
+  route?: string;
+}
+
+export interface GrammarLibraryDataset {
+  topics: GrammarTopicMeta[];
+  sentencePatterns: SentencePatternMeta[];
+}
+
+export type StoryLevel = 'A2' | 'A2+' | 'B1' | 'B2' | 'C1';
+export type StorySourceType = 'public-domain' | 'adaptation' | 'original';
+
+export interface StoryParagraph {
+  en: string;
+  vi: string;
+}
+
+export interface StoryVocabItem {
+  word: string;
+  vi: string;
+}
+
+export interface StoryItem {
+  id: string;
+  category: StoryCategory;
+  title: string;
+  titleVi?: string;
+  level?: StoryLevel;
+  sourceType?: StorySourceType;
+  genre?: string;
+  topic?: string;
+  author?: string;
+  sourceNote?: string;
+  summary?: string;
+  keyVocab?: StoryVocabItem[];
+  paragraphs: StoryParagraph[];
+  isAi?: boolean;
+  createdAt?: number;
+}
+
+export type StoryCategory =
+  | 'Truyện ngắn'
+  | 'Truyện cổ tích'
+  | 'Truyện cười'
+  | 'Truyện ngụ ngôn'
+  | 'Bài luận mẫu'
+  | 'Báo song ngữ'
+  | 'Châm ngôn hay';
+
+export interface QuoteVocabEntry {
+  word: string;
+  ipa: string;
+  pos: string;
+  vi: string;
+}
+
+export interface QuoteItem {
+  id: string;
+  en: string;
+  author: string;
+  vi: string;
+  vocab: QuoteVocabEntry[];
+  isAi?: boolean;
+}
+
+export interface ProverbItem {
+  id: string;
+  en: string;
+  vi: string;
+  meaning: string;
+  example: {
+    en: string;
+    vi: string;
+  };
+}
+
+export interface IdiomItem {
+  id: string;
+  text: string;
+  meaning: string;
+  literal?: string;
+  example: {
+    en: string;
+    vi: string;
+  };
+  type: 'en' | 'vi';
+}
+
+export type IrregularVerbPattern =
+  | 'all_same'
+  | 'v2_v3_same'
+  | 'v1_v3_same'
+  | 'all_different'
+  | 'variants';
+
+export interface IrregularVerb {
+  v1: string;
+  v2: string;
+  v3: string;
+  ipa?: string;
+  meaningVi: string;
+  patternGroup?: IrregularVerbPattern;
+  example?: {
+    en: string;
+    vi: string;
+  };
+}
+
+export interface ReferenceExample {
+  en: string;
+  vi: string;
+  focusWord?: string;
+}
+
+export interface ReferenceItem {
+  id: string;
+  order: number;
+  title: string;
+  subtitle?: string;
+  explanation: string;
+  patterns?: Array<{ rule: string; examples: string[] }>;
+  examples: ReferenceExample[];
+  linkToIrregular?: boolean;
+}
+
+export interface StressRuleItem {
+  id: number;
+  rule: string;
+  examples: string[];
+}
+
+export interface SuffixPronunciationExample {
+  word: string;
+  ipa: string;
+}
+
+export interface SuffixPronunciationRule {
+  sound: string;
+  condition: string;
+  examples: SuffixPronunciationExample[];
+}
+
+export interface IpaChartEntry {
+  symbol: string;
+  example: string;
+  vi: string;
+}
+
+export interface PronunciationLibraryData {
+  stressRules: StressRuleItem[];
+  sEsRules: SuffixPronunciationRule[];
+  edRules: SuffixPronunciationRule[];
+  ipaChart: {
+    vowels: IpaChartEntry[];
+    consonants: IpaChartEntry[];
+  };
+}
+
+export type KnowledgeModuleId =
+  | 'grammar'
+  | 'irregularVerbs'
+  | 'partsOfSpeech'
+  | 'pronunciation'
+  | 'idioms'
+  | 'proverbs'
+  | 'quotes'
+  | 'stories';
+
+export interface KnowledgeModuleSummary {
+  id: KnowledgeModuleId;
+  name: string;
+  dataFiles: string[];
+  totalItems: number;
+  readyItems: number;
+  status: 'complete' | 'partial' | 'missing';
+}
+
+export interface KnowledgeLibraryOverview {
+  version: string;
+  offlineReady: boolean;
+  modules: KnowledgeModuleSummary[];
+}
+
+export interface TranslationParagraph {
+  source: string;
+  target: string;
+}
+
+export interface ServerHealth {
+  ok: boolean;
+  sources: {
+    tracau: boolean;
+    dictionaryapi: boolean;
+    wiktionary: boolean;
+    mymemory?: boolean;
+  };
+  ai: AiProvider[];
+}
+
+export interface ToastMessage {
+  id: string;
+  text: string;
+  tone?: 'info' | 'success' | 'danger';
+}

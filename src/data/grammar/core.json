@@ -1,0 +1,1477 @@
+{
+  "1": {
+    "id": "1",
+    "titleVi": "Các thì trong tiếng Anh",
+    "category": "Thì",
+    "summary": "Tiếng Anh có 12 thì cơ bản chia theo 3 mốc thời gian (Hiện tại, Quá khứ, Tương lai) và 4 thể (Đơn, Tiếp diễn, Hoàn thành, Hoàn thành tiếp diễn).",
+    "sections": [
+      {
+        "heading": "1. Nhóm thì Hiện tại (Present Tenses)",
+        "body": "Dùng để diễn tả thói quen, sự thật hiển nhiên (Hiện tại đơn), hành động đang xảy ra ngay lúc nói (Hiện tại tiếp diễn), hoặc hành động bắt đầu trong quá khứ kéo dài tới hiện tại hay vừa mới xảy ra (Hiện tại hoàn thành).",
+        "formulas": [
+          "Hiện tại đơn: S + V(s/es) | S + am/is/are + ...",
+          "Hiện tại tiếp diễn: S + am/is/are + V-ing",
+          "Hiện tại hoàn thành: S + have/has + V3/ed"
+        ],
+        "examples": [
+          {
+            "en": "The sun rises in the east.",
+            "vi": "Mặt trời mọc ở hướng đông."
+          },
+          {
+            "en": "She is reading an English novel right now.",
+            "vi": "Cô ấy đang đọc một cuốn tiểu thuyết tiếng Anh ngay lúc này."
+          },
+          {
+            "en": "We have lived in Ho Chi Minh City for five years.",
+            "vi": "Chúng tôi đã sống ở TP. Hồ Chí Minh được năm năm rồi."
+          }
+        ],
+        "commonMistakes": [
+          "Quên thêm -s/-es với chủ ngữ ngôi thứ ba số ít ở Hiện tại đơn (He go → He goes).",
+          "Dùng Hiện tại tiếp diễn cho động từ chỉ trạng thái như know, like, want, believe."
+        ]
+      },
+      {
+        "heading": "2. Nhóm thì Quá khứ (Past Tenses)",
+        "body": "Quá khứ đơn diễn tả sự việc đã chấm dứt hoàn toàn tại một thời điểm xác định trong quá khứ. Quá khứ tiếp diễn mô tả hành động đang diễn ra tại một mốc thời gian quá khứ. Quá khứ hoàn thành nhấn mạnh hành động xảy ra trước một hành động quá khứ khác.",
+        "formulas": [
+          "Quá khứ đơn: S + V2/ed | S + did not + V",
+          "Quá khứ tiếp diễn: S + was/were + V-ing",
+          "Quá khứ hoàn thành: S + had + V3/ed"
+        ],
+        "examples": [
+          {
+            "en": "I visited Da Nang last summer.",
+            "vi": "Tôi đã đi thăm Đà Nẵng vào mùa hè năm ngoái."
+          },
+          {
+            "en": "While I was cooking, the phone rang.",
+            "vi": "Trong lúc tôi đang nấu ăn thì điện thoại reo."
+          },
+          {
+            "en": "When we arrived at the station, the train had already left.",
+            "vi": "Khi chúng tôi tới ga, tàu đã rời đi mất rồi."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng V2/ed sau trợ động từ did trong câu phủ định hoặc nghi vấn (Did you went? → Did you go?).",
+          "Nhầm lẫn giữa Quá khứ đơn và Hiện tại hoàn thành khi có mốc thời gian cụ thể như yesterday, in 2020."
+        ]
+      },
+      {
+        "heading": "3. Nhóm thì Tương lai (Future Tenses)",
+        "body": "Tương lai đơn (will + V) dùng cho quyết định tức thời, dự đoán không có căn cứ rõ ràng hoặc lời hứa. Cấu trúc be going to + V dùng cho kế hoạch đã dự định trước. Tương lai hoàn thành diễn tả việc sẽ hoàn tất trước một mốc tương lai.",
+        "formulas": [
+          "Tương lai đơn: S + will + V",
+          "Tương lai gần: S + am/is/are + going to + V",
+          "Tương lai hoàn thành: S + will have + V3/ed"
+        ],
+        "examples": [
+          {
+            "en": "It is cold; I will close the window.",
+            "vi": "Trời lạnh quá, tôi sẽ đóng cửa sổ lại."
+          },
+          {
+            "en": "They are going to open a new bookstore next month.",
+            "vi": "Họ dự định mở một hiệu sách mới vào tháng tới."
+          },
+          {
+            "en": "By next Friday, she will have finished the report.",
+            "vi": "Trước thứ Sáu tuần sau, cô ấy sẽ hoàn thành xong bản báo cáo."
+          }
+        ],
+        "commonMistakes": [
+          "Chia thì tương lai với 'will' trong mệnh đề thời gian bắt đầu bằng when, before, as soon as (When I will arrive → When I arrive)."
+        ]
+      }
+    ]
+  },
+  "3": {
+    "id": "3",
+    "titleVi": "Động từ khiếm khuyết",
+    "category": "Động từ",
+    "summary": "Động từ khiếm khuyết (Modal Verbs) như can, could, may, might, must, should, will, would đi kèm động từ nguyên mẫu không 'to' để diễn đạt khả năng, sự cho phép, nghĩa vụ hoặc lời khuyên.",
+    "sections": [
+      {
+        "heading": "1. Đặc điểm ngữ pháp chung",
+        "body": "Động từ khiếm khuyết không chia theo ngôi (không thêm -s ở ngôi thứ 3 số ít), không dùng với trợ động từ do/does/did và luôn đi trước động từ nguyên mẫu không 'to'.",
+        "formulas": [
+          "Khẳng định: S + Modal + V (nguyên mẫu)",
+          "Phủ định: S + Modal + not + V (nguyên mẫu)",
+          "Nghi vấn: Modal + S + V (nguyên mẫu)?"
+        ],
+        "examples": [
+          {
+            "en": "She can speak three languages.",
+            "vi": "Cô ấy có thể nói được ba thứ tiếng."
+          },
+          {
+            "en": "You should not stay up too late.",
+            "vi": "Bạn không nên thức quá khuya."
+          }
+        ],
+        "commonMistakes": [
+          "Thêm 'to' sau động từ khiếm khuyết (must to go → must go).",
+          "Chia thêm -s ở ngôi thứ ba số ít (He cans swim → He can swim)."
+        ]
+      },
+      {
+        "heading": "2. Phân biệt must, have to và should",
+        "body": "Must mang sắc thái bắt buộc chủ quan từ người nói hoặc quy tắc nghiêm ngặt. Have to chỉ sự bắt buộc do hoàn cảnh khách quan. Should diễn tả lời khuyên nhẹ nhàng. Lưu ý phủ định: mustn't là 'cấm', còn don't have to là 'không cần thiết'.",
+        "formulas": [
+          "mustn't = bị cấm làm gì",
+          "don't/doesn't have to = không bắt buộc phải làm"
+        ],
+        "examples": [
+          {
+            "en": "You must wear a helmet when riding a motorbike.",
+            "vi": "Bạn phải đội mũ bảo hiểm khi đi xe máy."
+          },
+          {
+            "en": "You don't have to finish this tonight.",
+            "vi": "Bạn không nhất thiết phải làm xong việc này tối nay."
+          },
+          {
+            "en": "Visitors must not touch the paintings.",
+            "vi": "Khách tham quan không được phép chạm vào tranh."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'mustn't' để diễn đạt ý 'không cần thiết' thay vì 'don't have to'."
+        ]
+      },
+      {
+        "heading": "3. Dự đoán ở hiện tại và quá khứ (Modal + have + V3)",
+        "body": "Dùng may/might/could + V cho khả năng hiện tại; dùng must + have + V3 để suy đoán chắc chắn về quá khứ, và should + have + V3 để diễn tả sự tiếc nuối lẽ ra đã nên làm.",
+        "formulas": [
+          "Suy đoán chắc chắn quá khứ: S + must + have + V3/ed",
+          "Tiếc nuối quá khứ: S + should + have + V3/ed"
+        ],
+        "examples": [
+          {
+            "en": "The ground is wet. It must have rained last night.",
+            "vi": "Mặt đất ướt rồi. Chắc hẳn tối qua trời đã mưa."
+          },
+          {
+            "en": "I should have studied harder for the test.",
+            "vi": "Lẽ ra tôi đã nên học chăm hơn cho bài kiểm tra."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'musted' ở quá khứ thay vì 'had to' hoặc 'must have V3'."
+        ]
+      }
+    ]
+  },
+  "5": {
+    "id": "5",
+    "titleVi": "So sánh trong tiếng Anh",
+    "category": "Cấu trúc",
+    "summary": "Câu so sánh giúp đối chiếu tính chất, mức độ giữa hai hay nhiều đối tượng thông qua ba cấp độ: so sánh bằng, so sánh hơn và so sánh nhất.",
+    "sections": [
+      {
+        "heading": "1. So sánh bằng (Equal Comparison)",
+        "body": "Dùng để diễn đạt hai đối tượng có mức độ tương đương nhau về tính chất hoặc hành động. Trong câu phủ định có thể dùng 'not so ... as' hoặc 'not as ... as'.",
+        "formulas": [
+          "S + V + as + Adj/Adv + as + O/S + (V)",
+          "Phủ định: S + V(not) + as/so + Adj/Adv + as + ..."
+        ],
+        "examples": [
+          {
+            "en": "This dictionary is as useful as that one.",
+            "vi": "Cuốn từ điển này hữu ích ngang với cuốn kia."
+          },
+          {
+            "en": "He does not run as fast as his brother.",
+            "vi": "Anh ấy chạy không nhanh bằng anh trai mình."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng hình thức so sánh hơn sau 'as ... as' (as taller as → as tall as)."
+        ]
+      },
+      {
+        "heading": "2. So sánh hơn và so sánh nhất",
+        "body": "Tính từ/trạng từ ngắn (1 âm tiết, hoặc 2 âm tiết kết thúc bằng -y, -le, -ow, -er) thêm -er/-est. Tính từ/trạng từ dài dùng more/most.",
+        "formulas": [
+          "Ngắn: Adj/Adv-er + than | the + Adj/Adv-est",
+          "Dài: more + Adj/Adv + than | the most + Adj/Adv"
+        ],
+        "examples": [
+          {
+            "en": "Today is hotter than yesterday.",
+            "vi": "Hôm nay nóng hơn hôm qua."
+          },
+          {
+            "en": "This is the most interesting lesson in the book.",
+            "vi": "Đây là bài học thú vị nhất trong cuốn sách."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng đồng thời 'more' và đuôi '-er' (more better → better, more taller → taller).",
+          "Quên mạo từ 'the' trước tính từ so sánh nhất."
+        ]
+      },
+      {
+        "heading": "3. So sánh kép (Double Comparison)",
+        "body": "Diễn tả sự biến đổi đồng thời của hai yếu tố ('càng ... càng ...') hoặc mức độ tăng dần ('ngày càng ...').",
+        "formulas": [
+          "The + so sánh hơn + S + V, the + so sánh hơn + S + V",
+          "Ngắn: Adj-er and Adj-er | Dài: more and more + Adj"
+        ],
+        "examples": [
+          {
+            "en": "The more you practice, the more confident you become.",
+            "vi": "Bạn càng luyện tập nhiều, bạn càng trở nên tự tin hơn."
+          },
+          {
+            "en": "The weather is getting warmer and warmer.",
+            "vi": "Thời tiết đang ngày càng ấm hơn."
+          }
+        ],
+        "commonMistakes": [
+          "Quên 'the' ở một trong hai vế của cấu trúc 'The more ..., the more ...'."
+        ]
+      }
+    ]
+  },
+  "6": {
+    "id": "6",
+    "titleVi": "Câu bị động",
+    "category": "Câu",
+    "summary": "Câu bị động (Passive Voice) được dùng khi muốn nhấn mạnh vào đối tượng chịu tác động của hành động hoặc khi không rõ/không cần nêu người thực hiện hành động.",
+    "sections": [
+      {
+        "heading": "1. Công thức tổng quát và cách chuyển đổi",
+        "body": "Lấy tân ngữ của câu chủ động đưa lên làm chủ ngữ câu bị động. Động từ chính chuyển thành dạng 'be + V3/ed', trong đó 'be' chia theo đúng thì của câu chủ động.",
+        "formulas": [
+          "Chủ động: S + V + O",
+          "Bị động: S(mới) + be + V3/ed + (by O)"
+        ],
+        "examples": [
+          {
+            "en": "English is spoken all over the world.",
+            "vi": "Tiếng Anh được nói trên khắp thế giới."
+          },
+          {
+            "en": "This bridge was built in 1995.",
+            "vi": "Cây cầu này được xây dựng vào năm 1995."
+          }
+        ],
+        "commonMistakes": [
+          "Quên chia động từ 'to be' hoặc quên đưa động từ chính về V3/ed.",
+          "Giữ lại 'by people / by someone / by them' không cần thiết."
+        ]
+      },
+      {
+        "heading": "2. Bị động theo các thì chính",
+        "body": "Cần thuộc cấu trúc 'be' tương ứng với từng thì để tránh nhầm lẫn giữa tiếp diễn và hoàn thành.",
+        "formulas": [
+          "Hiện tại tiếp diễn: am/is/are + being + V3/ed",
+          "Hiện tại hoàn thành: have/has + been + V3/ed",
+          "Động từ khiếm khuyết: modal + be + V3/ed"
+        ],
+        "examples": [
+          {
+            "en": "A new library is being built near our school.",
+            "vi": "Một thư viện mới đang được xây near trường chúng tôi."
+          },
+          {
+            "en": "All the invitations have been sent.",
+            "vi": "Tất cả thiệp mời đã được gửi đi."
+          },
+          {
+            "en": "The rules must be followed strictly.",
+            "vi": "Các quy định phải được tuân thủ nghiêm ngặt."
+          }
+        ],
+        "commonMistakes": [
+          "Đặt trạng từ chỉ thời gian trước 'by O' (đúng: nơi chốn → by O → thời gian)."
+        ]
+      },
+      {
+        "heading": "3. Bị động đặc biệt (nhờ vả, tường thuật)",
+        "body": "Với động từ tường thuật (say, think, believe), có hai cách chuyển: dùng chủ ngữ giả 'It is said that...' hoặc đưa chủ ngữ mệnh đề sau lên đầu.",
+        "formulas": [
+          "Nhờ ai làm gì (bị động): have/get + something + V3/ed",
+          "Tường thuật: It is said that + S + V | S + is said + to V"
+        ],
+        "examples": [
+          {
+            "en": "I had my bicycle repaired yesterday.",
+            "vi": "Hôm qua tôi đã mang xe đạp đi sửa."
+          },
+          {
+            "en": "It is believed that learning a language improves memory.",
+            "vi": "Người ta tin rằng học một ngôn ngữ giúp cải thiện trí nhớ."
+          }
+        ],
+        "commonMistakes": [
+          "Nhầm cấu trúc 'have someone do' (chủ động) với 'have something done' (bị động)."
+        ]
+      }
+    ]
+  },
+  "7": {
+    "id": "7",
+    "titleVi": "Câu gián tiếp",
+    "category": "Câu",
+    "summary": "Câu gián tiếp (Reported Speech) dùng để thuật lại lời nói hoặc suy nghĩ của người khác mà không trích dẫn nguyên văn trong dấu ngoặc kép.",
+    "sections": [
+      {
+        "heading": "1. Ba quy tắc đổi khi tường thuật câu kể",
+        "body": "Khi động từ tường thuật ở quá khứ (said, told), ta cần thực hiện 3 bước: (1) Đổi đại từ nhân xưng/sở hữu cho phù hợp ngữ cảnh; (2) Lùi thì của động từ một bậc về quá khứ; (3) Đổi trạng từ chỉ thời gian và nơi chốn.",
+        "formulas": [
+          "S + said (that) + S + V(lùi thì)",
+          "S + told + O + (that) + S + V(lùi thì)"
+        ],
+        "examples": [
+          {
+            "en": "Nam said that he was studying for his exam.",
+            "vi": "Nam nói rằng cậu ấy đang ôn tập cho kỳ thi."
+          },
+          {
+            "en": "She told me that she had finished the book the day before.",
+            "vi": "Cô ấy bảo tôi rằng cô ấy đã đọc xong cuốn sách vào ngày hôm trước."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'said me' thay vì 'said to me' hoặc 'told me'.",
+          "Quên đổi trạng từ như today → that day, yesterday → the day before, here → there."
+        ]
+      },
+      {
+        "heading": "2. Tường thuật câu hỏi (Yes/No và Wh-)",
+        "body": "Câu hỏi tường thuật giữ nguyên trật tự câu trần thuật (S + V), không đảo trợ động từ lên trước chủ ngữ và bỏ dấu chấm hỏi.",
+        "formulas": [
+          "Yes/No: S + asked (+ O) + if/whether + S + V(lùi thì)",
+          "Wh-question: S + asked (+ O) + Wh-word + S + V(lùi thì)"
+        ],
+        "examples": [
+          {
+            "en": "He asked me if I liked Vietnamese food.",
+            "vi": "Anh ấy hỏi tôi có thích món ăn Việt Nam không."
+          },
+          {
+            "en": "She asked where the nearest bus stop was.",
+            "vi": "Cô ấy hỏi trạm xe buýt gần nhất ở đâu."
+          }
+        ],
+        "commonMistakes": [
+          "Giữ nguyên đảo ngữ câu hỏi trong lời nói gián tiếp (asked where was the bus stop → asked where the bus stop was)."
+        ]
+      },
+      {
+        "heading": "3. Tường thuật câu mệnh lệnh, đề nghị, lời khuyên",
+        "body": "Với câu yêu cầu, khuyên bảo hoặc mệnh lệnh, dùng động từ tường thuật phù hợp theo sau bởi 'to V' hoặc 'not to V'.",
+        "formulas": [
+          "S + told/asked/advised + O + (not) + to V",
+          "S + promised/offered + to V | S + suggested + V-ing"
+        ],
+        "examples": [
+          {
+            "en": "The teacher told us to read the instructions carefully.",
+            "vi": "Giáo viên bảo chúng tôi đọc kỹ hướng dẫn."
+          },
+          {
+            "en": "My friend suggested practicing pronunciation every morning.",
+            "vi": "Bạn tôi gợi ý luyện phát âm mỗi sáng."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'suggest someone to do' thay vì 'suggest doing' hoặc 'suggest that someone (should) do'."
+        ]
+      }
+    ]
+  },
+  "10": {
+    "id": "10",
+    "titleVi": "Đảo ngữ",
+    "category": "Câu",
+    "summary": "Câu đảo ngữ (Inversion) đưa trợ động từ hoặc động từ khiếm khuyết lên trước chủ ngữ để nhấn mạnh sắc thái phủ định, mức độ hoặc điều kiện trang trọng.",
+    "sections": [
+      {
+        "heading": "1. Đảo ngữ với trạng từ phủ định đầu câu",
+        "body": "Khi các từ mang nghĩa phủ định hoặc bán phủ định đứng đầu câu (Never, Seldom, Rarely, Little, Hardly, No sooner, Not only), vế đứng ngay sau đó phải đảo trợ động từ lên trước chủ ngữ.",
+        "formulas": [
+          "Never / Seldom / Rarely / Little + Trợ động từ + S + V",
+          "Not only + Trợ động từ + S + V, but ... also ...",
+          "No sooner + had + S + V3 + than + S + V2"
+        ],
+        "examples": [
+          {
+            "en": "Never have I seen such a clear explanation.",
+            "vi": "Chưa bao giờ tôi thấy một lời giải thích rõ ràng đến vậy."
+          },
+          {
+            "en": "Little did she know about the surprise party.",
+            "vi": "Cô ấy hầu như không hề hay biết về bữa tiệc bất ngờ."
+          },
+          {
+            "en": "No sooner had we arrived than it started to rain.",
+            "vi": "Chúng tôi vừa mới tới nơi thì trời đổ mưa."
+          }
+        ],
+        "commonMistakes": [
+          "Quên đảo trợ động từ khi đưa Never/Little lên đầu câu (Never I have seen → Never have I seen)."
+        ]
+      },
+      {
+        "heading": "2. Đảo ngữ với Only và Not until",
+        "body": "Với cấu trúc 'Only after / Only when / Only by / Not until', phép đảo ngữ không xảy ra ở mệnh đề phụ đứng ngay sau nó mà xảy ra ở mệnh đề chính phía sau.",
+        "formulas": [
+          "Only when / Only after + Mệnh đề/Cụm từ + Trợ động từ + S + V",
+          "Not until + Mốc thời gian/Mệnh đề + Trợ động từ + S + V"
+        ],
+        "examples": [
+          {
+            "en": "Only after finishing the course did he feel confident.",
+            "vi": "Chỉ sau khi hoàn thành khóa học anh ấy mới cảm thấy tự tin."
+          },
+          {
+            "en": "Not until midnight did the noise stop.",
+            "vi": "Mãi đến nửa đêm tiếng ồn mới dừng lại."
+          }
+        ],
+        "commonMistakes": [
+          "Đảo ngữ nhầm ở vế đầu ngay sau 'Not until' hoặc 'Only when' thay vì đảo ở mệnh đề chính."
+        ]
+      },
+      {
+        "heading": "3. Đảo ngữ với No (At no time, In no way, Under no circumstances)",
+        "body": "Các cụm giới từ chứa 'no' mang nghĩa tuyệt đối không bao giờ/không cách nào đều kéo theo đảo ngữ ở vế chính.",
+        "formulas": [
+          "Under no circumstances / On no account / At no time + Trợ động từ + S + V"
+        ],
+        "examples": [
+          {
+            "en": "Under no circumstances should you share your password.",
+            "vi": "Trong bất kỳ hoàn cảnh nào bạn cũng không nên chia sẻ mật khẩu."
+          },
+          {
+            "en": "At no time did they give up their dream.",
+            "vi": "Chưa lúc nào họ từ bỏ ước mơ của mình."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng thêm từ phủ định 'not' trong mệnh đề đã có cụm phủ định đứng đầu câu."
+        ]
+      }
+    ]
+  },
+  "17": {
+    "id": "17",
+    "titleVi": "Câu phủ định",
+    "category": "Câu",
+    "summary": "Câu phủ định trong tiếng Anh dùng để bác bỏ một thông tin, hành động hoặc trạng thái thông qua 'not' hoặc các từ mang nghĩa phủ định.",
+    "sections": [
+      {
+        "heading": "1. Phủ định với 'to be' và động từ khiếm khuyết",
+        "body": "Thêm 'not' trực tiếp vào sau động từ 'to be' (am/is/are/was/were), động từ khiếm khuyết (can/must/should/will) hoặc trợ động từ hoàn thành (have/has/had).",
+        "formulas": [
+          "S + am/is/are/was/were + not + ...",
+          "S + modal + not + V"
+        ],
+        "examples": [
+          {
+            "en": "This exercise is not difficult at all.",
+            "vi": "Bài tập này không khó chút nào."
+          },
+          {
+            "en": "We cannot enter the hall without a ticket.",
+            "vi": "Chúng ta không thể vào hội trường nếu không có vé."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'don't' trước động từ 'to be' (I don't am ready → I am not ready)."
+        ]
+      },
+      {
+        "heading": "2. Phủ định với động từ thường",
+        "body": "Cần mượn trợ động từ do/does (hiện tại) hoặc did (quá khứ) kết hợp với 'not', sau đó động từ chính trở về dạng nguyên mẫu không 'to'.",
+        "formulas": [
+          "Hiện tại đơn: S + do/does + not + V(nguyên mẫu)",
+          "Quá khứ đơn: S + did + not + V(nguyên mẫu)"
+        ],
+        "examples": [
+          {
+            "en": "She does not drink coffee in the evening.",
+            "vi": "Cô ấy không uống cà phê vào buổi tối."
+          },
+          {
+            "en": "They did not attend the workshop yesterday.",
+            "vi": "Họ đã không tham dự buổi hội thảo hôm qua."
+          }
+        ],
+        "commonMistakes": [
+          "Vẫn chia động từ chính sau don't/doesn't/didn't (He doesn't likes → He doesn't like)."
+        ]
+      },
+      {
+        "heading": "3. Phủ định bằng no, never, neither, hardly",
+        "body": "Tiếng Anh chuẩn tránh dùng hai từ phủ định trong cùng một mệnh đề (double negative). Khi đã có never, nobody, nothing, neither thì động từ đi kèm ở dạng khẳng định.",
+        "formulas": [
+          "S + V(khẳng định) + nothing / nobody / nowhere",
+          "S + never + V(khẳng định)"
+        ],
+        "examples": [
+          {
+            "en": "I have never visited that museum.",
+            "vi": "Tôi chưa từng đến thăm bảo tàng đó."
+          },
+          {
+            "en": "There is nothing left in the fridge.",
+            "vi": "Không còn gì trong tủ lạnh cả."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng phủ định kép trong câu chuẩn (I didn't see nobody → I didn't see anybody / I saw nobody)."
+        ]
+      }
+    ]
+  },
+  "70": {
+    "id": "70",
+    "titleVi": "So sánh hơn, so sánh nhất",
+    "category": "Cấu trúc",
+    "summary": "Chuyên đề tập trung vào cách hình thành và dùng câu so sánh hơn (Comparative) và so sánh nhất (Superlative) với tính từ, trạng từ ngắn và dài.",
+    "sections": [
+      {
+        "heading": "1. Quy tắc biến đổi tính từ/trạng từ ngắn",
+        "body": "Từ 1 âm tiết thêm -er/-est. Từ kết thúc bằng -e chỉ thêm -r/-st (large → larger). Từ 1 âm tiết dạng phụ âm-nguyên âm-phụ âm gấp đôi phụ âm cuối (big → bigger). Từ 2 âm tiết tận cùng bằng -y đổi y → i rồi thêm -er/-est (happy → happier).",
+        "formulas": [
+          "Ngắn: Adj/Adv + -er (+ than) | the + Adj/Adv + -est"
+        ],
+        "examples": [
+          {
+            "en": "My suitcase is heavier than yours.",
+            "vi": "Va-li của tôi nặng hơn của bạn."
+          },
+          {
+            "en": "Mount Fansipan is the highest peak in Vietnam.",
+            "vi": "Đỉnh Fansipan là ngọn núi cao nhất ở Việt Nam."
+          }
+        ],
+        "commonMistakes": [
+          "Quên gấp đôi phụ âm cuối với từ như big, hot, thin (hoter → hotter)."
+        ]
+      },
+      {
+        "heading": "2. Tính từ/trạng từ dài và các dạng bất quy tắc",
+        "body": "Từ 2 âm tiết trở lên (trừ nhóm -y, -er, -ow, -le) dùng more/less và the most/the least. Một số từ biến đổi bất quy tắc cần ghi nhớ thuộc lòng.",
+        "formulas": [
+          "good/well → better → the best",
+          "bad/badly → worse → the worst",
+          "far → farther/further → the farthest/furthest",
+          "much/many → more → the most | little → less → the least"
+        ],
+        "examples": [
+          {
+            "en": "Her pronunciation is much better than last month.",
+            "vi": "Phát âm của cô ấy tốt hơn nhiều so với tháng trước."
+          },
+          {
+            "en": "Health is the most valuable thing we have.",
+            "vi": "Sức khỏe là thứ quý giá nhất chúng ta có."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'gooder' hoặc 'more worse' cho các từ bất quy tắc."
+        ]
+      },
+      {
+        "heading": "3. Nhấn mạnh mức độ trong so sánh hơn",
+        "body": "Có thể đặt các từ như much, far, a lot (nhiều) hoặc a bit, slightly, a little (một chút) ngay trước dạng so sánh hơn.",
+        "formulas": [
+          "S + V + much / far / a bit + so sánh hơn + than + ..."
+        ],
+        "examples": [
+          {
+            "en": "Learning with flashcards is far more effective than cramming.",
+            "vi": "Học bằng thẻ ghi nhớ hiệu quả hơn nhiều so với học nhồi nhét."
+          },
+          {
+            "en": "This café is a little quieter than the one downtown.",
+            "vi": "Quán cà phê này yên tĩnh hơn một chút so với quán ở trung tâm."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'very' trước dạng so sánh hơn (very better → much better)."
+        ]
+      }
+    ]
+  },
+  "72": {
+    "id": "72",
+    "titleVi": "Câu điều kiện",
+    "category": "Câu",
+    "summary": "Câu điều kiện (Conditional Sentences) diễn đạt giả thiết và kết quả có thật hoặc không có thật ở hiện tại, tương lai hoặc quá khứ.",
+    "sections": [
+      {
+        "heading": "1. Câu điều kiện loại 1 (Có thật ở hiện tại / tương lai)",
+        "body": "Dùng cho tình huống có khả năng xảy ra ở hiện tại hoặc tương lai. Mệnh đề If chia Hiện tại đơn, mệnh đề chính dùng will/can/may + V.",
+        "formulas": [
+          "If + S + V(s/es), S + will/can/may + V(nguyên mẫu)"
+        ],
+        "examples": [
+          {
+            "en": "If it rains tomorrow, we will stay indoors.",
+            "vi": "Nếu ngày mai trời mưa, chúng tôi sẽ ở trong nhà."
+          },
+          {
+            "en": "If you practice daily, your vocabulary will grow quickly.",
+            "vi": "Nếu bạn luyện tập hằng ngày, vốn từ vựng sẽ tăng nhanh."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'will' ngay trong mệnh đề If (If it will rain → If it rains)."
+        ]
+      },
+      {
+        "heading": "2. Câu điều kiện loại 2 (Không có thật ở hiện tại)",
+        "body": "Giả định trái ngược với sự thật hiện tại hoặc khó xảy ra. Trong văn phong chuẩn, dùng 'were' cho mọi ngôi ở mệnh đề If.",
+        "formulas": [
+          "If + S + V2/ed (were), S + would/could/might + V(nguyên mẫu)"
+        ],
+        "examples": [
+          {
+            "en": "If I had more free time, I would learn another language.",
+            "vi": "Nếu có nhiều thời gian rảnh hơn, tôi sẽ học thêm một ngôn ngữ khác."
+          },
+          {
+            "en": "If I were you, I would accept that scholarship.",
+            "vi": "Nếu tôi là bạn, tôi sẽ nhận học bổng đó."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'will' thay cho 'would' ở mệnh đề chính của điều kiện loại 2."
+        ]
+      },
+      {
+        "heading": "3. Câu điều kiện loại 3 (Không có thật ở quá khứ)",
+        "body": "Diễn tả điều giả sử khác đi trong quá khứ và kết quả quá khứ tương ứng (thường mang sắc thái tiếc nuối).",
+        "formulas": [
+          "If + S + had + V3/ed, S + would/could/might + have + V3/ed"
+        ],
+        "examples": [
+          {
+            "en": "If she had left earlier, she would have caught the train.",
+            "vi": "Nếu cô ấy đi sớm hơn thì đã bắt kịp chuyến tàu rồi."
+          },
+          {
+            "en": "They wouldn't have lost the match if they had trained harder.",
+            "vi": "Họ đã không thua trận đấu nếu họ tập luyện chăm chỉ hơn."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'would have' trong mệnh đề If (If I would have known → If I had known)."
+        ]
+      }
+    ]
+  },
+  "73": {
+    "id": "73",
+    "titleVi": "Dấu hiệu nhận biết và cách sử dụng các thì",
+    "category": "Thì",
+    "summary": "Hệ thống hóa dấu hiệu nhận biết (từ khóa thời gian) và ngữ cảnh sử dụng để chọn đúng thì trong bài thi và giao tiếp.",
+    "sections": [
+      {
+        "heading": "1. Dấu hiệu nhóm thì Hiện tại",
+        "body": "Nhóm trạng từ tần suất báo hiệu Hiện tại đơn; trạng từ chỉ khoảnh khắc hiện tại báo hiệu Hiện tại tiếp diễn; các mốc kéo dài từ quá khứ đến nay báo hiệu Hiện tại hoàn thành.",
+        "formulas": [
+          "Hiện tại đơn: always, usually, often, sometimes, every day",
+          "Hiện tại tiếp diễn: now, right now, at the moment, Look!, Listen!",
+          "Hiện tại hoàn thành: already, yet, just, ever, never, since, for, so far, recently"
+        ],
+        "examples": [
+          {
+            "en": "Listen! Someone is knocking on the door.",
+            "vi": "Nghe kìa! Có ai đó đang gõ cửa."
+          },
+          {
+            "en": "I have not seen Minh since last Monday.",
+            "vi": "Tôi chưa gặp lại Minh kể từ thứ Hai tuần trước."
+          }
+        ],
+        "commonMistakes": [
+          "Nhầm 'for + khoảng thời gian' (for two hours) với 'since + mốc thời gian' (since 2022)."
+        ]
+      },
+      {
+        "heading": "2. Dấu hiệu nhóm thì Quá khứ",
+        "body": "Các từ chỉ thời điểm đã khép lại hoàn toàn dùng Quá khứ đơn. Các cặp liên kết when/while thường phối hợp Quá khứ tiếp diễn và Quá khứ đơn.",
+        "formulas": [
+          "Quá khứ đơn: yesterday, ... ago, last week/month/year, in 2019",
+          "Quá khứ tiếp diễn: at this time yesterday, at 8 p.m. last night, while",
+          "Quá khứ hoàn thành: before, after, by the time (trong bối cảnh quá khứ)"
+        ],
+        "examples": [
+          {
+            "en": "At 9 p.m. last night, we were watching a movie.",
+            "vi": "Lúc 9 giờ tối qua, chúng tôi đang xem phim."
+          },
+          {
+            "en": "She graduated from university three years ago.",
+            "vi": "Cô ấy tốt nghiệp đại học cách đây ba năm."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng Hiện tại hoàn thành khi câu có '... ago' hoặc 'last year'."
+        ]
+      },
+      {
+        "heading": "3. Dấu hiệu nhóm thì Tương lai",
+        "body": "Phân biệt dự đoán tự phát (will) với kế hoạch sẵn (be going to), và mốc hoàn tất trước thời điểm tương lai (by + mốc tương lai).",
+        "formulas": [
+          "Tương lai đơn: tomorrow, next week, I think / hope / promise",
+          "Tương lai hoàn thành: by tomorrow, by the end of this year"
+        ],
+        "examples": [
+          {
+            "en": "I promise I will send you the notes tonight.",
+            "vi": "Tôi hứa tối nay sẽ gửi cho bạn phần ghi chú."
+          },
+          {
+            "en": "By 2030, more people will have adopted clean energy.",
+            "vi": "Trước năm 2030, sẽ có thêm nhiều người sử dụng năng lượng sạch."
+          }
+        ],
+        "commonMistakes": [
+          "Quên phối hợp thì hiện tại trong mệnh đề điều kiện hoặc thời gian đi cùng vế tương lai."
+        ]
+      }
+    ]
+  },
+  "88": {
+    "id": "88",
+    "titleVi": "Cấu trúc câu đề nghị",
+    "category": "Câu",
+    "summary": "Câu đề nghị (Suggestions & Requests) dùng để rủ rê, gợi ý cùng làm việc gì hoặc lịch sự nhờ ai đó giúp đỡ.",
+    "sections": [
+      {
+        "heading": "1. Cấu trúc gợi ý cùng làm (Let's, Shall we, Why don't we)",
+        "body": "Dùng trong giao tiếp thân mật hoặc thảo luận nhóm để đưa ra sáng kiến.",
+        "formulas": [
+          "Let's + V(nguyên mẫu)",
+          "Why don't we + V(nguyên mẫu)?",
+          "How about / What about + V-ing / N?"
+        ],
+        "examples": [
+          {
+            "en": "Let's review ten new words before lunch.",
+            "vi": "Hãy ôn lại mười từ mới trước bữa trưa nhé."
+          },
+          {
+            "en": "How about going to the library this afternoon?",
+            "vi": "Chiều nay đi thư viện thì sao?"
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'to V' sau 'Let's' hoặc 'How about' (How about to go → How about going)."
+        ]
+      },
+      {
+        "heading": "2. Cấu trúc với suggest và recommend",
+        "body": "Động từ suggest không đi với tân ngữ + to V. Ta dùng suggest + V-ing hoặc mệnh đề giả định với 'that'.",
+        "formulas": [
+          "S + suggest + V-ing",
+          "S + suggest + (that) + S + (should) + V(nguyên mẫu)"
+        ],
+        "examples": [
+          {
+            "en": "I suggest listening to short English podcasts daily.",
+            "vi": "Tôi gợi ý nghe podcast tiếng Anh ngắn mỗi ngày."
+          },
+          {
+            "en": "She suggested that we take a short break.",
+            "vi": "Cô ấy đề nghị chúng tôi nghỉ giải lao một lát."
+          }
+        ],
+        "commonMistakes": [
+          "Viết sai: 'I suggest you to buy this book' (đúng: 'I suggest that you buy this book' hoặc 'I advise you to buy...')."
+        ]
+      },
+      {
+        "heading": "3. Câu nhờ vả lịch sự (Would you mind / Could you)",
+        "body": "Để lịch sự đề nghị người khác giúp đỡ hoặc xin phép làm gì.",
+        "formulas": [
+          "Could you please + V(nguyên mẫu)?",
+          "Would you mind + V-ing? (Bạn có phiền làm... không?)",
+          "Would you mind if I + V2/ed?"
+        ],
+        "examples": [
+          {
+            "en": "Could you speak a bit more slowly, please?",
+            "vi": "Bạn có thể nói chậm hơn một chút được không?"
+          },
+          {
+            "en": "Would you mind opening the window?",
+            "vi": "Bạn có phiền mở giúp cửa sổ không?"
+          }
+        ],
+        "commonMistakes": [
+          "Trả lời 'Yes' cho câu 'Would you mind...' khi muốn đồng ý (cần nói 'Not at all' hoặc 'No problem' vì 'No' nghĩa là không phiền)."
+        ]
+      }
+    ]
+  },
+  "92": {
+    "id": "92",
+    "titleVi": "Mệnh đề quan hệ",
+    "category": "Câu",
+    "summary": "Mệnh đề quan hệ (Relative Clauses) dùng để bổ sung thông tin cho danh từ đứng trước thông qua đại từ quan hệ (who, whom, which, that, whose) và trạng từ quan hệ (where, when, why).",
+    "sections": [
+      {
+        "heading": "1. Đại từ quan hệ (who, whom, which, that, whose)",
+        "body": "Who thay cho người (chủ ngữ/tân ngữ); whom thay cho người (tân ngữ); which thay cho vật; that thay cho người hoặc vật trong mệnh đề xác định; whose chỉ sự sở hữu.",
+        "formulas": [
+          "N(người) + who/that + V",
+          "N(vật) + which/that + V / S + V",
+          "N + whose + N + V"
+        ],
+        "examples": [
+          {
+            "en": "The teacher who taught us yesterday is very patient.",
+            "vi": "Cô giáo người đã dạy chúng tôi hôm qua rất kiên nhẫn."
+          },
+          {
+            "en": "This is the dictionary that I bought last week.",
+            "vi": "Đây là cuốn từ điển mà tôi đã mua tuần trước."
+          },
+          {
+            "en": "I know a student whose pronunciation is excellent.",
+            "vi": "Tôi biết một học sinh có phát âm rất xuất sắc."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'that' sau dấu phẩy trong mệnh đề quan hệ không xác định (My mother, that lives → My mother, who lives).",
+          "Lặp lại đại từ tân ngữ cuối mệnh đề quan hệ (the book that I bought it → the book that I bought)."
+        ]
+      },
+      {
+        "heading": "2. Trạng từ quan hệ (where, when, why)",
+        "body": "Where (= in/at/on which) thay cho danh từ chỉ nơi chốn; when (= on/in/at which) thay cho thời gian; why (= for which) đi sau 'the reason'.",
+        "formulas": [
+          "N(nơi chốn) + where + S + V",
+          "N(thời gian) + when + S + V",
+          "The reason + why + S + V"
+        ],
+        "examples": [
+          {
+            "en": "That is the library where we often study together.",
+            "vi": "Đó là thư viện nơi chúng tôi thường học cùng nhau."
+          },
+          {
+            "en": "Sunday is the day when everyone relaxes.",
+            "vi": "Chủ nhật là ngày mà mọi người nghỉ ngơi."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'where' khi thiếu giới từ hoặc khi danh từ nơi chốn đóng vai trò làm chủ ngữ/tân ngữ trực tiếp (The city where I visited → The city which/that I visited)."
+        ]
+      },
+      {
+        "heading": "3. Rút gọn mệnh đề quan hệ",
+        "body": "Mệnh đề quan hệ chủ động rút gọn thành V-ing; mệnh đề bị động rút gọn thành V3/ed; sau the first/second/only/so sánh nhất rút gọn thành to V.",
+        "formulas": [
+          "Chủ động: N + V-ing",
+          "Bị động: N + V3/ed",
+          "Số thứ tự / only / nhất: the first/only + N + to V"
+        ],
+        "examples": [
+          {
+            "en": "The girl sitting next to me is from Hue.",
+            "vi": "Cô gái đang ngồi cạnh tôi đến từ Huế."
+          },
+          {
+            "en": "Books written in clear English are great for beginners.",
+            "vi": "Những cuốn sách được viết bằng tiếng Anh rõ ràng rất tốt cho người mới."
+          },
+          {
+            "en": "He was the first person to answer the question.",
+            "vi": "Anh ấy là người đầu tiên trả lời câu hỏi."
+          }
+        ],
+        "commonMistakes": [
+          "Rút gọn nhầm V-ing cho mệnh đề mang nghĩa bị động."
+        ]
+      }
+    ]
+  },
+  "99": {
+    "id": "99",
+    "titleVi": "Câu hỏi đuôi",
+    "category": "Câu",
+    "summary": "Câu hỏi đuôi (Tag Questions) là một câu hỏi ngắn gắn ở cuối câu trần thuật nhằm xác nhận lại thông tin hoặc tìm sự đồng tình của người nghe.",
+    "sections": [
+      {
+        "heading": "1. Nguyên tắc đối lập và trợ động từ",
+        "body": "Vế chính khẳng định thì đuôi phủ định; vế chính phủ định thì đuôi khẳng định. Trợ động từ ở phần đuôi phải khớp thì và loại động từ với vế chính, chủ ngữ phần đuôi luôn là đại từ nhân xưng (I, you, he, she, it, we, they).",
+        "formulas": [
+          "S + V(khẳng định), trợ động từ + not + đại từ?",
+          "S + V(phủ định), trợ động từ + đại từ?"
+        ],
+        "examples": [
+          {
+            "en": "You speak English, don't you?",
+            "vi": "Bạn nói tiếng Anh phải không?"
+          },
+          {
+            "en": "She wasn't at home yesterday, was she?",
+            "vi": "Hôm qua cô ấy không có ở nhà đúng không?"
+          }
+        ],
+        "commonMistakes": [
+          "Giữ nguyên danh từ ở phần đuôi thay vì đổi sang đại từ (Lan is here, isn't Lan? → isn't she?)."
+        ]
+      },
+      {
+        "heading": "2. Các trường hợp đặc biệt cần nhớ",
+        "body": "Một số cấu trúc có phần đuôi cố định hoặc thay đổi theo nghĩa phủ định ẩn.",
+        "formulas": [
+          "I am ..., aren't I?",
+          "Let's ..., shall we?",
+          "Câu mệnh lệnh ..., will you?",
+          "Nothing / Everything ..., it? | Nobody / Everyone ..., they?"
+        ],
+        "examples": [
+          {
+            "en": "I am on time today, aren't I?",
+            "vi": "Hôm nay tôi đến đúng giờ phải không?"
+          },
+          {
+            "en": "Let's review the lesson together, shall we?",
+            "vi": "Chúng ta cùng ôn bài nhé?"
+          },
+          {
+            "en": "Nobody called this morning, did they?",
+            "vi": "Sáng nay không ai gọi đến phải không?"
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'amn't I' hoặc dùng đuôi phủ định sau các từ như never, seldom, hardly, nobody."
+        ]
+      },
+      {
+        "heading": "3. Ngữ điệu khi nói câu hỏi đuôi",
+        "body": "Lên giọng ở cuối câu khi bạn thật sự chưa chắc chắn và muốn hỏi thông tin; xuống giọng ở cuối câu khi bạn tin chắc và chỉ muốn người nghe đồng tình.",
+        "formulas": [
+          "Lên giọng (↗): hỏi thật sự | Xuống giọng (↘): tìm sự đồng thuận"
+        ],
+        "examples": [
+          {
+            "en": "The library closes at 8 p.m., doesn't it?",
+            "vi": "Thư viện đóng cửa lúc 8 giờ tối phải không?"
+          },
+          {
+            "en": "It's a lovely morning, isn't it?",
+            "vi": "Sáng nay trời đẹp thật, nhỉ?"
+          }
+        ],
+        "commonMistakes": [
+          "Dùng câu hỏi đuôi khẳng định với vế phủ định có 'never' nhưng lại để đuôi phủ định (He never lies, doesn't he? → does he?)."
+        ]
+      }
+    ]
+  },
+  "101": {
+    "id": "101",
+    "titleVi": "Câu so sánh",
+    "category": "Câu",
+    "summary": "Tổng hợp các cấu trúc câu so sánh thường gặp: so sánh bằng, so sánh hơn, so sánh nhất và các biến thể nâng cao.",
+    "sections": [
+      {
+        "heading": "1. So sánh bằng và bội số",
+        "body": "Ngoài cấu trúc cơ bản as ... as, tiếng Anh còn dùng bội số (twice, three times, half) đặt trước 'as ... as' để so sánh gấp nhiều lần.",
+        "formulas": [
+          "S + V + as + Adj/Adv + as + ...",
+          "Bội số: S + V + twice / three times + as + Adj/Adv + as + ..."
+        ],
+        "examples": [
+          {
+            "en": "This room is twice as large as my old room.",
+            "vi": "Căn phòng này rộng gấp đôi phòng cũ của tôi."
+          },
+          {
+            "en": "She types as accurately as a professional.",
+            "vi": "Cô ấy gõ phím chính xác như một chuyên gia."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng so sánh hơn sau từ chỉ bội số (twice larger than → twice as large as)."
+        ]
+      },
+      {
+        "heading": "2. So sánh hơn và so sánh nhất",
+        "body": "Đối chiếu hai đối tượng dùng so sánh hơn (-er / more ... than). Đối chiếu từ ba đối tượng trở lên dùng so sánh nhất (the -est / the most ...).",
+        "formulas": [
+          "So sánh hơn: Adj/Adv-er + than | more + Adj/Adv + than",
+          "So sánh nhất: the + Adj/Adv-est | the most + Adj/Adv (+ in/of ...)"
+        ],
+        "examples": [
+          {
+            "en": "Reading aloud is more helpful than reading silently.",
+            "vi": "Đọc thành tiếng hữu ích hơn đọc thầm."
+          },
+          {
+            "en": "Of the three dictionaries, this one is the easiest to use.",
+            "vi": "Trong ba cuốn từ điển, cuốn này dễ dùng nhất."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'than' với so sánh bằng hoặc dùng 'in' trước cụm số đếm (in the three → of the three)."
+        ]
+      },
+      {
+        "heading": "3. Cấu trúc đồng dạng khi viết lại câu so sánh",
+        "body": "Có thể diễn đạt cùng một ý bằng cách đảo chủ ngữ từ so sánh hơn sang so sánh không bằng hoặc so sánh nhất.",
+        "formulas": [
+          "A is taller than B ⇔ B is not as tall as A",
+          "No one is taller than A ⇔ A is the tallest"
+        ],
+        "examples": [
+          {
+            "en": "No student in the class is more diligent than Lan.",
+            "vi": "Không học sinh nào trong lớp chăm chỉ hơn Lan (= Lan là học sinh chăm chỉ nhất lớp)."
+          },
+          {
+            "en": "Winter is not as warm as spring.",
+            "vi": "Mùa đông không ấm bằng mùa xuân."
+          }
+        ],
+        "commonMistakes": [
+          "Quên đổi chiều tính từ hoặc quên giữ đối tượng so sánh tương đương."
+        ]
+      }
+    ]
+  },
+  "102": {
+    "id": "102",
+    "titleVi": "Câu ước",
+    "category": "Câu",
+    "summary": "Câu ước (Wish / If only) dùng để diễn đạt mong muốn ở tương lai, điều ước trái với hiện tại hoặc sự nuối tiếc về quá khứ.",
+    "sections": [
+      {
+        "heading": "1. Câu ước loại 1 (Ước cho tương lai)",
+        "body": "Diễn tả mong muốn một sự việc sẽ xảy ra hoặc thay đổi trong tương lai, hoặc lời phàn nàn mong ai đó ngừng làm gì.",
+        "formulas": [
+          "S + wish(es) + (that) + S2 + would / could + V(nguyên mẫu)"
+        ],
+        "examples": [
+          {
+            "en": "I wish it would stop raining soon.",
+            "vi": "Tôi ước trời sẽ sớm tạnh mưa."
+          },
+          {
+            "en": "She wishes she could visit Kyoto next spring.",
+            "vi": "Cô ấy ước mình có thể đến thăm Kyoto vào mùa xuân tới."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'I wish I would...' cho việc bản thân tự kiểm soát được (nên dùng 'I wish I could...' hoặc 'I hope...')."
+        ]
+      },
+      {
+        "heading": "2. Câu ước loại 2 (Ước trái với hiện tại)",
+        "body": "Diễn tả mong muốn điều gì đó khác với thực tế ngay bây giờ. Động từ lùi về Quá khứ đơn; động từ 'to be' ưu tiên dùng 'were' cho mọi ngôi.",
+        "formulas": [
+          "S + wish(es) + (that) + S2 + V2/ed (were)"
+        ],
+        "examples": [
+          {
+            "en": "I wish I knew more English idioms.",
+            "vi": "Tôi ước gì mình biết nhiều thành ngữ tiếng Anh hơn."
+          },
+          {
+            "en": "He wishes he were taller.",
+            "vi": "Cậu ấy ước mình cao hơn."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng thì hiện tại đơn sau 'wish' (I wish I have → I wish I had)."
+        ]
+      },
+      {
+        "heading": "3. Câu ước loại 3 (Ước trái với quá khứ)",
+        "body": "Thể hiện sự hối tiếc về một sự việc đã xảy ra hoặc đã không xảy ra trong quá khứ. Dùng thì Quá khứ hoàn thành (had + V3/ed).",
+        "formulas": [
+          "S + wish(es) + (that) + S2 + had + V3/ed"
+        ],
+        "examples": [
+          {
+            "en": "I wish I had saved my notes before closing the app.",
+            "vi": "Giá như tôi đã lưu ghi chú trước khi đóng ứng dụng."
+          },
+          {
+            "en": "If only we had started learning earlier.",
+            "vi": "Giá mà chúng ta đã bắt đầu học sớm hơn."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng Quá khứ đơn thay vì Quá khứ hoàn thành khi ước về một sự việc đã kết thúc trong quá khứ."
+        ]
+      }
+    ]
+  },
+  "103": {
+    "id": "103",
+    "titleVi": "Câu cảm thán với what và how",
+    "category": "Câu",
+    "summary": "Câu cảm thán dùng để bộc lộ cảm xúc ngạc nhiên, khen ngợi hoặc bất ngờ với What, How, So và Such.",
+    "sections": [
+      {
+        "heading": "1. Câu cảm thán với What",
+        "body": "What luôn đi kèm với một danh từ hoặc cụm danh từ. Chú ý dùng 'a/an' khi danh từ đó đếm được số ít, và bỏ 'a/an' với danh từ số nhiều hoặc không đếm được.",
+        "formulas": [
+          "What + a/an + Adj + N(đếm được số ít)!",
+          "What + Adj + N(số nhiều / không đếm được)!"
+        ],
+        "examples": [
+          {
+            "en": "What a helpful dictionary!",
+            "vi": "Thật là một cuốn từ điển hữu ích!"
+          },
+          {
+            "en": "What beautiful weather we are having!",
+            "vi": "Thời tiết hôm nay thật đẹp làm sao!"
+          }
+        ],
+        "commonMistakes": [
+          "Quên mạo từ 'a/an' trước danh từ đếm được số ít (What good idea! → What a good idea!).",
+          "Thêm 'a/an' trước danh từ không đếm được như weather, news, advice."
+        ]
+      },
+      {
+        "heading": "2. Câu cảm thán với How",
+        "body": "How đi trực tiếp với tính từ hoặc trạng từ, theo sau bởi chủ ngữ và động từ.",
+        "formulas": [
+          "How + Adj/Adv + S + V!"
+        ],
+        "examples": [
+          {
+            "en": "How clear her pronunciation is!",
+            "vi": "Phát âm của cô ấy rõ ràng làm sao!"
+          },
+          {
+            "en": "How fast time flies!",
+            "vi": "Thời gian trôi nhanh thật đấy!"
+          }
+        ],
+        "commonMistakes": [
+          "Đưa danh từ trực tiếp ngay sau How thay vì tính từ/trạng từ."
+        ]
+      },
+      {
+        "heading": "3. Câu cảm thán với So và Such",
+        "body": "Trong giao tiếp hằng ngày, người bản xứ thường dùng 'so + Adj/Adv' và 'such + (a/an) + Adj + N' để nhấn mạnh cảm xúc mạnh mẽ.",
+        "formulas": [
+          "S + V + so + Adj/Adv!",
+          "S + V + such + (a/an) + Adj + N!"
+        ],
+        "examples": [
+          {
+            "en": "This story is so inspiring!",
+            "vi": "Câu chuyện này truyền cảm hứng quá đi!"
+          },
+          {
+            "en": "It was such a peaceful afternoon!",
+            "vi": "Đó quả là một buổi chiều yên bình!"
+          }
+        ],
+        "commonMistakes": [
+          "Nhầm lẫn giữa 'so' (đi với Adj/Adv đơn lẻ) và 'such' (đi với cụm danh từ)."
+        ]
+      }
+    ]
+  },
+  "pattern-11": {
+    "id": "pattern-11",
+    "titleVi": "Câu mệnh lệnh: trực tiếp, gián tiếp, dạng phủ định",
+    "category": "Mẫu câu",
+    "summary": "Câu mệnh lệnh (Imperative Sentences) dùng để ra lệnh, hướng dẫn, yêu cầu hoặc đề nghị người khác thực hiện hay ngừng một hành động.",
+    "sections": [
+      {
+        "heading": "1. Câu mệnh lệnh trực tiếp (Direct Imperative)",
+        "body": "Câu mệnh lệnh trực tiếp lược bỏ chủ ngữ 'you' và bắt đầu ngay bằng động từ nguyên mẫu không 'to'. Để tăng độ lịch sự, thêm 'please' ở đầu hoặc cuối câu.",
+        "formulas": [
+          "V(nguyên mẫu) + (O)!",
+          "Please + V(nguyên mẫu) + (O)."
+        ],
+        "examples": [
+          {
+            "en": "Open your notebook and write down these idioms.",
+            "vi": "Hãy mở vở ra và chép lại những thành ngữ này."
+          },
+          {
+            "en": "Please speak clearly so everyone can hear.",
+            "vi": "Vui lòng nói rõ ràng để mọi người đều nghe được."
+          }
+        ],
+        "commonMistakes": [
+          "Thêm chủ ngữ 'You' thừa hoặc chia động từ ở thì hiện tại đơn trong câu mệnh lệnh trực tiếp."
+        ]
+      },
+      {
+        "heading": "2. Câu mệnh lệnh phủ định (Negative Imperative)",
+        "body": "Để yêu cầu ai đó không làm điều gì, đặt 'Don't' hoặc 'Do not' (hoặc 'Never' để nhấn mạnh) lên đầu câu trước động từ nguyên mẫu.",
+        "formulas": [
+          "Don't / Do not + V(nguyên mẫu) + (O)!",
+          "Never + V(nguyên mẫu) + (O)!"
+        ],
+        "examples": [
+          {
+            "en": "Don't forget to review your flashcards tonight.",
+            "vi": "Đừng quên ôn lại thẻ ghi nhớ tối nay nhé."
+          },
+          {
+            "en": "Never give up when a word seems hard to remember.",
+            "vi": "Đừng bao giờ bỏ cuộc khi một từ có vẻ khó nhớ."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'No + V' thay cho 'Don't + V' (No touch! → Don't touch!)."
+        ]
+      },
+      {
+        "heading": "3. Câu mệnh lệnh gián tiếp (Indirect Imperative)",
+        "body": "Khi thuật lại một lời yêu cầu, mệnh lệnh hoặc dặn dò của người khác, sử dụng động từ tường thuật (told, asked, ordered, warned, reminded) cùng cấu trúc 'to V' hoặc 'not to V'.",
+        "formulas": [
+          "Khẳng định: S + told / asked + O + to V",
+          "Phủ định: S + told / asked + O + not to V"
+        ],
+        "examples": [
+          {
+            "en": "The librarian asked us to keep quiet.",
+            "vi": "Thủ thư yêu cầu chúng tôi giữ trật tự."
+          },
+          {
+            "en": "She told me not to leave the door unlocked.",
+            "vi": "Cô ấy dặn tôi đừng để cửa không khóa."
+          }
+        ],
+        "commonMistakes": [
+          "Đặt 'not' sau 'to' thay vì trước 'to' (asked me to not go → asked me not to go).",
+          "Dùng 'said O to V' thay vì 'told O to V'."
+        ]
+      }
+    ]
+  },
+  "pattern-12": {
+    "id": "pattern-12",
+    "titleVi": "Câu nhấn mạnh (câu chẻ): nhấn mạnh chủ ngữ, tân ngữ, trạng ngữ",
+    "category": "Mẫu câu",
+    "summary": "Câu nhấn mạnh hay câu chẻ (Cleft Sentences) dùng cấu trúc 'It is/was ... that/who ...' để tách và làm nổi bật chủ ngữ, tân ngữ hoặc trạng ngữ trong câu.",
+    "sections": [
+      {
+        "heading": "1. Nhấn mạnh chủ ngữ (Subject Focus)",
+        "body": "Đưa chủ ngữ cần nhấn mạnh vào giữa 'It is/was' và 'that/who'. Nếu chủ ngữ là người có thể dùng 'who' hoặc 'that'; nếu là vật dùng 'that'.",
+        "formulas": [
+          "It + is/was + Chủ ngữ + who/that + V + ..."
+        ],
+        "examples": [
+          {
+            "en": "It was Minh who helped me practice speaking.",
+            "vi": "Chính Minh là người đã giúp tôi luyện nói."
+          },
+          {
+            "en": "It is daily reading that builds a strong vocabulary.",
+            "vi": "Chính việc đọc hằng ngày mới tạo nên vốn từ vựng vững chắc."
+          }
+        ],
+        "commonMistakes": [
+          "Chia sai thì của 'be' ở đầu câu (câu gốc quá khứ nhưng lại viết 'It is...').",
+          "Dùng đại từ tân ngữ sau 'It was' trong văn viết trang trọng (nên chú ý hòa hợp động từ sau 'who/that')."
+        ]
+      },
+      {
+        "heading": "2. Nhấn mạnh tân ngữ (Object Focus)",
+        "body": "Đưa tân ngữ cần nhấn mạnh ra sau 'It is/was', phần còn lại của câu đặt sau 'that' (hoặc 'whom/who' nếu là người).",
+        "formulas": [
+          "It + is/was + Tân ngữ + that/whom + S + V"
+        ],
+        "examples": [
+          {
+            "en": "It was this English textbook that she recommended.",
+            "vi": "Chính cuốn sách tiếng Anh này là cuốn cô ấy đã giới thiệu."
+          },
+          {
+            "en": "It is the pronunciation section that I practice most.",
+            "vi": "Chính phần phát âm là phần tôi luyện nhiều nhất."
+          }
+        ],
+        "commonMistakes": [
+          "Lặp lại tân ngữ một lần nữa ở phía sau 'that' (that she recommended it → that she recommended)."
+        ]
+      },
+      {
+        "heading": "3. Nhấn mạnh trạng ngữ (Adverbial Focus)",
+        "body": "Đưa cụm trạng ngữ chỉ thời gian, nơi chốn, cách thức hoặc nguyên nhân lên sau 'It is/was'. Lưu ý phần sau luôn dùng 'that', KHÔNG dùng 'when' hay 'where'.",
+        "formulas": [
+          "It + is/was + Cụm trạng ngữ (thời gian/nơi chốn/cách thức) + that + S + V"
+        ],
+        "examples": [
+          {
+            "en": "It was in 2022 that they opened the community library.",
+            "vi": "Chính vào năm 2022 họ đã mở thư viện cộng đồng."
+          },
+          {
+            "en": "It is at this quiet café that I usually write essays.",
+            "vi": "Chính tại quán cà phê yên tĩnh này tôi thường viết bài luận."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'where' hoặc 'when' sau cụm trạng ngữ trong câu chẻ (It was in Hanoi where... → It was in Hanoi that...)."
+        ]
+      }
+    ]
+  },
+  "pattern-13": {
+    "id": "pattern-13",
+    "titleVi": "Công thức viết lại câu: tổng hợp các công thức viết lại câu thường gặp",
+    "category": "Mẫu câu",
+    "summary": "Tổng hợp các công thức viết lại câu tương đương (Sentence Transformation) thường gặp nhất trong giao tiếp và đề thi tiếng Anh.",
+    "sections": [
+      {
+        "heading": "1. Nhóm công thức thời gian (spend / take, began / have + V3)",
+        "body": "Chuyển đổi linh hoạt giữa cấu trúc mất bao lâu để làm gì và thời điểm bắt đầu một hành động kéo dài đến hiện tại.",
+        "formulas": [
+          "S + spend(s)/spent + thời gian + V-ing ⇔ It takes/took + O + thời gian + to V",
+          "S + started/began + V-ing/to V + ... ago ⇔ S + have/has + V3/ed + for/since ...",
+          "The last time + S + V2/ed + was ... ⇔ S + haven't/hasn't + V3/ed + for/since ..."
+        ],
+        "examples": [
+          {
+            "en": "I spent two hours reading this short story. ⇔ It took me two hours to read this short story.",
+            "vi": "Tôi đã dành hai giờ đọc truyện ngắn này."
+          },
+          {
+            "en": "She started learning English five years ago. ⇔ She has learned English for five years.",
+            "vi": "Cô ấy đã học tiếng Anh được năm năm rồi."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'to V' sau 'spend time' (spent two hours to read → spent two hours reading)."
+        ]
+      },
+      {
+        "heading": "2. Nhóm công thức mức độ (too...to, enough...to, so...that, such...that)",
+        "body": "Chuyển đổi giữa các cấu trúc chỉ nguyên nhân – kết quả và mức độ đủ hoặc quá mức.",
+        "formulas": [
+          "too + Adj/Adv + (for O) + to V ⇔ not + Adj(trái nghĩa) + enough + to V",
+          "so + Adj/Adv + that + S + V ⇔ such + (a/an) + Adj + N + that + S + V"
+        ],
+        "examples": [
+          {
+            "en": "The bag is too heavy for me to carry. ⇔ The bag is so heavy that I cannot carry it.",
+            "vi": "Chiếc túi quá nặng đến nỗi tôi không thể mang nổi."
+          },
+          {
+            "en": "It was such a clear guide that everyone understood. ⇔ The guide was so clear that everyone understood.",
+            "vi": "Hướng dẫn rõ ràng đến mức ai cũng hiểu."
+          }
+        ],
+        "commonMistakes": [
+          "Đặt 'enough' trước tính từ (enough strong → strong enough)."
+        ]
+      },
+      {
+        "heading": "3. Nhóm công thức nhượng bộ và điều kiện (Although / Despite, Unless)",
+        "body": "Chuyển đổi giữa liên từ đi với mệnh đề (Although, Because, If...not) và giới từ đi với cụm danh từ/V-ing (Despite, In spite of, Because of, Unless).",
+        "formulas": [
+          "Although / Though + S + V ⇔ Despite / In spite of + N / V-ing",
+          "Because + S + V ⇔ Because of + N / V-ing",
+          "If + S + don't/doesn't/didn't + V ⇔ Unless + S + V(khẳng định)"
+        ],
+        "examples": [
+          {
+            "en": "Although it rained heavily, they went to class. ⇔ Despite the heavy rain, they went to class.",
+            "vi": "Mặc dù trời mưa to, họ vẫn đến lớp."
+          },
+          {
+            "en": "If you don't practice, you will forget. ⇔ Unless you practice, you will forget.",
+            "vi": "Nếu bạn không luyện tập, bạn sẽ quên đấy."
+          }
+        ],
+        "commonMistakes": [
+          "Thêm 'of' sau 'Despite' (Despite of the rain → Despite the rain).",
+          "Dùng mệnh đề hoàn chỉnh ngay sau 'Despite' mà không đổi thành cụm danh từ hoặc 'the fact that'."
+        ]
+      }
+    ]
+  },
+  "pattern-15": {
+    "id": "pattern-15",
+    "titleVi": "Câu đồng tình với too, so, either, neither",
+    "category": "Mẫu câu",
+    "summary": "Câu đồng tình (Agreement Sentences) dùng để bày tỏ sự đồng ý hoặc giống nhau với nhận định trước đó bằng too, so (khẳng định) và either, neither (phủ định).",
+    "sections": [
+      {
+        "heading": "1. Đồng tình khẳng định với too và so",
+        "body": "Khi câu trước là câu khẳng định và bạn muốn nói ai đó cũng vậy, dùng 'too' đặt cuối câu (có dấu phẩy phía trước) hoặc đảo ngữ với 'so' ở đầu câu. Trợ động từ phải khớp với câu trước.",
+        "formulas": [
+          "S + trợ động từ / be / modal, too.",
+          "So + trợ động từ / be / modal + S."
+        ],
+        "examples": [
+          {
+            "en": "I love reading bilingual stories. — I do, too. / So do I.",
+            "vi": "Tôi thích đọc truyện song ngữ. — Tôi cũng vậy."
+          },
+          {
+            "en": "She can play the guitar well. — Her brother can, too. / So can her brother.",
+            "vi": "Cô ấy chơi guitar giỏi. — Anh trai cô ấy cũng thế."
+          }
+        ],
+        "commonMistakes": [
+          "Không đảo ngữ sau 'So' (So I do → So do I).",
+          "Dùng 'Me too' trong văn viết trang trọng thay cho cấu trúc đầy đủ."
+        ]
+      },
+      {
+        "heading": "2. Đồng tình phủ định với either và neither",
+        "body": "Khi câu trước mang nghĩa phủ định, dùng 'either' đi kèm trợ động từ phủ định ở cuối câu, hoặc dùng 'neither' (tự nó đã mang nghĩa phủ định) đi kèm trợ động từ khẳng định đảo lên trước chủ ngữ.",
+        "formulas": [
+          "S + trợ động từ + not, either.",
+          "Neither + trợ động từ (khẳng định) + S."
+        ],
+        "examples": [
+          {
+            "en": "He hasn't visited Hue yet. — I haven't, either. / Neither have I.",
+            "vi": "Anh ấy chưa từng đến Huế. — Tôi cũng chưa."
+          },
+          {
+            "en": "They didn't watch TV last night. — We didn't, either. / Neither did we.",
+            "vi": "Tối qua họ không xem TV. — Chúng tôi cũng không."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'too' trong câu phủ định (I don't like it too → I don't like it either).",
+          "Dùng trợ động từ phủ định sau 'Neither' (Neither don't I → Neither do I)."
+        ]
+      },
+      {
+        "heading": "3. Bảng chọn trợ động từ khớp thì nhanh",
+        "body": "Luôn kiểm tra động từ của câu gốc để chọn trợ động từ chính xác cho cả 4 từ too, so, either, neither.",
+        "formulas": [
+          "to be (am/is/are/was/were) → lặp lại to be",
+          "Động từ thường Hiện tại đơn → do / does | Quá khứ đơn → did",
+          "Hiện tại hoàn thành → have / has | Modal → can / will / should..."
+        ],
+        "examples": [
+          {
+            "en": "Lan was tired after the trip. — So was Hoa.",
+            "vi": "Lan mệt sau chuyến đi. — Hoa cũng vậy."
+          },
+          {
+            "en": "Minh won't stay late. — Neither will Nam.",
+            "vi": "Minh sẽ không ở lại muộn. — Nam cũng sẽ không."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'So am I' để đáp lại câu dùng động từ thường (I like tea → sai: So am I; đúng: So do I)."
+        ]
+      }
+    ]
+  }
+}

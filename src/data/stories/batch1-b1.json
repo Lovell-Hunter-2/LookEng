@@ -1,0 +1,586 @@
+[
+  {
+    "id": "story-b1-classic-1",
+    "category": "Truyện ngắn",
+    "title": "The Gift of the Magi",
+    "titleVi": "Món quà của các nhà thông thái",
+    "level": "B1",
+    "sourceType": "adaptation",
+    "genre": "Văn học kinh điển",
+    "author": "O. Henry (Public Domain, adapted)",
+    "summary": "Bản chuyển thể B1 từ truyện ngắn kinh điển của O. Henry về sự hy sinh thầm lặng của hai vợ chồng trẻ đêm Giáng Sinh.",
+    "paragraphs": [
+      {
+        "en": "On Christmas Eve, Della counted her savings three times beside the narrow window of a small rented flat.",
+        "vi": "Vào đêm trước Giáng Sinh, Della đếm lại số tiền tiết kiệm của mình ba lần bên khung cửa sổ hẹp của căn hộ thuê nhỏ."
+      },
+      {
+        "en": "After months of bargaining at the market and saving every spare coin, she had only one dollar and eighty-seven cents.",
+        "vi": "Sau nhiều tháng mặc cả ngoài chợ và dành dụm từng đồng lẻ, cô chỉ có đúng một đô la tám mươi bảy xu."
+      },
+      {
+        "en": "Tomorrow was Christmas, and she longed to buy something worthy of her husband, Jim, whose quiet kindness brightened every hard week.",
+        "vi": "Ngày mai đã là Giáng Sinh, và cô tha thiết muốn mua một món quà xứng đáng với chồng mình là Jim, người có tấm lòng dịu dàng luôn sưởi ấm những tuần lễ vất vả."
+      },
+      {
+        "en": "The young couple owned only two treasures: Jim's gold pocket watch, handed down from his grandfather, and Della's long chestnut hair.",
+        "vi": "Đôi vợ chồng trẻ chỉ có hai báu vật: chiếc đồng hồ bỏ túi bằng vàng của Jim do ông nội để lại, và mái tóc nâu hạt dẻ dài óng của Della."
+      },
+      {
+        "en": "Stepping swiftly into the cold street, Della visited a modest hair salon and sold her hair for twenty dollars without looking back.",
+        "vi": "Bước vội ra con phố lạnh giá, Della ghé vào một tiệm tóc nhỏ và bán mái tóc của mình lấy hai mươi đô la mà không ngoái lại."
+      },
+      {
+        "en": "An hour later, she found the perfect platinum watch chain—simple, solid, and dignified enough to match Jim's heirloom.",
+        "vi": "Một giờ sau, cô tìm thấy sợi dây đồng hồ bạch kim hoàn hảo — giản dị, chắc chắn và đủ trang nhã để xứng với kỷ vật gia truyền của Jim."
+      },
+      {
+        "en": "When Jim opened the front door that evening, he stopped completely still, staring in disbelief at Della's short curls.",
+        "vi": "Khi Jim mở cửa bước vào nhà tối hôm ấy, anh đứng sững lại, nhìn trân trân mái tóc xoăn ngắn của Della với vẻ bàng hoàng."
+      },
+      {
+        "en": "Gently, he placed a parcel on the table: inside lay a set of tortoiseshell combs Della had admired in shop windows all autumn—bought by selling his own gold watch.",
+        "vi": "Anh nhẹ nhàng đặt một gói quà lên bàn: bên trong là bộ lược cài bằng đồi mồi mà Della từng ngắm nghía qua cửa kính suốt mùa thu — được mua bằng chính số tiền anh bán chiếc đồng hồ vàng."
+      },
+      {
+        "en": "Though neither gift could be used that night, both smiled through their tears, realizing that selfless love had made them the wisest givers of all.",
+        "vi": "Dẫu tối hôm ấy chẳng món quà nào dùng được ngay, cả hai vẫn mỉm cười qua làn nước mắt khi nhận ra tình yêu vị tha đã biến họ thành những người trao tặng khôn ngoan nhất."
+      }
+    ]
+  },
+  {
+    "id": "story-b1-classic-2",
+    "category": "Truyện ngắn",
+    "title": "The Necklace",
+    "titleVi": "Chiếc vòng cổ",
+    "level": "B1",
+    "sourceType": "adaptation",
+    "genre": "Văn học kinh điển",
+    "author": "Guy de Maupassant (Public Domain, adapted)",
+    "summary": "Bản chuyển thể B1 từ tác phẩm kinh điển của Guy de Maupassant về cái giá của hư vinh và lòng tự trọng.",
+    "paragraphs": [
+      {
+        "en": "Mathilde Loisel had always felt she was born for silk gowns and grand halls, yet she lived modestly as the wife of a junior clerk.",
+        "vi": "Mathilde Loisel luôn cảm thấy mình sinh ra để thuộc về váy lụa và những đại sảnh lộng lẫy, nhưng cô lại sống giản dị làm vợ một viên thư ký nhỏ."
+      },
+      {
+        "en": "One January evening, her husband proudly handed her a printed invitation to a formal reception at the Ministry.",
+        "vi": "Một buổi tối tháng Giêng, chồng cô tự hào đưa cho cô tấm thiệp mời dự buổi dạ tiệc trang trọng tại Bộ."
+      },
+      {
+        "en": "Instead of rejoicing, Mathilde sighed because she had no fine jewelry to wear with her new dress.",
+        "vi": "Thay vì vui mừng, Mathilde thở dài vì cô không có món trang sức sang trọng nào để đeo cùng chiếc váy mới."
+      },
+      {
+        "en": "Her wealthy school friend, Madame Forestier, kindly opened her velvet jewelry box and let Mathilde borrow a dazzling diamond necklace.",
+        "vi": "Người bạn học giàu có là bà Forestier đã ân cần mở hộp nhung đựng nữ trang và cho Mathilde mượn chiếc vòng cổ kim cương rực rỡ."
+      },
+      {
+        "en": "At the party, Mathilde felt admired by everyone, dancing happily until the early hours before dawn.",
+        "vi": "Tại bữa tiệc, Mathilde cảm thấy được mọi người ngưỡng mộ, say sưa khiêu vũ cho tới tận gần rạng sáng."
+      },
+      {
+        "en": "Upon returning home, however, she looked in the mirror and let out a sharp cry: the diamond necklace was gone from her neck.",
+        "vi": "Thế nhưng khi vừa về đến nhà, cô soi gương và bật thốt lên tiếng kêu kinh hãi: chiếc vòng cổ kim cương đã biến mất khỏi cổ cô."
+      },
+      {
+        "en": "Too proud to admit the loss, the couple borrowed thirty-six thousand francs from every lender they could find to buy an identical replacement.",
+        "vi": "Vì quá sĩ diện không dám thú nhận chuyện làm mất, hai vợ chồng vay mượn ba mươi sáu nghìn franc từ khắp nơi để mua một chiếc vòng giống hệt đền lại."
+      },
+      {
+        "en": "For ten exhausting years, Mathilde washed heavy linen and carried water upstairs while her husband worked extra nights to pay off every debt.",
+        "vi": "Suốt mười năm kiệt quệ, Mathilde tự tay giặt giũ đồ nặng và xách nước lên lầu, còn chồng cô làm thêm ban đêm để trả sạch từng khoản nợ."
+      },
+      {
+        "en": "One Sunday in the park, a worn Mathilde finally confessed the truth—only to hear Madame Forestier whisper in shock that the original necklace had been a five-hundred-franc imitation.",
+        "vi": "Một ngày Chủ nhật trong công viên, Mathilde tiều tụy cuối cùng cũng thú thật mọi chuyện — chỉ để sững sờ nghe bà Forestier thốt lên rằng chiếc vòng ban đầu vốn chỉ là đồ giả giá năm trăm franc."
+      }
+    ]
+  },
+  {
+    "id": "story-b1-classic-3",
+    "category": "Truyện ngắn",
+    "title": "After Twenty Years",
+    "titleVi": "Sau hai mươi năm",
+    "level": "B1",
+    "sourceType": "adaptation",
+    "genre": "Văn học kinh điển",
+    "author": "O. Henry (Public Domain, adapted)",
+    "summary": "Bản chuyển thể B1 từ truyện ngắn nổi tiếng của O. Henry về cuộc hội ngộ lúc mười giờ đêm giữa tình bạn và bổn phận.",
+    "paragraphs": [
+      {
+        "en": "Shortly before ten o'clock on a chilly night, a police officer walked steadily down a quiet New York avenue, checking locked shop doors.",
+        "vi": "Gần mười giờ vào một đêm gió lạnh, một viên cảnh sát rảo bước đều đặn dọc đại lộ yên tĩnh ở New York, kiểm tra từng cánh cửa tiệm đã khóa."
+      },
+      {
+        "en": "In the darkened doorway of a former restaurant stood a man with a pale face and a diamond pin glittering on his scarf.",
+        "vi": "Trong ô cửa tối của một nhà hàng cũ có người đàn ông gương mặt tái nhợt đứng chờ, trên khăn quàng cổ cài chiếc ghim kim cương lấp lánh."
+      },
+      {
+        "en": "\"It is all right, officer,\" the stranger explained calmly. \"I am simply waiting for my oldest friend.\"",
+        "vi": "\"Không có chuyện gì đâu, thưa cảnh sát,\" người lạ giải thích điềm tĩnh. \"Tôi chỉ đang đợi người bạn thân nhất thuở xưa của mình.\""
+      },
+      {
+        "en": "Twenty years earlier, he and Jimmy Wells had dined at that exact spot before parting ways—Jimmy staying in New York while Bob traveled west to seek a fortune.",
+        "vi": "Hai mươi năm trước, anh và Jimmy Wells từng ăn tối ngay tại chỗ này trước khi chia tay — Jimmy ở lại New York còn Bob đi về miền Tây lập nghiệp."
+      },
+      {
+        "en": "They had promised that no matter how far life took them, both would return to that doorway at ten o'clock twenty years later.",
+        "vi": "Họ đã giao ước rằng dù cuộc đời đưa đẩy đi đâu, cả hai sẽ quay lại đúng ngưỡng cửa này vào lúc mười giờ đúng hai mươi năm sau."
+      },
+      {
+        "en": "The officer listened attentively, wished Bob luck, and resumed his patrol through the rising drizzle.",
+        "vi": "Viên cảnh sát chăm chú lắng nghe, chúc Bob may mắn rồi tiếp tục ca tuần tra giữa màn mưa phùn bắt đầu rơi."
+      },
+      {
+        "en": "Twenty minutes later, a tall man in a long overcoat hurried up and greeted Bob warmly by name, asking about his years out west.",
+        "vi": "Hai mươi phút sau, một người đàn ông cao lớn mặc áo khoác dài bước vội tới, cất tiếng chào Bob đầy thân tình và hỏi thăm những năm tháng miền Tây."
+      },
+      {
+        "en": "As they stepped beneath the bright light of a corner pharmacy, Bob suddenly stopped and realized the stranger's nose and voice did not belong to Jimmy.",
+        "vi": "Khi cả hai bước dưới ánh đèn sáng của hiệu thuốc góc phố, Bob chợt khựng lại và nhận ra sống mũi cùng giọng nói của người lạ không phải của Jimmy."
+      },
+      {
+        "en": "The detective calmly placed Bob under arrest and handed him a folded note from Patrolman Jimmy Wells: he had recognized a wanted man at ten o'clock, yet lacked the heart to arrest his old friend himself.",
+        "vi": "Viên thanh tra bình tĩnh bắt giữ Bob và trao cho anh mảnh giấy gấp từ cảnh sát tuần tra Jimmy Wells: anh đã nhận ra người bạn đang bị truy nã lúc mười giờ, nhưng không nỡ tự tay còng tay bạn cũ."
+      }
+    ]
+  },
+  {
+    "id": "story-b1-fairy-1",
+    "category": "Truyện cổ tích",
+    "title": "The Happy Prince",
+    "titleVi": "Hoàng tử Hạnh Phúc",
+    "level": "B1",
+    "sourceType": "adaptation",
+    "genre": "Truyện cổ tích kinh điển",
+    "author": "Oscar Wilde (Public Domain, adapted)",
+    "summary": "Bản chuyển thể B1 từ truyện cổ tích nổi tiếng của Oscar Wilde về bức tượng hoàng tử và chú chim én giàu lòng trắc ẩn.",
+    "paragraphs": [
+      {
+        "en": "High above a busy city stood the golden statue of the Happy Prince, admired by citizens for its sapphire eyes and shining ruby sword.",
+        "vi": "Trên cao nhìn xuống thành phố nhộn nhịp là bức tượng mạ vàng của Hoàng tử Hạnh Phúc, được người dân ngưỡng mộ bởi đôi mắt lam ngọc và thanh kiếm gắn hồng ngọc sáng rực."
+      },
+      {
+        "en": "One autumn night, a little swallow flying south for winter rested between the statue's feet and felt three cold drops fall upon its wings.",
+        "vi": "Một đêm mùa thu, chú chim én nhỏ trên đường bay về phương nam tránh rét dừng chân dưới chân tượng và cảm thấy ba giọt nước lạnh rơi xuống cánh mình."
+      },
+      {
+        "en": "Looking up, the bird saw the Prince weeping quietly because from his tall pedestal he could now see all the quiet poverty hidden across the town.",
+        "vi": "Ngước lên, chú chim thấy Hoàng tử đang lặng lẽ khóc bởi từ bệ tượng cao, chàng giờ đây nhìn thấy hết những cảnh nghèo khó âm thầm ẩn khuất khắp thành phố."
+      },
+      {
+        "en": "\"Little swallow,\" the Prince pleaded gently, \"please carry the ruby from my sword to the weary seamstress whose sick son is crying for oranges.\"",
+        "vi": "\"Én nhỏ ơi,\" Hoàng tử khẩn khoản dịu dàng, \"xin hãy mang viên hồng ngọc trên thanh kiếm của ta tới cho người thợ may mỏi mệt có đứa con ốm đang khóc đòi ăn cam.\""
+      },
+      {
+        "en": "Though winter frost was approaching, the swallow felt a strange warmth in its heart and delivered the jewel through the open window.",
+        "vi": "Dẫu sương giá mùa đông đang tới gần, chim én vẫn cảm thấy một hơi ấm kỳ lạ trong tim và mang viên ngọc bay qua khung cửa sổ mở."
+      },
+      {
+        "en": "Night after night, the swallow stayed to carry away the Prince's sapphires and thin leaves of gold for a freezing playwright and hungry street children.",
+        "vi": "Đêm này qua đêm khác, chim én nán lại để mang từng viên lam ngọc cùng những lá vàng mỏng trên người Hoàng tử đến cho nhà viết kịch cóng lạnh và đám trẻ đói trên phố."
+      },
+      {
+        "en": "When the statue stood blind and dull gray, snow finally blanketed the roofs, and the faithful swallow grew too weak to fly south.",
+        "vi": "Khi bức tượng trở nên mù lòa và xám xịt, tuyết cuối cùng phủ trắng các mái nhà, còn chú én trung thành đã quá yếu để bay về phương nam."
+      },
+      {
+        "en": "With one last whisper of farewell, the swallow fell lifeless at the statue's feet, and the Prince's leaden heart cracked in two from sorrow.",
+        "vi": "Với lời từ biệt thì thầm cuối cùng, chim én gục xuống dưới chân tượng, và trái tim bằng chì của Hoàng tử vỡ làm đôi vì đau xót."
+      },
+      {
+        "en": "When officials melted the ruined statue down, they threw the broken lead heart onto a dustheap beside the bird—never knowing those two battered things were the city's purest treasures.",
+        "vi": "Khi giới chức mang bức tượng hư hỏng đi nung chảy, họ vứt trái tim chì vỡ xuống đống tro bên cạnh chú chim — chẳng hề hay biết hai vật nhỏ bé ấy chính là báu vật thuần khiết nhất của thành phố."
+      }
+    ]
+  },
+  {
+    "id": "story-b1-fable-1",
+    "category": "Truyện ngụ ngôn",
+    "title": "The Three Questions",
+    "titleVi": "Ba câu hỏi",
+    "level": "B1",
+    "sourceType": "adaptation",
+    "genre": "Ngụ ngôn triết lý",
+    "author": "Leo Tolstoy (Public Domain, adapted)",
+    "summary": "Bản chuyển thể B1 từ truyện ngụ ngôn triết lý của Leo Tolstoy về thời điểm, con người và hành động ý nghĩa nhất.",
+    "paragraphs": [
+      {
+        "en": "A thoughtful king once believed he would never fail if he knew three things: the right time to act, the most important person to listen to, and the noblest work to do.",
+        "vi": "Xưa có một vị vua hay suy tư tin rằng mình sẽ không bao giờ thất bại nếu biết ba điều: thời điểm đúng để hành động, người quan trọng nhất cần lắng nghe và việc làm cao quý nhất."
+      },
+      {
+        "en": "Scholars across the kingdom offered dozens of contradictory answers, leaving the ruler more confused than before.",
+        "vi": "Các học giả khắp vương quốc đưa ra hàng chục câu trả lời trái ngược nhau, khiến nhà vua càng thêm bối rối."
+      },
+      {
+        "en": "Determined to find clarity, the king dressed in plain traveler's clothes and walked alone into the forest to visit a wise hermit.",
+        "vi": "Quyết tâm tìm ra sự sáng tỏ, nhà vua mặc thường phục giản dị của khách bộ hành và một mình đi vào rừng thăm vị ẩn sĩ thông thái."
+      },
+      {
+        "en": "He found the frail old man digging garden beds outside a wooden hut and offered to take the spade so the hermit could rest.",
+        "vi": "Ngài thấy cụ già gầy yếu đang cuốc đất trồng rau trước túp lều gỗ, liền ngỏ ý cầm lấy chiếc thuổng để vị ẩn sĩ nghỉ tay."
+      },
+      {
+        "en": "Hours passed quietly without an answer, until a wounded bearded man staggered out of the trees, clutching his bleeding side.",
+        "vi": "Nhiều giờ trôi qua yên ắng mà vẫn chưa có lời giải đáp, cho tới khi một người đàn ông râu rậm bị thương lảo đảo bước ra từ bìa rừng, tay ôm vết thương đang chảy máu."
+      },
+      {
+        "en": "The king washed and bandaged the stranger carefully, fetched fresh spring water, and stayed awake guarding him until morning.",
+        "vi": "Nhà vua cẩn thận rửa sạch và băng bó cho người lạ, lấy nước suối mát cho uống rồi thức trông chừng anh ta suốt đêm tới sáng."
+      },
+      {
+        "en": "At dawn, the stranger wept and confessed he had come to ambush the king for seizing his brother's land, yet the king's mercy had saved his life.",
+        "vi": "Lúc bình minh, người lạ bật khóc thú nhận rằng anh vốn định phục kích nhà vua vì vụ tịch thu đất của anh trai mình, nhưng lòng nhân từ của ngài đã cứu sống anh."
+      },
+      {
+        "en": "Later in the garden, the hermit smiled and explained: \"The most important time is always now, because it is the only moment we have power to act.\"",
+        "vi": "Sau đó ngoài vườn, vị ẩn sĩ mỉm cười giải thích: \"Thời điểm quan trọng nhất luôn là hiện tại, vì đó là khoảnh khắc duy nhất ta có quyền hành động.\""
+      },
+      {
+        "en": "\"The most important person is whoever stands beside you, and the highest task is simply to do that person good—for that reason alone we are sent into this world.\"",
+        "vi": "\"Người quan trọng nhất là bất kỳ ai đang ở bên cạnh ngài, và việc làm cao quý nhất chính là làm điều tốt cho người ấy — ta có mặt trên đời này chỉ vì lẽ đó thôi.\""
+      }
+    ]
+  },
+  {
+    "id": "story-b1-mystery-1",
+    "category": "Truyện ngắn",
+    "title": "The Missing Page in Room 14",
+    "titleVi": "Trang sách bị mất ở phòng 14",
+    "level": "B1",
+    "sourceType": "original",
+    "genre": "Truyện bí ẩn",
+    "author": "Nguyên tác LookEng",
+    "summary": "Truyện bí ẩn về cuốn sổ kiến trúc sư thiếu đúng một trang quan trọng trong phòng lưu trữ cổ của trường.",
+    "paragraphs": [
+      {
+        "en": "Before the old university hall closed for renovation, history major Minh volunteered to catalog wooden boxes stored inside Room 14.",
+        "vi": "Trước khi hội trường cổ của trường đại học đóng cửa để tu sửa, sinh viên sử học tên Minh tình nguyện phân loại những thùng gỗ lưu trữ trong Phòng 14."
+      },
+      {
+        "en": "Most boxes held faded examination rosters, yet at the bottom of a locked cedar chest lay the original architect's notebook from 1928.",
+        "vi": "Phần lớn các thùng chứa sổ điểm danh úa màu, nhưng dưới đáy chiếc rương gỗ tuyết tùng khóa kín lại có cuốn sổ tay gốc của vị kiến trúc sư từ năm 1928."
+      },
+      {
+        "en": "Flipping carefully through crisp ink sketches of arched windows, Minh noticed that page twenty-seven had been cleanly removed with a razor.",
+        "vi": "Lật nhẹ từng trang ký họa mực sắc nét vẽ những khung cửa vòm, Minh nhận ra trang hai mươi bảy đã bị cắt bỏ gọn gàng bằng dao lam."
+      },
+      {
+        "en": "On the opposite page remained a faint pencil note: \"Check the sundial shadow at three if the tower bell jams.\"",
+        "vi": "Ở trang đối diện còn sót lại dòng ghi chú mờ bằng bút chì: \"Hãy xem bóng đồng hồ mặt trời lúc ba giờ nếu chuông tháp bị kẹt.\""
+      },
+      {
+        "en": "Curious, Minh walked down to the overgrown courtyard behind the building and waited until the afternoon clock pointed to three.",
+        "vi": "Tò mò, Minh bước xuống khoảng sân rậm cỏ phía sau tòa nhà và chờ cho tới khi đồng hồ buổi chiều chỉ đúng ba giờ."
+      },
+      {
+        "en": "As sunlight slanted past the stone roof, the narrow tip of the sundial shadow rested directly on a loose brick carved with tiny Roman numerals.",
+        "vi": "Khi ánh nắng xiên qua mái ngói đá, mũi nhọn mảnh của bóng đồng hồ mặt trời chiếu thẳng lên một viên gạch lỏng có khắc chữ số La Mã nhỏ."
+      },
+      {
+        "en": "Working the brick gently free with his pocket key, Minh uncovered a copper tube wrapped in oilcloth to protect it from decades of dampness.",
+        "vi": "Dùng chìa khóa nhỏ khẽ nạy viên gạch ra, Minh phát hiện một ống đồng bọc vải dầu để chống ẩm suốt nhiều thập kỷ."
+      },
+      {
+        "en": "Inside lay the missing page—not a secret treasure map, as he half expected, but blueprints showing an underground rainwater well beneath the garden.",
+        "vi": "Bên trong chính là trang giấy bị mất — chẳng phải bản đồ kho báu bí mật như cậu từng thoáng nghĩ, mà là bản thiết kế chỉ rõ một giếng chứa nước mưa ngầm bên dưới khu vườn."
+      },
+      {
+        "en": "Thanks to Minh's discovery, engineers saved the historic well during construction, proving that even missing clues still wait patiently for careful eyes.",
+        "vi": "Nhờ phát hiện của Minh, các kỹ sư đã bảo tồn được chiếc giếng cổ trong quá trình thi công, chứng tỏ ngay cả những manh mối thất lạc vẫn kiên nhẫn chờ đôi mắt tinh tường."
+      }
+    ]
+  },
+  {
+    "id": "story-b1-mystery-2",
+    "category": "Truyện ngắn",
+    "title": "Footprints Before the Tide",
+    "titleVi": "Dấu chân trước con nước",
+    "level": "B1",
+    "sourceType": "original",
+    "genre": "Truyện bí ẩn",
+    "author": "Nguyên tác LookEng",
+    "summary": "Vụ biến mất kỳ lạ của chiếc hộp la bàn tại trạm hải đăng Đá Đen được hóa giải nhờ quy luật thủy triều.",
+    "paragraphs": [
+      {
+        "en": "Every morning at low tide, keeper Hai walked along the wet stone causeway connecting Black Rock Lighthouse to the mainland village.",
+        "vi": "Mỗi sáng khi nước ròng, người gác đèn tên Hải lại đi dọc con đường đá ướt nối ngọn hải đăng Đá Đen với ngôi làng trên đất liền."
+      },
+      {
+        "en": "One foggy Friday, however, he unlocked the equipment shed and discovered that the brass backup compass had vanished overnight.",
+        "vi": "Thế nhưng vào một sáng thứ Sáu mù sương, ông mở khóa nhà kho thiết bị và phát hiện chiếc la bàn đồng dự phòng đã biến mất qua đêm."
+      },
+      {
+        "en": "The padlock hung unharmed, yet damp sand leading toward the back cliff showed two sets of footprints—one heavy, and one remarkably small.",
+        "vi": "Ổ khóa vẫn còn nguyên vẹn, nhưng dải cát ẩm dẫn về phía vách đá sau lại in hai hàng dấu chân — một hàng lún sâu, còn hàng kia nhỏ đến lạ."
+      },
+      {
+        "en": "Hai's nephew, Khoa, examined the edge of the door frame with a flashlight and pointed out a sliver of red fishing twine caught on a rusty nail.",
+        "vi": "Cháu trai của Hải là Khoa rọi đèn pin kiểm tra mép khung cửa và chỉ ra một sợi dây câu màu đỏ vướng trên chiếc đinh gỉ."
+      },
+      {
+        "en": "Because high tide had covered the causeway between midnight and five, Khoa reasoned that nobody from the village could have crossed before sunrise.",
+        "vi": "Vì nước lớn đã ngập kín con đường đá từ nửa đêm đến năm giờ sáng, Khoa suy luận rằng không ai từ trong làng có thể băng qua trước lúc mặt trời mọc."
+      },
+      {
+        "en": "Following the fresh tracks down to a sheltered cove, uncle and nephew heard muffled barking echo from behind a pile of driftwood.",
+        "vi": "Lần theo dấu chân mới xuống một vũng đá kín gió, hai chú cháu nghe thấy tiếng sủa nghẹn vang lên từ phía sau đống gỗ trôi."
+      },
+      {
+        "en": "There sat Captain Loc, an elderly fisherman whose wooden skiff had drifted ashore at dusk, alongside his clever terrier clutching the bright red strap of the compass case.",
+        "vi": "Ở đó có ông Lộc, một ngư dân lớn tuổi có chiếc thuyền nan dạt bờ lúc chạng vạng, cùng chú chó sục thông minh đang ngậm sợi dây đeo màu đỏ tươi của hộp la bàn."
+      },
+      {
+        "en": "Blocked by darkness and thick mist, Loc had taken shelter near the cliff and sent his dog to attract attention by carrying something shining from the unlocked side window.",
+        "vi": "Bị màn đêm và sương đặc chặn lối, ông Lộc đã trú gần vách đá và sai chú chó tha một vật lấp lánh qua ô cửa sổ bên không khóa để thu hút sự chú ý."
+      },
+      {
+        "en": "Back inside the warm lighthouse kitchen, they brewed hot tea, grateful that sharp observation had turned an eerie mystery into a timely rescue.",
+        "vi": "Trở vào gian bếp ấm áp của ngọn hải đăng, họ pha trà nóng, thầm cảm kích vì sự quan sát nhạy bén đã biến một vụ bí ẩn rùng mình thành cuộc giải cứu kịp lúc."
+      }
+    ]
+  },
+  {
+    "id": "story-b1-history-1",
+    "category": "Truyện ngắn",
+    "title": "The Apprentice Mapmaker of Hoi An",
+    "titleVi": "Người thợ vẽ bản đồ trẻ ở Hội An",
+    "level": "B1",
+    "sourceType": "original",
+    "genre": "Truyện lịch sử",
+    "author": "Nguyên tác LookEng",
+    "summary": "Câu chuyện lịch sử lấy bối cảnh thương cảng xưa thế kỷ XVII về cậu học trò học cách vẽ hải đồ chính xác.",
+    "paragraphs": [
+      {
+        "en": "In the seventeenth century, wooden merchant ships from distant seas anchored each spring along the lantern-lit riverbanks of Hoi An.",
+        "vi": "Vào thế kỷ mười bảy, những con thuyền buôn bằng gỗ từ các vùng biển xa lại thả neo mỗi độ xuân về dọc bờ sông rực ánh đèn lồng của Hội An."
+      },
+      {
+        "en": "At sixteen, Lam worked as an apprentice in Master Vinh's workshop, grinding dark pine ink and copying harbor charts onto heavy mulberry paper.",
+        "vi": "Ở tuổi mười sáu, Lâm làm học việc trong xưởng của thầy Vĩnh, mài mực thông đen thẫm và sao chép hải đồ bến cảng lên những tờ giấy dó dày dặn."
+      },
+      {
+        "en": "Foreign captains gladly paid silver for accurate charts showing hidden sandbars where heavy vessels could easily run aground after storms.",
+        "vi": "Thuyền trưởng ngoại quốc sẵn lòng trả bạc ròng để mua những tấm hải đồ chính xác chỉ rõ các bãi cát ngầm nơi tàu lớn rất dễ mắc cạn sau bão."
+      },
+      {
+        "en": "One morning, Master Vinh asked Lam to update the eastern estuary map before a Portuguese ship sailed at dawn.",
+        "vi": "Một buổi sáng, thầy Vĩnh giao cho Lâm cập nhật tấm bản đồ cửa sông phía đông trước khi một con tàu Bồ Đào Nha nhổ neo lúc rạng đông."
+      },
+      {
+        "en": "While older clerks stayed indoors copying last year's lines, Lam walked down to the bamboo ferry landing and spoke with local basket-boat rowers.",
+        "vi": "Trong khi các thư ký lớn tuổi chỉ ngồi trong nhà chép lại nét vẽ năm ngoái, Lâm đi bộ xuống bến đò tre và trò chuyện cùng những người chèo thuyền thúng địa phương."
+      },
+      {
+        "en": "An elderly rower pointed toward the outer channel and explained how recent river floods had shifted a treacherous mudbank two hundred yards northward.",
+        "vi": "Một bác lái đò cao tuổi chỉ tay ra luồng ngoài và kể rằng những trận lũ sông gần đây đã đẩy một bãi bồi nguy hiểm dịch lên phía bắc hai trăm thước."
+      },
+      {
+        "en": "Borrowing a sounding pole, Lam rowed out at mid-tide, measured the shallow depths carefully, and marked every subtle curve on his parchment.",
+        "vi": "Mượn cây sào đo nước, Lâm chèo ra giữa lúc con nước lưng chừng, đo đạc từng độ sâu nông cẩn thận rồi đánh dấu từng đường cong tinh tế lên trang giấy."
+      },
+      {
+        "en": "That night, Master Vinh compared Lam's damp sketch against the outdated chart and nodded slowly with rare pride.",
+        "vi": "Đêm ấy, thầy Vĩnh đối chiếu bản phác thảo còn ẩm của Lâm với tấm hải đồ lỗi thời rồi gật đầu chậm rãi đầy tự hào."
+      },
+      {
+        "en": "As the merchant vessel glided safely past the bright river mouth the next morning, Lam understood that true knowledge never lives only on paper—it begins by listening to people who know the water.",
+        "vi": "Khi con tàu buôn lướt êm qua cửa sông sáng rực sáng hôm sau, Lâm hiểu rằng tri thức đích thực không bao giờ chỉ nằm trên trang giấy — nó bắt đầu từ việc lắng nghe những người hiểu rõ con nước."
+      }
+    ]
+  },
+  {
+    "id": "story-b1-psych-1",
+    "category": "Truyện ngắn",
+    "title": "The Unsent Resignation Letter",
+    "titleVi": "Bức thư xin nghỉ chưa từng gửi",
+    "level": "B1",
+    "sourceType": "original",
+    "genre": "Truyện tâm lý",
+    "author": "Nguyên tác LookEng",
+    "summary": "Câu chuyện tâm lý về nỗi sợ mắc lỗi trước buổi thuyết trình tiếng Anh đầu tiên và khoảnh khắc vượt qua chính mình.",
+    "paragraphs": [
+      {
+        "en": "At eleven o'clock at night, An stared at the blinking cursor on her laptop screen, where a short resignation email sat nearly finished.",
+        "vi": "Lúc mười một giờ đêm, An nhìn chằm chằm vào con trỏ nhấp nháy trên màn hình máy tính, nơi một bức thư điện tử xin nghỉ việc ngắn gần như đã viết xong."
+      },
+      {
+        "en": "Two weeks earlier, she had eagerly accepted a role coordinating community workshops for an international design studio.",
+        "vi": "Hai tuần trước, cô từng háo hức nhận vị trí điều phối các buổi chia sẻ cộng đồng cho một xưởng thiết kế quốc tế."
+      },
+      {
+        "en": "Yet tomorrow morning, she had to present her quarterly plan entirely in English in front of twelve experienced colleagues.",
+        "vi": "Thế nhưng sáng mai, cô phải trình bày toàn bộ kế hoạch quý hoàn toàn bằng tiếng Anh trước mười hai đồng nghiệp dày dặn kinh nghiệm."
+      },
+      {
+        "en": "Every time she rehearsed aloud in her quiet apartment, a critical voice inside her head magnified every pause and imperfect vowel.",
+        "vi": "Mỗi lần cô tập nói thành tiếng trong căn hộ vắng, một giọng nói khắt khe trong đầu lại phóng đại từng nhịp ngập ngừng và từng nguyên âm chưa tròn vành."
+      },
+      {
+        "en": "Quitting seemed painless on paper: one polite click tonight would erase tomorrow's embarrassment completely.",
+        "vi": "Từ bỏ trên trang giấy tưởng như chẳng đau đớn gì: chỉ một cú nhấp chuột lịch sự tối nay sẽ xóa sạch nỗi ngượng ngùng ngày mai."
+      },
+      {
+        "en": "Before pressing send, however, An noticed her old sketchbook leaning against the desk lamp and remembered why she had applied in the first place.",
+        "vi": "Tuy nhiên trước khi bấm gửi, An bắt gặp cuốn phác thảo cũ tựa bên đèn bàn và nhớ lại lý do khiến cô từng nộp đơn ngay từ đầu."
+      },
+      {
+        "en": "She closed the email draft without deleting it, simplified her slides into clear bullet points, and practiced telling the story behind one project instead of chasing flawless grammar.",
+        "vi": "Cô đóng bản nháp bức thư lại mà không xóa hẳn, rút gọn các trang trình chiếu thành những ý rõ ràng và tập kể câu chuyện đằng sau một dự án thay vì chạy theo ngữ pháp hoàn hảo."
+      },
+      {
+        "en": "The next morning, her hands trembled slightly during the first slide, yet once colleagues leaned forward asking thoughtful questions, fear turned into genuine dialogue.",
+        "vi": "Sáng hôm sau, tay cô hơi run ở trang mở đầu, nhưng ngay khi đồng nghiệp nghiêng người lắng nghe và đặt những câu hỏi sâu sắc, nỗi sợ đã hóa thành cuộc đối thoại chân thành."
+      },
+      {
+        "en": "Returning to her desk after lunch, An finally deleted the unsent draft—realizing confidence rarely arrives before the leap; it grows inside the effort itself.",
+        "vi": "Trở về bàn làm việc sau bữa trưa, An cuối cùng cũng xóa bản nháp chưa từng gửi — nhận ra rằng sự tự tin hiếm khi đến trước bước nhảy; nó lớn lên ngay trong chính nỗ lực bước tiếp."
+      }
+    ]
+  },
+  {
+    "id": "story-b1-social-1",
+    "category": "Truyện ngắn",
+    "title": "The Night Bus Across the Bridge",
+    "titleVi": "Chuyến xe buýt đêm qua cầu",
+    "level": "B1",
+    "sourceType": "original",
+    "genre": "Truyện xã hội & gia đình",
+    "author": "Nguyên tác LookEng",
+    "summary": "Cuộc trò chuyện muộn trên chuyến xe buýt cuối nối khu công nghiệp ngoại ô và trung tâm thành phố về trách nhiệm gia đình.",
+    "paragraphs": [
+      {
+        "en": "The last route-45 bus pulled away from the industrial park gate at ten-thirty, carrying only a handful of exhausted night-shift workers and students.",
+        "vi": "Chuyến xe buýt số 45 cuối cùng rời cổng khu công nghiệp lúc mười giờ rưỡi tối, chỉ chở theo vài công nhân ca đêm mệt nhoài và sinh viên."
+      },
+      {
+        "en": "Dat sat near the rear window with earphones dangling loosely around his neck, frustrated after arguing with his father about changing majors.",
+        "vi": "Đạt ngồi gần cửa sổ phía sau với chiếc tai nghe vắt hờ trên cổ, lòng nặng trĩu sau cuộc tranh luận với bố về chuyện đổi ngành học."
+      },
+      {
+        "en": "Across the aisle, a middle-aged woman wearing a faded factory jacket carefully wrapped a small plastic box of steamed buns inside her scarf.",
+        "vi": "Bên kia lối đi, một người phụ nữ trung niên mặc chiếc áo khoác công nhân bạc màu cẩn thận bọc hộp nhựa đựng bánh bao nóng vào chiếc khăn quàng."
+      },
+      {
+        "en": "When the bus paused at a red light beside the steel bridge, her phone rang softly—her youngest daughter reminding her not to skip dinner again.",
+        "vi": "Khi xe dừng chờ đèn đỏ bên cây cầu thép, điện thoại của cô khẽ reo — cô con gái út nhắc mẹ đừng bỏ bữa tối thêm lần nào nữa."
+      },
+      {
+        "en": "After hanging up, she noticed Dat glancing quietly at the river lights and smiled gently, offering him one warm tangerine from her bag.",
+        "vi": "Cúp máy xong, cô nhận thấy Đạt đang lặng lẽ nhìn ánh đèn soi xuống mặt sông bèn mỉm cười hiền hậu, đưa mời cậu một quả quýt ấm từ trong túi."
+      },
+      {
+        "en": "Over the steady hum of the engine, she shared how her husband worked extra hours repairing motorbikes so their daughter could attend nursing college without loans.",
+        "vi": "Giữa tiếng động cơ rì rầm đều đặn, cô kể về việc chồng cô làm thêm giờ sửa xe máy để con gái có thể theo học cao đẳng điều dưỡng mà không phải vay nợ."
+      },
+      {
+        "en": "\"My daughter often worries we sacrifice too much,\" she said calmly, \"yet seeing her wear a clean white coat already pays back half our fatigue.\"",
+        "vi": "\"Con bé cứ hay lo vợ chồng tôi hy sinh nhiều quá,\" cô nói điềm tĩnh, \"nhưng chỉ cần nhìn thấy nó khoác chiếc áo blouse trắng sạch sẽ là đã vơi đi nửa nỗi nhọc nhằn rồi.\""
+      },
+      {
+        "en": "Her quiet honesty softened the anger Dat had carried all evening; his father's harsh questions now sounded less like control and more like unspoken worry.",
+        "vi": "Sự chân thành lặng lẽ của cô làm dịu hẳn cơn giận mà Đạt mang theo suốt cả tối; những câu hỏi nghiêm khắc của bố cậu giờ nghe bớt giống sự áp đặt mà gần hơn với nỗi lo không nói thành lời."
+      },
+      {
+        "en": "Stepping off at his stop, Dat thanked the woman warmly and dialed his father's number—ready to listen first before explaining his choice.",
+        "vi": "Bước xuống trạm dừng của mình, Đạt cảm ơn cô thật ấm áp rồi bấm số gọi cho bố — sẵn sàng lắng nghe trước khi giải thích lựa chọn của bản thân."
+      }
+    ]
+  },
+  {
+    "id": "story-b1-adventure-1",
+    "category": "Truyện ngắn",
+    "title": "Lanterns Above the Limestone Pass",
+    "titleVi": "Ánh đèn trên đèo đá vôi",
+    "level": "B1",
+    "sourceType": "original",
+    "genre": "Truyện phiêu lưu",
+    "author": "Nguyên tác LookEng",
+    "summary": "Hành trình băng qua đèo sương mù trước cơn gió mùa để kịp tiếp tế thuốc men cho trạm kiểm lâm vùng cao.",
+    "paragraphs": [
+      {
+        "en": "Gray storm clouds tumbled over the limestone peaks as forest volunteer Kien strapped a waterproof medical pack tightly across his shoulders.",
+        "vi": "Những tầng mây bão xám xịt cuộn qua các đỉnh núi đá vôi khi tình nguyện viên kiểm lâm Kiên siết chặt ba lô y tế chống nước lên vai."
+      },
+      {
+        "en": "A landslide had blocked the main valley road that morning, cutting off two rangers stranded at the upper weather post above Cedar Ridge.",
+        "vi": "Một vụ sạt lở đã chắn ngang tuyến đường chính dưới thung lũng sáng hôm đó, khiến hai kiểm lâm bị cô lập tại trạm quan trắc trên đỉnh Rừng Tuyết Tùng."
+      },
+      {
+        "en": "Accompanied by experienced guide Uncle Sang, Kien took the steep shepherd trail winding along narrow ledges above the rushing river.",
+        "vi": "Cùng đi với người dẫn đường dày dạn là chú Sáng, Kiên men theo lối mòn chăn cừu dốc đứng uốn lượn dọc những vách đá hẹp phía trên dòng sông cuộn xiết."
+      },
+      {
+        "en": "By mid-afternoon, cold mist swallowed the pine forest ahead, shrinking visibility to less than ten paces.",
+        "vi": "Đến giữa buổi chiều, màn sương lạnh nuốt chửng cánh rừng thông phía trước, thu hẹp tầm nhìn xuống chưa đầy mười bước chân."
+      },
+      {
+        "en": "When a rotten wooden footbridge gave way beneath his boot, Kien grabbed an exposed cedar root while Uncle Sang pulled him firmly back onto solid rock.",
+        "vi": "Khi một cây cầu gỗ mục sụp xuống dưới mũi giày, Kiên kịp bám chặt lấy rễ tuyết tùng lộ thiên trong lúc chú Sáng kéo mạnh cậu trở lại nền đá vững."
+      },
+      {
+        "en": "Rather than retreating, they checked their paper contour map inside a dry rock overhang and spotted a higher stone stairway carved decades ago.",
+        "vi": "Thay vì quay lui, hai người mở tấm bản đồ địa hình giấy dưới hốc đá khô ráo và phát hiện một lối bậc đá cao hơn được đục từ nhiều thập kỷ trước."
+      },
+      {
+        "en": "Climbing steadily as dusk deepened into wind, they suddenly caught the orange glow of two storm lanterns waving from the wooden watchtower above.",
+        "vi": "Leo đều bước khi hoàng hôn chìm dần trong gió lớn, họ chợt bắt gặp ánh sáng cam của hai ngọn đèn bão đang vẫy từ tháp canh gỗ phía trên."
+      },
+      {
+        "en": "Inside the warm timber cabin, the rangers immediately tended a minor ankle sprain and radioed the weather forecast safely down to the valley.",
+        "vi": "Bên trong gian nhà gỗ ấm áp, các kiểm lâm lập tức xử lý vết bong gân nhẹ ở cổ chân và phát bộ đàm báo bản tin thời tiết an toàn xuống thung lũng."
+      },
+      {
+        "en": "Sitting beside the crackling stove, Kien realized courage was rarely dramatic—it was simply taking the next careful step until distant lanterns came into sight.",
+        "vi": "Ngồi bên bếp lửa tí tách, Kiên nhận ra lòng can đảm hiếm khi ồn ào kịch tính — nó chỉ đơn giản là bước tiếp thật cẩn trọng cho tới khi ánh đèn phía xa hiện ra trong tầm mắt."
+      }
+    ]
+  },
+  {
+    "id": "story-b1-essay-1",
+    "category": "Bài luận mẫu",
+    "title": "Why Solitude Is Different From Loneliness",
+    "titleVi": "Vì sao ở một mình khác với cô đơn",
+    "level": "B1",
+    "sourceType": "original",
+    "genre": "Tiểu luận suy ngẫm",
+    "author": "Nguyên tác LookEng (Reflective Essay)",
+    "summary": "Bài đọc suy ngẫm trình độ B1 phân biệt giữa sự tĩnh lặng chủ động để nuôi dưỡng tâm trí và cảm giác cô đơn.",
+    "paragraphs": [
+      {
+        "en": "In modern cities filled with constant notifications, many people assume that spending an evening alone automatically means feeling lonely.",
+        "vi": "Trong những đô thị hiện đại tràn ngập thông báo liên tục, nhiều người mặc nhiên cho rằng việc dành một buổi tối ở một mình đồng nghĩa với cảm giác cô đơn."
+      },
+      {
+        "en": "However, English makes a thoughtful distinction between loneliness, which feels empty and unwanted, and solitude, which is chosen and restorative.",
+        "vi": "Tuy vậy, tiếng Anh tạo ra một ranh giới tinh tế giữa 'loneliness' — cảm giác trống trải ngoài ý muốn — và 'solitude' — sự tĩnh lặng được chủ động lựa chọn để hồi phục."
+      },
+      {
+        "en": "Loneliness can strike even inside a crowded café when conversations remain shallow and nobody truly listens.",
+        "vi": "Sự cô đơn có thể ập đến ngay cả giữa quán cà phê đông đúc khi mọi cuộc trò chuyện chỉ dừng ở bề mặt và chẳng ai thực sự lắng nghe."
+      },
+      {
+        "en": "Solitude, by contrast, offers quiet space where the mind stops reacting to outside noise and begins sorting its own memories and questions.",
+        "vi": "Ngược lại, sự tĩnh tại chủ động mở ra khoảng không yên ắng nơi tâm trí ngừng phản ứng trước tạp âm bên ngoài và bắt đầu sắp xếp lại ký ức cùng suy tư của riêng mình."
+      },
+      {
+        "en": "Writers, musicians, and careful readers have long relied on brief daily solitude to notice subtle ideas that vanish in busy company.",
+        "vi": "Các nhà văn, nhạc sĩ và những người đọc sách sâu sắc từ lâu đã nương tựa vào những khoảng lặng mỗi ngày để bắt lấy các ý tưởng tinh tế dễ tan biến giữa chốn ồn ào."
+      },
+      {
+        "en": "Even taking a twenty-minute walk without headphones allows ordinary details—tree shadows, footsteps, evening breezes—to regain clear shape.",
+        "vi": "Ngay cả việc đi bộ hai mươi phút không đeo tai nghe cũng giúp những chi tiết bình dị như bóng cây, nhịp bước hay gió chiều hiện lên rõ nét trở lại."
+      },
+      {
+        "en": "Learning to sit comfortably in silence also makes us gentler companions when we return to family and friends.",
+        "vi": "Học cách ngồi yên bình trong tĩnh lặng cũng giúp ta trở thành người đồng hành điềm đạm và dịu dàng hơn khi quay về bên gia đình và bạn bè."
+      },
+      {
+        "en": "Ultimately, solitude is not turning away from the world; it is stepping back briefly so we can meet life with clearer eyes.",
+        "vi": "Sau cùng, ở một mình một cách chủ động không phải là quay lưng lại với thế giới; đó là lùi lại một nhịp ngắn để ta có thể bước vào cuộc sống với đôi mắt sáng tỏ hơn."
+      }
+    ]
+  }
+]

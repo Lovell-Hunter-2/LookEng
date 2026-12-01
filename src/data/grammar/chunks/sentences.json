@@ -1,0 +1,2003 @@
+{
+  "8": {
+    "id": "8",
+    "titleEn": "Subjunctive Mood",
+    "titleVi": "Câu giả định",
+    "category": "Câu",
+    "level": "B1-C1",
+    "summary": "Câu giả định (Subjunctive Mood) dùng để diễn tả điều mong muốn, yêu cầu, kiến nghị, sự cấp thiết hoặc tình huống giả sử trái ngược với thực tế, thay vì tường thuật một sự thật hiển nhiên. Trong tiếng Anh hiện đại, giả định xuất hiện nổi bật ở hai dạng: thức giả định hiện tại (bare infinitive sau 'that') và giả định quá khứ/lùi thì ('would rather', 'It's time', 'as if').",
+    "signals": [
+      "Động từ yêu cầu/đề xuất + (that) + S + (should) + V0: suggest, recommend, insist, demand, advise, propose, request",
+      "Tính từ cấp thiết + (that) + S + (should) + V0: It is essential / important / vital / necessary / urgent that...",
+      "It is (high / about) time + S + V2/were (đã đến lúc ai đó phải làm gì ngay)",
+      "S1 + would rather (that) + S2 + V2/were (muốn người khác làm gì ở hiện tại) hoặc had + V3 (tiếc nuối quá khứ)"
+    ],
+    "sections": [
+      {
+        "heading": "1. Thức giả định hiện tại (Mandative Subjunctive) sau động từ và tính từ",
+        "body": "Khi diễn đạt lời đề nghị, yêu cầu, ra lệnh hoặc đánh giá mức độ cấp thiết, mệnh đề sau 'that' dùng động từ nguyên mẫu không 'to' (V0) cho TẤT CẢ các ngôi, kể cả ngôi thứ 3 số ít (he/she/it) và bất chấp động từ chính chia ở quá khứ. Ở thể phủ định, chỉ cần đặt 'not' ngay trước V0 (không mượn 'don't / doesn't / didn't'). Với động từ 'to be', giữ nguyên hình thức 'be'.",
+        "formulas": [
+          "S + suggest / recommend / insist / demand / propose + (that) + S2 + (should) + (not) + V0",
+          "It is + important / essential / vital / necessary / urgent + (that) + S + (should) + (not) + V0",
+          "Thể bị động giả định: ... + that + S + (should) + be + V3/ed"
+        ],
+        "examples": [
+          {
+            "en": "The doctor recommended that he reduce his salt intake immediately.",
+            "vi": "Bác sĩ khuyên rằng anh ấy nên giảm lượng muối nạp vào ngay lập tức. (dùng V0 'reduce', KHÔNG thêm -s)"
+          },
+          {
+            "en": "It is essential that every student be present before the oral exam begins.",
+            "vi": "Việc mọi học sinh đều có mặt trước khi phần thi nói bắt đầu là hết sức cần thiết. (dùng nguyên mẫu 'be')"
+          },
+          {
+            "en": "The committee insisted that the deadline not be extended any further.",
+            "vi": "Ủy ban khăng khăng rằng hạn chót không được phép gia hạn thêm nữa. (phủ định 'not be')"
+          }
+        ],
+        "commonMistakes": [
+          "Chia '-s/-es' hoặc quá khứ trong mệnh đề giả định: 'She suggested that Tom goes early' → đúng: 'She suggested that Tom go early' (hoặc 'should go').",
+          "Mượn trợ động từ 'doesn't / don't' ở giả định phủ định: 'They demanded that he doesn't leave' → đúng: 'They demanded that he not leave'."
+        ]
+      },
+      {
+        "heading": "2. Giả định với 'Would rather' (Mong muốn người khác làm gì)",
+        "body": "Khi chủ ngữ muốn TỰ MÌNH làm gì, ta dùng 'would rather + V0'. Nhưng khi muốn NGƯỜI KHÁC làm gì (có hai chủ ngữ S1 và S2 khác nhau), động từ sau S2 phải lùi thì giống câu điều kiện/câu ước: dùng Quá khứ đơn (V2/were) nếu mong muốn cho hiện tại hoặc tương lai, và dùng Quá khứ hoàn thành (had + V3) nếu tiếc nuối việc đã qua trong quá khứ.",
+        "formulas": [
+          "Cùng chủ ngữ: S + would rather + (not) + V0  (hiện tại/tương lai)  |  would rather + have + V3 (quá khứ)",
+          "Khác chủ ngữ (hiện tại/tương lai): S1 + would rather (that) + S2 + V2/ed (were) / didn't V0",
+          "Khác chủ ngữ (quá khứ): S1 + would rather (that) + S2 + had (not) + V3/ed"
+        ],
+        "examples": [
+          {
+            "en": "I would rather you didn't play loud music after 10 p.m.",
+            "vi": "Tôi muốn bạn đừng mở nhạc to sau 10 giờ tối."
+          },
+          {
+            "en": "She would rather her brother had told her the truth yesterday.",
+            "vi": "Cô ấy giá như anh trai đã nói cho cô ấy sự thật vào hôm qua."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng thì hiện tại hoặc 'to V' khi có 2 chủ ngữ sau 'would rather': 'I'd rather you go now' hoặc 'I'd rather you to go' → đúng: 'I'd rather you went now'."
+        ]
+      },
+      {
+        "heading": "3. Cấu trúc 'It is (high/about) time' và 'As if / As though'",
+        "body": "Cấu trúc 'It is (high/about) time + S + V2/ed' mang nghĩa 'đã đến lúc ai đó phải làm gì rồi (đáng lẽ nên làm sớm hơn)'. Trong khi đó, 'as if / as though' (như thể là) dùng lùi thì (V2/were hoặc had + V3) khi tình huống phía sau KHÔNG CÓ THẬT, giúp tăng sắc thái giả định rõ rệt.",
+        "formulas": [
+          "It is (high / about) time + S + V2/ed (were)  =  It is time + (for sb) + to V0",
+          "S + V + as if / as though + S2 + V2/were (giả định trái hiện tại)",
+          "S + V + as if / as though + S2 + had + V3/ed (giả định trái quá khứ)"
+        ],
+        "examples": [
+          {
+            "en": "It is high time we replaced these outdated computers in the lab.",
+            "vi": "Đã đến lúc chúng ta phải thay thế những chiếc máy tính lỗi thời trong phòng thí nghiệm rồi."
+          },
+          {
+            "en": "He talks about Paris as though he had lived there for years, even though he has never been to France.",
+            "vi": "Anh ấy nói về Paris như thể đã sống ở đó nhiều năm rồi, dù anh ấy chưa từng tới Pháp."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng thì hiện tại đơn sau 'It is high time + S': 'It is high time you clean your room' → đúng: 'It is high time you cleaned your room'."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Động từ 'insist' và 'suggest' có 2 nghĩa khác nhau: nếu chỉ 'đề xuất/khăng khăng yêu cầu làm gì' thì dùng giả định V0 ('She insisted that he apologize'); nếu chỉ 'khăng khăng khẳng định/gợi ý một sự thật' thì chia thì bình thường ('He insisted that he was innocent').",
+      "Trong văn phong trang trọng Anh–Mỹ chuộng bỏ 'should' và giữ V0 trực tiếp ('It is vital that she attend'), còn văn phong Anh–Anh hay giữ 'should' ('It is vital that she should attend') — cả hai đều chuẩn ngữ pháp.",
+      "Với 'as if / as though', nếu tình huống có khả năng là sự thật ở hiện tại (nhìn mây đen sắp mưa), ta dùng thì hiện tại bình thường ('It looks as if it is going to rain')."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Thức giả định hiện tại (Mandative)",
+      "rightLabel": "Giả định lùi thì (Unreal Subjunctive)",
+      "rows": [
+        {
+          "aspect": "Dấu hiệu kích hoạt",
+          "left": "suggest, demand, insist, It is essential/important that...",
+          "right": "would rather (that) S2..., It is high time S..., as if / as though..."
+        },
+        {
+          "aspect": "Hình thức động từ",
+          "left": "Luôn là V0 (nguyên mẫu không 'to') hoặc 'be', phủ định 'not + V0'",
+          "right": "Lùi về V2/were (trái hiện tại) hoặc had + V3 (trái quá khứ)"
+        },
+        {
+          "aspect": "Ví dụ khẳng định",
+          "left": "The manager requested that Mia submit the file early.",
+          "right": "It is high time Mia submitted the file."
+        },
+        {
+          "aspect": "Ví dụ phủ định",
+          "left": "It is vital that he not miss the train.",
+          "right": "I'd rather he didn't miss the train."
+        }
+      ]
+    },
+    "relatedTopics": [58, 72, 102],
+    "exercises": [
+      {
+        "id": "sent-8-ex1",
+        "type": "multiple-choice",
+        "question": "The safety inspector insisted that every worker ________ a reflective vest inside the warehouse.",
+        "options": ["wears", "wore", "wear", "wearing"],
+        "answer": "wear",
+        "explanation": "Động từ 'insist + that + S + V0' thuộc thức giả định hiện tại, luôn dùng nguyên mẫu không 'to' cho mọi ngôi bất chấp 'insisted' ở quá khứ → 'wear'. 'wears' chia ngôi sai quy tắc giả định, 'wore' và 'wearing' sai cấu trúc."
+      },
+      {
+        "id": "sent-8-ex2",
+        "type": "multiple-choice",
+        "question": "It is high time the local council ________ the broken streetlights along this avenue.",
+        "options": ["repaired", "repairs", "repair", "has repaired"],
+        "answer": "repaired",
+        "explanation": "Cấu trúc 'It is high time + S + V2/ed' diễn tả đã đến lúc phải làm việc gì đó ngay (giả định quá khứ đơn) → 'repaired'. 'repairs', 'repair' và 'has repaired' không dùng sau 'It is high time + S'."
+      },
+      {
+        "id": "sent-8-ex3",
+        "type": "multiple-choice",
+        "question": "I would rather you ________ anyone about our surprise plan until Friday.",
+        "options": ["don't tell", "didn't tell", "not tell", "won't tell"],
+        "answer": "didn't tell",
+        "explanation": "Cấu trúc khác chủ ngữ 'I would rather + S2 (you) + V2/didn't V0' dùng cho mong muốn ở hiện tại/tương lai → 'didn't tell'. 'don't tell' và 'won't tell' chưa lùi thì, còn 'not tell' thuộc thức giả định sau 'suggest/important'."
+      },
+      {
+        "id": "sent-8-ex4",
+        "type": "fill-blank",
+        "question": "It is essential that the laboratory ________ (be) kept spotless at all times.",
+        "answer": "be",
+        "explanation": "Cấu trúc giả định bị động 'It is essential that + S + (should) + be + V3' luôn dùng dạng nguyên mẫu 'be' (không chia 'is')."
+      },
+      {
+        "id": "sent-8-ex5",
+        "type": "fill-blank",
+        "question": "The coach recommended that Alex ________ (not / skip) the warm-up routine before sprinting.",
+        "answer": "not skip",
+        "explanation": "Thể phủ định của thức giả định hiện tại đặt 'not' trực tiếp trước động từ nguyên mẫu V0 (không mượn 'does not' hay 'did not') → 'not skip'."
+      },
+      {
+        "id": "sent-8-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["suggested", "She", "the", "that", "attend", "team", "seminar", "the", "morning"],
+        "answer": "She suggested that the team attend the morning seminar",
+        "explanation": "Cấu trúc giả định 'S + suggested + that + S2 (the team) + V0 (attend) + O (the morning seminar)'."
+      }
+    ]
+  },
+  "12": {
+    "id": "12",
+    "titleEn": "Clauses in English",
+    "titleVi": "Mệnh đề",
+    "category": "Câu",
+    "level": "A2-B2",
+    "summary": "Mệnh đề (Clause) là một đơn vị ngữ pháp chứa ít nhất một Chủ ngữ (S) và một Động từ chính chia thì (V). Nắm vững hai nhóm lớn là Mệnh đề độc lập (Independent Clause) và ba loại Mệnh đề phụ thuộc (Danh từ, Tính ngữ, Trạng ngữ) giúp bạn ghép câu mượt mà, tránh lỗi câu cụt và lỗi nối câu sai dấu phẩy.",
+    "signals": [
+      "Mỗi mệnh đề chuẩn bắt buộc có cặp Chủ ngữ (S) + Động từ chia thì (V) — khác với Cụm từ (Phrase) không có cặp S-V hoàn chỉnh",
+      "Mệnh đề độc lập: đứng một mình thành câu hoàn chỉnh, nối với nhau bằng dấu chấm phẩy (;) hoặc dấu phẩy + FANBOYS (for, and, nor, but, or, yet, so)",
+      "Mệnh đề phụ thuộc: bắt đầu bằng liên từ phụ thuộc (although, because, if, when) hoặc đại từ quan hệ (who, which, that, what)",
+      "3 chức năng mệnh đề phụ thuộc: Mệnh đề danh từ (S/O), Mệnh đề tính ngữ (bổ nghĩa N), Mệnh đề trạng ngữ (chỉ thời gian/nguyên nhân/nhượng bộ)"
+    ],
+    "sections": [
+      {
+        "heading": "1. Mệnh đề độc lập (Independent) và Mệnh đề phụ thuộc (Dependent)",
+        "body": "Mệnh đề độc lập diễn đạt một ý trọn vẹn và có thể đứng riêng thành một câu hoàn chỉnh. Ngược lại, mệnh đề phụ thuộc dù có đủ S + V nhưng bắt đầu bằng từ nối phụ thuộc (because, although, when, if, that, which...) nên không đứng một mình được mà phải gắn vào một mệnh đề chính để hoàn thiện nghĩa.",
+        "formulas": [
+          "Mệnh đề độc lập + , + (for / and / nor / but / or / yet / so) + Mệnh đề độc lập",
+          "Mệnh đề phụ thuộc + , + Mệnh đề chính  (hoặc: Mệnh đề chính + Mệnh đề phụ thuộc)"
+        ],
+        "examples": [
+          {
+            "en": "The rain stopped, so we walked to the night market.",
+            "vi": "Trời tạnh mưa, vì vậy chúng tôi đi bộ ra chợ đêm. (2 mệnh đề độc lập nối bằng ', so')"
+          },
+          {
+            "en": "Although the weather forecast warned of wind, the ferry left on schedule.",
+            "vi": "Mặc dù dự báo thời tiết cảnh báo có gió, chuyến phà vẫn rời bến đúng lịch. ('Although...' là mệnh đề phụ thuộc)"
+          }
+        ],
+        "commonMistakes": [
+          "Lỗi câu cụt (Fragment): tách mệnh đề phụ thuộc thành một câu riêng: 'Because I was tired. I went to bed early.' → đúng: 'Because I was tired, I went to bed early.'",
+          "Lỗi nối hai mệnh đề độc lập chỉ bằng dấu phẩy (Comma Splice): 'It was late, we took a taxi.' → đúng: 'It was late, so we took a taxi.' hoặc dùng dấu chấm phẩy ';'."
+        ]
+      },
+      {
+        "heading": "2. Mệnh đề danh từ (Noun Clauses) và Mệnh đề tính ngữ (Adjective Clauses)",
+        "body": "Mệnh đề danh từ đóng vai trò như một danh từ — tức có thể làm chủ ngữ, tân ngữ sau động từ hoặc đứng sau giới từ, thường mở đầu bằng 'that, what, whether/if, who, how, why'. Lưu ý bên trong mệnh đề danh từ luôn giữ trật tự trần thuật (S + V), không đảo ngữ câu hỏi. Trong khi đó, mệnh đề tính ngữ (còn gọi là mệnh đề quan hệ) đứng ngay sau danh từ để bổ nghĩa cho danh từ đó.",
+        "formulas": [
+          "Mệnh đề danh từ làm tân ngữ: I don't know [where she lives]. (KHÔNG viết 'where does she live')",
+          "Mệnh đề danh từ làm chủ ngữ: [What you decide today] shapes your future. (+ V số ít)",
+          "Mệnh đề tính ngữ: The student [who won the debate] is my deskmate."
+        ],
+        "examples": [
+          {
+            "en": "What impressed the judges most was her calm voice.",
+            "vi": "Điều gây ấn tượng với ban giám khảo nhất chính là giọng nói điềm tĩnh của cô ấy. (mệnh đề danh từ làm chủ ngữ)"
+          },
+          {
+            "en": "Could you tell me whether the library stays open on Sundays?",
+            "vi": "Bạn có thể cho tôi biết liệu thư viện có mở cửa vào Chủ nhật không?"
+          }
+        ],
+        "commonMistakes": [
+          "Nhầm trật tự câu hỏi bên trong mệnh đề danh từ: 'I wonder why did he leave' → đúng: 'I wonder why he left'."
+        ]
+      },
+      {
+        "heading": "3. Mệnh đề trạng ngữ (Adverbial Clauses) và Phân biệt với Cụm từ",
+        "body": "Mệnh đề trạng ngữ bổ nghĩa cho toàn bộ mệnh đề chính về thời gian (when, while, until, as soon as), nguyên nhân (because, since, as), điều kiện (if, unless), mục đích (so that) hoặc nhượng bộ (although, even though). Khi biến đổi sang Cụm từ (Phrase) mang cùng ý nghĩa như 'because of' hay 'despite', phía sau chỉ dùng danh từ hoặc V-ing chứ không dùng mệnh đề S + V.",
+        "formulas": [
+          "Because / Since + S + V  ≠  Because of / Due to + N / V-ing",
+          "Although / Even though + S + V  ≠  Despite / In spite of + N / V-ing",
+          "Mệnh đề thời gian tương lai: When / As soon as + S + V(hiện tại đơn), S + will + V0"
+        ],
+        "examples": [
+          {
+            "en": "Please call me as soon as the train reaches the central station.",
+            "vi": "Hãy gọi cho tôi ngay khi tàu tới ga trung tâm. (mệnh đề trạng ngữ thời gian chia hiện tại đơn)"
+          },
+          {
+            "en": "Even though the instructions were brief, everyone completed the task smoothly.",
+            "vi": "Mặc dù hướng dẫn rất ngắn gọn, mọi người đều hoàn thành nhiệm vụ suôn sẻ."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng cả 'Although' và 'But' trong cùng một câu tiếng Anh: 'Although he was busy, but he helped me' → đúng: bỏ 'but'."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Mệnh đề danh từ bắt đầu bằng 'whether' có thể đứng đầu câu làm chủ ngữ ('Whether we go by bus or train depends on the weather') và đi được ngay sau giới từ ('It depends on whether it rains'), còn 'if' KHÔNG đứng đầu câu làm chủ ngữ và KHÔNG đứng sau giới từ.",
+      "Với câu có cặp 'Although ...' hoặc 'Because ...', tuyệt đối không thêm 'but' hay 'so' ở mệnh đề chính — mỗi cặp chỉ cần MỘT từ nối.",
+      "Trong mệnh đề danh từ làm tân ngữ sau động từ tường thuật/suy nghĩ ('I think that...', 'She said that...'), từ nối 'that' có thể lược bỏ; nhưng khi làm CHỦ NGỮ đầu câu ('That she passed surprised everyone'), 'that' BẮT BUỘC phải giữ lại."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Mệnh đề danh từ (Noun Clause)",
+      "rightLabel": "Mệnh đề tính ngữ & trạng ngữ",
+      "rows": [
+        {
+          "aspect": "Chức năng trong câu",
+          "left": "Làm Chủ ngữ, Tân ngữ hoặc Bổ ngữ (thay được bằng 'it/something')",
+          "right": "Tính ngữ bổ nghĩa cho Danh từ; Trạng ngữ bổ nghĩa cho Động từ/cả câu"
+        },
+        {
+          "aspect": "Từ nối tiêu biểu",
+          "left": "what, that, whether, if, how, why, whoever",
+          "right": "who, which, that, whose (Tính ngữ) | because, although, when, if (Trạng ngữ)"
+        },
+        {
+          "aspect": "Lược bỏ được không?",
+          "left": "Không lược bỏ được vì là thành phần nòng cốt (S hoặc O)",
+          "right": "Thường bỏ được phần bổ nghĩa mà câu chính vẫn đúng ngữ pháp"
+        },
+        {
+          "aspect": "Ví dụ minh họa",
+          "left": "What he suggested saved us two hours.",
+          "right": "The idea that he suggested saved us two hours."
+        }
+      ]
+    },
+    "relatedTopics": [54, 55, 92],
+    "exercises": [
+      {
+        "id": "sent-12-ex1",
+        "type": "multiple-choice",
+        "question": "________ she finished the marathon despite a sore ankle amazed all her teammates.",
+        "options": ["What", "That", "Which", "Although"],
+        "answer": "That",
+        "explanation": "Mệnh đề 'she finished the marathon...' đã đầy đủ S + V + O làm chủ ngữ cho động từ 'amazed', nên cần từ nối 'That' (= Việc mà cô ấy đã hoàn thành...). 'What' (= điều gì/cái mà) thiếu danh từ bên trong mệnh đề, 'Which' không mở đầu mệnh đề danh từ làm chủ ngữ, còn 'Although' tạo thành mệnh đề trạng ngữ nên câu sẽ thiếu chủ ngữ."
+      },
+      {
+        "id": "sent-12-ex2",
+        "type": "multiple-choice",
+        "question": "Could you explain ________ the bus route changed this morning?",
+        "options": [
+          "why did",
+          "why has",
+          "why",
+          "what did"
+        ],
+        "answer": "why",
+        "explanation": "Mệnh đề danh từ làm tân ngữ sau 'explain' phải giữ trật tự trần thuật S + V ('why the bus route changed'), không đảo trợ động từ 'did' hay 'has' lên trước chủ ngữ."
+      },
+      {
+        "id": "sent-12-ex3",
+        "type": "multiple-choice",
+        "question": "________ the heavy fog along the coast, the fishing boats returned safely before noon.",
+        "options": ["Although", "Even though", "Despite", "Because"],
+        "answer": "Despite",
+        "explanation": "Phía sau là cụm danh từ 'the heavy fog along the coast' (không có động từ chia thì — tức là Phrase, không phải Clause), nên phải dùng giới từ 'Despite'. 'Although', 'Even though' và 'Because' đều phải đi với mệnh đề S + V."
+      },
+      {
+        "id": "sent-12-ex4",
+        "type": "fill-blank",
+        "question": "Our decision depends on ________ (whether / if) the outdoor stadium is available on Sunday.",
+        "answer": "whether",
+        "explanation": "Ngay sau giới từ ('on') chỉ có thể dùng 'whether' để mở đầu mệnh đề danh từ, không dùng 'if' sau giới từ."
+      },
+      {
+        "id": "sent-12-ex5",
+        "type": "fill-blank",
+        "question": "When the bell ________ (ring) at 4:30 p.m., the students will pack their backpacks.",
+        "answer": "rings",
+        "explanation": "Mệnh đề trạng ngữ chỉ thời gian bắt đầu bằng 'When' (dù mang nghĩa tương lai với 'will pack' ở vế chính) vẫn phải chia Hiện tại đơn → 'rings' (theo chủ ngữ số ít 'the bell')."
+      },
+      {
+        "id": "sent-12-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["you", "What", "during", "learn", "helps", "practice", "every", "session", "you"],
+        "answer": "What you learn during practice helps you every session",
+        "explanation": "Mệnh đề danh từ 'What you learn during practice' làm chủ ngữ số ít, theo sau bởi động từ 'helps' + tân ngữ 'you' + cụm thời gian 'every session'."
+      }
+    ]
+  },
+  "15": {
+    "id": "15",
+    "titleEn": "Types of Questions in English",
+    "titleVi": "Câu hỏi trong tiếng Anh",
+    "category": "Câu",
+    "level": "A1-B2",
+    "summary": "Hệ thống câu hỏi tiếng Anh rất đa dạng theo mục đích giao tiếp: câu hỏi Có/Không (Yes/No Questions), câu hỏi lấy thông tin (Wh-questions), câu hỏi lựa chọn (Choice Questions), câu hỏi gián tiếp lịch sự (Indirect Questions) và câu hỏi phủ định để xác nhận.",
+    "signals": [
+      "Yes/No Question: bắt đầu bằng trợ động từ / be / modal (Do, Does, Did, Is, Are, Can, Have...) → trả lời Yes/No",
+      "Wh-Question: bắt đầu bằng Who, Whom, What, Which, When, Where, Why, How → hỏi thông tin cụ thể",
+      "Choice Question (Câu hỏi lựa chọn): chứa 'or' nối hai phương án (Would you like tea or coffee?)",
+      "Indirect Question (Câu hỏi gián tiếp): mở đầu bằng 'Could you tell me / Do you know...' + trật tự S + V"
+    ],
+    "sections": [
+      {
+        "heading": "1. Câu hỏi Yes/No và Câu hỏi lựa chọn (Alternative Questions)",
+        "body": "Câu hỏi Yes/No dùng để xác nhận đúng/sai bằng cách đưa trợ động từ, 'to be' hoặc động từ khiếm khuyết lên đầu câu. Trong khi đó, câu hỏi lựa chọn có hình thức gần giống Yes/No nhưng chứa liên từ 'or' để đưa ra 2 hoặc nhiều lựa chọn cụ thể — người nghe phải chọn một phương án chứ KHÔNG trả lời Yes/No.",
+        "formulas": [
+          "Yes/No: Aux / Be / Modal + S + V...?  →  Yes, S + Aux. / No, S + Aux + not.",
+          "Lựa chọn: Aux / Be / Modal + S + A + or + B?  (hoặc: Which + N + ... A or B?)"
+        ],
+        "examples": [
+          {
+            "en": "Have you ever tried Vietnamese iced coffee? — Yes, I have.",
+            "vi": "Bạn đã bao giờ thử cà phê sữa đá Việt Nam chưa? — Rồi, tôi có thử rồi. (Câu hỏi Yes/No)"
+          },
+          {
+            "en": "Should we take the subway or catch a taxi to the airport? — Let's take the subway.",
+            "vi": "Chúng ta nên đi tàu điện ngầm hay bắt taxi ra sân bay? — Đi tàu điện ngầm đi. (Câu hỏi lựa chọn, không trả lời Yes/No)"
+          }
+        ],
+        "commonMistakes": [
+          "Trả lời 'Yes/No' cho câu hỏi lựa chọn 'Tea or coffee?': cần trả lời 'Tea, please' hoặc 'Coffee, please'."
+        ]
+      },
+      {
+        "heading": "2. Câu hỏi thông tin (Wh-Questions) và Hỏi phủ định (Negative Questions)",
+        "body": "Câu hỏi Wh- dùng để hỏi người (Who/Whom), vật/sự việc (What/Which), thời gian (When), nơi chốn (Where), lý do (Why), cách thức/mức độ (How, How much, How many, How far). Câu hỏi phủ định (Didn't you...? / Isn't she...?) dùng khi người hỏi bất ngờ hoặc mong đợi câu trả lời khẳng định.",
+        "formulas": [
+          "Wh-word + Aux / Be / Modal + S + V...?",
+          "Hỏi phủ định: Isn't / Aren't / Don't / Didn't / Haven't + S + V...?"
+        ],
+        "examples": [
+          {
+            "en": "Which platform does the 8:15 train depart from?",
+            "vi": "Chuyến tàu lúc 8:15 khởi hành từ sân ga nào? ('Which' dùng khi phạm vi lựa chọn giới hạn)"
+          },
+          {
+            "en": "Didn't you receive the reminder email I sent yesterday?",
+            "vi": "Bạn không nhận được email nhắc lịch tôi gửi hôm qua sao? (bày tỏ sự ngạc nhiên)"
+          }
+        ],
+        "commonMistakes": [
+          "Trả lời nhầm Yes/No cho câu hỏi phủ định: Trong tiếng Anh, nếu BẠN CÓ nhận email hãy nói 'Yes, I did' (bất kể câu hỏi ở dạng phủ định), còn nếu KHÔNG nhận hãy nói 'No, I didn't' — không trả lời ngược kiểu dịch từng chữ tiếng Việt."
+        ]
+      },
+      {
+        "heading": "3. Câu hỏi gián tiếp lịch sự (Embedded / Indirect Questions)",
+        "body": "Khi hỏi người lạ, thầy cô hoặc trong môi trường công sở, ta thường lồng câu hỏi vào sau cụm mở đầu lịch sự như 'Could you tell me...', 'Do you know...', 'Would you mind telling me...', 'I'd like to know...'. Trong phần câu hỏi lồng phía sau, tuyệt đối KHÔNG đảo trợ động từ và KHÔNG dùng 'do/does/did'.",
+        "formulas": [
+          "Cụm mở đầu lịch sự + Wh-word + S + V (trật tự trần thuật)",
+          "Cụm mở đầu lịch sự + if / whether + S + V (thay cho câu hỏi Yes/No)"
+        ],
+        "examples": [
+          {
+            "en": "Excuse me, could you tell me where the nearest pharmacy is?",
+            "vi": "Xin lỗi, bạn có thể chỉ cho tôi hiệu thuốc gần nhất ở đâu không? (KHÔNG viết 'where is the nearest pharmacy')"
+          },
+          {
+            "en": "Do you know whether the museum accepts student ID cards?",
+            "vi": "Bạn có biết liệu bảo tàng có chấp nhận thẻ sinh viên không?"
+          }
+        ],
+        "commonMistakes": [
+          "Giữ nguyên trật tự đảo ngữ ở phần sau câu hỏi gián tiếp: 'Do you know what time does the class start?' → đúng: 'Do you know what time the class starts?'."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Phân biệt 'What' (hỏi mở trong tập hợp không giới hạn: 'What color do you like?') và 'Which' (hỏi chọn trong số ít phương án xác định: 'Which color do you prefer, blue or green?').",
+      "Trong câu hỏi lịch sự dùng 'I wonder...' hoặc 'I'd like to know...', câu kết thúc bằng dấu chấm (.) thay vì dấu chấm hỏi (?) vì mệnh đề chính là câu trần thuật.",
+      "Câu hỏi tu từ (Rhetorical Question) có hình thức câu hỏi nhưng nhằm nhấn mạnh ý kiến chứ không chờ câu trả lời ('Who doesn't love a long weekend?' = Ai mà chẳng thích cuối tuần dài)."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Câu hỏi trực tiếp (Direct Question)",
+      "rightLabel": "Câu hỏi gián tiếp (Indirect Question)",
+      "rows": [
+        {
+          "aspect": "Trật tự từ",
+          "left": "Đảo trợ động từ / be lên trước S (Where is the exit?)",
+          "right": "Giữ trật tự trần thuật S + V (...where the exit is?)"
+        },
+        {
+          "aspect": "Trợ động từ do / does / did",
+          "left": "Bắt buộc mượn cho động từ thường (When did it start?)",
+          "right": "Bỏ do/does/did và chia động từ theo thì (...when it started?)"
+        },
+        {
+          "aspect": "Với câu hỏi Yes/No",
+          "left": "Is the library open today?",
+          "right": "Could you tell me if / whether the library is open today?"
+        },
+        {
+          "aspect": "Sắc thái giao tiếp",
+          "left": "Ngắn gọn, trực diện, phù hợp bạn bè/người quen",
+          "right": "Lịch sự, mềm mỏng, phù hợp người lạ/công việc"
+        }
+      ]
+    },
+    "relatedTopics": [57, 66, 91, 99],
+    "exercises": [
+      {
+        "id": "sent-15-ex1",
+        "type": "multiple-choice",
+        "question": "Excuse me, do you know what time ________?",
+        "options": [
+          "does the train arrive",
+          "arrives the train",
+          "the train arrives",
+          "is the train arriving"
+        ],
+        "answer": "the train arrives",
+        "explanation": "Đây là câu hỏi gián tiếp mở đầu bằng 'do you know...' nên vế sau phải giữ trật tự trần thuật S + V và bỏ trợ động từ 'does' → 'the train arrives'. Ba phương án còn lại đều đảo ngữ như câu hỏi trực tiếp."
+      },
+      {
+        "id": "sent-15-ex2",
+        "type": "multiple-choice",
+        "question": "________ of these two dictionaries has clearer audio examples, the blue one or the green one?",
+        "options": ["What", "Which", "Who", "How"],
+        "answer": "Which",
+        "explanation": "Khi lựa chọn giữa một nhóm giới hạn rõ ràng ('these two dictionaries: the blue one or the green one'), ta dùng 'Which'. 'What' dùng cho phạm vi rộng mở, 'Who' hỏi người, 'How' hỏi cách thức."
+      },
+      {
+        "id": "sent-15-ex3",
+        "type": "multiple-choice",
+        "question": "A: 'Didn't you lock the back door before going upstairs?' — B: '________. Look, the key is right here in my pocket.'",
+        "options": [
+          "Yes, I didn't",
+          "No, I did",
+          "Yes, I did",
+          "No, I haven't"
+        ],
+        "answer": "Yes, I did",
+        "explanation": "Với câu hỏi phủ định tiếng Anh, câu trả lời dựa vào sự thật: vì B ĐÃ khóa cửa (chìa khóa đang ở trong túi) nên trả lời khẳng định 'Yes, I did'. 'Yes, I didn't' và 'No, I did' mâu thuẫn logic giữa Yes/No và trợ động từ."
+      },
+      {
+        "id": "sent-15-ex4",
+        "type": "fill-blank",
+        "question": "Could you let me know ________ (whether / does) the workshop requires prior registration?",
+        "answer": "whether",
+        "explanation": "Chuyển câu hỏi Yes/No thành câu hỏi gián tiếp sau 'Could you let me know...' cần liên từ 'whether' (hoặc 'if') và giữ nguyên trật tự trần thuật, không dùng 'does'."
+      },
+      {
+        "id": "sent-15-ex5",
+        "type": "fill-blank",
+        "question": "Would you prefer to sit by the window ________ (and / or) near the aisle?",
+        "answer": "or",
+        "explanation": "Câu hỏi lựa chọn giữa hai phương án ('by the window' và 'near the aisle') dùng liên từ 'or', không dùng 'and'."
+      },
+      {
+        "id": "sent-15-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["me", "Could", "where", "you", "the", "tell", "desk", "information", "is"],
+        "answer": "Could you tell me where the information desk is",
+        "explanation": "Câu hỏi gián tiếp lịch sự: 'Could you tell me' + từ để hỏi 'where' + chủ ngữ 'the information desk' + động từ 'is' ở cuối."
+      }
+    ]
+  },
+  "16": {
+    "id": "16",
+    "titleEn": "Echo & Agreement Responses (So, Too, Neither, Either)",
+    "titleVi": "Lối nói phụ họa",
+    "category": "Câu",
+    "level": "A2-B1",
+    "summary": "Lối nói phụ họa giúp bạn hưởng ứng tự nhiên với phát biểu của người đối diện ('Tôi cũng vậy', 'Tôi cũng không') mà không phải lặp lại toàn bộ câu dài. Tùy vào câu trước là khẳng định hay phủ định, tiếng Anh dùng cặp 'So / Too' hoặc 'Neither / Either' đi kèm trợ động từ khớp đúng thì và động từ của câu gốc.",
+    "signals": [
+      "Phụ họa câu khẳng định: So + Aux + S  hoặc  S + Aux, too",
+      "Phụ họa câu phủ định: Neither + Aux(khẳng định) + S  hoặc  S + Aux + not, either",
+      "Trợ động từ khớp thì: to be → giữ nguyên to be; V thường → do/does/did; HTHT → have/has; Modal → can/will/should...",
+      "Từ phủ định ẩn (never, seldom, hardly, nobody) trong câu gốc → phụ họa bằng nhóm PHỦ ĐỊNH (Neither / Either)"
+    ],
+    "sections": [
+      {
+        "heading": "1. Phụ họa đồng tình khẳng định với 'So' và 'Too'",
+        "body": "Khi câu nói trước ở thể khẳng định và bạn muốn cho biết chủ ngữ khác cũng giống như vậy, bạn có hai lựa chọn tương đương về nghĩa: đặt 'So' ở đầu kèm đảo trợ động từ lên trước chủ ngữ ('So + Aux + S'), hoặc đặt 'too' ở cuối sau trợ động từ ('S + Aux, too'). Lưu ý quan trọng nhất là phải chọn đúng trợ động từ tương ứng với động từ câu gốc.",
+        "formulas": [
+          "So + be / modal / do / does / did / have / has + S",
+          "S + be / modal / do / does / did / have / has, too"
+        ],
+        "examples": [
+          {
+            "en": "Minh enjoys cycling around West Lake, and so does his sister. (= and his sister does, too.)",
+            "vi": "Minh thích đạp xe quanh Hồ Tây, và em gái cậu ấy cũng vậy. (câu gốc HTĐ 'enjoys' → dùng 'does' theo 'his sister')"
+          },
+          {
+            "en": "I have already packed my suitcase. — So have I! / I have, too.",
+            "vi": "Tôi đã xếp xong va-li rồi. — Tôi cũng vậy! (câu gốc HTHT 'have packed' → giữ 'have')"
+          }
+        ],
+        "commonMistakes": [
+          "Quên đảo trợ động từ sau 'So': 'So I do' hoặc 'So I am' → đúng: 'So do I', 'So am I'.",
+          "Dùng 'am/is/are' để phụ họa cho động từ thường: 'I walk to school.' — 'So am I' ❌ → đúng: 'So do I'."
+        ]
+      },
+      {
+        "heading": "2. Phụ họa đồng tình phủ định với 'Neither' và 'Either'",
+        "body": "Khi câu nói trước mang nghĩa phủ định, ta tuyệt đối KHÔNG dùng 'So' hay 'Too' mà phải chuyển sang 'Neither' hoặc 'Either'. Với 'Neither' (đứng đầu), bản thân từ này đã mang nghĩa phủ định nên trợ động từ đứng sau nó PHẢI ở thể khẳng định và đảo trước chủ ngữ. Với 'either' (đứng cuối), trợ động từ đi kèm giữ nguyên dạng phủ định.",
+        "formulas": [
+          "Neither + Aux(khẳng định) + S  (KHÔNG có 'not')",
+          "S + Aux + not, either"
+        ],
+        "examples": [
+          {
+            "en": "Hoa didn't attend the extra rehearsal, and neither did Tuan.",
+            "vi": "Hoa đã không tham gia buổi tổng duyệt thêm, và Tuấn cũng không."
+          },
+          {
+            "en": "I can't swim across the wide river. — I can't, either. / Neither can I.",
+            "vi": "Tôi không thể bơi qua con sông rộng này. — Tôi cũng không thể."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng trợ động từ phủ định sau 'Neither': 'Neither don't I' ❌ → đúng: 'Neither do I'.",
+          "Dùng 'too' trong câu phủ định: 'He isn't ready, and I'm not too' ❌ → đúng: 'I'm not, either'."
+        ]
+      },
+      {
+        "heading": "3. Phụ họa phản hồi ngắn & Phản bác nhẹ trong hội thoại",
+        "body": "Ngoài lối đồng tình giống nhau, giao tiếp tự nhiên còn có kiểu câu hồi đáp ngắn để thể hiện sự ngạc nhiên/lắng nghe ('Did you?', 'Is it?') hoặc đối lập quan điểm một cách gọn gàng ('I don't', 'Well, I did!') bằng cách giữ nguyên trợ động từ khớp thì.",
+        "formulas": [
+          "Hồi đáp lắng nghe (Echo question cùng cực): A: I won first prize! — B: Did you? Congratulations!",
+          "Phụ họa đối lập: A: I don't like spicy noodles. — B: Really? I do!  |  A: I love horror films. — B: I don't."
+        ],
+        "examples": [
+          {
+            "en": "Mai rarely eats fast food, and neither does her twin brother.",
+            "vi": "Mai hiếm khi ăn đồ ăn nhanh, và anh trai sinh đôi của bạn ấy cũng vậy. ('rarely' mang nghĩa phủ định → dùng 'neither')"
+          },
+          {
+            "en": "Tom: 'I have never visited Phu Quoc.' — Lan: 'Haven't you? You should go next summer!'",
+            "vi": "Tom: 'Mình chưa từng đến Phú Quốc.' — Lan: 'Thật không? Hè tới bạn nên đi thử đấy!'"
+          }
+        ],
+        "commonMistakes": [
+          "Thấy câu gốc không có 'not' (nhưng có 'never, hardly, seldom, rarely') liền dùng 'So': 'He never drinks coffee. — So do I.' ❌ → đúng: 'Neither do I'."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Khi câu gốc có động từ chính là 'have' mang nghĩa sở hữu ('I have two siblings'), ở hiện tại đơn vẫn mượn trợ động từ 'do/does' để phụ họa ('So do I'), KHÔNG nói 'So have I' trừ khi 'have' là trợ động từ của thì Hoàn thành.",
+      "Trong văn nói thân mật, người bản xứ thường dùng 'Me too' (tôi cũng vậy) và 'Me neither' (tôi cũng không) khi chủ ngữ là 'I'; tuy nhiên với chủ ngữ khác ('my brother', 'they') hoặc trong văn viết chuẩn, bắt buộc dùng đầy đủ 'So does my brother' / 'Neither do they'.",
+      "Từ 'nor' có thể thay cho 'and neither' khi nối hai mệnh đề trong cùng một câu ('She didn't complain, nor did she quit')."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Phụ họa Khẳng định (So / Too)",
+      "rightLabel": "Phụ họa Phủ định (Neither / Either)",
+      "rows": [
+        {
+          "aspect": "Đứng đầu (Đảo ngữ)",
+          "left": "So + Aux + S (So did we.)",
+          "right": "Neither + Aux(khẳng định) + S (Neither did we.)"
+        },
+        {
+          "aspect": "Đứng cuối câu",
+          "left": "S + Aux, too (We did, too.)",
+          "right": "S + Aux + not, either (We didn't, either.)"
+        },
+        {
+          "aspect": "Với trạng từ phủ định ẩn (never/hardly)",
+          "left": "Không dùng",
+          "right": "Dùng Neither / Either (He never smokes. — Neither do I.)"
+        },
+        {
+          "aspect": "Khẩu ngữ với 'I'",
+          "left": "Me too",
+          "right": "Me neither (tránh dùng 'Me either' trong thi cử)"
+        }
+      ]
+    },
+    "relatedTopics": [17, 97, 99],
+    "exercises": [
+      {
+        "id": "sent-16-ex1",
+        "type": "multiple-choice",
+        "question": "Linh speaks Japanese fluently, and ________.",
+        "options": [
+          "so is her older brother",
+          "so does her older brother",
+          "neither does her older brother",
+          "her older brother is, too"
+        ],
+        "answer": "so does her older brother",
+        "explanation": "Mệnh đề đầu khẳng định dùng động từ thường 'speaks' ở Hiện tại đơn, nên phụ họa theo chủ ngữ số ít 'her older brother' phải mượn trợ động từ 'does' → 'so does her older brother'. 'is' sai loại động từ, còn 'neither' dùng cho câu phủ định."
+      },
+      {
+        "id": "sent-16-ex2",
+        "type": "multiple-choice",
+        "question": "My parents haven't tried this new restaurant yet, and ________.",
+        "options": [
+          "neither haven't I",
+          "so have I",
+          "neither have I",
+          "I haven't, too"
+        ],
+        "answer": "neither have I",
+        "explanation": "Câu gốc ở thể phủ định Hiện tại hoàn thành ('haven't tried') nên phải dùng 'neither' kèm trợ động từ khẳng định 'have' đảo trước 'I' → 'neither have I'. 'neither haven't I' sai vì lặp phủ định; 'so' và 'too' chỉ dùng cho câu khẳng định."
+      },
+      {
+        "id": "sent-16-ex3",
+        "type": "multiple-choice",
+        "question": "Nam: 'I seldom stay up past midnight on weekdays.' — Huy: '________.'",
+        "options": [
+          "So do I",
+          "Neither do I",
+          "I don't, too",
+          "Neither don't I"
+        ],
+        "answer": "Neither do I",
+        "explanation": "Trạng từ 'seldom' (hiếm khi) mang nghĩa phủ định ẩn nên phải phụ họa bằng nhóm phủ định → 'Neither do I'. 'So do I' dùng cho ý khẳng định, 'too' không đi với phủ định, và 'Neither don't I' sai vì lặp phủ định."
+      },
+      {
+        "id": "sent-16-ex4",
+        "type": "fill-blank",
+        "question": "A: 'We went hiking in Ba Vi last Sunday.' — B: '________ did our class!'",
+        "answer": "So",
+        "explanation": "Mệnh đề đầu khẳng định ở Quá khứ đơn ('went') và phía sau đã có trợ động từ đảo 'did our class', nên điền 'So' để tạo lối phụ họa khẳng định 'So did our class'."
+      },
+      {
+        "id": "sent-16-ex5",
+        "type": "fill-blank",
+        "question": "Sarah couldn't solve the bonus riddle, and her teammate couldn't, ________.",
+        "answer": "either",
+        "explanation": "Câu gốc phủ định ('couldn't') và vế sau đặt từ phụ họa ở cuối câu sau 'couldn't', nên dùng 'either' (không dùng 'too' hay 'neither' ở cuối)."
+      },
+      {
+        "id": "sent-16-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["did", "My", "didn't", "attend", "cousin", "neither", "meeting", "and", "the", "I"],
+        "answer": "My cousin didn't attend the meeting and neither did I",
+        "explanation": "Mệnh đề phủ định Quá khứ đơn ('My cousin didn't attend the meeting') nối với lối phụ họa phủ định đảo ngữ ('and neither did I')."
+      }
+    ]
+  },
+  "54": {
+    "id": "54",
+    "titleEn": "Predicate Structure",
+    "titleVi": "Cấu trúc vị ngữ",
+    "category": "Câu",
+    "level": "A2-B1",
+    "summary": "Vị ngữ (Predicate) là phần câu chứa động từ chính và toàn bộ các thành phần đi kèm phía sau (tân ngữ, bổ ngữ, trạng ngữ) nhằm nêu lên hành động, trạng thái hoặc tính chất của chủ ngữ. Hiểu rõ cấu trúc vị ngữ giúp bạn đặt đúng loại bổ ngữ/tân ngữ sau động từ và tránh lỗi thiếu động từ chính trong câu.",
+    "signals": [
+      "Mỗi câu hoàn chỉnh gồm 2 khối cốt lõi: Chủ ngữ (Subject) + Vị ngữ (Predicate)",
+      "Vị ngữ đơn (Simple Predicate): chứa 1 động từ/cụm trợ động từ chính (has been reading quietly)",
+      "Vị ngữ ghép (Compound Predicate): cùng 1 chủ ngữ thực hiện nhiều hành động nối bằng and/or/but (opened the book and took notes)",
+      "5 mẫu vị ngữ cơ bản: Vi | Linking V + SC | Vt + O | Vt + IO + DO | Vt + O + OC"
+    ],
+    "sections": [
+      {
+        "heading": "1. Năm mẫu cấu trúc vị ngữ cốt lõi trong tiếng Anh",
+        "body": "Hình thái của phần vị ngữ phụ thuộc hoàn toàn vào bản chất của động từ chính. Nếu là nội động từ, vị ngữ không có tân ngữ (chỉ có V hoặc V + trạng ngữ). Nếu là động từ nối (be, become, seem, feel, look, taste), phía sau là bổ ngữ chủ ngữ (tính từ hoặc danh từ). Nếu là ngoại động từ, phía sau bắt buộc có tân ngữ (1 tân ngữ, 2 tân ngữ, hoặc tân ngữ + bổ ngữ tân ngữ).",
+        "formulas": [
+          "Mẫu 1 (Nội động từ): S + Vi (+ Trạng ngữ)  →  The baby slept peacefully.",
+          "Mẫu 2 (Động từ nối): S + Linking Verb + Adj / N  →  The soup smells delicious.",
+          "Mẫu 3 & 4 (Ngoại động từ): S + Vt + O  |  S + Vt + IO + DO  →  She handed me a leaflet.",
+          "Mẫu 5 (Bổ ngữ tân ngữ): S + Vt + O + Adj / N / to-V / V0  →  They painted the fence white."
+        ],
+        "examples": [
+          {
+            "en": "The freshly baked bread smelled wonderful across the whole kitchen.",
+            "vi": "Ổ bánh mì mới nướng có mùi thơm tuyệt vời khắp cả gian bếp. (Động từ nối 'smelled' + tính từ 'wonderful', KHÔNG dùng 'wonderfully')"
+          },
+          {
+            "en": "Hard work and steady practice made him a confident speaker.",
+            "vi": "Sự chăm chỉ và luyện tập đều đặn đã biến anh ấy thành một diễn giả tự tin. (V + O 'him' + OC 'a confident speaker')"
+          }
+        ],
+        "commonMistakes": [
+          "Dùng trạng từ (-ly) làm bổ ngữ sau động từ nối chỉ giác quan/trạng thái: 'You look happily today' → đúng: 'You look happy today'.",
+          "Tạo vị ngữ không có động từ chia thì (thiếu 'to be' trước tính từ): 'This city very noisy' → đúng: 'This city is very noisy'."
+        ]
+      },
+      {
+        "heading": "2. Vị ngữ đơn và Vị ngữ ghép (Compound Predicate)",
+        "body": "Vị ngữ đơn chỉ gồm một động từ chính (có thể kèm trợ động từ như 'will have finished'). Khi một chủ ngữ thực hiện hai hay nhiều hành động liên tiếp nhau, ta tạo vị ngữ ghép bằng liên từ (and, or, but). Lưu ý toàn bộ các động từ trong vị ngữ ghép phải chia cùng chủ ngữ và giữ cấu trúc song song hợp lý, không thêm dấu phẩy thừa nếu chỉ có hai động từ.",
+        "formulas": [
+          "Vị ngữ ghép 2 hành động: S + V1 + (O1) + and / but / or + V2 + (O2)  (KHÔNG đặt dấu phẩy trước 'and')",
+          "Vị ngữ ghép 3 hành động: S + V1, V2, and V3  (cùng dạng thì hoặc nguyên mẫu song song)"
+        ],
+        "examples": [
+          {
+            "en": "Lan packed her backpack, checked her train ticket, and left for the station.",
+            "vi": "Lan xếp ba-lô, kiểm tra vé tàu và rời đi ra ga. (3 động từ song song chia quá khứ đơn)"
+          },
+          {
+            "en": "The software scans the document and highlights spelling errors automatically.",
+            "vi": "Phần mềm quét tài liệu và tự động đánh dấu lỗi chính tả. (cả 'scans' và 'highlights' đều chia theo 'The software')"
+          }
+        ],
+        "commonMistakes": [
+          "Quên chia ngôi thứ 3 số ít cho động từ thứ hai trong vị ngữ ghép: 'He wakes up early and go jogging' → đúng: 'and goes jogging'."
+        ]
+      },
+      {
+        "heading": "3. Bổ ngữ chủ ngữ (Subject Complement) vs. Bổ ngữ tân ngữ (Object Complement)",
+        "body": "Cả hai đều có thể là tính từ hoặc danh từ đứng trong vị ngữ, nhưng đối tượng được bổ nghĩa lại khác nhau: Bổ ngữ chủ ngữ mô tả chính Chủ ngữ (sau động từ nối), còn Bổ ngữ tân ngữ mô tả hoặc đổi trạng thái cho Tân ngữ đứng ngay trước nó (sau động từ như make, keep, find, consider, call, name, elect).",
+        "formulas": [
+          "Chủ ngữ: S + be / seem / become / remain / feel + Adj / N",
+          "Tân ngữ: S + find / consider / keep / make + O + Adj / N"
+        ],
+        "examples": [
+          {
+            "en": "Please keep the classroom tidy after the group project.",
+            "vi": "Hãy giữ cho lớp học gọn gàng sau buổi làm dự án nhóm. ('tidy' bổ nghĩa cho tân ngữ 'the classroom')"
+          },
+          {
+            "en": "Many learners find phrasal verbs challenging at first.",
+            "vi": "Nhiều người học thấy cụm động từ khá thử thách lúc đầu. ('challenging' là OC của 'phrasal verbs')"
+          }
+        ],
+        "commonMistakes": [
+          "Thêm 'is' thừa hoặc dùng trạng từ thay tính từ sau 'find / make + O': 'I found the book is useful' hoặc 'I found it usefully' → đúng: 'I found the book useful'."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Một số động từ vừa là động từ nối vừa là động từ hành động tùy nghĩa (look, taste, smell, feel, appear, grow): khi mang nghĩa hành động có tân ngữ/cách thức thì dùng trạng từ ('He looked carefully at the map'), khi mang nghĩa trạng thái/cảm nhận thì dùng tính từ ('He looked tired').",
+      "Đừng nhầm vị ngữ ghép ('She smiled and waved' — 1 chủ ngữ, 2 động từ, KHÔNG phẩy) với câu ghép ('She smiled, and her friend waved' — 2 chủ ngữ, 2 động từ, CÓ phẩy trước 'and').",
+      "Trong vị ngữ có cụm 'make / consider / find + it + Adj + to V', 'it' là tân ngữ giả đại diện cho cụm 'to V' phía sau ('Good notes make it easier to review')."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Động từ nối + Bổ ngữ (Linking V + SC)",
+      "rightLabel": "Động từ hành động + Tân ngữ / Trạng từ",
+      "rows": [
+        {
+          "aspect": "Bản chất vị ngữ",
+          "left": "Nêu tính chất, cảm nhận hoặc danh phận của chủ ngữ",
+          "right": "Nêu hành động diễn ra như thế nào hoặc tác động lên ai"
+        },
+        {
+          "aspect": "Từ loại đi sau",
+          "left": "Tính từ (Adj) hoặc Danh từ (N)",
+          "right": "Tân ngữ (O) và/hoặc Trạng từ (-ly)"
+        },
+        {
+          "aspect": "Phép thử thay bằng 'to be'",
+          "left": "Thay thử bằng 'is/was' câu vẫn hợp lý (The soup tastes good ≈ is good)",
+          "right": "Không thay bằng 'to be' được (She tasted the soup carefully)"
+        },
+        {
+          "aspect": "Ví dụ đối chiếu",
+          "left": "He grew quiet during the movie. (trở nên im lặng)",
+          "right": "He grew tomatoes quickly in the garden. (trồng cà chua)"
+        }
+      ]
+    },
+    "relatedTopics": [55, 98, 104],
+    "exercises": [
+      {
+        "id": "sent-54-ex1",
+        "type": "multiple-choice",
+        "question": "The herbal tea tasted surprisingly ________ after a long walk in the cool air.",
+        "options": ["refreshingly", "refreshing", "refresh", "refreshed"],
+        "answer": "refreshing",
+        "explanation": "'Tasted' ở đây là động từ nối (chỉ hương vị của 'tea') nên phần vị ngữ cần bổ ngữ tính từ 'refreshing' (mang lại cảm giác sảng khoái), dù phía trước có trạng từ bổ nghĩa 'surprisingly'. 'refreshingly' là trạng từ nên sai sau động từ nối; 'refresh' là động từ; 'refreshed' dùng cho cảm nhận của người."
+      },
+      {
+        "id": "sent-54-ex2",
+        "type": "multiple-choice",
+        "question": "Every weekday morning, Ms. Lan drinks a cup of green tea and ________ the headlines.",
+        "options": ["check", "checking", "checks", "to check"],
+        "answer": "checks",
+        "explanation": "Đây là vị ngữ ghép cùng chủ ngữ ngôi thứ 3 số ít 'Ms. Lan': động từ đầu 'drinks' chia Hiện tại đơn số ít nên động từ thứ hai sau 'and' cũng phải chia song song là 'checks'."
+      },
+      {
+        "id": "sent-54-ex3",
+        "type": "multiple-choice",
+        "question": "Short daily summaries make complex grammar rules much ________ to remember.",
+        "options": ["easily", "easy", "easier", "more easily"],
+        "answer": "easier",
+        "explanation": "Cấu trúc 'make + O (complex grammar rules) + OC (tính từ)' cần tính từ chứ không phải trạng từ; đi cùng từ nhấn mạnh so sánh hơn 'much' nên chọn tính từ so sánh hơn 'easier' (dễ hơn nhiều). 'easily' và 'more easily' là trạng từ nên sai vị trí bổ ngữ tân ngữ, còn 'easy' không đi sau 'much' ở dạng so sánh."
+      },
+      {
+        "id": "sent-54-ex4",
+        "type": "fill-blank",
+        "question": "Please remain ________ (calm / calmly) while the technician checks the projector.",
+        "answer": "calm",
+        "explanation": "'Remain' là động từ nối (giữ nguyên trạng thái) nên phải đi với bổ ngữ tính từ 'calm', không dùng trạng từ 'calmly'."
+      },
+      {
+        "id": "sent-54-ex5",
+        "type": "fill-blank",
+        "question": "Many commuters find it ________ (convenient / conveniently) to use the new metro line.",
+        "answer": "convenient",
+        "explanation": "Cấu trúc 'find + it (tân ngữ giả) + Adj + to V' bắt buộc dùng tính từ 'convenient' làm bổ ngữ tân ngữ, không dùng trạng từ 'conveniently'."
+      },
+      {
+        "id": "sent-54-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["notes", "The", "organized", "clean", "kept", "and", "desk", "his", "student"],
+        "answer": "The student kept his desk clean and organized notes",
+        "explanation": "Chủ ngữ 'The student' + vị ngữ ghép gồm động từ thứ nhất kèm bổ ngữ tân ngữ ('kept his desk clean') và động từ thứ hai ('organized notes')."
+      }
+    ]
+  },
+  "55": {
+    "id": "55",
+    "titleEn": "Subject Structure",
+    "titleVi": "Cấu trúc chủ ngữ",
+    "category": "Câu",
+    "level": "A2-B2",
+    "summary": "Chủ ngữ (Subject) là thành phần thực hiện hành động hoặc mang trạng thái được nói tới trong câu. Ngoài danh từ và đại từ quen thuộc, chủ ngữ tiếng Anh còn có thể là danh động từ (V-ing), nguyên mẫu (to-V), chủ ngữ giả (It / There), hoặc cả một mệnh đề danh từ.",
+    "signals": [
+      "Mọi câu trần thuật chuẩn tiếng Anh bắt buộc có Chủ ngữ rõ ràng (không bỏ trống chủ ngữ như tiếng Việt)",
+      "Chủ ngữ là Danh động từ (V-ing) hoặc To-V hoặc Mệnh đề danh từ → động từ chính chia SỐ ÍT",
+      "Chủ ngữ giả 'It': dùng cho thời tiết/giờ giấc/khoảng cách và cấu trúc 'It is + Adj + (for sb) + to V'",
+      "Chủ ngữ giả 'There': There is/are + N(chủ ngữ thật) → động từ chia theo danh từ ĐỨNG SAU"
+    ],
+    "sections": [
+      {
+        "heading": "1. Các dạng thức của Chủ ngữ (Danh từ, V-ing, To-V, Mệnh đề)",
+        "body": "Chủ ngữ không chỉ là một từ đơn mà thường là một Cụm danh từ (Noun Phrase), hoặc một hành động được danh từ hóa bằng V-ing (phổ biến) hay To-V (trang trọng hơn), hoặc cả một Mệnh đề danh từ mở đầu bằng 'What / That / Whether'. Khi một cụm V-ing, To-V hoặc Mệnh đề đứng làm chủ ngữ đơn lẻ, động từ chính theo sau luôn chia ở ngôi thứ ba số ít.",
+        "formulas": [
+          "Cụm danh từ: [The quiet library on the third floor] opens at 8 a.m.",
+          "Danh động từ / To-V: [Practicing aloud] builds fluency.  |  [To learn well] requires patience.",
+          "Mệnh đề danh từ: [What he explained] was crystal clear. (+ V số ít)"
+        ],
+        "examples": [
+          {
+            "en": "Reviewing vocabulary before bedtime improves long-term memory.",
+            "vi": "Việc ôn từ vựng trước giờ ngủ giúp cải thiện trí nhớ dài hạn. (Chủ ngữ là cụm V-ing → động từ chia số ít 'improves')"
+          },
+          {
+            "en": "That she mastered two foreign languages in three years surprised her advisor.",
+            "vi": "Việc cô ấy thông thạo hai ngoại ngữ trong ba năm làm cố vấn của cô ấy bất ngờ."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng động từ nguyên mẫu V0 làm chủ ngữ: 'Learn English is useful' → đúng: 'Learning English is useful'.",
+          "Chia động từ số nhiều vì danh từ đứng cuối cụm V-ing ở số nhiều: 'Collecting old coins are his hobby' → đúng: 'is his hobby' (trung tâm là hành động 'Collecting')."
+        ]
+      },
+      {
+        "heading": "2. Chủ ngữ giả 'It' (Dummy Subject 'It')",
+        "body": "Khi cụm chủ ngữ 'To-V' hoặc mệnh đề 'that...' quá dài, đặt ngay đầu câu sẽ gây nặng nề. Tiếng Anh dùng chủ ngữ giả 'It' đứng đầu và đẩy phần chủ ngữ thật ra phía sau ('It is + Adj + to V / that...'). Ngoài ra, 'It' còn làm chủ ngữ bắt buộc khi nói về thời tiết, thời gian, ngày tháng và khoảng cách.",
+        "formulas": [
+          "It is + Adj + (for + sb) + to V  =  V-ing + is + Adj + (for sb)",
+          "It takes / took + sb + thời gian + to V",
+          "It is + sunny / rainy / 7 o'clock / two kilometers to..."
+        ],
+        "examples": [
+          {
+            "en": "It is helpful for beginners to listen to slow podcasts every morning.",
+            "vi": "Việc nghe podcast chậm mỗi sáng rất hữu ích cho người mới bắt đầu."
+          },
+          {
+            "en": "It takes about twenty minutes to walk from my dorm to the lecture hall.",
+            "vi": "Đi bộ từ ký túc xá tới giảng đường mất khoảng hai mươi phút."
+          }
+        ],
+        "commonMistakes": [
+          "Bỏ quên chủ ngữ giả 'It' theo thói quen tiếng Việt: 'Very hot today!' (thiếu S-V trong câu chuẩn) hoặc 'Is easy to use' → đúng: 'It is very hot today', 'It is easy to use'."
+        ]
+      },
+      {
+        "heading": "3. Chủ ngữ giả 'There' (Existential 'There')",
+        "body": "Cấu trúc 'There + be + N...' dùng để giới thiệu sự tồn tại hoặc xuất hiện của người/vật tại một nơi nào đó. Vì 'There' chỉ đóng vai trò giữ vị trí đầu câu, động từ 'be' (is/are/was/were/has been/have been) phải chia theo DANH TỪ THẬT đứng ngay sau nó. Không nhầm 'There is/are' với động từ 'have'!",
+        "formulas": [
+          "There is / was / has been + Danh từ đếm được số ít / không đếm được",
+          "There are / were / have been + Danh từ số nhiều",
+          "There is + N1(số ít) + and + N2 → chia theo N1 gần 'be' nhất"
+        ],
+        "examples": [
+          {
+            "en": "There are several quiet study corners on the second floor.",
+            "vi": "Có vài góc học tập yên tĩnh ở trên tầng hai. ('corners' số nhiều → are)"
+          },
+          {
+            "en": "There is a notebook and two pens inside my canvas bag.",
+            "vi": "Có một quyển vở và hai cây bút bên trong chiếc túi vải của tôi. (chia theo N1 'a notebook' → is)"
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'Have...' đầu câu thay cho 'There is / There are': 'Have many tourists in Hoi An' ❌ → đúng: 'There are many tourists in Hoi An'."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Cấu trúc 'It is + Adj + OF + sb + to V' dùng cho tính từ đánh giá tính cách/hành xử của người đó (kind, generous, careless, rude, polite, wise: 'It was kind of you to help'), còn 'FOR + sb + to V' dùng cho tính từ chỉ tính chất sự việc (easy, hard, important, necessary).",
+      "Trong câu cầu khiến/hành động dùng chủ ngữ vô nhân xưng để nói chung chung, tiếng Anh dùng 'you', 'one', 'people' hoặc bị động chứ không để trống chủ ngữ.",
+      "Cẩn thận khi chủ ngữ có phần bổ nghĩa dài ('The list of grammar topics looks clear'): luôn tìm danh từ trung tâm đứng trước giới từ đầu tiên ('list') để chia động từ."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Chủ ngữ giả 'It' (Dummy It)",
+      "rightLabel": "Chủ ngữ giả 'There' (Existential There)",
+      "rows": [
+        {
+          "aspect": "Chức năng chính",
+          "left": "Đại diện cho To-V / Mệnh đề, hoặc chỉ thời gian, thời tiết, khoảng cách",
+          "right": "Giới thiệu sự tồn tại / xuất hiện của người hoặc vật ('Có...')"
+        },
+        {
+          "aspect": "Cách chia động từ",
+          "left": "Luôn chia số ít (It is / It was / It takes)",
+          "right": "Chia theo danh từ thật đứng sau (There is / There are)"
+        },
+        {
+          "aspect": "Loại từ theo sau 'be'",
+          "left": "Thường là Tính từ (+ to V) hoặc Thời gian/Thời tiết",
+          "right": "Luôn là Cụm danh từ (+ Nơi chốn/Thời gian)"
+        },
+        {
+          "aspect": "Ví dụ minh họa",
+          "left": "It is important to check every answer carefully.",
+          "right": "There are three useful tips on page five."
+        }
+      ]
+    },
+    "relatedTopics": [54, 74, 104],
+    "exercises": [
+      {
+        "id": "sent-55-ex1",
+        "type": "multiple-choice",
+        "question": "________ plenty of fresh fruit and homemade yogurt in the refrigerator.",
+        "options": ["There are", "There is", "It is", "They have"],
+        "answer": "There is",
+        "explanation": "Danh từ chính đứng sau 'be' là 'plenty of fresh fruit' (danh từ không đếm được) nên dùng 'There is'. 'There are' dùng cho danh từ số nhiều đếm được; 'It is' không dùng để liệt kê sự tồn tại của vật; 'They have' không phải cấu trúc chỉ sự tồn tại."
+      },
+      {
+        "id": "sent-55-ex2",
+        "type": "multiple-choice",
+        "question": "________ handwritten flashcards every evening helps learners recall irregular verbs faster.",
+        "options": ["Review", "Reviewed", "Reviewing", "Be reviewing"],
+        "answer": "Reviewing",
+        "explanation": "Cụm từ đầu câu đóng vai trò Chủ ngữ cho động từ 'helps' nên phải dùng danh động từ 'Reviewing' (việc ôn tập). 'Review' (V0), 'Reviewed' (V2/V3) và 'Be reviewing' không làm chủ ngữ trực tiếp."
+      },
+      {
+        "id": "sent-55-ex3",
+        "type": "multiple-choice",
+        "question": "It was very generous ________ Uncle Minh to lend us his camping gear for the weekend.",
+        "options": ["for", "of", "to", "with"],
+        "answer": "of",
+        "explanation": "Tính từ 'generous' (hào phóng) đánh giá phẩm chất/cách cư xử của con người ('Uncle Minh') nên dùng cấu trúc 'It is/was + Adj + of + sb + to V'. 'for' dùng cho tính từ chỉ tính chất khách quan (easy, necessary)."
+      },
+      {
+        "id": "sent-55-ex4",
+        "type": "fill-blank",
+        "question": "________ (It / There) took nearly forty minutes to cycle across the long river bridge.",
+        "answer": "It",
+        "explanation": "Cấu trúc chỉ thời gian tiêu tốn để làm việc gì luôn dùng chủ ngữ giả 'It': 'It takes/took + thời gian + to V'."
+      },
+      {
+        "id": "sent-55-ex5",
+        "type": "fill-blank",
+        "question": "Reading two short articles every morning ________ (make) a noticeable difference over time.",
+        "answer": "makes",
+        "explanation": "Chủ ngữ là cụm danh động từ 'Reading two short articles every morning' (chỉ một thói quen/hoạt động thống nhất) nên động từ chia ở ngôi thứ 3 số ít → 'makes'."
+      },
+      {
+        "id": "sent-55-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["for", "It", "students", "to", "is", "important", "pronunciation", "practice", "daily"],
+        "answer": "It is important for students to practice pronunciation daily",
+        "explanation": "Cấu trúc chủ ngữ giả 'It is + Adj (important) + for sb (for students) + to V (to practice pronunciation) + trạng từ (daily)'."
+      }
+    ]
+  },
+  "57": {
+    "id": "57",
+    "titleEn": "How Often Questions & Frequency",
+    "titleVi": "Cấu trúc how often",
+    "category": "Câu",
+    "level": "A1-B1",
+    "summary": "Cấu trúc 'How often' dùng để hỏi mức độ thường xuyên (tần suất) mà một hành động hoặc sự việc diễn ra. Để trả lời tự nhiên và đúng ngữ pháp, người học cần nắm cách đặt trợ động từ trong câu hỏi và vị trí chuẩn của trạng từ tần suất (always, usually, rarely) cũng như cụm từ tần suất (twice a week, every other day).",
+    "signals": [
+      "Câu hỏi với động từ thường: How often + do / does / did + S + V0...?",
+      "Câu hỏi với 'to be' hoặc Modal: How often + am / is / are / can / should + S + ...?",
+      "Trả lời bằng trạng từ tần suất (always, often, sometimes, seldom, never): đứng TRƯỚC V thường, SAU 'to be' / Modal",
+      "Trả lời bằng cụm tần suất cụ thể (once a day, twice a week, three times a month, every Sunday): thường đứng CUỐI câu"
+    ],
+    "sections": [
+      {
+        "heading": "1. Công thức đặt câu hỏi với 'How often'",
+        "body": "'How often' đứng ở đầu câu hỏi giống các cụm Wh- khác. Với động từ thường, ta mượn trợ động từ 'do / does' (hỏi thói quen hiện tại) hoặc 'did' (hỏi thói quen trong quá khứ) và đưa động từ chính về dạng nguyên mẫu V0. Nếu câu dùng động từ 'to be' hoặc động từ khiếm khuyết (can, should), đảo trực tiếp chúng lên trước chủ ngữ.",
+        "formulas": [
+          "How often + do / does / did + S + V0 + ...?",
+          "How often + is / are / was / were + S + Adj / giới từ + ...?",
+          "How often + modal (can / should / will) + S + V0 + ...?"
+        ],
+        "examples": [
+          {
+            "en": "How often does the express bus run between the station and the campus?",
+            "vi": "Xe buýt nhanh chạy giữa nhà ga và khu đại học bao lâu một lần?"
+          },
+          {
+            "en": "How often are the community sports fields cleaned?",
+            "vi": "Các sân thể thao cộng đồng được dọn dẹp thường xuyên thế nào?"
+          }
+        ],
+        "commonMistakes": [
+          "Quên mượn trợ động từ 'do/does': 'How often you exercise?' → đúng: 'How often do you exercise?'.",
+          "Chia thêm '-s' ở động từ chính sau 'does': 'How often does she visits her hometown?' → đúng: 'How often does she visit her hometown?'."
+        ]
+      },
+      {
+        "heading": "2. Cách trả lời bằng Trạng từ tần suất và Cụm tần suất",
+        "body": "Có hai cách phổ biến để trả lời câu hỏi 'How often': (1) Dùng trạng từ chỉ tần suất mức độ (always 100% → usually → often → sometimes → occasionally → rarely/seldom → never 0%) đặt trước động từ thường nhưng sau 'to be'/trợ động từ đầu tiên; (2) Dùng cụm đếm số lần cụ thể ('once, twice, three/four times + a + day/week/month/year') hoặc 'every + đơn vị thời gian' đặt ở cuối câu.",
+        "formulas": [
+          "S + Trạng từ tần suất + V thường  |  S + be / modal + Trạng từ tần suất + ...",
+          "once a week (1 lần/tuần) | twice a month (2 lần/tháng) | three times a year (3 lần/năm)",
+          "every two days / every other day (cách ngày 1 lần / 2 ngày 1 lần)"
+        ],
+        "examples": [
+          {
+            "en": "I usually practice listening for twenty minutes, and I review flashcards twice a week.",
+            "vi": "Tôi thường luyện nghe hai mươi phút, và ôn thẻ ghi nhớ hai lần một tuần."
+          },
+          {
+            "en": "Our science club meets every other Friday after school.",
+            "vi": "Câu lạc bộ khoa học của chúng tôi họp hai tuần một lần vào chiều thứ Sáu sau giờ học."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'one time / two times' thay cho 'once / twice': nên dùng 'once a day', 'twice a week' (chỉ từ 3 lần trở lên mới dùng 'three times, four times').",
+          "Đặt 'always / never' trước 'to be': 'He always is punctual' → đúng: 'He is always punctual'."
+        ]
+      },
+      {
+        "heading": "3. Phân biệt 'How often' với 'How many times' và 'How long'",
+        "body": "Nhiều người học dễ nhầm lẫn ba cụm hỏi bắt đầu bằng 'How' này. 'How often' hỏi TẦN SUẤT lặp lại đều đặn (câu trả lời là nhịp độ: mỗi tuần một lần, thỉnh thoảng...). 'How many times' hỏi TỔNG SỐ LẦN đã xảy ra trong một giai đoạn ('twice, five times'), còn 'How long' hỏi ĐỘ DÀI THỜI GIAN kéo dài ('for two hours, since 2021').",
+        "formulas": [
+          "How often...? → Trả lời bằng nhịp độ lặp lại (every day, twice a month, rarely)",
+          "How many times...? → Trả lời bằng tổng số lần (three times so far, only once)",
+          "How long...? → Trả lời bằng khoảng/mốc thời gian (for 30 minutes, for five years)"
+        ],
+        "examples": [
+          {
+            "en": "How often do you go to the dentist? — Every six months. (tần suất định kỳ)",
+            "vi": "Bạn đi khám răng bao lâu một lần? — Sáu tháng một lần."
+          },
+          {
+            "en": "How many times have you visited Da Lat? — Three times so far. (tổng số lần)",
+            "vi": "Bạn đã đến Đà Lạt mấy lần rồi? — Cho tới giờ là ba lần."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'How long' khi muốn hỏi 'Bao lâu một lần (tần suất)': 'How long do you wash your car? — Twice a month' ❌ → đúng: 'How often do you wash your car?'."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Trạng từ tần suất đứng GIỮA trợ động từ và động từ chính nếu câu có nhiều động từ ('I have never seen...', 'She doesn't usually drink coffee').",
+      "Trong câu hỏi hoặc phủ định, 'sometimes' có thể linh hoạt đặt đầu câu, giữa câu hoặc cuối câu, nhưng 'never, seldom, rarely, hardly ever' KHÔNG đi với động từ phủ định 'not' ('I don't never go' ❌ → 'I never go').",
+      "Với cấu trúc nhấn mạnh tần suất bằng 'ever' trong câu hỏi Yes/No ('Do you ever study at night?'), ta không cần lặp lại 'How often'."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Trạng từ tần suất (Adverbs of Frequency)",
+      "rightLabel": "Cụm từ tần suất (Frequency Phrases)",
+      "rows": [
+        {
+          "aspect": "Từ vựng tiêu biểu",
+          "left": "always, usually, often, sometimes, rarely, never",
+          "right": "once a day, twice a week, three times a month, every Friday"
+        },
+        {
+          "aspect": "Vị trí chuẩn trong câu",
+          "left": "Trước V thường / Sau 'to be' và trợ động từ đầu",
+          "right": "Cuối câu (hoặc đầu câu để nhấn mạnh thời gian)"
+        },
+        {
+          "aspect": "Độ chính xác",
+          "left": "Mang tính ước lượng tương đối",
+          "right": "Nêu rõ số lần và chu kỳ thời gian cụ thể"
+        },
+        {
+          "aspect": "Ví dụ",
+          "left": "She is rarely late for class.",
+          "right": "She attends the yoga class twice a week."
+        }
+      ]
+    },
+    "relatedTopics": [15, 66, 91],
+    "exercises": [
+      {
+        "id": "sent-57-ex1",
+        "type": "multiple-choice",
+        "question": "________ do the volunteers collect recyclable paper in this neighborhood? — Every Saturday morning.",
+        "options": ["How long", "How often", "How many", "How far"],
+        "answer": "How often",
+        "explanation": "Câu trả lời 'Every Saturday morning' nêu tần suất lặp lại đều đặn nên câu hỏi phải dùng 'How often'. 'How long' hỏi độ dài thời gian, 'How many' hỏi số lượng (cần danh từ số nhiều theo sau), 'How far' hỏi khoảng cách."
+      },
+      {
+        "id": "sent-57-ex2",
+        "type": "multiple-choice",
+        "question": "Our train to the coast ________ on time, even during rainy autumn mornings.",
+        "options": [
+          "always arrives",
+          "arrives always",
+          "is always arrive",
+          "always arriving"
+        ],
+        "answer": "always arrives",
+        "explanation": "Trạng từ tần suất 'always' đứng TRƯỚC động từ thường ('arrives') → 'always arrives'. 'arrives always' sai vị trí trạng từ; 'is always arrive' sai cấu trúc kết hợp 'to be + V0'; 'always arriving' thiếu trợ động từ chia thì."
+      },
+      {
+        "id": "sent-57-ex3",
+        "type": "multiple-choice",
+        "question": "How often ________ your younger brother water the balcony plants?",
+        "options": ["do", "is", "does", "has"],
+        "answer": "does",
+        "explanation": "Câu hỏi Hiện tại đơn với động từ thường 'water' và chủ ngữ ngôi thứ 3 số ít 'your younger brother' bắt buộc mượn trợ động từ 'does'."
+      },
+      {
+        "id": "sent-57-ex4",
+        "type": "fill-blank",
+        "question": "Minh plays badminton ________ (2 lần) a week with his college friends.",
+        "answer": "twice",
+        "explanation": "Để diễn đạt 'hai lần một tuần', tiếng Anh dùng trạng từ số lần 'twice' (twice a week), tránh dùng 'two times a week'."
+      },
+      {
+        "id": "sent-57-ex5",
+        "type": "fill-blank",
+        "question": "Mr. Nam ________ (be) rarely absent from morning team briefings.",
+        "answer": "is",
+        "explanation": "Chủ ngữ số ít 'Mr. Nam' kết hợp với tính từ 'absent' và trạng từ tần suất 'rarely' đứng sau 'to be' → 'is rarely absent'."
+      },
+      {
+        "id": "sent-57-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["often", "How", "you", "back", "up", "files", "do", "important", "your"],
+        "answer": "How often do you back up your important files",
+        "explanation": "Cụm hỏi 'How often' + trợ động từ 'do' + chủ ngữ 'you' + cụm động từ 'back up' + tân ngữ 'your important files'."
+      }
+    ]
+  },
+  "58": {
+    "id": "58",
+    "titleEn": "If Only Structure",
+    "titleVi": "Cấu trúc if only",
+    "category": "Câu",
+    "level": "B1-B2",
+    "summary": "Cấu trúc 'If only' (Giá mà / Giá như / Ước gì) dùng để diễn tả mong ước tha thiết hoặc nỗi tiếc nuối sâu sắc về một điều trái với thực tế ở hiện tại, quá khứ hoặc mong muốn thay đổi ở tương lai. Về ngữ pháp, 'If only' chia thì tương tự 'wish', nhưng sắc thái cảm xúc mạnh mẽ và nhấn mạnh hơn.",
+    "signals": [
+      "If only + S + V2 / were: Giá như bây giờ... (trái với thực tế HIỆN TẠI)",
+      "If only + S + had + V3/ed: Giá mà lúc đó đã... (nuối tiếc điều ĐÃ QUA trong QUÁ KHỨ)",
+      "If only + S + would / could + V0: Ước gì ai đó/điều gì sẽ thay đổi ở TƯƠNG LAI",
+      "Có thể đứng độc lập như câu cảm thán ('If only I had known!') hoặc làm mệnh đề điều kiện nhấn mạnh"
+    ],
+    "sections": [
+      {
+        "heading": "1. 'If only' cho Hiện tại (Trái thực tế hiện tại)",
+        "body": "Dùng khi bạn muốn hiện tại khác đi so với những gì đang thực sự diễn ra. Sau 'If only + S', động từ lùi về Quá khứ đơn (V2/ed; phủ định dùng 'didn't + V0'). Trong văn phong chuẩn và bài thi, động từ 'to be' dùng 'were' cho mọi chủ ngữ (bao gồm I, he, she, it).",
+        "formulas": [
+          "If only + S + V2/ed (hoặc were) + ...",
+          "Phủ định: If only + S + didn't + V0  |  If only + S + weren't + ..."
+        ],
+        "examples": [
+          {
+            "en": "If only my apartment were closer to the train station!",
+            "vi": "Giá như căn hộ của tôi ở gần nhà ga hơn nhỉ! (thực tế hiện tại đang ở xa)"
+          },
+          {
+            "en": "If only I spoke Spanish well enough to talk with the visitors!",
+            "vi": "Giá mà tôi nói tiếng Tây Ban Nha đủ tốt để trò chuyện với những vị khách!"
+          }
+        ],
+        "commonMistakes": [
+          "Chia hiện tại đơn sau 'If only': 'If only I have more free time' → đúng: 'If only I had more free time'."
+        ]
+      },
+      {
+        "heading": "2. 'If only' cho Quá khứ (Nuối tiếc điều đã xảy ra hoặc bỏ lỡ)",
+        "body": "Khi hối tiếc về một sai lầm hoặc cơ hội đã qua trong quá khứ, bạn phải lùi thêm một bậc xuống thì Quá khứ hoàn thành ('had + V3/ed' hoặc 'hadn't + V3/ed'). Đây là dạng câu xuất hiện rất thường xuyên để thể hiện sự ân hận.",
+        "formulas": [
+          "If only + S + had + V3/ed + ...",
+          "Phủ định: If only + S + hadn't + V3/ed + ..."
+        ],
+        "examples": [
+          {
+            "en": "If only I had saved a backup copy before my laptop crashed!",
+            "vi": "Giá như tôi đã lưu một bản sao lưu trước khi máy tính xách tay bị hỏng!"
+          },
+          {
+            "en": "If only we hadn't left our umbrellas at home this morning!",
+            "vi": "Giá mà sáng nay chúng tôi không để quên ô ở nhà!"
+          }
+        ],
+        "commonMistakes": [
+          "Dùng Quá khứ đơn (V2) cho điều ước về sự việc đã kết thúc trong quá khứ: 'If only I didn't forget my passport yesterday' → đúng: 'If only I hadn't forgotten my passport yesterday'."
+        ]
+      },
+      {
+        "heading": "3. 'If only' cho Tương lai với 'would / could' và Phân biệt với 'Only if'",
+        "body": "Khi mong muốn một tình huống bên ngoài hoặc thói quen khó chịu của ai đó thay đổi trong tương lai, ta dùng 'If only + S + would + V0' (hoặc 'could + V0' cho khả năng). Tuyệt đối không nhầm 'If only' (giá như — cảm thán/giả định) với 'Only if' (chỉ khi nào — điều kiện bắt buộc, kéo theo đảo ngữ khi đứng đầu câu).",
+        "formulas": [
+          "Mong ai/thời tiết thay đổi: If only + S + would (not) + V0",
+          "Mong có khả năng làm gì: If only + S + could + V0",
+          "Cẩn thận: If only (Giá như — không đảo ngữ)  ≠  Only if + S + V, Aux + S + V (Chỉ nếu... thì mới...)"
+        ],
+        "examples": [
+          {
+            "en": "If only it would stop drizzling so we could set up the picnic blanket!",
+            "vi": "Giá mà trời ngừng mưa phùn để chúng ta trải thảm dã ngoại được nhỉ!"
+          },
+          {
+            "en": "If only the neighbor's dog wouldn't bark every night at midnight!",
+            "vi": "Giá như con chó nhà hàng xóm đừng sủa mỗi nửa đêm nữa!"
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'I wish / If only I would...' cho bản thân: tránh viết 'If only I would speak fluent French' → đổi sang 'could speak' hoặc 'spoke'.",
+          "Nhầm vị trí 'If only' (Giá như) với 'Only if' (Chỉ khi): 'If only you study hard will you pass' ❌ → phải dùng 'Only if'."
+        ]
+      }
+    ],
+    "specialCases": [
+      "'If only' có thể đứng một mình làm câu cảm thán hoàn chỉnh ('If only we had more time!'), hoặc đi kèm một mệnh đề kết quả giống câu điều kiện ('If only we had left earlier, we wouldn't have missed the ferry').",
+      "Trong văn nói thân mật đôi khi nghe thấy 'was' thay cho 'were' ('If only he was here'), nhưng trong bài thi ngữ pháp và văn viết trang trọng luôn ưu tiên 'were'.",
+      "Không dùng 'If only' cho sự việc có thật hoặc dự định hoàn toàn khả thi ở tương lai (khi đó nên dùng 'I hope...' + Hiện tại đơn/will)."
+    ],
+    "comparisonTable": {
+      "leftLabel": "If only (Giá như / Ước gì)",
+      "rightLabel": "Only if (Chỉ khi nào / Chỉ nếu)",
+      "rows": [
+        {
+          "aspect": "Ý nghĩa",
+          "left": "Bày tỏ ước muốn trái thực tế hoặc sự nuối tiếc (= I wish)",
+          "right": "Đặt ra điều kiện duy nhất, nghiêm ngặt để kết quả xảy ra"
+        },
+        {
+          "aspect": "Thì của động từ",
+          "left": "Lùi thì: V2/were (hiện tại), had V3 (quá khứ), would/could V0",
+          "right": "Chia thì bình thường theo câu điều kiện (thường dùng Hiện tại đơn)"
+        },
+        {
+          "aspect": "Đảo ngữ mệnh đề chính",
+          "left": "KHÔNG đảo ngữ",
+          "right": "BẮT BUỘC đảo ngữ ở mệnh đề chính khi 'Only if' đứng đầu câu"
+        },
+        {
+          "aspect": "Ví dụ đối chiếu",
+          "left": "If only I had a bike, I could ride to the park.",
+          "right": "Only if you finish your tasks can you play outside."
+        }
+      ]
+    },
+    "relatedTopics": [8, 59, 102],
+    "exercises": [
+      {
+        "id": "sent-58-ex1",
+        "type": "multiple-choice",
+        "question": "The bus has just pulled away! If only we ________ to the stop two minutes earlier.",
+        "options": ["walked", "had walked", "walk", "would walk"],
+        "answer": "had walked",
+        "explanation": "Xe buýt vừa chạy mất (sự việc đã lỡ trong quá khứ) nên câu nuối tiếc quá khứ với 'If only' phải dùng thì Quá khứ hoàn thành → 'had walked'. 'walked' là Quá khứ đơn (dùng cho trái hiện tại), 'walk' chưa lùi thì, 'would walk' dùng cho mong muốn tương lai."
+      },
+      {
+        "id": "sent-58-ex2",
+        "type": "multiple-choice",
+        "question": "It has been pouring for three hours. If only the rain ________ soon so we can walk home!",
+        "options": ["stops", "stopped", "would stop", "had stopped"],
+        "answer": "would stop",
+        "explanation": "Cụm từ 'soon so we can walk home' chỉ mong muốn sự thay đổi trong tương lai gần ('sẽ tạnh sớm') nên dùng 'If only + S + would + V0' → 'would stop'. 'stops' chưa lùi thì, 'had stopped' chỉ quá khứ."
+      },
+      {
+        "id": "sent-58-ex3",
+        "type": "multiple-choice",
+        "question": "________ you submit all required forms before Friday will your application be reviewed.",
+        "options": ["If only", "Only if", "Even if", "As if"],
+        "answer": "Only if",
+        "explanation": "Mệnh đề sau có đảo ngữ 'will your application be reviewed' và mang nghĩa điều kiện duy nhất ('Chỉ khi bạn nộp đủ hồ sơ...') nên phải chọn 'Only if'. 'If only' (giá như), 'Even if' (ngay cả khi) và 'As if' (như thể) không gây đảo ngữ ở mệnh đề chính."
+      },
+      {
+        "id": "sent-58-ex4",
+        "type": "fill-blank",
+        "question": "If only my desk ________ (be) near a sunny window instead of the noisy hallway!",
+        "answer": "were",
+        "explanation": "Ước trái với thực tế hiện tại ('bây giờ bàn học của tôi không ở gần cửa sổ'), với động từ 'to be' sau 'If only' chuẩn ngữ pháp dùng 'were' cho mọi ngôi."
+      },
+      {
+        "id": "sent-58-ex5",
+        "type": "fill-blank",
+        "question": "If only I ________ (not / spend) all my allowance on gadgets last month!",
+        "answer": "hadn't spent",
+        "explanation": "Mốc thời gian 'last month' cho thấy sự hối tiếc về hành động đã làm trong quá khứ → Quá khứ hoàn thành phủ định 'hadn't spent' (hoặc 'had not spent')."
+      },
+      {
+        "id": "sent-58-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["only", "If", "knew", "we", "address", "new", "their", "now"],
+        "answer": "If only we knew their new address now",
+        "explanation": "Cấu trúc 'If only + S (we) + V2 (knew) + O (their new address) + now' diễn tả ước muốn trái với hiện tại."
+      }
+    ]
+  },
+  "59": {
+    "id": "59",
+    "titleEn": "If Conditional Clauses",
+    "titleVi": "Cấu trúc câu điều kiện if",
+    "category": "Câu",
+    "level": "A2-B2",
+    "summary": "Cấu trúc câu điều kiện 'If' thiết lập mối quan hệ giả thiết – kết quả giữa hai mệnh đề: điều kiện luôn đúng (Loại 0), có thể xảy ra (Loại 1), không có thật ở hiện tại (Loại 2), không có thật ở quá khứ (Loại 3), và câu điều kiện hỗn hợp nối quá khứ với kết quả hiện tại.",
+    "signals": [
+      "Loại 0 (chân lý/quy luật): If + S + V(HTĐ), S + V(HTĐ)",
+      "Loại 1 (khả thi): If + S + V(HTĐ), S + will / can / may + V0  (hoặc mệnh lệnh V0!)",
+      "Loại 2 (giả định hiện tại): If + S + V2/were, S + would / could / might + V0",
+      "Loại 3 (giả định quá khứ): If + S + had + V3, S + would / could + have + V3",
+      "Hỗn hợp (quá khứ → hiện tại): If + S + had + V3, S + would + V0 (+ now / today)"
+    ],
+    "sections": [
+      {
+        "heading": "1. Điều kiện Loại 0, Loại 1 và Các biến thể thực tế của 'If'",
+        "body": "Điều kiện Loại 0 diễn tả quy luật tự nhiên, thói quen hoặc hướng dẫn luôn đúng (cả hai vế dùng Hiện tại đơn). Điều kiện Loại 1 diễn tả khả năng thực tế ở hiện tại/tương lai: mệnh đề 'If' dùng Hiện tại đơn (hoặc Hiện tại hoàn thành nếu nhấn mạnh điều kiện xong trước), còn mệnh đề chính có thể dùng 'will/can/may + V0' hoặc câu mệnh lệnh. Có thể dùng 'If + S + should + V0' để giảm mức độ chắc chắn ('nhỡ mà...').",
+        "formulas": [
+          "Loại 0: If you heat ice to 0°C, it melts.",
+          "Loại 1 + Mệnh lệnh: If you see Minh, tell him to call me.",
+          "Unless (= If ... not): Unless you hurry, you will miss the ferry. (= If you don't hurry...)"
+        ],
+        "examples": [
+          {
+            "en": "If plants do not get enough sunlight, their leaves turn yellow.",
+            "vi": "Nếu cây không nhận đủ ánh sáng mặt trời, lá của chúng sẽ chuyển vàng. (Loại 0 — quy luật sinh học)"
+          },
+          {
+            "en": "If you finish your lab report early, we can grab lunch together.",
+            "vi": "Nếu bạn làm xong báo cáo thí nghiệm sớm, chúng ta có thể đi ăn trưa cùng nhau. (Loại 1)"
+          }
+        ],
+        "commonMistakes": [
+          "Đặt 'will' trong mệnh đề 'If': 'If she will come tomorrow, I will tell her' → đúng: 'If she comes tomorrow, I will tell her'.",
+          "Lặp phủ định sau 'Unless': 'Unless you don't wear a coat, you'll catch a cold' → đúng: 'Unless you wear a coat...'."
+        ]
+      },
+      {
+        "heading": "2. Điều kiện Loại 2, Loại 3 và Câu điều kiện hỗn hợp (Mixed Conditional)",
+        "body": "Khi giả định trái ngược với sự thật, ta lùi thì ở mệnh đề 'If': Loại 2 lùi về Quá khứ đơn (dùng 'were' cho mọi ngôi) cho hiện tại; Loại 3 lùi về Quá khứ hoàn thành cho quá khứ. Đặc biệt, Câu điều kiện hỗn hợp kết hợp vế 'If' Loại 3 (giả sử một việc quá khứ khác đi) với vế chính Loại 2 (để tạo ra kết quả ngay HIỆN TẠI, thường có 'now, today, still').",
+        "formulas": [
+          "Loại 2: If + S + V2/were, S + would / could / might + V0",
+          "Loại 3: If + S + had + V3, S + would / could / might + have + V3",
+          "Hỗn hợp (3 + 2): If + S + had + V3, S + would + V0 + (now / today)"
+        ],
+        "examples": [
+          {
+            "en": "If I had taken a map this morning, I wouldn't be lost right now.",
+            "vi": "Nếu sáng nay tôi mang theo bản đồ (quá khứ: Loại 3), thì ngay lúc này tôi đã không bị lạc (hiện tại: Loại 2)."
+          },
+          {
+            "en": "If we weren't so far from the city center, we would visit the museum more often.",
+            "vi": "Nếu chúng tôi không ở xa trung tâm thành phố đến vậy, chúng tôi đã ghé bảo tàng thường xuyên hơn rồi. (Loại 2)"
+          }
+        ],
+        "commonMistakes": [
+          "Quên phân biệt kết quả ở hiện tại ('right now, today') với kết quả quá khứ trong câu điều kiện hỗn hợp: viết nhầm 'wouldn't have been lost right now' thay vì 'wouldn't be lost right now'."
+        ]
+      },
+      {
+        "heading": "3. Đảo ngữ câu điều kiện và Cụm thay thế 'If' (But for, Without, Provided that)",
+        "body": "Trong văn viết trang trọng, ta có thể bỏ 'If' và đảo 'Should / Were / Had' lên đầu câu: Loại 1 đảo 'Should', Loại 2 đảo 'Were', Loại 3 đảo 'Had'. Ngoài ra, cụm 'If it weren't for + N' / 'If it hadn't been for + N' (Nếu không nhờ có...) thường được rút gọn thành 'Without + N' hoặc 'But for + N'.",
+        "formulas": [
+          "Đảo ngữ Loại 1: Should + S + V0, S + will + V0  (Should you need help, call me.)",
+          "Đảo ngữ Loại 2: Were + S + (to V / Adj/N), S + would + V0  (Were I you, I would accept.)",
+          "Đảo ngữ Loại 3: Had + S + V3, S + would have + V3  (Had he known, he would have helped.)",
+          "But for / Without + N = If it weren't for + N (Loại 2) / If it hadn't been for + N (Loại 3)"
+        ],
+        "examples": [
+          {
+            "en": "Had they checked the tires before the trip, the car wouldn't have broken down.",
+            "vi": "Giá như họ kiểm tra lốp trước chuyến đi, chiếc xe đã không bị hỏng giữa đường. (= If they had checked...)"
+          },
+          {
+            "en": "Without your clear explanation, I wouldn't understand this formula now.",
+            "vi": "Nếu không có lời giải thích rõ ràng của bạn, bây giờ tôi đã không hiểu công thức này."
+          }
+        ],
+        "commonMistakes": [
+          "Đảo ngữ phủ định sai vị trí 'not': trong đảo ngữ câu điều kiện, KHÔNG viết 'Hadn't he helped...' ❌ mà bắt buộc tách ra 'Had he not helped...' ✓."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Khi mệnh đề 'If' đứng đầu câu, BẮT BUỘC có dấu phẩy ngăn cách hai vế ('If it rains, we will stay inside'); khi đưa mệnh đề 'If' ra sau, KHÔNG cần dấu phẩy ('We will stay inside if it rains').",
+      "Các liên từ điều kiện tương đương 'If': 'provided (that)', 'providing (that)', 'as long as', 'so long as' (miễn là) và 'on condition that' (với điều kiện là) đều chia thì giống mệnh đề 'If'.",
+      "Trong câu điều kiện lịch sự mang tính nhờ vả, đôi khi thấy 'If you will/would + V0' ('If you would wait here a moment, I'll fetch the manager') — lúc này 'would' diễn tả sự sẵn lòng lịch sự chứ không phải lỗi sai thì."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Điều kiện Loại 2 & Loại 3 thuần",
+      "rightLabel": "Điều kiện Hỗn hợp & Đảo ngữ",
+      "rows": [
+        {
+          "aspect": "Khung thời gian",
+          "left": "Loại 2: giả định hiện tại; Loại 3: giả định hoàn toàn ở quá khứ",
+          "right": "Hỗn hợp (3→2): nguyên nhân quá khứ ảnh hưởng đến kết quả hiện tại"
+        },
+        {
+          "aspect": "Cấu trúc mệnh đề chính",
+          "left": "Loại 2: would + V0 | Loại 3: would have + V3",
+          "right": "Hỗn hợp: would + V0 (+ now / today / still)"
+        },
+        {
+          "aspect": "Đảo ngữ thay 'If'",
+          "left": "Giữ 'If' đứng đầu mệnh đề điều kiện",
+          "right": "Bỏ 'If', đưa Should / Were / Had lên đầu (Were I you...; Had she known...)"
+        },
+        {
+          "aspect": "Ví dụ minh họa",
+          "left": "If she had slept earlier, she wouldn't have felt tired yesterday.",
+          "right": "Had she slept earlier last night, she wouldn't feel sleepy now."
+        }
+      ]
+    },
+    "relatedTopics": [8, 58, 72],
+    "exercises": [
+      {
+        "id": "sent-59-ex1",
+        "type": "multiple-choice",
+        "question": "If Minh ________ his umbrella at the café this morning, he wouldn't be soaking wet right now.",
+        "options": [
+          "didn't leave",
+          "hadn't left",
+          "wouldn't leave",
+          "hasn't left"
+        ],
+        "answer": "hadn't left",
+        "explanation": "Đây là câu điều kiện hỗn hợp (3 + 2): nguyên nhân xảy ra ở quá khứ ('this morning') dẫn tới kết quả ngay hiện tại ('wouldn't be soaking wet right now'). Do đó vế 'If' chia Quá khứ hoàn thành → 'hadn't left'."
+      },
+      {
+        "id": "sent-59-ex2",
+        "type": "multiple-choice",
+        "question": "________ the rescue team arrived ten minutes later, the hikers would have spent the night in the cold forest.",
+        "options": ["If", "Were", "Had", "Should"],
+        "answer": "Had",
+        "explanation": "Mệnh đề chính dùng 'would have spent' (Điều kiện loại 3) và đầu câu có cấu trúc đảo ngữ bỏ 'If' trước chủ ngữ 'the rescue team' + V3 'arrived', nên phải chọn 'Had'. 'If' không đi với trật tự đảo ngữ; 'Were' và 'Should' thuộc loại 2 và loại 1."
+      },
+      {
+        "id": "sent-59-ex3",
+        "type": "multiple-choice",
+        "question": "________ you water a cactus too often, its roots start to rot.",
+        "options": ["Unless", "If", "Were", "Had"],
+        "answer": "If",
+        "explanation": "Câu diễn tả một quy luật thực tế (Điều kiện loại 0: tưới quá nhiều thì rễ thối) nên dùng 'If'. 'Unless' (= Nếu không) làm ngược nghĩa; 'Were' và 'Had' cần đảo ngữ và không phù hợp thì Hiện tại đơn."
+      },
+      {
+        "id": "sent-59-ex4",
+        "type": "fill-blank",
+        "question": "Had she ________ (not / miss) the early ferry, she would have reached the island before noon.",
+        "answer": "not missed",
+        "explanation": "Trong đảo ngữ phủ định của Điều kiện loại 3, không gắn 'not' vào 'Had' ở đầu câu mà phải đặt 'not' sau chủ ngữ → 'Had she not missed'."
+      },
+      {
+        "id": "sent-59-ex5",
+        "type": "fill-blank",
+        "question": "________ (Unless / Provided) you keep the receipt, the store will exchange the jacket within seven days.",
+        "answer": "Provided",
+        "explanation": "'Provided (that)' mang nghĩa 'miễn là / với điều kiện là', phù hợp ngữ cảnh giữ hóa đơn thì được đổi áo. 'Unless' mang nghĩa 'trừ phi / nếu không' sẽ sai logic."
+      },
+      {
+        "id": "sent-59-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["Were", "I", "would", "accept", "you", "offer", "that", "I", "scholarship"],
+        "answer": "Were I you I would accept that scholarship offer",
+        "explanation": "Đảo ngữ câu điều kiện loại 2 ('Were I you' = If I were you) + mệnh đề chính 'I would accept that scholarship offer'."
+      }
+    ]
+  },
+  "66": {
+    "id": "66",
+    "titleEn": "How Long Questions & Duration",
+    "titleVi": "Cấu trúc how long",
+    "category": "Câu",
+    "level": "A2-B1",
+    "summary": "Cấu trúc 'How long' dùng để hỏi về ĐỘ DÀI THỜI GIAN của một hành động, trạng thái hoặc quá trình ('bao lâu rồi / mất bao lâu'). Tùy hành động vẫn đang kéo dài tới hiện tại, đã chấm dứt trong quá khứ hay chỉ thời gian thực hiện lặp lại, câu hỏi 'How long' sẽ kết hợp với các thì và mẫu câu khác nhau.",
+    "signals": [
+      "Hành động bắt đầu trong quá khứ kéo dài đến hiện tại: How long + have / has + S + V3 (hoặc been V-ing)?",
+      "Hành động đã kết thúc hoặc dự kiến: How long + did / will + S + V0...?",
+      "Hỏi mất bao lâu để làm một việc: How long does / did / will it take + (O) + to V?",
+      "Trả lời thường đi với 'for + khoảng thời gian' (for two hours) hoặc 'since + mốc thời gian' (since 2021)"
+    ],
+    "sections": [
+      {
+        "heading": "1. 'How long' với Hiện tại hoàn thành (Hành động kéo dài tới nay)",
+        "body": "Khi muốn hỏi một việc đã diễn ra được bao lâu tính đến thời điểm nói (như học tiếng Anh, sống ở đâu, biết ai đó), tiếng Anh BẮT BUỘC dùng thì Hiện tại hoàn thành ('have/has + V3') hoặc Hiện tại hoàn thành tiếp diễn ('have/has + been + V-ing'), KHÔNG dùng Hiện tại đơn hay Hiện tại tiếp diễn. Với động từ trạng thái (know, be, have, own), luôn dùng Hiện tại hoàn thành đơn.",
+        "formulas": [
+          "How long + have / has + S + V3/ed + ...?  (ưu tiên cho know, be, live, work)",
+          "How long + have / has + S + been + V-ing + ...?  (nhấn mạnh tính liên tục)",
+          "Trả lời: For + khoảng thời gian (for 3 years)  |  Since + mốc thời gian (since last May)"
+        ],
+        "examples": [
+          {
+            "en": "How long have you known your best friend? — Since middle school.",
+            "vi": "Bạn quen người bạn thân nhất của mình bao lâu rồi? — Từ hồi cấp hai. (dùng HTHT 'have known', KHÔNG dùng 'are knowing')"
+          },
+          {
+            "en": "How long has she been waiting at the bus shelter? — For nearly twenty minutes.",
+            "vi": "Cô ấy đã đứng đợi ở nhà chờ xe buýt bao lâu rồi? — Gần hai mươi phút rồi."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng Hiện tại đơn hoặc Hiện tại tiếp diễn để hỏi quá trình kéo dài đến nay: 'How long are you living in Hanoi?' → đúng: 'How long have you lived / been living in Hanoi?'.",
+          "Nhầm 'since' (mốc bắt đầu) với 'for' (độ dài khoảng thời gian): 'since three years' ❌ → đúng: 'for three years'."
+        ]
+      },
+      {
+        "heading": "2. 'How long' với Quá khứ đơn, Tương lai đơn và 'How long does it take...'",
+        "body": "Nếu hành động đã kết thúc hẳn ở quá khứ (ví dụ chuyến đi năm ngoái), dùng 'How long did + S + V0'. Nếu hỏi thời gian dự kiến sắp tới, dùng 'How long will + S + V0'. Đặc biệt, để hỏi mất bao lâu để di chuyển hoặc hoàn thành một việc gì đó, mẫu câu tự nhiên nhất là 'How long does/did/will it take (+ sb) + to V?'.",
+        "formulas": [
+          "Quá khứ đã chấm dứt: How long + did + S + V0...?  →  It lasted three days. / For three days.",
+          "Tương lai: How long + will + S + stay / be ...?",
+          "Thời gian tiêu tốn: How long + does / did / will + it take + (O) + to V0?"
+        ],
+        "examples": [
+          {
+            "en": "How long did you stay in Da Nang last summer? — We stayed there for five days.",
+            "vi": "Mùa hè năm ngoái bạn ở Đà Nẵng bao lâu? — Chúng tôi ở đó năm ngày. (đã kết thúc ở quá khứ → dùng 'did')"
+          },
+          {
+            "en": "How long does it take to get from the airport to the city center by train?",
+            "vi": "Đi tàu từ sân bay vào trung tâm thành phố mất bao lâu?"
+          }
+        ],
+        "commonMistakes": [
+          "Dùng V-ing sau 'How long does it take': 'How long does it take going there?' → đúng: 'to go there' (chỉ 'spend + time' mới đi với V-ing)."
+        ]
+      },
+      {
+        "heading": "3. Phân biệt 'How long' (Bao lâu) với 'How long ago' và 'How far'",
+        "body": "Dù chứa chữ 'long', 'How long' hỏi KHOẢNG THỜI GIAN (for 2 hours), còn 'How long ago' (+ Quá khứ đơn) hỏi MỐC THỜI GIAN cách đây bao lâu ('... ago', tương đương 'When'). Trong khi đó, 'How long' cũng có thể hỏi chiều dài vật lý của đồ vật ('How long is this bridge?'), khác với 'How far' hỏi khoảng cách đường đi giữa hai địa điểm.",
+        "formulas": [
+          "How long...? (kéo dài bao lâu)  →  For two hours / For ten years",
+          "How long ago + did + S + V0...? (cách đây bao lâu)  →  Two years ago",
+          "How long is + Vật? (chiều dài vật)  ≠  How far is it from A to B? (khoảng cách địa lý)"
+        ],
+        "examples": [
+          {
+            "en": "How long ago did they build this stone bridge? — About eighty years ago.",
+            "vi": "Họ đã xây cây cầu đá này cách đây bao lâu? — Khoảng tám mươi năm trước."
+          },
+          {
+            "en": "How long is the documentary? — It lasts about fifty minutes.",
+            "vi": "Bộ phim tài liệu dài bao lâu? — Nó kéo dài khoảng năm mươi phút."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng Hiện tại hoàn thành với 'How long ago': 'How long ago have you arrived?' ❌ → đúng: 'How long ago did you arrive?'."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Khi nói bằng động từ 'spend' ở câu hỏi thời gian, cấu trúc là 'How long / How much time did you spend + V-ing?' (người làm chủ ngữ + V-ing), khác với 'How long did it take + O + to V?' (chủ ngữ giả It + to V).",
+      "Trong văn nói, câu trả lời cho 'How long have you lived here?' có thể bỏ 'for' ('Five years'), nhưng trong văn viết chuẩn và bài tập ngữ pháp nên giữ đầy đủ 'For five years'.",
+      "Với câu trả lời có mệnh đề quá khứ đơn sau 'since', vế chính vẫn dùng Hiện tại hoàn thành ('I have worked here since I graduated')."
+    ],
+    "comparisonTable": {
+      "leftLabel": "How long + HTHT (have/has + V3)",
+      "rightLabel": "How long + Quá khứ đơn / How long does it take",
+      "rows": [
+        {
+          "aspect": "Ngữ cảnh dùng",
+          "left": "Trạng thái/hành động bắt đầu trong quá khứ và VẪN TIẾP DIỄN tới nay",
+          "right": "Sự việc đã kết thúc hẳn ở quá khứ hoặc hỏi thời lượng hoàn thành một việc"
+        },
+        {
+          "aspect": "Công thức câu hỏi",
+          "left": "How long have/has + S + V3 / been V-ing?",
+          "right": "How long did + S + V0? | How long does it take + (O) + to V?"
+        },
+        {
+          "aspect": "Từ trả lời điển hình",
+          "left": "for + khoảng thời gian / since + mốc quá khứ",
+          "right": "for + khoảng thời gian / It takes + thời gian + to V"
+        },
+        {
+          "aspect": "Ví dụ",
+          "left": "How long has she taught at this school? — Since 2019.",
+          "right": "How long did it take to fix the roof? — About three hours."
+        }
+      ]
+    },
+    "relatedTopics": [52, 57, 73],
+    "exercises": [
+      {
+        "id": "sent-66-ex1",
+        "type": "multiple-choice",
+        "question": "How long ________ in this coastal town before you moved to the capital? — For six years.",
+        "options": [
+          "have you lived",
+          "did you live",
+          "are you living",
+          "do you live"
+        ],
+        "answer": "did you live",
+        "explanation": "Mệnh đề 'before you moved to the capital' cho thấy việc sống ở thị trấn ven biển ĐÃ CHẤM DỨT trong quá khứ, nên phải chia Quá khứ đơn → 'did you live'. 'have you lived' dùng khi hiện tại vẫn còn sống ở đó; 'are you living' và 'do you live' dùng cho hiện tại."
+      },
+      {
+        "id": "sent-66-ex2",
+        "type": "multiple-choice",
+        "question": "How long ________ your neighbor known how to play the traditional flute? — Since he was twelve.",
+        "options": ["does", "did", "has", "is"],
+        "answer": "has",
+        "explanation": "Câu trả lời 'Since he was twelve' cho thấy kỹ năng này kéo dài từ quá khứ tới hiện tại và động từ chính là 'known' (V3 của 'know') nên phải dùng trợ động từ Hiện tại hoàn thành với chủ ngữ số ít 'your neighbor' → 'has'."
+      },
+      {
+        "id": "sent-66-ex3",
+        "type": "multiple-choice",
+        "question": "How long does it usually take ________ from Da Nang to Hue by regional train?",
+        "options": ["travel", "traveling", "to travel", "traveled"],
+        "answer": "to travel",
+        "explanation": "Cấu trúc cố định hỏi thời gian hoàn thành 'How long does it take + (sb) + to V' bắt buộc dùng nguyên mẫu có 'to' → 'to travel'. Chỉ cấu trúc 'spend + time' mới đi với V-ing."
+      },
+      {
+        "id": "sent-66-ex4",
+        "type": "fill-blank",
+        "question": "How long ________ (ago / since) did your cousin graduate from medical school? — Nearly three years ago.",
+        "answer": "ago",
+        "explanation": "Câu hỏi dùng Quá khứ đơn ('did ... graduate') và câu trả lời là mốc cách đây ba năm ('three years ago') nên dùng cụm hỏi 'How long ago'."
+      },
+      {
+        "id": "sent-66-ex5",
+        "type": "fill-blank",
+        "question": "I have been learning Japanese ________ (for / since) eighteen months, and I can now read simple comics.",
+        "answer": "for",
+        "explanation": "'Eighteen months' là một KHOẢNG thời gian nên phải dùng giới từ 'for' (không dùng 'since', vốn chỉ đi với mốc thời gian cụ thể)."
+      },
+      {
+        "id": "sent-66-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["have", "How", "been", "long", "you", "for", "waiting", "bus", "the"],
+        "answer": "How long have you been waiting for the bus",
+        "explanation": "Cụm hỏi 'How long' + trợ động từ 'have' + chủ ngữ 'you' + 'been waiting' + 'for the bus' (thì Hiện tại hoàn thành tiếp diễn)."
+      }
+    ]
+  },
+  "91": {
+    "id": "91",
+    "titleEn": "How to Form Questions",
+    "titleVi": "Cách đặt câu hỏi",
+    "category": "Câu",
+    "level": "A1-B1",
+    "summary": "Đặt câu hỏi đúng ngữ pháp trong tiếng Anh dựa trên quy tắc QUASM (Question word – Auxiliary – Subject – Main verb) và khả năng nhận diện khi nào KHÔNG cần mượn trợ động từ — đặc biệt là khi từ để hỏi 'Who / What / Which' đóng vai trò làm Chủ ngữ của câu hoặc khi câu có giới từ đi kèm.",
+    "signals": [
+      "Công thức vàng: (Từ để hỏi) + Trợ động từ (do/does/did/be/have/modal) + Chủ ngữ + Động từ chính",
+      "Có 'to be' hoặc Modal (can, will, should) hoặc 'have' (HTHT) → đảo thẳng lên trước S, KHÔNG mượn do/does/did",
+      "Câu hỏi CHỦ NGỮ (Subject Question): Who / What + V(chia thì)? — KHÔNG dùng do/does/did ở câu khẳng định",
+      "Giới từ đi với động từ trong câu hỏi đặt ở cuối câu: Who are you talking to? / What are you looking for?"
+    ],
+    "sections": [
+      {
+        "heading": "1. Quy trình 3 bước đặt câu hỏi chuẩn (Quy tắc đảo và mượn trợ động từ)",
+        "body": "Để chuyển một câu kể sang câu hỏi, hãy nhìn vào động từ của câu đó: Bước 1, xác định xem câu đã có trợ động từ ('am/is/are/was/were', 'have/has/had' trong thì hoàn thành, hoặc modal 'can/must/will/should') hay chưa; nếu CÓ, chỉ cần đảo trợ động từ ĐẦU TIÊN lên trước chủ ngữ. Bước 2, nếu câu chỉ có động từ thường ở Hiện tại đơn hoặc Quá khứ đơn, phải mượn 'do / does / did' đặt trước chủ ngữ và trả động từ chính về dạng nguyên mẫu V0.",
+        "formulas": [
+          "Đã có be / modal / have (HTHT): Aux1 + S + (phần còn lại)?  →  Has she finished yet?",
+          "Động từ thường HTĐ/QKĐ: (Wh-) + do / does / did + S + V0?  →  Where did they stay?"
+        ],
+        "examples": [
+          {
+            "en": "Where did your team hold the photography exhibition last month?",
+            "vi": "Nhóm của bạn đã tổ chức triển lãm ảnh ở đâu vào tháng trước? (mượn 'did' → trả 'held' về nguyên mẫu 'hold')"
+          },
+          {
+            "en": "Why hasn't the delivery truck arrived yet?",
+            "vi": "Tại sao xe giao hàng vẫn chưa tới nơi? (đảo trực tiếp trợ động từ 'hasn't' lên trước chủ ngữ)"
+          }
+        ],
+        "commonMistakes": [
+          "Mượn 'do/does/did' cho câu đã có 'to be' hoặc modal: 'Do you are a student?' → đúng: 'Are you a student?'.",
+          "Quên đưa động từ về V0 sau 'does/did': 'What did she bought?' → đúng: 'What did she buy?'."
+        ]
+      },
+      {
+        "heading": "2. Phân biệt Câu hỏi Chủ ngữ (Subject Question) và Câu hỏi Tân ngữ (Object Question)",
+        "body": "Đây là điểm ngữ pháp cực kỳ dễ sai. Khi từ để hỏi ('Who, What, Which, Whose + N') hỏi về CHỦ NGỮ gây ra hành động (ai làm điều đó?), câu hỏi giữ nguyên trật tự như câu kể khẳng định và KHÔNG mượn 'do / does / did'. Chỉ khi từ để hỏi hỏi về TÂN NGỮ (bạn gặp ai? bạn mua cái gì?) thì mới mượn trợ động từ đảo trước chủ ngữ.",
+        "formulas": [
+          "Hỏi Chủ ngữ: Who / What + V(chia thì, số ít nếu chưa rõ số lượng) + O?  →  Who called you?",
+          "Hỏi Tân ngữ: Who(m) / What + do / does / did + S + V0?  →  Who did you call?"
+        ],
+        "examples": [
+          {
+            "en": "Who designed the school website? — Minh designed it. (Hỏi Chủ ngữ → KHÔNG dùng 'did')",
+            "vi": "Ai đã thiết kế trang web của trường? — Minh đã thiết kế nó."
+          },
+          {
+            "en": "Who did Minh invite to the workshop? — He invited ten classmates. (Hỏi Tân ngữ → dùng 'did')",
+            "vi": "Minh đã mời ai tới buổi hội thảo? — Cậu ấy mời mười bạn cùng lớp."
+          }
+        ],
+        "commonMistakes": [
+          "Mượn 'did/does' khi hỏi chủ ngữ: 'Who did break the window?' ❌ → đúng: 'Who broke the window?'; 'What did happen?' ❌ → đúng: 'What happened?'."
+        ]
+      },
+      {
+        "heading": "3. Vị trí giới từ trong câu hỏi và Hỏi với 'Who / Whom / Whose'",
+        "body": "Khi đặt câu hỏi cho một cụm có giới từ (listen to music, look for keys, talk about a book), trong tiếng Anh tự nhiên ta đặt từ để hỏi ở đầu câu và giữ giới từ ở CUỐI câu hỏi. Trong văn viết cực kỳ trang trọng mới đảo giới từ lên trước 'whom / which'. Ngoài ra, 'Whose + danh từ' dùng để hỏi quyền sở hữu (khác với 'Who's' = Who is / Who has).",
+        "formulas": [
+          "Wh-word + Aux + S + V + Giới từ?  →  What are you looking for?",
+          "Whose + N + Aux / Be + ...?  →  Whose backpack is this?"
+        ],
+        "examples": [
+          {
+            "en": "Who were you chatting with during the lunch break?",
+            "vi": "Bạn đã trò chuyện với ai trong giờ nghỉ trưa thế? (giới từ 'with' đặt cuối câu)"
+          },
+          {
+            "en": "Whose umbrella is leaning against the classroom door?",
+            "vi": "Cái ô của ai đang tựa vào cửa lớp học kia?"
+          }
+        ],
+        "commonMistakes": [
+          "Bỏ quên giới từ cuối câu hỏi với nội động từ: 'What are you listening?' → đúng: 'What are you listening to?'.",
+          "Nhầm 'Whose' (của ai) với 'Who's' (Who is / Who has): 'Who's pen is this?' ❌ → đúng: 'Whose pen is this?'."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Trong câu hỏi chủ ngữ có từ phủ định ('Who didn't bring a pen?', 'What doesn't work?'), ta vẫn phải dùng 'didn't / doesn't' vì câu mang nghĩa phủ định.",
+      "Với động từ chính 'have' mang nghĩa sở hữu/ăn uống ('have a car, have lunch'), ở Hiện tại đơn và Quá khứ đơn phải mượn 'do/does/did' ('What time do you have lunch?'), không đảo 'Have you a car?'.",
+      "Khi câu có nhiều trợ động từ ('will have been waiting'), chỉ đảo trợ động từ ĐẦU TIÊN lên trước chủ ngữ ('Will they have been waiting long?')."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Câu hỏi Chủ ngữ (Subject Question)",
+      "rightLabel": "Câu hỏi Tân ngữ (Object Question)",
+      "rows": [
+        {
+          "aspect": "Thành phần cần hỏi",
+          "left": "Người / vật thực hiện hành động (Chủ ngữ)",
+          "right": "Người / vật chịu tác động (Tân ngữ)"
+        },
+        {
+          "aspect": "Trợ động từ do / does / did",
+          "left": "KHÔNG mượn (trừ câu hỏi phủ định)",
+          "right": "BẮT BUỘC mượn với động từ thường HTĐ/QKĐ"
+        },
+        {
+          "aspect": "Hình thức động từ chính",
+          "left": "Chia thì trực tiếp (thường số ít: wrote, makes, happened)",
+          "right": "Đưa về nguyên mẫu V0 sau do / does / did"
+        },
+        {
+          "aspect": "Ví dụ đối chiếu",
+          "left": "What caused the delay? (Điều gì gây ra sự chậm trễ?)",
+          "right": "What did the storm cause? (Cơn bão đã gây ra điều gì?)"
+        }
+      ]
+    },
+    "relatedTopics": [15, 57, 66, 97],
+    "exercises": [
+      {
+        "id": "sent-91-ex1",
+        "type": "multiple-choice",
+        "question": "________ gave you that helpful tip about organizing irregular verbs?",
+        "options": ["Who", "Who did", "Whom did", "Whose"],
+        "answer": "Who",
+        "explanation": "Từ để hỏi đóng vai trò Chủ ngữ cho hành động 'gave' (Ai đã cho bạn mẹo hay đó?) nên là Câu hỏi Chủ ngữ — KHÔNG mượn 'did' và dùng 'Who' → 'Who gave...'. 'Whom' chỉ làm tân ngữ, 'Whose' hỏi sở hữu."
+      },
+      {
+        "id": "sent-91-ex2",
+        "type": "multiple-choice",
+        "question": "Which music playlist are you listening ________ while sketching your poster?",
+        "options": ["for", "to", "at", "with"],
+        "answer": "to",
+        "explanation": "Cụm động từ đi kèm là 'listen to + danh từ' (lắng nghe cái gì), nên khi đưa 'Which music playlist' lên đầu câu hỏi thì giới từ 'to' đứng ngay sau 'listening'. 'for', 'at' và 'with' không đi với 'listen'."
+      },
+      {
+        "id": "sent-91-ex3",
+        "type": "multiple-choice",
+        "question": "________ canvas tote bag was left on the front bench after the seminar?",
+        "options": ["Who's", "Who", "Whose", "Whom"],
+        "answer": "Whose",
+        "explanation": "Trước danh từ 'canvas tote bag' cần từ để hỏi sở hữu 'Whose' (Túi của ai). 'Who's' là viết tắt của 'Who is / Who has' nên sai ngữ pháp khi đặt trực tiếp trước danh từ."
+      },
+      {
+        "id": "sent-91-ex4",
+        "type": "fill-blank",
+        "question": "What ________ (do) your science teacher usually ask you to bring to the lab?",
+        "answer": "does",
+        "explanation": "Câu hỏi Tân ngữ ở Hiện tại đơn ('usually') với chủ ngữ ngôi thứ 3 số ít 'your science teacher' và động từ thường 'ask' cần mượn trợ động từ 'does'."
+      },
+      {
+        "id": "sent-91-ex5",
+        "type": "fill-blank",
+        "question": "What ________ (happen) near the school gate right after the rain stopped?",
+        "answer": "happened",
+        "explanation": "'What' hỏi về sự việc xảy ra (làm Chủ ngữ) trong ngữ cảnh quá khứ ('stopped'), nên chia thẳng động từ quá khứ đơn 'happened' mà không mượn 'did'."
+      },
+      {
+        "id": "sent-91-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["are", "Who", "waiting", "you", "the", "at", "for", "entrance"],
+        "answer": "Who are you waiting for at the entrance",
+        "explanation": "Câu hỏi Tân ngữ có cụm động từ 'wait for' giữ giới từ 'for' ngay sau động từ 'waiting', theo sau là cụm nơi chốn 'at the entrance'."
+      }
+    ]
+  },
+  "100": {
+    "id": "100",
+    "titleEn": "Causative Sentences",
+    "titleVi": "Câu cầu khiến",
+    "category": "Câu",
+    "level": "A2-B2",
+    "summary": "Câu cầu khiến (Causative Sentences) diễn đạt việc bạn nhờ vả, thuê mướn, thuyết phục, yêu cầu hoặc cho phép người khác thực hiện một hành động thay mình hoặc theo ý mình. Trọng tâm của dạng câu này là nắm đúng cấu trúc chủ động vs. bị động của bốn động từ cốt lõi: 'have, get, make, let'.",
+    "signals": [
+      "Nhờ/giao việc chủ động: S + have + sb + V0  |  S + get + sb + to V0",
+      "Nhờ làm dịch vụ (bị động): S + have / get + something + V3/ed (+ by sb)",
+      "Ép buộc chủ động: S + make + sb + V0  →  Bị động: S + be + made + to V0",
+      "Cho phép: S + let + sb + V0  (= allow / permit + sb + to V0)"
+    ],
+    "sections": [
+      {
+        "heading": "1. Câu cầu khiến chủ động với 'Have, Get, Make, Let'",
+        "body": "Khi nêu rõ NGƯỜI thực hiện hành động (tân ngữ chỉ người), bạn phải phân biệt rạch ròi động từ nào đi với V0 và động từ nào đi với 'to V'. Nhóm 'have, make, let' ở thể chủ động đi trực tiếp với nguyên mẫu không 'to' (V0), trong khi 'get' (cũng như allow, ask, tell, persuade) BẮT BUỘC phải có 'to' trước động từ.",
+        "formulas": [
+          "have + người + V0 (giao việc, nhờ theo vai trò/dịch vụ: I had the mechanic check the brakes.)",
+          "get + người + to V0 (thuyết phục, nhờ vả khéo léo: I got my brother to fix the Wi-Fi.)",
+          "make + người + V0 (bắt buộc / khiến cho: The coach made us run two extra laps.)",
+          "let + người + V0 (cho phép: My parents let me stay up late on Friday.)"
+        ],
+        "examples": [
+          {
+            "en": "Ms. Hoa had her assistant print thirty copies of the grammar handout.",
+            "vi": "Cô Hoa nhờ trợ lý in ba mươi bản tài liệu ngữ pháp. (have + người + V0)"
+          },
+          {
+            "en": "It took an hour, but we finally got our neighbor to lower the speaker volume.",
+            "vi": "Mất cả tiếng đồng hồ nhưng cuối cùng chúng tôi cũng thuyết phục được hàng xóm vặn nhỏ loa lại. (get + người + to V0)"
+          }
+        ],
+        "commonMistakes": [
+          "Quên 'to' sau 'get + người': 'I got my friend help me' → đúng: 'I got my friend to help me'.",
+          "Thêm 'to' sau 'have / make / let' chủ động: 'She made me to rewrite the essay' → đúng: 'She made me rewrite the essay'."
+        ]
+      },
+      {
+        "heading": "2. Câu cầu khiến bị động với 'Have / Get + Something + Done'",
+        "body": "Khi bạn thuê thợ hoặc nhờ dịch vụ làm gì cho mình và muốn nhấn mạnh VÀO ĐỒ VẬT/KẾT QUẢ chứ không quan trọng ai làm, ta dùng cấu trúc bị động 'have / get + vật + V3/ed'. Lưu ý 'have' và 'get' ở dạng bị động này dùng hoàn toàn giống nhau (trong đó 'get' thân mật hơn một chút), và cả hai đều đi với V3/ed. Cấu trúc này còn dùng cho sự cố không may xảy ra với tài sản của ai đó.",
+        "formulas": [
+          "Nhờ dịch vụ: S + have / get + Vật + V3/ed (+ by người làm)",
+          "Sự cố ngoài ý muốn: S + had / got + Vật + V3/ed (She had her bike stolen yesterday.)"
+        ],
+        "examples": [
+          {
+            "en": "I need to have my laptop battery replaced before the new semester starts.",
+            "vi": "Tôi cần mang máy tính đi thay pin trước khi học kỳ mới bắt đầu. (have + something + V3)"
+          },
+          {
+            "en": "Where did you get your hair cut? It looks really neat!",
+            "vi": "Bạn cắt tóc ở đâu thế? Trông gọn gàng thật đấy! (get + something + V3)"
+          }
+        ],
+        "commonMistakes": [
+          "Đặt V3 trước tân ngữ giống thì Hoàn thành: 'I had repaired my watch yesterday' (= tự sửa xong trước lúc khác) khác hẳn 'I had my watch repaired yesterday' (mang ra tiệm nhờ thợ sửa)."
+        ]
+      },
+      {
+        "heading": "3. Bị động của 'Make' và Cấu trúc thay thế của 'Let'",
+        "body": "Dù ở thể chủ động 'make + O + V0' không có 'to', nhưng khi chuyển sang thể bị động thì BẮT BUỘC phải khôi phục lại 'to' ('be made to V0'). Ngược lại, động từ 'let' hầu như KHÔNG chia bị động dạng 'be let'; khi muốn nói 'được phép làm gì' ở bị động, ta đổi sang 'be allowed to V0' hoặc 'be permitted to V0'.",
+        "formulas": [
+          "Chủ động: They made the visitors wait outside.  →  Bị động: The visitors were made to wait outside.",
+          "Chủ động: They let us use dictionaries.  →  Bị động: We were allowed to use dictionaries."
+        ],
+        "examples": [
+          {
+            "en": "All passengers were made to remove their shoes at the security checkpoint.",
+            "vi": "Tất cả hành khách bị yêu cầu cởi giày tại trạm kiểm tra an ninh. (be made + to V)"
+          },
+          {
+            "en": "Students are not allowed to bring open drinks into the computer room.",
+            "vi": "Học sinh không được phép mang đồ uống mở nắp vào phòng máy tính."
+          }
+        ],
+        "commonMistakes": [
+          "Bỏ quên 'to' ở bị động của 'make': 'He was made apologize' → đúng: 'He was made to apologize'.",
+          "Dùng 'were let to go': đúng phải là 'were allowed to go'."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Động từ 'help' có thể đi với cả V0 và 'to V' ('Can you help me carry / to carry these textbooks?').",
+      "Trong cấu trúc 'have / get + something + V3/ed', ở câu phủ định và nghi vấn phải mượn trợ động từ bình thường ('Did you have your eyes checked?', 'I didn't have my house painted' — KHÔNG dùng 'Had you your eyes checked?').",
+      "Phân biệt 'make + O + Adj' (làm cho cái gì trở nên thế nào: 'Music makes me calm') với 'make + O + V0' (ép/khiến ai làm hành động gì: 'The film made me cry')."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Cầu khiến Chủ động (Nhấn mạnh Người làm)",
+      "rightLabel": "Cầu khiến Bị động (Nhấn mạnh Vật / Kết quả)",
+      "rows": [
+        {
+          "aspect": "Với động từ 'have'",
+          "left": "S + have + người + V0 (I had Tom fix the chair.)",
+          "right": "S + have + vật + V3/ed (I had the chair fixed.)"
+        },
+        {
+          "aspect": "Với động từ 'get'",
+          "left": "S + get + người + to V0 (I got Tom to fix the chair.)",
+          "right": "S + get + vật + V3/ed (I got the chair fixed.)"
+        },
+        {
+          "aspect": "Với động từ 'make'",
+          "left": "S + make + người + V0 (She made us wait.)",
+          "right": "S + be + made + to V0 (We were made to wait.)"
+        },
+        {
+          "aspect": "Với động từ 'let'",
+          "left": "S + let + người + V0 (She let us leave early.)",
+          "right": "Dùng 'be allowed to V0' (We were allowed to leave early.)"
+        }
+      ]
+    },
+    "relatedTopics": [2, 6, 14],
+    "exercises": [
+      {
+        "id": "sent-100-ex1",
+        "type": "multiple-choice",
+        "question": "My bicycle tire went flat, so I ________ at a repair shop near the market.",
+        "options": [
+          "had fixed it",
+          "had it fixed",
+          "got it to fix",
+          "made it fix"
+        ],
+        "answer": "had it fixed",
+        "explanation": "Cấu trúc cầu khiến bị động nhờ thợ làm giúp là 'have / get + vật (it) + V3/ed (fixed)' → 'had it fixed'. 'had fixed it' là Quá khứ hoàn thành (tự sửa); 'got it to fix' và 'made it fix' sai dạng V3 sau tân ngữ chỉ vật."
+      },
+      {
+        "id": "sent-100-ex2",
+        "type": "multiple-choice",
+        "question": "After twenty minutes of persuasion, Hoa finally got her brother ________ her set up the tripod.",
+        "options": ["help", "helping", "to help", "helped"],
+        "answer": "to help",
+        "explanation": "Trong câu cầu khiến chủ động, 'get + người (her brother) + to V0' bắt buộc phải có 'to' → 'to help'. Các động từ 'have', 'make', 'let' mới dùng V0."
+      },
+      {
+        "id": "sent-100-ex3",
+        "type": "multiple-choice",
+        "question": "During the rainy outdoor rehearsal, all performers were made ________ inside the hall.",
+        "options": ["move", "moving", "to move", "moved"],
+        "answer": "to move",
+        "explanation": "Khi chuyển động từ 'make' sang thể bị động ('were made'), phải trả lại 'to' trước động từ nguyên mẫu → 'to move'."
+      },
+      {
+        "id": "sent-100-ex4",
+        "type": "fill-blank",
+        "question": "The hotel manager had the receptionist ________ (send) the confirmation email right away.",
+        "answer": "send",
+        "explanation": "Cấu trúc cầu khiến chủ động 'have + người (the receptionist) + V0' dùng nguyên mẫu không 'to' → 'send'."
+      },
+      {
+        "id": "sent-100-ex5",
+        "type": "fill-blank",
+        "question": "Did you have your eyesight ________ (test) at the clinic last month?",
+        "answer": "tested",
+        "explanation": "Cấu trúc cầu khiến bị động 'have + vật (your eyesight) + V3/ed' (đi khám mắt tại phòng khám) cần quá khứ phân từ 'tested'."
+      },
+      {
+        "id": "sent-100-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["painted", "got", "They", "living", "their", "before", "room", "Tet"],
+        "answer": "They got their living room painted before Tet",
+        "explanation": "Cấu trúc cầu khiến bị động 'S (They) + got + vật (their living room) + V3 (painted) + thời gian (before Tet)'."
+      }
+    ]
+  }
+}

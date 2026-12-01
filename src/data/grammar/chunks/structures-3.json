@@ -1,0 +1,2313 @@
+{
+  "18": {
+    "id": "18",
+    "titleEn": "Selected High-Frequency English Structures",
+    "titleVi": "Cách sử dụng một số cấu trúc",
+    "category": "Cấu trúc",
+    "level": "A2-B1",
+    "summary": "Bên cạnh từng cấu trúc đơn lẻ, giao tiếp và bài thi tiếng Anh A2–B1 xoay quanh một số mẫu câu đa dụng có quy tắc chia động từ rất đặc trưng: 'used to V0' vs. 'be/get used to V-ing', lời khuyên mạnh 'had better', sở thích 'would rather', và nhắc nhở 'It is (high) time...'. Nắm chắc nhóm này giúp bạn tránh những lỗi sai kinh điển về V0, V-ing và lùi thì giả định.",
+    "signals": [
+      "Thói quen quá khứ đã bỏ: S + used to + V0  (phủ định: didn't use to V0)",
+      "Quen với việc gì ở hiện tại/quá khứ: S + be / get + used to + V-ing / N",
+      "Lời khuyên cấp bách (nên làm kẻo lỡ): S + had better ('d better) + (not) + V0",
+      "Đã đến lúc phải làm gì: It's (high) time + (for sb) + to V0  |  It's (high) time + S + V2/ed"
+    ],
+    "sections": [
+      {
+        "heading": "1. Phân biệt 'Used to + V0' và 'Be / Get used to + V-ing / N'",
+        "body": "Đây là cặp cấu trúc dễ nhầm nhất vì đều có chữ 'used to'. 'Used to + V0' diễn tả một thói quen hoặc trạng thái từng có trong quá khứ nhưng nay KHÔNG còn nữa ('to' là một phần của động từ nguyên mẫu). Ngược lại, trong 'be used to' (đã quen với) và 'get used to' (đang tập làm quen với), chữ 'to' là GIỚI TỪ nên theo sau bắt buộc là Danh từ hoặc V-ing.",
+        "formulas": [
+          "Quá khứ đã chấm dứt: S + used to + V0  |  S + didn't use to + V0  |  Did + S + use to + V0?",
+          "Sự quen thuộc: S + am/is/are/was/were + used to + N / V-ing",
+          "Quá trình thích nghi: S + get / got + used to + N / V-ing"
+        ],
+        "examples": [
+          {
+            "en": "I used to skip breakfast in high school, but now I eat early every morning.",
+            "vi": "Tôi từng hay bỏ bữa sáng hồi cấp ba, nhưng giờ sáng nào tôi cũng ăn sớm. (thói quen đã bỏ → V0)"
+          },
+          {
+            "en": "After two weeks in Da Lat, she quickly got used to waking up in chilly weather.",
+            "vi": "Sau hai tuần ở Đà Lạt, cô ấy nhanh chóng quen với việc thức dậy trong tiết trời se lạnh. (quen dần → V-ing)"
+          }
+        ],
+        "commonMistakes": [
+          "Dùng V0 sau 'be used to': 'He is used to live in a big city' ❌ → đúng: 'He is used to living in a big city' ✓.",
+          "Viết thừa chữ 'd' trong câu phủ định/nghi vấn của 'used to': 'Did you used to swim?' ❌ → đúng: 'Did you use to swim?' ✓."
+        ]
+      },
+      {
+        "heading": "2. Lời khuyên mạnh 'Had better' và Ưu tiên 'Would rather'",
+        "body": "'Had better' (viết tắt là 'd better) mang nghĩa 'tốt hơn hết là nên làm gì ngay', thường hàm ý có hậu quả xấu nếu không làm, và LUÔN đi với V0 (phủ định đặt 'not' sau 'better': 'had better not + V0'). Trong khi đó, 'would rather' (thà / thích ... hơn) diễn đạt sự lựa chọn cá nhân: dùng V0 khi chỉ có 1 chủ ngữ ('would rather + V0 + than + V0'), và lùi về V2/ed khi muốn NGƯỜI KHÁC làm gì ('would rather + S2 + V2/ed').",
+        "formulas": [
+          "Lời khuyên mạnh: S + had better ('d better) + (not) + V0  (KHÔNG dùng 'to V' ❌)",
+          "Tự chọn (1 chủ ngữ): S + would rather ('d rather) + (not) + V0 (+ than + V0)",
+          "Mong người khác làm (2 chủ ngữ): S1 + would rather + S2 + V2/ed (quá khứ giả định)"
+        ],
+        "examples": [
+          {
+            "en": "You'd better take a raincoat; the sky looks dark and windy.",
+            "vi": "Bạn tốt hơn hết nên mang áo mưa đi; trời trông tối sầm và nhiều gió rồi đấy."
+          },
+          {
+            "en": "I would rather review flashcards for fifteen minutes than cram for two hours.",
+            "vi": "Tôi thà ôn thẻ từ vựng 15 phút mỗi ngày còn hơn học nhồi nhét suốt hai tiếng."
+          }
+        ],
+        "commonMistakes": [
+          "Nhầm ''d' của 'had better' với 'would better', hoặc thêm 'to' vào sau: 'You had better to leave now' ❌ → đúng: 'You had better leave now' ✓.",
+          "Dùng 'than' sai với 'prefer': lưu ý 'prefer V-ing TO V-ing', còn 'would rather V0 THAN V0'."
+        ]
+      },
+      {
+        "heading": "3. Cấu trúc 'It is (high / about) time...' và 'It takes...'",
+        "body": "Khi muốn nói 'Đã đến lúc ai đó phải làm gì rồi' với sắc thái nhắc nhở nhẹ vì việc đó hơi muộn, ta dùng 'It's (high) time + S + V2/ed' (dù nói về hiện tại vẫn chia động từ lùi về Quá khứ đơn!). Nếu chỉ nêu chung chung không nhấn mạnh sự chậm trễ, dùng 'It's time (for sb) to V0'. Ngoài ra, để nói mất bao lâu để làm gì, dùng 'It takes / took + (sb) + thời gian + to V0' (xem thêm đối chiếu ngắn với 'waste time' ở bài 41).",
+        "formulas": [
+          "It is (high / about) time + S + V2/ed  (nhắc nhở đã đến lúc phải làm ngay)",
+          "It is time + (for sb) + to V0  (đã tới giờ làm gì)",
+          "It takes / took + (sb) + khoảng thời gian + to V0  (mất bao lâu để làm gì)"
+        ],
+        "examples": [
+          {
+            "en": "It is high time we upgraded the noisy classroom speakers before the listening exam.",
+            "vi": "Đã đến lúc chúng ta phải nâng cấp bộ loa lớp học bị rè trước kỳ thi nghe rồi đấy. (giả định V2 'upgraded')"
+          },
+          {
+            "en": "It takes about twenty minutes by bicycle to reach the riverside library.",
+            "vi": "Đi xe đạp tới thư viện ven sông mất khoảng hai mươi phút."
+          }
+        ],
+        "commonMistakes": [
+          "Chia Hiện tại đơn sau 'It's high time + S': 'It's high time you go to bed' ❌ → chuẩn thi cử: 'It's high time you went to bed' ✓."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Lưu ý: cả 'had better' lẫn 'would rather' đều viết tắt thành ''d' ('You'd better', 'I'd rather'). Nhận diện bằng từ đi sau: 'better' → 'had', 'rather' → 'would'.",
+      "Trong văn viết trang trọng hoặc tình huống nói về quá khứ, 'would rather + S2 + had + V3/ed' diễn tả sự tiếc nuối việc người khác đã làm trong quá khứ ('I'd rather you hadn't told him').",
+      "'Used to' KHÔNG dùng ở thì hiện tại ('I use to jog every day' ❌) — thói quen hiện tại chỉ dùng thì Hiện tại đơn kèm trạng từ như 'usually'."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Mẫu theo sau bởi V0 / Lùi thì",
+      "rightLabel": "Mẫu theo sau bởi V-ing / to V",
+      "rows": [
+        {
+          "aspect": "Thói quen vs. Quen thuộc",
+          "left": "used to + V0 (từng làm, nay bỏ)",
+          "right": "be / get used to + V-ing / N (đã/đang quen với)"
+        },
+        {
+          "aspect": "Khuyên bảo vs. Sở thích",
+          "left": "had better + (not) V0 | would rather + V0",
+          "right": "prefer + V-ing + to + V-ing | prefer + to V"
+        },
+        {
+          "aspect": "Đã đến lúc...",
+          "left": "It's high time + S + V2/ed (có chủ ngữ)",
+          "right": "It's time + (for sb) + to V0 (không có mệnh đề S)"
+        },
+        {
+          "aspect": "Ví dụ đối chiếu",
+          "left": "She used to drink sweet tea every night.",
+          "right": "She is used to drinking unsweetened tea now."
+        }
+      ]
+    },
+    "relatedTopics": [41, 58, 93],
+    "exercises": [
+      {
+        "id": "struct-18-ex1",
+        "type": "multiple-choice",
+        "question": "After moving to the coastal town, Minh quickly got used to ________ fresh sea air every morning.",
+        "options": ["breathe", "breathing", "to breathe", "breathed"],
+        "answer": "breathing",
+        "explanation": "Trong cấu trúc 'get used to' (làm quen với), 'to' là giới từ nên động từ theo sau bắt buộc chia dạng V-ing → 'breathing'."
+      },
+      {
+        "id": "struct-18-ex2",
+        "type": "multiple-choice",
+        "question": "You had better ________ a spare battery before leaving for the all-day field trip.",
+        "options": ["pack", "to pack", "packing", "packed"],
+        "answer": "pack",
+        "explanation": "Cụm lời khuyên mạnh 'had better' luôn đi trực tiếp với động từ nguyên mẫu không 'to' (V0) → 'pack'."
+      },
+      {
+        "id": "struct-18-ex3",
+        "type": "multiple-choice",
+        "question": "It is high time the school ________ the old wooden desks in Room 204.",
+        "options": ["replaces", "will replace", "replaced", "to replace"],
+        "answer": "replaced",
+        "explanation": "Cấu trúc 'It is high time + S + V2/ed' luôn lùi động từ về Quá khứ đơn giả định dù nói về hiện tại → 'replaced'."
+      },
+      {
+        "id": "struct-18-ex4",
+        "type": "fill-blank",
+        "question": "My grandfather ________ (use) to walk five kilometers to school when he was ten.",
+        "answer": "used",
+        "explanation": "Diễn tả thói quen trong quá khứ không còn ở hiện tại dùng cấu trúc 'used to + V0' → 'used'."
+      },
+      {
+        "id": "struct-18-ex5",
+        "type": "fill-blank",
+        "question": "I would rather ________ (stay) home and read than go out in heavy rain.",
+        "answer": "stay",
+        "explanation": "Khi cùng một chủ ngữ chọn giữa hai hành động với 'would rather ... than ...', cả hai động từ đều ở dạng nguyên mẫu không 'to' → 'stay'."
+      },
+      {
+        "id": "struct-18-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["time", "It", "is", "high", "started", "we", "our", "reviewing", "notes"],
+        "answer": "It is high time we started reviewing our notes",
+        "explanation": "Cấu trúc 'It is high time + S (we) + V2 (started) + V-ing (reviewing our notes)'."
+      }
+    ]
+  },
+  "24": {
+    "id": "24",
+    "titleEn": "Structures with Responsible",
+    "titleVi": "Cấu trúc responsible",
+    "category": "Cấu trúc",
+    "level": "A2-B1",
+    "summary": "Tính từ 'responsible' (chịu trách nhiệm / có trách nhiệm / là nguyên nhân gây ra) đi với giới từ đặc thù: 'responsible FOR' trước công việc hay sự việc, và 'responsible TO' trước cấp trên hoặc người giám sát. Học thuộc cặp giới từ này cùng danh từ 'responsibility' giúp bạn miêu tả vai trò công việc và nguyên nhân sự cố một cách chính xác.",
+    "signals": [
+      "Phụ trách việc gì / Là nguyên nhân gây ra: S + be + responsible FOR + N / V-ing",
+      "Chịu trách nhiệm báo cáo trước ai (cấp trên): S + be + responsible TO + sb",
+      "Danh từ đi kèm: take / accept / have responsibility FOR + N / V-ing",
+      "Trái nghĩa & trạng từ: irresponsible (vô trách nhiệm)  |  act responsibly (hành xử có trách nhiệm)"
+    ],
+    "sections": [
+      {
+        "heading": "1. Phân biệt 'Responsible for' (Việc / Nguyên nhân) và 'Responsible to' (Cấp trên)",
+        "body": "Trong tiếng Anh, giới từ theo sau 'responsible' cho biết bạn đang nói tới NHIỆM VỤ/HẬU QUẢ hay nói tới NGƯỜI QUẢN LÝ. Dùng 'be responsible FOR + Danh từ / V-ing' khi nêu nhiệm vụ bạn phụ trách hoặc nguyên nhân gây ra sự việc nào đó (kể cả thiên tai hay lỗi kỹ thuật). Dùng 'be responsible TO + người/tổ chức' khi nói nhân viên báo cáo và chịu trách nhiệm trực tiếp trước sếp hoặc hội đồng.",
+        "formulas": [
+          "S + be + responsible FOR + N / V-ing  (phụ trách việc gì / gây ra điều gì)",
+          "S + be + responsible TO + người / cơ quan quản lý  (chịu trách nhiệm trước ai)"
+        ],
+        "examples": [
+          {
+            "en": "Lan is responsible for updating the vocabulary quiz bank every Friday afternoon.",
+            "vi": "Lan phụ trách việc cập nhật ngân hàng câu hỏi từ vựng vào mỗi chiều thứ Sáu. (nhiệm vụ → for + V-ing)"
+          },
+          {
+            "en": "All branch managers are directly responsible to the regional director.",
+            "vi": "Tất cả trưởng chi nhánh đều chịu trách nhiệm trực tiếp trước giám đốc khu vực. (báo cáo lên ai → to)"
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'responsible about' hoặc 'responsible of': 'He is responsible of cleaning the lab' ❌ → đúng: 'responsible for cleaning the lab' ✓.",
+          "Dùng 'to V0' ngay sau 'responsible for': 'responsible for update the list' ❌ → sau giới từ 'for' phải là V-ing ('updating')."
+        ]
+      },
+      {
+        "heading": "2. Nghĩa thứ hai: 'Là nguyên nhân gây ra' và Vị trí tính từ 'Responsible'",
+        "body": "Ngoài nghĩa tích cực là 'phụ trách', cấu trúc 'be responsible for' còn dùng cho sự vật/hiện tượng mang nghĩa 'là nguyên nhân dẫn đến' (thường gặp trong bài đọc môi trường, thời tiết, giao thông). Ngoài ra, chú ý vị trí tính từ: đứng TRƯỚC danh từ ('a responsible student' = học sinh có tinh thần trách nhiệm), nhưng đứng SAU danh từ khi chỉ 'người gây ra / người phụ trách vụ việc đó' ('the person responsible').",
+        "formulas": [
+          "Nguyên nhân: Heavy rainfall was responsible for the delayed ferry.",
+          "a responsible person (người chín chắn)  ≠  the person responsible (người phụ trách / thủ phạm vụ này)"
+        ],
+        "examples": [
+          {
+            "en": "Sudden coastal gusts were responsible for knocking over several market umbrellas.",
+            "vi": "Những cơn gió giật ven biển bất ngờ là nguyên nhân làm đổ nhiều chiếc ô ở khu chợ."
+          },
+          {
+            "en": "Please contact the coordinator responsible if any audio file fails to play.",
+            "vi": "Vui lòng liên hệ điều phối viên phụ trách nếu có tệp âm thanh nào không phát được."
+          }
+        ],
+        "commonMistakes": [
+          "Nhầm nghĩa của 'the responsible driver' (người lái xe có ý thức) với 'the driver responsible' (tài xế gây ra/chịu trách nhiệm về vụ việc)."
+        ]
+      },
+      {
+        "heading": "3. Họ từ: 'Responsibility', 'Irresponsible' và 'Responsibly'",
+        "body": "Khi viết lại câu từ tính từ 'responsible' sang danh từ 'responsibility', ta thường kết hợp với các động từ cố định (collocations) như 'take responsibility for' (nhận trách nhiệm), 'have a responsibility to V0' (có bổn phận phải làm gì) hoặc 'share responsibility'. Tiền tố phủ định của từ này là 'ir-' ('irresponsible' — chú ý có hai chữ 'r'!).",
+        "formulas": [
+          "S + be + responsible for + V-ing  ⇔  S + take(s) / have / bear(s) responsibility for + V-ing",
+          "It is + sb's + responsibility + to V0  (Đó là trách nhiệm của ai để làm gì)"
+        ],
+        "examples": [
+          {
+            "en": "Team leaders must take full responsibility for checking the safety kit before departure.",
+            "vi": "Trưởng nhóm phải chịu hoàn toàn trách nhiệm kiểm tra bộ dụng cụ an toàn trước khi khởi hành."
+          },
+          {
+            "en": "Leaving the campfire unattended in dry weather was completely irresponsible.",
+            "vi": "Việc bỏ mặc đống lửa trại không người trông coi giữa trời khô hanh là hoàn toàn vô trách nhiệm."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng tiền tố sai 'unresponsible' ❌ hoặc viết thiếu một chữ 'r' ('iresponsible' ❌) → đúng: 'irresponsible' ✓."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Khi dùng danh từ 'responsibility', có thể nối với 'to V0' nếu mang nghĩa bổn phận ('Parents have a responsibility to guide their children'), còn nếu nối bằng giới từ 'for' thì theo sau luôn là N hoặc V-ing ('responsibility for guiding').",
+      "Các cụm đồng nghĩa hay gặp ở trình độ B1: 'be in charge of + N/V-ing' (phụ trách) = 'be responsible for + N/V-ing'.",
+      "Trong văn nói lịch sự, có thể kết hợp cả hai giới từ trong một câu: 'The IT intern is responsible to the head teacher for maintaining the tablets' (chịu trách nhiệm trước ai về việc gì)."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Responsible FOR / TO",
+      "rightLabel": "Responsibility & Cụm tương đương",
+      "rows": [
+        {
+          "aspect": "Với công việc / nguyên nhân",
+          "left": "be responsible FOR + N / V-ing",
+          "right": "be in charge OF + N / V-ing  |  take responsibility FOR"
+        },
+        {
+          "aspect": "Với cấp trên / người quản lý",
+          "left": "be responsible TO + sb (báo cáo lên ai)",
+          "right": "report TO + sb"
+        },
+        {
+          "aspect": "Vị trí tính từ",
+          "left": "a responsible student (tính cách có trách nhiệm)",
+          "right": "the person responsible (người đứng ra chịu trách nhiệm việc đó)"
+        },
+        {
+          "aspect": "Ví dụ đối chiếu",
+          "left": "Minh is responsible for locking the lab.",
+          "right": "It is Minh's responsibility to lock the lab."
+        }
+      ]
+    },
+    "relatedTopics": [76, 45, 93],
+    "exercises": [
+      {
+        "id": "struct-24-ex1",
+        "type": "multiple-choice",
+        "question": "Lan is responsible ________ updating the vocabulary quiz bank every Friday afternoon.",
+        "options": ["to", "for", "of", "about"],
+        "answer": "for",
+        "explanation": "Phụ trách một nhiệm vụ hay công việc ('updating...') luôn dùng 'be responsible FOR + V-ing/N' → 'for'. Không dùng 'of' hay 'about'; 'to' chỉ dùng trước cấp trên."
+      },
+      {
+        "id": "struct-24-ex2",
+        "type": "multiple-choice",
+        "question": "All regional store managers are directly responsible ________ the company director.",
+        "options": ["for", "with", "to", "at"],
+        "answer": "to",
+        "explanation": "Diễn tả việc phải báo cáo và chịu trách nhiệm trước cấp trên ('the company director') dùng giới từ 'to' → 'responsible to'."
+      },
+      {
+        "id": "struct-24-ex3",
+        "type": "multiple-choice",
+        "question": "Team leaders must take full ________ for checking the first-aid kit before the hike.",
+        "options": ["responsible", "responsibly", "responsibility", "irresponsible"],
+        "answer": "responsibility",
+        "explanation": "Sau động từ 'take' và tính từ 'full' cần một danh từ → 'responsibility' (take responsibility for = nhận trách nhiệm về)."
+      },
+      {
+        "id": "struct-24-ex4",
+        "type": "fill-blank",
+        "question": "Sudden coastal winds were responsible ________ (for / to) knocking over two tents.",
+        "answer": "for",
+        "explanation": "Khi mang nghĩa 'là nguyên nhân gây ra sự việc gì' ('knocking over two tents'), vẫn dùng giới từ 'for' → 'responsible for'."
+      },
+      {
+        "id": "struct-24-ex5",
+        "type": "fill-blank",
+        "question": "Leaving the campfire burning unattended in dry weather was completely ________ (responsible / irresponsible).",
+        "answer": "irresponsible",
+        "explanation": "Ngữ cảnh chê trách hành động nguy hiểm ('bỏ mặc lửa trại giữa trời khô') đòi hỏi tính từ trái nghĩa → 'irresponsible'."
+      },
+      {
+        "id": "struct-24-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["is", "She", "organizing", "responsible", "weekly", "the", "for", "club", "reading"],
+        "answer": "She is responsible for organizing the weekly reading club",
+        "explanation": "Cấu trúc 'S (She) + is responsible for + V-ing (organizing) + cụm danh từ (the weekly reading club)'."
+      }
+    ]
+  },
+  "25": {
+    "id": "25",
+    "titleEn": "Structures with Demand",
+    "titleVi": "Cấu trúc demand",
+    "category": "Cấu trúc",
+    "level": "A2-B1",
+    "summary": "Từ 'demand' vừa là động từ (đòi hỏi, yêu cầu một cách kiên quyết) vừa là danh từ (nhu cầu, yêu cầu). Khi làm động từ, người học cần chú ý tuyệt đối KHÔNG dùng cấu trúc 'demand + sb + to V0' ❌; thay vào đó phải dùng mệnh đề giả định 'demand + that + S + (should) + V0' hoặc 'demand + to V0' khi chính chủ ngữ đòi tự làm.",
+    "signals": [
+      "Đòi hỏi cái gì từ ai (Động từ): S + demand + sth + FROM / OF + sb  (KHÔNG thêm 'for' sau động từ 'demand' ❌)",
+      "Chính chủ ngữ đòi được làm gì: S + demand + to V0  (He demanded to speak to the manager.)",
+      "Đòi hỏi NGƯỜI KHÁC làm gì: S + demand + that + S2 + (should) + V0  (KHÔNG viết 'demand sb to V' ❌)",
+      "Danh từ 'demand': a demand FOR + N  |  in (high) demand (được săn đón)  |  on demand (theo yêu cầu)"
+    ],
+    "sections": [
+      {
+        "heading": "1. Động từ 'Demand': 'demand + N', 'demand + to V0' và Mệnh đề 'that'",
+        "body": "'Demand' diễn tả yêu cầu dứt khoát, mang tính quyền lợi hoặc quy định (mạnh hơn 'ask' và 'request'). Khi đối tượng đòi hỏi là một vật hay câu trả lời, động từ 'demand' đi TRỰC TIẾP với danh từ ('demand an apology', KHÔNG chèn 'for'). Khi người nói đòi quyền tự mình thực hiện việc gì, dùng 'demand + to V0'. Nhưng nếu yêu cầu AI ĐÓ KHÁC làm gì, BẮT BUỘC dùng mệnh đề 'demand + that + S2 + (should) + V0' (động từ giữ nguyên mẫu không chia `-s`!).",
+        "formulas": [
+          "S + demand + Danh từ (+ from / of + sb)",
+          "S + demand + to V0  (đòi được tự làm gì)",
+          "S + demand + that + S2 + (should) + V0  (yêu cầu ai đó làm gì — thức giả định)"
+        ],
+        "examples": [
+          {
+            "en": "The passengers demanded a clear explanation from the station staff after the delay.",
+            "vi": "Các hành khách yêu cầu một lời giải thích rõ ràng từ nhân viên nhà ga sau sự cố trễ chuyến. (không có 'for')"
+          },
+          {
+            "en": "Residents demanded that the town council repair the broken streetlight immediately.",
+            "vi": "Người dân yêu cầu hội đồng thị trấn sửa ngay chiếc đèn đường bị hỏng. (giả định V0 'repair')"
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'demand + sb + to V0': 'The coach demanded us to run faster' ❌ → phải sửa thành 'The coach demanded that we (should) run faster' ✓.",
+          "Thêm 'for' sau động từ 'demand': 'They demanded for a refund' ❌ → đúng: 'They demanded a refund' ✓."
+        ]
+      },
+      {
+        "heading": "2. Danh từ 'Demand': Giới từ 'FOR', 'In demand' và 'On demand'",
+        "body": "Trái với dạng động từ, khi 'demand' là DANH TỪ thì lại cần giới từ 'for' ở phía sau ('demand for + N' = nhu cầu đối với mặt hàng/dịch vụ nào đó). Hai cụm giới từ cố định rất hay xuất hiện trong bài đọc là 'in (high / great) demand' (đang rất được ưa chuộng, hút hàng) và 'on demand' (cung cấp ngay khi người dùng yêu cầu, như video theo yêu cầu).",
+        "formulas": [
+          "a (high / growing) demand FOR + N  (nhu cầu về cái gì)",
+          "be in (high) demand  =  được nhiều người tìm kiếm / cần tới",
+          "on demand  =  theo yêu cầu (bất cứ khi nào cần)"
+        ],
+        "examples": [
+          {
+            "en": "There is a growing demand for bilingual children's books in local bookstores.",
+            "vi": "Nhu cầu đối với sách thiếu nhi song ngữ tại các hiệu sách địa phương ngày càng tăng. (danh từ → dùng 'for')"
+          },
+          {
+            "en": "Skilled bicycle mechanics are always in high demand during the summer touring season.",
+            "vi": "Thợ sửa xe đạp lành nghề luôn rất được săn đón vào mùa du lịch hè."
+          }
+        ],
+        "commonMistakes": [
+          "Nhầm giới từ sau danh từ 'demand': 'demand of clean water' ❌ → chuẩn nhất: 'demand for clean water' ✓."
+        ]
+      },
+      {
+        "heading": "3. Tính từ 'Demanding' và Phân biệt 'Demand' với 'Require / Ask'",
+        "body": "Tính từ 'demanding' (đòi hỏi cao, khắt khe, tốn nhiều công sức) dùng để mô tả công việc ('a demanding schedule') hoặc sếp/giáo viên nghiêm khắc. So về sắc thái: 'ask' mang tính thân mật; 'require' chỉ điều kiện quy định khách quan ('The app requires 50 MB'); còn 'demand' nhấn mạnh thái độ cương quyết, thậm chí gay gắt từ người yêu cầu hoặc đòi hỏi nỗ lực lớn từ một công việc.",
+        "formulas": [
+          "a demanding job / teacher / task = công việc/người đòi hỏi khắt khe",
+          "meet / satisfy the demand(s) (of / for...) = đáp ứng nhu cầu / yêu sách"
+        ],
+        "examples": [
+          {
+            "en": "Training for a half-marathon is physically demanding, so rest days matter.",
+            "vi": "Tập luyện cho giải bán marathon đòi hỏi rất nhiều thể lực, nên những ngày nghỉ ngơi rất quan trọng."
+          },
+          {
+            "en": "The angry customer demanded to speak directly to the store supervisor.",
+            "vi": "Vị khách hàng giận dữ yêu cầu được nói chuyện trực tiếp với quản lý cửa hàng. (chính chủ ngữ đòi tự làm → to speak)"
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'demanded' thay cho 'demanding' khi tả tính chất công việc: 'a demanded job' ❌ → đúng: 'a demanding job' ✓."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Lưu ý phân biệt nhanh: ĐỘNG TỪ 'demand' + tân ngữ trực tiếp ('demand an answer', KHÔNG 'for'); DANH TỪ 'demand' + 'FOR' ('the demand for energy').",
+      "Trong cặp kinh tế học 'supply and demand' (cung và cầu), 'demand' là danh từ không đếm được khi nói chung về sức mua.",
+      "Động từ 'demand' cũng có thể nối với mệnh đề Wh- ('demand to know why / how...') để diễn tả thái độ gặng hỏi quyết liệt."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Động từ 'Demand'",
+      "rightLabel": "Danh từ 'Demand' & Động từ dễ nhầm",
+      "rows": [
+        {
+          "aspect": "Theo sau bởi danh từ",
+          "left": "demand + N (KHÔNG dùng 'for' ❌)",
+          "right": "a demand FOR + N (CÓ dùng 'for' ✓)"
+        },
+        {
+          "aspect": "Yêu cầu người khác làm",
+          "left": "demand that + S + (should) + V0 (KHÔNG 'demand sb to V')",
+          "right": "ask / tell / require + sb + to V0"
+        },
+        {
+          "aspect": "Chủ ngữ tự làm gì",
+          "left": "demand + to V0 (He demanded to leave.)",
+          "right": "on demand / in high demand (cụm cố định)"
+        },
+        {
+          "aspect": "Ví dụ đối chiếu",
+          "left": "She demanded a full refund from the seller.",
+          "right": "The demand for offline study tools has risen."
+        }
+      ]
+    },
+    "relatedTopics": [8, 42, 46],
+    "exercises": [
+      {
+        "id": "struct-25-ex1",
+        "type": "multiple-choice",
+        "question": "Residents demanded that the town council ________ the broken streetlight near the school gate.",
+        "options": ["repaired", "repair", "to repair", "repairing"],
+        "answer": "repair",
+        "explanation": "Sau 'demand that + S' luôn dùng thức giả định với động từ nguyên mẫu không 'to' (V0), bất chấp 'council' số ít hay động từ chính chia quá khứ → 'repair'."
+      },
+      {
+        "id": "struct-25-ex2",
+        "type": "multiple-choice",
+        "question": "The angry customer demanded ________ directly to the store supervisor.",
+        "options": ["speaking", "speak", "to speak", "to speaking"],
+        "answer": "to speak",
+        "explanation": "Khi chính chủ ngữ đòi quyền được tự thực hiện hành động ('nói chuyện trực tiếp'), ta dùng 'demand + to V0' → 'to speak'."
+      },
+      {
+        "id": "struct-25-ex3",
+        "type": "multiple-choice",
+        "question": "There has been a sharp rise in the demand ________ bilingual pocket dictionaries this semester.",
+        "options": ["to", "with", "for", "at"],
+        "answer": "for",
+        "explanation": "Khi 'demand' đóng vai trò DANH TỪ ('the demand...'), giới từ đi kèm để chỉ đối tượng có nhu cầu là 'for' → 'demand for'."
+      },
+      {
+        "id": "struct-25-ex4",
+        "type": "fill-blank",
+        "question": "Experienced software testers are currently in high ________ (demand / demanding) across tech teams.",
+        "answer": "demand",
+        "explanation": "Cụm cố định mang nghĩa 'rất được săn đón / có nhu cầu cao' là 'in high demand' (cần danh từ 'demand')."
+      },
+      {
+        "id": "struct-25-ex5",
+        "type": "fill-blank",
+        "question": "Teaching twenty lively middle-schoolers is a ________ (demand) job that takes patience.",
+        "answer": "demanding",
+        "explanation": "Trước danh từ 'job' cần tính từ mô tả tính chất công việc đòi hỏi nhiều công sức → 'demanding'."
+      },
+      {
+        "id": "struct-25-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["passengers", "The", "explanation", "demanded", "clear", "a", "the", "from", "staff"],
+        "answer": "The passengers demanded a clear explanation from the staff",
+        "explanation": "Cấu trúc 'The passengers demanded + N (a clear explanation) + from + the staff' (không dùng 'for' sau động từ 'demanded')."
+      }
+    ]
+  },
+  "35": {
+    "id": "35",
+    "titleEn": "Structures with Propose",
+    "titleVi": "Cấu trúc propose",
+    "category": "Cấu trúc",
+    "level": "A2-B1",
+    "summary": "Động từ 'propose' (đề xuất, đề nghị một kế hoạch trang trọng) có cách dùng khác nhau rõ rệt tùy ngữ cảnh: 'propose + V-ing' dùng khi đưa ra sáng kiến hành động chung, 'propose + that + S + (should) + V0' dùng khi kiến nghị ai làm gì, còn 'propose + to V0' mang nghĩa dự định (và 'propose to sb' mang nghĩa cầu hôn!).",
+    "signals": [
+      "Đề xuất một hành động / giải pháp: S + propose + V-ing / Danh từ  (We proposed starting earlier.)",
+      "Kiến nghị một chủ thể thực hiện (giả định): S + propose + that + S2 + (should) + V0",
+      "Dự định làm gì (trang trọng): S + propose + to V0  (How do you propose to solve this?)",
+      "Cầu hôn ai: propose TO + sb  |  Danh từ: make a proposal (+ for / to V0)"
+    ],
+    "sections": [
+      {
+        "heading": "1. 'Propose + V-ing' (Đề xuất) vs. 'Propose + to V0' (Dự định)",
+        "body": "Giống 'suggest', khi bạn đưa ra một ý tưởng hay phương án để cả nhóm cân nhắc ('Tôi đề xuất dời buổi họp sang thứ Sáu'), hãy dùng 'propose + V-ing' hoặc 'propose + Cụm danh từ'. Còn mẫu 'propose + to V0' ít mang nghĩa 'gợi ý người khác' mà thường mang nghĩa trang trọng là 'dự tính / dự định sẽ làm gì' ('We propose to open a second branch next year'). Tuyệt đối KHÔNG viết 'propose + sb + to V0' ❌.",
+        "formulas": [
+          "Đề xuất ý tưởng chung: S + propose + V-ing / Cụm danh từ",
+          "Dự tính sẽ làm (trang trọng): S + propose + to V0",
+          "SAI ❌: He proposed us to leave early."
+        ],
+        "examples": [
+          {
+            "en": "The committee proposed holding the science fair outdoors instead of inside the gym.",
+            "vi": "Ban tổ chức đã đề xuất tổ chức hội chợ khoa học ngoài trời thay vì trong nhà thi đấu. (đề xuất phương án → V-ing)"
+          },
+          {
+            "en": "How do you propose to reduce paper waste in our school library?",
+            "vi": "Bạn dự tính sẽ giảm rác thải giấy trong thư viện trường bằng cách nào? (dự định thực hiện → to V0)"
+          }
+        ],
+        "commonMistakes": [
+          "Nhồi tân ngữ người vào giữa: 'She proposed me to take a break' ❌ → phải chuyển sang mệnh đề 'that': 'She proposed that I (should) take a break' ✓."
+        ]
+      },
+      {
+        "heading": "2. Thức giả định 'Propose + that + S + (should) + V0'",
+        "body": "Trong các cuộc họp, báo cáo hoặc bài thi chuẩn, khi muốn nêu đích danh NGƯỜI/ĐƠN VỊ nào thực hiện đề xuất, ta dùng mệnh đề 'that' với động từ ở dạng nguyên mẫu không 'to' (V0) (có thể chèn 'should' vào trước V0). Chú ý động từ trong mệnh đề 'that' không chia '-s' theo ngôi số ít và không lùi về quá khứ.",
+        "formulas": [
+          "S + propose(s)/proposed + that + S2 + (should) + V0",
+          "Bị động thường gặp: It was proposed that + S + (should) + V0"
+        ],
+        "examples": [
+          {
+            "en": "Minh proposed that the study group meet twice a week before finals.",
+            "vi": "Minh đề xuất nhóm học tập nên gặp nhau hai lần một tuần trước kỳ thi cuối kỳ. (V0 'meet', không thêm '-s')"
+          },
+          {
+            "en": "It was proposed that every new member receive an offline grammar guide.",
+            "vi": "Có đề xuất rằng mỗi thành viên mới đều được nhận một bản hướng dẫn ngữ pháp ngoại tuyến."
+          }
+        ],
+        "commonMistakes": [
+          "Chia động từ thường theo chủ ngữ số ít sau 'propose that': 'She proposed that he arrives at 8' ❌ → chuẩn giả định: 'that he arrive at 8' (hoặc 'should arrive') ✓."
+        ]
+      },
+      {
+        "heading": "3. Nghĩa đặc biệt 'Propose to sb' và Danh từ 'Proposal'",
+        "body": "Đừng bật cười nếu đọc thấy 'He proposed to her on a rainy bridge'! Khi theo sau là giới từ 'to + người', 'propose to someone' hoàn toàn KHÔNG mang nghĩa 'đề xuất với ai' mà có nghĩa cố định là 'cầu hôn ai đó'. Nếu muốn nói 'đề xuất ý kiến với ai', hãy dùng 'propose + sth + to + sb'. Danh từ của 'propose' là 'proposal' (bản đề xuất / lời cầu hôn).",
+        "formulas": [
+          "propose TO sb = cầu hôn ai  |  propose + ý tưởng + TO sb = trình bày đề xuất với ai",
+          "make / submit / accept / reject a proposal (+ for + N / to V0)"
+        ],
+        "examples": [
+          {
+            "en": "The student council submitted a proposal for planting thirty shade trees around the yard.",
+            "vi": "Hội học sinh đã nộp một bản đề xuất về việc trồng ba mươi cây bóng mát quanh sân trường."
+          },
+          {
+            "en": "After five years together, Tuan finally proposed to Mai at sunset.",
+            "vi": "Sau năm năm bên nhau, Tuấn cuối cùng đã cầu hôn Mai lúc hoàng hôn."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'propose sb' trực tiếp khi mang nghĩa cầu hôn: 'He proposed her yesterday' ❌ → phải có 'to': 'He proposed to her' ✓.",
+          "Viết sai danh từ thành 'proposement' ❌ → đúng: 'proposal' ✓."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Nếu câu mang nghĩa cầu hôn thì dùng 'propose to sb', còn nếu nói 'chúc rượu/nâng cốc chúc mừng ai' dùng cụm cố định 'propose a toast (to sb)'.",
+      "So sánh ngắn với 'suggest' (bài 53): cả hai đều dùng '+ V-ing' và '+ that S (should) V0' và đều KHÔNG dùng '+ sb + to V0', nhưng 'propose' trang trọng hơn (dùng trong kế hoạch, cuộc họp) và có thể đi với 'to V0' khi mang nghĩa 'dự định làm gì', trong khi 'suggest' thì KHÔNG dùng 'suggest + to V0' ❌.",
+      "Tính từ 'proposed' đứng trước danh từ mang nghĩa 'được đề xuất / dự kiến' ('the proposed schedule')."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Propose (Trang trọng / Dự định)",
+      "rightLabel": "Suggest (Bài 53) & Lỗi tránh mắc",
+      "rows": [
+        {
+          "aspect": "Đề xuất hành động",
+          "left": "propose + V-ing / N",
+          "right": "suggest + V-ing / N"
+        },
+        {
+          "aspect": "Đi với 'to V0'?",
+          "left": "CÓ (nghĩa: dự định sẽ làm gì)",
+          "right": "KHÔNG (suggest + to V0 là SAI ❌)"
+        },
+        {
+          "aspect": "Có tân ngữ người + to V0?",
+          "left": "KHÔNG (dùng 'propose that + S + V0')",
+          "right": "KHÔNG (dùng 'suggest that + S + V0')"
+        },
+        {
+          "aspect": "Với giới từ 'to + người'",
+          "left": "propose to sb = cầu hôn ai",
+          "right": "suggest sth to sb = gợi ý cái gì cho ai"
+        }
+      ]
+    },
+    "relatedTopics": [53, 8, 42],
+    "exercises": [
+      {
+        "id": "struct-35-ex1",
+        "type": "multiple-choice",
+        "question": "The science club proposed ________ the annual exhibition in the courtyard instead of the small hall.",
+        "options": ["hold", "holding", "to holding", "held"],
+        "answer": "holding",
+        "explanation": "Khi đề xuất một phương án hoặc hoạt động chung cho tập thể, cấu trúc chuẩn là 'propose + V-ing' → 'holding'."
+      },
+      {
+        "id": "struct-35-ex2",
+        "type": "multiple-choice",
+        "question": "Minh proposed that the study group ________ twice a week before final exams.",
+        "options": ["meets", "met", "meet", "to meet"],
+        "answer": "meet",
+        "explanation": "Mệnh đề 'that' theo sau 'propose' dùng thức giả định với động từ nguyên mẫu không 'to' (V0), dù 'the study group' là danh từ số ít và 'proposed' ở quá khứ → 'meet'."
+      },
+      {
+        "id": "struct-35-ex3",
+        "type": "multiple-choice",
+        "question": "The student council submitted a detailed ________ for building a shaded bike shelter.",
+        "options": ["propose", "proposal", "proposing", "proposed"],
+        "answer": "proposal",
+        "explanation": "Sau mạo từ 'a' và tính từ 'detailed' cần một danh từ → 'proposal' (bản đề xuất)."
+      },
+      {
+        "id": "struct-35-ex4",
+        "type": "fill-blank",
+        "question": "How do you propose ________ (reduce) plastic cup waste at the school canteen?",
+        "answer": "to reduce",
+        "explanation": "Câu hỏi 'How do you propose + to V0?' mang nghĩa 'Bạn dự định sẽ làm cách nào để...' → 'to reduce'."
+      },
+      {
+        "id": "struct-35-ex5",
+        "type": "fill-blank",
+        "question": "After five years together, he finally proposed ________ (to / for) his girlfriend on the beach.",
+        "answer": "to",
+        "explanation": "Cụm cố định mang nghĩa 'cầu hôn ai đó' là 'propose to someone' → 'to'."
+      },
+      {
+        "id": "struct-35-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["that", "She", "proposed", "leave", "we", "early", "avoid", "traffic", "to"],
+        "answer": "She proposed that we leave early to avoid traffic",
+        "explanation": "Cấu trúc giả định 'She proposed that + S (we) + V0 (leave) + early + to avoid traffic'."
+      }
+    ]
+  },
+  "37": {
+    "id": "37",
+    "titleEn": "Structures with But For",
+    "titleVi": "Cấu trúc but for",
+    "category": "Cấu trúc",
+    "level": "B1",
+    "summary": "'But for' là cụm giới từ trang trọng nhưng cực kỳ phổ biến trong viết lại câu điều kiện, mang nghĩa 'nếu không có / nếu không nhờ có...' (tương đương 'Without'). Điểm mấu chốt cần nhớ: theo sau 'But for' CHỈ ĐƯỢC LÀ Danh từ, Cụm danh từ hoặc V-ing (tuyệt đối không đặt mệnh đề S + V), và vế còn lại chia theo Câu điều kiện Loại 2 hoặc Loại 3.",
+    "signals": [
+      "But for + Danh từ / Cụm danh từ / V-ing, S + would / could + V0  (trái hiện tại — Điều kiện Loại 2)",
+      "But for + Danh từ / Cụm danh từ / V-ing, S + would / could + have + V3/ed  (trái quá khứ — Điều kiện Loại 3)",
+      "Nghĩa tương đương: But for + N  =  Without + N  =  If it weren't for + N / If it hadn't been for + N",
+      "Vị trí linh hoạt: đứng đầu câu (có dấu phẩy) hoặc đứng ở vế sau của câu"
+    ],
+    "sections": [
+      {
+        "heading": "1. Ý nghĩa, Vị trí và Quy tắc 'Chỉ đi với Danh từ / Cụm danh từ'",
+        "body": "Đừng nhầm chữ 'but' (nhưng) đứng lẻ với cụm cố định 'but for'. 'But for + Danh từ' mang nghĩa phủ định giả định: 'nếu không có sự tồn tại/giúp đỡ/cản trở của điều gì đó'. Vì 'for' là giới từ, theo sau 'but for' KHÔNG bao giờ là một mệnh đề có chủ ngữ và động từ chia thì (S + V). Cụm 'But for + N' thường đứng đầu câu để nhấn mạnh (ngăn cách bằng dấu phẩy), hoặc đặt ở cuối câu để nêu yếu tố cứu vãn tình thế.",
+        "formulas": [
+          "Đầu câu: But for + N / Cụm N, S + would / could (+ not) + V0 / have V3",
+          "Giữa/Cuối câu: S + would / could (+ not) + V0 / have V3 + but for + N / Cụm N"
+        ],
+        "examples": [
+          {
+            "en": "But for your quick reminder, I would have left my passport on the kitchen table.",
+            "vi": "Nếu không nhờ lời nhắc kịp thời của bạn, tôi đã bỏ quên hộ chiếu trên bàn bếp rồi. (đầu câu, quá khứ)"
+          },
+          {
+            "en": "We would be at the top of the hill by now but for the sudden downpour.",
+            "vi": "Bây giờ chúng tôi đã lên tới đỉnh đồi rồi nếu không có trận mưa rào bất chợt. (cuối câu, hiện tại)"
+          }
+        ],
+        "commonMistakes": [
+          "Đặt mệnh đề S + V sau 'but for': 'But for she helped us, we would have failed' ❌ → phải đổi thành cụm danh từ 'But for her help,...' ✓."
+        ]
+      },
+      {
+        "heading": "2. Kết hợp với Câu điều kiện Loại 2 và Loại 3",
+        "body": "Vì 'But for' giả định một thực tế trái ngược (thực tế CÓ sự việc đó, nhưng ta giả sử 'nếu KHÔNG có nó thì sao'), mệnh đề chính đi cùng LUÔN dùng động từ khiếm khuyết giả định 'would / could / might'. Nếu bối cảnh là hiện tại ('right now, today'), dùng Loại 2 ('would + V0'). Nếu bối cảnh là quá khứ ('yesterday, last year'), dùng Loại 3 ('would have + V3/ed').",
+        "formulas": [
+          "Trái với HIỆN TẠI (Loại 2): But for + N, S + would / could + V0  ⇔  If it weren't for + N, ...",
+          "Trái với QUÁ KHỨ (Loại 3): But for + N, S + would / could + have + V3/ed  ⇔  If it hadn't been for + N, ..."
+        ],
+        "examples": [
+          {
+            "en": "But for the noisy construction outside, this reading room would be completely peaceful.",
+            "vi": "Nếu không có công trình ồn ào bên ngoài, phòng đọc này hẳn đã yên tĩnh hoàn toàn rồi. (hiện tại → would be)"
+          },
+          {
+            "en": "But for his uncle's bicycle repair kit, they couldn't have reached the village before dark.",
+            "vi": "Nếu không có bộ đồ sửa xe đạp của chú anh ấy, họ đã không thể tới làng trước khi trời tối. (quá khứ → couldn't have reached)"
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'will' ở mệnh đề chính sau 'But for': 'But for your advice, I will fail' ❌ → sai thì giả định; phải dùng 'would fail' (hoặc 'would have failed')."
+        ]
+      },
+      {
+        "heading": "3. Phân biệt 'But for' với 'If it weren't/hadn't been for', 'Without' và 'Except for'",
+        "body": "Trong các bài viết lại câu, 'But for + N' và 'Without + N' gần như thay thế trực tiếp cho nhau và chuyển đổi 1-1 sang 'If it weren't for + N' (Loại 2) hoặc 'If it hadn't been for + N' (Loại 3). Trong khi đó, 'except for' mang nghĩa 'ngoại trừ chi tiết nhỏ nào đó trong một nhận xét chung' ('The essay was great, except for two spelling slips'), chứ không mang nghĩa điều kiện giả định.",
+        "formulas": [
+          "But for + N  =  Without + N  =  If it weren't for / hadn't been for + N",
+          "Except for + N = Ngoại trừ điểm này ra (không mang nghĩa điều kiện)"
+        ],
+        "examples": [
+          {
+            "en": "If it hadn't been for the lighthouse signal, the fishing boat might have hit the rocks. ⇔ But for the lighthouse signal, ...",
+            "vi": "Nếu không có tín hiệu ngọn hải đăng, chiếc thuyền đánh cá có lẽ đã đâm vào đá ngầm."
+          },
+          {
+            "en": "Your grammar summary is crystal clear, except for one tiny typo on page two.",
+            "vi": "Bản tóm tắt ngữ pháp của bạn rất rõ ràng, ngoại trừ một lỗi gõ chữ nhỏ ở trang hai. (ngoại lệ → except for)"
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'But for' thay cho 'Except for' ở câu trần thuật thường: 'Everyone came but for Minh' ❌ → đúng: 'Everyone came except (for) Minh' ✓."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Nếu biến đổi một câu nhân quả có thật ở quá khứ ('Thanks to your map, we found the trail' hoặc 'Because the road was icy, the bus stopped'), nhớ ĐẢO NGƯỢC phủ định sang khẳng định ở mệnh đề chính khi dùng 'But for': 'But for your map, we wouldn't have found the trail'.",
+      "Trong văn phong trang trọng hơn nữa, 'If it weren't for' có thể đảo ngữ thành 'Were it not for + N', và 'If it hadn't been for' đảo thành 'Had it not been for + N' (tất cả đều đồng nghĩa với 'But for + N').",
+      "Không bao giờ viết 'But for + not + N' vì bản thân 'but for' đã mang nghĩa 'nếu KHÔNG có...' rồi."
+    ],
+    "comparisonTable": {
+      "leftLabel": "But for + N (Điều kiện giả định)",
+      "rightLabel": "If it weren't/hadn't been for & Except for",
+      "rows": [
+        {
+          "aspect": "Thành phần theo sau",
+          "left": "Danh từ / Cụm danh từ / V-ing",
+          "right": "Tương tự (+ N); KHÔNG đi với mệnh đề S + V"
+        },
+        {
+          "aspect": "Ý nghĩa chính",
+          "left": "Nếu không có / Nếu không nhờ có...",
+          "right": "If it weren't for = But for | Except for = ngoại trừ"
+        },
+        {
+          "aspect": "Thì của mệnh đề chính",
+          "left": "would / could + V0 (Loại 2) hoặc have V3 (Loại 3)",
+          "right": "Except for dùng bình thường với mọi thì trần thuật"
+        },
+        {
+          "aspect": "Ví dụ đối chiếu",
+          "left": "But for her help, I wouldn't have finished.",
+          "right": "If it hadn't been for her help, I wouldn't have finished."
+        }
+      ]
+    },
+    "relatedTopics": [59, 72, 10],
+    "exercises": [
+      {
+        "id": "struct-37-ex1",
+        "type": "multiple-choice",
+        "question": "But for ________, our camping team would have gotten lost in the pine forest.",
+        "options": [
+          "the ranger helped us",
+          "the ranger's clear map",
+          "because the ranger helped",
+          "unless the ranger helped"
+        ],
+        "answer": "the ranger's clear map",
+        "explanation": "Sau cụm giới từ 'But for' chỉ được dùng Danh từ hoặc Cụm danh từ → 'the ranger's clear map'. Các phương án còn lại đều chứa mệnh đề hoặc liên từ sai ngữ pháp."
+      },
+      {
+        "id": "struct-37-ex2",
+        "type": "multiple-choice",
+        "question": "But for the noisy street traffic outside, this small study café ________ very peaceful right now.",
+        "options": ["is", "will be", "would be", "would have been"],
+        "answer": "would be",
+        "explanation": "Dấu hiệu 'right now' cho biết tình huống giả định trái với hiện tại (Điều kiện Loại 2) nên mệnh đề chính dùng 'would + V0' → 'would be'."
+      },
+      {
+        "id": "struct-37-ex3",
+        "type": "multiple-choice",
+        "question": "________ for the quick action of the lifeguard, the tired swimmer could have been in serious danger.",
+        "options": ["Except", "But", "As", "Due"],
+        "answer": "But",
+        "explanation": "Cụm cố định mang nghĩa điều kiện giả định quá khứ ('nếu không nhờ hành động kịp thời...') đi với 'could have been' là 'But for' → 'But'."
+      },
+      {
+        "id": "struct-37-ex4",
+        "type": "fill-blank",
+        "question": "But for her timely loan, I wouldn't ________ (be) able to buy the train ticket yesterday.",
+        "answer": "have been",
+        "explanation": "Trạng từ 'yesterday' xác định giả định trái với quá khứ (Điều kiện Loại 3: 'wouldn't + have + V3') → 'have been'."
+      },
+      {
+        "id": "struct-37-ex5",
+        "type": "fill-blank",
+        "question": "Your pronunciation report is excellent, ________ (but / except) for two minor stress marks.",
+        "answer": "except",
+        "explanation": "Câu nhận xét trần thuật thường mang nghĩa 'ngoại trừ hai lỗi nhỏ' chứ không phải điều kiện giả định → 'except' ('except for')."
+      },
+      {
+        "id": "struct-37-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["your", "But", "support", "for", "would", "we", "failed", "have"],
+        "answer": "But for your support we would have failed",
+        "explanation": "Cụm điều kiện đầu câu 'But for your support' + mệnh đề chính Loại 3 'we would have failed'."
+      }
+    ]
+  },
+  "42": {
+    "id": "42",
+    "titleEn": "Structures with Request",
+    "titleVi": "Cấu trúc request",
+    "category": "Cấu trúc",
+    "level": "A2-B1",
+    "summary": "Từ 'request' (yêu cầu, thỉnh cầu một cách lịch sự và trang trọng) xuất hiện dày đặc trong thông báo công cộng, email công việc và hướng dẫn. Cặp bẫy quan trọng nhất là: động từ 'request' đi TRỰC TIẾP với tân ngữ (KHÔNG thêm 'for'), nhưng danh từ 'a request' lại đi với 'FOR'; đồng thời phân biệt dạng 'request + sb + to V0' với 'request + that + S + (should) + V0'.",
+    "signals": [
+      "Động từ + Vật: S + request + N (+ from sb)  (KHÔNG viết 'request for + N' ❌)",
+      "Động từ + Người (thường ở bị động): request + sb + (not) + to V0  |  Visitors are requested not to...",
+      "Động từ + Mệnh đề: request + that + S + (should) + V0  (thức giả định)",
+      "Danh từ 'request': a request FOR + N  |  on request (khi được yêu cầu)  |  at someone's request"
+    ],
+    "sections": [
+      {
+        "heading": "1. Động từ 'Request': Với Danh từ, 'to V0' và Mệnh đề 'that'",
+        "body": "Khác với 'ask FOR something', động từ 'request' là ngoại động từ đi thẳng với danh từ ('request permission', 'request a receipt') mà KHÔNG cần 'for'. Khi yêu cầu một người hay nhóm người làm (hoặc không làm) điều gì một cách lịch sự theo nội quy, ta dùng 'request + O + (not) to V0' (rất phổ biến ở bị động: 'Guests are requested to check out before noon') hoặc dùng mệnh đề giả định 'request that + S + (should) + V0'.",
+        "formulas": [
+          "S + request + Danh từ (+ from sb)  (KHÔNG có 'for' sau động từ 'request' ❌)",
+          "S + request + O(người) + (not) + to V0  ↔  O + be + requested + (not) + to V0",
+          "S + request + that + S2 + (should) + V0"
+        ],
+        "examples": [
+          {
+            "en": "Library visitors are kindly requested not to bring open drinks near the computers.",
+            "vi": "Khách tới thư viện được trân trọng đề nghị không mang đồ uống mở nắp lại gần máy tính. (bị động + not to V0)"
+          },
+          {
+            "en": "The coordinator requested that every speaker send their slides two days early.",
+            "vi": "Điều phối viên yêu cầu mỗi diễn giả gửi trước trang trình chiếu hai ngày. (giả định V0 'send')"
+          }
+        ],
+        "commonMistakes": [
+          "Thêm 'for' sau động từ 'request': 'She requested for a quiet room' ❌ → đúng: 'She requested a quiet room' ✓.",
+          "Quên 'to' ở dạng bị động: 'Passengers are requested fasten seatbelts' ❌ → đúng: 'are requested to fasten' ✓."
+        ]
+      },
+      {
+        "heading": "2. Danh từ 'Request' và các cụm giới từ 'on request', 'at the request of'",
+        "body": "Khi 'request' đóng vai trò DANH TỪ, mọi thứ đảo ngược với dạng động từ: danh từ 'a request' BẮT BUỘC dùng giới từ 'for' trước thứ được yêu cầu ('a request for information'). Ngoài ra, hai cụm cố định cực kỳ hay gặp trên biển báo, thực đơn và thư từ là 'on request' (cung cấp theo yêu cầu) và 'at someone's request / at the request of sb' (theo yêu cầu của ai đó).",
+        "formulas": [
+          "make / submit / approve / refuse + a request FOR + N / to V0",
+          "available on request = có sẵn khi bạn hỏi yêu cầu",
+          "at + sb's + request  =  at the request of + sb  (theo đề nghị của ai)"
+        ],
+        "examples": [
+          {
+            "en": "Extra pillows and baby chairs are available on request at the reception desk.",
+            "vi": "Gối thêm và ghế cho em bé luôn sẵn có theo yêu cầu tại quầy lễ tân."
+          },
+          {
+            "en": "The team submitted a formal request for extending the lab hours before exams.",
+            "vi": "Nhóm đã gửi một đề nghị chính thức về việc kéo dài giờ mở phòng lab trước kỳ thi. (danh từ → dùng 'for')"
+          }
+        ],
+        "commonMistakes": [
+          "Nhầm giới từ trong cụm cố định: 'available in request' hoặc 'by someone's request' ❌ → chuẩn: 'on request' và 'at someone's request' ✓."
+        ]
+      },
+      {
+        "heading": "3. So sánh nhanh 'Request' với 'Ask' và 'Demand'",
+        "body": "Ba động từ cùng nhóm yêu cầu khác nhau ở mức độ trang trọng và quyền lực: 'ask (sb to V / for sth)' dùng tự nhiên nhất trong đời sống hằng ngày; 'request' lịch sự, trang trọng trong email, khách sạn, trường học và có thể dùng trực tiếp 'request sb to V0'; còn 'demand' (bài 25) mang thái độ đòi hỏi quyết liệt và KHÔNG dùng được 'demand sb to V0'.",
+        "formulas": [
+          "Thân mật/Phổ thông: ask sb to V0  |  ask (sb) for sth",
+          "Trang trọng/Lịch sự: request sb to V0  |  request sth (from sb)",
+          "Quyết liệt/Bắt buộc: demand that S (should) V0  |  demand sth (from sb)"
+        ],
+        "examples": [
+          {
+            "en": "Could I ask you for a spare pen? vs. Customers may request a paper receipt at checkout.",
+            "vi": "Tôi mượn bạn một cây bút dự phòng nhé? vs. Khách hàng có thể yêu cầu hóa đơn giấy khi thanh toán."
+          },
+          {
+            "en": "The workshop was moved to Saturday at the request of several working learners.",
+            "vi": "Buổi hội thảo đã được dời sang thứ Bảy theo yêu cầu của nhiều học viên đang đi làm."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'request' cho những việc quá nhỏ nhặt thân mật trong gia đình như xin thêm cơm hoặc mượn cục tẩy bạn thân — khi đó 'ask' tự nhiên hơn nhiều."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Trong email lịch sự, 'I am writing to request + danh từ' rất tự nhiên ('I am writing to request a copy of the schedule'), còn nếu xin phép làm gì hay nhờ ai làm giúp bằng câu hỏi thường dùng 'Could you please...' thay vì 'I request you to...'.",
+      "Chú ý khi đổi từ chủ động sang bị động: KHÔNG nói 'A room was requested for' ❌ (vì động từ 'request' không có 'for'); nói 'A quiet room was requested' ✓.",
+      "'By popular request' là cụm hay gặp trên sân khấu hoặc thực đơn mang nghĩa 'theo nguyện vọng/yêu cầu của số đông khán giả'."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Động từ 'Request'",
+      "rightLabel": "Danh từ 'Request' & So sánh 'Ask / Demand'",
+      "rows": [
+        {
+          "aspect": "Với danh từ đi sau",
+          "left": "request + N (KHÔNG thêm 'for' ❌)",
+          "right": "a request FOR + N (CÓ 'for' ✓) | ask FOR + N"
+        },
+        {
+          "aspect": "Với người thực hiện",
+          "left": "request + sb + (not) to V0 / be requested to V0",
+          "right": "demand KHÔNG dùng 'sb + to V0', chỉ dùng 'that + S + V0'"
+        },
+        {
+          "aspect": "Mệnh đề 'that'",
+          "left": "request + that + S + (should) + V0",
+          "right": "Cùng công thức thức giả định với 'demand / propose'"
+        },
+        {
+          "aspect": "Ví dụ đối chiếu",
+          "left": "Visitors are requested to keep silent.",
+          "right": "Audio guides are provided on request."
+        }
+      ]
+    },
+    "relatedTopics": [25, 35, 8],
+    "exercises": [
+      {
+        "id": "struct-42-ex1",
+        "type": "multiple-choice",
+        "question": "Library visitors are kindly requested ________ open drinks near the computers.",
+        "options": [
+          "not bringing",
+          "not to bring",
+          "don't bring",
+          "to not bringing"
+        ],
+        "answer": "not to bring",
+        "explanation": "Cấu trúc bị động lịch sự 'be requested + (not) + to V0' đặt 'not' ngay trước 'to V0' → 'not to bring'."
+      },
+      {
+        "id": "struct-42-ex2",
+        "type": "multiple-choice",
+        "question": "The hotel guest called the front desk to ________ a quieter room away from the street.",
+        "options": [
+          "request for",
+          "request",
+          "requesting",
+          "request of"
+        ],
+        "answer": "request",
+        "explanation": "Động từ 'request' đi thẳng với danh từ ('a quieter room') và KHÔNG dùng giới từ 'for' hay 'of' theo sau; sau 'to' cần động từ nguyên mẫu → 'request'."
+      },
+      {
+        "id": "struct-42-ex3",
+        "type": "multiple-choice",
+        "question": "Printed transcripts of the audio lessons are available ________ at the student center.",
+        "options": ["in request", "at request", "on request", "for request"],
+        "answer": "on request",
+        "explanation": "Cụm giới từ cố định mang nghĩa 'sẵn có khi có người yêu cầu' là 'on request'."
+      },
+      {
+        "id": "struct-42-ex4",
+        "type": "fill-blank",
+        "question": "The club submitted an official request ________ (for / to) two extra practice rooms.",
+        "answer": "for",
+        "explanation": "Khi 'request' là DANH TỪ ('an official request'), đi theo sau bởi danh từ chỉ thứ được yêu cầu thì dùng giới từ 'for' → 'request for'."
+      },
+      {
+        "id": "struct-42-ex5",
+        "type": "fill-blank",
+        "question": "The coordinator requested that every presenter ________ (test) the microphone beforehand.",
+        "answer": "test",
+        "explanation": "Mệnh đề 'that' sau động từ 'request' chia thức giả định với động từ nguyên mẫu không 'to' (V0) → 'test'."
+      },
+      {
+        "id": "struct-42-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["are", "Guests", "to", "requested", "before", "check", "out", "noon"],
+        "answer": "Guests are requested to check out before noon",
+        "explanation": "Câu bị động trang trọng 'Guests are requested + to V (to check out) + thời gian (before noon)'."
+      }
+    ]
+  },
+  "44": {
+    "id": "44",
+    "titleEn": "Suggestions with Why Don't We / Why Don't You",
+    "titleVi": "Cấu trúc why don't we",
+    "category": "Cấu trúc",
+    "level": "A2",
+    "summary": "Cấu trúc 'Why don't we + V0...?' (Sao chúng ta không... nhỉ?) và 'Why don't you + V0...?' (Sao bạn không thử... nhỉ?) tuy có hình thức câu hỏi phủ định nhưng thực chất là mẫu câu RỦ RÊ và GỢI Ý cực kỳ tự nhiên trong giao tiếp hằng ngày. Lưu ý quan trọng nhất: động từ sau 'Why don't we / Why not' luôn ở dạng nguyên mẫu không 'to' (V0).",
+    "signals": [
+      "Rủ cùng làm (có người nói tham gia): Why don't we + V0...?  (≈ Let's + V0 / Shall we + V0?)",
+      "Gợi ý cho đối phương làm: Why don't you + V0...?  (≈ You could + V0 / How about + V-ing?)",
+      "Dạng rút gọn nhanh: Why not + V0...?  (KHÔNG thêm 'to' trước V0 ❌)",
+      "Cẩn thận bẫy thì: 'Why didn't you + V0?' hỏi lý do quá khứ (Sao lúc đó bạn không...?), KHÔNG phải gợi ý!"
+    ],
+    "sections": [
+      {
+        "heading": "1. Công thức 'Why don't we...?', 'Why don't you...?' và 'Why not...?'",
+        "body": "Dù bắt đầu bằng 'Why' (Tại sao) và có trợ động từ 'don't', hai mẫu câu này KHÔNG đòi hỏi đối phương phải giải thích nguyên nhân, mà dùng để đưa ra lời đề nghị thân thiện. Dùng 'Why don't we + V0...?' khi bạn muốn rủ cả nhóm (gồm cả bản thân mình) cùng làm gì. Dùng 'Why don't you + V0...?' khi bạn mách nước hoặc khuyên bạn mình làm gì. Dạng 'Why not + V0...?' ngắn gọn hơn và dùng được cho cả hai trường hợp.",
+        "formulas": [
+          "Why don't we + V0 + ...?  (Cùng làm nhé?)",
+          "Why don't you + V0 + ...?  (Bạn thử làm ... xem sao?)",
+          "Why not + V0 + ...?  (Sao không ... luôn nhỉ?)"
+        ],
+        "examples": [
+          {
+            "en": "Why don't we stop at the corner bookstore after class to check the new grammar guides?",
+            "vi": "Sao tan học chúng mình không ghé hiệu sách đầu góc phố xem mấy cuốn cẩm nang ngữ pháp mới nhỉ?"
+          },
+          {
+            "en": "If your notes feel messy, why not organize them by topic using color tabs?",
+            "vi": "Nếu ghi chú thấy hơi rối, sao bạn không thử sắp xếp theo chủ đề bằng thẻ màu nhỉ?"
+          }
+        ],
+        "commonMistakes": [
+          "Thêm 'to' hoặc '-ing' sau 'Why don't we / Why not': 'Why don't we to go cycling?' / 'Why not going by bus?' ❌ → đúng: 'Why don't we go cycling?' / 'Why not go by bus?' ✓.",
+          "Dùng 'Why doesn't we' hoặc 'Why don't he': chủ ngữ 'we/you' luôn đi với 'don't' (nếu gợi ý cho ngôi thứ 3 như 'he/she' mới hỏi 'Why doesn't he...?')."
+        ]
+      },
+      {
+        "heading": "2. Chuyển đổi qua lại với 'Let's', 'Shall we' và 'How / What about'",
+        "body": "Trong các bài viết lại câu và câu giao tiếp đáp lại lời đề nghị, 'Why don't we + V0?' thường được viết lại bằng bốn cấu trúc đồng nghĩa dưới đây. Cần chú ý từng mẫu có dấu câu (dấu chấm vs. dấu hỏi) và dạng động từ (V0 vs. V-ing) khác nhau hoàn toàn!",
+        "formulas": [
+          "Why don't we + V0?  ⇔  Shall we + V0?",
+          "⇔  Let's + V0.  (câu trần thuật kết bằng dấu chấm, câu hỏi đuôi là '... , shall we?')",
+          "⇔  How about / What about + V-ing?  |  I suggest + V-ing / that we (should) + V0."
+        ],
+        "examples": [
+          {
+            "en": "Why don't we practice the dialogue once more? ⇔ How about practicing the dialogue once more?",
+            "vi": "Sao chúng ta không tập đoạn hội thoại thêm một lần nữa nhỉ? (đổi sang 'How about' phải dùng V-ing)"
+          },
+          {
+            "en": "A: 'Why don't we take the scenic riverside path?' — B: 'That's a great idea! Let's go.'",
+            "vi": "A: 'Mình đi lối bờ sông cho mát nhé?' — B: 'Ý hay đấy! Đi thôi.'"
+          }
+        ],
+        "commonMistakes": [
+          "Quên đổi sang V-ing khi viết lại thành 'How/What about': 'What about take a break?' ❌ → đúng: 'What about taking a break?' ✓."
+        ]
+      },
+      {
+        "heading": "3. Phân biệt gợi ý ('Why don't...') với trách móc quá khứ ('Why didn't...')",
+        "body": "Chỉ cần đổi 'don't' thành 'didn't', ý nghĩa câu chuyển sang hỏi thật về quá khứ hoặc trách móc nhẹ ('Tại sao hôm qua bạn không gọi cho tôi?'). Ngoài ra, trong câu đáp ngắn đồng tình đầy hứng khởi, ta còn dùng riêng cụm 'Why not!' (= Được quá đi chứ / Sao lại không nhỉ!).",
+        "formulas": [
+          "Gợi ý hiện tại/tương lai: Why don't you try it? (Bạn thử xem!)",
+          "Hỏi/Trách việc quá khứ: Why didn't you tell me earlier? (Sao lúc nãy bạn không nói sớm hơn?)",
+          "Đáp lời tán thành: Why not! / Sounds good! / I'd love to."
+        ],
+        "examples": [
+          {
+            "en": "Why don't you ask Hoa for her biology notes? She writes very clearly.",
+            "vi": "Sao bạn không hỏi mượn Hoa vở ghi sinh học? Bạn ấy viết rất rõ ràng. (lời khuyên)"
+          },
+          {
+            "en": "Why didn't you bring a sweater if you knew the library air-con was freezing?",
+            "vi": "Sao lúc nãy bạn không mang áo len nếu đã biết máy lạnh thư viện rất lạnh? (hỏi việc đã qua)"
+          }
+        ],
+        "commonMistakes": [
+          "Nhầm 'Why not?' (đồng ý ngay: 'Chắc chắn rồi!') với ý tiêu cực 'Không!'."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Khi trả lời từ chối một đề nghị bắt đầu bằng 'Why don't we...?', hãy từ chối khéo kèm lý do thay vì nói 'No' cộc lốc ('I'd love to, but I have to finish my lab report first' hoặc 'Maybe another time').",
+      "Chú ý 'Why not' theo sau luôn là V0 ('Why not start early?'), KHÔNG bao giờ là 'Why not to start' ❌.",
+      "Trong văn nói, câu hỏi 'Why don't you...' nói với giọng xuống/nhẹ là gợi ý thân thiện; nhưng nếu nhấn mạnh từ 'WHY' với giọng bực bội thì đôi khi mang hàm ý phàn nàn ('Why don't you ever listen?')."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Why don't we / Why not (+ V0)",
+      "rightLabel": "Cấu trúc gợi ý tương đương",
+      "rows": [
+        {
+          "aspect": "Dạng động từ theo sau",
+          "left": "V0 (nguyên mẫu không 'to')",
+          "right": "Let's + V0 | Shall we + V0 | How/What about + V-ing"
+        },
+        {
+          "aspect": "Chủ thể hành động",
+          "left": "'we' (cả hai cùng làm) / 'you' (gợi ý cho bạn)",
+          "right": "'Let's / Shall we' luôn bao gồm cả người nói ('chúng ta')"
+        },
+        {
+          "aspect": "Dấu câu chuẩn",
+          "left": "Câu hỏi (kết bằng '?')",
+          "right": "Let's + V0. (dấu chấm) | How about...? (dấu '?')"
+        },
+        {
+          "aspect": "Ví dụ quy đổi",
+          "left": "Why don't we review Unit 5 together?",
+          "right": "How about reviewing Unit 5 together?"
+        }
+      ]
+    },
+    "relatedTopics": [88, 53, 15],
+    "exercises": [
+      {
+        "id": "struct-44-ex1",
+        "type": "multiple-choice",
+        "question": "Why don't we ________ at the riverside café after the speaking club finishes?",
+        "options": ["meeting", "to meet", "meet", "met"],
+        "answer": "meet",
+        "explanation": "Mẫu câu đề xuất 'Why don't we + V0...?' luôn dùng động từ nguyên mẫu không 'to' → 'meet'."
+      },
+      {
+        "id": "struct-44-ex2",
+        "type": "multiple-choice",
+        "question": "If you find these long readings tiring, why not ________ them into ten-minute blocks?",
+        "options": ["split", "splitting", "to split", "splits"],
+        "answer": "split",
+        "explanation": "Sau 'why not' trong câu gợi ý luôn dùng động từ nguyên mẫu không 'to' (V0) → 'split'."
+      },
+      {
+        "id": "struct-44-ex3",
+        "type": "multiple-choice",
+        "question": "A: 'Why don't we invite Tuan to join our weekend quiz team?' — B: '________ He knows tons of idioms!'",
+        "options": [
+          "Because he is busy.",
+          "Sounds great!",
+          "No, I didn't.",
+          "Not at all."
+        ],
+        "answer": "Sounds great!",
+        "explanation": "Vế sau khen Tuấn biết rất nhiều thành ngữ chứng tỏ B tán thành lời rủ → 'Sounds great!'. 'Because...' nhầm câu rủ thành câu hỏi nguyên nhân; 'Not at all' dùng cho 'Would you mind...?'; 'No, I didn't' sai thì."
+      },
+      {
+        "id": "struct-44-ex4",
+        "type": "fill-blank",
+        "question": "Why don't we go by bike? ⇔ How about ________ (go) by bike?",
+        "answer": "going",
+        "explanation": "Khi đổi từ 'Why don't we + V0' sang 'How about...', sau giới từ 'about' phải dùng danh động từ V-ing → 'going'."
+      },
+      {
+        "id": "struct-44-ex5",
+        "type": "fill-blank",
+        "question": "Why ________ (don't / didn't) you bring an umbrella when you saw the dark clouds this morning?",
+        "answer": "didn't",
+        "explanation": "Mệnh đề 'when you saw... this morning' nói về sự việc đã xảy ra trong quá khứ nên dùng câu hỏi quá khứ 'Why didn't you...?' → 'didn't'."
+      },
+      {
+        "id": "struct-44-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["we", "Why", "start", "don't", "project", "our", "early", "tomorrow", "morning"],
+        "answer": "Why don't we start our project early tomorrow morning",
+        "explanation": "Mẫu đề nghị 'Why don't we + V0 (start) + tân ngữ (our project) + trạng ngữ (early tomorrow morning)'."
+      }
+    ]
+  },
+  "46": {
+    "id": "46",
+    "titleEn": "Structures with Need",
+    "titleVi": "Cấu trúc need",
+    "category": "Cấu trúc",
+    "level": "A2-B1",
+    "summary": "'Need' (cần) là một động từ đặc biệt có tới hai bộ quy tắc chia: vừa hoạt động như ĐỘNG TỪ THƯỜNG ('needs to V0', 'don't need to V0'), vừa hoạt động như ĐỘNG TỪ KHIẾM KHUYẾT ở thể phủ định/nghi vấn ('needn't + V0'). Ngoài ra, 'need + V-ing' với chủ ngữ là vật mang nghĩa bị động ('cần được làm gì') rất hay ra thi.",
+    "signals": [
+      "Động từ thường (phổ biến nhất): S + need(s)/needed + to V0  |  S + don't/doesn't/didn't + need + to V0",
+      "Động từ khiếm khuyết (chỉ phủ định/nghi vấn): S + needn't + V0  |  Need + S + V0?  (KHÔNG có 'to', KHÔNG thêm '-s')",
+      "Nghĩa bị động cho vật: S(vật) + need(s) + V-ing  =  S(vật) + need(s) + to be + V3/ed",
+      "Quá khứ phân biệt: didn't need to V0 (không cần nên chưa làm)  ≠  needn't have V3 (đã làm rồi mới thấy thừa)"
+    ],
+    "sections": [
+      {
+        "heading": "1. Hai vai trò: Động từ thường ('need to V0') vs. Động từ khiếm khuyết ('needn't V0')",
+        "body": "Ở câu khẳng định thông thường, 'need' hầu như luôn là ĐỘNG TỪ THƯỜNG: chia '-s/-es' theo chủ ngữ ngôi 3 số ít và phải có 'to' trước động từ sau ('She needs to rest'). Ở câu phủ định và câu hỏi, bạn có hai lựa chọn: dùng trợ động từ như động từ thường ('She doesn't need to hurry') HOẶC dùng như động từ khiếm khuyết ('She needn't hurry' — KHÔNG chia '-s', KHÔNG dùng 'to'). Tuyệt đối KHÔNG trộn hai dạng lại thành 'doesn't need hurry' hay 'needn't to hurry' ❌!",
+        "formulas": [
+          "Động từ thường: S + need(s) + to V0  |  S + don't/doesn't + need + to V0  |  Do/Does + S + need + to V0?",
+          "Khiếm khuyết: S + needn't + V0  |  Need + S + V0?  (không dùng ở câu khẳng định!)"
+        ],
+        "examples": [
+          {
+            "en": "Minh doesn't need to print the worksheet because everyone can read it on the tablet.",
+            "vi": "Minh không cần in phiếu bài tập vì mọi người đều đọc được trên máy tính bảng. (= Minh needn't print...)"
+          },
+          {
+            "en": "You needn't worry about the spelling quiz; we still have two days to review.",
+            "vi": "Bạn không cần lo lắng về bài kiểm tra chính tả đâu; chúng ta vẫn còn hai ngày để ôn. (khiếm khuyết → không 'to')"
+          }
+        ],
+        "commonMistakes": [
+          "Trộn hai cấu trúc với nhau: 'You needn't to bring a dictionary' ❌ → đúng: 'You needn't bring...' hoặc 'You don't need to bring...' ✓.",
+          "Quên chia '-s' ở dạng động từ thường: 'She need to practice more' ❌ → đúng: 'She needs to practice more' ✓."
+        ]
+      },
+      {
+        "heading": "2. Dạng bị động đặc biệt: 'S(vật) + need + V-ing' (= 'need + to be + V3')",
+        "body": "Khi chủ ngữ là ĐỒ VẬT hoặc CÔNG VIỆC không thể tự hành động (như cái xe đạp hỏng, căn phòng bừa bộn, mái tóc dài), để diễn tả 'cái gì đó cần ĐƯỢC sửa/dọn/cắt', ta dùng thẳng 'need + V-ing' (tương tự với 'require' hoặc 'want') mà KHÔNG cần đổi sang 'being V3'! Cách viết này hoàn toàn bằng nghĩa với 'need + to be + V3/ed'.",
+        "formulas": [
+          "S(vật) + need(s)/needed + V-ing  ⇔  S(vật) + need(s)/needed + to be + V3/ed"
+        ],
+        "examples": [
+          {
+            "en": "The bicycle chain looks rusty and really needs oiling before our Sunday ride.",
+            "vi": "Xích xe đạp trông gỉ rồi và thật sự cần được tra dầu trước chuyến đi Chủ nhật. (= needs to be oiled)"
+          },
+          {
+            "en": "Your essay introduction needs checking for punctuation before you hand it in.",
+            "vi": "Phần mở bài luận của bạn cần được kiểm tra dấu câu trước khi nộp."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'to V' chủ động cho chủ ngữ vật: 'My shoes need to wash' ❌ (đôi giày không tự đi giặt được!) → đúng: 'need washing' hoặc 'need to be washed' ✓."
+        ]
+      },
+      {
+        "heading": "3. Phân biệt quá khứ: 'Didn't need to V0' và 'Needn't have V3/ed'",
+        "body": "Hai cấu trúc quá khứ này rất hay kiểm tra ở trình độ B1 (xem thêm liên kết với bài 14 và 45). 'Didn't need to V0' đơn thuần kể lại: việc đó không cần thiết nên người nói THƯỜNG ĐÃ KHÔNG LÀM (hoặc biết trước là khỏi cần làm). Ngược lại, 'needn't have + V3/ed' mang sắc thái tiếc nhẹ: người nói ĐÃ LỠ LÀM XONG RỒI mới phát hiện việc đó thực ra chẳng cần thiết!",
+        "formulas": [
+          "S + didn't need + to V0 = không cần làm (nên đã không làm)",
+          "S + needn't + have + V3/ed = lẽ ra đã không cần làm (nhưng thực tế đã làm rồi)"
+        ],
+        "examples": [
+          {
+            "en": "The café gave us free water, so we didn't need to buy extra bottles.",
+            "vi": "Quán cà phê cho nước miễn phí nên chúng tôi đã không cần phải mua thêm chai nước nào."
+          },
+          {
+            "en": "You needn't have carried three heavy umbrellas — the sky stayed sunny all afternoon!",
+            "vi": "Lẽ ra bạn chẳng cần mang theo ba chiếc ô nặng thế đâu — trời nắng ráo suốt cả buổi chiều mà! (đã lỡ mang rồi)"
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'didn't need to buy' khi thực tế trong câu người đó đã lỡ mua về nhà rồi → lúc đó phải dùng 'needn't have bought'."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Khi 'need' là DANH TỪ, các cụm cực thông dụng gồm 'in need (of sth)' (đang cần, túng thiếu: 'Plants in need of water'), 'There is no need (for sb) to V0' (= It is not necessary to V0), và tục ngữ 'A friend in need is a friend indeed'.",
+      "Trong câu phủ định khiêm tốn như 'Need I fill in this form?', câu trả lời khẳng định lại phải dùng 'Yes, you must' (chứ không nói 'Yes, you need' ❌), còn câu trả lời phủ định dùng 'No, you needn't'.",
+      "Cấu trúc 'S + need + O(người) + to V0' diễn tả bạn cần ai đó giúp mình làm gì ('I need you to double-check these numbers')."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Need (Động từ thường)",
+      "rightLabel": "Needn't (Khiếm khuyết) & Need + V-ing",
+      "rows": [
+        {
+          "aspect": "Khẳng định & Ngôi thứ 3",
+          "left": "She needs to leave early. (có '-s' và 'to')",
+          "right": "KHÔNG dùng khiếm khuyết ở câu khẳng định"
+        },
+        {
+          "aspect": "Phủ định hiện tại",
+          "left": "She doesn't need to leave early.",
+          "right": "She needn't leave early. (không 's', không 'to')"
+        },
+        {
+          "aspect": "Với chủ ngữ là Vật (Bị động)",
+          "left": "The bike needs to be fixed.",
+          "right": "The bike needs fixing. (cùng nghĩa bị động)"
+        },
+        {
+          "aspect": "Không cần trong quá khứ",
+          "left": "didn't need to V0 (đã biết khỏi làm)",
+          "right": "needn't have V3/ed (đã lỡ làm thừa)"
+        }
+      ]
+    },
+    "relatedTopics": [14, 45, 3],
+    "exercises": [
+      {
+        "id": "struct-46-ex1",
+        "type": "multiple-choice",
+        "question": "You ________ worry about the spelling quiz; we still have two full days to review.",
+        "options": ["needn't", "needn't to", "don't need", "aren't need"],
+        "answer": "needn't",
+        "explanation": "Khi dùng dạng khiếm khuyết, 'needn't' đi thẳng với V0 ('worry') mà KHÔNG có 'to'. 'don't need' thiếu 'to'; 'needn't to' thừa 'to'; 'aren't need' sai ngữ pháp."
+      },
+      {
+        "id": "struct-46-ex2",
+        "type": "multiple-choice",
+        "question": "The bicycle chain looks dry and really needs ________ before our Sunday ride.",
+        "options": ["oil", "oiling", "to oil", "be oiled"],
+        "answer": "oiling",
+        "explanation": "Chủ ngữ là đồ vật ('The bicycle chain') mang nghĩa bị động ('cần được tra dầu') nên dùng 'need + V-ing' (= 'needs to be oiled') → 'oiling'."
+      },
+      {
+        "id": "struct-46-ex3",
+        "type": "multiple-choice",
+        "question": "You ________ brought your heavy raincoat — the weather forecast promised clear sunshine all day, and look how dry it is!",
+        "options": [
+          "didn't need to",
+          "needn't have",
+          "needn't",
+          "don't need to have"
+        ],
+        "answer": "needn't have",
+        "explanation": "Động từ phía sau là phân từ 'brought' (V3) và ngữ cảnh cho thấy người nghe ĐÃ LỠ mang áo mưa tới nơi rồi dù không cần → 'needn't have' (+ V3)."
+      },
+      {
+        "id": "struct-46-ex4",
+        "type": "fill-blank",
+        "question": "Every learner ________ (need) to build a small daily habit rather than studying once a week.",
+        "answer": "needs",
+        "explanation": "Trong câu khẳng định, 'need' là động từ thường và chủ ngữ 'Every learner' luôn chia ngôi thứ 3 số ít → 'needs'."
+      },
+      {
+        "id": "struct-46-ex5",
+        "type": "fill-blank",
+        "question": "There is no ________ (need / necessary) to print the tickets; just show the code on your phone.",
+        "answer": "need",
+        "explanation": "Cụm danh từ cố định mang nghĩa 'không cần thiết phải...' là 'There is no need to V0' → 'need' ('necessary' là tính từ không đứng sau 'no' kiểu này)."
+      },
+      {
+        "id": "struct-46-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["garden", "The", "watering", "needs", "every", "evening", "dry", "in", "weather"],
+        "answer": "The garden needs watering every evening in dry weather",
+        "explanation": "Chủ ngữ vật 'The garden' + 'needs + V-ing (watering)' mang nghĩa bị động + cụm thời gian 'every evening in dry weather'."
+      }
+    ]
+  },
+  "48": {
+    "id": "48",
+    "titleEn": "Structures with Appreciate",
+    "titleVi": "Cấu trúc appreciate",
+    "category": "Cấu trúc",
+    "level": "A2-B1",
+    "summary": "Động từ 'appreciate' (cảm kích, trân trọng, đánh giá cao, hoặc thấu hiểu giá trị) cực kỳ phổ biến trong giao tiếp lịch sự và viết email. Điểm quan trọng nhất: 'appreciate' đi với Danh từ hoặc V-ing (KHÔNG dùng 'to V0' ❌), và trong câu nhờ vả 'I would appreciate it if...', BẮT BUỘC phải có tân ngữ giả 'it' trước chữ 'if'.",
+    "signals": [
+      "Trân trọng việc gì: S + appreciate + N / V-ing  (KHÔNG dùng 'to V0' ❌)",
+      "Cảm kích hành động của AI: S + appreciate + tính từ sở hữu (your/his/her) / tân ngữ + V-ing",
+      "Nhờ vả / Đề nghị lịch sự qua email: I would really appreciate IT if + S + V(HTĐ / QKĐ)",
+      "Không nói 'I appreciate you' để cảm ơn việc vừa giúp — hãy nói 'I appreciate it / your help'"
+    ],
+    "sections": [
+      {
+        "heading": "1. 'Appreciate + Danh từ / V-ing' (Tuyệt đối không dùng 'to V0')",
+        "body": "Khi bạn cảm kích ai đó đã làm một việc tốt hoặc đánh giá cao giá trị của một cuốn sách, một khoảng thời gian yên tĩnh, hãy đặt Danh từ, Mệnh đề 'what/how...' hoặc Danh động từ (V-ing) ngay sau 'appreciate'. Nếu muốn nêu rõ AI đã làm việc đó, dùng tính từ sở hữu ('your helping me') trong văn viết chuẩn hoặc đại từ tân ngữ ('you helping me') trong giao tiếp thân mật.",
+        "formulas": [
+          "S + appreciate + Danh từ / (tính từ sở hữu +) V-ing",
+          "S + appreciate + what / how + S2 + V  (trân trọng những gì ai đã làm)"
+        ],
+        "examples": [
+          {
+            "en": "We truly appreciate your taking the time to review our presentation slides.",
+            "vi": "Chúng tôi thật sự cảm kích việc bạn đã dành thời gian xem lại các trang trình chiếu của nhóm. (sở hữu + V-ing)"
+          },
+          {
+            "en": "Only after living abroad did she fully appreciate how comforting home-cooked meals are.",
+            "vi": "Chỉ sau khi sống ở nước ngoài cô ấy mới trân trọng trọn vẹn những bữa cơm nhà ấm áp đến nhường nào."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'to V0' sau 'appreciate': 'I appreciate to receive your reply' ❌ → đúng: 'I appreciate receiving your reply' (hoặc '...your quick reply') ✓.",
+          "Đặt tân ngữ chỉ người trực tiếp sau 'appreciate' để cảm ơn một việc vừa làm: 'Thank you, I really appreciate you' (nghe hơi thiếu tự nhiên/mang nghĩa khác) → đúng: 'I really appreciate it / your help' ✓."
+        ]
+      },
+      {
+        "heading": "2. Mẫu câu vàng trong email: 'I would appreciate it if...'",
+        "body": "Khi viết email hoặc tin nhắn trang trọng để nhờ ai làm giúp việc gì (thay cho 'Please...' hay 'Can you...?'), cấu trúc 'I would appreciate it if...' vừa nhã nhặn vừa chuyên nghiệp. Hãy nhớ hai quy tắc: (1) BẮT BUỘC có chữ 'it' đứng giữa 'appreciate' và 'if'; (2) động từ trong mệnh đề 'if' chia ở Quá khứ đơn (lịch sự cao nhất, như Điều kiện Loại 2) hoặc Hiện tại đơn (phổ biến trong email hằng ngày).",
+        "formulas": [
+          "I / We + would (really / greatly) appreciate IT if + S + could V0 / V2/ed",
+          "Hoặc câu gần gũi hơn: I would appreciate IT if + S + V(Hiện tại đơn)"
+        ],
+        "examples": [
+          {
+            "en": "I would really appreciate it if you could send me the revised worksheet before Friday.",
+            "vi": "Tôi sẽ vô cùng cảm kích nếu bạn có thể gửi cho tôi phiếu bài tập đã chỉnh sửa trước thứ Sáu."
+          },
+          {
+            "en": "We would appreciate it if visitors kept their phones on silent inside the museum.",
+            "vi": "Chúng tôi rất trân trọng nếu quý khách giữ điện thoại ở chế độ im lặng bên trong bảo tàng."
+          }
+        ],
+        "commonMistakes": [
+          "Quên chữ 'it' trước 'if': 'I would appreciate if you let me know' ❌ → lỗi ngữ pháp cực hay mắc! Đúng: 'I would appreciate it if you let me know' ✓."
+        ]
+      },
+      {
+        "heading": "3. Nghĩa mở rộng và Họ từ: 'Appreciation', 'Appreciative'",
+        "body": "Ngoài nghĩa 'cảm kích/biết ơn', 'appreciate' còn có hai nghĩa hữu ích ở trình độ B1: (1) hiểu và nhận ra giá trị nghệ thuật/tình huống ('appreciate classical music', 'appreciate the difficulty'); (2) tăng giá trị theo thời gian (về tài sản/tiền tệ — ngược với 'depreciate'). Danh từ của nó là 'appreciation' (sự trân trọng/cảm kích) đi trong cụm 'show / express appreciation for...', và tính từ là 'appreciative (of)' (biết ơn, trân trọng).",
+        "formulas": [
+          "show / express (one's) appreciation FOR + N  (bày tỏ lòng biết ơn đối với...)",
+          "be appreciative OF + N  (biết trân trọng điều gì)"
+        ],
+        "examples": [
+          {
+            "en": "The students baked small cookies to show their appreciation for the librarian's help.",
+            "vi": "Các học sinh đã nướng những chiếc bánh quy nhỏ để bày tỏ lòng biết ơn đối với sự giúp đỡ của cô thủ thư."
+          },
+          {
+            "en": "The volunteers were deeply appreciative of the warm drinks after cleaning the park.",
+            "vi": "Các tình nguyện viên vô cùng trân trọng những ly nước ấm sau khi dọn dẹp công viên."
+          }
+        ],
+        "commonMistakes": [
+          "Nhầm 'appreciate' với 'thank': nói 'Thank you for your help' ✓, hoặc 'I appreciate your help' ✓; KHÔNG viết 'I appreciate you for your help' ❌."
+        ]
+      }
+    ],
+    "specialCases": [
+      "'Appreciate' là động từ diễn tả nhận thức/cảm xúc nên hầu như KHÔNG chia thì tiếp diễn (*I am appreciating your help* ❌ → dùng 'I really appreciate your help' ✓).",
+      "Nếu câu không dùng 'if' mà là 'when', cũng có thể dùng 'it': 'I always appreciate it when classmates share clear notes'.",
+      "Trong văn viết, chú ý chính tả có hai chữ 'p': 'appreciate' (a-p-p-r-e-c-i-a-t-e)."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Appreciate",
+      "rightLabel": "Thank & Grateful (Từ đồng nghĩa dễ nhầm)",
+      "rows": [
+        {
+          "aspect": "Tân ngữ đi trực tiếp",
+          "left": "appreciate + sth / V-ing / it (KHÔNG dùng 'sb' để cảm ơn việc)",
+          "right": "thank + sb (+ for sth) / be grateful + to sb (+ for sth)"
+        },
+        {
+          "aspect": "Dạng động từ theo sau",
+          "left": "V-ing (appreciate receiving...)",
+          "right": "thank sb FOR + V-ing / grateful FOR + V-ing"
+        },
+        {
+          "aspect": "Câu nhờ vả với 'if'",
+          "left": "I'd appreciate IT if you could... (bắt buộc có 'it')",
+          "right": "I'd be grateful if you could... (không cần 'it')"
+        },
+        {
+          "aspect": "Ví dụ đối chiếu",
+          "left": "I really appreciate your helping me.",
+          "right": "Thank you very much for helping me."
+        }
+      ]
+    },
+    "relatedTopics": [93, 90, 2],
+    "exercises": [
+      {
+        "id": "struct-48-ex1",
+        "type": "multiple-choice",
+        "question": "We truly appreciate ________ the time to proofread our club's newsletter.",
+        "options": [
+          "you to take",
+          "your taking",
+          "to take",
+          "you took"
+        ],
+        "answer": "your taking",
+        "explanation": "Động từ 'appreciate' đi với Danh từ hoặc V-ing (có thể có tính từ sở hữu đứng trước để chỉ người thực hiện) → 'your taking'. 'appreciate' KHÔNG đi với 'to V0'."
+      },
+      {
+        "id": "struct-48-ex2",
+        "type": "multiple-choice",
+        "question": "I would greatly appreciate ________ if you could confirm your attendance by Wednesday.",
+        "options": ["that", "this", "it", "what"],
+        "answer": "it",
+        "explanation": "Cấu trúc nhờ vả lịch sự chuẩn mực là 'would appreciate IT if + S + V...' — bắt buộc phải có tân ngữ giả 'it' trước 'if'."
+      },
+      {
+        "id": "struct-48-ex3",
+        "type": "multiple-choice",
+        "question": "The students brought handmade cards to show their ________ for their mentor's patience.",
+        "options": ["appreciate", "appreciative", "appreciation", "appreciating"],
+        "answer": "appreciation",
+        "explanation": "Sau tính từ sở hữu 'their' trong cụm 'show one's ... for' cần một danh từ → 'appreciation' (lòng biết ơn / sự trân trọng)."
+      },
+      {
+        "id": "struct-48-ex4",
+        "type": "fill-blank",
+        "question": "Thank you for sending the audio link early — I really ________ (appreciate / thank) it!",
+        "answer": "appreciate",
+        "explanation": "Trước đại từ sự việc 'it' (trân trọng điều đó), dùng 'appreciate it'; động từ 'thank' phải đi với người ('thank you')."
+      },
+      {
+        "id": "struct-48-ex5",
+        "type": "fill-blank",
+        "question": "She didn't appreciate ________ (have) to wait forty minutes in line for a cold meal.",
+        "answer": "having",
+        "explanation": "Sau 'appreciate' luôn chia động từ ở dạng danh động từ V-ing (không dùng 'to have') → 'having'."
+      },
+      {
+        "id": "struct-48-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["appreciate", "I", "really", "your", "advice", "helpful", "today"],
+        "answer": "I really appreciate your helpful advice today",
+        "explanation": "Chủ ngữ 'I' + trạng từ 'really' + 'appreciate' + cụm danh từ 'your helpful advice' + 'today'."
+      }
+    ]
+  },
+  "49": {
+    "id": "49",
+    "titleEn": "Structures with Contrary",
+    "titleVi": "Cấu trúc contrary",
+    "category": "Cấu trúc",
+    "level": "B1",
+    "summary": "'Contrary' (trái ngược, đối lập) là từ khóa rất hay gặp trong bài đọc hiểu và viết câu học thuật B1. Người học cần phân biệt rạch ròi ba cụm hay nhầm nhất: cụm giới từ 'Contrary TO + N' (trái với...), trạng từ nối 'On the contrary' (ngược lại hẳn — bác bỏ câu phủ định trước đó), và cụm đứng sau danh từ 'to the contrary' (chứng minh điều ngược lại).",
+    "signals": [
+      "Trái ngược với điều gì (đứng đầu hoặc giữa câu): Contrary TO + N / V-ing / what S + V",
+      "Ngược lại hoàn toàn (nối 2 câu, bác bỏ vế phủ định trước): On the contrary, S + V",
+      "Trái với quy định/lẽ thường: S + be + contrary TO + N (the rules / expectations)",
+      "Chứng minh/nói điều ngược lại: evidence / proof / anything + to the contrary"
+    ],
+    "sections": [
+      {
+        "heading": "1. Cụm giới từ 'Contrary to + Danh từ' (Vị trí và Cách dùng)",
+        "body": "'Contrary to' hoạt động như một cụm giới từ mang nghĩa 'trái với / ngược lại với' (như 'trái với suy nghĩ phổ biến', 'trái với dự báo thời tiết'). Vì 'to' ở đây là giới từ, theo sau nó là Danh từ, Cụm danh từ, V-ing hoặc Mệnh đề danh từ 'what...'. Vị trí phổ biến nhất là đặt ở đầu câu kèm dấu phẩy, hoặc đứng sau động từ 'be' ('Action X is contrary to the rules').",
+        "formulas": [
+          "Đầu câu: Contrary TO + N / what S + V, Mệnh đề chính",
+          "Sau 'to be': S + be + contrary TO + N (trái với luật / quy định / kỳ vọng)"
+        ],
+        "examples": [
+          {
+            "en": "Contrary to the gloomy weather forecast, the sun shone brightly all weekend.",
+            "vi": "Trái với bản tin dự báo thời tiết u ám, mặt trời đã tỏa nắng rực rỡ suốt cuối tuần. (đầu câu + N)"
+          },
+          {
+            "en": "Contrary to what many beginners think, memorizing word lists alone rarely builds fluency.",
+            "vi": "Trái với điều nhiều người mới học nghĩ, việc chỉ học thuộc danh sách từ hiếm khi giúp nói trôi chảy."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng nhầm giới từ 'with' hoặc 'of' sau 'contrary': 'Contrary with my expectation' ❌ → đúng: 'Contrary to my expectation' ✓.",
+          "Quên 'to' khi đặt đầu câu: 'Contrary the plan, we left early' ❌ → thiếu 'to' ('Contrary to the plan...')."
+        ]
+      },
+      {
+        "heading": "2. Trạng từ nối 'On the contrary' vs. 'In contrast' / 'On the other hand'",
+        "body": "'On the contrary' (ngược lại hẳn!) là một cụm trạng từ nối độc lập đứng đầu câu thứ hai (theo sau bởi dấu phẩy) hoặc sau dấu chấm phẩy (;). Điểm đặc biệt quan trọng: ta dùng 'On the contrary' để PHỦ NHẬN một ý vừa nêu (thường là câu phủ định trước đó) và khẳng định điều đối lập hoàn toàn cho CÙNG MỘT ĐỐI TƯỢNG. Đừng dùng 'On the contrary' chỉ để so sánh hai đối tượng khác nhau (lúc đó hãy dùng 'In contrast' hoặc 'While')!",
+        "formulas": [
+          "Phủ định ý trước, khẳng định chiều ngược lại: Câu 1 (phủ định). On the contrary, Câu 2 (trái ngược hẳn).",
+          "So sánh 2 vật/người khác nhau: Dùng 'In contrast,' hoặc 'On the other hand,' (KHÔNG dùng 'On the contrary' ❌)"
+        ],
+        "examples": [
+          {
+            "en": "The grammar test wasn't boring at all; on the contrary, the short dialogues made it fun.",
+            "vi": "Bài kiểm tra ngữ pháp chẳng chán chút nào; ngược lại hẳn, các đoạn hội thoại ngắn khiến nó rất thú vị."
+          },
+          {
+            "en": "Ha Noi often gets chilly in January. In contrast, Ho Chi Minh City stays warm. (không dùng 'On the contrary')",
+            "vi": "Hà Nội thường se lạnh vào tháng Một. Trái lại, TP. Hồ Chí Minh vẫn ấm áp. (hai chủ thể khác nhau → In contrast)"
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'On the contrary + N' để thay cho 'Contrary to + N': 'On the contrary the rumor, he didn't leave' ❌ → phải dùng 'Contrary to the rumor,...' ✓.",
+          "Lạm dụng 'On the contrary' khi chỉ muốn nêu hai mặt ưu/nhược điểm hoặc so sánh hai thành phố khác nhau."
+        ]
+      },
+      {
+        "heading": "3. Cụm cố định 'To the contrary' và Phân biệt với 'Opposite'",
+        "body": "Cụm 'to the contrary' luôn đứng SAU danh từ (như 'evidence, proof, rumor, orders, anything') để chỉ điều/bằng chứng đi ngược lại nhận định trước đó. Ngoài ra, tránh nhầm 'contrary to' (trái với ý kiến/dự đoán/quy định trừu tượng) với 'opposite (to)' (đối diện về vị trí địa lý như 'opposite the bank', hoặc hoàn toàn trái nghĩa như 'hot is the opposite of cold').",
+        "formulas": [
+          "evidence / proof / rumors + to the contrary = bằng chứng / tin đồn trái ngược lại",
+          "unless I hear to the contrary = trừ phi tôi nghe tin khác đi"
+        ],
+        "examples": [
+          {
+            "en": "Everyone assumed the old bridge was closed until we saw signs to the contrary.",
+            "vi": "Mọi người đều cho rằng cây cầu cũ đã đóng cho tới khi chúng tôi thấy biển báo cho thấy điều ngược lại."
+          },
+          {
+            "en": "Borrowing a reference book without signing the log is contrary to library policy.",
+            "vi": "Mượn sách tham khảo mà không ký sổ là trái với quy định của thư viện."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'contrary' để chỉ vị trí hai tòa nhà đối diện nhau: 'The café is contrary to the post office' ❌ → đúng: 'opposite the post office' ✓."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Khi nói chuyện với ai và đồng tình rằng điều ngược lại cũng không đúng, cụm rút gọn 'Quite the contrary!' có nghĩa là 'Hoàn toàn ngược lại đấy!'.",
+      "Chú ý khi 'contrary to' theo sau bởi một câu hoàn chỉnh thì phải mượn 'what' hoặc 'the fact that' ('Contrary to what he claimed...' / 'Contrary to the fact that...'), KHÔNG viết 'Contrary to he claimed' ❌.",
+      "Động từ trái nghĩa trong họ từ là 'contradict' (mâu thuẫn với: 'The two reports contradict each other')."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Contrary to + N",
+      "rightLabel": "On the contrary & To the contrary",
+      "rows": [
+        {
+          "aspect": "Chức năng ngữ pháp",
+          "left": "Cụm giới từ (bắt buộc có N / V-ing / what... theo sau)",
+          "right": "On the contrary: Trạng từ nối câu (theo sau bởi dấu ',') | to the contrary: đứng sau N"
+        },
+        {
+          "aspect": "Ý nghĩa sử dụng",
+          "left": "Trái với (dự báo, niềm tin, quy định)",
+          "right": "Ngược lại hẳn (bác bỏ ý vừa nói trước đó)"
+        },
+        {
+          "aspect": "Dùng để so sánh 2 vật khác nhau?",
+          "left": "Không trực tiếp (thường đối chiếu sự thật với kỳ vọng)",
+          "right": "KHÔNG (phải dùng 'In contrast' / 'Whereas')"
+        },
+        {
+          "aspect": "Ví dụ đối chiếu",
+          "left": "Contrary to rumors, the club stays open.",
+          "right": "It isn't closing; on the contrary, it is expanding."
+        }
+      ]
+    },
+    "relatedTopics": [76, 12, 96],
+    "exercises": [
+      {
+        "id": "struct-49-ex1",
+        "type": "multiple-choice",
+        "question": "Contrary ________ popular belief, learning five words a day consistently beats cramming fifty words once a month.",
+        "options": ["with", "from", "to", "of"],
+        "answer": "to",
+        "explanation": "Cụm giới từ cố định mang nghĩa 'trái ngược với' là 'Contrary TO + N' → 'to'. Không dùng 'with', 'from' hay 'of'."
+      },
+      {
+        "id": "struct-49-ex2",
+        "type": "multiple-choice",
+        "question": "The grammar workshop wasn't difficult at all; ________, the games made every rule easy to remember.",
+        "options": [
+          "contrary to",
+          "on the contrary",
+          "to the contrary",
+          "in contrary"
+        ],
+        "answer": "on the contrary",
+        "explanation": "Đứng đầu vế câu sau để bác bỏ nhận định phủ định ở vế trước ('wasn't difficult at all') và nêu ý ngược lại cho cùng một sự việc dùng trạng từ nối 'on the contrary'."
+      },
+      {
+        "id": "struct-49-ex3",
+        "type": "multiple-choice",
+        "question": "Contrary to ________ many beginners expect, spoken English uses far shorter sentences than textbooks.",
+        "options": ["that", "what", "which", "whom"],
+        "answer": "what",
+        "explanation": "Sau giới từ 'to' cần một danh từ hoặc mệnh đề danh từ nghĩa là 'những điều mà...' → 'what' ('what many beginners expect'). Không dùng 'that' trực tiếp sau giới từ."
+      },
+      {
+        "id": "struct-49-ex4",
+        "type": "fill-blank",
+        "question": "Everyone thought the shop was closed until we noticed a sign ________ (to / on) the contrary.",
+        "answer": "to",
+        "explanation": "Cụm đứng sau danh từ ('a sign...') mang nghĩa 'cho thấy điều ngược lại' là 'to the contrary' → 'to'."
+      },
+      {
+        "id": "struct-49-ex5",
+        "type": "fill-blank",
+        "question": "Sharing user passwords with strangers is contrary ________ (to / with) the school's safety rules.",
+        "answer": "to",
+        "explanation": "Cấu trúc tính từ chỉ sự trái quy định là 'be contrary to + N' → 'to'."
+      },
+      {
+        "id": "struct-49-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["to", "Contrary", "forecast", "the", "stayed", "weather", "the", "dry"],
+        "answer": "Contrary to the forecast the weather stayed dry",
+        "explanation": "Cụm giới từ đầu câu 'Contrary to the forecast' + mệnh đề chính 'the weather stayed dry'."
+      }
+    ]
+  },
+  "51": {
+    "id": "51",
+    "titleEn": "Structures with Pretend",
+    "titleVi": "Cấu trúc pretend",
+    "category": "Cấu trúc",
+    "level": "A2-B1",
+    "summary": "Động từ 'pretend' (giả vờ, làm ra vẻ) rất rõ ràng về ngữ pháp: khi theo sau bởi một động từ khác, 'pretend' BẮT BUỘC đi với nguyên mẫu có 'to' ('pretend + to V0' hoặc 'to be + V-ing / Adj'), tuyệt đối KHÔNG dùng V-ing trực tiếp! Ngoài ra, ta có thể dùng mệnh đề 'pretend + (that) + S + V' để kể chi tiết điều giả vờ.",
+    "signals": [
+      "Giả vờ làm gì: S + pretend(s)/pretended + (not) + to V0  (KHÔNG dùng 'pretend + V-ing' ❌)",
+      "Giả vờ đang làm gì (tiếp diễn): S + pretend + to be + V-ing",
+      "Giả vờ có trạng thái/vai trò gì: S + pretend + to be + Adj / N  (He pretended to be asleep.)",
+      "Giả vờ rằng (mệnh đề): S + pretend + (that) + S2 + V"
+    ],
+    "sections": [
+      {
+        "heading": "1. 'Pretend + (not) to V0' và Dạng tiếp diễn 'to be + V-ing'",
+        "body": "Khác với 'avoid' hay 'admit' (đi với V-ing), động từ 'pretend' luôn đi với nguyên mẫu có 'to' ('to V0'). Nếu bạn muốn diễn tả ai đó giả vờ ĐANG thực hiện một hành động ngay tại thời điểm đó (như giả vờ đang đọc sách khi thầy giáo đi qua), ta không dùng V-ing trần mà phải dùng nguyên mẫu tiếp diễn 'pretend + to be + V-ing'. Để nói giả vờ KHÔNG làm gì, đặt 'not' ngay trước 'to' ('pretended not to hear').",
+        "formulas": [
+          "S + pretend + (not) + to V0  (giả vờ làm / không làm gì)",
+          "S + pretend + to be + V-ing  (giả vờ đang làm gì)",
+          "S + pretend + to be + Adj / Danh từ  (giả vờ bị bệnh, giả vờ làm bác sĩ...)"
+        ],
+        "examples": [
+          {
+            "en": "When the tutor walked past, Nam pretended to be checking the glossary at the back of the book.",
+            "vi": "Khi gia sư đi ngang qua, Nam giả vờ như đang tra bảng thuật ngữ ở cuối sách. (đang làm → to be checking)"
+          },
+          {
+            "en": "She pretended not to notice the smudge of ink on her friend's cheek so he wouldn't feel embarrassed.",
+            "vi": "Cô ấy giả vờ như không thấy vết mực trên má bạn mình để cậu ấy khỏi ngượng."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng V-ing trực tiếp sau 'pretend': 'He pretended sleeping when Mom entered' ❌ → đúng: 'He pretended to be sleeping' hoặc 'pretended to be asleep' ✓.",
+          "Quên 'to' sau 'pretend': 'Don't pretend know everything' ❌ → đúng: 'Don't pretend to know everything' ✓."
+        ]
+      },
+      {
+        "heading": "2. 'Pretend + (that) + Mệnh đề' và Lùi thì trong câu giả vờ",
+        "body": "Khi bạn muốn dùng một mệnh đề hoàn chỉnh phía sau (đặc biệt khi chủ ngữ của việc giả vờ là người khác hoặc vật khác, hoặc khi trẻ em chơi trò đóng vai), hãy dùng 'pretend + (that) + S + V'. Động từ trong mệnh đề 'that' thường chia khớp thì với động từ 'pretend' (ví dụ quá khứ đi với quá khứ), hoặc dùng quá khứ giả định ('were / knew') để nhấn mạnh điều không có thật.",
+        "formulas": [
+          "S + pretend(s) + (that) + S2 + V(HTĐ / HTĐ tiếp diễn / QKĐ giả định)",
+          "S + pretended + (that) + S2 + V2/ed / was-were V-ing"
+        ],
+        "examples": [
+          {
+            "en": "Let's pretend that this living room sofa is a pirate ship sailing across the ocean.",
+            "vi": "Hãy giả vờ rằng chiếc ghế sô-pha phòng khách này là một con tàu cướp biển đang ra khơi nhé!"
+          },
+          {
+            "en": "He pretended that he hadn't seen the message yet, even though the blue check showed he had.",
+            "vi": "Anh ấy giả vờ rằng mình chưa đọc tin nhắn, dù dấu tích xanh đã hiện là đọc rồi."
+          }
+        ],
+        "commonMistakes": [
+          "Đặt tân ngữ người vào cấu trúc 'pretend sb to V': 'You can't pretend me to be happy' ❌ → muốn nói giả vờ ai đó ra sao, phải dùng mệnh đề 'that' hoặc tự chủ ngữ đó giả vờ."
+        ]
+      },
+      {
+        "heading": "3. Phân biệt 'Pretend' với 'Seem / Act as if' và 'In pretense'",
+        "body": "'Pretend' nhấn mạnh hành động CỐ TÌNH đóng kịch để người khác tin điều không có thật. Trong khi đó, 'seem / appear + to V0' là 'có vẻ như' (trung tính, do người quan sát nhận xét), còn 'act as if + S + V' là 'hành xử như thể...'. Trong giao tiếp, tính từ 'pretend' cũng đặt trước danh từ khi nói về đồ chơi hoặc trò đóng vai của trẻ em ('a pretend kitchen', 'pretend play').",
+        "formulas": [
+          "pretend to V0 = cố tình giả bộ  ≠  seem to V0 = trông có vẻ như",
+          "It was all just a pretense (danh từ: sự giả vờ, giả bộ)"
+        ],
+        "examples": [
+          {
+            "en": "Stop pretending to be surprised — I saw you peeking at the gift box this morning!",
+            "vi": "Thôi giả vờ ngạc nhiên đi — sáng nay mình thấy bạn ngó trộm hộp quà rồi đấy!"
+          },
+          {
+            "en": "The little girl cooked a pretend dinner using colorful plastic vegetables.",
+            "vi": "Cô bé nấu một bữa tối giả vờ bằng những món rau củ nhựa đầy màu sắc."
+          }
+        ],
+        "commonMistakes": [
+          "Nhầm lẫn chính tả danh từ 'pretense' (Anh–Mỹ) / 'pretence' (Anh–Anh) với động từ 'pretend' (kết thúc bằng chữ 'd')."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Nếu giả vờ một việc đã xảy ra XONG trước thời điểm nói (ví dụ: giả vờ đã đọc cuốn sách đó rồi), ta dùng nguyên mẫu hoàn thành: 'pretend + to have + V3/ed' ('He pretended to have read the whole novel').",
+      "Trong câu phủ định lịch sự để tỏ ra khiêm tốn, người bản xứ rất hay nói 'I don't pretend to be an expert, but...' (Tôi không dám nhận mình là chuyên gia đâu, nhưng...).",
+      "Không nhầm 'pretend' (giả vờ) với 'intend' (dự định — bài 50) dù cả hai đều kết thúc bằng '-tend' và đi với 'to V0'."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Pretend (+ to V0 / that...)",
+      "rightLabel": "Các cấu trúc dễ nhầm (Intend / Seem / Avoid)",
+      "rows": [
+        {
+          "aspect": "Dạng động từ theo sau",
+          "left": "LUÔN là 'to V0' (hoặc 'to be V-ing')",
+          "right": "avoid / admit + V-ing (KHÔNG dùng V-ing sau pretend)"
+        },
+        {
+          "aspect": "Dạng phủ định",
+          "left": "pretend + NOT + to V0 (giả vờ không làm)",
+          "right": "don't pretend + to V0 (không dám nhận / không giả vờ)"
+        },
+        {
+          "aspect": "Đang thực hiện lúc nói",
+          "left": "pretend + to be + V-ing",
+          "right": "seem + to be + V-ing (có vẻ đang làm)"
+        },
+        {
+          "aspect": "Ví dụ đối chiếu",
+          "left": "She pretended to understand the joke.",
+          "right": "She avoided laughing at the joke."
+        }
+      ]
+    },
+    "relatedTopics": [2, 50, 12],
+    "exercises": [
+      {
+        "id": "struct-51-ex1",
+        "type": "multiple-choice",
+        "question": "She pretended ________ the ink stain on her classmate's sleeve so he wouldn't feel awkward.",
+        "options": [
+          "not noticing",
+          "not to notice",
+          "don't notice",
+          "to not noticing"
+        ],
+        "answer": "not to notice",
+        "explanation": "Cấu trúc phủ định sau 'pretend' luôn dùng nguyên mẫu có 'to' đặt 'not' phía trước → 'not to notice'. 'pretend' không đi trực tiếp với V-ing."
+      },
+      {
+        "id": "struct-51-ex2",
+        "type": "multiple-choice",
+        "question": "When the librarian walked by, the two boys pretended ________ quietly for the test.",
+        "options": [
+          "studying",
+          "to be studying",
+          "study",
+          "be studying"
+        ],
+        "answer": "to be studying",
+        "explanation": "Diễn tả hành động giả vờ ĐANG diễn ra tại một thời điểm trong quá khứ dùng 'pretend + to be + V-ing' → 'to be studying'."
+      },
+      {
+        "id": "struct-51-ex3",
+        "type": "multiple-choice",
+        "question": "Even though he didn't know the song lyrics, he pretended ________ every chorus.",
+        "options": ["know", "knowing", "to know", "knew"],
+        "answer": "to know",
+        "explanation": "Sau 'pretend' luôn dùng nguyên mẫu có 'to' ('pretend + to V0') → 'to know'."
+      },
+      {
+        "id": "struct-51-ex4",
+        "type": "fill-blank",
+        "question": "The tired puppy closed its eyes and pretended ________ (be) fast asleep.",
+        "answer": "to be",
+        "explanation": "Cấu trúc 'pretend + to be + Adj' diễn tả giả vờ đang ở một trạng thái nào đó → 'to be'."
+      },
+      {
+        "id": "struct-51-ex5",
+        "type": "fill-blank",
+        "question": "Let's pretend that this cardboard box ________ (be) a tiny spaceship!",
+        "answer": "is",
+        "explanation": "Trong mệnh đề 'that' mở đầu bằng 'Let's pretend...' ở hiện tại, chủ ngữ số ít 'this cardboard box' chia động từ 'to be' là 'is'."
+      },
+      {
+        "id": "struct-51-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["pretended", "He", "know", "to", "answer", "the", "whole", "question", "the", "to"],
+        "answer": "He pretended to know the answer to the whole question",
+        "explanation": "Cấu trúc 'He pretended to know' + cụm danh từ 'the answer to the whole question'."
+      }
+    ]
+  },
+  "53": {
+    "id": "53",
+    "titleEn": "Structures with Suggest",
+    "titleVi": "Cấu trúc suggest",
+    "category": "Cấu trúc",
+    "level": "A2-B1",
+    "summary": "'Suggest' (gợi ý, đề nghị) là một trong những cấu trúc có tỷ lệ sai cao nhất với người Việt vì thói quen dịch từng chữ sang 'suggest sb to V'. Quy tắc sắt của 'suggest' là: KHÔNG BAO GIỜ theo sau bởi 'to V0' hay 'sb + to V0'! Chỉ dùng 'suggest + V-ing', 'suggest + N (+ to sb)' hoặc 'suggest + (that) + S + (should) + V0'.",
+    "signals": [
+      "Gợi ý hành động chung: S + suggest + V-ing  (KHÔNG dùng 'suggest to V0' ❌)",
+      "Gợi ý ai đó cụ thể làm gì: S + suggest + (that) + S2 + (should) + V0  (KHÔNG dùng 'suggest sb to V0' ❌)",
+      "Gợi ý cái gì cho ai: S + suggest + sth + TO + sb  (Can you suggest a good app to me?)",
+      "Danh từ đi kèm: make a suggestion (+ for / about / that...)"
+    ],
+    "sections": [
+      {
+        "heading": "1. Hai công thức chuẩn: 'Suggest + V-ing' và 'Suggest + (that) + S + (should) + V0'",
+        "body": "Khi bạn nêu một ý tưởng chung hoặc hoạt động mà cả người nói cũng tham gia, dùng 'suggest + V-ing' ('I suggest taking the early train'). Khi muốn chỉ rõ AI NÊN làm việc gì (chủ ngữ khác, hoặc nhấn mạnh người thực hiện), dùng mệnh đề 'that' với thức giả định 'V0' hoặc 'should + V0' ('I suggest that Lan apply early'). Lưu ý: dù động từ chính là 'suggested' (quá khứ) hay chủ ngữ trong mệnh đề 'that' là 'he/she/Lan', động từ theo sau vẫn giữ nguyên dạng V0 (không thêm '-s', không lùi quá khứ trong ngữ pháp chuẩn!).",
+        "formulas": [
+          "S + suggest + V-ing  |  S + suggest + not + V-ing",
+          "S + suggest + (that) + S2 + (should) + (not) + V0",
+          "CẤM KỴ ❌: S + suggest + to V0  |  S + suggest + sb + to V0"
+        ],
+        "examples": [
+          {
+            "en": "I suggest reviewing these irregular verbs for ten minutes before going to sleep.",
+            "vi": "Tôi gợi ý nên ôn lại mấy động từ bất quy tắc này mười phút trước khi đi ngủ. (gợi ý chung → V-ing)"
+          },
+          {
+            "en": "The coach suggested that Minh drink more water between running laps.",
+            "vi": "Huấn luyện viên gợi ý Minh nên uống thêm nước giữa các vòng chạy. (đích danh 'Minh' → V0 'drink')"
+          }
+        ],
+        "commonMistakes": [
+          "Viết 'She suggested me to buy this dictionary' ❌ → phải sửa thành 'She suggested that I (should) buy this dictionary' (hoặc 'She advised me to buy...') ✓.",
+          "Thêm '-s' vào động từ sau 'that': 'He suggested that Anna tries again' → chuẩn thi cử: 'that Anna try again' (hoặc 'should try') ✓."
+        ]
+      },
+      {
+        "heading": "2. 'Suggest + Danh từ (+ to sb)' và Danh từ 'Suggestion'",
+        "body": "Khi đề xuất một đồ vật, địa điểm hay giải pháp cụ thể cho ai, ta đặt trực tiếp Danh từ sau 'suggest' và dùng giới từ 'to' trước người nhận ('suggest a café to us'), tuyệt đối KHÔNG đặt người ngay sau động từ (*suggest us a café* ❌ — giống quy tắc của 'explain' ở bài 32!). Danh từ tương ứng là 'suggestion', thường đi với động từ 'make' ('make a suggestion').",
+        "formulas": [
+          "S + suggest + Danh từ + TO + người  (KHÔNG viết 'suggest + người + vật' ❌)",
+          "make a helpful / practical suggestion (đưa ra một gợi ý hữu ích)"
+        ],
+        "examples": [
+          {
+            "en": "Could you suggest a quiet study spot to a newcomer like me?",
+            "vi": "Bạn có thể gợi ý một chỗ học yên tĩnh cho người mới tới như mình không? (sth + to + sb)"
+          },
+          {
+            "en": "Thank you for making such a practical suggestion during our group meeting.",
+            "vi": "Cảm ơn bạn đã đưa ra một gợi ý thiết thực như vậy trong buổi họp nhóm."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng động từ 'do' hoặc 'give' thiếu tự nhiên với 'suggestion': collocation chuẩn nhất là 'make a suggestion' (hoặc 'offer a suggestion')."
+        ]
+      },
+      {
+        "heading": "3. Phân biệt 'Suggest' với 'Advise' và 'Recommend'",
+        "body": "Ba động từ khuyên bảo/gợi ý này rất dễ trộn lẫn cấu trúc! 'Advise' cho phép 'advise + sb + to V0' ('She advised me to rest'); 'Recommend' linh hoạt dùng được CẢ 'recommend + V-ing', 'recommend + that S V0' LẪN 'recommend + sb + to V0'. Duy nhất 'Suggest' là KHÔNG BAO GIỜ nhận cấu trúc 'sb + to V0'!",
+        "formulas": [
+          "suggest + V-ing / that S V0  (KHÔNG có 'sb + to V0' ❌)",
+          "advise + sb + to V0  |  advise + V-ing (khi không có tân ngữ người)",
+          "recommend + V-ing / that S V0 / sb + to V0"
+        ],
+        "examples": [
+          {
+            "en": "She advised me to bring a jacket, and suggested taking an earlier bus.",
+            "vi": "Cô ấy khuyên tôi mang theo áo khoác ('advise sb to V'), và gợi ý đi chuyến xe buýt sớm hơn ('suggest V-ing')."
+          },
+          {
+            "en": "What do you suggest we do if the library closes early on Sunday?",
+            "vi": "Bạn gợi ý chúng ta nên làm gì nếu thư viện đóng cửa sớm vào Chủ nhật? (dạng câu hỏi với Wh-)"
+          }
+        ],
+        "commonMistakes": [
+          "Đặt 'to' sau 'What do you suggest': 'What do you suggest to do?' ❌ → phải là 'What do you suggest doing?' hoặc 'What do you suggest we do?' ✓."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Ngoài nghĩa 'gợi ý', trong văn bản học thuật 'suggest + that + S + V(chia thì bình thường)' mang nghĩa 'cho thấy / gợi mở rằng' ('These fossil tracks suggest that dinosaurs traveled in groups' — lúc này KHÔNG dùng thức giả định V0 vì đây là nhận định sự thật!).",
+      "Trong dạng viết lại câu từ 'Why don't we + V0?' (bài 44) hoặc 'Let's + V0', chuyển sang 'suggest' ta dùng 'S + suggest(s) + V-ing' hoặc 'S + suggest(s) + that + we (should) + V0'.",
+      "Lưu ý câu hỏi 'How about...?' tương ứng tự nhiên với 'suggest + V-ing'."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Suggest (KHÔNG dùng 'to V0')",
+      "rightLabel": "Advise & Explain (So sánh nhanh)",
+      "rows": [
+        {
+          "aspect": "Với động từ đứng ngay sau",
+          "left": "suggest + V-ing (suggest going)",
+          "right": "advise + V-ing (không có người) | advise + sb + to V0"
+        },
+        {
+          "aspect": "Muốn chỉ đích danh người làm",
+          "left": "suggest + (that) + sb + (should) + V0",
+          "right": "advise / ask / tell + sb + to V0"
+        },
+        {
+          "aspect": "Với danh từ + người nghe",
+          "left": "suggest + sth + TO + sb",
+          "right": "explain + sth + TO + sb (giống nhau không đặt người trước)"
+        },
+        {
+          "aspect": "Ví dụ chuẩn mực",
+          "left": "He suggested that we take the ferry.",
+          "right": "He advised us to take the ferry."
+        }
+      ]
+    },
+    "relatedTopics": [44, 35, 8],
+    "exercises": [
+      {
+        "id": "struct-53-ex1",
+        "type": "multiple-choice",
+        "question": "I suggest ________ these grammar flashcards for ten minutes every evening before bed.",
+        "options": ["review", "to review", "reviewing", "reviewed"],
+        "answer": "reviewing",
+        "explanation": "'Suggest' khi theo sau trực tiếp bởi một động từ hành động bắt buộc dùng danh động từ V-ing ('suggest + V-ing') → 'reviewing'."
+      },
+      {
+        "id": "struct-53-ex2",
+        "type": "multiple-choice",
+        "question": "The doctor suggested ________ plenty of warm water and resting for two days.",
+        "options": [
+          "me to drink",
+          "that I drink",
+          "to me drink",
+          "that I drinking"
+        ],
+        "answer": "that I drink",
+        "explanation": "'Suggest' KHÔNG dùng được cấu trúc 'suggest + sb + to V0'. Muốn nêu chủ thể 'tôi' phải dùng mệnh đề 'that + S + (should) + V0' → 'that I drink'."
+      },
+      {
+        "id": "struct-53-ex3",
+        "type": "multiple-choice",
+        "question": "Could you suggest a reliable offline dictionary app ________ a beginner like me?",
+        "options": ["for", "with", "to", "at"],
+        "answer": "to",
+        "explanation": "Cấu trúc 'suggest + sth + TO + sb' (gợi ý cái gì cho ai) dùng giới từ 'to' → 'to'."
+      },
+      {
+        "id": "struct-53-ex4",
+        "type": "fill-blank",
+        "question": "Thank you for ________ (making / doing) such a helpful suggestion during our planning meeting.",
+        "answer": "making",
+        "explanation": "Cụm kết hợp từ chuẩn với danh từ 'suggestion' là 'make a suggestion' (không dùng 'do') → 'making'."
+      },
+      {
+        "id": "struct-53-ex5",
+        "type": "fill-blank",
+        "question": "The teacher suggested that Lan ________ (read) the passage aloud to check her rhythm.",
+        "answer": "read",
+        "explanation": "Mệnh đề 'that' sau 'suggest' mang nghĩa đề nghị dùng thức giả định với nguyên mẫu không 'to' (V0), không thêm '-s' dù chủ ngữ là 'Lan' → 'read'."
+      },
+      {
+        "id": "struct-53-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["suggested", "Minh", "bus", "taking", "early", "the", "avoid", "to", "crowds"],
+        "answer": "Minh suggested taking the early bus to avoid crowds",
+        "explanation": "Cấu trúc 'Minh suggested + V-ing (taking the early bus) + cụm mục đích (to avoid crowds)'."
+      }
+    ]
+  },
+  "61": {
+    "id": "61",
+    "titleEn": "Structures with Only If",
+    "titleVi": "Cấu trúc only if",
+    "category": "Cấu trúc",
+    "level": "B1",
+    "summary": "'Only if' mang nghĩa 'chỉ khi / chỉ với điều kiện duy nhất là...' — nhấn mạnh điều kiện bắt buộc không thể thiếu. Vị trí của 'only if' quyết định cấu trúc cả câu: đặt ở GIỮA câu thì giữ nguyên trật tự S + V bình thường, nhưng khi đưa 'Only if...' lên ĐẦU câu, MỆNH ĐỀ CHÍNH phía sau BẮT BUỘC phải đảo ngữ (đưa trợ động từ lên trước chủ ngữ).",
+    "signals": [
+      "Giữa câu (không đảo ngữ): S1 + V1 + only if + S2 + V2  (KHÔNG có dấu phẩy giữa câu)",
+      "Đầu câu (ĐẢO NGỮ mệnh đề chính): Only if + S1 + V1 + Trợ động từ (do/will/can/did...) + S2 + V2",
+      "Chú ý vị trí đảo: KHÔNG đảo ngữ ở mệnh đề ngay sau 'Only if', chỉ đảo ở MỆNH ĐỀ CHÍNH phía sau!",
+      "Phân biệt: only if (chỉ khi — điều kiện)  ≠  if only (giá mà — câu ước, bài 58)"
+    ],
+    "sections": [
+      {
+        "heading": "1. Ý nghĩa và Vị trí thông thường giữa câu ('Only if' không đảo ngữ)",
+        "body": "So với 'if' (nêu một điều kiện bình thường), 'only if' nhấn mạnh rằng ĐÂY LÀ ĐIỀU KIỆN DUY NHẤT để kết quả xảy ra — nếu thiếu nó thì chắc chắn không thành (tương đương 'chỉ khi nào...'). Khi đặt 'only if' ở giữa câu để nối hai mệnh đề, mọi trật tự ngữ pháp vẫn chia hoàn toàn bình thường như câu điều kiện chuẩn (không chia 'will' trong mệnh đề 'only if').",
+        "formulas": [
+          "S(kết quả) + will / can + V0 + only if + S(điều kiện) + V(Hiện tại đơn)",
+          "Bạn có thể tách 'only' để nhấn nhẹ: You will ONLY pass IF you practice."
+        ],
+        "examples": [
+          {
+            "en": "The mountain cable car operates only if wind speeds stay below the safety limit.",
+            "vi": "Cáp treo lên núi chỉ hoạt động khi tốc độ gió giữ ở mức dưới giới hạn an toàn. (giữa câu → không đảo ngữ)"
+          },
+          {
+            "en": "We will lend you the studio keys only if a mentor stays with the group.",
+            "vi": "Chúng tôi sẽ cho bạn mượn chìa khóa phòng tập chỉ khi có một người hướng dẫn ở lại cùng nhóm."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'will' trong mệnh đề sau 'only if': 'I will go only if he will apologize' ❌ → đúng: 'only if he apologizes' ✓."
+        ]
+      },
+      {
+        "heading": "2. Quy tắc ĐẢO NGỮ khi 'Only if' đứng đầu câu",
+        "body": "Đây là điểm ngữ pháp trọng tâm nhất của cấu trúc này (liên hệ bài Đảo ngữ số 10). Khi cụm 'Only if + S1 + V1' đứng đầu câu, nó biến câu thành dạng nhấn mạnh giới hạn, buộc MỆNH ĐỀ CHÍNH (vế thứ hai) phải đảo trợ động từ / động từ khiếm khuyết / 'to be' lên trước chủ ngữ S2. Đặc biệt cẩn thận: KHÔNG dùng dấu phẩy giữa hai mệnh đề khi đảo ngữ theo kiểu trang trọng này (hoặc chỉ đảo ở mệnh đề chính, KHÔNG đảo ở mệnh đề điều kiện đầu tiên!).",
+        "formulas": [
+          "Only if + S1 + V1(bình thường) + Trợ động từ (will / can / do / did / have...) + S2 + V2",
+          "Ví dụ: Only if you reserve early WILL you get a window seat.  (KHÔNG viết 'will you will get' ❌)"
+        ],
+        "examples": [
+          {
+            "en": "Only if you wear a helmet can you rent an electric bike at this park.",
+            "vi": "Chỉ khi bạn đội mũ bảo hiểm thì bạn mới có thể thuê xe đạp điện tại công viên này. (đảo 'can' trước 'you')"
+          },
+          {
+            "en": "Only if every team member agrees does the captain change the match schedule.",
+            "vi": "Chỉ khi mọi thành viên trong đội đồng ý thì đội trưởng mới thay đổi lịch thi đấu. (mượn trợ động từ 'does')"
+          }
+        ],
+        "commonMistakes": [
+          "Đảo ngữ nhầm ngay vế đầu: 'Only if do you work hard, you will succeed' ❌ → SAI! Vế đầu giữ nguyên, đảo vế sau: 'Only if you work hard will you succeed' ✓.",
+          "Quên đảo ngữ ở vế sau khi đã đưa 'Only if' lên đầu: 'Only if you apologize I will forgive you' ❌ → đúng: '...will I forgive you' ✓."
+        ]
+      },
+      {
+        "heading": "3. Phân biệt 'Only if' với 'If only' (bài 58) và 'Even if'",
+        "body": "Chỉ cần đảo ngược hai chữ 'only' và 'if', câu chuyển sang một cấu trúc khác hẳn về nghĩa và thì! 'Only if' = CHỈ KHI (điều kiện nghiêm ngặt); 'If only' = GIÁ MÀ (câu ước ao tiếc nuối, đi với Quá khứ đơn/Quá khứ hoàn thành/would); còn 'Even if' = NGAY CẢ KHI / DÙ CHO (điều kiện nhượng bộ, kết quả không đổi bất chấp điều kiện xảy ra hay không).",
+        "formulas": [
+          "Only if + điều kiện = Chỉ khi... (nếu đứng đầu câu → đảo ngữ vế sau)",
+          "If only + S + V2/ed / had V3 = Giá mà... (KHÔNG đảo ngữ vế sau)",
+          "Even if + điều kiện = Ngay cả khi... (dù thế nào cũng vẫn...)"
+        ],
+        "examples": [
+          {
+            "en": "If only I had brought my camera! (tiếc nuối)  vs.  Only if you pack light can you hike fast. (điều kiện)",
+            "vi": "Giá mà lúc đó tôi mang máy ảnh! vs. Chỉ khi bạn đóng gói gọn nhẹ thì bạn mới leo núi nhanh được."
+          },
+          {
+            "en": "Even if it drizzles tomorrow morning, the charity run will still take place.",
+            "vi": "Ngay cả khi sáng mai mưa phùn, giải chạy từ thiện vẫn sẽ diễn ra."
+          }
+        ],
+        "commonMistakes": [
+          "Nhầm 'If only' với 'Only if' khi dịch 'giá mà' hoặc 'chỉ khi': hãy nhớ 'IF ONLY' luôn đứng ở đầu câu ước (= Wish!), còn 'ONLY IF' chỉ điều kiện duy nhất."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Ngoài 'Only if', nhóm đứng đầu câu gây đảo ngữ ở mệnh đề chính còn có 'Only when...', 'Only after...', 'Only by + V-ing...': tất cả đều giữ nguyên vế đầu và đảo trợ động từ ở vế sau.",
+      "Động từ khiếm khuyết hoặc 'to be' trong mệnh đề chính không cần mượn 'do/does/did' mà đảo trực tiếp chính nó lên trước chủ ngữ ('Only if it is safe should you enter').",
+      "Trong văn nói thân mật, người bản xứ đôi khi đặt 'Only if...' để trả lời câu hỏi ngắn ('Can I borrow your laptop?' — 'Only if you return it by six!')."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Only if (Chỉ khi)",
+      "rightLabel": "If only (Bài 58) & Even if",
+      "rows": [
+        {
+          "aspect": "Ý nghĩa tiếng Việt",
+          "left": "Chỉ khi / Chỉ với điều kiện là...",
+          "right": "If only: Giá mà (ước) | Even if: Ngay cả khi (dù cho)"
+        },
+        {
+          "aspect": "Đảo ngữ khi đứng đầu câu?",
+          "left": "CÓ — đảo ngữ ở MỆNH ĐỀ CHÍNH phía sau",
+          "right": "KHÔNG đảo ngữ (If only + S + V2/ed / had V3)"
+        },
+        {
+          "aspect": "Thì phổ biến",
+          "left": "Hiện tại đơn / Điều kiện (không dùng 'will' sau Only if)",
+          "right": "If only lùi thì quá khứ | Even if dùng như câu điều kiện"
+        },
+        {
+          "aspect": "Ví dụ đối chiếu",
+          "left": "Only if you study hard will you pass.",
+          "right": "If only I had studied harder for the test!"
+        }
+      ]
+    },
+    "relatedTopics": [10, 58, 59],
+    "exercises": [
+      {
+        "id": "struct-61-ex1",
+        "type": "multiple-choice",
+        "question": "Only if you wear a safety helmet ________ an electric bicycle at this rental station.",
+        "options": [
+          "you can rent",
+          "can you rent",
+          "you will rent",
+          "do you can rent"
+        ],
+        "answer": "can you rent",
+        "explanation": "Khi 'Only if...' đứng đầu câu, mệnh đề chính phía sau phải đảo ngữ bằng cách đưa động từ khiếm khuyết 'can' lên trước chủ ngữ 'you' → 'can you rent'."
+      },
+      {
+        "id": "struct-61-ex2",
+        "type": "multiple-choice",
+        "question": "Only if every team member ________ does the captain agree to change the training time.",
+        "options": ["agrees", "does agree", "will agree", "agreed"],
+        "answer": "agrees",
+        "explanation": "Khi 'Only if' đứng đầu câu, KHÔNG đảo ngữ và KHÔNG dùng 'will' trong mệnh đề ngay sau 'Only if'; vế sau đã đảo 'does' ở hiện tại nên vế đầu chia Hiện tại đơn bình thường theo 'every team member' (số ít) → 'agrees'."
+      },
+      {
+        "id": "struct-61-ex3",
+        "type": "multiple-choice",
+        "question": "________ I had packed a spare charger before boarding the long overnight train!",
+        "options": ["Only if", "If only", "Even if", "Unless"],
+        "answer": "If only",
+        "explanation": "Đây là câu cảm thán tiếc nuối việc đã qua ('had packed', có dấu chấm than '!'), nghĩa là 'Giá mà...' nên dùng 'If only', không phải 'Only if' (chỉ khi)."
+      },
+      {
+        "id": "struct-61-ex4",
+        "type": "fill-blank",
+        "question": "Only if you finish all practice sets ________ (will / did) the mentor unlock the bonus quiz.",
+        "answer": "will",
+        "explanation": "Vế đầu 'Only if you finish...' chia Hiện tại đơn (Điều kiện Loại 1) nên mệnh đề chính phía sau đảo trợ động từ tương lai 'will' lên trước chủ ngữ → 'will'."
+      },
+      {
+        "id": "struct-61-ex5",
+        "type": "fill-blank",
+        "question": "The outdoor ferry runs ________ (only / even) if the sea stays calm; in storms it cancels immediately.",
+        "answer": "only",
+        "explanation": "Vế sau nói 'trong bão sẽ hủy ngay' chứng tỏ biển êm là điều kiện bắt buộc duy nhất → 'only' ('only if'). 'even if' nghĩa là dù có thế nào vẫn chạy (sai logic)."
+      },
+      {
+        "id": "struct-61-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["Only", "if", "book", "you", "early", "will", "get", "you", "tickets", "front-row"],
+        "answer": "Only if you book early will you get front-row tickets",
+        "explanation": "Cấu trúc đảo ngữ 'Only if you book early' (không đảo) + 'will you get front-row tickets' (đảo 'will' trước 'you')."
+      }
+    ]
+  },
+  "65": {
+    "id": "65",
+    "titleEn": "Structures with Invite",
+    "titleVi": "Cấu trúc invite",
+    "category": "Cấu trúc",
+    "level": "A2-B1",
+    "summary": "Động từ 'invite' (mời) là cấu trúc nền tảng trong giao tiếp và viết lại câu gián tiếp. Điểm cốt lõi cần nắm là: mời ai LÀM GÌ luôn dùng 'invite + sb + to V0', mời ai TỚI ĐÂU / DỰ SỰ KIỆN dùng 'invite + sb + to + N', còn mời đi ăn uống nhẹ dùng 'invite + sb + for + bữa ăn/đồ uống'. Lưu ý tách bạch động từ 'invite' với danh từ 'invitation'.",
+    "signals": [
+      "Mời ai làm gì: S + invite + O(người) + to V0  (viết gián tiếp: He invited us to join...)",
+      "Mời ai tới địa điểm / sự kiện: S + invite + O(người) + TO + nơi / sự kiện (a party, dinner, the museum)",
+      "Mời đi ăn uống/cà phê: S + invite + O(người) + FOR + bữa ăn / đồ uống (for coffee, for lunch)",
+      "Danh từ chuẩn: invitation (+ TO + N / to V0)  |  accept / decline / turn down an invitation"
+    ],
+    "sections": [
+      {
+        "heading": "1. 'Invite + sb + to V0' và Dùng trong Câu tường thuật gián tiếp",
+        "body": "Khi mời ai đó thực hiện một hành động (đến chơi nhà, tham gia câu lạc bộ, ở lại ăn tối), cấu trúc bắt buộc là 'invite + tân ngữ người + to V0' (KHÔNG dùng V-ing hoặc V0 thiếu 'to'). Trong câu gián tiếp, khi ai đó nói 'Would you like to come to our picnic?', ta tường thuật gọn thành 'She invited me to come to their picnic'. Ở dạng bị động: 'be invited to V0'.",
+        "formulas": [
+          "Chủ động: S + invite(s)/invited + sb + to V0",
+          "Bị động: S(người) + be + invited + to V0",
+          "Tường thuật lời mời: 'Would you like to V0?'  ⇔  S + invited + O + to V0"
+        ],
+        "examples": [
+          {
+            "en": "Our English teacher invited two guest speakers to share study tips with the class.",
+            "vi": "Giáo viên tiếng Anh của chúng tôi đã mời hai diễn giả khách mời tới chia sẻ mẹo học tập với cả lớp."
+          },
+          {
+            "en": "Every winner was invited to step onto the stage and receive a certificate.",
+            "vi": "Mỗi người thắng giải đều được mời bước lên sân khấu và nhận giấy chứng nhận. (bị động + to V0)"
+          }
+        ],
+        "commonMistakes": [
+          "Thiếu tân ngữ người hoặc dùng V-ing sau 'invite': 'They invited joining the team' ❌ → đúng: 'They invited us to join the team' ✓."
+        ]
+      },
+      {
+        "heading": "2. Phân biệt giới từ 'TO' (Sự kiện / Địa điểm) và 'FOR' (Bữa ăn / Đồ uống)",
+        "body": "Nhiều người học phân vân nên dùng 'to' hay 'for' sau 'invite + sb'. Quy tắc rất dễ nhớ: nếu phía sau là ĐỊA ĐIỂM hoặc SỰ KIỆN cụ thể (buổi tiệc, đám cưới, buổi hòa nhạc, bảo tàng, nhà bạn), hãy dùng 'TO' ('invite friends to the wedding'). Nếu phía sau chỉ chung một BỮA ĂN hay ĐỒ UỐNG (cà phê, ăn trưa, trà chiều), có thể dùng 'FOR' ('invite him for coffee') hoặc 'TO' khi đó là bữa tiệc trang trọng ('invite guests to a formal dinner').",
+        "formulas": [
+          "invite + sb + TO + địa điểm / sự kiện  (to my house, to the concert, to the wedding)",
+          "invite + sb + FOR + bữa ăn / đồ uống  (for lunch, for a cup of tea)"
+        ],
+        "examples": [
+          {
+            "en": "Thank you for inviting us to your sister's graduation ceremony next Saturday.",
+            "vi": "Cảm ơn bạn đã mời chúng tôi tới dự lễ tốt nghiệp của chị gái bạn vào thứ Bảy tới. (sự kiện → to)"
+          },
+          {
+            "en": "Let's invite the exchange student for iced coffee after the morning tour.",
+            "vi": "Hãy mời bạn sinh viên trao đổi đi uống cà phê đá sau chuyến tham quan buổi sáng nhé. (đồ uống → for)"
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'invite sb going to' hoặc 'invite sb at a party' ❌ → chuẩn: 'invite sb to a party' ✓."
+        ]
+      },
+      {
+        "heading": "3. Danh từ 'Invitation' và Tính từ 'Inviting'",
+        "body": "Danh từ của 'invite' là 'invitation' (lời mời / thiệp mời). Dù trong tiếng Anh giao tiếp thân mật đôi khi nghe thấy 'an invite', trong văn viết và mọi bài kiểm tra BẮT BUỘC dùng 'invitation' đi với giới từ 'to' ('an invitation to the fair') hoặc 'to V0' ('an invitation to speak'). Tính từ 'inviting' mang nghĩa 'lôi cuốn, mời gọi, hấp dẫn' (như mùi thức ăn thơm lừng hoặc chiếc ghế êm ái).",
+        "formulas": [
+          "send / receive / accept / decline (turn down) + an invitation + TO + N / to V0",
+          "by invitation only = chỉ dành cho khách có giấy mời"
+        ],
+        "examples": [
+          {
+            "en": "Did you receive an invitation to the community book swap this Sunday?",
+            "vi": "Bạn đã nhận được thư mời tới buổi trao đổi sách cộng đồng vào Chủ nhật này chưa? (invitation to + sự kiện)"
+          },
+          {
+            "en": "The freshly baked bread smelled warm and inviting as we passed the bakery.",
+            "vi": "Mẻ bánh mì mới nướng tỏa mùi thơm ấm áp và đầy mời gọi khi chúng tôi đi ngang tiệm bánh."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'invitation for' trước sự kiện hoặc nhầm loại từ sau 'an': 'accept an invite for the wedding' ❌ → chuẩn: 'accept an invitation to the wedding' ✓."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Khi nói mời ai vào nhà hay mời ngồi khi họ đang đứng ở cửa, có thể dùng cụm ngắn tự nhiên 'invite sb in' (mời vào) hoặc 'invite sb over' (mời qua nhà chơi).",
+      "Trong câu tường thuật 'Would you like to join us?', nếu đổi sang động từ 'invite' thì PHẢI bỏ 'Would you like', chuyển thẳng thành 'He invited me to join them' (chú ý đổi cả đại từ và tính từ sở hữu cho hợp ngôi!).",
+      "Trái ngược với 'invite' là 'decline' / 'turn down' (từ chối lịch sự lời mời) hoặc 'reject' (từ chối thẳng thừng)."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Động từ 'Invite'",
+      "rightLabel": "Danh từ 'Invitation' & Tường thuật",
+      "rows": [
+        {
+          "aspect": "Với hành động theo sau",
+          "left": "invite + sb + to V0 (KHÔNG dùng V-ing)",
+          "right": "an invitation + to V0 (an invitation to perform)"
+        },
+        {
+          "aspect": "Với địa điểm / sự kiện",
+          "left": "invite + sb + TO + event/place",
+          "right": "an invitation + TO + event (không dùng 'for' ❌)"
+        },
+        {
+          "aspect": "Với đồ ăn / thức uống",
+          "left": "invite + sb + FOR + coffee / lunch",
+          "right": "accept / decline an invitation"
+        },
+        {
+          "aspect": "Ví dụ đối chiếu",
+          "left": "She invited me to attend her recital.",
+          "right": "I accepted her invitation to attend the recital."
+        }
+      ]
+    },
+    "relatedTopics": [7, 88, 2],
+    "exercises": [
+      {
+        "id": "struct-65-ex1",
+        "type": "multiple-choice",
+        "question": "Our English teacher invited two guest speakers ________ study tips with the class.",
+        "options": ["share", "sharing", "to share", "shared"],
+        "answer": "to share",
+        "explanation": "Cấu trúc 'invite + O(người) + to V0' luôn dùng động từ nguyên mẫu có 'to' → 'to share'."
+      },
+      {
+        "id": "struct-65-ex2",
+        "type": "multiple-choice",
+        "question": "Thank you for inviting all of us ________ your cousin's graduation ceremony next Saturday.",
+        "options": ["at", "to", "with", "on"],
+        "answer": "to",
+        "explanation": "Khi mời ai tới một sự kiện hoặc địa điểm cụ thể ('graduation ceremony'), giới từ chuẩn là 'to' → 'invite ... to'."
+      },
+      {
+        "id": "struct-65-ex3",
+        "type": "multiple-choice",
+        "question": "Did you receive a formal ________ to the community book swap this Sunday?",
+        "options": ["invite", "inviting", "invitation", "invited"],
+        "answer": "invitation",
+        "explanation": "Sau mạo từ 'a' và tính từ 'formal' trong văn viết chuẩn cần một danh từ → 'invitation' (thư/lời mời)."
+      },
+      {
+        "id": "struct-65-ex4",
+        "type": "fill-blank",
+        "question": "Every contest winner was invited ________ (step) onto the stage to receive a medal.",
+        "answer": "to step",
+        "explanation": "Thể bị động của cấu trúc mời vẫn dùng nguyên mẫu có 'to' ('be invited + to V0') → 'to step'."
+      },
+      {
+        "id": "struct-65-ex5",
+        "type": "fill-blank",
+        "question": "'Would you like to join our hiking group?' ⇔ Minh invited me ________ (join) their hiking group.",
+        "answer": "to join",
+        "explanation": "Khi tường thuật lời mời sang động từ 'invite', cấu trúc chuẩn là 'invite + sb + to V0' → 'to join'."
+      },
+      {
+        "id": "struct-65-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["invited", "They", "us", "to", "dinner", "family", "their", "Sunday"],
+        "answer": "They invited us to their Sunday family dinner",
+        "explanation": "Cấu trúc 'They invited us + to + cụm danh từ (their Sunday family dinner)'."
+      }
+    ]
+  }
+}

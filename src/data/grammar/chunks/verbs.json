@@ -1,0 +1,1497 @@
+{
+  "2": {
+    "id": "2",
+    "titleEn": "Verb Forms (Base, Infinitive, Gerund & Participles)",
+    "titleVi": "Các dạng thức của động từ",
+    "category": "Động từ",
+    "level": "A2-B1",
+    "summary": "Động từ tiếng Anh biến đổi hình thức tùy theo vai trò trong câu: nguyên mẫu không 'to' (V0), nguyên mẫu có 'to' (to-V), dạng thêm -s/-es, quá khứ đơn (V2), quá khứ phân từ (V3/ed) và dạng -ing (danh động từ / hiện tại phân từ). Nắm vững quy tắc kết hợp các dạng thức này giúp bạn chia động từ chính xác trong mọi cấu trúc câu.",
+    "signals": [
+      "Nguyên mẫu không 'to' (V0): sau Modal verbs (can, must, should), trợ động từ (do/does/did), make/let + O + V0",
+      "Nguyên mẫu có 'to' (to-V): sau want, decide, hope, plan, agree, promise, hoặc để chỉ mục đích",
+      "Dạng -ing: sau giới từ, sau enjoy/avoid/suggest/finish, hoặc làm tính từ chỉ tính chất/tác nhân (interesting)",
+      "Dạng V3/ed: trong thì hoàn thành (have/has + V3), bị động (be + V3), hoặc làm tính từ chỉ cảm xúc/bị tác động (interested)"
+    ],
+    "sections": [
+      {
+        "heading": "1. Năm dạng thức hình thái cơ bản của động từ",
+        "body": "Mỗi động từ thường tiếng Anh đều có 5 dạng thức chính: (1) Nguyên mẫu V0 (write, work), (2) Chia ngôi thứ 3 số ít hiện tại V-s/es (writes, works), (3) Quá khứ đơn V2/ed (wrote, worked), (4) Quá khứ phân từ V3/ed (written, worked), và (5) Hiện tại phân từ / Danh động từ V-ing (writing, working).",
+        "formulas": [
+          "V0: go / study  |  V-s/es: goes / studies  |  V2: went / studied  |  V3: gone / studied  |  V-ing: going / studying",
+          "Nguyên tắc vàng: Mỗi mệnh đề chỉ có MỘT động từ chính chia thì; các động từ đi kèm sau đó phải chuyển sang dạng thức phụ (to-V, V-ing, V0 hoặc V3)."
+        ],
+        "examples": [
+          {
+            "en": "She wants to improve her speaking skills by practicing every day.",
+            "vi": "Cô ấy muốn cải thiện kỹ năng nói bằng cách luyện tập mỗi ngày. (wants: chia thì; to improve: to-V; practicing: V-ing sau giới từ)"
+          },
+          {
+            "en": "The report written by our team has already been approved.",
+            "vi": "Bản báo cáo được viết bởi nhóm chúng tôi đã được phê duyệt rồi. (written: V3 rút gọn bị động)"
+          }
+        ],
+        "commonMistakes": [
+          "Chia thì cả hai động từ đứng liền nhau: 'She wants improves her English' → đúng: 'She wants to improve her English'."
+        ]
+      },
+      {
+        "heading": "2. Nguyên mẫu có 'to' (to-V) và Nguyên mẫu không 'to' (V0)",
+        "body": "Động từ nguyên mẫu có 'to' (to-infinitive) dùng sau các động từ chỉ ý định/mong muốn/kế hoạch (decide, hope, expect, refuse, learn), sau tính từ (happy to meet, easy to use), hoặc để chỉ mục đích. Nguyên mẫu không 'to' (bare infinitive) dùng sau động từ khiếm khuyết, cấu trúc 'had better / would rather', và các động từ sai khiến chủ động như 'let, make, have'.",
+        "formulas": [
+          "S + decide / hope / plan / refuse / manage + to V",
+          "S + ask / tell / advise / encourage / allow + O + to V",
+          "S + let / make + O + V0  |  S + had better / would rather + V0"
+        ],
+        "examples": [
+          {
+            "en": "The coach encouraged the players to stay calm during the final match.",
+            "vi": "Huấn luyện viên khuyến khích các cầu thủ giữ bình tĩnh trong trận chung kết."
+          },
+          {
+            "en": "That funny story made everyone in the room laugh out loud.",
+            "vi": "Câu chuyện hài hước đó làm mọi người trong phòng bật cười lớn. (made + O + V0)"
+          },
+          {
+            "en": "You had better leave now if you want to catch the last bus.",
+            "vi": "Tốt hơn hết bạn nên rời đi bây giờ nếu muốn kịp chuyến xe buýt cuối."
+          }
+        ],
+        "commonMistakes": [
+          "Thêm 'to' sau 'make / let' ở thể chủ động: 'She let me to borrow her notes' → đúng: 'She let me borrow her notes'.",
+          "Quên 'to' khi có tân ngữ chen vào với nhóm động từ 'advise / tell / ask': 'He advised me take a break' → đúng: 'He advised me to take a break'."
+        ]
+      },
+      {
+        "heading": "3. Phân từ làm tính từ và Các động từ đổi nghĩa giữa 'to-V' và 'V-ing'",
+        "body": "Khi dùng phân từ làm tính từ, V-ing miêu tả tính chất gây ra cảm giác (chủ động: boring = gây chán), còn V3/ed miêu tả cảm xúc của người/vật chịu tác động (bị động: bored = cảm thấy chán). Ngoài ra, một số động từ như 'remember, forget, stop, try, regret' đi được với cả to-V và V-ing nhưng khác hẳn về nghĩa.",
+        "formulas": [
+          "remember / forget + to V = nhớ/quên việc CẦN làm (tương lai)  ≠  + V-ing = nhớ/quên việc ĐÃ làm (quá khứ)",
+          "stop + to V = dừng lại ĐỂ làm việc khác  ≠  stop + V-ing = dừng hẳn việc đang làm",
+          "try + to V = cố gắng nỗ lực  ≠  try + V-ing = thử làm xem kết quả ra sao"
+        ],
+        "examples": [
+          {
+            "en": "I still remember visiting Ha Long Bay with my family ten years ago.",
+            "vi": "Tôi vẫn nhớ chuyến đi thăm vịnh Hạ Long cùng gia đình mười năm trước. (đã xảy ra → V-ing)"
+          },
+          {
+            "en": "Please remember to lock the lab door before going home.",
+            "vi": "Hãy nhớ khóa cửa phòng thí nghiệm trước khi về nhà nhé. (việc cần làm → to-V)"
+          },
+          {
+            "en": "The documentary was so inspiring that none of the students felt bored.",
+            "vi": "Bộ phim tài liệu truyền cảm hứng đến nỗi không học sinh nào cảm thấy chán."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng V-ing khi muốn nói 'cảm thấy': 'I am very interesting in history' → đúng: 'I am very interested in history'.",
+          "Nhầm 'stop to smoke' (dừng việc khác lại để hút thuốc) với 'stop smoking' (bỏ thuốc lá)."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Động từ 'help' có thể đi với cả V0 hoặc to-V ('Can you help me carry / to carry this box?').",
+      "Cấu trúc 'make + O + V0' khi chuyển sang thể bị động BẮT BUỘC phải trả lại 'to' trước động từ ('They made him wait' → 'He was made to wait').",
+      "Các động từ chỉ giác quan (see, watch, hear, notice) + O + V0 diễn tả chứng kiến toàn bộ hành động từ đầu tới cuối; + O + V-ing diễn tả bắt gặp hành động đang diễn ra giữa chừng."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Nguyên mẫu có 'to' (to-V)",
+      "rightLabel": "V-ing (Danh động từ / Phân từ)",
+      "rows": [
+        {
+          "aspect": "Chức năng phổ biến",
+          "left": "Chỉ mục đích, ý định tương lai, sau Adj (ready to go)",
+          "right": "Hoạt động như danh từ (sau giới từ) hoặc miêu tả tính chất"
+        },
+        {
+          "aspect": "Với remember / forget",
+          "left": "Nhớ / quên nhiệm vụ sắp hoặc phải làm",
+          "right": "Nhớ / quên ký ức đã xảy ra trong quá khứ"
+        },
+        {
+          "aspect": "Với stop",
+          "left": "Dừng một việc khác lại ĐỂ làm hành động này",
+          "right": "Ngừng hẳn hành động đang làm"
+        },
+        {
+          "aspect": "Ví dụ đối chiếu",
+          "left": "He stopped to buy some water on the way.",
+          "right": "He stopped drinking sugary soda last month."
+        }
+      ]
+    },
+    "relatedTopics": [93, 95, 97],
+    "exercises": [
+      {
+        "id": "verb-2-ex1",
+        "type": "multiple-choice",
+        "question": "Don't forget ________ your notebook before leaving the classroom.",
+        "options": ["packing", "to pack", "pack", "packed"],
+        "answer": "to pack",
+        "explanation": "'Forget + to V' mang nghĩa quên một nhiệm vụ cần phải làm (chưa cất vở). 'packing' dùng cho ký ức đã làm trong quá khứ, còn 'pack' và 'packed' sai dạng thức sau 'forget'."
+      },
+      {
+        "id": "verb-2-ex2",
+        "type": "multiple-choice",
+        "question": "Our strict coach never lets anyone ________ late for morning training.",
+        "options": ["to arrive", "arriving", "arrive", "arrived"],
+        "answer": "arrive",
+        "explanation": "Cấu trúc chủ động 'let + O + V0' (cho phép ai làm gì) phải dùng nguyên mẫu không 'to' → 'arrive'. 'to arrive', 'arriving' và 'arrived' đều sai sau 'let + O'."
+      },
+      {
+        "id": "verb-2-ex3",
+        "type": "multiple-choice",
+        "question": "Many visitors were ________ by the ancient wooden carvings inside the temple.",
+        "options": ["fascinate", "fascinating", "fascinated", "fascinates"],
+        "answer": "fascinated",
+        "explanation": "'Visitors' là người chịu tác động cảm xúc (cảm thấy bị mê hoặc) nên dùng quá khứ phân từ 'fascinated'. 'fascinating' dùng để miêu tả bản chất sự vật (the carvings were fascinating), còn 'fascinate' và 'fascinates' là động từ chia thì."
+      },
+      {
+        "id": "verb-2-ex4",
+        "type": "fill-blank",
+        "question": "Because of the new security rule, all guests were made ________ (show) their ID cards at the gate.",
+        "answer": "to show",
+        "explanation": "Động từ 'make' ở thể bị động ('were made') bắt buộc phải trả lại 'to' trước động từ nguyên mẫu → 'to show' (khác với thể chủ động 'made guests show')."
+      },
+      {
+        "id": "verb-2-ex5",
+        "type": "fill-blank",
+        "question": "If the screen keeps freezing, try ________ (restart) the tablet to see if that fixes it.",
+        "answer": "restarting",
+        "explanation": "'Try + V-ing' mang nghĩa thử nghiệm một giải pháp xem có hiệu quả hay không (khác với 'try + to V' là cố gắng nỗ lực)."
+      },
+      {
+        "id": "verb-2-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["reminded", "She", "teammates", "her", "submit", "to", "slides", "their", "early"],
+        "answer": "She reminded her teammates to submit their slides early",
+        "explanation": "Cấu trúc 'remind + O (her teammates) + to V (to submit their slides) + trạng từ (early)'."
+      }
+    ]
+  },
+  "13": {
+    "id": "13",
+    "titleEn": "Phrasal Verbs",
+    "titleVi": "Cụm động từ",
+    "category": "Động từ",
+    "level": "A2-B2",
+    "summary": "Cụm động từ (Phrasal Verbs) là sự kết hợp giữa một động từ cơ bản và một hoặc hai tiểu từ (giới từ hoặc trạng từ như up, down, on, off, out, away) để tạo thành một nghĩa mới hoàn toàn hoặc mở rộng nghĩa gốc. Đây là thành phần cốt lõi giúp tiếng Anh giao tiếp trở nên tự nhiên.",
+    "signals": [
+      "Cấu tạo: Động từ + Tiểu từ (give up, look after, turn off, find out) hoặc Động từ + 2 tiểu từ (look forward to, run out of)",
+      "Nghĩa thường không thể đoán máy móc từ từng từ rời (give up = từ bỏ, put off = trì hoãn)",
+      "Cụm tách được có đại từ tân ngữ (it/them/him): BẮT BUỘC đặt đại từ ở giữa (turn it off ✓, turn off it ❌)",
+      "Sau cụm động từ kết thúc bằng giới từ, động từ theo sau phải chia V-ing (keep on trying, give up smoking)"
+    ],
+    "sections": [
+      {
+        "heading": "1. Cụm động từ tách được (Separable) và Không tách được (Inseparable)",
+        "body": "Với cụm động từ tách được (thường gồm Động từ + Trạng từ như turn on, put off, pick up, write down, throw away), nếu tân ngữ là danh từ thì bạn có thể đặt sau hoặc đặt giữa cụm từ. Tuy nhiên, nếu tân ngữ là đại từ nhân xưng (it, them, me, him, her), bạn BẮT BUỘC phải đặt đại từ ở giữa động từ và tiểu từ. Ngược lại, cụm động từ không tách được (như look after, rely on, get over) luôn giữ tiểu từ liền sát động từ.",
+        "formulas": [
+          "Tách được (tân ngữ là Danh từ): turn off the light = turn the light off",
+          "Tách được (tân ngữ là Đại từ): turn it off ✓  (KHÔNG viết turn off it ❌)",
+          "Không tách được: look after the baby ✓ / look after her ✓  (KHÔNG viết look the baby after ❌)"
+        ],
+        "examples": [
+          {
+            "en": "Your shoes are muddy — please take them off before entering the living room.",
+            "vi": "Giày của bạn dính bùn rồi — làm ơn cởi chúng ra trước khi vào phòng khách. (đại từ 'them' đứng giữa)"
+          },
+          {
+            "en": "Could you look after my pet cat while I am away this weekend?",
+            "vi": "Bạn có thể trông giúp con mèo cưng của tôi trong lúc tôi đi vắng cuối tuần này không? (không tách 'look after')"
+          }
+        ],
+        "commonMistakes": [
+          "Đặt đại từ tân ngữ sau tiểu từ của cụm tách được: 'Pick up it' hoặc 'Put on them' → đúng: 'Pick it up', 'Put them on'."
+        ]
+      },
+      {
+        "heading": "2. Cụm động từ 3 thành phần (Three-word Phrasal Verbs)",
+        "body": "Một số cụm động từ gồm Động từ + Trạng từ + Giới từ (như look forward to, put up with, run out of, catch up with, get along with, look down on). Nhóm này KHÔNG BAO GIỜ tách được, và vì thành phần cuối luôn là giới từ nên theo sau phải là danh từ, đại từ tân ngữ hoặc V-ing.",
+        "formulas": [
+          "run out of + N = hết sạch cái gì | put up with + N/V-ing = chịu đựng",
+          "get along (well) with + sb = hòa thuận với ai | catch up with + sb/sth = theo kịp"
+        ],
+        "examples": [
+          {
+            "en": "We ran out of printer paper just before printing the final handout.",
+            "vi": "Chúng tôi vừa hết sạch giấy in ngay trước khi in tài liệu phát tay cuối cùng."
+          },
+          {
+            "en": "After missing two lessons, he worked extra hours to catch up with his classmates.",
+            "vi": "Sau khi nghỉ hai buổi học, cậu ấy học bù thêm giờ để theo kịp các bạn cùng lớp."
+          }
+        ],
+        "commonMistakes": [
+          "Chia V0 sau cụm kết thúc bằng giới từ 'to': 'look forward to see you' → đúng: 'look forward to seeing you'."
+        ]
+      },
+      {
+        "heading": "3. Các cụm động từ thiết yếu trình độ A2–B1 theo ngữ cảnh",
+        "body": "Học cụm động từ hiệu quả nhất là đặt trong ngữ cảnh cụ thể thay vì học thuộc danh sách rời rạc. Dưới đây là những cụm xuất hiện thường xuyên nhất trong giao tiếp hằng ngày và bài thi.",
+        "formulas": [
+          "Học tập & Công việc: look up (tra từ), hand in (nộp bài), put off (trì hoãn), carry out (tiến hành), figure out (tìm ra cách giải)",
+          "Sinh hoạt & Giao tiếp: wake up (thức dậy), give up (từ bỏ), turn down (từ chối / vặn nhỏ), set off (khởi hành), break down (hỏng máy)"
+        ],
+        "examples": [
+          {
+            "en": "Don't guess the spelling — look the word up in a reliable dictionary.",
+            "vi": "Đừng đoán chính tả — hãy tra từ đó trong một cuốn từ điển đáng tin cậy."
+          },
+          {
+            "en": "They had to put off the outdoor picnic until next Sunday due to rain.",
+            "vi": "Họ phải hoãn buổi dã ngoại ngoài trời tới Chủ nhật tuần sau vì trời mưa."
+          }
+        ],
+        "commonMistakes": [
+          "Nhầm 'put off' (trì hoãn) với 'put on' (mặc vào) hoặc 'put out' (dập tắt lửa)."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Cùng một cụm động từ có thể mang nhiều nghĩa rất khác nhau: 'take off' vừa có nghĩa 'cởi quần áo/giày dép' (tách được: take it off), vừa có nghĩa 'máy bay cất cánh' (nội động từ không có tân ngữ: The plane took off on time).",
+      "'Look up' (tra cứu từ trong từ điển) là tách được (look it up), nhưng 'look up to sb' (kính trọng ai) là cụm 3 từ không tách được.",
+      "Nếu tân ngữ là một cụm danh từ rất dài, ngay cả với cụm động từ tách được ta cũng đặt tiểu từ sát động từ để câu không bị đứt mạch ('Please write down all the key formulas on the whiteboard')."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Cụm động từ tách được (Separable)",
+      "rightLabel": "Cụm động từ không tách được (Inseparable)",
+      "rows": [
+        {
+          "aspect": "Tân ngữ là danh từ",
+          "left": "Đặt sau hoặc giữa đều đúng (turn off the TV / turn the TV off)",
+          "right": "Luôn đứng sau tiểu từ (look after the kids)"
+        },
+        {
+          "aspect": "Tân ngữ là đại từ (it, them)",
+          "left": "BẮT BUỘC đặt ở giữa (turn it off)",
+          "right": "Luôn đứng sau tiểu từ (look after them)"
+        },
+        {
+          "aspect": "Cụm 3 thành phần",
+          "left": "Không áp dụng (luôn đi liền)",
+          "right": "Không tách (run out of milk, get along with her)"
+        },
+        {
+          "aspect": "Ví dụ phổ biến",
+          "left": "put off, give up, look up, pick up, take off, write down",
+          "right": "look after, look for, rely on, get over, take care of"
+        }
+      ]
+    },
+    "relatedTopics": [4, 76, 98],
+    "exercises": [
+      {
+        "id": "verb-13-ex1",
+        "type": "multiple-choice",
+        "question": "Before leaving the studio, please remember to ________.",
+        "options": [
+          "turn off them",
+          "turn them off",
+          "turn off it",
+          "them turn off"
+        ],
+        "answer": "turn them off",
+        "explanation": "'Turn off' là cụm động từ tách được, khi tân ngữ là đại từ ('them' chỉ các đèn/thiết bị) thì bắt buộc phải đặt đại từ ở giữa → 'turn them off'. 'turn off them' và 'turn off it' sai vị trí đại từ sau tiểu từ, còn 'them turn off' sai trật tự câu."
+      },
+      {
+        "id": "verb-13-ex2",
+        "type": "multiple-choice",
+        "question": "Because the main hall was still being painted, the principal decided to ________ the ceremony until next Monday.",
+        "options": ["put on", "put off", "put up", "put out"],
+        "answer": "put off",
+        "explanation": "'Put off' nghĩa là trì hoãn (hợp ngữ cảnh dời lễ sang thứ Hai tới). 'put on' nghĩa là mặc vào/tổ chức biểu diễn, 'put up' là dựng lên/cho ở nhờ, và 'put out' là dập tắt."
+      },
+      {
+        "id": "verb-13-ex3",
+        "type": "multiple-choice",
+        "question": "We need to stop at a grocery store on the way home because we have ________ milk.",
+        "options": [
+          "run out of",
+          "run away from",
+          "come up with",
+          "put up with"
+        ],
+        "answer": "run out of",
+        "explanation": "'Run out of' nghĩa là hết sạch, cạn kiệt nguồn dự trữ (hợp ngữ cảnh phải ghé cửa hàng mua thêm sữa). 'run away from' (chạy trốn khỏi), 'come up with' (nghĩ ra ý tưởng) và 'put up with' (chịu đựng) đều sai nghĩa."
+      },
+      {
+        "id": "verb-13-ex4",
+        "type": "fill-blank",
+        "question": "If you don't know what 'persevere' means, ________ (look up + it) in your dictionary.",
+        "answer": "look it up",
+        "explanation": "'Look up' là cụm động từ tách được; vì tân ngữ 'it' là đại từ nên phải đặt vào giữa: 'look it up' (không viết 'look up it')."
+      },
+      {
+        "id": "verb-13-ex5",
+        "type": "fill-blank",
+        "question": "The flight was delayed for twenty minutes, so the plane finally ________ (take) off at 9:20 a.m.",
+        "answer": "took",
+        "explanation": "Ngữ cảnh kể lại sự việc trong quá khứ ('was delayed') nên động từ bất quy tắc 'take' trong cụm 'take off' (cất cánh) chia quá khứ đơn thành 'took'."
+      },
+      {
+        "id": "verb-13-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["hand", "Please", "your", "in", "report", "science", "Friday", "before"],
+        "answer": "Please hand in your science report before Friday",
+        "explanation": "Câu mệnh lệnh lịch sự dùng cụm động từ 'hand in' (nộp bài) + cụm danh từ tân ngữ (your science report) + cụm thời gian (before Friday)."
+      }
+    ]
+  },
+  "14": {
+    "id": "14",
+    "titleEn": "Special Verbs: Need, Dare, Be, and Get",
+    "titleVi": "Một số động từ đặc biệt (need, dare, to be, get)",
+    "category": "Động từ",
+    "level": "A2-B2",
+    "summary": "Bốn động từ 'need, dare, to be, get' giữ nhiều chức năng ngữ pháp đặc biệt hơn động từ thường: 'need' và 'dare' có thể hoạt động như cả động từ thường lẫn động từ bán khiếm khuyết; 'to be' vừa là động từ nối vừa diễn tả dự định/bị động; còn 'get' đa năng trong diễn tả biến đổi trạng thái, bị động thân mật và nhờ vả.",
+    "signals": [
+      "need: S + need + to V (thường)  ≠  S + needn't + V0 (khiếm khuyết)  ≠  Vật + need + V-ing (bị động)",
+      "dare: don't dare (to) V  ≠  daren't + V0  |  How dare you + V0!",
+      "to be: be + to V (lịch trình/mệnh lệnh trang trọng)  |  be about to + V0 (sắp sửa xảy ra)",
+      "get: get + Adj (trở nên)  |  get + V3 (bị động)  |  get + sb + to V (nhờ ai làm gì)"
+    ],
+    "sections": [
+      {
+        "heading": "1. Động từ 'Need' (Động từ thường, Bán khiếm khuyết và Nghĩa bị động)",
+        "body": "'Need' khi làm động từ thường được chia theo ngôi/thì, dùng trợ động từ do/does/did và đi với 'to V'. Tuy nhiên, trong câu phủ định và nghi vấn, 'need' còn hoạt động như một động từ bán khiếm khuyết ('needn't + V0' hoặc 'Need I + V0?'), không thêm -s và không có 'to'. Đặc biệt, khi chủ ngữ là đồ vật cần được tác động, ta dùng 'need + V-ing' mang nghĩa bị động.",
+        "formulas": [
+          "Động từ thường: She needs to rest. / You don't need to bring a laptop.",
+          "Bán khiếm khuyết (phủ định/hỏi): You needn't bring a laptop. / Need we wait here?",
+          "Nghĩa bị động cho vật: S(vật) + need(s) + V-ing  =  S(vật) + need(s) + to be + V3"
+        ],
+        "examples": [
+          {
+            "en": "You needn't hurry; the museum stays open until 6 p.m.",
+            "vi": "Bạn không cần vội đâu; bảo tàng mở cửa đến tận 6 giờ chiều cơ."
+          },
+          {
+            "en": "These wooden chairs look dusty — they really need cleaning.",
+            "vi": "Những chiếc ghế gỗ này trông bụi bặm quá — chúng thực sự cần được lau chùi. (= need to be cleaned)"
+          }
+        ],
+        "commonMistakes": [
+          "Thêm 'to' sau 'needn't': 'You needn't to worry' → đúng: 'You needn't worry' hoặc 'You don't need to worry'.",
+          "Dùng 'need + V0' trong câu khẳng định thông thường: 'He need go now' → đúng: 'He needs to go now'."
+        ]
+      },
+      {
+        "heading": "2. Động từ 'Dare' (Dám làm gì)",
+        "body": "'Dare' (dám) cũng có hai cách dùng tương tự 'need': làm động từ thường (dùng trợ động từ do/did và theo sau bởi V0 hoặc to-V), hoặc làm bán khiếm khuyết trong câu phủ định/nghi vấn ('daren't + V0' hoặc 'Dare he + V0?'). Ngoài ra, 'dare + sb + to V' còn mang nghĩa thách thức ai làm việc gì.",
+        "formulas": [
+          "Động từ thường: Nobody dared (to) speak during the storm.",
+          "Bán khiếm khuyết: She daren't tell anyone the secret. / How dare you talk to her like that!",
+          "Thách thức: He dared me to jump across the puddle."
+        ],
+        "examples": [
+          {
+            "en": "She didn't dare to open the mysterious letter alone.",
+            "vi": "Cô ấy không dám tự mình mở bức thư bí ẩn đó."
+          },
+          {
+            "en": "I daren't ask the boss for another day off this month.",
+            "vi": "Tôi chẳng dám xin sếp nghỉ thêm ngày nào trong tháng này nữa."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'to' sau 'daren't' hoặc 'How dare you': 'How dare you to say that?' → đúng: 'How dare you say that?'."
+        ]
+      },
+      {
+        "heading": "3. Động từ 'To Be' và 'Get' trong các cấu trúc mở rộng",
+        "body": "Ngoài làm động từ nối (be + Adj/N) và trợ động từ thì tiếp diễn/bị động, 'to be' còn dùng trong cấu trúc 'be + to V' (chỉ kế hoạch chính thức hoặc mệnh lệnh) và 'be about to V' (sắp sửa xảy ra ngay tức thì). Trong khi đó, 'get' rất phổ biến để diễn tả sự thay đổi trạng thái (get tired, get dark), bị động thân mật cho sự việc bất ngờ (get lost, get injured), và cấu trúc nhờ vả.",
+        "formulas": [
+          "be about to + V0 = sắp sửa làm gì (ngay lập tức)",
+          "get + Adj = trở nên (get cold, get married, get ready)",
+          "get + V3 = bị/được (bị động bất ngờ: get caught in the rain, get promoted)",
+          "get + người + to V = nhờ/thuyết phục ai làm gì  |  get + vật + V3 = nhờ làm gì cho mình"
+        ],
+        "examples": [
+          {
+            "en": "Hurry up! The train is about to leave the platform.",
+            "vi": "Nhanh lên! Tàu sắp sửa rời sân ga rồi."
+          },
+          {
+            "en": "Because we didn't bring a map, we got lost near the old market.",
+            "vi": "Vì không mang bản đồ nên chúng tôi bị lạc gần khu chợ cũ."
+          },
+          {
+            "en": "I finally got my brother to help me set up the new printer.",
+            "vi": "Cuối cùng tôi cũng nhờ được anh trai giúp cài đặt chiếc máy in mới."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng V0 sau 'get + người': 'I got the technician fix my laptop' → đúng: 'I got the technician to fix my laptop' (chỉ 'have' mới dùng V0: had the technician fix).",
+          "Nhầm 'used to V0' (thói quen cũ) với 'get used to V-ing' (dần quen với): 'I am getting used to wake up early' → đúng: 'getting used to waking up early'."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Phân biệt quá khứ của 'need': 'didn't need to V' nghĩa là việc đó không cần thiết nên bạn đã KHÔNG làm; còn 'needn't have + V3' nghĩa là việc đó thực ra không cần thiết nhưng bạn ĐÃ LỠ LÀM rồi ('You needn't have bought milk — we already have two cartons').",
+      "Trong cấu trúc 'get + V3' bị động, ta thường dùng cho sự cố hoặc thay đổi mang tính bước ngoặt (get stolen, get damaged, get hired), ít dùng cho động từ trạng thái (không nói 'The book got liked' ❌).",
+      "'Be + to V' thường xuất hiện trong bản tin báo chí và thông báo chính thức ('The summit is to take place in Hanoi next week')."
+    ],
+    "comparisonTable": {
+      "leftLabel": "'Need' (Động từ thường)",
+      "rightLabel": "'Need' (Bán khiếm khuyết / Bị động)",
+      "rows": [
+        {
+          "aspect": "Câu khẳng định",
+          "left": "Chia ngôi + to V (She needs to practice)",
+          "right": "Không dùng 'need + V0' ở khẳng định; vật dùng 'needs + V-ing'"
+        },
+        {
+          "aspect": "Câu phủ định hiện tại",
+          "left": "don't / doesn't need + to V",
+          "right": "needn't + V0 (KHÔNG có 'to')"
+        },
+        {
+          "aspect": "Quá khứ không cần thiết",
+          "left": "didn't need to V (chưa làm vì không cần)",
+          "right": "needn't have V3 (đã lỡ làm dù không cần)"
+        },
+        {
+          "aspect": "Ví dụ",
+          "left": "I didn't need to cook, so I rested.",
+          "right": "You needn't have cooked — I already ate."
+        }
+      ]
+    },
+    "relatedTopics": [3, 93, 97],
+    "exercises": [
+      {
+        "id": "verb-14-ex1",
+        "type": "multiple-choice",
+        "question": "My bicycle chain makes a strange noise — it really needs ________.",
+        "options": ["to oil", "oiling", "oiled", "be oiled"],
+        "answer": "oiling",
+        "explanation": "Chủ ngữ là đồ vật ('it' = bicycle chain) kết hợp động từ 'need' mang nghĩa bị động nên dùng 'needs + V-ing' (= needs to be oiled). 'to oil' thiếu 'be', 'oiled' sai dạng sau 'needs', còn 'be oiled' thiếu 'to'."
+      },
+      {
+        "id": "verb-14-ex2",
+        "type": "multiple-choice",
+        "question": "We ________ our neighbor to water our balcony plants while we went on vacation.",
+        "options": ["made", "had", "got", "let"],
+        "answer": "got",
+        "explanation": "Phía sau tân ngữ 'our neighbor' có 'to water' (to-V) nên phải chọn 'got' theo cấu trúc 'get + sb + to V'. Các động từ 'made', 'had', 'let' ở thể chủ động đều đi với V0 (không có 'to')."
+      },
+      {
+        "id": "verb-14-ex3",
+        "type": "multiple-choice",
+        "question": "It took me a few weeks, but I finally got used to ________ on the quiet side of town.",
+        "options": ["live", "living", "lived", "to live"],
+        "answer": "living",
+        "explanation": "Trong cụm 'get used to + V-ing' (dần quen với), chữ 'to' là giới từ nên động từ theo sau phải chia V-ing → 'living'. 'live', 'lived', 'to live' đều sai cấu trúc sau giới từ 'to'."
+      },
+      {
+        "id": "verb-14-ex4",
+        "type": "fill-blank",
+        "question": "Put on your raincoat quickly — it looks like it is ________ (about / around) to pour down.",
+        "answer": "about",
+        "explanation": "Cấu trúc 'be about to V' diễn tả một sự việc sắp sửa xảy ra ngay tức thì ('sắp đổ mưa'). Không dùng 'around to' với nghĩa này."
+      },
+      {
+        "id": "verb-14-ex5",
+        "type": "fill-blank",
+        "question": "You needn't have ________ (buy) extra tickets; the museum is free for students today.",
+        "answer": "bought",
+        "explanation": "Cấu trúc 'needn't have + V3' diễn tả việc đã lỡ làm trong quá khứ dù không cần thiết; V3 của 'buy' là 'bought'."
+      },
+      {
+        "id": "verb-14-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["needn't", "You", "an", "bring", "because", "umbrella", "sky", "the", "clear", "is"],
+        "answer": "You needn't bring an umbrella because the sky is clear",
+        "explanation": "Động từ bán khiếm khuyết 'needn't' đi với nguyên mẫu không 'to' ('bring an umbrella') nối với mệnh đề nguyên nhân 'because the sky is clear'."
+      }
+    ]
+  },
+  "93": {
+    "id": "93",
+    "titleEn": "Gerunds (V-ing as Nouns)",
+    "titleVi": "Danh động từ",
+    "category": "Động từ",
+    "level": "A2-B2",
+    "summary": "Danh động từ (Gerund) là động từ thêm đuôi '-ing' nhưng giữ chức năng ngữ pháp như một danh từ (chỉ một hành động hoặc hoạt động). Danh động từ có thể làm chủ ngữ, tân ngữ sau động từ, tân ngữ sau giới từ, hoặc bổ ngữ cho chủ ngữ.",
+    "signals": [
+      "Đứng đầu câu làm chủ ngữ (chia động từ chính ở số ít): Reading every day improves vocabulary.",
+      "Đứng ngay sau giới từ (in, on, at, for, by, without, before, after, look forward to): interested in learning",
+      "Đứng sau nhóm động từ bắt buộc + V-ing: enjoy, avoid, mind, finish, suggest, keep, practice, deny, admit",
+      "Sau các thành ngữ cố định: can't help, can't stand, it's worth, it's no use, have difficulty (in) + V-ing"
+    ],
+    "sections": [
+      {
+        "heading": "1. Bốn vị trí ngữ pháp chính của Danh động từ",
+        "body": "Vì hoạt động như danh từ, Danh động từ (V-ing) xuất hiện ở mọi vị trí mà danh từ có thể đứng: (1) Chủ ngữ của câu, (2) Bổ ngữ sau 'to be', (3) Tân ngữ trực tiếp sau một số động từ nhất định, và (4) Tân ngữ sau mọi giới từ. Khi một cụm danh động từ đơn lẻ làm chủ ngữ, động từ chính luôn chia ở ngôi thứ ba số ít.",
+        "formulas": [
+          "Chủ ngữ: V-ing + (O) + V(số ít)  →  Cooking healthy meals takes time.",
+          "Bổ ngữ: Her favorite hobby is painting landscapes.",
+          "Sau giới từ: Preposition + V-ing  →  Thank you for helping me."
+        ],
+        "examples": [
+          {
+            "en": "Walking thirty minutes a day keeps both your body and mind active.",
+            "vi": "Đi bộ ba mươi phút mỗi ngày giúp cả cơ thể và tinh thần bạn năng động. (chia V số ít: keeps)"
+          },
+          {
+            "en": "She improved her listening skill by watching short English documentaries.",
+            "vi": "Cô ấy đã cải thiện kỹ năng nghe bằng cách xem các phim tài liệu tiếng Anh ngắn."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng động từ nguyên mẫu V0 làm chủ ngữ hoặc đứng sau giới từ: 'Swim is good for health' → đúng: 'Swimming is good for health'; 'without say goodbye' → đúng: 'without saying goodbye'."
+        ]
+      },
+      {
+        "heading": "2. Động từ và Cụm thành ngữ luôn đi với Danh động từ (V-ing)",
+        "body": "Nhiều động từ thông dụng trong tiếng Anh chỉ chấp nhận tân ngữ là V-ing chứ không đi với 'to-V' (tiêu biểu: enjoy, mind, avoid, suggest, consider, finish, imagine, postpone, deny, admit, keep, practice, risk). Bên cạnh đó, nhiều cấu trúc quen thuộc như 'spend time + V-ing', 'have trouble + V-ing', 'be worth + V-ing' cũng bắt buộc dùng V-ing.",
+        "formulas": [
+          "enjoy / avoid / mind / finish / suggest / deny / admit / practice + V-ing",
+          "spend / waste + thời gian/tiền bạc + V-ing  |  have difficulty / trouble + V-ing",
+          "be worth + V-ing  |  can't help + V-ing (không nhịn được)  |  feel like + V-ing (thèm/muốn)"
+        ],
+        "examples": [
+          {
+            "en": "Would you mind closing the window? It is getting chilly.",
+            "vi": "Bạn có phiền đóng cửa sổ giúp tôi không? Trời đang trở lạnh đấy."
+          },
+          {
+            "en": "This old botanical garden is definitely worth visiting in spring.",
+            "vi": "Khu vườn bách thảo cổ này chắc chắn đáng để ghé thăm vào mùa xuân."
+          },
+          {
+            "en": "They avoided driving through the city center during rush hour.",
+            "vi": "Họ đã tránh lái xe qua trung tâm thành phố vào giờ cao điểm."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'to V' sau 'enjoy / mind / suggest / avoid': 'I enjoy to listen to music' → đúng: 'I enjoy listening to music'.",
+          "Viết sai cấu trúc với 'suggest': 'She suggested me to go early' → SAI; phải dùng 'She suggested going early' hoặc 'She suggested that I (should) go early'."
+        ]
+      },
+      {
+        "heading": "3. Dạng phủ định, bị động và hoàn thành của Danh động từ",
+        "body": "Để phủ định danh động từ, đặt 'not' ngay trước V-ing (not speaking). Khi chủ ngữ chịu tác động, dùng danh động từ bị động (being + V3). Khi muốn nhấn mạnh hành động đã hoàn tất trước thời điểm động từ chính, dùng danh động từ hoàn thành (having + V3). Nếu hành động V-ing có chủ thể riêng, ta đặt đại từ sở hữu hoặc tân ngữ đứng trước V-ing (my / me joining).",
+        "formulas": [
+          "Phủ định: not + V-ing  (He apologized for not replying earlier.)",
+          "Bị động: being + V3  (Nobody likes being ignored.)",
+          "Hoàn thành: having + V3  (She denied having seen the email.)",
+          "Có chủ thể riêng: (tính từ sở hữu / đại từ tân ngữ) + V-ing  (Do you mind my / me opening the door?)"
+        ],
+        "examples": [
+          {
+            "en": "He apologized for not answering my call earlier.",
+            "vi": "Anh ấy đã xin lỗi vì đã không nghe điện thoại của tôi lúc trước."
+          },
+          {
+            "en": "I don't appreciate being interrupted while I am explaining a rule.",
+            "vi": "Tôi không thích bị ngắt lời trong lúc đang giải thích một quy tắc."
+          }
+        ],
+        "commonMistakes": [
+          "Đặt 'not' sau V-ing: 'Thank you for saying not anything' → đúng: 'Thank you for not saying anything'."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Phân biệt 'used to + V0' (thói quen trong quá khứ nay đã bỏ: 'I used to drink sweet tea') với 'be / get used to + V-ing' (đã quen / đang quen với việc gì: 'I am used to drinking green tea').",
+      "Trong 'be worth + V-ing', V-ing giữ nguyên hình thức chủ động nhưng mang ý nghĩa bị động ('This book is worth reading' = đáng để được đọc, KHÔNG viết 'worth being read').",
+      "Với cấu trúc 'look forward to, object to, be opposed to, be committed to, confess to', chữ 'to' là giới từ nên PHẢI đi với V-ing."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Danh động từ (Gerund: V-ing)",
+      "rightLabel": "Hiện tại phân từ (Present Participle: V-ing)",
+      "rows": [
+        {
+          "aspect": "Bản chất ngữ pháp",
+          "left": "Hoạt động như một Danh từ",
+          "right": "Hoạt động như Động từ tiếp diễn hoặc Tính từ"
+        },
+        {
+          "aspect": "Vị trí đặc trưng",
+          "left": "Chủ ngữ, tân ngữ sau động từ/giới từ",
+          "right": "Sau 'be' tạo thì tiếp diễn, trước danh từ hoặc rút gọn mệnh đề"
+        },
+        {
+          "aspect": "Phép thử thay thế",
+          "left": "Thay được bằng 'it / something' (I enjoy it.)",
+          "right": "Không thay bằng 'it' được (The sleeping cat)"
+        },
+        {
+          "aspect": "Ví dụ phân biệt",
+          "left": "Reading is relaxing. (Reading = danh từ 'việc đọc')",
+          "right": "The girl reading a book is my sister. (rút gọn 'who is reading')"
+        }
+      ]
+    },
+    "relatedTopics": [2, 14, 76],
+    "exercises": [
+      {
+        "id": "verb-93-ex1",
+        "type": "multiple-choice",
+        "question": "To stay focused while studying, you should avoid ________ your phone every few minutes.",
+        "options": ["check", "to check", "checking", "checked"],
+        "answer": "checking",
+        "explanation": "Động từ 'avoid' luôn đi với danh động từ (V-ing) → 'checking'. Không dùng nguyên mẫu 'check / to check' hay phân từ 'checked' sau 'avoid'."
+      },
+      {
+        "id": "verb-93-ex2",
+        "type": "multiple-choice",
+        "question": "My grandmother isn't used to ________ online groceries yet; she still prefers the local market.",
+        "options": ["order", "ordering", "ordered", "to ordering"],
+        "answer": "ordering",
+        "explanation": "Cụm 'be used to + V-ing' (quen với việc gì) có 'to' là giới từ nên đi với V-ing → 'ordering'. 'order' và 'ordered' sai dạng, còn 'to ordering' lặp thừa 'to'."
+      },
+      {
+        "id": "verb-93-ex3",
+        "type": "multiple-choice",
+        "question": "Lan suggested ________ a short break before reviewing the final chapter.",
+        "options": ["us to take", "to take", "taking", "took"],
+        "answer": "taking",
+        "explanation": "Động từ 'suggest' đi trực tiếp với V-ing ('suggest taking') hoặc mệnh đề 'suggest (that) S + V0'. Không dùng cấu trúc 'suggest + sb + to V' hay 'suggest + to V' hay quá khứ 'took'."
+      },
+      {
+        "id": "verb-93-ex4",
+        "type": "fill-blank",
+        "question": "That historic museum is well worth ________ (visit) when you travel to Hue.",
+        "answer": "visiting",
+        "explanation": "Cấu trúc 'be worth + V-ing' (đáng để làm gì) luôn dùng dạng chủ động V-ing → 'visiting' (không dùng 'to visit' hay 'being visited')."
+      },
+      {
+        "id": "verb-93-ex5",
+        "type": "fill-blank",
+        "question": "Most speakers dislike ________ (interrupt) in the middle of an explanation.",
+        "answer": "being interrupted",
+        "explanation": "Sau 'dislike' cần danh động từ và chủ ngữ 'most speakers' chịu tác động bị động (bị ngắt lời) nên dùng danh động từ bị động 'being interrupted'."
+      },
+      {
+        "id": "verb-93-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["a", "Learning", "language", "new", "patience", "takes", "daily", "and", "practice"],
+        "answer": "Learning a new language takes patience and daily practice",
+        "explanation": "Cụm danh động từ 'Learning a new language' làm chủ ngữ số ít nên động từ chính chia số ít 'takes', theo sau bởi tân ngữ 'patience and daily practice'."
+      }
+    ]
+  },
+  "95": {
+    "id": "95",
+    "titleEn": "Regular and Irregular Verbs",
+    "titleVi": "Động từ có quy tắc và động từ bất quy tắc",
+    "category": "Động từ",
+    "level": "A1-B1",
+    "summary": "Động từ tiếng Anh được chia làm hai nhóm dựa trên cách tạo dạng Quá khứ đơn (V2) và Quá khứ phân từ (V3). Động từ có quy tắc thêm đuôi '-ed' theo quy tắc chính tả và phát âm nhất quán, còn động từ bất quy tắc biến đổi nguyên âm, giữ nguyên dạng hoặc đổi gốc từ.",
+    "signals": [
+      "Động từ có quy tắc (Regular): V2 và V3 giống hệt nhau, kết thúc bằng -ed / -d / -ied (worked, loved, studied)",
+      "Chính tả thêm -ed: phụ âm + y → ied (try → tried); 1 âm tiết C-V-C nhân đôi phụ âm cuối (stop → stopped)",
+      "Phát âm đuôi -ed có 3 cách: /ɪd/ (sau t, d), /t/ (sau âm vô thanh), /d/ (sau âm hữu thanh còn lại)",
+      "Động từ bất quy tắc (Irregular): không thêm -ed ở V2/V3 (go–went–gone, buy–bought–bought, cut–cut–cut)"
+    ],
+    "sections": [
+      {
+        "heading": "1. Động từ có quy tắc: Quy tắc chính tả khi thêm -ed",
+        "body": "Đa số động từ tiếng Anh là động từ có quy tắc: cả V2 (Quá khứ đơn) và V3 (Quá khứ phân từ) đều được tạo bằng cách thêm '-ed'. Tuy nhiên, cần nắm 4 quy tắc biến đổi chính tả ở cuối từ để không viết sai.",
+        "formulas": [
+          "Động từ thường: + -ed  (watch → watched, clean → cleaned)",
+          "Tận cùng bằng -e: chỉ thêm -d  (live → lived, decide → decided, agree → agreed)",
+          "Phụ âm + y → đổi y thành i rồi + -ed  (study → studied, carry → carried)  |  Nguyên âm + y → giữ y + -ed (play → played)",
+          "1 âm tiết C-V-C (trừ w, x, y) hoặc 2 âm tiết có trọng âm rơi vào âm tiết cuối: nhân đôi phụ âm cuối + -ed  (stop → stopped, plan → planned, prefer → preferred; nhưng visit → visited vì trọng âm âm 1)"
+        ],
+        "examples": [
+          {
+            "en": "She studied hard and planned every detail of the science fair.",
+            "vi": "Cô ấy đã học hành chăm chỉ và lên kế hoạch cho từng chi tiết của hội chợ khoa học."
+          },
+          {
+            "en": "We visited our grandparents and stayed for dinner.",
+            "vi": "Chúng tôi đã đến thăm ông bà và ở lại ăn tối. ('visit' trọng âm âm 1 nên không nhân đôi 't'; 'stay' là nguyên âm + y nên giữ nguyên 'y')"
+          }
+        ],
+        "commonMistakes": [
+          "Nhân đôi phụ âm sai khi trọng âm ở âm tiết đầu: 'visitted', 'openning' → đúng: 'visited', 'opening'.",
+          "Đổi 'y' thành 'i' sau nguyên âm: 'plaied', 'staied' → đúng: 'played', 'stayed'."
+        ]
+      },
+      {
+        "heading": "2. Ba quy tắc phát âm đuôi -ed chuẩn xác",
+        "body": "Đuôi '-ed' KHÔNG bao giờ đọc thành /ed/ rời rạc; cách phát âm phụ thuộc hoàn toàn vào ÂM CUỐI CÙNG (phát âm, không phải chữ viết) của động từ gốc V0.",
+        "formulas": [
+          "Đọc /ɪd/ khi âm cuối là /t/ hoặc /d/: wanted, needed, decided, waited",
+          "Đọc /t/ khi âm cuối là âm vô thanh (/p/, /k/, /f/, /s/, /ʃ/, /tʃ/): stopped, worked, laughed, washed, watched",
+          "Đọc /d/ với tất cả âm hữu thanh còn lại (nguyên âm, /b/, /g/, /v/, /z/, /m/, /n/, /l/, /r/...): played, lived, cleaned, smiled"
+        ],
+        "examples": [
+          {
+            "en": "He washed the dishes, cooked dinner, and then rested on the sofa.",
+            "vi": "Anh ấy rửa bát (/t/), nấu bữa tối (/t/), rồi nghỉ ngơi (/ɪd/) trên ghế sô-pha."
+          },
+          {
+            "en": "She laughed out loud when she heard the cheerful story.",
+            "vi": "Cô ấy cười lớn khi nghe câu chuyện vui vẻ. ('laugh' kết thúc bằng âm /f/ nên 'laughed' đọc đuôi /t/)"
+          }
+        ],
+        "commonMistakes": [
+          "Nhìn chữ viết thay vì âm cuối: 'laugh' viết tận cùng là 'gh' nhưng đọc là /f/ (vô thanh) nên 'laughed' đọc /t/, không phải /d/."
+        ]
+      },
+      {
+        "heading": "3. Động từ bất quy tắc và vai trò khác nhau giữa V2 và V3",
+        "body": "Khoảng vài trăm động từ thông dụng nhất trong tiếng Anh là động từ bất quy tắc (V2 và V3 không thêm '-ed'). Nhiều người học nhầm lẫn giữa cột V2 và cột V3: V2 CHỈ đứng một mình làm động từ chính trong câu khẳng định thì Quá khứ đơn, còn V3 bắt buộc phải đi sau trợ động từ 'have/has/had' (thì Hoàn thành) hoặc 'be' (thể Bị động).",
+        "formulas": [
+          "V2 (đứng độc lập ở Quá khứ đơn): She wrote a letter yesterday. / They went home.",
+          "V3 (sau have/has/had hoặc be): She has written three letters. / The letter was written by her."
+        ],
+        "examples": [
+          {
+            "en": "Yesterday I saw a rainbow, and I have already taken two photos of it.",
+            "vi": "Hôm qua tôi đã nhìn thấy cầu vồng (V2: saw), và tôi đã chụp hai tấm ảnh về nó rồi (V3: taken)."
+          },
+          {
+            "en": "The package was delivered safely, though it had been sent very late.",
+            "vi": "Gói hàng đã được giao an toàn (regular V3: delivered), dù nó được gửi khá muộn (irregular V3: sent)."
+          }
+        ],
+        "commonMistakes": [
+          "Thêm '-ed' vào động từ bất quy tắc: 'catched, teached, buyed, goed' → đúng: 'caught, taught, bought, went'.",
+          "Dùng V2 thay cho V3 sau 'have/has/be': 'The window was broke' → đúng: 'The window was broken'."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Một số động từ chấp nhận cả hai dạng có quy tắc và bất quy tắc: 'burn → burned/burnt', 'learn → learned/learnt', 'dream → dreamed/dreamt', 'spell → spelled/spelt' (tiếng Anh–Mỹ chuộng '-ed', tiếng Anh–Anh thường dùng '-t').",
+      "Cẩn thận các cặp dễ nhầm nghĩa: 'fall – fell – fallen' (ngã/rơi) ≠ 'feel – felt – felt' (cảm thấy); 'find – found – found' (tìm thấy) ≠ 'found – founded – founded' (thành lập — có quy tắc!).",
+      "Một số tính từ đuôi '-ed' đặc biệt trong tiếng Anh đọc tách thành /ɪd/ dù âm gốc không phải /t, d/, như 'aged' (cao tuổi: an aged man /ˈeɪdʒɪd/), 'learned' (uyên bác: a learned scholar /ˈlɜːnɪd/), 'naked' (/ˈneɪkɪd/)."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Động từ có quy tắc (Regular)",
+      "rightLabel": "Động từ bất quy tắc (Irregular)",
+      "rows": [
+        {
+          "aspect": "Cách tạo V2 và V3",
+          "left": "Thêm -ed / -d / -ied theo quy tắc chính tả",
+          "right": "Biến đổi âm, giữ nguyên hoặc đổi dạng (không thêm -ed)"
+        },
+        {
+          "aspect": "Quan hệ giữa V2 và V3",
+          "left": "V2 và V3 luôn giống hệt nhau",
+          "right": "Có thể giống nhau (bought–bought) hoặc khác hẳn (wrote–written)"
+        },
+        {
+          "aspect": "Số lượng từ vựng",
+          "left": "Chiếm phần lớn động từ tiếng Anh và tất cả động từ mới",
+          "right": "Số lượng hữu hạn (~360 từ thông dụng) nhưng tần suất dùng rất cao"
+        },
+        {
+          "aspect": "Ví dụ tiêu biểu",
+          "left": "work–worked–worked | study–studied–studied",
+          "right": "speak–spoke–spoken | cut–cut–cut | bring–brought–brought"
+        }
+      ]
+    },
+    "relatedTopics": [2, 98, 111],
+    "exercises": [
+      {
+        "id": "verb-95-ex1",
+        "type": "multiple-choice",
+        "question": "Which past tense form is spelled CORRECTLY?",
+        "options": ["prefered", "preferred", "visitted", "plaied"],
+        "answer": "preferred",
+        "explanation": "'Prefer' có trọng âm rơi vào âm tiết thứ 2 và tận cùng phụ âm–nguyên âm–phụ âm nên phải nhân đôi 'r' trước khi thêm '-ed' → 'preferred'. 'prefered' thiếu nhân đôi; 'visitted' sai vì 'visit' nhấn âm 1; 'plaied' sai vì trước 'y' là nguyên âm 'a' nên giữ nguyên 'played'."
+      },
+      {
+        "id": "verb-95-ex2",
+        "type": "multiple-choice",
+        "question": "Which verb has its '-ed' ending pronounced as /ɪd/?",
+        "options": ["washed", "laughed", "decided", "cleaned"],
+        "answer": "decided",
+        "explanation": "'Decide' kết thúc bằng âm /d/ nên 'decided' đọc đuôi là /ɪd/. 'washed' (/ʃ/) và 'laughed' (/f/) đọc đuôi /t/, còn 'cleaned' (/n/) đọc đuôi /d/."
+      },
+      {
+        "id": "verb-95-ex3",
+        "type": "multiple-choice",
+        "question": "The historic university was ________ in 1906 to train science teachers.",
+        "options": ["find", "found", "founded", "finding"],
+        "answer": "founded",
+        "explanation": "Động từ có quy tắc 'found – founded – founded' nghĩa là thành lập/sáng lập (dùng bị động 'was founded'). 'found' là V2/V3 của 'find' (tìm thấy) nên sai nghĩa; 'find' và 'finding' không dùng trong bị động 'was + V3'."
+      },
+      {
+        "id": "verb-95-ex4",
+        "type": "fill-blank",
+        "question": "Last night I ________ (feel) very relieved when I finished the final exam.",
+        "answer": "felt",
+        "explanation": "'Feel' (cảm thấy) là động từ bất quy tắc có dạng quá khứ đơn V2 là 'felt' (không nhầm với 'fell' là V2 của 'fall' — ngã/rơi)."
+      },
+      {
+        "id": "verb-95-ex5",
+        "type": "fill-blank",
+        "question": "My younger brother ________ (carry) two bags of groceries upstairs for Mom.",
+        "answer": "carried",
+        "explanation": "'Carry' tận cùng bằng phụ âm 'r' + 'y' nên khi chia quá khứ phải đổi 'y' thành 'i' rồi thêm '-ed' → 'carried'."
+      },
+      {
+        "id": "verb-95-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["preferred", "She", "indoors", "staying", "it", "because", "heavily", "rained"],
+        "answer": "She preferred staying indoors because it rained heavily",
+        "explanation": "Động từ có quy tắc nhân đôi 'r' ('preferred') + danh động từ ('staying indoors') nối với mệnh đề nguyên nhân quá khứ ('because it rained heavily')."
+      }
+    ]
+  },
+  "97": {
+    "id": "97",
+    "titleEn": "Auxiliary Verbs (Be, Do, Have & Modals)",
+    "titleVi": "Trợ động từ",
+    "category": "Động từ",
+    "level": "A1-B2",
+    "summary": "Trợ động từ (Auxiliary Verbs) là những động từ đứng trước động từ chính để hỗ trợ tạo thì, phủ định, câu hỏi, thể bị động, câu hỏi đuôi và sắc thái nhấn mạnh. Tiếng Anh chia làm hai nhóm: Trợ động từ cơ bản (be, do, have) và Trợ động từ khiếm khuyết (can, may, must, will, should...).",
+    "signals": [
+      "Trợ động từ cơ bản: be (tiếp diễn / bị động), have (các thì hoàn thành), do/does/did (phủ định / hỏi / nhấn mạnh ở Hiện tại đơn & Quá khứ đơn)",
+      "Trợ động từ khiếm khuyết: can, could, may, might, must, shall, should, will, would (+ V0)",
+      "Đặt 'not' ngay sau trợ động từ đầu tiên để tạo câu phủ định; đảo trợ động từ đầu tiên lên trước chủ ngữ để đặt câu hỏi",
+      "Lặp lại trợ động từ trong câu trả lời ngắn (Yes, she does), câu hỏi đuôi (hasn't he?), và lối phụ họa (So do I / Neither did they)"
+    ],
+    "sections": [
+      {
+        "heading": "1. Nhóm Trợ động từ cơ bản: Be, Do và Have",
+        "body": "Ba động từ 'be, do, have' vừa có thể đứng một mình làm động từ chính, vừa đóng vai trò trợ động từ đi kèm động từ khác. Khi làm trợ động từ: 'be' (am/is/are/was/were) dùng cho thì tiếp diễn (+ V-ing) và thể bị động (+ V3); 'have' (have/has/had) dùng cho các thì hoàn thành (+ V3); còn 'do' (do/does/did) hỗ trợ câu phủ định và câu hỏi ở Hiện tại đơn và Quá khứ đơn (+ V0).",
+        "formulas": [
+          "Be + V-ing (Tiếp diễn): They are studying.  |  Be + V3 (Bị động): The room was cleaned.",
+          "Have/Has/Had + V3 (Hoàn thành): She has finished.  |  Had you visited Hue before?",
+          "Do/Does/Did + not + V0 (Phủ định): He doesn't like tea.  |  Did you call him?"
+        ],
+        "examples": [
+          {
+            "en": "Have you ever tried making spring rolls at home?",
+            "vi": "Bạn đã bao giờ thử tự làm nem cuốn ở nhà chưa? ('Have' là trợ động từ thì HTHT)"
+          },
+          {
+            "en": "She doesn't work on Saturdays, because her office closes for the weekend.",
+            "vi": "Cô ấy không làm việc vào các ngày thứ Bảy, vì văn phòng đóng cửa dịp cuối tuần."
+          }
+        ],
+        "commonMistakes": [
+          "Chia thì cả động từ chính sau 'does / did': 'Did he went there?' → đúng: 'Did he go there?'.",
+          "Quên mượn trợ động từ 'do/did' khi 'have' hoặc 'do' là động từ chính: 'I haven't enough time' (kiểu cổ/ít dùng ở Mỹ) hoặc 'Did she homework?' → chuẩn thông dụng: 'I don't have enough time', 'Did she do her homework?'."
+        ]
+      },
+      {
+        "heading": "2. Trợ động từ nhấn mạnh (Emphatic Do) và Tỉnh lược câu",
+        "body": "Trong câu khẳng định Hiện tại đơn hoặc Quá khứ đơn, dù bình thường không cần 'do/does/did', ta vẫn có thể đặt chúng trước động từ nguyên mẫu V0 để nhấn mạnh sự thật, bác bỏ nghi ngờ hoặc mời mọc tha thiết. Ngoài ra, trợ động từ giúp tránh lặp lại động từ chính trong câu trả lời ngắn và câu phụ họa.",
+        "formulas": [
+          "Nhấn mạnh khẳng định: S + do / does / did + V0  (I did lock the door! / Do sit down!)",
+          "Tỉnh lược & Phụ họa: Yes, I did. | He likes jazz, and so do I. | She can't swim, and neither can Tom."
+        ],
+        "examples": [
+          {
+            "en": "You think I forgot, but I did send the email an hour ago!",
+            "vi": "Bạn nghĩ tôi quên, nhưng tôi thực sự đã gửi email một tiếng trước rồi đấy!"
+          },
+          {
+            "en": "Nam speaks French fluently, and his younger brother does too.",
+            "vi": "Nam nói tiếng Pháp trôi chảy, và em trai cậu ấy cũng vậy. ('does' thay cho 'speaks French fluently')"
+          }
+        ],
+        "commonMistakes": [
+          "Chia V2 hoặc V-s sau trợ động từ nhấn mạnh: 'He does likes coffee' → đúng: 'He does like coffee'."
+        ]
+      },
+      {
+        "heading": "3. Phân biệt Trợ động từ cơ bản và Trợ động từ khiếm khuyết",
+        "body": "Khác với 'be, do, have' thay đổi hình thức theo chủ ngữ và thì (am/is/are, do/does/did), các trợ động từ khiếm khuyết (can, could, may, might, must, should, will, would) giữ nguyên hình thức cho mọi ngôi và luôn đi với V0. Khi một câu có chuỗi nhiều trợ động từ (ví dụ 'will have been built'), chỉ trợ động từ đầu tiên đứng sau chủ ngữ được dùng để đảo câu hỏi hoặc gắn 'not'.",
+        "formulas": [
+          "Chuỗi trợ động từ: S + Aux1 + (not) + Aux2 + V(chính)  →  She hasn't been working lately.",
+          "Câu hỏi với chuỗi trợ động từ: Aux1 + S + Aux2 + V(chính)?  →  Could the parcel have been delayed?"
+        ],
+        "examples": [
+          {
+            "en": "This bridge should have been repaired months ago.",
+            "vi": "Cây cầu này lẽ ra nên được sửa chữa từ nhiều tháng trước."
+          },
+          {
+            "en": "Have the students been waiting in the hall for a long time?",
+            "vi": "Các học sinh đã đợi ở hội trường lâu chưa? (chỉ đảo 'Have' lên đầu)"
+          }
+        ],
+        "commonMistakes": [
+          "Đảo cả cụm trợ động từ lên đầu câu hỏi: 'Have been the students waiting?' → đúng: 'Have the students been waiting?'."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Khi 'do' là động từ chính (ví dụ 'do the dishes', 'do yoga'), trong câu hỏi và phủ định vẫn phải dùng thêm trợ động từ 'do/does/did': 'What does he do?', 'I didn't do anything wrong'.",
+      "Phân biệt trợ động từ 'have' (thì HTHT: 'Have you finished?') với động từ chính 'have' mang nghĩa 'có / ăn' ở Hiện tại đơn ('have a car, have lunch'): khi làm động từ chính, phải mượn trợ động từ 'do/does/did' ('Do you have a pen?', 'I don't have lunch early'), tránh hỏi 'Have you a pen?' trong giao tiếp thông thường hiện đại.",
+      "Động từ 'to be' là ngoại lệ duy nhất: ngay cả khi làm động từ chính ('She is a doctor'), 'to be' vẫn tự đặt 'not' phía sau ('She isn't a doctor') và tự đảo ra trước chủ ngữ ('Is she a doctor?') mà KHÔNG bao giờ mượn 'do/does/did' (trừ câu mệnh lệnh phủ định: 'Don't be late!')."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Khi làm Trợ động từ (Auxiliary)",
+      "rightLabel": "Khi làm Động từ chính (Main Verb)",
+      "rows": [
+        {
+          "aspect": "Chức năng trong câu",
+          "left": "Hỗ trợ ngữ pháp (chia thì, phủ định, hỏi, bị động) cho động từ khác",
+          "right": "Mang ý nghĩa hành động/trạng thái cốt lõi, có thể đứng một mình"
+        },
+        {
+          "aspect": "Ví dụ với 'do'",
+          "left": "Do you speak English? / She doesn't smoke.",
+          "right": "She does her homework every evening."
+        },
+        {
+          "aspect": "Ví dụ với 'have'",
+          "left": "They have already arrived. (HTHT + V3)",
+          "right": "They have two cats. → Do they have two cats?"
+        },
+        {
+          "aspect": "Ví dụ với 'be'",
+          "left": "The cake is being baked now. (Tiếp diễn/Bị động)",
+          "right": "The cake is delicious. (Động từ nối + Adj)"
+        }
+      ]
+    },
+    "relatedTopics": [1, 2, 3, 14],
+    "exercises": [
+      {
+        "id": "verb-97-ex1",
+        "type": "multiple-choice",
+        "question": "She seemed skeptical, so I told her I ________ lock the front door before leaving.",
+        "options": ["did", "do", "does", "was"],
+        "answer": "did",
+        "explanation": "Động từ ở vế đầu chia quá khứ ('seemed', 'told') nên trợ động từ nhấn mạnh đi trước nguyên mẫu 'lock' phải là 'did'. 'do' và 'does' là thì hiện tại, còn 'was' không đứng trước động từ nguyên mẫu 'lock'."
+      },
+      {
+        "id": "verb-97-ex2",
+        "type": "multiple-choice",
+        "question": "________ the final results been announced by the organizers yet?",
+        "options": ["Do", "Are", "Have", "Did"],
+        "answer": "Have",
+        "explanation": "Phía sau có chuỗi 'been announced' (bị động thì Hiện tại hoàn thành: have/has + been + V3) và chủ ngữ số nhiều 'the final results' nên trợ động từ đứng đầu câu hỏi là 'Have'. 'Are' không đi trước 'been', còn 'Do/Did' không đi với 'been + V3'."
+      },
+      {
+        "id": "verb-97-ex3",
+        "type": "multiple-choice",
+        "question": "Tom enjoys classical guitar, and ________.",
+        "options": [
+          "so is his sister",
+          "so does his sister",
+          "neither does his sister",
+          "his sister is too"
+        ],
+        "answer": "so does his sister",
+        "explanation": "Mệnh đề đầu dùng động từ thường 'enjoys' ở Hiện tại đơn khẳng định nên vế phụ họa đồng tình phải mượn trợ động từ tương ứng 'does' → 'so does his sister'. 'is' sai vì câu đầu không dùng 'to be', còn 'neither' dùng cho câu phủ định."
+      },
+      {
+        "id": "verb-97-ex4",
+        "type": "fill-blank",
+        "question": "What ________ (do) your brother usually do on Sunday afternoons?",
+        "answer": "does",
+        "explanation": "Chủ ngữ 'your brother' là ngôi thứ 3 số ít ở thì Hiện tại đơn ('usually') và 'do' sau chủ ngữ là động từ chính, nên cần mượn trợ động từ 'does' ở câu hỏi."
+      },
+      {
+        "id": "verb-97-ex5",
+        "type": "fill-blank",
+        "question": "________ (Not / Don't) be afraid to ask questions during the grammar lesson!",
+        "answer": "Don't",
+        "explanation": "Tuy 'be' bình thường không mượn 'do/don't', nhưng riêng câu mệnh lệnh phủ định bắt buộc phải dùng 'Don't be + Adj' → 'Don't'."
+      },
+      {
+        "id": "verb-97-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["you", "Did", "doing", "finish", "chemistry", "your", "last", "homework", "night"],
+        "answer": "Did you finish doing your chemistry homework last night",
+        "explanation": "Câu hỏi Quá khứ đơn: Trợ động từ 'Did' + Chủ ngữ 'you' + V0 'finish' + V-ing 'doing' + tân ngữ 'your chemistry homework' + thời gian 'last night'."
+      }
+    ]
+  },
+  "98": {
+    "id": "98",
+    "titleEn": "Transitive and Intransitive Verbs",
+    "titleVi": "Ngoại động từ và nội động từ",
+    "category": "Động từ",
+    "level": "A2-B2",
+    "summary": "Ngoại động từ (Transitive Verbs - Vt) đòi hỏi phải có tân ngữ trực tiếp chịu tác động đi kèm phía sau, còn Nội động từ (Intransitive Verbs - Vi) tự bản thân đã đủ nghĩa và không nhận tân ngữ trực tiếp. Phân biệt đúng hai loại động từ này giúp bạn tránh lỗi thiếu tân ngữ, lỗi thừa giới từ và lỗi chia bị động sai.",
+    "signals": [
+      "Ngoại động từ (Vt): S + V + O (make a cake, discuss a plan) → chuyển được sang thể bị động",
+      "Nội động từ (Vi): S + V (+ Trạng ngữ/Giới từ + N) (arrive at 8 a.m., happen yesterday) → KHÔNG chuyển được sang bị động",
+      "Ngoại động từ 2 tân ngữ: S + give/send/buy + O(người) + O(vật)",
+      "Cặp động từ dễ nhầm: rise (Vi: tự tăng/mọc) ≠ raise (Vt: nâng/tăng cái gì); lie (Vi: nằm) ≠ lay (Vt: đặt/đẻ)"
+    ],
+    "sections": [
+      {
+        "heading": "1. Ngoại động từ (Transitive Verbs) và Ngoại động từ 2 tân ngữ",
+        "body": "Ngoại động từ diễn tả hành động tác động trực tiếp lên một đối tượng (trả lời câu hỏi 'làm cái gì / tác động lên ai'). Nếu bỏ tân ngữ phía sau, câu sẽ cụt nghĩa ('She bought...' → mua cái gì?). Một số ngoại động từ (như give, send, show, lend, tell, buy, make) nhận tới hai tân ngữ: tân ngữ gián tiếp (người nhận) và tân ngữ trực tiếp (vật).",
+        "formulas": [
+          "1 tân ngữ: S + Vt + O  →  The chef prepared a delicious meal.",
+          "2 tân ngữ (nhóm trao/chuyển): give / send / lend + sb + sth  =  give / send / lend + sth + to + sb",
+          "2 tân ngữ (nhóm làm giúp/mua): buy / make / cook / find + sb + sth  =  buy / make + sth + for + sb"
+        ],
+        "examples": [
+          {
+            "en": "Our teacher sent us the practice worksheet via email. (= sent the practice worksheet to us)",
+            "vi": "Giáo viên của chúng tôi đã gửi cho chúng tôi phiếu bài tập qua email."
+          },
+          {
+            "en": "Let's discuss the budget before booking the hotel rooms.",
+            "vi": "Chúng ta hãy thảo luận về ngân sách trước khi đặt phòng khách sạn. ('discuss' là Vt đi thẳng với tân ngữ)"
+          }
+        ],
+        "commonMistakes": [
+          "Thêm giới từ thừa sau các ngoại động từ như 'discuss, enter, reach, attend, answer, mention': 'We discussed about the plan' → đúng: 'We discussed the plan'.",
+          "Nhầm giới từ 'to' và 'for' khi đảo 2 tân ngữ: 'She bought a gift to her mom' → đúng: 'She bought a gift for her mom'."
+        ]
+      },
+      {
+        "heading": "2. Nội động từ (Intransitive Verbs) và Quy tắc không chia bị động",
+        "body": "Nội động từ diễn tả trạng thái hoặc hành động hoàn chỉnh tự thân mà không truyền sang tân ngữ nào (như sleep, smile, laugh, cry, arrive, depart, happen, occur, exist, disappear, fall, sit). Vì không có tân ngữ trực tiếp, nội động từ KHÔNG BAO GIỜ chia được ở thể bị động. Muốn gắn thêm danh từ chỉ nơi chốn/thời gian phía sau, ta phải có giới từ làm cầu nối.",
+        "formulas": [
+          "S + Vi (+ trạng từ / giới từ + danh từ)  →  The guests arrived at the station early.",
+          "KHÔNG có bị động: An accident happened. ✓  (KHÔNG viết: An accident was happened ❌)"
+        ],
+        "examples": [
+          {
+            "en": "The bright stars appeared slowly after the evening clouds cleared.",
+            "vi": "Những ngôi sao sáng xuất hiện dần sau khi mây chiều tan đi. ('appeared' và 'cleared' dùng như Vi)"
+          },
+          {
+            "en": "Listen carefully to the pronunciation before repeating the sentence.",
+            "vi": "Hãy nghe kỹ phần phát âm trước khi lặp lại câu. ('listen' là Vi, phải có giới từ 'to' mới nối được danh từ)"
+          }
+        ],
+        "commonMistakes": [
+          "Chia thể bị động cho nội động từ như 'happen, occur, arrive, disappear, belong': 'The earthquake was occurred in 2011' → đúng: 'The earthquake occurred in 2011'."
+        ]
+      },
+      {
+        "heading": "3. Động từ lưỡng tính (Ambitransitive) và Các cặp Vt/Vi dễ nhầm",
+        "body": "Nhiều động từ thông dụng (open, close, start, stop, grow, boil, break, run, change) vừa làm ngoại động từ vừa làm nội động từ. Tuy nhiên, có một số cặp động từ tách biệt hẳn hai từ riêng cho Vi và Vt mà người học hay nhầm lẫn: 'rise' (Vi) vs. 'raise' (Vt), và 'lie' (Vi) vs. 'lay' (Vt).",
+        "formulas": [
+          "Động từ lưỡng tính: He opened the door (Vt)  ↔  The door opened quietly (Vi)",
+          "rise – rose – risen (Vi: tự tăng, mọc — KHÔNG có O)  ≠  raise – raised – raised (Vt: nâng/nuôi/tăng + O)",
+          "lie – lay – lain (Vi: nằm — KHÔNG có O)  ≠  lay – laid – laid (Vt: đặt, để, đẻ trứng + O)"
+        ],
+        "examples": [
+          {
+            "en": "Temperatures rose rapidly this week, so the school raised the shade umbrellas.",
+            "vi": "Nhiệt độ tăng nhanh tuần này (Vi: không có O), nên nhà trường đã dựng các ô che nắng lên (Vt: có O 'umbrellas')."
+          },
+          {
+            "en": "Please lay the keys on the wooden tray, then lie down and rest.",
+            "vi": "Hãy đặt chùm chìa khóa lên khay gỗ (Vt: 'the keys'), rồi nằm xuống nghỉ ngơi (Vi)."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'rise' kèm tân ngữ hoặc 'raise' không có tân ngữ: 'The company rised prices' → đúng: 'raised prices'; 'Please raise up your hand' (thừa 'up': chỉ cần 'raise your hand')."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Khi muốn nói 'lắng nghe ai/cái gì', 'listen' là nội động từ nên cần giới từ 'to' ('listen to music'), còn 'hear' là ngoại động từ đi thẳng với tân ngữ ('hear a sound'). Tương tự, 'look at' (Vi + giới từ) khác với 'watch / see' (Vt).",
+      "Động từ 'lie' khi mang nghĩa 'nói dối' lại là động từ có quy tắc: 'lie – lied – lied' (Vi: He lied to me); khác với 'lie – lay – lain' (nằm) và 'lay – laid – laid' (đặt/đẻ).",
+      "Với cấu trúc ngoại động từ 2 tân ngữ, khi cả hai tân ngữ đều là đại từ ('it' và 'him'), ta PHẢI dùng cấu trúc có giới từ: 'Give it to him' (KHÔNG nói 'Give him it' ❌)."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Ngoại động từ (Transitive - Vt)",
+      "rightLabel": "Nội động từ (Intransitive - Vi)",
+      "rows": [
+        {
+          "aspect": "Tân ngữ trực tiếp (O)",
+          "left": "Bắt buộc có tân ngữ (discuss the plan, raise prices)",
+          "right": "Không nhận tân ngữ trực tiếp (arrive early, prices rose)"
+        },
+        {
+          "aspect": "Thể bị động (Passive)",
+          "left": "Chuyển được sang bị động (The plan was discussed)",
+          "right": "KHÔNG thể chia bị động (*was happened* ❌)"
+        },
+        {
+          "aspect": "Khi muốn nối danh từ",
+          "left": "Nối trực tiếp không qua giới từ (reach the station)",
+          "right": "Phải có giới từ trung gian (arrive at the station)"
+        },
+        {
+          "aspect": "Cặp dễ nhầm",
+          "left": "raise (nâng/tăng), lay (đặt/để), hear (nghe thấy)",
+          "right": "rise (tự tăng/mọc), lie (nằm), listen (lắng nghe + to)"
+        }
+      ]
+    },
+    "relatedTopics": [6, 76, 95],
+    "exercises": [
+      {
+        "id": "verb-98-ex1",
+        "type": "multiple-choice",
+        "question": "A strange power outage ________ across three neighborhoods during last night's storm.",
+        "options": ["was happened", "happened", "was occurred", "is happened"],
+        "answer": "happened",
+        "explanation": "'Happen' (và 'occur') là nội động từ nên KHÔNG bao giờ chia được ở thể bị động → chọn 'happened'. 'was happened', 'was occurred' và 'is happened' đều sai ngữ pháp vì chia bị động cho nội động từ."
+      },
+      {
+        "id": "verb-98-ex2",
+        "type": "multiple-choice",
+        "question": "Before the speaker started, several students ________ their hands to ask questions.",
+        "options": ["rose", "raised", "risen", "arose"],
+        "answer": "raised",
+        "explanation": "Phía sau có tân ngữ trực tiếp 'their hands' nên cần ngoại động từ quá khứ 'raised' (giơ tay lên). 'rose' và 'risen' là dạng của nội động từ 'rise' (tự tăng/mọc, không có tân ngữ), còn 'arose' (nảy sinh) cũng là nội động từ."
+      },
+      {
+        "id": "verb-98-ex3",
+        "type": "multiple-choice",
+        "question": "After finishing her shift, the nurse ________ down on the sofa and fell asleep immediately.",
+        "options": ["laid", "lay", "lied", "lain"],
+        "answer": "lay",
+        "explanation": "Không có tân ngữ đứng sau và mang nghĩa 'đã nằm xuống' trong quá khứ đơn nên dùng V2 của nội động từ 'lie' (nằm) là 'lay'. 'laid' là ngoại động từ (đặt vật gì), 'lied' nghĩa là nói dối, còn 'lain' là V3 không đứng một mình ở quá khứ đơn."
+      },
+      {
+        "id": "verb-98-ex4",
+        "type": "fill-blank",
+        "question": "My uncle made a wooden birdhouse ________ (to / for) my younger sister yesterday.",
+        "answer": "for",
+        "explanation": "Động từ 2 tân ngữ nhóm làm giúp/tạo ra ('make, buy, cook, build') khi đưa người nhận ra sau vật phải dùng giới từ 'for' ('made sth for sb'), không dùng 'to'."
+      },
+      {
+        "id": "verb-98-ex5",
+        "type": "fill-blank",
+        "question": "Although we ________ (arrived / reached) the airport twenty minutes early, the check-in line was already long.",
+        "answer": "reached",
+        "explanation": "Phía sau không có giới từ 'at/in' nên phải dùng ngoại động từ 'reached' ('reach the airport'). 'arrived' là nội động từ nên bắt buộc phải có giới từ ('arrived at the airport')."
+      },
+      {
+        "id": "verb-98-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["sun", "The", "early", "rises", "warms", "and", "quiet", "the", "valley"],
+        "answer": "The sun rises early and warms the quiet valley",
+        "explanation": "Nội động từ 'rises' đứng độc lập với trạng từ 'early' (không có tân ngữ), nối với ngoại động từ 'warms' có tân ngữ 'the quiet valley'."
+      }
+    ]
+  },
+  "104": {
+    "id": "104",
+    "titleEn": "Subject-Verb Agreement",
+    "titleVi": "Sự hòa hợp giữa chủ ngữ và động từ",
+    "category": "Động từ",
+    "level": "A2-C1",
+    "summary": "Sự hòa hợp giữa chủ ngữ và động từ (Subject-Verb Agreement) đòi hỏi động từ phải chia ở dạng số ít hoặc số nhiều tương ứng với danh từ trung tâm của chủ ngữ. Nắm vững các quy tắc cho cụm giới từ xen giữa, đại từ bất định, cặp liên từ tương hỗ và danh từ đặc biệt giúp loại bỏ lỗi chia sai động từ.",
+    "signals": [
+      "N1 + giới từ (of / in / with / along with / as well as) + N2 → chia động từ theo N1",
+      "Đại từ bất định (everyone, somebody, anything, nothing, each, every) → luôn chia V(số ít)",
+      "Either A or B / Neither A nor B / Not only A but also B → chia động từ theo chủ ngữ gần động từ nhất (B)",
+      "Khoảng thời gian, số tiền, khoảng cách, tên sách/phim, môn học (-s) → chia V(số ít)"
+    ],
+    "sections": [
+      {
+        "heading": "1. Xác định danh từ trung tâm khi có cụm từ xen giữa",
+        "body": "Lỗi phổ biến nhất là chia động từ theo danh từ đứng ngay cạnh nó thay vì danh từ chính của chủ ngữ. Khi chủ ngữ có cụm giới từ (of, in, on, with) hoặc cụm nối phụ (along with, together with, as well as, accompanied by) đi kèm, phần sau giới từ chỉ là thành phần bổ sung — động từ LUÔN chia theo chủ ngữ chính đứng đầu.",
+        "formulas": [
+          "The + N1 + of / in / on + N2 + V (chia theo N1)",
+          "S1 + along with / together with / as well as + S2 + V (chia theo S1)"
+        ],
+        "examples": [
+          {
+            "en": "The quality of these handmade notebooks is surprisingly high.",
+            "vi": "Chất lượng của những quyển sổ tay làm thủ công này cao đến bất ngờ. (chủ ngữ chính là 'quality' số ít → is)"
+          },
+          {
+            "en": "The tour guide, along with twelve visitors, is waiting near the pagoda gate.",
+            "vi": "Hướng dẫn viên du lịch, cùng với mười hai du khách, đang đợi gần cổng chùa. (chia theo 'The tour guide' → is)"
+          }
+        ],
+        "commonMistakes": [
+          "Chia động từ theo danh từ số nhiều gần nhất trong cụm giới từ: 'The box of colored pencils are on the desk' → đúng: 'is on the desk'."
+        ]
+      },
+      {
+        "heading": "2. Đại từ bất định và Cặp liên từ tương hỗ (Either...or, Neither...nor)",
+        "body": "Tất cả đại từ bất định kết thúc bằng '-one, -body, -thing' (everyone, somebody, anyone, nobody, everything, nothing) và 'each / every' đều được xem là số ít về mặt ngữ pháp nên luôn đi với động từ số ít. Trong khi đó, với 'either A or B', 'neither A nor B' và 'not only A but also B', động từ chia theo nguyên tắc lân cận — tức là hòa hợp với chủ ngữ B đứng ngay gần động từ.",
+        "formulas": [
+          "Everyone / Somebody / Anything / Nothing + V(số ít)  |  Each of + N(số nhiều) + V(số ít)",
+          "Either A or B / Neither A nor B / Not only A but also B + V (chia theo B)",
+          "Both A and B + V(số nhiều)"
+        ],
+        "examples": [
+          {
+            "en": "Everyone in both classes has submitted the reflection essay.",
+            "vi": "Mọi người ở cả hai lớp đều đã nộp bài viết cảm nhận. ('Everyone' → has)"
+          },
+          {
+            "en": "Neither the coach nor the players were satisfied with the first-half score.",
+            "vi": "Cả huấn luyện viên lẫn các cầu thủ đều không hài lòng với tỉ số hiệp một. (chia theo 'the players' → were)"
+          }
+        ],
+        "commonMistakes": [
+          "Chia số nhiều cho 'everyone / each of': 'Each of the bikes have a basket' → đúng: 'has a basket'."
+        ]
+      },
+      {
+        "heading": "3. Đơn vị đo lường, Danh từ đặc biệt và 'The + Adjective'",
+        "body": "Khi một danh từ số nhiều diễn tả một tổng thể thống nhất về thời gian, tiền bạc, khoảng cách hay trọng lượng (two hours, fifty dollars, ten kilometers), động từ chia số ít. Tương tự, các tên môn học/bệnh tật/tin tức kết thúc bằng '-s' (physics, mathematics, economics, news) và tên tác phẩm luôn chia số ít. Ngược lại, cấu trúc 'The + Tính từ' chỉ một nhóm người trong xã hội (the elderly, the homeless, the blind) luôn chia số nhiều.",
+        "formulas": [
+          "Khoảng thời gian / Tiền bạc / Khoảng cách (tính tổng) + V(số ít): Five years is a long time.",
+          "news / physics / economics / politics + V(số ít)",
+          "The + Adj (chỉ nhóm người: the poor, the elderly, the injured) + V(số nhiều)"
+        ],
+        "examples": [
+          {
+            "en": "Twenty thousand dong is enough for a hot bowl of pho here.",
+            "vi": "Hai mươi nghìn đồng là đủ cho một bát phở nóng ở đây. (một khoản tiền → is)"
+          },
+          {
+            "en": "The elderly often enjoy walking in quiet parks early in the morning.",
+            "vi": "Người cao tuổi thường thích đi bộ trong công viên yên tĩnh vào sáng sớm. ('The elderly' → enjoy)"
+          }
+        ],
+        "commonMistakes": [
+          "Thấy chữ '-s' ở 'physics / news / dollars' nên chia động từ số nhiều: 'The news are exciting' → đúng: 'The news is exciting'."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Hai danh từ nối bằng 'and' bình thường chia số nhiều ('Tea and coffee are popular'), nhưng nếu cùng chỉ MỘT người hoặc MỘT món ăn/khái niệm duy nhất (thường chỉ có 1 mạo từ đứng đầu) thì chia số ít: 'Bread and butter is my quick breakfast', 'My neighbor and close friend works as an architect'.",
+      "Trong cấu trúc 'There is / There are' nối nhiều danh từ ('There is a desk and two chairs'), động từ chia theo danh từ ĐẦU TIÊN đứng ngay sau 'There'.",
+      "Danh từ tập hợp (team, family, committee, government, class) chia số ít khi nói về cả tập thể như một đơn vị thống nhất ('The team is celebrating its victory'), nhưng trong tiếng Anh–Anh có thể chia số nhiều khi nhấn mạnh từng thành viên hành động riêng lẻ ('The team are arguing among themselves')."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Chia theo Chủ ngữ 1 (S1)",
+      "rightLabel": "Chia theo Chủ ngữ gần nhất (S2)",
+      "rows": [
+        {
+          "aspect": "Liên kết thường gặp",
+          "left": "S1 + as well as / along with / together with / with + S2",
+          "right": "Neither S1 nor S2 | Either S1 or S2 | Not only S1 but also S2"
+        },
+        {
+          "aspect": "Quy tắc chia động từ",
+          "left": "Động từ luôn hòa hợp với S1 đứng đầu câu",
+          "right": "Động từ hòa hợp với S2 đứng ngay sát trước động từ"
+        },
+        {
+          "aspect": "Ví dụ chia số ít",
+          "left": "The manager, along with two interns, is attending.",
+          "right": "Neither the interns nor the manager is attending."
+        },
+        {
+          "aspect": "Ví dụ chia số nhiều",
+          "left": "The interns, along with the manager, are attending.",
+          "right": "Neither the manager nor the interns are attending."
+        }
+      ]
+    },
+    "relatedTopics": [19, 68, 87],
+    "exercises": [
+      {
+        "id": "verb-104-ex1",
+        "type": "multiple-choice",
+        "question": "The main instructor, together with her three assistants, ________ preparing the lab equipment right now.",
+        "options": ["are", "were", "is", "have been"],
+        "answer": "is",
+        "explanation": "Với cụm nối 'together with her three assistants', động từ chia theo chủ ngữ đầu tiên là 'The main instructor' (số ít) và trạng từ 'right now' → 'is'. 'are', 'were', 'have been' đều chia số nhiều nên sai."
+      },
+      {
+        "id": "verb-104-ex2",
+        "type": "multiple-choice",
+        "question": "Either my cousin or my two brothers ________ going to pick Grandma up from the station.",
+        "options": ["is", "are", "was", "has"],
+        "answer": "are",
+        "explanation": "Cấu trúc 'Either A or B' chia động từ theo chủ ngữ gần nhất B ('my two brothers' — số nhiều) kết hợp 'going to' → 'are'. 'is' và 'was' là số ít, còn 'has' không đi với 'going to'."
+      },
+      {
+        "id": "verb-104-ex3",
+        "type": "multiple-choice",
+        "question": "Each of the essays submitted by the finalists ________ carefully reviewed by three judges.",
+        "options": ["were", "are", "was", "have been"],
+        "answer": "was",
+        "explanation": "Cấu trúc 'Each of + the + N(số nhiều)' luôn có từ trung tâm là 'Each' (số ít) nên động từ bị động phải chia số ít → 'was'. Các lựa chọn 'were', 'are', 'have been' đều là số nhiều."
+      },
+      {
+        "id": "verb-104-ex4",
+        "type": "fill-blank",
+        "question": "Eight kilometers ________ (be) too far to walk on such a humid afternoon.",
+        "answer": "is",
+        "explanation": "'Eight kilometers' diễn tả một khoảng cách thống nhất nên động từ luôn chia ở số ít → 'is' (không chia 'are')."
+      },
+      {
+        "id": "verb-104-ex5",
+        "type": "fill-blank",
+        "question": "Good news ________ (travel) fast, especially when everyone shares it online.",
+        "answer": "travels",
+        "explanation": "'News' kết thúc bằng '-s' nhưng là danh từ không đếm được luôn chia số ít nên động từ Hiện tại đơn thêm '-s' → 'travels'."
+      },
+      {
+        "id": "verb-104-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["the", "Neither", "nor", "manager", "assistants", "the", "informed", "were", "the", "about", "change"],
+        "answer": "Neither the manager nor the assistants were informed about the change",
+        "explanation": "Cấu trúc 'Neither A (the manager) nor B (the assistants)' chia động từ bị động theo danh từ gần nhất là số nhiều 'the assistants' → 'were informed'."
+      }
+    ]
+  },
+  "111": {
+    "id": "111",
+    "titleEn": "Irregular Verbs: Patterns & Study Guide",
+    "titleVi": "Bảng động từ bất quy tắc",
+    "category": "Động từ",
+    "level": "A1-B2",
+    "summary": "Thay vì học vẹt từng từ rời rạc, cách hiệu quả nhất để làm chủ bảng động từ bất quy tắc là nhóm chúng theo 5 quy luật biến đổi của V1 – V2 – V3, kết hợp phân biệt rõ chức năng ngữ pháp của V2 (Quá khứ đơn) và V3 (Thì hoàn thành / Thể bị động) cùng các cặp từ dễ nhầm.",
+    "signals": [
+      "Nhóm A-A-A (3 cột giống nhau): cut, put, cost, hit, hurt, shut, let, set, spread, read (đổi phát âm)",
+      "Nhóm A-B-B (V2 = V3): buy–bought–bought, bring–brought–brought, keep–kept–kept, teach–taught–taught",
+      "Nhóm A-B-A (V1 = V3): come–came–come, become–became–become, run–ran–run",
+      "Nhóm A-B-C (3 cột khác nhau): i–a–u (sing–sang–sung, drink–drank–drunk) hoặc đuôi -en (write–wrote–written, speak–spoke–spoken)"
+    ],
+    "sections": [
+      {
+        "heading": "1. Nhóm quy luật A-A-A, A-B-A và A-B-B (Dễ nhớ nhất)",
+        "body": "Hơn một nửa số động từ bất quy tắc thông dụng tuân theo mẫu lặp lại dễ ghi nhớ: Nhóm A-A-A giữ nguyên hình thức ở cả 3 cột (thường là từ ngắn 1 âm tiết kết thúc bằng t/d); Nhóm A-B-A có V3 giống hệt V1; Nhóm A-B-B có V2 và V3 giống nhau (thường đổi nguyên âm ngắn thành -ought/-aught, -ept, hoặc đổi -d thành -t như build–built, send–sent).",
+        "formulas": [
+          "A-A-A: cut – cut – cut | put – put – put | cost – cost – cost | let – let – let | hurt – hurt – hurt",
+          "A-B-A: come – came – come | become – became – become | run – ran – run",
+          "A-B-B: bring – brought – brought | catch – caught – caught | keep – kept – kept | build – built – built"
+        ],
+        "examples": [
+          {
+            "en": "The jacket cost fifty dollars last year, and it has not cost more this season.",
+            "vi": "Chiếc áo khoác giá 50 đô la năm ngoái, và mùa này nó vẫn không đắt thêm. ('cost' thuộc nhóm A-A-A)"
+          },
+          {
+            "en": "She has just come back from the library after she ran two kilometers.",
+            "vi": "Cô ấy vừa mới từ thư viện trở về sau khi chạy bộ hai ki-lô-mét. (V3: come; V2: ran)"
+          }
+        ],
+        "commonMistakes": [
+          "Thêm '-ed' vào nhóm A-A-A: 'He putted the keys on the table', 'It costed too much' → đúng: 'put', 'cost'.",
+          "Chia V2 thành V3 ở nhóm A-B-A: 'She has came home' → đúng: 'She has come home'."
+        ]
+      },
+      {
+        "heading": "2. Nhóm A-B-C (Khác nhau ở cả 3 cột: chuỗi i–a–u và đuôi -en)",
+        "body": "Nhóm A-B-C có V1, V2 và V3 hoàn toàn khác nhau nên cần luyện phản xạ nhiều nhất. Tin vui là bên trong nhóm này vẫn có hai quy luật âm thanh rất rõ: (a) Chuỗi nguyên âm 'i – a – u' (sing–sang–sung, swim–swam–swum, drink–drank–drunk, begin–began–begun), và (b) Dạng V3 kết thúc bằng '-en / -n' (write–wrote–written, break–broke–broken, see–saw–seen, know–knew–known).",
+        "formulas": [
+          "Chuỗi i – a – u: begin–began–begun | drink–drank–drunk | ring–rang–rung | sing–sang–sung | swim–swam–swum",
+          "V3 đuôi -en / -n: break–broke–broken | choose–chose–chosen | drive–drove–driven | give–gave–given | take–took–taken",
+          "Đặc biệt hay gặp: be – was/were – been | go – went – gone | do – did – done | eat – ate – eaten"
+        ],
+        "examples": [
+          {
+            "en": "He swam across the pool in one minute, and he has never swum faster than that.",
+            "vi": "Cậu ấy đã bơi qua hồ trong một phút (V2: swam), và chưa từng bơi nhanh hơn thế (V3: swum)."
+          },
+          {
+            "en": "Someone broke the vase yesterday, and the broken pieces have been swept up.",
+            "vi": "Ai đó đã làm vỡ chiếc bình hôm qua (V2: broke), và mảnh vỡ đã được quét dọn (tính từ / V3: broken)."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng V2 của chuỗi 'i-a-u' sau 'have/has': 'Have you drank enough water?' → đúng: 'Have you drunk enough water?'."
+        ]
+      },
+      {
+        "heading": "3. Những cặp động từ bất quy tắc dễ nhầm lẫn và cách tra cứu nhanh",
+        "body": "Một số động từ tuy nằm trong bảng bất quy tắc nhưng lại có một nghĩa khác chia có quy tắc, hoặc phát âm thay đổi dù chữ viết giữ nguyên. Bạn cũng có thể mở mục 'Từ vựng → Động từ bất quy tắc' trong ứng dụng để tra cứu, lật thẻ Flashcard và làm Quiz kiểm tra đầy đủ 360 động từ bất quy tắc.",
+        "formulas": [
+          "read (/riːd/) – read (/red/) – read (/red/) — viết giống hệt nhau nhưng đổi cách đọc ở V2 & V3",
+          "hang – hung – hung (treo tranh, quần áo)  ≠  hang – hanged – hanged (xử tử treo cổ)",
+          "shine – shone – shone (chiếu sáng: The sun shone)  ≠  shine – shined – shined (đánh bóng: shined his shoes)"
+        ],
+        "examples": [
+          {
+            "en": "I read (/red/) that novel twice last summer.",
+            "vi": "Mùa hè năm ngoái tôi đã đọc cuốn tiểu thuyết đó hai lần."
+          },
+          {
+            "en": "They hung colorful lanterns along the porch.",
+            "vi": "Họ đã treo những chiếc đèn lồng nhiều màu dọc theo hiên nhà."
+          }
+        ],
+        "commonMistakes": [
+          "Đọc nhầm 'read' ở thì quá khứ thành /riːd/ thay vì /red/.",
+          "Nhầm 'fly – flew – flown' (bay) với 'flow – flowed – flowed' (chảy — động từ có quy tắc!)."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Động từ 'bear' có hai dạng V3: 'born' chỉ dùng trong bị động 'be born' (sinh ra: 'I was born in 2005'), còn 'borne' dùng cho nghĩa mang vác/chịu đựng hoặc câu chủ động.",
+      "Phân biệt 'have gone to' (đã đi tới đó và hiện chưa về) với 'have been to' (đã từng tới đó và đã quay về rồi).",
+      "Nhóm có biến thể kép (variants) như 'get – got – got (UK) / gotten (US)', 'wake – woke/waked – woken/waked', 'prove – proved – proved/proven' đều đúng tùy vùng tiếng Anh."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Dạng Quá khứ đơn (V2)",
+      "rightLabel": "Dạng Quá khứ phân từ (V3)",
+      "rows": [
+        {
+          "aspect": "Chức năng ngữ pháp",
+          "left": "Đứng một mình ở câu khẳng định Quá khứ đơn",
+          "right": "Đi sau 'have/has/had' (Hoàn thành), 'be' (Bị động) hoặc làm tính từ"
+        },
+        {
+          "aspect": "Nhóm chuỗi i–a–u",
+          "left": "sang, swam, drank, rang, began",
+          "right": "sung, swum, drunk, rung, begun"
+        },
+        {
+          "aspect": "Nhóm đuôi -en / -n",
+          "left": "wrote, spoke, chose, drove, saw, went",
+          "right": "written, spoken, chosen, driven, seen, gone"
+        },
+        {
+          "aspect": "Ví dụ đối chiếu",
+          "left": "She wrote three emails yesterday.",
+          "right": "She has already written three emails today."
+        }
+      ]
+    },
+    "relatedTopics": [1, 2, 95, 98],
+    "exercises": [
+      {
+        "id": "verb-111-ex1",
+        "type": "multiple-choice",
+        "question": "Have you ________ enough water after running five kilometers in the park?",
+        "options": ["drink", "drank", "drunk", "drunken"],
+        "answer": "drunk",
+        "explanation": "Thì Hiện tại hoàn thành ('Have + S + V3') cần quá khứ phân từ V3 của 'drink' theo chuỗi i–a–u → 'drunk'. 'drink' là V1, 'drank' là V2, còn 'drunken' chỉ dùng làm tính từ đứng trước danh từ (say xỉn)."
+      },
+      {
+        "id": "verb-111-ex2",
+        "type": "multiple-choice",
+        "question": "The new laptop ________ much less during the back-to-school sale last month.",
+        "options": ["cost", "costed", "costs", "was cost"],
+        "answer": "cost",
+        "explanation": "'Cost' thuộc nhóm động từ bất quy tắc A-A-A (cost–cost–cost) nên ở quá khứ đơn ('last month') giữ nguyên là 'cost'. 'costed' chỉ dùng với nghĩa định giá chi phí sản xuất, 'costs' là thì hiện tại, và 'was cost' sai nghĩa bị động."
+      },
+      {
+        "id": "verb-111-ex3",
+        "type": "multiple-choice",
+        "question": "The river ________ rapidly after three days of heavy mountain rain.",
+        "options": ["flew", "flown", "flowed", "flied"],
+        "answer": "flowed",
+        "explanation": "Động từ mang nghĩa dòng nước chảy là 'flow' — đây là động từ CÓ QUY TẮC (flow–flowed–flowed). 'flew' và 'flown' là V2/V3 của 'fly' (bay), còn 'flied' sai chính tả."
+      },
+      {
+        "id": "verb-111-ex4",
+        "type": "fill-blank",
+        "question": "By the time we reached the theater, the classical concert had already ________ (begin).",
+        "answer": "begun",
+        "explanation": "Thì Quá khứ hoàn thành ('had + V3') dùng quá khứ phân từ V3 của 'begin' (begin–began–begun) → 'begun' (không dùng V2 'began')."
+      },
+      {
+        "id": "verb-111-ex5",
+        "type": "fill-blank",
+        "question": "My grandparents ________ (hang) the framed family photo above the bookshelf last week.",
+        "answer": "hung",
+        "explanation": "Với nghĩa treo đồ vật (tranh ảnh, quần áo) ở quá khứ đơn, dùng dạng bất quy tắc 'hung' (không dùng 'hanged', vốn chỉ mang nghĩa xử tử)."
+      },
+      {
+        "id": "verb-111-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["you", "Have", "ridden", "ever", "bicycle", "a", "this", "along", "road", "coastal"],
+        "answer": "Have you ever ridden a bicycle along this coastal road",
+        "explanation": "Câu hỏi Hiện tại hoàn thành với trạng từ 'ever' + V3 của 'ride' ('ridden') và tân ngữ 'a bicycle'."
+      }
+    ]
+  }
+}

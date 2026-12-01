@@ -1,0 +1,778 @@
+[
+  {
+    "id": "story-b2-classic-5",
+    "category": "Truyện ngắn",
+    "title": "A White Heron",
+    "titleVi": "Cánh cò trắng",
+    "level": "B2",
+    "sourceType": "adaptation",
+    "genre": "Văn học kinh điển · Đạo đức & Thiên nhiên",
+    "topic": "Lương tâm cá nhân, Sự trưởng thành & Tôn trọng tự nhiên",
+    "author": "Sarah Orne Jewett (1886, Public Domain — adapted)",
+    "sourceNote": "Chuyển thể B2 từ truyện ngắn 'A White Heron' của Sarah Orne Jewett (xuất bản trong tập 'A White Heron and Other Stories', 1886; nguyên tác thuộc phạm vi công cộng tại Project Gutenberg).",
+    "summary": "Cô bé Sylvia sống cùng bà ngoại giữa rừng thông vùng Maine đứng trước giằng xé nội tâm khi một nhà điểu học trẻ lịch thiệp hứa tặng mười đô-la nếu cô chỉ ra tổ của loài cò trắng quý hiếm.",
+    "keyVocab": [
+      { "word": "ornithologist", "vi": "nhà điểu học" },
+      { "word": "preserve", "vi": "bảo tồn; mẫu vật bảo quản" },
+      { "word": "conscience", "vi": "lương tâm" },
+      { "word": "solitude", "vi": "sự tĩnh mịch, đơn độc" },
+      { "word": "betray", "vi": "phản bội, tiết lộ bí mật" },
+      { "word": "canopy", "vi": "tán cây cao" }
+    ],
+    "paragraphs": [
+      {
+        "en": "The woods were already filled with shadows one June evening when nine-year-old Sylvia drove her grandmother's stubborn cow down the narrow pasture lane toward home. Eight months had passed since Sylvia left the crowded manufacturing town where soot clung to every windowsill, yet the quiet Maine forest still felt like a secret sanctuary she had only just begun to understand. Her grandmother, Mrs. Tilley, often remarked that the child seemed to belong more to the thrushes and wild ferns than to any noisy street she had left behind.",
+        "vi": "Khu rừng đã ngập tràn bóng râm vào một buổi chiều tháng Sáu khi cô bé Sylvia chín tuổi lùa con bò bướng bỉnh của bà ngoại dọc con đường đồng cỏ hẹp trở về nhà. Tám tháng đã trôi qua kể từ ngày Sylvia rời thị trấn công nghiệp chật chội nơi muội than bám lên từng bệ cửa sổ, vậy mà cánh rừng thông vùng Maine yên ả vẫn giống như một chốn nương náu bí mật mà em mới chỉ bắt đầu thấu hiểu. Bà ngoại em, bà Tilley, thường bảo đứa cháu nhỏ dường như thuộc về bầy chim hoét và rặng dương xỉ hoang dã hơn hẳn những con phố ồn ào em từng bỏ lại."
+      },
+      {
+        "en": "Suddenly, a sharp, unfamiliar whistle broke the evening stillness—not the cautious call of a marsh bird, nor the low rustle of deer stepping through dry alder leaves, but a clear human signal echoing from the dirt track behind them. Sylvia froze beside a clump of juniper, instinctively hoping to slip out of sight before whoever walked there caught up. Out from the shadowy pines stepped a tall young man carrying a canvas knapsack, a heavy wooden case, and a gleaming shotgun slung loosely across one shoulder.",
+        "vi": "Bất chợt, một tiếng huýt sáo sắc gọn lạ lẫm phá tan sự tĩnh lặng buổi chiều — không phải tiếng gọi dè chừng của chim đầm lầy, cũng chẳng phải tiếng sột soạt khẽ khàng của hươu nai bước qua lá tống quán sủ khô, mà là tín hiệu rõ rệt của con người vọng lại từ lối mòn đất phía sau. Sylvia đứng khựng lại bên bụi cây bách xù, theo bản năng mong lách khỏi tầm mắt trước khi người đi đường kịp đuổi tới. Từ dưới rặng thông sẫm màu bước ra một thanh niên cao ráo mang ba lô vải bạt, một chiếc hộp gỗ nặng và khẩu súng săn sáng bóng khoác hờ trên vai."
+      },
+      {
+        "en": "Despite his alarming weapon, the stranger spoke with easy courtesy and an unexpectedly gentle smile. He explained that he had lost the main carriage road while following a rare bird along the creek and needed shelter for a single night before resuming his walk at daybreak. Mrs. Tilley, lonely in her isolated farmhouse yet proud of her tidy kitchen and fresh milk, welcomed the polite traveler warmly and laid an extra plate of cornmeal bread and wild blackberries beside the hearth.",
+        "vi": "Dẫu mang theo thứ vũ khí đáng ngại, người khách lạ lại trò chuyện bằng thái độ nhã nhặn tự nhiên cùng nụ cười hiền hậu ngoài dự đoán. Anh giải thích mình đã lạc mất con đường xe ngựa chính khi bám theo một loài chim hiếm dọc con lạch và chỉ xin nghỉ nhờ một đêm trước khi tiếp tục lên đường lúc rạng đông. Bà Tilley, vốn cô quạnh trong ngôi nhà nông trại biệt lập nhưng vẫn tự hào về căn bếp gọn gàng và sữa tươi của mình, niềm nở đón tiếp vị khách lịch thiệp rồi dọn thêm đĩa bánh ngô cùng mâm xôi rừng bên bếp lửa."
+      },
+      {
+        "en": "Over supper, the young man told them he was an ornithologist who collected rare North American birds for a private museum study in the city. Hearing that Sylvia knew nearly every thicket and cedar swamp within two miles, his gray eyes lit up with genuine excitement. He spoke passionately about twenty different species already stuffed and neatly labeled in glass cabinets—until he leaned forward across the scrubbed pine table and lowered his voice slightly.",
+        "vi": "Bên bữa tối, chàng trai kể mình là nhà điểu học chuyên thu thập các loài chim hiếm ở Bắc Mỹ cho bộ sưu tập nghiên cứu của một bảo tàng tư nhân trong thành phố. Nghe nói Sylvia thông thuộc gần như mọi bụi rậm và đầm tuyết tùng trong bán kính hai dặm, đôi mắt xám của anh sáng bừng lên đầy phấn khích. Anh say sưa nhắc tới hơn hai mươi loài chim đã được nhồi bông và dán nhãn ngay ngắn trong tủ kính — trước khi nghiêng người qua chiếc bàn gỗ thông cọ sạch và hạ giọng xuống một chút."
+      },
+      {
+        "en": "'There is one bird I have searched for across three counties without success,' he confided, watching Sylvia closely over the lamplight. 'A little white heron—so uncommon in these northern woods that half the collectors refuse to believe one nests near the coast at all. Two days ago I spotted one flying inland over the salt marshes, and I would gladly give ten silver dollars to anyone who leads me straight to its nest.'",
+        "vi": "'Có một loài chim tôi đã lùng sục suốt ba hạt liền mà vẫn chưa tìm ra,' anh thổ lộ, chăm chú nhìn Sylvia qua ánh đèn dầu. 'Một con cò trắng nhỏ — hiếm đến mức ở vùng rừng phương bắc này một nửa giới sưu tầm không tin nó làm tổ gần bờ biển. Hai ngày trước tôi thoáng thấy một con bay từ đầm lầy mặn vào đất liền, và tôi sẵn lòng trả mười đồng bạc cho bất cứ ai dẫn thẳng mình tới tổ của nó.'"
+      },
+      {
+        "en": "Ten silver dollars sounded like unimaginable wealth inside Mrs. Tilley's modest kitchen, where every worn winter coat and cracked teacup had been mended twice over. Sylvia sat motionless on her wooden stool, her fingers twisted tightly in the hem of her apron. She had seen that slender white heron twice already—standing knee-deep among pale reeds where the forest brook widened into silver stillness, and rising at twilight with slow, luminous wings.",
+        "vi": "Mười đồng bạc nghe như một gia tài không tưởng trong căn bếp giản dị của bà Tilley, nơi chiếc áo khoác mùa đông sờn cũ hay chén trà sứt mẻ nào cũng từng được vá víu hai lượt. Sylvia ngồi bất động trên chiếc ghế đẩu gỗ, các ngón tay xoắn chặt lấy gấu tạp dề. Em đã bắt gặp con cò trắng mảnh mai ấy hai lần rồi — lúc nó đứng ngập nửa chân giữa đám lau nhạt màu nơi dòng suối rừng mở rộng thành mặt nước ánh bạc phẳng lặng, và lúc nó cất cánh vào chạng vạng với đôi cánh chậm rãi rạng ngời."
+      },
+      {
+        "en": "All the next morning, Sylvia walked beside the young ornithologist through sunlit clearings while he examined mossy branches through field glasses and carved a small whistle from willow bark to amuse her. He did not mock her shyness; instead, he listened patiently when she named wildflowers and even placed his silver-mounted pocketknife briefly in her palm. To a lonely nine-year-old who had barely known companions her own age, his approval felt both dazzling and deeply unsettling.",
+        "vi": "Suốt buổi sáng hôm sau, Sylvia đi bên cạnh nhà điểu học trẻ qua những khoảng rừng ngập nắng trong lúc anh dùng ống nhòm quan sát các cành rêu và gọt một chiếc còi nhỏ từ vỏ cây liễu để dỗ em vui. Anh không hề giễu cợt vẻ rụt rè của em; trái lại, anh kiên nhẫn lắng nghe khi em gọi tên từng loài hoa dại và còn đặt tạm chiếc dao bỏ túi nạm bạc vào lòng bàn tay em. Với một cô bé chín tuổi cô độc hiếm khi có bạn đồng trang lứa, sự quý mến của anh vừa rực rỡ lại vừa khiến lòng em bất an sâu sắc."
+      },
+      {
+        "en": "Still, whenever he turned his head toward the open marsh and lifted his shotgun lightly across one arm, Sylvia's throat tightened around the secret she kept behind her teeth. She had watched thrushes fall silently into his canvas bag earlier that week; she knew what 'stuffed and preserved' meant for a living bird once the brass trigger clicked. Ten dollars could buy her grandmother warm flannel blankets and replace the leaking tin roof before November frost, yet the cost refused to stay neatly inside numbers.",
+        "vi": "Thế nhưng cứ mỗi lần anh quay đầu về phía đầm lầy mở và nhấc nhẹ khẩu súng săn vắt ngang cánh tay, cổ họng Sylvia lại nghẹn ứ quanh bí mật em đang giấu kín. Đầu tuần ấy em đã tận mắt thấy những con chim hoét rơi im lìm vào chiếc túi vải bạt của anh; em hiểu rõ hai chữ 'nhồi bông và lưu giữ' đồng nghĩa với điều gì đối với một sinh linh biết bay một khi cò súng đồng vang lên. Mười đồng bạc có thể mua cho bà ngoại những tấm chăn nỉ ấm và thay mái tôn dột trước đợt sương giá tháng Mười Một, nhưng cái giá phải trả lại chẳng chịu nằm gọn trong những con số."
+      },
+      {
+        "en": "Long before dawn the following morning, while the house slept behind pale gray curtains, Sylvia crept barefoot across the cool floorboards and slipped noiselessly out the back door. Beyond the pasture fence stood a towering old pine tree—the last remnant of ancient coastal timber—rising far above every maple and spruce in the valley. If anyone could spot where the white heron spent the night from the treetops, it would be from that high crown before sunrise.",
+        "vi": "Rất lâu trước lúc hửng sáng ngày hôm sau, khi cả ngôi nhà còn say ngủ sau những tấm rèm xám nhạt, Sylvia rón rén bước chân trần qua sàn gỗ mát lạnh rồi lặng lẽ lách ra cửa sau. Phía ngoài hàng rào đồng cỏ sừng sững một cây thông cổ thụ cao vút — dấu tích cuối cùng của cánh rừng ven biển xa xưa — vươn vượt lên trên mọi tán phong và vân sam trong thung lũng. Nếu từ ngọn cây có thể nhìn ra nơi cò trắng nghỉ đêm, thì chỉ có thể là từ chạc cao nhất ấy trước lúc mặt trời mọc."
+      },
+      {
+        "en": "First scaling a smaller white oak whose branches brushed against the pine's lower trunk, Sylvia pulled herself upward branch by branch into the rough green twilight. Pitch stained her cotton dress and sharp dead twigs scratched her palms as the tree swayed gently in the upper breeze. Higher than the hawks usually circled, her breath came fast, yet she pressed upward until the final swaying tip offered an unobstructed view of the sleeping world below.",
+        "vi": "Trước tiên em trèo lên một cây sồi trắng nhỏ hơn có cành chạm sát phần thân dưới của cây thông cổ thụ, rồi kéo mình nhích dần từng chạc một vào khoảng xanh mờ thô ráp. Nhựa thông dính bết lên chiếc váy vải bông và những cành khô sắc nhọn cào xước lòng bàn tay khi thân cây khẽ đung đưa theo gió tầng cao. Ở độ cao hơn cả vòng lượn thường ngày của chim ưng, hơi thở em gấp gáp, nhưng em vẫn rướn lên cho tới khi ngọn cây cao nhất mở ra tầm nhìn thoáng đãng khắp thế giới đang say ngủ bên dưới."
+      },
+      {
+        "en": "Then, out of the distant sea mist, two broad white wings lifted cleanly from the green marsh—first rising like a drifting cloud, then flying straight past the golden pine needles so close that Sylvia felt the cool rush of air against her face. The white heron circled once over the sunlit treetops before settling calmly back into a hidden hemlock beside the winding creek, revealing its secret nesting ground to the lone watcher above.",
+        "vi": "Rồi từ màn sương biển xa xăm, đôi cánh trắng rộng rãi nâng lên khỏi đầm xanh — ban đầu tựa đám mây trôi bồng bềnh, sau bay vút ngang qua tán lá kim ánh vàng gần đến mức Sylvia cảm nhận được làn gió mát rượi lướt qua mặt mình. Con cò trắng lượn một vòng trên những ngọn cây rực nắng trước khi đáp nhẹ xuống một rặng thiết sam khuất nẻo cạnh dòng lạch uốn lượn, vô tình để lộ chốn làm tổ bí mật cho người quan sát đơn độc trên cao."
+      },
+      {
+        "en": "When Sylvia climbed shakily back to the damp grass with bruised knees and pine resin on her hands, she heard the young man's boots crunching along the gravel path near the porch. Both her grandmother and the guest looked at her expectantly as sunlight spilled across the threshold; one quick gesture toward the hemlock woods would earn his gratitude and ten bright silver coins. Yet when the ornithologist knelt to meet her eyes and gently asked whether she had seen the white bird, Sylvia stood silent—keeping her gaze fixed on the dark floorboards, unable to trade a wild creature's fragile life for a pocketful of silver or even a friend.",
+        "vi": "Khi Sylvia run rẩy tụt xuống thảm cỏ ẩm với đầu gối bầm tím và nhựa thông bết đầy tay, em nghe tiếng giày của chàng trai trẻ lạo xạo trên lối sỏi gần hiên nhà. Cả bà ngoại lẫn vị khách đều nhìn em đầy mong đợi khi nắng sớm tràn qua bậc cửa; chỉ một cái chỉ tay nhanh về phía rặng thiết sam là em sẽ nhận được lời cảm ơn nồng hậu cùng mười đồng bạc sáng loáng. Thế nhưng khi nhà điểu học quỳ xuống ngang tầm mắt và khẽ hỏi xem em có nhìn thấy cánh chim trắng nào không, Sylvia vẫn đứng lặng — dán mắt xuống mặt sàn gỗ sẫm màu, không thể đánh đổi mạng sống mong manh của một sinh linh hoang dã lấy túi bạc đầy hay thậm chí một người bạn."
+      }
+    ]
+  },
+  {
+    "id": "story-b2-classic-6",
+    "category": "Truyện ngắn",
+    "title": "The Bet",
+    "titleVi": "Vụ cá cược",
+    "level": "B2",
+    "sourceType": "adaptation",
+    "genre": "Văn học kinh điển · Triết lý & Tâm lý",
+    "topic": "Giá trị của tự do, Tri thức & Sự phù phiếm của tiền bạc",
+    "author": "Anton Chekhov (1889, Public Domain — adapted)",
+    "sourceNote": "Chuyển thể B2 từ truyện ngắn 'The Bet' ('Пари') của Anton Chekhov (xuất bản trên báo Novoye Vremya năm 1889; bản dịch tiếng Anh công cộng tại Project Gutenberg).",
+    "summary": "Trong một buổi tiệc tối mùa thu, cuộc tranh luận gay gắt giữa chủ ngân hàng giàu có và luật sư trẻ dẫn đến vụ cá cược mười lăm năm biệt giam đổi lấy hai triệu rúp.",
+    "keyVocab": [
+      { "word": "solitary confinement", "vi": "sự biệt giam một mình" },
+      { "word": "impulsive", "vi": "bốc đồng, thiếu suy nghĩ kỹ" },
+      { "word": "forfeit", "vi": "từ bỏ quyền lợi, mất trắng" },
+      { "word": "bankruptcy", "vi": "sự phá sản" },
+      { "word": "renounce", "vi": "tuyên bố từ bỏ" },
+      { "word": "illusion", "vi": "ảo tưởng" }
+    ],
+    "paragraphs": [
+      {
+        "en": "On a dark autumn night fifteen years before our story's final hour, an elderly banker paced up and down his warm study, recalling a lively dinner party he had once hosted in that very room. Back then, the guests—mostly journalists, scholars, and prosperous men of affairs—had fallen into a fierce debate over capital punishment versus life imprisonment. Several argued that execution was cleaner and more merciful than locking a human being away for decades; the banker himself declared firmly that killing slowly inside four bare walls was even crueler than the gallows.",
+        "vi": "Vào một đêm thu tối mịt mười lăm năm trước giờ phút kết thúc câu chuyện này, một ông chủ ngân hàng đứng tuổi đi đi lại lại trong phòng làm việc ấm áp, hồi tưởng bữa tiệc tối sôi nổi mà ông từng tổ chức ngay tại căn phòng ấy. Hồi đó, đám khách mời — phần lớn là nhà báo, học giả và những người thành đạt — đã cuốn vào cuộc tranh cãi gay gắt giữa án tử hình và tù chung thân. Vài người lập luận rằng hành quyết gọn gàng và nhân đạo hơn việc nhốt một con người suốt hàng chục năm; bản thân ông chủ ngân hàng lại khẳng định chắc nịch rằng giết mòn giữa bốn bức tường trống còn tàn nhẫn hơn cả giá treo cổ."
+      },
+      {
+        "en": "Among the guests sat a quiet twenty-five-year-old lawyer whose sharp expression rarely betrayed excitement until the banker struck the table with his palm. 'Both are immoral,' the young lawyer replied evenly, 'yet if you forced me to choose between sudden death and lifelong confinement, I would choose life at any cost. To live somehow is infinitely better than not living at all.' Pride, wine, and the sudden heat of argument blurred the banker's judgment, leading him to shout back an impulsive challenge that nobody at the table expected.",
+        "vi": "Trong số khách mời hôm ấy có một luật sư trẻ hai mươi lăm tuổi trầm tính, gương mặt sắc sảo hiếm khi lộ vẻ kích động cho tới lúc ông chủ ngân hàng vỗ mạnh bàn tay xuống mặt bàn. 'Cả hai đều trái đạo lý,' chàng luật sư đáp điềm tĩnh, 'nhưng nếu bị buộc phải chọn giữa cái chết tức thì và giam cầm suốt đời, tôi sẽ chọn được sống bằng mọi giá. Sống theo bất kỳ cách nào cũng hơn hẳn việc không tồn tại.' Lòng tự ái, hơi men và sức nóng bất chợt của cuộc tranh luận làm lu mờ lý trí ông chủ ngân hàng, khiến ông buột miệng tung ra lời thách thức bốc đồng mà không ai quanh bàn ngờ tới."
+      },
+      {
+        "en": "'I wager two million rubles right now,' the banker cried, 'that you could not endure even five years inside a locked room without human speech!' Without pausing to consider the hollowness of proving such a point, the young lawyer lifted his chin and raised the stakes himself: not five years, he declared, but fifteen whole years under strict solitary confinement, provided he was allowed books, writing paper, a musical instrument, and wine delivered silently through a narrow window.",
+        "vi": "'Tôi cược ngay hai triệu rúp lúc này,' ông chủ ngân hàng hô lớn, 'rằng cậu chẳng chịu nổi dù chỉ năm năm trong một căn phòng khóa kín không tiếng người!' Không dừng lại cân nhắc sự vô nghĩa của việc chứng minh điều đó, chàng luật sư ngẩng cằm tự nâng mức cược: không phải năm năm, anh tuyên bố, mà trọn mười lăm năm biệt giam nghiêm ngặt, miễn sao được cung cấp sách vở, giấy viết, một nhạc cụ và rượu đưa lặng lẽ qua ô cửa hẹp."
+      },
+      {
+        "en": "By the following noon, a small brick garden lodge at the edge of the banker's estate had been fitted with heavy bolts, barred windows, and a sealed hatch where silent servants placed meals each day. Under the written contract, the prisoner could never step across the threshold, see another human face, or hear a spoken word until twelve o'clock on the appointed November day fifteen years later; should he break the seal even two minutes early, the banker owed him nothing at all.",
+        "vi": "Đến trưa hôm sau, một căn nhà gạch nhỏ cuối khu vườn thuộc điền trang của ông chủ ngân hàng đã được lắp chốt sắt nặng, song cửa sổ và một ô cửa trượt niêm phong để người hầu lặng lẽ đặt bữa ăn mỗi ngày. Theo bản giao kèo bằng văn bản, người tù tự nguyện không được phép bước qua ngưỡng cửa, nhìn thấy gương mặt con người nào hay nghe một lời nói nào cho tới đúng mười hai giờ trưa ngày tháng Mười Một ấn định sau mười lăm năm; nếu anh phá niêm phong sớm hơn dù chỉ hai phút, ông chủ ngân hàng sẽ không phải trả một xu."
+      },
+      {
+        "en": "During the first year, the brief notes slipped through the hatch revealed acute restlessness and loneliness. The prisoner refused wine and tobacco completely, played mournful melodies on his upright piano hour after hour, and requested light novels—mostly adventure tales and complicated love stories—as though trying to drown out the ticking silence of the garden outside. By the second year, however, the piano stood untouched, and his written requests shifted exclusively toward classical literature and serious philosophy.",
+        "vi": "Suốt năm đầu tiên, những mẩu giấy ngắn chuyển qua khe cửa cho thấy nỗi bứt rứt và cô độc dữ dội. Người tù từ chối hẳn rượu và thuốc lá, hết giờ này sang giờ khác đánh những khúc nhạc buồn bã trên cây đàn piano đứng, rồi đặt toàn tiểu thuyết nhẹ nhàng — phần lớn là truyện phiêu lưu và tình cảm rối rắm — như thể muốn át đi sự im lặng tích tắc ngoài khu vườn. Thế nhưng sang năm thứ hai, cây đàn nằm im lìm, còn danh mục sách anh yêu cầu chuyển hoàn toàn sang văn học cổ điển và triết học nghiêm túc."
+      },
+      {
+        "en": "Over the next several years, the prisoner's appetite for knowledge grew astonishingly disciplined. Between his sixth and tenth years of confinement, he requested grammars, lexicons, and translations across six European and ancient languages, sending short, precise notes asking the banker to verify certain passages with university professors. When the banker secretly read through the young man's enthusiastic letters confirming his mastery of six tongues, a strange pride mingled with growing unease.",
+        "vi": "Trong vài năm tiếp theo, cơn khát tri thức của người tù trở nên kỷ luật đến kinh ngạc. Từ năm thứ sáu đến năm thứ mười, anh đặt mua sách ngữ pháp, từ điển và bản dịch thuộc sáu ngôn ngữ châu Âu cùng cổ ngữ, kèm những mẩu giấy ngắn gọn, chuẩn xác nhờ ông chủ ngân hàng kiểm chứng giúp vài đoạn văn với các giáo sư đại học. Khi lén đọc bức thư đầy hứng khởi của chàng trai xác nhận mình đã thông thạo sáu thứ tiếng, ông chủ ngân hàng vừa thoáng tự hào lại vừa thấy bất an dâng lên."
+      },
+      {
+        "en": "After the tenth year, the lawyer sat nearly motionless at his wooden desk for months at a time, reading only the Gospels alongside thick volumes on world religions and the history of civilizations. In his final two years inside the lodge, his requests became unpredictable again—jumping swiftly from natural science and chemistry to Shakespeare, Byron, and medical treatises, as if a shipwrecked swimmer were grabbing at every floating plank within reach before shore.",
+        "vi": "Sau năm thứ mười, vị luật sư gần như ngồi bất động bên bàn gỗ suốt nhiều tháng liền, chỉ đọc sách Phúc Âm song song với những tập sách dày về tôn giáo thế giới và lịch sử các nền văn minh. Trong hai năm cuối cùng nơi căn nhà vườn, danh sách sách anh đặt lại trở nên khó đoán — nhảy vọt từ khoa học tự nhiên và hóa học sang Shakespeare, Byron rồi các chuyên luận y học, hệt như một người đắm tàu đang vớ lấy mọi mảnh gỗ nổi trong tầm tay trước khi kịp chạm bờ."
+      },
+      {
+        "en": "Meanwhile, outside the locked brick walls, fortune had turned sharply against the banker himself. Bold speculation on the stock exchange, reckless railway loans, and two consecutive bad harvests had hollowed out his once-vast fortune until only his estate and a mountain of overdue promissory notes remained. Now, with fewer than twelve hours left before noon on the fifteenth anniversary, paying two million rubles meant total financial ruin and public disgrace.",
+        "vi": "Trong khi đó, bên ngoài bức tường gạch khóa kín, vận may đã xoay chiều nghiệt ngã với chính ông chủ ngân hàng. Những canh bạc liều lĩnh trên sàn chứng khoán, các khoản vay đường sắt mạo hiểm cùng hai vụ mùa thất bát liên tiếp đã rút rỗng khối tài sản từng đồ sộ của ông, chỉ còn lại khu điền trang và núi giấy nợ quá hạn. Giờ đây, khi chưa đầy mười hai tiếng nữa là tới trưa kỷ niệm năm thứ mười lăm, việc phải trả hai triệu rúp đồng nghĩa với phá sản hoàn toàn và nỗi nhục công khai."
+      },
+      {
+        "en": "Driven nearly mad by fear and humiliation, the sixty-year-old banker crept down the wet garden path at three in the morning beneath a cold November drizzle. Unlocking the outer porch silently, he peered through the narrow door window into the dimly lit room. At the table, illuminated by a single sputtering candle, sat a pale, hollow-cheeked stranger whose gray-streaked hair and wasted hands made him look far older than forty.",
+        "vi": "Bị nỗi sợ hãi và tủi nhục dồn tới sát bờ vực quẫn trí, ông chủ ngân hàng sáu mươi tuổi rón rén men theo lối vườn ướt sũng lúc ba giờ sáng dưới cơn mưa phùn tháng Mười Một lạnh buốt. Lặng lẽ mở chốt hiên ngoài, ông ghé mắt qua ô cửa kính nhỏ nhìn vào căn phòng lờ mờ sáng. Bên chiếc bàn, dưới ánh nến đơn độc lập lòe, ngồi một người đàn ông xa lạ xanh xao gò má hõm sâu, mái tóc điểm bạc và đôi bàn tay gầy guộc khiến anh trông già hơn hẳn tuổi bốn mươi."
+      },
+      {
+        "en": "The prisoner appeared fast asleep with his head resting on folded arms beside a single sheet of neatly written paper. Stepping noiselessly inside with his heart hammering against his ribs, the banker first thought of suffocating the frail man with a pillow to erase the debt forever—until his eyes caught the handwritten letter lying beside the candle. Lifting the page carefully with trembling fingers, he began to read.",
+        "vi": "Người tù dường như đang ngủ say với đầu gục trên hai cánh tay khoanh lại cạnh một tờ giấy viết tay ngay ngắn. Lặng lẽ bước vào trong khi tim đập thình thịch nơi lồng ngực, thoáng đầu ông chủ ngân hàng nghĩ tới việc dùng gối bịt chặt lấy người đàn ông gầy yếu để xóa sạch món nợ vĩnh viễn — cho tới khi ánh mắt ông bắt gặp bức thư viết tay đặt cạnh ngọn nến. Run run nhấc trang giấy lên bằng những ngón tay lạnh ngắt, ông bắt đầu đọc."
+      },
+      {
+        "en": "'Tomorrow at twelve o'clock I shall regain my freedom and the right to walk among other people,' the letter began in calm, steady ink. 'Yet before I leave this room, I want to tell you plainly that I despise your books, your earthly wisdom, and every hollow comfort men chase with so much noise. For fifteen years I have lived through empires, wars, songs, and gardens inside printed pages—and seen how death levels every boast into dust. To prove my contempt for the things you worship, I freely forfeit the two million rubles I once dreamed of claiming. Five hours before the agreed hour expires, I shall walk out through that door and break the contract myself.'",
+        "vi": "'Ngày mai lúc mười hai giờ tôi sẽ lấy lại tự do và quyền được bước đi giữa đồng loại,' bức thư mở đầu bằng nét mực điềm tĩnh vững vàng. 'Nhưng trước khi rời căn phòng này, tôi muốn nói thẳng với ông rằng tôi khinh ghét sách vở của ông, sự khôn ngoan trần thế và mọi tiện nghi rỗng tuếch mà con người chạy theo đầy ồn ào. Suốt mười lăm năm tôi đã sống qua biết bao đế chế, chiến tranh, khúc ca và khu vườn trên trang giấy — và thấy rõ cái chết san phẳng mọi lời khoác lác thành tro bụi thế nào. Để chứng tỏ sự coi thường với những gì ông tôn thờ, tôi tự nguyện từ bỏ hai triệu rúp mà mình từng mơ ước đòi lấy. Năm tiếng trước khi giao kèo hết hạn, tôi sẽ tự bước qua cánh cửa kia và phá vỡ bản hợp đồng.'"
+      },
+      {
+        "en": "Ashamed as he had never been in his entire life, the banker laid the letter gently back beside the sleeping scholar, kissed the pale forehead silently, and slipped back through the garden weeping in the cold rain. At seven the next morning, the watchman ran pale-faced into the study to report that the prisoner had climbed out of the window and vanished past the outer gate hours before noon. Walking slowly to the desk alone, the banker picked up the formal renunciation letter and locked it inside his heavy iron safe—spared from bankruptcy, yet carrying a quiet bitterness no balance sheet could ever erase.",
+        "vi": "Hổ thẹn hơn bất kỳ khoảnh khắc nào trong suốt cuộc đời, ông chủ ngân hàng nhẹ nhàng đặt lá thư trở lại bên cạnh học giả đang ngủ, lặng lẽ hôn lên vầng trán nhợt nhạt rồi lách ra khu vườn, bật khóc giữa màn mưa lạnh. Bảy giờ sáng hôm sau, người gác cổng tái mặt chạy vào phòng làm việc báo tin người tù đã trèo qua cửa sổ và biến mất qua cổng ngoài nhiều giờ trước ngọ. Một mình bước chậm rãi tới bàn giấy, ông chủ ngân hàng nhặt tờ giấy từ bỏ quyền lợi rồi khóa chặt vào két sắt nặng — thoát khỏi cảnh phá sản, nhưng mang theo một nỗi cay đắng lặng thầm mà không sổ sách nào có thể xóa nhòa."
+      }
+    ]
+  },
+  {
+    "id": "story-b2-classic-7",
+    "category": "Truyện ngắn",
+    "title": "To Build a Fire",
+    "titleVi": "Nhóm lửa giữa giá băng",
+    "level": "B2",
+    "sourceType": "adaptation",
+    "genre": "Văn học kinh điển · Sinh tồn & Tự nhiên",
+    "topic": "Sự chủ quan trước thiên nhiên & Giới hạn của con người",
+    "author": "Jack London (1908, Public Domain — adapted)",
+    "sourceNote": "Chuyển thể B2 từ truyện ngắn 'To Build a Fire' của Jack London (đăng trên The Century Magazine năm 1908; nguyên tác thuộc phạm vi công cộng tại Project Gutenberg).",
+    "summary": "Bất chấp lời cảnh báo của một ông lão bản địa giàu kinh nghiệm, người đàn ông mới tới vùng Yukon một mình băng qua con lạch đóng băng dưới cái rét âm sâu chỉ với một con chó sói kéo theo sau.",
+    "keyVocab": [
+      { "word": "frostbite", "vi": "bỏng lạnh, tê cóng" },
+      { "word": "numb", "vi": "tê cứng, mất cảm giác" },
+      { "word": "underbrush", "vi": "bụi cây thấp dưới tán rừng" },
+      { "word": "flicker", "vi": "lập lòe, chập chờn" },
+      { "word": "instinct", "vi": "bản năng" },
+      { "word": "overconfident", "vi": "tự tin thái quá" }
+    ],
+    "paragraphs": [
+      {
+        "en": "Day had broken cold and gray along the Yukon trail when the man turned aside from the main sled track and climbed the steep earth bank toward a narrow, little-used creek path. No sun hung in the flat white sky, though not a single cloud drifted overhead; an eerie stillness lay across miles of unbroken snow-covered spruce hills. He had only recently arrived in the northern gold country—a newcomer without imagination—so a temperature of fifty below zero registered in his mind merely as an uncomfortable inconvenience rather than a silent threat to life itself.",
+        "vi": "Bình minh ló rạng lạnh lẽo và xám xịt dọc con đường mòn Yukon khi người đàn ông rẽ khỏi lối xe trượt tuyết chính rồi trèo lên bờ đất dốc hướng về một con lạch hẹp ít người qua lại. Trên bầu trời trắng phẳng lì chẳng có lấy bóng mặt trời dù không một gợn mây trôi; sự tĩnh mịch kỳ lạ bao trùm hàng dặm đồi vân sam phủ tuyết nguyên sơ. Anh ta mới đặt chân tới vùng đãi vàng phương bắc chưa lâu — một kẻ lính mới thiếu trí tưởng tượng — nên cái rét năm mươi độ âm trong đầu anh chỉ hiện lên như sự bất tiện khó chịu chứ chẳng phải mối đe dọa thầm lặng đối với chính mạng sống."
+      },
+      {
+        "en": "Behind him trotted a heavy native husky, its thick gray coat dusted with white frost along its muzzle and eyelashes. Unlike its master, the dog possessed an inherited instinct passed down through generations of northern winters: it sensed that this level of cold was no weather for traveling on foot, and whenever the man paused, the animal glanced anxiously back toward the camp stove they had left behind. Still, the man pressed steadily onward, confident he could reach his companions at the Henderson Creek forks before six o'clock.",
+        "vi": "Theo sát phía sau là một con chó kéo tuyết bản địa to khỏe, bộ lông xám dày lấm tấm sương trắng dọc mõm và hàng mi. Khác với chủ nhân, con vật mang trong mình thứ bản năng di truyền qua nhiều thế hệ mùa đông phương bắc: nó cảm nhận được mức rét này không phải thứ thời tiết để đi bộ đường dài, và mỗi khi người đàn ông dừng chân, con chó lại lo âu ngoái nhìn về phía bếp lò nơi trại cũ họ vừa rời đi. Dẫu vậy, anh vẫn sải bước đều đặn, tin chắc mình sẽ kịp hội ngộ đồng bạn ở ngã ba lạch Henderson trước sáu giờ tối."
+      },
+      {
+        "en": "What truly worried him was not the biting air—even though his beard froze into solid amber ice from chewing tobacco—but hidden springs bubbling silently beneath the creek's thick snow crust. An old-timer at Sulphur Creek had warned him explicitly never to travel alone below fifty below zero, adding that wet feet in extreme frost could turn lethal within minutes. The man had smiled politely at the old fellow's caution, privately assuming any sensible walker simply watched for sunken snow patches and built a quick fire if needed.",
+        "vi": "Điều duy nhất khiến anh bận tâm không phải luồng khí buốt cắt da — dù bộ râu của anh đã đóng thành băng vàng cứng ngắc từ nước thuốc lá nhai — mà là những mạch suối ngầm âm thầm sủi bọt dưới lớp tuyết dày phủ mặt lạch. Một ông lão kỳ cựu ở lạch Sulphur từng căn dặn rất rõ đừng bao giờ đi một mình khi nhiệt độ tụt dưới âm năm mươi, lại nói thêm rằng ướt chân giữa trời đại hàn có thể cướp đi mạng người chỉ trong vài phút. Người đàn ông khi ấy chỉ cười lịch sự trước vẻ thận trọng của người già, thầm cho rằng bất kỳ ai tỉnh táo chỉ cần để ý những mảng tuyết lún và nhóm nhanh đống lửa nếu chẳng may sơ sẩy là xong."
+      },
+      {
+        "en": "At half past twelve, having eaten his frozen bacon biscuits beside a small roadside fire he started cleanly with dry twigs, he rose and kicked snow over the coals to continue down the winding creek bed. Half an hour later, right where the flat white surface looked completely solid, the snow suddenly gave way beneath his boots. Instantly, ice-cold spring water surged up to his shins before he scrambled desperately onto the firm snow bank above.",
+        "vi": "Vào mười hai giờ rưỡi, sau khi ăn xong mấy chiếc bánh quy thịt xông khói đông cứng bên đống lửa nhỏ ven đường nhóm gọn bằng cành khô, anh đứng dậy đá tuyết phủ lên than hồng rồi tiếp tục đi dọc lòng lạch uốn lượn. Nửa tiếng sau, ngay tại chỗ mặt tuyết trắng phẳng lì trông đặc chắc hoàn toàn, lớp vỏ tuyết bất ngờ sụp xuống dưới đế ủng của anh. Tức thì, dòng nước suối lạnh buốt tràn ngập lên tận ống chân trước khi anh cuống cuồng bò lên bờ tuyết cứng phía trên."
+      },
+      {
+        "en": "Annoyed rather than terrified at first, he realized he had lost at least an hour to drying his socks and moccasins. Under a cluster of tall spruce trees stood a thick tangle of dry dead twigs washed down during spring floods—ideal kindling. Moving briskly before the wet leather froze solid, he scraped away loose snow with gloved hands, struck a sulfur match between his numb fingers, and touched the tiny blue flame carefully to dry bark.",
+        "vi": "Ban đầu bực bội hơn là khiếp sợ, anh nhận ra mình vừa mất ít nhất một tiếng đồng hồ để hong khô tất và giày da mềm. Dưới cụm vân sam cao có một mớ cành khô chết rậm rạp do lũ xuân cuốn tấp lại — thứ mồi lửa lý tưởng. Hành động khẩn trương trước khi lớp da ướt đóng đá cứng ngắc, anh gạt lớp tuyết xốp bằng đôi tay đeo găng, quẹt một que diêm lưu huỳnh giữa những ngón tay tê dại rồi cẩn thận châm ngọn lửa xanh nhỏ vào vỏ cây khô."
+      },
+      {
+        "en": "Slowly, patiently, he fed slender twigs into the growing ember until steady yellow flames licked upward through larger branches. Warmth crept back toward his shivering chest as he knelt down to unlace his frozen boots—yet he had made one fatal oversight when choosing that sheltered spot. Above the fire, every bough of the great spruce tree sagged under weeks of accumulated snow, undisturbed by wind until rising heat from the flames gently loosened the lowest branch.",
+        "vi": "Chậm rãi, kiên nhẫn, anh mớm từng nhánh cây mảnh vào đống than hồng đang lớn dần cho tới khi ngọn lửa vàng ổn định liếm lên những cành to hơn. Hơi ấm lan trở lại lồng ngực đang run bần bật khi anh quỳ xuống tháo dây đôi ủng đóng băng — thế nhưng anh đã mắc một sơ suất chí mạng khi chọn vị trí khuất gió ấy. Ngay phía trên đống lửa, từng tán cây vân sam lớn đang trĩu nặng dưới lớp tuyết tích tụ nhiều tuần liền, yên ắng không một ngọn gió cho tới khi luồng khí nóng bốc lên làm lỏng tán lá thấp nhất."
+      },
+      {
+        "en": "Without warning, a heavy avalanche of snow slid silently off the boughs, burying both flames and coals in a single white smothering blanket. For a second the man stood stunned as if he had just heard his own death sentence pronounced out loud; then desperation drove him to rebuild the fire at once in the open away from trees. By now, however, his wet socks had frozen into stiff armor around his feet, and feeling had vanished completely from every finger on both hands.",
+        "vi": "Không một tiếng báo trước, cả khối tuyết nặng trĩu tuột ầm xuống khỏi các tán cành, vùi lấp sạch cả ngọn lửa lẫn lớp than hồng dưới một tấm chăn trắng ngộp thở. Trong một giây người đàn ông đứng sững như vừa nghe tuyên án tử hình dành cho chính mình; rồi nỗi tuyệt vọng thúc anh nhóm lại đống lửa ngay lập tức ở khoảng trống xa gốc cây. Thế nhưng lúc này, đôi tất ướt đã đóng băng thành lớp giáp cứng quanh bàn chân, còn cảm giác đã biến mất hoàn toàn khỏi từng ngón trên cả hai bàn tay."
+      },
+      {
+        "en": "He dragged dry grass and twigs together with his wrists and forearms like stiff wooden paddles, yet lifting a single tiny match from the pocket box proved nearly impossible. Dropping the whole bundle into the snow, he finally managed to trap one match between the heels of his palms and strike all seventy sulfur tips at once against his trouser leg. Smoke stung his eyes and scorched the dead skin of his fingers without causing pain—so deeply frozen were his nerves—yet the birch bark caught fire.",
+        "vi": "Anh dùng cổ tay và cẳng tay như hai mái chèo gỗ cứng đơ để gom cỏ khô và cành nhỏ lại, nhưng việc nhấc nổi một que diêm lẻ ra khỏi hộp trong túi áo gần như bất khả thi. Làm rơi cả bó diêm xuống tuyết, cuối cùng anh cũng kẹp được toàn bộ bảy mươi que vào giữa hai lòng bàn tay rồi quẹt mạnh một lượt vào ống quần. Khói cay xè mắt và lửa táp cháy sém lớp da chết trên các ngón tay mà chẳng gây chút đau đớn — dây thần kinh của anh đã đông cứng sâu tới vậy — thế nhưng mảnh vỏ bạch dương đã bén lửa."
+      },
+      {
+        "en": "Just as the small flame wavered above damp moss, a lump of wet moss clung awkwardly to the bark; trying to flick it away with trembling wrists, he scattered the burning twigs helplessly across the snow. Nothing burned now except black char and cold white smoke. For the first time, stark panic seized him, driving him to sprint clumsily down the frozen creek bed in a wild effort to force blood back into his dead limbs.",
+        "vi": "Đúng lúc ngọn lửa nhỏ chập chờn phía trên đám rêu ẩm, một cục rêu ướt dính vướng ngay trên mảnh vỏ cây; cố dùng cổ tay run rẩy hất nó đi, anh lại vô tình gạt tung toàn bộ mấy cành đang cháy rải khắp nền tuyết. Giờ chẳng còn gì cháy nữa ngoài vài mẩu than đen và làn khói trắng lạnh lẽo. Lần đầu tiên, nỗi hoảng loạn trần trụi xâm chiếm lấy anh, xô anh lao chạy lảo đảo dọc lòng lạch đóng băng trong nỗ lực tuyệt vọng hòng ép máu chảy trở lại đôi chân đã chết lặng."
+      },
+      {
+        "en": "Yet running without feeling his feet only caused him to stumble violently onto the ice again and again, while the freezing air tore inside his lungs like broken glass. Exhausted, he sank down against a snow-drifted bank and watched the husky sitting calmly ten paces away, warm inside its thick coat, waiting curiously for fire or camp. With one last lucid breath, the man stopped fighting, remembering the old-timer from Sulphur Creek—and realizing too late how small human pride stood beneath an indifferent northern sky.",
+        "vi": "Thế nhưng chạy mà không còn cảm giác ở bàn chân chỉ khiến anh vấp ngã sóng soài hết lần này tới lần khác trên mặt băng, trong khi luồng khí buốt xé rát phổi anh tựa mảnh thủy tinh vỡ. Kiệt sức, anh khuỵu xuống tựa lưng vào bờ tuyết cao và nhìn con chó kéo tuyết đang ngồi điềm nhiên cách đó mười bước, ấm áp trong bộ lông dày, tò mò chờ đống lửa hay chỗ dựng trại. Với hơi thở tỉnh táo cuối cùng, người đàn ông ngừng vùng vẫy, nhớ lại ông lão ở lạch Sulphur — và nhận ra quá muộn màng rằng lòng kiêu hãnh của con người nhỏ bé nhường nào dưới bầu trời phương bắc vô tình."
+      },
+      {
+        "en": "Later that afternoon, when twilight began turning the spruce shadows deep indigo, the dog crept cautiously closer, sniffed the motionless body resting calmly against the snowbank, and let out one short whine. Receiving no command, it turned its head back toward the distant camp trail where other men kept fires burning through the long subarctic night, and trotted steadily away into the gathering dark.",
+        "vi": "Cuối buổi chiều hôm ấy, khi hoàng hôn bắt đầu nhuộm bóng rặng vân sam thành sắc chàm thẫm, con chó rón rén tiến lại gần hơn, đánh hơi thân thể bất động đang tựa yên bình vào bờ tuyết rồi khẽ rên lên một tiếng ngắn. Không nhận được mệnh lệnh nào, nó ngoái đầu hướng về con đường mòn dẫn tới khu trại xa nơi những người khác vẫn giữ lửa cháy suốt đêm dài vùng cận Bắc Cực, rồi lẳng lặng chạy đều bước vào màn tối đang buông."
+      }
+    ]
+  },
+  {
+    "id": "story-b2-psych-2",
+    "category": "Truyện ngắn",
+    "title": "The Apartment With Two Pianos",
+    "titleVi": "Căn hộ có hai cây đàn dương cầm",
+    "level": "B2",
+    "sourceType": "original",
+    "genre": "Tâm lý · Văn học hiện đại",
+    "topic": "Ranh giới cá nhân, Ký ức & Sự hòa giải với mất mát",
+    "author": "Nguyên tác LookEng",
+    "sourceNote": "Truyện ngắn tâm lý hiện đại nguyên tác biên soạn riêng cho thư viện B2 của LookEng.",
+    "summary": "Hai người bạn cùng thuê căn hộ cũ — một nhiếp ảnh gia kiến trúc và một kỹ sư âm học — học cách chung sống bên cây đàn không ai dám mở nắp sau biến cố gia đình.",
+    "keyVocab": [
+      { "word": "acoustician", "vi": "kỹ sư âm học" },
+      { "word": "resonance", "vi": "độ vang, sự cộng hưởng" },
+      { "word": "compartmentalize", "vi": "tách bạch cảm xúc" },
+      { "word": "restraint", "vi": "sự kiềm chế, chừng mực" },
+      { "word": "dust cover", "vi": "tấm phủ chống bụi" },
+      { "word": "unspoken", "vi": "ngầm hiểu, không nói ra" }
+    ],
+    "paragraphs": [
+      {
+        "en": "When Lam signed the joint lease for Apartment 4B on a quiet tree-lined street, the first thing he noticed was not the tall French windows overlooking the courtyard, nor the slightly crooked parquet floor, but the two upright pianos standing back-to-back against the living room partition. One belonged to him—a compact walnut Yamaha he practiced on after returning from acoustic consulting jobs around the city. The other, taller and finished in scarred black lacquer, belonged to his new flatmate, Chau, an architectural photographer whose younger sister had left the instrument behind before moving abroad—only to pass away unexpectedly in an autumn highway crash six months later.",
+        "vi": "Khi Lâm ký hợp đồng thuê chung căn hộ 4B trên một con phố yên tĩnh rợp bóng cây, điều đầu tiên anh để mắt tới không phải khung cửa sổ kiểu Pháp cao nhìn xuống khoảng sân, cũng chẳng phải nền gỗ ghép hơi cong nhẹ, mà là hai cây đàn piano đứng tựa lưng vào nhau dọc vách ngăn phòng khách. Một cây của anh — chiếc Yamaha gỗ óc chó gọn gàng anh hay tập sau khi xong việc tư vấn âm học khắp thành phố. Cây còn lại, cao hơn và phủ lớp sơn mài đen đã xước dăm, thuộc về người bạn cùng nhà mới tên Châu — một nhiếp ảnh gia kiến trúc có cô em gái từng gửi lại cây đàn trước lúc ra nước ngoài, để rồi bất ngờ qua đời trong một vụ tai nạn đường cao tốc mùa thu sáu tháng sau đó."
+      },
+      {
+        "en": "Neither man was given to dramatic confessions. During their first month sharing the kitchen, they worked out domestic routines with understated efficiency: Chau washed the espresso pot before sunrise, Lam watered the terrace ferns on Wednesdays, and both agreed calmly on quiet hours after ten-thirty at night. Yet an invisible boundary hovered around the scarred black piano near the hallway. Its velvet dust cover stayed smoothed tightly over the fallboard like a sealed curtain, and Lam deliberately kept his own practice muted—often slipping the felt practice rail down so his scales sounded muffled and apologetic.",
+        "vi": "Chẳng ai trong hai người thuộc tuýp hay bộc bạch dài dòng. Suốt tháng đầu dùng chung gian bếp, họ sắp xếp nếp sinh hoạt một cách gọn ghẽ ít lời: Châu rửa ấm pha cà phê trước bình minh, Lâm tưới đám dương xỉ ngoài ban công mỗi thứ Tư, và cả hai thống nhất êm thấm giờ yên tĩnh sau mười giờ rưỡi đêm. Thế nhưng một ranh giới vô hình vẫn lơ lửng quanh cây đàn đen trầy xước gần hành lang. Tấm phủ nhung trên nắp đàn lúc nào cũng được vuốt phẳng phiu như bức màn khép kín, còn Lâm thì chủ động tập đàn dè dặt — thường xuyên kéo thanh nỉ giảm âm xuống để từng gam chạy nghe nghẹt lại như thể đang xin lỗi."
+      },
+      {
+        "en": "Because Lam spent his working days measuring sound reflections inside concert halls and lecture theaters, silence never felt empty to him; he heard the subtle hum of the refrigerator compressor, the hollow echo of footsteps on stairwell concrete, and the faint metallic vibration inside Chau's untouched instrument whenever heavy trucks rolled past outside. That sympathetic resonance bothered him more than he admitted. A piano built with spruce soundboards was meant to vibrate in response to human hands, yet here stood a finely tuned chest of strings functioning merely as an awkward shelf for mail and camera straps.",
+        "vi": "Vì ngày nào đi làm Lâm cũng đo đạc độ dội âm trong phòng hòa nhạc và giảng đường, sự im lặng chưa bao giờ trống rỗng đối với anh; anh nghe rõ tiếng rì rầm tinh vi của máy nén tủ lạnh, tiếng bước chân vang rỗng ngoài cầu thang bê tông, và cả độ rung kim loại khe khẽ bên trong cây đàn chưa từng mở nắp của Châu mỗi khi xe tải nặng chạy ngang ngoài phố. Thứ cộng hưởng thụ động ấy làm anh bứt rứt hơn anh tự nhận. Một cây đàn đóng bằng bảng cộng hưởng gỗ vân sam sinh ra để ngân vang dưới bàn tay con người, vậy mà ở đây lại có một hộp dây chỉnh chuẩn chỉ làm cái kệ gượng gạo để thư từ và dây đeo máy ảnh."
+      },
+      {
+        "en": "One rainy Friday evening in late November, Lam came home soaked from inspecting an unfinished auditorium and noticed Chau crouched beside the kitchen sink, carefully gluing a cracked ceramic mug that could easily have been replaced for twenty thousand dong. Seeing Lam hesitate in the doorway, Chau shrugged awkwardly without looking up. 'Ridiculous habit,' he muttered, wiping excess glue with a paper towel. 'Once something breaks around here, I keep trying to fix the wrong piece first.'",
+        "vi": "Một tối thứ Sáu mưa rả rích cuối tháng Mười Một, Lâm ướt sũng trở về sau buổi khảo sát một khán phòng đang thi công và bắt gặp Châu đang ngồi xổm cạnh bồn rửa bát, tỉ mỉ dán lại chiếc cốc sứ nứt vốn có thể mua mới dễ dàng với giá hai mươi nghìn đồng. Thấy Lâm ngập ngừng ngoài khung cửa, Châu nhún vai ngượng nghịu mà không ngước lên. 'Thói quen buồn cười thật,' anh lẩm bẩm trong lúc lau phần keo thừa bằng khăn giấy. 'Cứ có thứ gì vỡ ở đây là tôi lại cố vá nhầm mảnh trước.'"
+      },
+      {
+        "en": "Lam set his acoustic meter case down quietly beside the coat rack and leaned against the doorframe. 'You don't have to throw out cracked things, Chau,' he said gently, choosing his words with the same restraint he used around delicate studio microphones. 'Just as long as you don't turn the whole apartment into a storage room where nobody is allowed to breathe normally.' Chau paused with the mug still pressed between his palms, his shoulders dropping fractionally before he nodded once without answering.",
+        "vi": "Lâm nhẹ nhàng đặt hộp máy đo âm học xuống cạnh giá treo áo rồi tựa vào khung cửa. 'Anh đâu cần phải vứt bỏ những thứ sứt mẻ, Châu,' anh nói khẽ, lựa lời chừng mực như cách anh thao tác quanh những chiếc micro phòng thu nhạy cảm. 'Chỉ cần đừng biến cả căn hộ thành nhà kho nơi chẳng ai dám thở một hơi bình thường.' Châu khựng lại với chiếc cốc vẫn ép giữa hai lòng bàn tay, bờ vai hơi chùng xuống một chút trước khi gật đầu một cái mà không đáp lời."
+      },
+      {
+        "en": "Over the following two weeks, neither man mentioned the conversation again, yet subtle shifts appeared across the flat. Chau stopped leaving mail envelopes across the black fallboard and moved his lens dry-box back into his bedroom closet. Meanwhile, Lam stopped pulling down the felt muffler every evening; instead, at seven-thirty, he played slow Bach inventions and quiet jazz voicings at natural room volume, letting warm wood resonance fill the corridor rather than apologizing for taking up space.",
+        "vi": "Suốt hai tuần tiếp theo, cả hai đều không nhắc lại cuộc trò chuyện ấy, nhưng những thay đổi tinh tế dần hiện ra trong căn hộ. Châu thôi đặt phong bì thư lên nắp đàn đen và dời hộp chống ẩm ống kính về lại tủ phòng ngủ. Về phần mình, Lâm không còn kéo thanh nỉ giảm âm mỗi tối nữa; thay vào đó, cứ bảy giờ rưỡi, anh chơi chậm rãi những bản tiểu khúc của Bach và vài hợp âm jazz dịu nhẹ ở âm lượng tự nhiên của căn phòng, để độ ngân ấm của gỗ lấp đầy hành lang thay vì co rúm xin lỗi vì đã chiếm không gian."
+      },
+      {
+        "en": "Then, on a cool Sunday afternoon when gray sunlight angled softly through the French windows, Lam returned from the corner bakery with warm sourdough rolls to hear an unfamiliar metallic ping coming from the living room. Stepping silently out of his shoes, he saw Chau seated on the dusty bench in front of the scarred black piano, holding a brass tuning key Lam had left beside the tool drawer months earlier. The velvet cover lay neatly folded across the armchair, and the lid stood propped half open.",
+        "vi": "Rồi vào một chiều Chủ nhật mát mẻ khi nắng xám nghiêng dịu qua khung cửa sổ kiểu Pháp, Lâm từ tiệm bánh góc phố về mang theo mấy ổ bánh mì nóng thì nghe một tiếng gảy dây kim loại lạ tai vang lên từ phòng khách. Lặng lẽ cởi giày ngoài cửa, anh thấy Châu đang ngồi trên chiếc ghế phủ bụi trước cây đàn sơn mài đen trầy xước, tay cầm chiếc khóa lên dây bằng đồng mà Lâm từng để cạnh ngăn kéo đồ nghề từ nhiều tháng trước. Tấm phủ nhung đã được gấp gọn gàng trên ghế bành, còn nắp đàn chống mở hé một nửa."
+      },
+      {
+        "en": "'The middle C-sharp drifted nearly half a step flat,' Chau said without turning around, his voice rougher than usual. 'And two hammers near the treble register stick slightly when the humidity climbs.' Rather than rushing over with unsolicited advice, Lam set the paper bakery bag onto the dining table, fetched a small bottle of key-bushing lubricant from his work satchel, and placed it within easy reach on the music desk.",
+        "vi": "'Nốt Đô thăng quãng giữa bị tụt mất gần nửa cung rồi,' Châu nói mà không quay lại, giọng khàn hơn mọi khi. 'Còn hai búa gõ ở dãy âm cao hơi bị kẹt nhẹ mỗi khi trời nồm ẩm.' Thay vì vội vã bước tới đưa lời khuyên thừa thãi, Lâm đặt túi giấy bánh mì lên bàn ăn, lấy lọ dầu bôi trơn trục phím nhỏ từ cặp làm việc rồi đặt gọn trong tầm với trên giá nhạc."
+      },
+      {
+        "en": "'Leave the lid cracked for three days so the moisture evens out,' Lam suggested simply, pulling a chair up to the table to brew black tea. 'If you want help setting the unison strings on Saturday morning, we can run a strobe tuner together.' For a long minute, Chau stared down at the yellowed ivory keys, tracing one chipped corner near the bass end where his sister used to rest her left wrist while counting measures out loud.",
+        "vi": "'Cứ mở hé nắp đàn ba ngày cho độ ẩm cân bằng lại đã,' Lâm gợi ý giản dị rồi kéo ghế ngồi vào bàn pha trà đen. 'Nếu sáng thứ Bảy anh muốn chỉnh lại dây đồng âm, mình dùng máy đo tần số làm cùng nhau.' Một lúc lâu, Châu nhìn xuống hàng phím ngà ngả màu, ngón tay lần theo một góc phím sứt nhỏ phía quãng trầm nơi em gái anh từng tì cổ tay trái mỗi khi đếm nhịp thành tiếng."
+      },
+      {
+        "en": "When Chau finally pressed a soft minor triad—slightly out of tune, hesitant, yet unmistakably alive—the sound did not shatter the afternoon silence the way he had feared for over a year. Instead, the wooden floorboards absorbed the warm vibration cleanly, carrying it out onto the sunlit balcony like an open window pushed wide at last after a long winter.",
+        "vi": "Khi Châu cuối cùng cũng ấn xuống một hợp âm thứ êm nhẹ — hơi chênh nhịp, ngập ngừng, nhưng rõ ràng đang sống động — âm thanh ấy chẳng hề làm vỡ tan sự tĩnh lặng buổi chiều như điều anh vẫn lo sợ suốt hơn một năm qua. Trái lại, nền gỗ ghép đón lấy độ rung ấm áp một cách êm ả, đưa tiếng đàn trôi ra tận ban công ngập nắng hệt như một khung cửa sổ cuối cùng cũng được đẩy rộng sau mùa đông dài."
+      },
+      {
+        "en": "That evening, neither man cooked anything elaborate, nor did they declare the black piano open for daily concerts. After dinner, while Chau cleared his film negatives off the counter, Lam sat down at his walnut Yamaha and began a quiet, steady bass line; ten minutes later, without a word of invitation, Chau sat at the opposite bench and added two simple high notes—imperfect, slightly out of sync, yet finally sharing the same room in time.",
+        "vi": "Tối hôm ấy, cả hai chẳng nấu nướng gì cầu kỳ, cũng không tuyên bố cây đàn đen đã sẵn sàng cho những buổi hòa tấu hằng ngày. Sau bữa tối, trong lúc Châu dọn xấp phim âm bản khỏi mặt quầy, Lâm ngồi vào chiếc Yamaha gỗ óc chó và dạo một tuyến âm trầm đều đặn, êm ái; mười phút sau, chẳng cần một lời mời gọi nào, Châu ngồi xuống chiếc ghế đối diện và điểm thêm hai nốt cao giản dị — còn vụng về, hơi lệch nhịp, nhưng cuối cùng đã cùng chia sẻ chung một căn phòng trong cùng một dòng thời gian."
+      }
+    ]
+  },
+  {
+    "id": "story-b2-lit-1",
+    "category": "Truyện ngắn",
+    "title": "Before the Reservoir Fills",
+    "titleVi": "Trước ngày hồ thủy điện tích nước",
+    "level": "B2",
+    "sourceType": "original",
+    "genre": "Văn học hiện đại · Ký ức & Đổi thay",
+    "topic": "Phát triển hạ tầng, Lòng gắn bó quê hương & Sự lắng nghe",
+    "author": "Nguyên tác LookEng",
+    "sourceNote": "Truyện ngắn văn học hiện đại nguyên tác biên soạn riêng cho thư viện B2 của LookEng.",
+    "summary": "Một kỹ sư trắc địa quay lại thung lũng chè cổ trước tuần đóng cửa đập tích nước và đối diện khoảng cách giữa các số liệu quy hoạch với ký ức sống của một bà lão chưa muốn rời vườn.",
+    "keyVocab": [
+      { "word": "reservoir", "vi": "hồ chứa nước, lòng hồ thủy điện" },
+      { "word": "surveyor", "vi": "kỹ sư trắc địa, người đo đạc" },
+      { "word": "relocate", "vi": "di dời, tái định cư" },
+      { "word": "elevation", "vi": "cao độ, độ cao địa hình" },
+      { "word": "sentimental", "vi": "nặng tình cảm, hoài niệm" },
+      { "word": "benchmark", "vi": "mốc đo chuẩn; chuẩn mực" }
+    ],
+    "paragraphs": [
+      {
+        "en": "On the final Wednesday of dry season, Quang drove his dusty pickup truck down the winding dirt road into Khe May valley for what his project logbook listed as a routine final clearance check. Within ten days, engineers two kilometers downstream would lower the steel spillway gates, allowing the river to rise smoothly up to the painted blue elevation markers nailed onto limestone boulders along every slope. Every household except one had already dismantled their wooden roofs, loaded ancestral altars onto resettlement trucks, and moved up to the paved hillside settlement overlooking the valley.",
+        "vi": "Vào ngày thứ Tư cuối cùng của mùa khô, Quang lái chiếc xe bán tải phủ bụi men theo con đường đất ngoằn ngoèo xuống thung lũng Khe Mây cho nhiệm vụ được ghi trong sổ công tác là đợt kiểm tra giải phóng mặt bằng định kỳ lần cuối. Chỉ trong vòng mười ngày nữa, các kỹ sư cách đó hai cây số về phía hạ lưu sẽ hạ cánh van tràn bằng thép, để dòng sông từ từ dâng lên tới đúng những vạch sơn xanh đánh dấu cao độ đóng trên các tảng đá vôi dọc sườn núi. Toàn bộ các hộ dân ngoại trừ một nhà đều đã tháo dỡ mái gỗ, chất bàn thờ gia tiên lên xe tải tái định cư và chuyển lên khu dân cư trải nhựa trên sườn đồi cao nhìn xuống thung lũng."
+      },
+      {
+        "en": "Quang knew Khe May better than most engineers on the provincial grid team because he had spent six months here four years earlier, dragging laser tripods through tall grass to map every contour line below elevation 185 meters. Back then, the valley had felt like a puzzle of numbers: cubic volume, silt estimates, flood margins, and kilowatt capacity. Returning now to empty stone foundations and flattened bamboo fences, however, he felt an unexpected heaviness settle behind his collar.",
+        "vi": "Quang hiểu Khe Mây rõ hơn phần lớn đồng nghiệp trong đội lưới điện tỉnh vì bốn năm trước anh từng bám trụ suốt sáu tháng ở đây, vác chân máy đo laser lội qua những bãi cỏ rậm để vẽ lại từng đường đồng mức dưới cao độ 185 mét. Ngày ấy, thung lũng chỉ hiện lên trong mắt anh như một bài toán số liệu: dung tích khối nước, ước tính phù sa, biên độ ngập lụt và công suất phát điện. Giờ quay lại trước những nền đá trống trơ và hàng rào tre bị san phẳng, anh lại thấy một nỗi nặng trĩu bất ngờ đè ngang cổ áo."
+      },
+      {
+        "en": "Halfway up the eastern terrace—still three meters below the blue flood marker—stood a low rammed-earth house shaded by wild grapefruit trees and ringed by old, gnarled Shan tea bushes thicker than a man's wrist. Smoke curled thinly from the kitchen chimney, and kneeling beside a woven bamboo tray sat Mrs. Dan, seventy-two years old, calmly sorting sun-dried tea leaves while her packed cardboard bundles waited neatly beneath the eaves. Her son had already moved to the hillside settlement, yet she had insisted on staying until she finished one last harvest from the trees her late husband planted in 1978.",
+        "vi": "Nằm lưng chừng bậc ruộng phía đông — vẫn thấp hơn vạch sơn xanh báo mực nước ngập đúng ba mét — là một ngôi nhà trình tường thấp nép dưới bóng mấy cây bưởi rừng, bao quanh bởi những gốc chè Shan tuyết cổ thụ xù xì to hơn cổ tay người lớn. Khói lam mỏng bay lên từ ống khói bếp, và ngồi quỳ bên chiếc mẹt tre đan là bà Dần, bảy mươi hai tuổi, đang điềm tĩnh sàng lọc mẻ lá chè phơi nắng trong khi mấy bọc thùng carton đóng sẵn chờ ngay ngắn dưới mái hiên. Con trai bà đã chuyển lên khu tái định cư trên đồi, vậy mà bà nhất quyết nán lại cho tới khi thu xong lứa chè cuối cùng từ những gốc cây người chồng quá cố trồng từ năm 1978."
+      },
+      {
+        "en": "Quang parked politely beside the stone well, switched off the engine so the quiet valley could breathe again, and walked up with his clipboard tucked behind his back so it wouldn't look like an eviction notice. 'Good afternoon, Aunt Dan,' he called gently from the gate. 'Your son asked me to check whether you need the pickup to haul the remaining tea sacks and clay jars up the hill before Friday.'",
+        "vi": "Quang đỗ xe gọn gàng bên giếng đá, tắt máy để thung lũng yên tĩnh thở lại nhịp bình thường, rồi bước lên với chiếc kẹp hồ sơ giấu khéo sau lưng để khỏi tạo cảm giác như mang trát cưỡng chế. 'Cháu chào bà Dần ạ,' anh gọi khẽ từ cổng. 'Anh Toàn nhờ cháu ghé hỏi xem bà có cần xe bán tải chở nốt mấy bao chè với chum vại lên đồi trước thứ Sáu không.'"
+      },
+      {
+        "en": "Without pausing her hands, Mrs. Dan looked up from beneath her faded cotton headscarf and studied his dust-streaked boots. 'You were the tall young man with the yellow surveying telescope four summers ago,' she remarked calmly, pouring him a small cup of clear amber tea from a chipped thermos. 'You stayed polite even when goats knocked over your wooden stakes. Sit down for five minutes—the afternoon sun is sharp enough to split stones.'",
+        "vi": "Không ngừng tay sàng lá, bà Dần ngước lên dưới chiếc khăn vải nâu bạc màu và liếc nhìn đôi giày bám bụi của anh. 'Cậu là cậu thanh niên cao cao hay vác ống kính đo đạc màu vàng bốn mùa hè trước đây mà,' bà nhận xét điềm đạm rồi rót cho anh một chén nhỏ trà vàng trong vắt từ chiếc phích sứt vỏ. 'Hồi ấy dê nhà bà húc đổ cọc gỗ mà cậu vẫn nói năng lễ phép. Ngồi xuống nghỉ năm phút đi, nắng chiều nay gắt đến nứt cả đá.'"
+      },
+      {
+        "en": "As Quang sat on the low wooden threshold sipping tea that tasted faintly of wild honey and woodsmoke, he noticed she was not merely harvesting tea leaves. Beside her bamboo tray lay small cloth pouches filled with dark, round tea seeds wrapped inside damp banana leaves, along with twenty wooden nursery stakes cut fresh from plum branches. Mrs. Dan was not refusing to leave; she had been waiting for the autumn seed pods on her oldest bushes to ripen fully enough for replanting along the dry hillside above the waterline.",
+        "vi": "Khi Quang ngồi xuống bậc cửa gỗ thấp nhấp chén trà thoảng vị mật ong rừng và khói bếp, anh chợt để ý bà không đơn thuần đang thu hái búp chè. Bên cạnh chiếc mẹt tre xếp hàng loạt túi vải nhỏ đựng những hạt chè tròn sẫm màu bọc trong lá chuối ẩm, cùng hai mươi cọc ươm bằng gỗ mận mới vót tươi. Bà Dần chẳng hề ngoan cố bám đất; bà chỉ chờ những quả chè già trên các gốc cổ thụ chín đủ độ để mang hạt lên gieo lại dọc triền đồi cao phía trên mực nước dâng."
+      },
+      {
+        "en": "'The resettlement brochure talks all day about concrete roads, clean tap water, and electricity poles,' Mrs. Dan said evenly, tying a hemp string around the last pouch. 'Nobody wrote down what happens when you trade thirty-year-old roots for bare red clay. I am not sentimental about mud walls, son. I just refuse to walk up that hill empty-handed while good seed is still green on the branch.'",
+        "vi": "'Tờ rơi tái định cư nói suốt ngày về đường bê tông, nước máy sạch với cột điện mới,' bà Dần nói đều giọng trong lúc thắt dây gai quanh túi hạt cuối cùng. 'Chẳng ai viết xem chuyện gì xảy ra khi người ta đánh đổi bộ rễ ba mươi năm lấy nền đất đỏ trơ trụi. Bà không quyến luyến mấy bức tường đất đâu cháu. Bà chỉ nhất quyết không chịu đi tay không lên đồi trong khi hạt giống tốt vẫn còn chờ chín trên cành.'"
+      },
+      {
+        "en": "Listening to her quiet precision, Quang felt the neat grid lines in his head shift shape. For four years he had treated elevation 185 as an objective boundary separating progress from memory, assuming anyone who lingered below that painted blue line simply failed to grasp the bigger plan. Now, looking at the damp banana-leaf bundles beside her boots, he saw that she understood the transition far more practically than the project brief ever had.",
+        "vi": "Nghe từng lời rành rọt điềm tĩnh của bà, Quang cảm thấy những đường kẻ ô ngay ngắn trong đầu mình chợt đổi hình dạng. Suốt bốn năm qua, anh đã coi cao độ 185 như ranh giới khách quan tách biệt giữa tiến bộ và ký ức, mặc định rằng bất cứ ai nán lại dưới vạch sơn xanh kia chỉ là chưa hiểu hết tầm nhìn chung. Giờ đây, nhìn những gói lá chuối ẩm đặt cạnh đôi ủng của bà, anh nhận ra bà hiểu cuộc chuyển giao này một cách thực tế hơn nhiều so với bất kỳ bản thuyết minh dự án nào."
+      },
+      {
+        "en": "Instead of checking boxes on his clearance clipboard and hurrying back to the site office, Quang rolled up his sleeves and spent two hours helping Mrs. Dan dig up six young tea saplings growing around the stone well—wrapping their root balls carefully in wet burlap sacks so they would survive the bumpy ride uphill. Together they loaded the heavy clay fermentation jars, the dried tea bundles, and the seed pouches securely into the truck bed before dusk softened the limestone cliffs.",
+        "vi": "Thay vì tích nhanh vào bảng kiểm tra mặt bằng rồi vội vã quay về ban điều hành công trình, Quang xắn tay áo bỏ ra hai tiếng phụ bà Dần đánh bầu sáu cây chè con mọc quanh giếng đá — cẩn thận bọc từng bầu rễ trong bao tải ướt để chúng sống sót qua chặng đường xóc lên đồi. Hai bà cháu cùng chất những chiếc vò ủ nặng, mấy bọc chè khô và túi hạt giống ngay ngắn lên thùng xe bán tải trước khi hoàng hôn làm dịu đi sắc đá vôi vách núi."
+      },
+      {
+        "en": "Before locking the wooden gate one last time, Mrs. Dan paused and looked back not at her empty house, but at the painted blue elevation benchmark glistening on the white boulder above the well. 'Next year when your reservoir fills,' she told Quang quietly as they climbed into the cab, 'bring a thermos up to the new ridge. Let us see how water looks where the tea used to grow.'",
+        "vi": "Trước khi khép cổng gỗ lần cuối cùng, bà Dần dừng lại ngoái nhìn không phải ngôi nhà trống, mà là vạch sơn xanh đánh dấu cao độ lấp loáng trên tảng đá trắng phía trên giếng. 'Sang năm khi lòng hồ đầy nước,' bà khẽ bảo Quang lúc cả hai trèo lên ca-bin, 'cháu mang bình giữ nhiệt lên sườn đồi mới nhé. Để xem mặt nước trông ra sao ngay chỗ nương chè ngày xưa.'"
+      },
+      {
+        "en": "Six months later, driving past the newly filled turquoise lake on a highway inspection run, Quang pulled onto the shoulder below the hillside settlement where green rows of young tea seedlings now broke through the red clay. On his dashboard clipboard, elevation 185 remained a crisp engineering number—yet whenever he looked out over the calm water reflecting the sky, he remembered the damp banana leaves wrapped tightly around dark seeds waiting for rain.",
+        "vi": "Sáu tháng sau, khi lái xe ngang qua mặt hồ xanh ngọc vừa tích đầy nước trong một chuyến kiểm tra tuyến đường, Quang tấp vào lề dưới khu dân cư sườn đồi nơi những luống chè non xanh mướt nay đã nảy mầm xuyên qua lớp đất đỏ. Trên bảng kẹp hồ sơ đặt nơi táp-lô, cao độ 185 vẫn là một con số kỹ thuật sắc nét — thế nhưng mỗi lần phóng tầm mắt ra mặt nước phẳng lặng soi bóng trời, anh lại nhớ những tàu lá chuối ẩm gói chặt từng hạt giống sẫm màu chờ mưa xuống."
+      }
+    ]
+  },
+  {
+    "id": "story-b2-social-2",
+    "category": "Truyện ngắn",
+    "title": "The Night Shift at Ward Four",
+    "titleVi": "Ca trực đêm ở Khoa Bốn",
+    "level": "B2",
+    "sourceType": "original",
+    "genre": "Xã hội · Đạo đức nghề nghiệp",
+    "topic": "Trách nhiệm chuyên môn, Áp lực y tế & Trung thực",
+    "author": "Nguyên tác LookEng",
+    "sourceNote": "Truyện ngắn xã hội hiện đại nguyên tác biên soạn riêng cho thư viện B2 của LookEng.",
+    "summary": "Một dược sĩ lâm sàng trẻ trong ca trực đêm phát hiện sự sai lệch liều pha kháng sinh nhi khoa do bác sĩ trưởng khoa tự ý điều chỉnh giữa đợt thiếu thuốc, buộc cô phải lựa chọn giữa nể nang cấp trên và quy chuẩn an toàn.",
+    "keyVocab": [
+      { "word": "protocol", "vi": "phác đồ, quy trình chuẩn" },
+      { "word": "shortage", "vi": "sự khan hiếm, thiếu hụt" },
+      { "word": "hierarchy", "vi": "hệ thống cấp bậc" },
+      { "word": "discrepancy", "vi": "sự chênh lệch, bất nhất" },
+      { "word": "compromise", "vi": "thỏa hiệp; làm suy giảm" },
+      { "word": "accountability", "vi": "trách nhiệm giải trình" }
+    ],
+    "paragraphs": [
+      {
+        "en": "At eleven-forty on a humid Tuesday night, the pharmacy dispensing counter on the ground floor of the district hospital hummed under cool fluorescent tubes while rain drummed steadily against the ambulance awning outside. Linh—a twenty-seven-year-old clinical pharmacist eight months into her first permanent hospital post—was cross-checking intravenous antibiotic orders for Ward Four before signing the midnight batch log. Every prescription had cleared the digital queue without flagging an error, yet something in the dosage column made her pause with her ballpoint pen suspended above the clipboard.",
+        "vi": "Vào mười một giờ bốn mươi tối thứ Ba nồm ẩm, quầy cấp phát dược tầng trệt bệnh viện huyện rì rầm dưới ánh đèn tuýp mát lạnh trong lúc mưa gõ đều đặn lên mái hiên xe cứu thương bên ngoài. Linh — nữ dược sĩ lâm sàng hai mươi bảy tuổi mới nhận biên chế bệnh viện tám tháng — đang đối chiếu lại các y lệnh kháng sinh truyền tĩnh mạch cho Khoa Bốn trước khi ký sổ giao ca nửa đêm. Đơn nào cũng đã trôi qua hệ thống điện tử mà không bật cảnh báo lỗi, thế nhưng một chi tiết ở cột liều lượng khiến cô khựng lại với đầu bút bi lơ lửng phía trên bảng kẹp."
+      },
+      {
+        "en": "Three pediatric pneumonia patients—all weighing between eighteen and twenty-two kilograms—had been prescribed an unusually split infusion schedule using half-vials of a broad-spectrum antibiotic currently in severe national shortage. On the surface, dividing a single standard vial cleanly across two children looked clever, stretching the ward's remaining six boxes until the regional supply truck arrived Thursday morning. Yet when Linh checked the drug's stability manual beside her terminal, she noticed the warning printed in bold type: once dissolved in saline, the compound lost potency rapidly unless refrigerated separately and infused within ninety minutes, whereas the ward's night schedule spaced the second child's dose four hours later.",
+        "vi": "Ba bệnh nhi viêm phổi — đều nặng từ mười tám đến hai mươi hai ki-lô-gam — được kê lịch truyền chia liều khá lạ bằng nửa lọ kháng sinh phổ rộng hiện đang thiếu hụt nghiêm trọng trên toàn quốc. Thoạt nhìn, việc chia gọn một lọ chuẩn cho hai trẻ trông rất khéo léo, giúp kéo dài sáu hộp thuốc ít ỏi còn lại của khoa cho tới khi xe tiếp tế khu vực tới vào sáng thứ Năm. Thế nhưng khi tra lại tài liệu độ ổn định dược chất bên cạnh màn hình, Linh thấy dòng cảnh báo in đậm: sau khi hoàn nguyên bằng nước muối sinh lý, hoạt chất suy giảm hiệu lực rất nhanh nếu không bảo quản lạnh riêng và truyền hết trong chín mươi phút, trong khi lịch trực đêm của khoa lại dãn mũi thứ hai của bé sau cách tới bốn tiếng."
+      },
+      {
+        "en": "Looking at the electronic signature beneath all three orders, Linh's shoulders stiffened slightly: Dr. Thinh, the respected head of pediatric inpatient care with twenty-two years of seniority. Across the hospital, junior staff admired Dr. Thinh for staying late during seasonal outbreaks and defending nurses against unfair family complaints, yet everyone also knew he disliked having clinical workarounds questioned in writing. Calling the ward phone at midnight meant waking or interrupting a senior physician whose reputation carried real weight across every department.",
+        "vi": "Nhìn chữ ký điện tử bên dưới cả ba y lệnh, vai Linh hơi căng cứng lại: Bác sĩ Thịnh, vị trưởng khoa điều trị nội trú nhi rất được kính trọng với hai mươi hai năm thâm niên. Khắp bệnh viện, nhân viên trẻ đều nể phục bác sĩ Thịnh vì luôn ở lại muộn trong các đợt dịch theo mùa và đứng ra bảo vệ điều dưỡng trước những khiếu nại vô lý từ người nhà, nhưng ai cũng hiểu ông không ưa việc các giải pháp linh động lâm sàng bị chất vấn bằng văn bản. Gọi điện lên khoa vào nửa đêm đồng nghĩa với việc làm phiền một bác sĩ đầu ngành có tiếng nói nặng ký khắp mọi phòng ban."
+      },
+      {
+        "en": "For five full minutes, Linh stared at the glass medicine fridge, tempted to follow the path of least resistance. Technically, the digital system had cleared the numbers; no immediate overdose risked harming the children tonight, and by Thursday afternoon fresh stock would resolve the shortage anyway. Nobody on the morning audit committee would likely compare exact mixing timestamps against bedside infusion logs—unless one child's fever spiked overnight because the second half-dose had degraded into ineffective water.",
+        "vi": "Suốt năm phút liền, Linh nhìn chằm chằm vào tủ lạnh kính đựng thuốc, thoáng bị cám dỗ đi theo con đường ít va chạm nhất. Về mặt kỹ thuật, hệ thống số đã thông qua các con số; đêm nay không có nguy cơ quá liều tức thời gây hại cho các bé, và tới chiều thứ Năm lô hàng mới sẽ giải quyết xong tình trạng thiếu thuốc. Sáng mai khó có ai trong hội đồng kiểm tra đi đối chiếu từng mốc giờ pha thuốc với nhật ký truyền tại giường — trừ phi một bé bất ngờ sốt cao trong đêm chỉ vì nửa liều sau đã biến chất thành thứ nước mất tác dụng."
+      },
+      {
+        "en": "Taking a slow breath, Linh printed the stability monograph, highlighted the ninety-minute degradation rule cleanly in yellow marker, and took the elevator straight to the fourth floor instead of hiding behind an internal chat message. Through the glass partition of the ward nursing station, Dr. Thinh sat hunched over a stack of discharge summaries, rubbing tired eyes behind wire-rimmed glasses while two young nurses checked oxygen masks along the corridor.",
+        "vi": "Hít một hơi chậm rãi, Linh in bản chuyên luận độ ổn định dược chất ra, tô vàng gọn gàng quy tắc phân hủy sau chín mươi phút rồi đi thẳng thang máy lên tầng bốn thay vì nấp sau một tin nhắn nội bộ. Qua vách kính phòng trực điều dưỡng khoa, bác sĩ Thịnh đang cúi gù lưng trên chồng hồ sơ ra viện, đưa tay day đôi mắt mỏi sau gọng kính kim loại mảnh trong khi hai nữ điều dưỡng trẻ đi kiểm tra mặt nạ oxy dọc hành lang."
+      },
+      {
+        "en": "When Linh knocked softly and laid both the stability sheet and her calculation pad across the counter, Dr. Thinh did not explode—yet his voice dropped immediately into clipped, defensive formality. 'I am fully aware of the standard protocol, Linh,' he said without leaning back. 'Look at the supply shelf in there. We have six vials left for twelve sick children tonight. Unless you have extra boxes hidden downstairs, stretching the schedule is the only way nobody goes without treatment until Thursday.'",
+        "vi": "Khi Linh gõ cửa khẽ rồi đặt cả tờ tài liệu độ ổn định lẫn sổ tính toán lên mặt quầy, bác sĩ Thịnh không nổi nóng — nhưng giọng ông lập tức hạ xuống vẻ cứng nhắc phòng thủ. 'Tôi nắm rất rõ phác đồ chuẩn, Linh ạ,' ông nói mà không ngả lưng ra sau. 'Cô nhìn kệ vật tư trong kia xem. Đêm nay chúng ta chỉ còn sáu lọ cho mười hai cháu nhỏ đang sốt. Trừ phi dưới kho cô giấu thêm hộp dự phòng, chia dãn lịch là cách duy nhất để không cháu nào bị bỏ thuốc từ giờ tới thứ Năm.'"
+      },
+      {
+        "en": "Linh resisted the urge to apologize or back out toward the elevator. Keeping her tone steady and strictly practical, she pointed toward the second column on her pad. 'I am not questioning the shortage, Doctor,' she replied calmly. 'I agree we must stretch those six vials—which is why pairing two children within the exact same ninety-minute infusion window keeps both doses potent. If we schedule Bed 4 and Bed 7 together at midnight instead of leaving the reconstituted vial on the tray until four in the morning, we save the exact same amount of drug without giving anyone weakened antibiotic.'",
+        "vi": "Linh kìm lại thôi thúc muốn xin lỗi rồi lùi bước ra thang máy. Giữ giọng nói ổn định và thuần túy chuyên môn, cô chỉ tay vào cột thứ hai trên cuốn sổ của mình. 'Cháu không phủ nhận tình trạng thiếu thuốc, thưa bác sĩ,' cô đáp điềm tĩnh. 'Cháu đồng ý mình bắt buộc phải chia sáu lọ này — chính vì thế nếu ghép hai bé truyền trong cùng khung chín mươi phút thì cả hai liều mới giữ nguyên hoạt lực. Nếu mình xếp Giường 4 và Giường 7 cùng truyền lúc nửa đêm thay vì để lọ thuốc đã pha trên khay tới bốn giờ sáng, khoa vẫn tiết kiệm đúng từng ấy thuốc mà không bé nào phải nhận kháng sinh đã giảm tác dụng.'"
+      },
+      {
+        "en": "Silence hung over the nursing station for ten seconds, broken only by the steady beep of a pulse monitor down the hall. Dr. Thinh looked from Linh's highlighted monograph back up to her composed face, his defensive posture easing by a fraction as he realized she had come upstairs with a workable solution rather than a lecture. Checking the ward whiteboard where bed weights and fever charts were taped side by side, he frowned thoughtfully.",
+        "vi": "Sự im lặng bao trùm trạm trực suốt mười giây, chỉ bị cắt ngang bởi tiếng bíp đều đều của máy theo dõi nhịp tim cuối hành lang. Bác sĩ Thịnh nhìn từ trang tài liệu tô vàng của Linh ngước lên gương mặt điềm tĩnh của cô, dáng vẻ phòng thủ dịu đi đôi chút khi ông nhận ra cô mang lên một phương án khả thi chứ không phải lời lên lớp. Liếc sang bảng trắng nơi cân nặng và biểu đồ nhiệt độ các giường được dán cạnh nhau, ông khẽ nhíu mày suy nghĩ."
+      },
+      {
+        "en": "'Bed 7 is two hours behind Bed 4's schedule,' Dr. Thinh murmured, tapping his pen against the chart. 'If we shift Bed 7 forty minutes earlier tonight and pair Bed 9 with the second nurse round at two, both shared vials clear well under eighty minutes.' Picking up the red correction marker, he updated the ward timing grid personally and signed beside Linh's pharmacy note with deliberate clarity.",
+        "vi": "'Giường 7 đang lệch lịch Giường 4 hai tiếng,' bác sĩ Thịnh lẩm bẩm, gõ nhẹ đầu bút lên bảng theo dõi. 'Nếu đêm nay đẩy Giường 7 sớm lên bốn mươi phút và ghép Giường 9 vào tua điều dưỡng lúc hai giờ sáng, cả hai lọ dùng chung đều truyền xong gọn dưới tám mươi phút.' Cầm bút lông đỏ lên, ông tự tay sửa lại khung giờ trên bảng khoa rồi ký xác nhận bên cạnh ghi chú dược của Linh một cách rõ ràng dứt khoát."
+      },
+      {
+        "en": "Back downstairs at one-thirty, Linh filed the amended protocol cleanly inside the midnight binder and poured herself a paper cup of lukewarm jasmine tea. She knew one calm night shift would not fix regional supply chains or erase hospital hierarchy—yet as she watched the steady rain under the empty ambulance bay, she felt a quiet certainty that speaking accurately in small rooms mattered long before formal reviews ever began.",
+        "vi": "Trở lại tầng dưới lúc một giờ rưỡi sáng, Linh kẹp bản phác đồ đã điều chỉnh ngay ngắn vào tập hồ sơ nửa đêm rồi tự rót cho mình một cốc giấy trà nhài đã nguội. Cô biết một ca trực đêm bình tĩnh chẳng thể sửa được chuỗi cung ứng khu vực hay xóa bỏ áp lực cấp bậc trong bệnh viện — nhưng khi ngắm màn mưa đều đặn dưới sảnh xe cấp thương trống trải, cô cảm nhận một niềm tin lặng lẽ rằng việc lên tiếng chính xác trong những căn phòng nhỏ luôn có ý nghĩa từ rất lâu trước khi bất kỳ cuộc thanh tra chính thức nào diễn ra."
+      }
+    ]
+  },
+  {
+    "id": "story-b2-history-2",
+    "category": "Truyện ngắn",
+    "title": "Salt From the Shallow Pans of Sa Huynh",
+    "titleVi": "Hạt muối trên ruộng cạn Sa Huỳnh",
+    "level": "B2",
+    "sourceType": "original",
+    "genre": "Lịch sử · Văn hóa biển",
+    "topic": "Nghề truyền thống, Chất lượng lao động & Áp lực thị trường",
+    "author": "Nguyên tác LookEng",
+    "sourceNote": "Truyện ngắn lịch sử hư cấu lấy cảm hứng từ nghề làm muối trên ruộng đất nện miền Trung cuối thập niên 1930, biên soạn riêng cho thư viện B2 của LookEng.",
+    "summary": "Vào cuối thập niên 1930 tại vùng ven biển Sa Huỳnh, một bà chủ hợp tác xã muối đối mặt với sức ép chuyển sang nền sỏi rẻ tiền từ thương lái cảng và sự bất định của gió mùa sớm.",
+    "keyVocab": [
+      { "word": "evaporation", "vi": "sự bốc hơi" },
+      { "word": "salinity", "vi": "độ mặn" },
+      { "word": "brine", "vi": "nước muối bão hòa, nước chạt" },
+      { "word": "yield", "vi": "sản lượng, năng suất" },
+      { "word": "reputation", "vi": "danh tiếng, uy tín" },
+      { "word": "barren", "vi": "cằn cỗi, trơ trọi" }
+    ],
+    "paragraphs": [
+      {
+        "en": "In late May of 1937, dry southwest winds swept off the hills behind Sa Huynh lagoon, curling thin white crust along the low clay dikes before six in the morning. For three generations, Mrs. Chiem's family had tended twelve acres of shallow crystallization pans rolled flat from red coastal earth and packed smooth with wooden mallets each spring. Unlike coarse salt scraped off gravel beds further up the coast, Sa Huynh clay-pan crystals formed slowly under steady sun—opaque, clean, and prized by fish-sauce fermenters from Hoi An all the way south to Phan Thiet.",
+        "vi": "Cuối tháng Năm năm 1937, gió tây nam khô ráo thổi từ dãy đồi sau đầm Sa Huỳnh, uốn những vệt phấn muối trắng mỏng dọc theo bờ đất thấp từ trước sáu giờ sáng. Suốt ba đời, gia đình bà Chiêm đã chăm bón mười hai mẫu ruộng kết tinh cạn được đầm phẳng từ thứ đất sét đỏ ven biển và nện nhẵn bằng vồ gỗ mỗi độ xuân sang. Khác với muối thô cào trên nền sỏi ở những vùng biển phía bắc, hạt muối Sa Huỳnh làm trên nền đất kết tinh chậm rãi dưới nắng đều — đục ngà, sạch tạp chất và được các nhà thùng nước mắm từ Hội An xuôi tận Phan Thiết đặc biệt ưa chuộng."
+      },
+      {
+        "en": "That season, however, an abrupt change in colonial port rules threatened to undo twenty years of patient craftsmanship. Two regional wholesale brokers had arrived at the coastal depot in shiny leather boots, offering guaranteed advance cash to salt-makers who agreed to line their final crystallization beds with crushed river gravel instead of packed clay. Gravel surfaces reflected harsh midday heat and raised daily yield by nearly thirty percent, enabling boat captains to load faster before early monsoon squalls struck in June.",
+        "vi": "Thế nhưng mùa muối năm ấy, một thay đổi đột ngột trong quy định thu mua tại cảng vùng suýt xóa sổ hai mươi năm tay nghề tỉ mỉ. Hai tay lái buôn vùng mặc giày da bóng lộn ghé kho cảng ven biển, đưa ra khoản ứng tiền mặt chắc chắn cho những diêm dân chịu rải lớp sỏi sông nghiền lên ô kết tinh cuối cùng thay vì nện đất sét. Mặt sỏi hắt nhiệt gắt ban trưa và đẩy sản lượng hằng ngày tăng gần ba mươi phần trăm, giúp chủ ghe bốc hàng nhanh hơn trước khi những cơn dông gió mùa đầu tháng Sáu ập về."
+      },
+      {
+        "en": "Inside the shaded bamboo shed overlooking the drying channels, four younger salt farmers from the cooperative urged Mrs. Chiem to convert at least half their pans before the month ended. Two consecutive dry years had left household rice jars thin, and the port inspector had already warned that unpaid warehouse taxes carried stiff penalties after the summer solstice. 'Buyers at the big quay weigh sacks by the kilogram, Aunt Chiem,' argued Hai, a broad-shouldered thirty-year-old whose father had drowned in a typhoon ten years back. 'Nobody at the customs scale tastes whether a crystal grew on clay or crushed stone.'",
+        "vi": "Bên trong chòi tre rợp bóng nhìn xuống hệ thống mương dẫn nước mặn, bốn diêm dân trẻ trong phường hối thúc bà Chiêm chuyển đổi ít nhất một nửa số ruộng trước khi hết tháng. Hai năm khô hạn nối tiếp nhau đã khiến hũ gạo trong nhiều nhà vơi đi trông thấy, lại thêm viên thanh tra cảng đã cảnh báo khoản thuế kho nộp chậm sẽ bị phạt nặng sau tiết hạ chí. 'Thương lái ngoài cầu cảng lớn cân bao tính ký thôi cô Chiêm ạ,' anh Hai — người đàn ông vai rộng ba mươi tuổi có cha từng mất trong cơn bão mười năm trước — tranh luận. 'Ngoài bàn cân sở thuế chẳng ai nếm thử xem hạt muối kết trên nền đất hay nền đá dăm đâu.'"
+      },
+      {
+        "en": "Mrs. Chiem did not raise her voice over the clack of wooden rakes. Instead, she walked slowly down to the narrow border dike separating her upper settling pond from a small experimental strip Hai's cousin had lined with pale river pebbles two weeks earlier. Squatting carefully, she scooped a handful of freshly raked crystals from the pebble bed and held them beside a scoop harvested that very morning from traditional packed clay.",
+        "vi": "Bà Chiêm không hề cao giọng át tiếng cào gỗ lạch cạch. Thay vào đó, bà bước chậm rãi xuống bờ ngăn hẹp tách ao lắng trên khỏi một ô thử nghiệm nhỏ mà anh họ của Hai mới rải sỏi sông nhạt màu hai tuần trước. Ngồi xổm xuống cẩn thận, bà vốc một nắm muối vừa thu trên ô sỏi rồi đặt cạnh nắm muối cào sáng nay trên nền đất nện truyền thống."
+      },
+      {
+        "en": "Under the sharp morning glare, the gravel-grown salt sparkled brighter, almost glassy, with sharp jagged edges that glittered impressively in a sample bowl. Yet when Mrs. Chiem crushed three grains between her thumb and forefinger, tiny dark specks of grit remained embedded inside the hollow crystals—along with a bitter metallic sharpness on the tongue caused by rushing evaporation before magnesium salts drained away cleanly through natural clay pores.",
+        "vi": "Dưới ánh nắng sáng gắt gao, muối trên nền sỏi lấp lánh sáng hơn hẳn, gần như trong suốt như thủy tinh với những cạnh sắc nhọn bắt mắt trong bát mẫu. Thế nhưng khi bà Chiêm miết vỡ ba hạt muối giữa ngón cái và ngón trỏ, vài hạt cát bụi sẫm màu li ti vẫn mắc kẹt ngay bên trong tinh thể rỗng — kèm theo vị chát đắng gắt nơi đầu lưỡi do quá trình bốc hơi bị ép nhanh trước khi lượng muối ma-giê kịp thấm thoát tự nhiên qua các khe đất sét."
+      },
+      {
+        "en": "'Watch what happens in three weeks when the wooden vats settle,' Mrs. Chiem told the quiet circle of farmers watching her hands. 'When fish-sauce makers pack four tons of fresh anchovies in December, rushed salt melts unevenly and leaves bitter sediment at the bottom of the barrel. Once an entire season's catch spoils, those same port brokers won't blame gravel—they'll stop sending boats to Sa Huynh altogether.'",
+        "vi": "'Các cháu thử nghĩ xem ba tuần nữa khi thùng gỗ chượp cá lắng xuống thì chuyện gì xảy ra,' bà Chiêm nói với vòng người làm muối đang lặng lẽ nhìn tay bà. 'Tháng Chạp người làm mắm ủ bốn tấn cá cơm tươi, muối làm vội tan không đều sẽ để lại cặn đắng dưới đáy thùng. Một khi cả mẻ cá cả năm bị hỏng, chính mấy tay lái buôn ngoài cảng kia sẽ chẳng đổ lỗi cho sỏi đâu — họ cắt luôn chuyến ghe về Sa Huỳnh đấy.'"
+      },
+      {
+        "en": "Still, principle alone could not pay warehouse taxes before the June squalls arrived. That afternoon, instead of borrowing from the gravel brokers, Mrs. Chiem walked six miles along the sandy peninsula to the southern curing sheds owned by Mr. Luong, a veteran fish-sauce merchant from Phu Quoc whose wooden schooners anchored near the outer cape every summer. Carrying only two woven cloth pouches—one clay-pan sample, one gravel sample—and a sealed glass jar of clear brine, she laid both plainly on his mahogany desk.",
+        "vi": "Tuy nhiên, nguyên tắc suông chẳng thể trả nổi tiền thuế kho trước lúc dông tháng Sáu kéo tới. Chiều hôm ấy, thay vì vay tiền của đám lái buôn nền sỏi, bà Chiêm cuốc bộ sáu dặm dọc bán đảo cát sang khu nhà thùng phía nam của ông Lượng — một chủ vựa nước mắm lâu năm quê Phú Quốc có đội thuyền buồm gỗ thả neo ngoài mũi đất mỗi mùa hạ. Chỉ mang theo hai túi vải thô — một mẫu muối nền đất, một mẫu muối nền sỏi — cùng một lọ thủy tinh đựng nước chạt trong vắt, bà đặt thẳng cả hai lên chiếc bàn gỗ gụ của ông."
+      },
+      {
+        "en": "Mr. Luong needed less than two minutes of tasting and dissolving both samples in rainwater to recognize the difference. Gravel crystals left faint cloudy residue at the bottom of his porcelain cup, while the clay-pan grains dissolved cleanly with mild, rounded salinity that didn't burn the throat. When Mrs. Chiem offered to lock in a fixed-price harvest contract for twelve tons of pure clay-pan salt at fair seasonal value—payable half immediately in silver, half upon loading—the merchant agreed without haggling, provided the cooperative guarded its purity strictly against mixed gravel lots.",
+        "vi": "Ông Lượng chưa cần tới hai phút nếm thử và hòa tan hai mẫu vào nước mưa đã nhận ra sự khác biệt. Tinh thể trên sỏi để lại lớp cặn mờ đục dưới đáy chén sứ, trong khi hạt muối nền đất tan sạch sẽ với vị mặn dịu tròn trịa không hề gắt cổ. Khi bà Chiêm đề nghị ký hợp đồng bao tiêu giá cố định mười hai tấn muối nền đất thuần khiết theo thời giá công bằng — thanh toán trước một nửa bằng tiền bạc, nửa còn lại khi bốc hàng — vị thương nhân gật đầu ngay không mặc cả, miễn sao phường muối giữ nghiêm độ tinh khiết không trộn lẫn hàng nền sỏi."
+      },
+      {
+        "en": "Over the following three weeks, rain clouds hovered ominously over the coastal mountains almost every afternoon, turning every dry hour between nine and three into a race against wind and humidity. Working side by side from dawn, Mrs. Chiem, Hai, and six neighboring families rolled the clay beds extra smooth, tested brine density by watching small cooked rice balls float halfway up wooden test buckets, and rushed finished harvests into elevated palm-leaf storehouses whenever dark thunderheads rolled off the sea.",
+        "vi": "Suốt ba tuần tiếp theo, mây mưa lơ lửng đầy đe dọa trên dãy núi ven biển hầu như mỗi buổi chiều, biến từng giờ nắng khô từ chín giờ sáng đến ba giờ chiều thành cuộc chạy đua với gió và hơi ẩm. Làm việc kề vai sát cánh từ tinh mơ, bà Chiêm, anh Hai cùng sáu gia đình hàng xóm lăn nền đất sét nhẵn mịn hơn hẳn, đo độ mặn nước chạt bằng cách thả nắm cơm chín nhỏ nổi lơ lửng giữa xô gỗ thử nghiệm, rồi chạy đua gánh muối thành phẩm vào kho lá cọ kê cao mỗi khi mây dông sẫm màu từ ngoài khơi kéo vào."
+      },
+      {
+        "en": "By the nineteenth of June—two days before the first heavy monsoon downpour flooded the outer dikes—Mr. Luong's wooden schooner cleared the harbor bar carrying twelve tons of dry, ivory-white Sa Huynh salt sealed inside double rush sacks. Every household in the cooperative paid off its warehouse tax on time with enough silver left over to repair storm shutters before July.",
+        "vi": "Đến ngày mười chín tháng Sáu — hai hôm trước trận mưa gió mùa đầu tiên làm ngập dải đê ngoài — chiếc thuyền buồm gỗ của ông Lượng đã nhổ neo vượt cửa biển chở theo mười hai tấn muối Sa Huỳnh khô ráo trắng ngà đóng kín trong hai lớp bao cói. Hộ nào trong phường cũng đóng đủ thuế kho đúng hạn và còn dư bạc sửa lại cửa chớp chống bão trước tháng Bảy."
+      },
+      {
+        "en": "Years later, when concrete channels and mechanical pumps eventually reached the coast, older salt-makers still told younger apprentices about the summer of 1937—not because clay pans won every commercial battle forever, but because one careful taste test saved an entire harbor's name before short-term weight could erase it.",
+        "vi": "Nhiều năm sau, khi mương bê tông và máy bơm cơ khí dần vươn tới vùng duyên hải, những người thợ muối cao niên vẫn kể cho lớp học việc trẻ về mùa hè năm 1937 — không phải vì ruộng đất nện thắng mọi cuộc cạnh tranh thương mại mãi mãi, mà bởi một lần nếm thử cẩn trọng đã giữ trọn danh tiếng của cả một bến biển trước khi lối tính cân nặng ngắn hạn kịp xóa nhòa."
+      }
+    ]
+  },
+  {
+    "id": "story-b2-mystery-3",
+    "category": "Truyện ngắn",
+    "title": "The Alibi in the Greenhouse Thermometer",
+    "titleVi": "Chứng cứ ngoại phạm trong nhiệt kế nhà kính",
+    "level": "B2",
+    "sourceType": "original",
+    "genre": "Trinh thám · Suy luận khoa học",
+    "topic": "Quan sát chi tiết, Bằng chứng vật lý & Trung thực học thuật",
+    "author": "Nguyên tác LookEng",
+    "sourceNote": "Truyện ngắn trinh thám suy luận nguyên tác biên soạn riêng cho thư viện B2 của LookEng.",
+    "summary": "Khi bốn củ lan lai quý biến mất khỏi nhà kính nghiên cứu của viện nông nghiệp trong đêm mưa, một chuyên viên bệnh học thực vật phát hiện nhật ký phun sương và chiếc nhiệt kế thủy ngân min-max mâu thuẫn với lời khai của người giữ chìa khóa.",
+    "keyVocab": [
+      { "word": "glasshouse", "vi": "nhà kính trồng cây nghiên cứu" },
+      { "word": "hybrid", "vi": "giống lai tạo" },
+      { "word": "humidity", "vi": "độ ẩm" },
+      { "word": "contradict", "vi": "mâu thuẫn, bác bỏ" },
+      { "word": "tamper", "vi": "can thiệp trái phép, làm sai lệch" },
+      { "word": "deduction", "vi": "sự suy luận" }
+    ],
+    "paragraphs": [
+      {
+        "en": "At seven-fifteen on a misty Thursday morning, Dr. Mai unlocked the northern glasshouse at the university agricultural station and felt cold air brush her wrists before she even stepped across the gravel aisle. Inside Bay Three—where four rare mountain orchid hybrids propagated over six years sat inside numbered clay pots—the aluminum bench stood completely bare except for four neat rings of damp bark chips. Only three people on campus possessed master keys to the glasshouse padlock: Dr. Mai herself, night security guard Mr. Tam, and Tuan, a final-year graduate researcher whose thesis depended on beating a rival botanical institute to publication.",
+        "vi": "Vào bảy giờ mười lăm sáng thứ Năm mờ sương, tiến sĩ Mai mở khóa khu nhà kính phía bắc tại trạm nông nghiệp trường đại học và cảm thấy luồng khí lạnh lướt qua cổ tay trước cả khi bước qua lối sỏi. Bên trong Gian Số Ba — nơi bốn chậu lan rừng lai quý hiếm nhân giống suốt sáu năm được đặt trong chậu đất đánh số — chiếc kệ nhôm trống trơn hoàn toàn ngoại trừ bốn vòng vỏ thông ẩm ngay ngắn. Toàn khuôn viên chỉ có ba người giữ chìa khóa tổng của ổ khóa nhà kính: chính tiến sĩ Mai, bác bảo vệ trực đêm tên Tâm và Tuấn — nghiên cứu sinh năm cuối có luận văn phụ thuộc vào việc công bố trước một viện thực vật đối thủ."
+      },
+      {
+        "en": "Before calling campus security or accusing anyone out loud, Dr. Mai noticed two immediate oddities that didn't fit a hurried late-night break-in. First, the brass padlock hung undamaged on its hasp with zero scratch marks; whoever walked out with four heavy clay pots had unlocked the glasshouse cleanly and relocked it afterward. Second, the automatic overhead misting nozzles—programmed to spray for ninety seconds at midnight and four in the morning—had left dry salt rings across the aluminum bench, meaning the misting cycle had functioned normally without washing away the neat outlines under the vanished pots.",
+        "vi": "Trước khi gọi bảo vệ trường hay vội vàng nghi ngờ ai, tiến sĩ Mai nhận ra ngay hai điểm bất thường không khớp với một vụ đột nhập vội vã ban đêm. Thứ nhất, chiếc ổ khóa đồng treo nguyên vẹn trên khoen cửa không một vết trầy xước; kẻ nào mang bốn chậu đất nặng đi đã mở khóa nhà kính gọn gàng rồi khóa lại cẩn thận sau đó. Thứ hai, hệ thống vòi phun sương tự động trên trần — lập trình phun chín mươi giây vào nửa đêm và bốn giờ sáng — đã để lại viền muối khoáng khô quanh mặt kệ nhôm, chứng tỏ chu trình phun vẫn chạy bình thường mà không xóa mất bốn vòng tròn gọn ghẽ dưới đáy chậu đã mất."
+      },
+      {
+        "en": "Within twenty minutes, both Mr. Tam and Tuan arrived at the glasshouse door looking equally startled when Dr. Mai pointed toward the empty bench. Tuan immediately offered a crisp, confident alibi: he had left the station at six-thirty the evening before to attend an evening seminar downtown, returned straight to his dormitory at ten, and never stepped near the northern glasshouse until Dr. Mai phoned him at seven-thirty. To back up his timeline, he pointed toward the campus gate logbook, where his student card had indeed registered an exit at six-thirty-two and zero re-entry sweeps all night.",
+        "vi": "Chưa đầy hai mươi phút sau, cả bác Tâm lẫn Tuấn đều có mặt trước cửa nhà kính với vẻ sững sờ ngang nhau khi tiến sĩ Mai chỉ về phía chiếc kệ trống. Tuấn lập tức đưa ra một chứng cứ ngoại phạm rành rọt, đầy tự tin: cậu rời trạm từ sáu giờ rưỡi tối hôm trước để dự hội thảo buổi tối trong trung tâm, về thẳng ký túc xá lúc mười giờ và không hề bén mảng tới khu nhà kính phía bắc cho tới khi cô Mai gọi điện lúc bảy giờ rưỡi sáng. Để chứng minh mốc thời gian, cậu chỉ ra sổ trực cổng trường, nơi thẻ sinh viên của cậu quả thực chỉ ghi nhận lượt ra lúc sáu giờ ba mươi hai tối và không có lượt quẹt vào nào suốt đêm."
+      },
+      {
+        "en": "Mr. Tam, visibly shaken, pulled his handwritten patrol notebook from his jacket pocket. 'I walked past Bay Three at eleven-forty with my flashlight,' the guard insisted anxiously. 'Through the wet glass, all four orchid pots were sitting right there on the shelf—I checked because the roof vent above Bay Three was cracked open slightly, and I pulled the manual lever shut from the outside latch before midnight rain hit.'",
+        "vi": "Bác Tâm, vẻ mặt bối rối rõ rệt, rút cuốn sổ tuần tra viết tay từ túi áo khoác ra. 'Tôi đi tuần ngang Gian Ba lúc mười một giờ bốn mươi có soi đèn pin,' bác bảo vệ quả quyết đầy lo âu. 'Qua lớp kính ướt, cả bốn chậu lan vẫn nằm nguyên trên kệ — tôi để ý kỹ vì cửa thông gió mái trên Gian Ba lúc đó đang hé nhẹ, nên tôi kéo cần gạt đóng từ chốt ngoài trước khi mưa nửa đêm đổ xuống.'"
+      },
+      {
+        "en": "Listening quietly to both men, Dr. Mai did not argue with the gate card log or question the guard's flashlight memory. Instead, she walked slowly across to the shaded wooden post between Bay Two and Bay Three, where an old-fashioned U-shaped mercury minimum-maximum thermometer hung at eye level beside a calibrated digital hygrometer. Pressing the side button on the digital logger once, she studied the small LCD memory curve—then stared closely at the two tiny blue steel index needles resting inside the glass U-tube.",
+        "vi": "Lặng lẽ lắng nghe cả hai người, tiến sĩ Mai không tranh cãi về nhật ký thẻ cổng cũng chẳng vặn vẹo trí nhớ soi đèn của bác bảo vệ. Thay vào đó, cô bước chậm sang chiếc cột gỗ khuất nắng giữa Gian Hai và Gian Ba, nơi treo một chiếc nhiệt kế thủy ngân cực tiểu–cực đại hình chữ U kiểu cũ ngang tầm mắt bên cạnh ẩm kế điện tử đã hiệu chuẩn. Nhấn nút hông trên máy ghi dữ liệu số một lần, cô chăm chú xem đường cong lưu trên màn hình LCD nhỏ — rồi nhìn sát vào hai chiếc kim chỉ bằng thép xanh bé xíu nằm trong ống thủy tinh chữ U."
+      },
+      {
+        "en": "'Wait a moment,' Dr. Mai murmured, leaning closer to the glass column without touching it. Last evening at five-thirty, before locking up for the night, she had personally reset both blue steel markers down onto the mercury surface with the small magnet hanging on the frame—standard routine before leaving Bay Three. Outside, overnight air temperatures had plunged sharply to fourteen degrees Celsius during the pre-dawn storm, yet inside the glasshouse, the minimum index needle sat cleanly at twenty-one degrees—exactly matching the heated climate target—while the digital logger recorded one brief, sharp six-minute drop to sixteen degrees at exactly two-fifteen in the morning.",
+        "vi": "'Khoan đã,' tiến sĩ Mai lẩm bẩm, ghé sát ống thủy tinh mà không chạm tay vào. Chiều qua lúc năm giờ rưỡi, trước khi khóa cửa ra về, chính tay cô đã dùng thanh nam châm nhỏ treo trên khung kéo cả hai kim thép xanh sát xuống mặt thủy ngân — thao tác quen thuộc trước khi rời Gian Ba. Bên ngoài, nhiệt độ không khí ban đêm tụt mạnh xuống mười bốn độ C trong trận mưa dông gần sáng, thế nhưng bên trong nhà kính, kim chỉ cực tiểu lại nằm gọn ở vạch hai mươi mốt độ — khớp chính xác với ngưỡng sưởi cài sẵn — trong khi máy ghi dữ liệu số lại lưu một cú tụt nhiệt gắt kéo dài đúng sáu phút xuống mười sáu độ vào đúng hai giờ mười lăm sáng."
+      },
+      {
+        "en": "Wait—why had the electronic sensor recorded sixteen degrees at two-fifteen while the glass minimum thermometer still read twenty-one? A cold chill of realization ran down Dr. Mai's spine. On a real U-tube minimum thermometer, any temperature drop pushes the blue steel index pin up automatically and leaves it stranded at the lowest mark until someone resets it with a magnet! The only way the glass thermometer could read twenty-one while the electronic logger recorded sixteen degrees at two-fifteen was if someone had entered Bay Three AFTER two-fifteen—and reset the U-tube manually with the magnet after the cold breeze cleared, forgetting that the digital hygrometer kept an internal timestamped memory!",
+        "vi": "Khoan đã — vì sao cảm biến điện tử ghi nhận mười sáu độ lúc hai giờ mười lăm trong khi nhiệt kế thủy ngân cực tiểu vẫn chỉ hai mươi mốt độ? Một luồng ớn lạnh nhận thức chạy dọc sống lưng tiến sĩ Mai. Trên một chiếc nhiệt kế chữ U cực tiểu thật sự, bất kỳ đợt giảm nhiệt nào cũng tự động đẩy kim thép xanh dịch chuyển và giữ nguyên ở mốc thấp nhất cho tới khi có người dùng nam châm kéo đặt lại! Cách duy nhất để ống thủy tinh vẫn báo hai mươi mốt độ trong lúc máy đo điện tử ghi mười sáu độ vào hai giờ mười lăm là có ai đó đã bước vào Gian Ba SAU hai giờ mười lăm — và tự tay dùng nam châm chỉnh lại kim chữ U sau khi luồng gió lạnh tan đi, quên bẵng rằng ẩm kế điện tử có bộ nhớ lưu mốc thời gian bên trong!"
+      },
+      {
+        "en": "Why would a thief bother resetting a glass thermometer after two-fifteen in the morning? Because Dr. Mai had reset the pins at five-thirty, and whoever propped open the side door while carrying out four bulky clay pots at two-fifteen had noticed the cold draft dropping the minimum needle—and tried to erase the thermal trace of an open door, never realizing the digital logger recorded minute-by-minute curves! Better still, there was one crucial gap in Tuan's spotless gate-card alibi: the automated card reader only controlled the main road gate, whereas the low footbridge over the irrigation canal at the back of the campus stayed open until two-thirty for farm delivery carts—exactly three minutes' walk from Bay Three.",
+        "vi": "Vì sao kẻ trộm lại mất công đặt lại một chiếc nhiệt kế thủy tinh sau hai giờ mười lăm sáng? Bởi chính cô Mai đã đặt lại kim lúc năm giờ rưỡi, và người mở hé cánh cửa hông khi khiêng bốn chậu đất nặng ra ngoài lúc hai giờ mười lăm đã nhận ra gió lạnh làm kim cực tiểu tụt xuống — nên vội xóa dấu vết nhiệt độ của việc mở cửa, không ngờ chiếc máy đo số lưu đồ thị theo từng phút! Hơn nữa, trong chứng cứ thẻ cổng tưởng như hoàn hảo của Tuấn có một lỗ hổng chí mạng: đầu đọc thẻ tự động chỉ kiểm soát cổng chính ngoài mặt đường, trong khi cây cầu bộ hành thấp bắc qua mương thủy lợi phía sau khu nghiên cứu mở tới tận hai giờ rưỡi sáng cho xe chở vật tư nông trại — cách Gian Ba đúng ba phút đi bộ."
+      },
+      {
+        "en": "Turning calmly back toward Tuan, Dr. Mai did not point an accusing finger; she simply turned the small digital logger screen toward both men so the sharp V-shaped dip at 02:15 stood clearly in black pixels. 'Whoever carried those pots out the side door at two-fifteen remembered to touch the magnet to the glass thermometer before locking up,' she said evenly. 'Mr. Tam, did you touch the thermometer magnet during your eleven-forty round?' The guard shook his head emphatically—and Dr. Mai noticed Tuan's right hand tighten instantly around his jacket cuff, where a faint pale smudge of dried lime-bark dust clung near the seam.",
+        "vi": "Bình tĩnh quay lại nhìn Tuấn, tiến sĩ Mai không giơ tay chỉ mặt buộc tội; cô chỉ xoay màn hình máy ghi dữ liệu số nhỏ về phía cả hai người để đường tụt hình chữ V sắc nét ở mốc 02:15 hiện rõ bằng nét mực đen. 'Người khiêng mấy chậu lan qua cửa hông lúc hai giờ mười lăm đã nhớ đưa nam châm chỉnh lại nhiệt kế thủy ngân trước khi khóa cửa,' cô nói đều giọng. 'Bác Tâm, lúc đi tuần mười một giờ bốn mươi bác có chạm vào thanh nam châm nhiệt kế không?' Bác bảo vệ lắc đầu quầy quậy — và tiến sĩ Mai nhìn thấy bàn tay phải của Tuấn lập tức siết chặt lấy gấu tay áo khoác, nơi một vệt bụi vỏ thông vôi trắng mờ bám ngay sát đường chỉ."
+      },
+      {
+        "en": "Within ten minutes, faced with the timestamped thermal curve and the unwashed bark dust on his cuff, Tuan stopped insisting on his downtown seminar alibi. He admitted in a low, strained voice that a private commercial nursery had offered to fund his post-graduation lab expenses in exchange for early root cuttings from the university's hybrid stock—and he had planned to return the parent plants before Friday morning's greenhouse inspection after taking divisions off-site, assuming nobody would ever trace a gap between midnight and dawn.",
+        "vi": "Chỉ mười phút sau, trước đường cong nhiệt độ gắn mốc thời gian và vết bụi vỏ cây chưa kịp phủi trên cổ tay áo, Tuấn ngừng khăng khăng về chứng cứ dự hội thảo ngoài phố. Cậu thừa nhận bằng giọng trầm căng thẳng rằng một vườn ươm thương mại tư nhân đã đề nghị tài trợ chi phí phòng thí nghiệm sau tốt nghiệp để đổi lấy nhánh giâm sớm từ giống lan lai của trường — và cậu định đưa bốn chậu cây gốc quay lại trước buổi kiểm tra sáng thứ Sáu sau khi tách nhánh bên ngoài, đinh ninh chẳng ai lần ra được khoảng trống từ nửa đêm tới rạng sáng."
+      },
+      {
+        "en": "All four hybrid orchids were recovered safely inside sealed plastic crates in the trunk of a borrowed hatchback parked two streets behind the irrigation canal—chilled slightly by the night air, yet entirely intact. Before filing her brief factual report with the department chair, Dr. Mai reset both blue steel pins back onto the mercury surface one more time, reminding herself that careful instruments rarely lie when human stories grow too tidy.",
+        "vi": "Cả bốn chậu lan lai đều được thu hồi nguyên vẹn trong những thùng nhựa kín đặt ở cốp một chiếc xe nhỏ mượn tạm đỗ cách con mương thủy lợi hai dãy phố — hơi lạnh một chút vì khí đêm, nhưng hoàn toàn không hư hại. Trước khi gửi bản tường trình ngắn gọn, đúng sự thật lên trưởng khoa, tiến sĩ Mai lại đưa thanh nam châm kéo hai kim thép xanh sát xuống mặt thủy ngân thêm một lần nữa, tự nhủ rằng những thiết bị đo cẩn trọng hiếm khi nói dối mỗi khi lời kể của con người trở nên quá hoàn hảo."
+      }
+    ]
+  },
+  {
+    "id": "story-b2-mystery-4",
+    "category": "Truyện ngắn",
+    "title": "Footsteps on the Unfinished Pier",
+    "titleVi": "Bước chân trên cầu cảng dang dở",
+    "level": "B2",
+    "sourceType": "original",
+    "genre": "Hồi hộp · Điều tra công trình",
+    "topic": "An toàn kỹ thuật, Đạo đức xây dựng & Bản lĩnh nghề nghiệp",
+    "author": "Nguyên tác LookEng",
+    "sourceNote": "Truyện ngắn hồi hộp bối cảnh kỹ thuật xây dựng nguyên tác biên soạn riêng cho thư viện B2 của LookEng.",
+    "summary": "Một nữ kỹ sư kết cấu ra kiểm tra vết nứt chân chim trên đê chắn sóng đang thi công và phát hiện sự bất thường từ các mẫu xi măng nén cùng tiếng bước chân vội vã trong trạm đo thủy triều khóa kín.",
+    "keyVocab": [
+      { "word": "breakwater", "vi": "đê chắn sóng" },
+      { "word": "concrete curing", "vi": "quá trình bảo dưỡng bê tông" },
+      { "word": "specimen", "vi": "mẫu thử nghiệm" },
+      { "word": "compromised", "vi": "bị làm suy yếu, mất an toàn" },
+      { "word": "confrontation", "vi": "cuộc đối chất" },
+      { "word": "rebar", "vi": "thép cốt bê tông" }
+    ],
+    "paragraphs": [
+      {
+        "en": "Low morning mist clung to the steel pilings of Breakwater Pier Three when structural engineer Ha climbed out of the survey launch with her safety helmet tucked under one arm and a portable ultrasonic pulse tester slung across her shoulder. On paper, the newly poured eastern caisson—designed to shield small fishing trawlers from autumn northeast swells—had passed every strength benchmark two weeks ahead of schedule. Yet three days earlier, an anonymous dock welder had slipped a folded inspection photo under Ha's office door showing hairline spiderweb cracks spreading along the seaward face just above low-water mark.",
+        "vi": "Làn sương sớm mỏng bám quanh những hàng cọc thép của Cầu Cảng Chắn Sóng Số Ba khi kỹ sư kết cấu Hà bước từ xuồng khảo sát lên bờ, kẹp mũ bảo hộ dưới cánh tay và khoác chiếc máy đo xung siêu âm cầm tay ngang vai. Trên giấy tờ, khối trụ bê tông phía đông mới đổ — được thiết kế để che chắn cho tàu cá nhỏ khỏi sóng đông bắc mùa thu — đã vượt qua mọi chỉ tiêu cường độ sớm hơn tiến độ hai tuần. Thế nhưng ba ngày trước, một thợ hàn giấu tên ngoài bến đã nhét qua khe cửa văn phòng Hà tấm ảnh chụp vết nứt mạng nhện li ti lan dọc mặt hướng ra biển ngay phía trên ngấn nước ròng."
+      },
+      {
+        "en": "The construction site appeared deserted at six-twenty in the morning while coastal fog drifted across rows of stacked concrete tetrapods. Walking slowly along the damp timber catwalk toward the outer pier head, Ha ran her gloved fingers across the cured gray wall. To a casual eye, the pale concrete looked solid and clean—too clean, in fact, along a shallow horizontal patch near joint twelve, where fresh cement wash had been brushed hastily over older salt-stained concrete to disguise flaking edges.",
+        "vi": "Công trường lúc sáu giờ hai mươi sáng vắng lặng như tờ trong lúc sương biển trôi ngang qua những dãy khối bê tông bốn chân xếp chồng. Bước chậm rãi trên sàn gỗ ẩm hướng ra đầu cầu cảng ngoài khơi, Hà lướt đôi tay đeo găng dọc bức tường xám đã đông kết. Với con mắt người ngoài, lớp bê tông nhạt trông đặc chắc và sạch sẽ — thực ra là quá sạch ở một mảng vá ngang nông gần khe nối số mười hai, nơi ai đó đã quét vội lớp hồ xi măng mới đè lên mảng bê tông cũ dính muối hòng che đi các mép bong tróc."
+      },
+      {
+        "en": "Kneeling beside the patched seam, Ha coupled her ultrasonic transducer onto the damp face with conductive gel and watched the green waveform flicker across the small screen. Sound waves traveling through dense marine-grade concrete move swiftly and steadily; here, however, pulse velocity dropped sharply by nearly a quarter, signaling internal air pockets and poorly vibrated aggregate hidden behind a cosmetic skin. Worse still, when she turned back toward the concrete curing tank shed at the foot of the pier, she heard the distinct scrape of heavy boots hurrying across wet gravel behind the locked tide-gauge cabin.",
+        "vi": "Quỳ xuống bên khe nối vừa trát vá, Hà áp đầu dò siêu âm lên bề mặt ẩm bằng lớp gel dẫn sóng rồi nhìn dạng sóng xanh nhấp nháy trên màn hình nhỏ. Sóng âm truyền qua bê tông hàng hải đặc chắc sẽ chạy nhanh và ổn định; thế nhưng tại đây vận tốc xung tụt mạnh gần một phần tư, báo hiệu các túi khí rỗng bên trong và cốt liệu đầm chưa kỹ bị che giấu sau lớp vỏ trang điểm. Tệ hơn nữa, khi quay đầu nhìn về phía nhà bảo dưỡng mẫu bê tông ở chân cầu cảng, cô nghe rõ tiếng đế giày nặng nề vội vã cọ lên sỏi ướt phía sau trạm đo thủy triều đang khóa cửa."
+      },
+      {
+        "en": "Stepping swiftly back along the catwalk, Ha rounded the corrugated shed just in time to see the side latch of the curing-tank yard click shut—and a pale blue delivery van pull rapidly up the access ramp without headlights, disappearing behind the limestone quarry bend before she could read the plate. Pushing open the unlocked outer gate of the specimen yard, she knew immediately what someone had come to swap before morning inspectors arrived.",
+        "vi": "Bước nhanh quay lại dọc sàn gỗ, Hà vòng qua nhà tôn vừa kịp lúc thấy chốt cửa hông của sân ngâm mẫu kêu tách một tiếng — và một chiếc xe tải van giao hàng màu xanh nhạt phóng vội lên dốc ra không bật đèn pha, mất hút sau khúc cua mỏ đá vôi trước khi cô kịp đọc biển số. Đẩy cánh cổng ngoài chưa khóa của sân lưu mẫu, cô hiểu ngay có kẻ vừa quay lại đây để tráo thứ gì trước giờ đoàn kiểm định sáng tới."
+      },
+      {
+        "en": "Inside two shallow limewater baths sat thirty gray test cylinders cast during the pier pours—standard samples crushed in laboratory presses at seven and twenty-eight days to prove structural concrete met design grade. Every genuine batch cylinder carried a stamped copper tag pressed into wet concrete on pouring day, along with tiny natural shell fragments characteristic of the local river-sand supplier. Yet inside Tank Two, marked 'East Caisson — Pour 12,' sat six suspiciously smooth cylinders made with finer, darker crushed quarry dust whose copper tags were glued clumsily into shallow chiselled grooves rather than cast flush.",
+        "vi": "Trong hai bể nước vôi cạn đặt ba mươi ống mẫu thử hình trụ màu xám đúc trong các đợt đổ bê tông cầu cảng — những mẫu chuẩn dùng để nén kiểm tra trong phòng thí nghiệm ở mốc bảy ngày và hai mươi tám ngày nhằm chứng minh bê tông đạt mác thiết kế. Mỗi ống mẫu thật đều gắn thẻ đồng dập số ấn thẳng vào bê tông tươi ngay ngày đổ, cùng những mảnh vỏ sò vụn đặc trưng từ mỏ cát sông địa phương. Thế nhưng trong Bể Số Hai mang nhãn 'Trụ Đông — Đợt đổ 12' lại là sáu ống mẫu nhẵn bất thường đúc bằng bụi đá nghiền sẫm mịn hơn, với những thẻ đồng được dán vụng về vào rãnh đục nông thay vì đúc chìm phẳng mặt."
+      },
+      {
+        "en": "Someone had substituted high-strength lab cylinders from another project inside the curing tank so the twenty-eight-day crush test would pass smoothly while leaving weak, honeycombed concrete sitting directly in the path of autumn typhoon waves. As Ha photographed the tampered copper tags under morning light, heavy footsteps crunched along the main pier gravel behind her—not fleeing this time, but approaching steadily.",
+        "vi": "Có kẻ đã đánh tráo những ống mẫu cường độ cao lấy từ một công trình khác vào bể bảo dưỡng để bài nén mẫu hai mươi tám ngày trôi qua êm đẹp, bỏ mặc khối bê tông rỗng tổ ong yếu ớt nằm chắn ngay trước sóng bão mùa thu. Đúng lúc Hà chụp lại các thẻ đồng bị đục gắn lại dưới ánh sáng ban mai, tiếng bước chân nặng nề lạo xạo vang lên trên lớp sỏi cầu cảng phía sau lưng cô — lần này không bỏ chạy, mà tiến thẳng lại gần."
+      },
+      {
+        "en": "Turning smoothly while slipping her phone safely into her zippered vest pocket, Ha recognized Khanh, the site deputy manager, holding two styrofoam cups of black coffee and smiling too brightly against the chilly sea breeze. 'You are out remarkably early, Miss Ha,' Khanh called out easily, stepping between her and the tank rim as though casually admiring the sea. 'Site supervisor said Pour 12 passed ultrasonic checks already—no need to freeze out here before breakfast.'",
+        "vi": "Xoay người điềm tĩnh trong lúc cất gọn điện thoại vào túi áo bảo hộ có khóa kéo, Hà nhận ra Khánh, phó ban chỉ huy công trường, đang cầm hai cốc cà phê đen và nở nụ cười quá đỗi rạng rỡ giữa gió biển se lạnh. 'Kỹ sư Hà ra công trường sớm quá vậy,' Khánh lên tiếng tự nhiên, bước xen vào giữa cô và thành bể như thể tiện thể ngắm biển. 'Giám sát công trường báo Đợt 12 qua kiểm tra siêu âm hết rồi mà — việc gì phải đứng chịu rét ngoài này trước bữa sáng.'"
+      },
+      {
+        "en": "'Actually, I just finished scanning Joint 12 myself, Mr. Khanh,' Ha answered evenly, refusing to yield an inch of space beside the tank. 'And pulse velocity inside the caisson drops below marine threshold by twenty-five percent. Even more puzzling, the cylinders in Tank Two have glued copper tags and basalt dust instead of our river sand. Who drove the blue van out of the back gate ten minutes ago?'",
+        "vi": "'Thực ra tôi vừa tự quét xong Khe Nối 12 rồi, anh Khánh ạ,' Hà đáp đều giọng, không nhường một bước nào cạnh thành bể. 'Và vận tốc xung siêu âm trong thân trụ tụt dưới ngưỡng hàng hải tới hai mươi lăm phần trăm. Khó hiểu hơn nữa, các ống mẫu trong Bể Hai lại gắn thẻ đồng bằng keo và dùng mạt đá bazan thay vì cát sông của mình. Ai vừa lái chiếc xe tải van xanh ra khỏi cổng sau mười phút trước vậy?'"
+      },
+      {
+        "en": "Khanh's cheerful mask dropped in an instant, replaced by hard exhaustion around his eyes. Looking over his shoulder toward the empty quay, he lowered his voice almost to a whisper. 'Look at the calendar, Ha. Monsoon swell starts in three weeks. If we report failed core strength on East Caisson, the contractor gets fined two billion dong and our whole crew stays unpaid through Lunar New Year. Those patched voids are only near the outer skin—we already injected epoxy resin along the cracks yesterday.'",
+        "vi": "Vẻ tươi tỉnh trên mặt Khánh tắt ngấm ngay tức thì, nhường chỗ cho sự mệt mỏi căng thẳng quanh khóe mắt. Ngoái nhìn qua vai về phía cầu tàu vắng vẻ, anh hạ giọng gần như thì thầm. 'Cô nhìn lịch đi, Hà. Sóng gió mùa nổi lên trong ba tuần nữa rồi. Nếu báo cáo trụ Đông không đạt cường độ lõi, nhà thầu bị phạt hai tỷ đồng và cả đội công nhân coi như mất lương tới Tết. Mấy lỗ rỗng đó chỉ ở lớp vỏ ngoài thôi — hôm qua bọn tôi đã bơm keo epoxy bịt dọc vết nứt rồi.'"
+      },
+      {
+        "en": "'Epoxy cosmetics cannot hold rebar inside saltwater once a three-meter wave slams that corner,' Ha replied steadily, pulling out her digital ultrasonic log to show the internal void readings at forty centimeters deep. 'You don't protect a crew's wages by letting a breakwater collapse under the first November storm while trawlers shelter behind it. Either we drill honest core samples with the chief inspector at nine o'clock and rebuild the upper three meters properly, or I submit these photos and pulse logs straight to the Maritime Safety Board before noon.'",
+        "vi": "'Lớp keo trang điểm không thể giữ nổi cốt thép trong nước mặn một khi ngọn sóng cao ba mét đập thẳng vào góc trụ đó,' Hà đáp dứt khoát, rút nhật ký siêu âm điện tử chỉ rõ số đo lỗ rỗng nằm sâu tới bốn mươi phân bên trong. 'Anh không bảo vệ tiền lương của anh em công nhân bằng cách để đê chắn sóng sập ngay trận bão tháng Mười Một đầu tiên trong lúc tàu cá vào trú ẩn phía sau đâu. Hoặc là chín giờ sáng nay chúng ta khoan lõi đối chứng công khai trước trưởng đoàn giám sát và đổ lại chuẩn xác ba mét phần trên, hoặc tôi gửi thẳng bộ ảnh cùng dữ liệu xung này lên Ban An toàn Hàng hải trước buổi trưa.'"
+      },
+      {
+        "en": "For twenty tense seconds, only waves slapping softly against the lower concrete steps broke the silence between them. Seeing that neither flattery nor fear would move her from the specimen tank, Khanh let out a long, bitter breath and stared down at the black coffee cooling in his hands. By nine-thirty, drilling rigs were roaring over East Caisson under full supervision—costing the contractor three painful weeks of rework, yet ensuring that when October gales finally pounded Breakwater Pier Three, the concrete wall stood firm while sixty small fishing boats rode safely in its quiet lee.",
+        "vi": "Suốt hai mươi giây căng như dây đàn, chỉ còn tiếng sóng vỗ nhẹ vào bậc bê tông dưới thấp phá tan sự im lặng giữa hai người. Thấy cả lời ngọt nhạt lẫn nỗi lo sợ đều không lay chuyển được cô khỏi bể mẫu, Khánh thở hắt ra một hơi dài cay đắng rồi nhìn xuống cốc cà phê đen đang nguội dần trên tay. Đến chín giờ rưỡi sáng, giàn khoan lõi đã gầm vang trên Trụ Đông dưới sự giám sát đầy đủ — khiến nhà thầu mất ba tuần thi công lại đầy chật vật, nhưng bảo đảm rằng khi những cơn bão tháng Mười cuối cùng cũng ập vào Cầu Cảng Số Ba, bức tường bê tông vẫn đứng vững chãi trong lúc sáu mươi con tàu cá nhỏ neo đậu bình yên phía sau vùng khuất gió."
+      }
+    ]
+  },
+  {
+    "id": "story-b2-adv-2",
+    "category": "Truyện ngắn",
+    "title": "Beneath the Karst Sinkhole",
+    "titleVi": "Dưới hố sụt núi đá vôi",
+    "level": "B2",
+    "sourceType": "original",
+    "genre": "Phiêu lưu · Thám hiểm hang động",
+    "topic": "Thám hiểm địa chất, Ứng biến sinh tồn & Tin tưởng đồng đội",
+    "author": "Nguyên tác LookEng",
+    "sourceNote": "Truyện ngắn phiêu lưu thám hiểm hang động đá vôi miền Bắc nguyên tác biên soạn riêng cho thư viện B2 của LookEng.",
+    "summary": "Trong chuyến đo vẽ hang động đá vôi cuối mùa khô, một trận mưa nguồn bất ngờ làm ngập đoạn luồn thấp lối ra, buộc nữ địa chất và kỹ thuật viên dây phải tìm đường thoát theo dòng khí qua ống khói đá chưa từng khảo sát.",
+    "keyVocab": [
+      { "word": "sinkhole", "vi": "hố sụt địa chất" },
+      { "word": "barometric", "vi": "thuộc áp suất khí quyển" },
+      { "word": "crawlway", "vi": "ngách hang hẹp phải bò qua" },
+      { "word": "draft", "vi": "luồng gió lùa" },
+      { "word": "ascender", "vi": "thiết bị kẹp dây leo ngược" },
+      { "word": "submerged", "vi": "ngập chìm dưới nước" }
+    ],
+    "paragraphs": [
+      {
+        "en": "Two hundred meters beneath the forested limestone ridges of Cao Bang, darkness inside Hang Khau chamber held the cool, damp stillness of stone untouched by sunlight for ten thousand years. Geologist Yen balanced carefully on a slippery travertine ledge, shining her headlamp across pale calcite draperies while sketching cross-sections onto waterproof grid paper. Beside her, rope technician Cuong checked the tension on their bright orange static line anchored cleanly into two stainless bolts high above the dry gravel floor.",
+        "vi": "Hai trăm mét bên dưới những dãy núi đá vôi phủ rừng của Cao Bằng, bóng tối trong vòm hang Khâu giữ nguyên sự tĩnh mịch mát ẩm của khối đá chưa từng chạm ánh mặt trời suốt hàng vạn năm. Nhà địa chất Yến giữ thăng bằng cẩn thận trên gờ đá vôi trơn trượt, rọi đèn đội đầu qua những dải nhũ canxit trắng ngà trong lúc phác họa mặt cắt ngang lên tờ giấy kẻ ô chống nước. Bên cạnh cô, kỹ thuật viên dây thừng Cường kiểm tra lại độ căng của sợi dây tĩnh màu cam sáng neo chắc chắn vào hai bu-lông thép không gỉ đóng cao phía trên nền sỏi khô."
+      },
+      {
+        "en": "They had entered the cave system at seven-thirty in the morning under clear late-April skies, expecting to finish mapping the lower stream passage and climb back out to base camp well before four in the afternoon. According to provincial forecasts, seasonal showers were not due until Friday, leaving them a comfortable two-day window to complete the survey. Yet inside deep karst chambers, weather arrives silently through sound and water rather than clouds.",
+        "vi": "Họ đã xuống hệ thống hang từ bảy giờ rưỡi sáng dưới bầu trời cuối tháng Tư quang đãng, dự kiến hoàn tất việc đo vẽ đoạn suối ngầm tầng dưới rồi leo trở ra trạm chính từ rất sớm trước bốn giờ chiều. Theo dự báo khí tượng tỉnh, mưa đầu mùa tới thứ Sáu mới về, chừa ra khoảng thời gian hai ngày thong thả cho toàn bộ cuộc khảo sát. Thế nhưng sâu bên trong các khoang đá vôi lớn, thời tiết lại báo hiệu lặng lẽ bằng âm thanh và dòng nước chứ không qua mây trời."
+      },
+      {
+        "en": "At two-ten, while Yen was logging dip angles along a fractured limestone wall, Cuong raised one gloved hand sharply for silence. Far down the dark corridor behind them—where they had crawled forty meters through a low dry slot barely tall enough for a helmet—a faint, steady roar was building like an approaching freight train inside a tunnel. Within ninety seconds, cool misty air gusted past their lanterns, carrying the unmistakable earthy smell of fresh rainwater pouring off mountain slopes above.",
+        "vi": "Vào hai giờ mười phút, trong lúc Yến đang ghi góc nghiêng địa tầng dọc vách đá vôi nứt gãy, Cường bất ngờ giơ một bàn tay đeo găng ra hiệu giữ im lặng. Tít phía cuối hành lang tối sau lưng họ — nơi cả hai vừa phải bò suốt bốn mươi mét qua khe hẹp thấp chỉ vừa lọt chiếc mũ bảo hộ — một tiếng ầm ầm đều đặn đang lớn dần lên hệt như đoàn tàu chở hàng lao tới trong đường hầm. Chưa đầy chín mươi giây sau, luồng khí lạnh mang hơi sương thổi rít qua ánh đèn, kéo theo mùi đất ẩm nồng đặc trưng của nước mưa mới đổ ào từ các sườn núi bên trên."
+      },
+      {
+        "en": "'Flash storm on the upper plateau—runoff is pouring straight down the western sinkholes!' Cuong called calmly over the growing rumble, clipping their survey bags swiftly onto their harnesses. Hurrying back down to the lower crawlway, both explorers stopped short at the stone lip: muddy brown water already filled the narrow slot nearly to the ceiling, surging steadily upward inch by inch. Trying to dive forty meters blind through swirling silt inside a narrow rock tube meant near-certain entrapment.",
+        "vi": "'Mưa dông cục bộ trên cao nguyên rồi — nước mặt đang đổ thẳng xuống các hố sụt phía tây!' Cường gọi to nhưng vẫn giữ bình tĩnh át tiếng ầm mỗi lúc một lớn, nhanh tay móc gọn hai túi thiết bị đo vào đai an toàn. Vội vã quay lại cửa ngách luồn tầng dưới, cả hai nhà thám hiểm đứng sững bên mép đá: dòng nước nâu đục ngầu đã dâng kín gần chạm trần khe hẹp và tiếp tục cuồn cuộn nâng lên từng phân một. Lặn mù bốn mươi mét xuyên qua bùn xoáy trong một ống đá chật hẹp gần như đồng nghĩa với việc tự nhốt mình vào chỗ chết."
+      },
+      {
+        "en": "Water inside Hang Khau chamber could rise another three meters before draining through deeper sump passages—yet the main gallery curved dead-end into a tall cathedral dome twenty meters high. Sitting calmly on a high dry shelf above the rising brown pool, Yen resisted panic and checked her wrist altimeter's barometric pressure display. Over the past ten minutes, despite rising floodwater pushing air forward, pressure inside the dome had barely spiked—meaning the trapped cavern air was escaping upward somewhere above their heads.",
+        "vi": "Nước trong khoang hang Khâu hoàn toàn có thể dâng thêm ba mét nữa trước khi thoát qua các hầm ngầm sâu hơn — thế nhưng hành lang chính lại cụt dần vào một vòm hang lớn cao tới hai mươi mét. Ngồi bình tĩnh trên gờ đá cao khô ráo phía trên vũng nước nâu đang dâng, Yến kìm nỗi hoảng loạn và nhìn đồng hồ đo áp suất khí quyển đeo tay. Trong mười phút vừa qua, dù lũ dâng ép khí từ dưới lên, áp suất bên trong vòm hang hầu như không tăng vọt — chứng tỏ khối không khí trong hang đang thoát ra theo một lối nào đó phía trên đầu họ."
+      },
+      {
+        "en": "'Look for air movement, not wide tunnels,' Yen said steadily, striking a tiny puff of chalk dust from her climbing bag into the beam of her headlamp. At floor level, the white dust drifted sluggishly south; near the jagged eastern wall, however, tiny chalk motes swirled briskly upward toward a shadowed vertical chimney tucked behind two leaning calcite columns thirty feet overhead. Cuong flashed his powerful spot beam into the crack and spotted wet moss clinging high up the shaft—a sure sign of surface rain reaching an upper skylight.",
+        "vi": "'Tìm luồng gió chuyển động chứ đừng tìm đường hầm rộng,' Yến nói vững vàng rồi vỗ nhẹ một nhúm bụi phấn từ túi leo núi vào chùm sáng đèn đội đầu. Ở ngang tầm nền hang, đám bụi trắng trôi lờ đờ về hướng nam; thế nhưng sát vách đá lởm chởm phía đông, những hạt phấn nhỏ lại xoáy vù lên cao hướng về một ống khói đá thẳng đứng khuất sau hai cột nhũ nghiêng cách mặt đất chừng chín mét. Cường rọi luồng đèn pha mạnh vào khe nứt và bắt gặp đám rêu xanh ẩm bám tuốt phía trên thành ống — dấu hiệu chắc chắn của nước mưa mặt đất chạm tới một giếng trời tầng trên."
+      },
+      {
+        "en": "Reaching that chimney required a technical climb up twelve meters of slick, mud-coated limestone with zero existing anchors. While Yen monitored the rising water line below and kept watch for loose rockfall, Cuong tied in smoothly with two mechanical ascenders, placed removable spring cams carefully into solid horizontal cracks, and pulled himself steadily upward one foothold at a time. Twice his boot skidded across wet calcite film, leaving him hanging calmly on his cam placement while checking the rock resonance with a small brass hammer before committing weight.",
+        "vi": "Để chạm tới miệng ống khói ấy đòi hỏi một chặng leo kỹ thuật vượt mười hai mét vách đá vôi trơn bùn hoàn toàn chưa có điểm neo sẵn. Trong lúc Yến theo dõi mực nước dâng bên dưới và canh chừng đá rơi, Cường bình tĩnh buộc dây qua hai khóa kẹp leo ngược, gài từng chốt chặn cơ khí vào các khe ngang chắc chắn rồi kéo mình nhích lên từng bước một. Hai lần đế giày anh trượt trên lớp màng canxit ướt, buộc anh treo mình điềm tĩnh trên chốt chặn để gõ thử độ đặc của đá bằng chiếc búa đồng nhỏ trước khi dồn trọng lượng."
+      },
+      {
+        "en": "Twenty-five tense minutes later, a sharp whistle echoed down from the upper ledge: Cuong had reached a dry, narrow bedding plane wide enough for both of them, with a strong cool breeze blowing straight through from a vine-tangled karst sinkhole only forty meters away. Securing the bright orange line cleanly around a massive limestone pillar, he lowered the haul cord for Yen's survey packs before belaying her smoothly up the wet wall into the draft.",
+        "vi": "Hai mươi lăm phút căng thẳng trôi qua, một tiếng còi dứt khoát vọng xuống từ gờ đá tầng trên: Cường đã lên tới một lớp tầng đá ngang khô ráo đủ rộng cho cả hai, nơi luồng gió mát mạnh thổi thẳng từ một hố sụt phủ dây leo chỉ cách đó bốn mươi mét. Cố định chắc chắn sợi dây cam quanh một trụ đá vôi khổng lồ, anh thả dây kéo hai ba lô thiết bị của Yến lên trước rồi giữ dây bảo hiểm đưa cô vượt vách ướt lên thẳng luồng gió."
+      },
+      {
+        "en": "Crawling out through wet ferns into cool twilight rain fifteen minutes later, both mud-caked geologists found themselves standing in a shallow mossy depression half a kilometer uphill from their original entrance trail. Down below in the valley, the river roared muddy brown across boulders—yet back inside Yen's waterproof binder, every survey page and compass bearing from Hang Khau remained dry and intact, adding a newly discovered upper safety chimney to the province's karst map.",
+        "vi": "Chui qua đám dương xỉ ướt ra ngoài trời mưa chiều se lạnh mười lăm phút sau đó, cả hai nhà thám hiểm lấm lem bùn đất thấy mình đang đứng giữa một hõm rêu nông cách lối vào ban đầu nửa cây số lên phía sườn đồi. Dưới thung lũng sâu, dòng suối gầm réo cuộn phù sa nâu đỏ qua các tảng đá lớn — nhưng bên trong cuốn kẹp chống nước của Yến, từng trang bản vẽ địa chất và số đo la bàn từ hang Khâu vẫn khô ráo nguyên vẹn, bổ sung thêm một ống khói thoát hiểm tầng trên mới phát hiện vào bản đồ hang động của tỉnh."
+      }
+    ]
+  },
+  {
+    "id": "story-b2-speculative-2",
+    "category": "Truyện ngắn",
+    "title": "The Weather Broker of District Nine",
+    "titleVi": "Người môi giới thời tiết ở Quận Chín",
+    "level": "B2",
+    "sourceType": "original",
+    "genre": "Khoa học nhân văn · Tương lai gần",
+    "topic": "Công bằng khí hậu, Công nghệ điều tiết thời tiết & Quyền lợi cộng đồng",
+    "author": "Nguyên tác LookEng",
+    "sourceNote": "Truyện ngắn suy tưởng tương lai gần nguyên tác biên soạn riêng cho thư viện B2 của LookEng.",
+    "summary": "Tại một siêu đô thị tương lai gần nơi giấy phép gieo mây tạo mưa được đấu giá theo quận, một chuyên viên thẩm định bảo hiểm điều tra vì sao một vườn cây ăn quả sườn đồi liên tục nhận được những cơn mưa chiều không có trong lịch phân bổ.",
+    "keyVocab": [
+      { "word": "cloud seeding", "vi": "kỹ thuật gieo mây tạo mưa" },
+      { "word": "auction", "vi": "đấu giá" },
+      { "word": "precipitation", "vi": "lượng mưa, giáng thủy" },
+      { "word": "adjuster", "vi": "chuyên viên thẩm định bồi thường" },
+      { "word": "allocation", "vi": "sự phân bổ định mức" },
+      { "word": "unintended", "vi": "ngoài dự tính, không chủ ý" }
+    ],
+    "paragraphs": [
+      {
+        "en": "By 2042, the municipal Weather Exchange had turned summer rain into a line item as ordinary as electricity or water pressure. Every Tuesday morning, industrial parks, commercial solar farms, and high-value vegetable cooperatives bid electronically for silver-iodide cloud-seeding slots scheduled across the river basin. Districts that paid the clearing fee received steady afternoon showers calibrated to refill cooling towers or soften cracked topsoil; peripheral hillsides whose councils lacked surplus budgets waited beneath brassy, cloudless heat until monsoon currents arrived naturally.",
+        "vi": "Đến năm 2042, Sàn Giao dịch Thời tiết Thành phố đã biến những cơn mưa mùa hạ thành một khoản mục bình thường chẳng khác gì tiền điện hay áp lực nước máy. Cứ sáng thứ Ba hằng tuần, các khu công nghiệp, trang trại điện mặt trời thương mại và hợp tác xã rau quả giá trị cao lại đấu thầu điện tử để giành suất gieo mây i-ốt bạc dọc lưu vực sông. Quận nào đóng đủ phí điều phối sẽ đón những trận mưa rào buổi chiều được tính toán vừa vặn để cấp nước tháp giải nhiệt hay làm mềm lớp đất mặt nứt nẻ; những sườn đồi ngoại vi thiếu ngân sách dự phòng thì đành chờ dưới cái nắng gắt không mây cho tới khi gió mùa tự nhiên kéo về."
+      },
+      {
+        "en": "Han worked as a senior claim adjuster for Municipal Climate Assurance, inspecting crop losses and heat-index disputes along the dry eastern outskirts. Normally his tablet flagged droughts and wind damage, yet for three consecutive weeks an odd anomaly kept flashing red across his dashboard: seventeen hectares of old mango and pomelo orchards tucked into a limestone hollow of District Nine had received nineteen millimeters of crisp twilight drizzle every Friday despite zero paid precipitation permits anywhere near their grid square.",
+        "vi": "Hân làm chuyên viên thẩm định bồi thường cấp cao cho Công ty Bảo hiểm Khí hậu Đô thị, chuyên khảo sát thiệt hại mùa màng và tranh chấp chỉ số nhiệt dọc vùng ven phía đông khô hạn. Thông thường máy tính bảng của anh chỉ báo hạn hán hoặc thiệt hại gió lốc, thế nhưng suốt ba tuần liền một điểm bất thường kỳ lạ cứ nhấp nháy đỏ trên bảng điều khiển: mười bảy héc-ta vườn xoài và bưởi lâu năm nằm gọn trong thung lũng đá vôi thuộc Quận Chín đều đặn đón mười chín mi-li-mét mưa bụi chạng vạng mỗi thứ Sáu dù khu ô lưới ấy hoàn toàn không mua bất kỳ giấy phép tạo mưa nào."
+      },
+      {
+        "en": "Under municipal law, unauthorized weather diversion carried steep fines because condensing moisture prematurely over one valley supposedly starved downstream reservoirs bought by paying subscribers. Expecting to uncover an illegal backyard silver-iodide burner or a hacked drone relay, Han rode the elevated commuter rail out to District Nine on a dusty Friday afternoon with a portable atmospheric sampler clipped to his canvas pack.",
+        "vi": "Theo luật đô thị, hành vi điều hướng thời tiết trái phép bị phạt rất nặng vì làm ngưng tụ hơi ẩm sớm trên một thung lũng được cho là sẽ rút cạn nguồn nước của các hồ chứa hạ lưu do đơn vị trả tiền đấu giá sở hữu. Đinh ninh mình sắp phát hiện một lò đốt i-ốt bạc lậu sau vườn hay trạm tiếp sóng thiết bị bay không người lái bị bẻ khóa, Hân đi tàu điện trên cao ra Quận Chín vào một buổi chiều thứ Sáu đầy bụi cùng chiếc máy lấy mẫu khí quyển cầm tay kẹp trên ba lô vải."
+      },
+      {
+        "en": "Walking up the cracked concrete lane into the orchard cooperative, he expected guarded stares or locked sheds. Instead, he met sixty-year-old Mrs. Hue sitting calmly beside a solar-powered moisture gauge, peeling green pomelos with three teenage apprentices while warm evening wind rustled thick dark-green leaves overhead. When Han showed his municipal badge and explained the three weeks of unbilled Friday drizzle, Mrs. Hue neither flinched nor rushed to explain anything away.",
+        "vi": "Bước lên con đường bê tông nứt nẻ dẫn vào hợp tác xã nhà vườn, anh chuẩn bị tinh thần đối mặt những ánh nhìn dè chừng hay nhà kho khóa kín. Trái lại, anh gặp bà Huệ sáu mươi tuổi đang ngồi điềm tĩnh cạnh chiếc đồng hồ đo ẩm chạy pin mặt trời, gọt bưởi xanh cùng ba học việc trẻ trong lúc gió chiều ấm rì rào qua tán lá xanh thẫm phía trên. Khi Hân xuất trình thẻ thanh tra đô thị và giải thích về ba tuần mưa phùn thứ Sáu không nằm trong hóa đơn, bà Huệ chẳng hề giật mình hay vội vã thanh minh."
+      },
+      {
+        "en": "'Test the leaf dust yourself before you write a ticket, young man,' Mrs. Hue invited, gesturing toward the steep basalt ridge rising directly behind her trees. Following her gesture up the slope, Han ran his handheld particle analyzer through the drifting afternoon air. Zero silver-iodide traces registered on the screen—none of the metallic residue left behind by licensed seeding drones or commercial weather brokers.",
+        "vi": "'Cậu tự đo bụi trên lá trước khi lập biên bản đi đã,' bà Huệ mời, chỉ tay về phía sống núi đá bazan dốc đứng ngay sau rặng cây của bà. Lần theo hướng chỉ lên triền dốc, Hân đưa máy phân tích hạt cầm tay quét qua làn gió chiều đang thổi. Trên màn hình không hề hiện chút dấu vết i-ốt bạc nào — hoàn toàn vắng bóng dư lượng kim loại mà máy bay gieo mây được cấp phép hay giới môi giới thời tiết thương mại thường để lại."
+      },
+      {
+        "en": "What the sensors detected instead puzzled him far more: unusually cool, humid updrafts rising steadily off the orchard canopy precisely as late-afternoon thermal plumes pushed warm moist air eastward from District Four's industrial cooling towers—three kilometers away, where a wealthy logistics hub bought expensive Friday cloud-seeding contracts every week to keep warehouse roofs under thirty-four degrees! Because District Four cleared twenty hectares of hillside pine two years earlier for paved loading docks, its seeded rain clouds overshot the hot asphalt thermals and drifted sideways straight into District Nine's cool forested hollow, condensing cleanly over Mrs. Hue's unpruned shade trees.",
+        "vi": "Thứ cảm biến ghi nhận thay vào đó còn khiến anh kinh ngạc hơn nhiều: những luồng khí ẩm mát lạ thường bốc đều từ tán vườn cây đúng vào thời điểm cột khí nóng cuối chiều đẩy không khí ẩm ấm về phía đông từ các tháp giải nhiệt công nghiệp của Quận Bốn — cách đó ba cây số, nơi một trung tâm kho vận giàu có tuần nào cũng mua gói gieo mây thứ Sáu đắt đỏ để giữ nhiệt độ mái nhà kho dưới ba mươi bốn độ! Vì Quận Bốn đã chặt bỏ hai mươi héc-ta thông sườn đồi hai năm trước để làm bãi đỗ xe tải trải nhựa, những đám mây gieo hạt của họ bị luồng nhiệt nhựa đường hất văng quá đích rồi trôi dạt ngang vào thẳng thung lũng rợp bóng cây mát mẻ của Quận Chín, tự ngưng tụ gọn gàng trên tán cây rậm rạp nhà bà Huệ."
+      },
+      {
+        "en": "Checking the orchard's pruning records, Han discovered something quietly brilliant: Mrs. Hue and her neighbors had deliberately stopped cutting back wild canopy bamboo along the upper ridge and restored three shallow rainwater swales along the hillside terraces—turning their modest valley into a cool natural thermal pocket without touching a single drone or chemical canister. They were not stealing anyone's licensed cloud; they had simply built a landscape cool enough to catch what asphalt neighborhoods wasted.",
+        "vi": "Kiểm tra nhật ký tỉa cành của hợp tác xã, Hân phát hiện ra một điều tinh tế đến kinh ngạc: bà Huệ và các hộ xung quanh đã chủ động ngừng phát quang dải tre rừng dọc sống núi cao và khôi phục ba rãnh giữ nước mưa nông dọc các bậc thềm đồi — biến thung lũng khiêm tốn của mình thành một túi khí mát tự nhiên mà không chạm vào bất kỳ thiết bị bay hay bình hóa chất nào. Họ chẳng hề ăn cắp đám mây có bản quyền của ai; họ chỉ giữ cho mặt đất đủ mát để đón lấy thứ mà những khu phố trải nhựa tự đẩy đi lãng phí."
+      },
+      {
+        "en": "At five-twenty, right on schedule without a single broker's invoice, fine gray mist cooled the warm air above the mango crowns and fell softly across the leaves like silver thread. Standing beside Mrs. Hue under the bamboo eaves, Han opened his compliance tablet, deleted the violation draft, and typed a concise field classification under 'Unintended Urban-Canopy Condensation — Natural Microclimate Capture.' When District Four's logistics director called Monday demanding compensation for 'lost Friday rain,' Han calmly attached the aerial heat map—proving that you could buy clouds on an exchange, yet still lose them the moment you paved over every shade tree underneath.",
+        "vi": "Đến năm giờ hai mươi, đúng giờ như hẹn mà chẳng có lấy một tờ hóa đơn môi giới, màn sương mưa mịn màng làm dịu làn khí nóng trên ngọn xoài rồi rơi khẽ qua tán lá như những sợi tơ bạc. Đứng cạnh bà Huệ dưới mái hiên tre, Hân mở máy tính bảng kiểm tra, xóa bỏ bản nháp biên bản vi phạm rồi gõ dòng phân loại thực địa ngắn gọn vào mục 'Ngưng tụ tán đô thị ngoài dự kiến — Hấp thụ vi khí hậu tự nhiên.' Khi giám đốc kho vận Quận Bốn gọi điện vào thứ Hai đòi bồi thường khoản 'mưa thứ Sáu bị thất thoát', Hân điềm tĩnh đính kèm bản đồ nhiệt chụp từ trên cao — chứng minh rằng người ta có thể mua mây trên sàn giao dịch, nhưng vẫn đánh mất chúng ngay khoảnh khắc họ đổ nhựa đường đè lên từng bóng cây xanh bên dưới."
+      }
+    ]
+  },
+  {
+    "id": "story-b2-essay-2",
+    "category": "Bài luận mẫu",
+    "title": "Why We Mistake Friction for Failure",
+    "titleVi": "Vì sao ta thường nhầm lực cản với thất bại",
+    "level": "B2",
+    "sourceType": "original",
+    "genre": "Bài luận mẫu · Tư duy & Ngôn ngữ",
+    "topic": "Nỗ lực có chủ đích, Sức bền tinh thần & Học tập sâu",
+    "author": "Nguyên tác LookEng",
+    "sourceNote": "Bài luận mẫu trình độ B2 nguyên tác biên soạn riêng cho thư viện LookEng.",
+    "summary": "Bài tiểu luận trình độ B2 phân tích thói quen hiện đại hay đánh đồng sự khó khăn, chậm chạp ban đầu với việc thiếu năng lực, và lý giải vì sao 'lực cản hữu ích' mới là điều kiện tạo nên kỹ năng bền vững.",
+    "keyVocab": [
+      { "word": "friction", "vi": "lực cản, sự trắc trở cần vượt qua" },
+      { "word": "illusion of fluency", "vi": "ảo giác về sự thông thạo" },
+      { "word": "cognitive", "vi": "thuộc về nhận thức, tư duy" },
+      { "word": "shortcut", "vi": "đường tắt, lối đi nhanh" },
+      { "word": "retention", "vi": "khả năng ghi nhớ lâu dài" },
+      { "word": "discouraged", "vi": "nản lòng, chùn bước" }
+    ],
+    "paragraphs": [
+      {
+        "en": "Modern digital tools have trained us to treat smoothness as the clearest sign of quality. When an app loads instantaneously, a translation button delivers an entire paragraph in half a second, or a video explains a complex topic through effortless animations, we feel reassured that everything is working as intended. Conversely, the moment our mind stalls—when we struggle to recall an English verb mid-sentence, lose the thread of a demanding article, or wrestle awkwardly with an unfamiliar grammar pattern—we quickly conclude that either the method is flawed or we simply lack natural talent.",
+        "vi": "Những công cụ số hiện đại đã tập cho chúng ta thói quen coi sự trơn tru là dấu hiệu rõ ràng nhất của chất lượng. Khi một ứng dụng tải tức thì, nút dịch trả về cả đoạn văn trong nửa giây, hoặc một video giảng giải chủ đề phức tạp bằng đồ họa mượt mà, ta cảm thấy yên tâm rằng mọi thứ đang vận hành đúng hướng. Ngược lại, ngay khoảnh khắc đầu óc khựng lại — khi ta chật vật nhớ một động từ tiếng Anh giữa câu, mất dấu mạch ý trong bài đọc nặng ký hay lúng túng vật lộn với một cấu trúc ngữ pháp lạ — ta vội kết luận rằng hoặc phương pháp có vấn đề, hoặc đơn giản là mình thiếu năng khiếu bẩm sinh."
+      },
+      {
+        "en": "Yet learning research and everyday craftsmanship point to a stubbornly opposite truth: genuine mastery almost never feels effortless while it is being built. Cognitive psychologists refer to this paradox as 'desirable difficulty'—the productive friction that forces the brain to retrieve, compare, and reconstruct information rather than passively recognizing it on a bright screen. When you reread a clean summary three times until every line feels familiar, your confidence rises sharply, even though retention drops away within forty-eight hours. By contrast, closing the book and struggling to reconstruct two main arguments in broken sentences feels clumsy and slow, yet creates durable memory pathways.",
+        "vi": "Thế nhưng các nghiên cứu về việc học và thực tế rèn nghề hằng ngày lại chỉ ra một sự thật trái ngược đầy bướng bỉnh: sự tinh thông thực thụ hầu như không bao giờ mang lại cảm giác nhẹ nhàng ngay trong lúc đang hình thành. Các nhà tâm lý học nhận thức gọi nghịch lý này là 'độ khó đáng mong muốn' — thứ lực cản hữu ích buộc bộ não phải truy xuất, đối chiếu và tái cấu trúc thông tin thay vì chỉ nhận diện thụ động trên màn hình sáng. Khi bạn đọc đi đọc lại một bản tóm tắt gọn ghẽ ba lần cho tới lúc dòng nào cũng thấy quen mắt, sự tự tin tăng vọt, dù khả năng nhớ sâu rơi rụng chỉ trong bốn mươi tám giờ. Trái lại, gấp sách lại và chật vật dựng lại hai luận điểm chính bằng những câu văn còn gãy gọn mang lại cảm giác chậm chạp vụng về, nhưng lại tạo nên những đường dẫn ký ức bền vững."
+      },
+      {
+        "en": "In language acquisition especially, the gap between passive recognition and active control explains why so many learners feel unexpectedly discouraged around the intermediate plateau. At beginner level, every afternoon brings dramatic visible rewards: twenty new nouns, basic greetings, and simple past-tense stories unlock entire pages overnight. Once a learner crosses into B2 territory, however, progress shifts from collecting obvious pieces to refining judgment—sensing why 'heavy rain' sounds natural while 'strong rain' jars the ear, or noticing how a speaker's choice of modal verb softens disagreement without changing literal facts.",
+        "vi": "Đặc biệt trong việc tiếp thu ngoại ngữ, khoảng cách giữa khả năng nhận biết thụ động và làm chủ chủ động lý giải vì sao nhiều người học bỗng cảm thấy nản lòng khi bước vào vùng chững lại ở trình độ trung cấp. Ở bậc sơ cấp, chiều nào cũng mang lại phần thưởng thấy ngay trước mắt: hai mươi danh từ mới, vài câu chào cơ bản và những mẩu chuyện thì quá khứ đơn giản mở khóa cả trang sách chỉ sau một đêm. Nhưng khi người học bước sang địa hạt B2, sự tiến bộ chuyển từ việc nhặt thêm mảnh ghép rõ rệt sang tinh chỉnh cảm quan — nhận ra vì sao 'heavy rain' nghe tự nhiên còn 'strong rain' lại gợn tai, hay để ý cách người nói chọn động từ khuyết thiếu để làm dịu sự bất đồng mà không đổi sự thật khách quan."
+      },
+      {
+        "en": "Because subtle precision leaves fewer loud trophies along the way, learners frequently misread healthy cognitive friction as personal failure. Watching someone speak fluently in an interview or breeze through an unedited novel creates the illusion that skilled performers operate without hesitation. What remains invisible behind smooth delivery are thousands of unglamorous minutes spent pausing over an awkward paragraph, testing a half-remembered collocation out loud, and tolerating the mild embarrassment of getting a preposition slightly wrong twice before getting it right once.",
+        "vi": "Bởi sự chính xác tinh tế để lại ít chiến tích ồn ào hơn trên đường đi, người học rất dễ hiểu nhầm lực cản nhận thức lành mạnh thành thất bại cá nhân. Nhìn ai đó trả lời phỏng vấn trôi chảy hay lướt nhẹ qua một cuốn tiểu thuyết nguyên bản dễ tạo ra ảo tưởng rằng người giỏi vận hành mà không hề ngập ngừng. Thứ bị khuất lấp sau vẻ mượt mà ấy là hàng nghìn phút kém hào nhoáng dành cho việc khựng lại trước một đoạn văn khó nhằn, đọc thử thành tiếng một cụm từ nhớ mang máng và chấp nhận chút ngượng ngùng khi dùng lệch giới từ hai lần trước lúc dùng đúng được một lần."
+      },
+      {
+        "en": "The same misunderstanding shapes how we handle work and creative problems outside language study. Whenever an engineer, writer, or carpenter strips away every piece of friction in search of immediate speed, they often strip away the very feedback signals that prevent careless errors. A quick automated shortcut hides small alignment flaws or logical leaps until someone else inherits the finished mess. Slowing down just enough to feel resistance—checking why two ideas contradict each other, or rewriting a stiff opening paragraph three different ways—is not wasted effort; it is the exact mechanism through which judgment sharpens.",
+        "vi": "Chính sự hiểu nhầm ấy cũng định hình cách ta xử lý công việc và các bài toán sáng tạo ngoài việc học ngoại ngữ. Bất cứ khi nào một kỹ sư, cây viết hay người thợ mộc gạt bỏ mọi lực cản chỉ để chạy theo tốc độ tức thì, họ thường gạt luôn cả những tín hiệu phản hồi giúp ngăn chặn sai sót cẩu thả. Một lối tắt tự động hóa nhanh gọn dễ che giấu lỗi căn chỉnh nhỏ hay những bước nhảy cóc về logic cho tới khi người khác lãnh trọn mớ hỗn độn thành phẩm. Chậm lại vừa đủ để cảm nhận sức nặng — tự hỏi vì sao hai ý kiến mâu thuẫn với nhau, hoặc viết lại đoạn mở đầu còn cứng theo ba cách khác nhau — không phải công sức bỏ đi; đó chính là cơ chế trực tiếp mài sắc khả năng phán đoán."
+      },
+      {
+        "en": "Of course, praising difficulty blindly would be just as misleading as chasing effortless shortcuts. Not every struggle produces growth; grinding through texts far beyond one's vocabulary range without context or feedback merely breeds exhaustion and resentment. Productive friction has clear boundaries: it stretches existing ability by one deliberate step while leaving enough foothold to observe patterns, verify guesses, and see why one phrasing works better than another.",
+        "vi": "Tất nhiên, ca ngợi sự khó khăn một cách mù quáng cũng sai lầm chẳng kém việc chạy theo lối tắt nhàn nhã. Không phải sự vật lộn nào cũng tạo ra trưởng thành; cố cày qua những văn bản vượt quá xa tầm từ vựng mà thiếu ngữ cảnh lẫn phản hồi chỉ sinh ra kiệt sức và chán ghét. Lực cản hữu ích có ranh giới rõ ràng: nó kéo giãn năng lực hiện có thêm một bước có chủ đích trong khi vẫn chừa đủ điểm tựa để quan sát quy luật, kiểm chứng phỏng đoán và thấy vì sao cách diễn đạt này đắt giá hơn cách kia."
+      },
+      {
+        "en": "Learning to distinguish useless confusion from productive friction changes our emotional stamina immediately. Instead of closing a challenging story the moment we encounter six unfamiliar expressions on one page, we recognize that mild resistance as the exact feeling of muscles adapting to heavier weight. Pausing to look up a single key phrase in context, reading a complex sentence twice to trace its hidden hinge, or waiting ten seconds before peeking at the translation turns frustration into deliberate craft.",
+        "vi": "Học cách phân biệt giữa sự rối rắm vô ích và lực cản sinh trưởng làm thay đổi sức bền tinh thần của ta ngay lập tức. Thay vì gấp vội một truyện đọc thử thách ngay khi gặp sáu cụm từ lạ trên cùng một trang, ta nhận ra cảm giác nặng nhọc nhẹ ấy chính là dấu hiệu cơ bắp đang thích nghi với mức tạ cao hơn. Dừng lại tra một cụm từ chốt trong ngữ cảnh, đọc lại một câu phức hai lượt để lần ra khớp nối ẩn bên trong, hay chờ mười giây trước khi liếc sang bản dịch sẽ biến nỗi sốt ruột thành tay nghề có chủ ý."
+      },
+      {
+        "en": "In the end, fluency—whether in English, music, or thoughtful decision-making—is not the absence of friction, nor the ability to glide cleanly past every obstacle without thinking. It is the quiet composure earned by meeting difficulty often enough that slowness no longer frightens us into quitting before the pattern becomes clear.",
+        "vi": "Sau cùng, sự thành thạo — dù trong tiếng Anh, âm nhạc hay khả năng ra quyết định chín chắn — không phải là trạng thái vắng bóng mọi lực cản, cũng chẳng phải năng lực lướt qua mọi trở ngại mà không cần suy nghĩ. Đó là sự điềm tĩnh lặng lẽ có được nhờ đối diện với cái khó đủ nhiều lần để sự chậm chạp không còn dọa ta bỏ cuộc ngay trước khi quy luật kịp hiện ra rõ ràng."
+      }
+    ]
+  }
+]

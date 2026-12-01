@@ -1,0 +1,1221 @@
+{
+  "74": {
+    "id": "74",
+    "titleEn": "Uses of the Pronoun 'It'",
+    "titleVi": "Cách sử dụng đại từ 'It'",
+    "category": "Từ loại",
+    "level": "A2-B2",
+    "summary": "Đại từ 'It' không chỉ dùng để thay thế cho danh từ số ít chỉ vật, sự việc hay con vật, mà còn giữ nhiều vai trò ngữ pháp quan trọng trong tiếng Anh: làm chủ ngữ giả (chỉ thời tiết, thời gian, khoảng cách), chủ ngữ hình thức thay thế cho cụm 'to V / that-clause', tân ngữ giả và cấu trúc câu chẻ nhấn mạnh.",
+    "signals": [
+      "Thay thế danh từ số ít chỉ đồ vật, khái niệm, sự việc hoặc động vật/em bé (khi không rõ giới tính)",
+      "Chủ ngữ giả (Dummy It): It is + thời tiết / giờ giấc / ngày tháng / khoảng cách",
+      "Chủ ngữ hình thức: It is + Adj + (for/of sb) + to V  |  It takes + sb + thời gian + to V",
+      "Tân ngữ giả: find / think / consider / make + it + Adj + to V / that-clause",
+      "Câu chẻ nhấn mạnh (Cleft sentence): It is/was + thành phần nhấn mạnh + that/who + ..."
+    ],
+    "sections": [
+      {
+        "heading": "1. Đại từ 'It' thay thế cho danh từ số ít và cả một mệnh đề",
+        "body": "'It' là đại từ nhân xưng ngôi thứ ba số ít dùng thay cho một đồ vật, sự việc, ý tưởng, hoặc một con vật/đứa trẻ khi không cần nêu giới tính. Ngoài ra, 'it' có thể thay cho toàn bộ nội dung của mệnh đề hoặc hành động vừa nhắc đến ở vế trước.",
+        "formulas": [
+          "Danh từ số ít đã xác định → thay bằng 'it' (tân ngữ cũng là 'it'; sở hữu là 'its')",
+          "Cả mệnh đề/tình huống trước đó → thay bằng 'it' (He failed the test, and it surprised everyone.)"
+        ],
+        "examples": [
+          {
+            "en": "I bought a new dictionary yesterday, and I use it every morning.",
+            "vi": "Hôm qua tôi mua một quyển từ điển mới và tôi dùng nó mỗi sáng."
+          },
+          {
+            "en": "She forgot to lock the front door, which was careless — don't mention it to Dad.",
+            "vi": "Cô ấy quên khóa cửa trước, thật bất cẩn — đừng nhắc chuyện đó với bố nhé."
+          },
+          {
+            "en": "Look at that little puppy! It is sleeping peacefully on the mat.",
+            "vi": "Hãy nhìn chú cún con kia kìa! Nó đang ngủ ngon lành trên tấm thảm."
+          }
+        ],
+        "commonMistakes": [
+          "Nhầm 'it' (thay cho vật cụ thể đã xác định) với 'one' (thay cho một vật bất kỳ cùng loại): 'I lost my pen, so I need to buy a new one' (không dùng 'buy it').",
+          "Dùng 'it' để thay thế cho danh từ số nhiều: 'I like these shoes; it is comfortable' → đúng: 'they are comfortable'."
+        ]
+      },
+      {
+        "heading": "2. Chủ ngữ giả (Dummy 'It') chỉ thời tiết, thời gian, khoảng cách",
+        "body": "Khác với tiếng Việt có thể nói trực tiếp 'Trời đang mưa' hay 'Bây giờ là 8 giờ', câu tiếng Anh bắt buộc phải có chủ ngữ. Khi nói về thời tiết, nhiệt độ, giờ giấc, ngày tháng hoặc khoảng cách, ta dùng 'It' làm chủ ngữ giả (không dịch là 'nó').",
+        "formulas": [
+          "Thời tiết / Nhiệt độ: It is sunny / raining / 28 degrees Celsius today.",
+          "Thời gian / Ngày tháng: It is 7:30 a.m. / It is Friday / It is May 10th.",
+          "Khoảng cách: It is + khoảng cách + (from A to B) → It is 3 kilometers from here to the station."
+        ],
+        "examples": [
+          {
+            "en": "It takes me fifteen minutes to cycle to school because it is only three kilometers away.",
+            "vi": "Tôi mất mười lăm phút đạp xe đến trường vì trường chỉ cách đây ba ki-lô-mét."
+          },
+          {
+            "en": "It was freezing cold last night, so we stayed indoors.",
+            "vi": "Đêm qua trời lạnh cóng nên chúng tôi ở trong nhà."
+          }
+        ],
+        "commonMistakes": [
+          "Lược bỏ chủ ngữ giả 'It': 'Is raining outside' → đúng: 'It is raining outside'.",
+          "Nhầm 'It is' với 'There is' khi nói về sự tồn tại: 'It is a bank near my house' → đúng: 'There is a bank near my house'."
+        ]
+      },
+      {
+        "heading": "3. Chủ ngữ hình thức và Tân ngữ giả (Preparatory 'It')",
+        "body": "Khi chủ ngữ thật là một cụm động từ nguyên mẫu (to V), V-ing hoặc một mệnh đề (that...), câu sẽ nặng đầu nếu đặt cả cụm đó ở đầu câu. Tiếng Anh đưa 'It' lên đầu làm chủ ngữ hình thức và đẩy phần nội dung chính ra sau. Tương tự, sau các động từ như 'find, think, consider, make', ta dùng 'it' làm tân ngữ giả trước tính từ rồi mới đến 'to V'.",
+        "formulas": [
+          "It + be + Adj + (for sb) + to V (tính chất sự việc: important, difficult, necessary)",
+          "It + be + Adj + of sb + to V (nhận xét tính cách/hành vi: kind, generous, rude, careless)",
+          "It + takes/took + (sb) + khoảng thời gian + to V (mất bao lâu để làm gì)",
+          "It is no use / no good + V-ing (vô ích khi làm gì)",
+          "S + find / think / make + it + Adj + to V / that-clause"
+        ],
+        "examples": [
+          {
+            "en": "It is very kind of you to help me carry these heavy boxes.",
+            "vi": "Bạn thật tốt bụng khi giúp tôi khuân những chiếc hộp nặng này."
+          },
+          {
+            "en": "Many learners find it challenging to memorize irregular verbs at first.",
+            "vi": "Nhiều người học thấy việc ghi nhớ động từ bất quy tắc lúc đầu khá thử thách."
+          },
+          {
+            "en": "It is no use worrying about things you cannot control.",
+            "vi": "Lo lắng về những điều bạn không thể kiểm soát thì cũng vô ích thôi."
+          }
+        ],
+        "commonMistakes": [
+          "Quên tân ngữ giả 'it' sau 'find / make / think': 'I find difficult to wake up early' → đúng: 'I find it difficult to wake up early'.",
+          "Lặp lại tân ngữ ở cuối câu chủ ngữ hình thức: 'English is easy to learn it' hoặc 'It is easy to learn English it' → đúng: 'It is easy to learn English'."
+        ]
+      },
+      {
+        "heading": "4. 'It' trong câu chẻ nhấn mạnh (Cleft Sentences)",
+        "body": "Để nhấn mạnh chủ ngữ, tân ngữ hoặc trạng ngữ trong câu, ta dùng cấu trúc câu chẻ bắt đầu bằng 'It is / It was'. Động từ sau 'It' luôn chia số ít ('is / was') bất kể thành phần được nhấn mạnh là số ít hay số nhiều.",
+        "formulas": [
+          "It is / was + thành phần cần nhấn mạnh + that / who + phần còn lại của câu"
+        ],
+        "examples": [
+          {
+            "en": "It was my older sister who taught me how to ride a bicycle.",
+            "vi": "Chính chị gái tôi là người đã dạy tôi cách đi xe đạp."
+          },
+          {
+            "en": "It is regular practice that leads to fluency in speaking.",
+            "vi": "Chính việc luyện tập đều đặn mới dẫn đến sự lưu loát khi nói."
+          }
+        ],
+        "commonMistakes": [
+          "Chia động từ 'are/were' theo danh từ số nhiều đứng sau trong câu chẻ: 'It were my parents who supported me' → đúng: 'It was my parents who supported me'."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Phân biệt 'It is + Adj + for sb + to V' (nhận xét tính chất hành động: easy, hard, essential) với 'It is + Adj + of sb + to V' (khen/chê tính cách con người: polite, wise, silly, brave).",
+      "Phân biệt 'It's' (viết tắt của 'it is' hoặc 'it has') với tính từ sở hữu 'its' (của nó — KHÔNG có dấu nháy đơn: 'The cat licked its paws').",
+      "Trong cấu trúc 'It takes + sb + thời gian + to V', động từ theo sau luôn là 'to V'; ngược lại, nếu dùng chủ ngữ người với 'spend', ta viết 'S + spend + thời gian + V-ing' ('It took me an hour to read' = 'I spent an hour reading')."
+    ],
+    "comparisonTable": {
+      "leftLabel": "It is / It was (Chủ ngữ giả & Hình thức)",
+      "rightLabel": "There is / There are (Chỉ sự tồn tại)",
+      "rows": [
+        {
+          "aspect": "Mục đích sử dụng",
+          "left": "Nói về thời tiết, giờ giấc, khoảng cách, hoặc dẫn nhập 'to V / that'",
+          "right": "Giới thiệu sự tồn tại/xuất hiện của người hoặc vật ở đâu đó"
+        },
+        {
+          "aspect": "Thành phần theo sau",
+          "left": "Tính từ, giờ giấc, khoảng cách, cụm thời gian + to V",
+          "right": "Cụm danh từ (a book, two parks, some water)"
+        },
+        {
+          "aspect": "Chia động từ",
+          "left": "Luôn chia số ít (It is / It was)",
+          "right": "Chia theo danh từ đứng sau (There is a pen / There are two pens)"
+        },
+        {
+          "aspect": "Ví dụ",
+          "left": "It is very foggy near the river this morning.",
+          "right": "There is thick fog near the river this morning."
+        }
+      ]
+    },
+    "relatedTopics": [4, 76, 94],
+    "exercises": [
+      {
+        "id": "pos-74-ex1",
+        "type": "multiple-choice",
+        "question": "Many students find ________ useful to review flashcards for ten minutes before bed.",
+        "options": ["it", "that", "there", "them"],
+        "answer": "it",
+        "explanation": "Cấu trúc tân ngữ giả bắt buộc dùng 'it': 'find + it + Adj + to V'. Các từ 'that', 'there', 'them' không dùng làm tân ngữ hình thức thay cho cụm 'to review flashcards...'."
+      },
+      {
+        "id": "pos-74-ex2",
+        "type": "multiple-choice",
+        "question": "It was very generous ________ your neighbors to share fresh fruit from their garden.",
+        "options": ["for", "of", "to", "with"],
+        "answer": "of",
+        "explanation": "'Generous' (hào phóng) là tính từ nhận xét tính cách/phẩm chất của con người nên phải dùng cấu trúc 'It is/was + Adj + of sb + to V'. 'for' dùng với tính từ chỉ tính chất sự việc (như important, difficult), còn 'to' và 'with' sai cấu trúc."
+      },
+      {
+        "id": "pos-74-ex3",
+        "type": "multiple-choice",
+        "question": "________ is a small bookshop right across from our high school.",
+        "options": ["It", "There", "This", "That"],
+        "answer": "There",
+        "explanation": "Câu giới thiệu sự tồn tại của một hiệu sách ở một địa điểm ('a small bookshop across from...') phải dùng 'There is'. 'It' chỉ dùng làm chủ ngữ giả cho thời tiết/giờ/khoảng cách hoặc thay cho vật đã biết, còn 'This/That' phải trỏ vào vật đang chỉ trực tiếp."
+      },
+      {
+        "id": "pos-74-ex4",
+        "type": "fill-blank",
+        "question": "The company announced ________ (it's / its) new recycling program this morning.",
+        "answer": "its",
+        "explanation": "Trước cụm danh từ 'new recycling program' cần tính từ sở hữu 'its' (của nó). 'it's' là dạng viết tắt của 'it is' hoặc 'it has' nên sai ngữ pháp ở vị trí này."
+      },
+      {
+        "id": "pos-74-ex5",
+        "type": "fill-blank",
+        "question": "It was the volunteers who ________ (organize) the charity book fair last weekend.",
+        "answer": "organized",
+        "explanation": "Cấu trúc câu chẻ quá khứ ('It was...') kết hợp mốc thời gian 'last weekend' nên động từ chính chia quá khứ đơn 'organized' (không dùng hiện tại 'organize')."
+      },
+      {
+        "id": "pos-74-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["walk", "It", "to", "twenty", "takes", "minutes", "about", "the", "to", "station"],
+        "answer": "It takes about twenty minutes to walk to the station",
+        "explanation": "Áp dụng mẫu 'It takes + khoảng thời gian (about twenty minutes) + to V (to walk to the station)'."
+      }
+    ]
+  },
+  "76": {
+    "id": "76",
+    "titleEn": "Comprehensive Guide to Prepositions",
+    "titleVi": "Tổng hợp giới từ",
+    "category": "Từ loại",
+    "level": "A2-C1",
+    "summary": "Giới từ (Prepositions) kết nối danh từ, đại từ hoặc V-ing với phần còn lại của câu để biểu thị thời gian, vị trí, phương hướng, phương tiện, nguyên nhân hoặc mối quan hệ cố định với động từ/tính từ. Nắm vững các cặp giới từ dễ nhầm giúp câu văn tự nhiên và chính xác.",
+    "signals": [
+      "Sau bất kỳ giới từ nào (in, on, at, for, by, despite, to khi là giới từ...) chỉ dùng Noun / Pronoun(tân ngữ) / V-ing",
+      "Thời gian: by (trước/muộn nhất là) ≠ until (kéo dài liên tục tới); during (+ N) ≠ for (+ khoảng thời gian)",
+      "Vị trí & Chuyển động: between (2 đối tượng) ≠ among (từ 3 trở lên); across (băng qua bề mặt) ≠ through (xuyên qua không gian 3D)",
+      "Nguyên nhân & Nhượng bộ: because of / due to (+ N/V-ing); despite / in spite of (+ N/V-ing)"
+    ],
+    "sections": [
+      {
+        "heading": "1. Giới từ chỉ thời gian mở rộng: By, Until, During, For, Since, Within",
+        "body": "Ngoài bộ ba cơ bản in/on/at, các giới từ thời gian nâng cao quy định rõ mốc bắt đầu, khoảng kéo dài hay hạn chót. 'By + mốc thời gian' nhấn mạnh hành động hoàn thành tại hoặc trước mốc đó (hạn chót). 'Until / Till + mốc thời gian' nhấn mạnh trạng thái/hành động diễn ra liên tục cho đến mốc đó mới dừng. 'During + danh từ/sự kiện' trả lời 'trong suốt dịp nào', còn 'For + khoảng thời gian' trả lời 'trong bao lâu'.",
+        "formulas": [
+          "by + mốc thời gian = muộn nhất là vào lúc... (Submit the report by Friday.)",
+          "until + mốc thời gian = kéo dài liên tục cho tới lúc... (Stay here until 5 p.m.)",
+          "during + Noun (during the summer, during the meeting)  ≠  for + số lượng thời gian (for two weeks)"
+        ],
+        "examples": [
+          {
+            "en": "Please finish your registration by 5 p.m. today; the office remains open until 6 p.m.",
+            "vi": "Vui lòng hoàn tất đăng ký trước 5 giờ chiều nay; văn phòng vẫn mở cửa đến 6 giờ chiều."
+          },
+          {
+            "en": "Nobody used their phones during the two-hour exam.",
+            "vi": "Không ai sử dụng điện thoại trong suốt kỳ thi kéo dài hai tiếng."
+          },
+          {
+            "en": "He has lived in Da Nang for five years since 2021.",
+            "vi": "Anh ấy đã sống ở Đà Nẵng được năm năm kể từ năm 2021."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'during' với mệnh đề (S + V): 'During I was eating' → đúng: 'While I was eating' hoặc 'During the meal'.",
+          "Nhầm 'until' với 'by': 'You must return the book until Monday' → đúng: 'by Monday' (hạn chót để trả)."
+        ]
+      },
+      {
+        "heading": "2. Giới từ chỉ vị trí và hướng chuyển động",
+        "body": "Nhóm giới từ không gian phân biệt trạng thái tĩnh và hướng di chuyển. 'Between' dùng khi đối tượng ở giữa hai mốc tách biệt (hoặc các mốc rõ ràng), còn 'among' dùng khi nằm lẫn trong một đám đông/nhóm từ 3 trở lên. 'Across' là đi ngang qua bề mặt phẳng (bãi cỏ, con đường, dòng sông), còn 'through' là đi xuyên qua không gian bao quanh ba chiều (đường hầm, khu rừng, đám đông).",
+        "formulas": [
+          "between A and B (2 bên rõ rệt)  ≠  among + N số nhiều (trong số nhiều đối tượng)",
+          "across (băng qua bề mặt: across the street)  ≠  through (xuyên qua bên trong: through the tunnel)",
+          "into (vào trong: walk into the room)  ≠  out of (ra khỏi) | onto (lên trên bề mặt)"
+        ],
+        "examples": [
+          {
+            "en": "We walked through the pine forest and then crossed the bridge across the river.",
+            "vi": "Chúng tôi đi xuyên qua rừng thông rồi đi qua cây cầu bắc ngang con sông."
+          },
+          {
+            "en": "The small café is hidden between a bakery and a flower shop.",
+            "vi": "Quán cà phê nhỏ nằm nép giữa một tiệm bánh và một tiệm hoa."
+          }
+        ],
+        "commonMistakes": [
+          "Nhầm 'above / over' (cao hơn, không chạm hoặc phủ qua) với 'on' (tiếp xúc trực tiếp trên bề mặt).",
+          "Dùng 'in' cho động từ chuyển động thay vì 'into': 'He jumped in the pool' → chuẩn viết: 'He jumped into the pool'."
+        ]
+      },
+      {
+        "heading": "3. Giới từ chỉ phương tiện, nguyên nhân và nhượng bộ",
+        "body": "Khi nói về phương tiện đi lại chung chung không có mạo từ hay từ hạn định, dùng 'by' (by bus, by train, by air — ngoại lệ: on foot). Nếu có từ hạn định (a, the, my), dùng 'in' cho xe nhỏ (in my car, in a taxi) và 'on' cho phương tiện công cộng/xe hai bánh (on the bus, on my bike). Để diễn đạt nguyên nhân và nhượng bộ, giới từ 'because of, due to, despite, in spite of' bắt buộc đi với cụm danh từ hoặc V-ing.",
+        "formulas": [
+          "by + phương tiện (không có a/the/my): by bus, by plane, by email  |  on foot (đi bộ)",
+          "by + tác nhân (bị động): written by Lan  ≠  with + công cụ/vật dụng: cut with a knife",
+          "because of / due to / owing to + Noun / V-ing  |  despite / in spite of + Noun / V-ing"
+        ],
+        "examples": [
+          {
+            "en": "Due to the heavy fog, several flights were delayed this morning.",
+            "vi": "Do sương mù dày đặc, một vài chuyến bay sáng nay đã bị hoãn."
+          },
+          {
+            "en": "She prefers going to work by metro rather than driving in heavy traffic.",
+            "vi": "Cô ấy thích đi làm bằng tàu điện ngầm hơn là lái xe giữa dòng xe đông đúc."
+          }
+        ],
+        "commonMistakes": [
+          "Viết 'despite of' → SAI. Chỉ có hai dạng đúng là 'despite + N/V-ing' hoặc 'in spite of + N/V-ing'.",
+          "Dùng 'by' cho công cụ cầm tay: 'He opened the box by a key' → đúng: 'with a key'."
+        ]
+      },
+      {
+        "heading": "4. Cụm Động từ / Tính từ + Giới từ cố định",
+        "body": "Nhiều động từ và tính từ tiếng Anh luôn đi kèm một giới từ cố định. Đặc biệt, khi động từ đứng sau các cụm có 'to' mang bản chất là giới từ (như look forward to, be used to, object to, be committed to), động từ đó phải ở dạng V-ing chứ không phải nguyên mẫu.",
+        "formulas": [
+          "Động từ + giới từ: depend on, insist on, apologize to sb for sth, prevent sb from V-ing",
+          "Tính từ + giới từ: interested in, good/bad at, proud of, responsible for, familiar with",
+          "Cụm kết thúc bằng giới từ 'to' + V-ing: look forward to, be/get used to, be accustomed to"
+        ],
+        "examples": [
+          {
+            "en": "I am really looking forward to visiting Hoi An next month.",
+            "vi": "Tôi đang rất mong chờ được đến thăm Hội An vào tháng tới."
+          },
+          {
+            "en": "Parents are responsible for guiding their children's reading habits.",
+            "vi": "Cha mẹ chịu trách nhiệm định hướng thói quen đọc sách cho con cái."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng V0 sau giới từ 'to': 'I look forward to hear from you' → đúng: 'I look forward to hearing from you'."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Một số ngoại động từ trong tiếng Anh KHÔNG đi với giới từ (dù tiếng Việt dịch có chữ 'về / với / vào'): 'discuss' (không dùng discuss about), 'enter' (vào phòng: enter the room, không dùng enter into), 'marry' (marry someone, không dùng marry with), 'approach' (approach the gate), 'attend' (attend a meeting).",
+      "Phân biệt 'made of' (nhìn vẫn thấy chất liệu gốc: a table made of wood) với 'made from' (chất liệu đã biến đổi hoàn toàn: paper made from wood, wine made from grapes).",
+      "Phân biệt 'arrive at' (địa điểm nhỏ: at the airport/station) với 'arrive in' (thành phố, quốc gia: in Vietnam); riêng 'home / here / there' không dùng giới từ (arrive home)."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Giới từ (+ Cụm danh từ / V-ing)",
+      "rightLabel": "Liên từ (+ Mệnh đề S + V)",
+      "rows": [
+        {
+          "aspect": "Chỉ nguyên nhân",
+          "left": "because of / due to (because of the rain)",
+          "right": "because / since (because it rained)"
+        },
+        {
+          "aspect": "Chỉ nhượng bộ",
+          "left": "despite / in spite of (despite being tired)",
+          "right": "although / though (although he was tired)"
+        },
+        {
+          "aspect": "Chỉ thời gian xảy ra",
+          "left": "during (during the movie)",
+          "right": "while (while we watched the movie)"
+        },
+        {
+          "aspect": "Hạn chót vs Liên tục",
+          "left": "by Friday (xong trước/vào thứ Sáu)",
+          "right": "until Friday (làm liên tục tới thứ Sáu)"
+        }
+      ]
+    },
+    "relatedTopics": [4, 27, 33],
+    "exercises": [
+      {
+        "id": "pos-76-ex1",
+        "type": "multiple-choice",
+        "question": "All applications must be submitted ________ Friday afternoon at the latest.",
+        "options": ["until", "by", "during", "for"],
+        "answer": "by",
+        "explanation": "'At the latest' (muộn nhất là) diễn tả hạn chót nên phải dùng 'by'. 'until' dùng cho hành động kéo dài liên tục tới mốc đó, 'during' đi với sự kiện, còn 'for' đi với khoảng thời gian."
+      },
+      {
+        "id": "pos-76-ex2",
+        "type": "multiple-choice",
+        "question": "________ the heavy traffic, our coach reached the museum on schedule.",
+        "options": ["Although", "Despite", "In spite", "Because"],
+        "answer": "Despite",
+        "explanation": "Phía sau là cụm danh từ 'the heavy traffic' và ngữ cảnh tương phản nên chọn giới từ 'Despite'. 'Although' và 'Because' là liên từ cần mệnh đề (S + V), còn 'In spite' sai vì thiếu 'of'."
+      },
+      {
+        "id": "pos-76-ex3",
+        "type": "multiple-choice",
+        "question": "The hikers walked ________ the dark forest before reaching the sunny valley.",
+        "options": ["across", "between", "through", "onto"],
+        "answer": "through",
+        "explanation": "Khu rừng ('forest') là không gian có cây cối bao quanh 3 chiều nên dùng 'through' (xuyên qua). 'across' dùng cho bề mặt phẳng (đường, sông), 'between' cần 2 mốc, còn 'onto' nghĩa là lên trên bề mặt."
+      },
+      {
+        "id": "pos-76-ex4",
+        "type": "fill-blank",
+        "question": "Cheese and butter are made ________ (of / from) milk.",
+        "answer": "from",
+        "explanation": "Sữa đã biến đổi hoàn toàn về bản chất để thành phô mai và bơ nên dùng 'made from'. 'made of' chỉ dùng khi vật liệu gốc vẫn giữ nguyên chất ban đầu (như bàn làm bằng gỗ)."
+      },
+      {
+        "id": "pos-76-ex5",
+        "type": "fill-blank",
+        "question": "The committee will ________ (discuss / discuss about) the new timetable tomorrow morning.",
+        "answer": "discuss",
+        "explanation": "'Discuss' là ngoại động từ đi trực tiếp với tân ngữ ('discuss the new timetable'), không thêm giới từ 'about' phía sau."
+      },
+      {
+        "id": "pos-76-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["looking", "I", "forward", "am", "to", "meeting", "my", "new", "classmates"],
+        "answer": "I am looking forward to meeting my new classmates",
+        "explanation": "Cụm 'look forward to' kết thúc bằng giới từ 'to' nên theo sau phải là V-ing ('meeting') và tân ngữ ('my new classmates')."
+      }
+    ]
+  },
+  "83": {
+    "id": "83",
+    "titleEn": "So, Too, and Very",
+    "titleVi": "Cách dùng so, too và very",
+    "category": "Từ loại",
+    "level": "A2-B2",
+    "summary": "Ba phó từ chỉ mức độ 'very', 'too' và 'so' đều đứng trước tính từ hoặc trạng từ, nhưng khác nhau rõ rệt về sắc thái và cấu trúc đi kèm: 'very' chỉ mức độ cao trung tính/tích cực, 'too' chỉ sự quá mức gây cản trở (tiêu cực), còn 'so' nhấn mạnh cảm xúc mạnh mẽ hoặc dẫn ra mệnh đề kết quả với 'that'.",
+    "signals": [
+      "very + Adj/Adv: mức độ cao nhưng vẫn tốt/chấp nhận được (very helpful, very fast)",
+      "too + Adj/Adv + (for sb) + to V: quá mức đến nỗi không thể làm gì",
+      "so + Adj/Adv + (that + S + V): rất/quá... đến mức mà...",
+      "so much / so many (+ N)  ≠  too much / too many (+ N)"
+    ],
+    "sections": [
+      {
+        "heading": "1. Cách dùng 'Very' (Mức độ cao trung tính hoặc tích cực)",
+        "body": "'Very' dùng để tăng cường mức độ cho tính từ hoặc trạng từ có thể phân cấp (gradable) mà KHÔNG mang hàm ý vượt quá giới hạn cho phép. Có thể đứng trong cụm danh từ sau mạo từ/từ hạn định (a very interesting book). Lưu ý không dùng 'very' một mình trước động từ thường.",
+        "formulas": [
+          "be / linking V + very + Adj  (The room is very clean.)",
+          "a / an + very + Adj + N(số ít)  (She is a very patient teacher.)",
+          "S + V + very + Adv  (He explained it very clearly.)"
+        ],
+        "examples": [
+          {
+            "en": "This dictionary is very helpful for students preparing for exams.",
+            "vi": "Quyển từ điển này rất hữu ích cho học sinh đang ôn thi."
+          },
+          {
+            "en": "They completed the group project very efficiently.",
+            "vi": "Họ đã hoàn thành dự án nhóm một cách rất hiệu quả."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'very' thay cho 'too' khi muốn nói vượt quá khả năng thực hiện: 'The tea is very hot to drink' → đúng: 'The tea is too hot to drink'.",
+          "Dùng 'very' trực tiếp trước động từ thường: 'I very like English' → đúng: 'I like English very much'."
+        ]
+      },
+      {
+        "heading": "2. Cách dùng 'Too' (Quá mức — hàm ý tiêu cực / không thể làm gì)",
+        "body": "'Too' diễn tả mức độ vượt quá mức cần thiết hoặc mong muốn, thường dẫn đến một hệ quả bất lợi hoặc không thể thực hiện được hành động tiếp theo (dù câu không có chữ 'not'). Ngoài ra, 'too' khi đứng cuối câu khẳng định lại mang nghĩa 'cũng vậy' (I like tea, too).",
+        "formulas": [
+          "too + Adj / Adv + (for sb) + to V (quá... để [không] làm được gì)",
+          "too many + N(đếm được số nhiều)  |  too much + N(không đếm được)",
+          "much too / far too + Adj/Adv (quá sức — dùng 'much/far' nhấn mạnh 'too', KHÔNG dùng 'very too')"
+        ],
+        "examples": [
+          {
+            "en": "The instructions were too complicated for beginners to follow.",
+            "vi": "Phần hướng dẫn quá phức tạp nên người mới bắt đầu không thể làm theo được."
+          },
+          {
+            "en": "Don't put too much sugar in the iced tea.",
+            "vi": "Đừng cho quá nhiều đường vào trà đá."
+          },
+          {
+            "en": "These hiking boots are much too expensive for my budget.",
+            "vi": "Đôi giày leo núi này đắt quá sức so với ngân sách của tôi."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'too' với nghĩa khen ngợi tích cực: 'Thank you, you are too kind' (câu này đôi khi dùng trong lối nói khách sáo, nhưng thông thường nếu khen bạn bè không dùng 'She is too nice' thay cho 'She is very nice' hoặc 'She is so nice').",
+          "Kết hợp sai 'very too': 'This bag is very too heavy' → đúng: 'much too heavy'."
+        ]
+      },
+      {
+        "heading": "3. Cách dùng 'So' (Nhấn mạnh cảm xúc hoặc cấu trúc kết quả So... that)",
+        "body": "'So' thường dùng trong văn nói để nhấn mạnh cảm xúc mạnh mẽ ('Thank you so much!', 'It's so quiet here!') hoặc dùng trong cấu trúc chỉ nguyên nhân–kết quả 'so... that'. Khác với 'such' đi trước danh từ, 'so' đi trực tiếp trước tính từ, trạng từ, hoặc 'many/much/few/little + danh từ'.",
+        "formulas": [
+          "so + Adj / Adv + that + S + V (quá... đến nỗi mà...)",
+          "so + many / few + N(số nhiều) + that...  |  so + much / little + N(không đếm được) + that...",
+          "so + Adj + a/an + N(số ít) + that...  =  such + a/an + Adj + N(số ít) + that..."
+        ],
+        "examples": [
+          {
+            "en": "The speaker talked so fast that I missed half of the examples.",
+            "vi": "Diễn giả nói nhanh đến nỗi tôi bỏ lỡ mất một nửa các ví dụ."
+          },
+          {
+            "en": "She has so many books that her shelves are completely full.",
+            "vi": "Cô ấy có nhiều sách đến mức các kệ sách đều chật kín."
+          },
+          {
+            "en": "It was so warm a day that everyone went to the beach.",
+            "vi": "Đó là một ngày ấm áp đến mức mọi người đều ra biển."
+          }
+        ],
+        "commonMistakes": [
+          "Nhầm 'so' với 'such' trước cụm danh từ thông thường: 'It was so a good movie' → đúng: 'It was such a good movie' hoặc 'It was so good a movie'.",
+          "Lược mất 'that' hoặc đặt sai cấu trúc kết hợp 'so... to V': 'The box is so heavy to lift' → đúng: 'too heavy to lift' hoặc 'so heavy that I cannot lift it'."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Không dùng 'very' với tính từ cực đoan (non-gradable/extreme adjectives) như 'freezing, boiling, exhausted, fantastic, identical, impossible' — thay bằng 'absolutely, completely, totally' ('absolutely exhausted', không dùng 'very exhausted').",
+      "Trong cấu trúc 'The box is too heavy to lift', KHÔNG lặp lại tân ngữ 'it' ở cuối nếu đối tượng được nhắc tới chính là chủ ngữ của câu ('to lift it' ❌).",
+      "Với động từ thường và dạng so sánh hơn (comparative adjectives), KHÔNG dùng 'very': không viết 'very taller' ❌ mà phải viết 'much / far taller'; với động từ dùng 'very much' hoặc 'so much' đứng sau động từ."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Very (Rất - trung tính / tích cực)",
+      "rightLabel": "Too (Quá mức - tiêu cực / cản trở)",
+      "rows": [
+        {
+          "aspect": "Sắc thái ý nghĩa",
+          "left": "Mức độ cao nhưng vẫn ổn, tích cực hoặc trung tính",
+          "right": "Vượt quá mức cần thiết, gây trở ngại/không làm được"
+        },
+        {
+          "aspect": "Cấu trúc theo sau",
+          "left": "Không đi với 'to V' mang nghĩa không thể",
+          "right": "Thường đi với '(for sb) + to V'"
+        },
+        {
+          "aspect": "Nhấn mạnh phía trước",
+          "left": "Không ghép thêm phó từ nhấn mạnh trước 'very'",
+          "right": "Dùng 'much / far' đứng trước ('much too late')"
+        },
+        {
+          "aspect": "Ví dụ đối chiếu",
+          "left": "The water is very hot, so be careful when you drink it.",
+          "right": "The water is too hot to drink right now."
+        }
+      ]
+    },
+    "relatedTopics": [4, 31, 77, 85],
+    "exercises": [
+      {
+        "id": "pos-83-ex1",
+        "type": "multiple-choice",
+        "question": "This suitcase is ________ heavy for the child to carry up the stairs.",
+        "options": ["very", "too", "so", "much"],
+        "answer": "too",
+        "explanation": "Cấu trúc 'too + Adj + for sb + to V' diễn tả quá nặng đến nỗi đứa trẻ không mang lên cầu thang được. 'very' và 'so' không đi với mẫu 'for sb + to V' mang nghĩa bất khả thi, còn 'much' không đứng một mình trước tính từ nguyên cấp 'heavy'."
+      },
+      {
+        "id": "pos-83-ex2",
+        "type": "multiple-choice",
+        "question": "There was ________ much noise in the street that we had to close the windows.",
+        "options": ["very", "too", "so", "such"],
+        "answer": "so",
+        "explanation": "Có mệnh đề kết quả 'that we had to...' phía sau nên dùng cấu trúc 'so + much + N + that...'. 'very' không đi trước 'much + N' để tạo mệnh đề 'that', 'too' không đi với 'that', và 'such' không đứng trực tiếp trước 'much'."
+      },
+      {
+        "id": "pos-83-ex3",
+        "type": "multiple-choice",
+        "question": "The weather today is ________ cold to go swimming, though it looks sunny.",
+        "options": ["very too", "much too", "too much", "so many"],
+        "answer": "much too",
+        "explanation": "Trước tính từ 'cold', dùng 'much too' để nhấn mạnh mức độ 'quá sức'. 'very too' là kết hợp sai; 'too much' đi với danh từ không đếm được hoặc động từ (không đứng trước tính từ ở đây); 'so many' đi với danh từ đếm được số nhiều."
+      },
+      {
+        "id": "pos-83-ex4",
+        "type": "fill-blank",
+        "question": "After walking fifteen kilometers in the sun, the hikers were ________ (very / absolutely) exhausted.",
+        "answer": "absolutely",
+        "explanation": "'Exhausted' (kiệt sức) là tính từ cực đoan (non-gradable) mang sẵn nghĩa 'rất mệt' nên không dùng với 'very' mà phải dùng 'absolutely'."
+      },
+      {
+        "id": "pos-83-ex5",
+        "type": "fill-blank",
+        "question": "These shoes are a size smaller than mine, so they are ________ (very / too) tight for me to wear.",
+        "answer": "too",
+        "explanation": "Ngữ cảnh giày chật đến mức không đi được kết hợp mẫu '...tight for me to wear' nên phải điền 'too' (không dùng 'very')."
+      },
+      {
+        "id": "pos-83-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["heavy", "This", "is", "suitcase", "too", "to", "carry", "upstairs"],
+        "answer": "This suitcase is too heavy to carry upstairs",
+        "explanation": "Cấu trúc 'Chủ ngữ (This suitcase) + is + too + Adj (heavy) + to V (to carry upstairs)' — không thêm 'it' sau 'carry'."
+      }
+    ]
+  },
+  "84": {
+    "id": "84",
+    "titleEn": "Determiners",
+    "titleVi": "Determiners - Từ hạn định",
+    "category": "Từ loại",
+    "level": "A2-C1",
+    "summary": "Từ hạn định (Determiners) là nhóm từ đứng ở vị trí đầu tiên của cụm danh từ nhằm xác định danh từ đó thuộc về ai, cái nào, đã xác định hay chưa hoặc số lượng bao nhiêu. Hiểu quy tắc phân nhóm và thứ tự kết hợp của từ hạn định giúp tránh những lỗi sai kinh điển như viết 'the my book' hay bỏ trống mạo từ trước danh từ đếm được số ít.",
+    "signals": [
+      "Mạo từ (Articles): a, an, the",
+      "Từ chỉ định (Demonstratives): this, that, these, those",
+      "Từ sở hữu (Possessives): my, your, his, her, its, our, their, Lan's",
+      "Từ chỉ định lượng (Quantifiers): some, any, many, much, few, little, each, every, all, both, no",
+      "Số từ & Từ nghi vấn: one, two, first, second; which, what, whose"
+    ],
+    "sections": [
+      {
+        "heading": "1. Sáu nhóm Từ hạn định và vai trò bắt buộc với danh từ số ít",
+        "body": "Trong tiếng Anh, một danh từ đếm được số ít (như book, student, idea) hầu như KHÔNG bao giờ đứng một mình làm danh từ chung chung trong câu — nó cần một từ hạn định đứng trước (mạo từ, tính từ sở hữu, từ chỉ định hoặc từ chỉ định lượng). Các tính từ miêu tả (big, red, interesting) luôn đứng SAU từ hạn định và TRƯỚC danh từ.",
+        "formulas": [
+          "Trật tự chuẩn cụm danh từ: Determiner + (Adverb) + (Adjective) + Noun",
+          "Ví dụ: my very first English book  (Determiner: my → Post-determiner: very first → Adj: English → N: book)"
+        ],
+        "examples": [
+          {
+            "en": "A bright student asked an insightful question during the seminar.",
+            "vi": "Một học sinh thông minh đã đặt một câu hỏi sâu sắc trong buổi hội thảo."
+          },
+          {
+            "en": "Every classroom in this building has its own projector.",
+            "vi": "Mỗi phòng học trong tòa nhà này đều có máy chiếu riêng."
+          }
+        ],
+        "commonMistakes": [
+          "Bỏ quên từ hạn định trước danh từ đếm được số ít: 'I need to buy laptop for school' → đúng: 'I need to buy a laptop for school'."
+        ]
+      },
+      {
+        "heading": "2. Quy tắc loại trừ lẫn nhau và Trật tự Pre- / Central / Post-determiners",
+        "body": "Các từ hạn định trung tâm (Central determiners: mạo từ a/an/the, tính từ sở hữu my/his/their, từ chỉ định this/that) KHÔNG BAO GIỜ đứng cạnh nhau trước cùng một danh từ (không viết 'the my car' hay 'a this book'). Tuy nhiên, Tiền hạn định (Pre-determiners: all, both, half, twice, double) có thể đứng trước Central determiner, và Hậu hạn định (Post-determiners: số đếm one/two, số thứ tự first/last, other/many/few) đứng sau Central determiner.",
+        "formulas": [
+          "Pre-determiner (all/both/half) + Central (the/my/these) + Post-determiner (two/first/other) + Noun",
+          "Đúng: all the three projects / both my parents / half an hour",
+          "Muốn kết hợp a/this với sở hữu: a/this + Noun + of + đại từ sở hữu (a friend of mine, this idea of yours)"
+        ],
+        "examples": [
+          {
+            "en": "Both my sisters work at a hospital in Ho Chi Minh City.",
+            "vi": "Cả hai chị gái của tôi đều làm việc tại một bệnh viện ở Thành phố Hồ Chí Minh."
+          },
+          {
+            "en": "A colleague of mine recommended this grammar reference.",
+            "vi": "Một người đồng nghiệp của tôi đã giới thiệu tài liệu ngữ pháp này."
+          },
+          {
+            "en": "Half the students in our group live near the campus.",
+            "vi": "Một nửa số sinh viên trong nhóm chúng tôi sống gần khuôn viên trường."
+          }
+        ],
+        "commonMistakes": [
+          "Ghép hai Central determiners cạnh nhau: 'my a friend', 'this the book', 'the her phone' → đều SAI."
+        ]
+      },
+      {
+        "heading": "3. Phân biệt Từ hạn định (đứng trước N) với Đại từ (đứng độc lập)",
+        "body": "Nhiều từ như 'this, some, many, both, each, neither, whose' có thể làm Từ hạn định (khi đứng trước danh từ) hoặc làm Đại từ (khi đứng một mình hoặc trước 'of + the/my...'). Tuy nhiên, một số từ CHỈ là từ hạn định và không bao giờ đứng độc lập hay đi trực tiếp với 'of', tiêu biểu là: 'every, no, a/an, the, my/your/his/her/our/their'.",
+        "formulas": [
+          "Each student (Determiner)  |  Each of the students (Pronoun)  ✓",
+          "Every student (Determiner) ✓  |  Every of the students ❌ → phải viết: Every one of the students ✓",
+          "No time (Determiner) ✓  |  None of the time (Pronoun) ✓"
+        ],
+        "examples": [
+          {
+            "en": "Every participant received a certificate, and each of them gave short feedback.",
+            "vi": "Mỗi người tham gia đều nhận được chứng chỉ, và từng người trong số họ đã góp ý ngắn."
+          },
+          {
+            "en": "There is no coffee left, so none of us could make another cup.",
+            "vi": "Không còn chút cà phê nào nữa nên chẳng ai trong chúng tôi pha thêm được tách nào."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'every of' hoặc 'no of': 'Every of my friends came' → đúng: 'Every one of my friends came' hoặc 'All of my friends came'."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Phân biệt nhóm 'other / another': 'another + N(đếm được số ít)' (= một cái khác nữa), 'other + N(số nhiều / không đếm được)' (= những cái khác), 'the other + N(số ít / số nhiều)' (= cái/những cái còn lại trong một bộ xác định).",
+      "Với 'all' và 'both', chữ 'of' có thể lược bỏ trước 'the / my / these' ('all (of) the books', 'both (of) my hands'), nhưng BẮT BUỘC giữ 'of' trước đại từ tân ngữ ('all of them', 'both of us', không nói 'all them').",
+      "Các danh từ số ít chỉ chức năng xã hội/địa điểm quen thuộc trong cụm cố định không cần từ hạn định: 'go to school / work / bed / hospital', 'at home', 'by train', 'have breakfast/lunch/dinner'."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Từ hạn định trung tâm (Central)",
+      "rightLabel": "Tiền / Hậu hạn định (Pre / Post)",
+      "rows": [
+        {
+          "aspect": "Thành phần tiêu biểu",
+          "left": "a/an/the, this/that/these/those, my/your/his/her/their",
+          "right": "Pre: all, both, half | Post: two, first, other, many, few"
+        },
+        {
+          "aspect": "Khả năng kết hợp",
+          "left": "KHÔNG thể đứng cạnh nhau trong cùng cụm N (*the my book*)",
+          "right": "Kết hợp được với Central determiner (all the three books)"
+        },
+        {
+          "aspect": "Vị trí chuẩn",
+          "left": "Đứng sau Pre- và trước Post-determiner",
+          "right": "Pre đứng đầu tiên; Post đứng sau Central và trước Adj"
+        }
+      ]
+    },
+    "relatedTopics": [4, 19, 86, 87, 94],
+    "exercises": [
+      {
+        "id": "pos-84-ex1",
+        "type": "multiple-choice",
+        "question": "________ invited us to visit his family's tea farm in Thai Nguyen.",
+        "options": [
+          "A friend of mine",
+          "My a friend",
+          "A my friend",
+          "The my friend"
+        ],
+        "answer": "A friend of mine",
+        "explanation": "Mạo từ 'a/the' và tính từ sở hữu 'my' đều là từ hạn định trung tâm nên không đứng cạnh nhau ('My a friend', 'A my friend', 'The my friend' đều sai). Để diễn đạt 'một người bạn của tôi', dùng 'A friend of mine'."
+      },
+      {
+        "id": "pos-84-ex2",
+        "type": "multiple-choice",
+        "question": "________ of the essays in the contest showed impressive creativity.",
+        "options": ["Every", "Each", "A", "The"],
+        "answer": "Each",
+        "explanation": "'Each' có thể làm đại từ đứng trực tiếp trước 'of the + N(số nhiều)'. 'Every' chỉ làm từ hạn định (không dùng 'Every of', phải viết 'Every one of'); 'A' và 'The' cũng không đi trực tiếp trước 'of the essays'."
+      },
+      {
+        "id": "pos-84-ex3",
+        "type": "multiple-choice",
+        "question": "This pen ran out of ink. Could you lend me ________ one?",
+        "options": ["other", "another", "others", "the others"],
+        "answer": "another",
+        "explanation": "Phía sau là danh từ đếm được số ít 'one' (= pen) mang nghĩa 'một chiếc khác nữa (chưa xác định)' nên dùng 'another'. 'other' đi với N số nhiều/không đếm được, còn 'others' và 'the others' là đại từ không đứng trước danh từ 'one'."
+      },
+      {
+        "id": "pos-84-ex4",
+        "type": "fill-blank",
+        "question": "She bought ________ (a / an) umbrella before the afternoon shower started.",
+        "answer": "an",
+        "explanation": "Danh từ đếm được số ít 'umbrella' bắt đầu bằng âm nguyên âm /ʌ/ nên dùng mạo từ bất định 'an' (không dùng 'a')."
+      },
+      {
+        "id": "pos-84-ex5",
+        "type": "fill-blank",
+        "question": "________ (All / Every) three of the speakers answered questions from the audience.",
+        "answer": "All",
+        "explanation": "Tiền hạn định 'All' đứng trước số đếm 'three' ('All three of the speakers' = cả ba diễn giả). 'Every' không đứng trực tiếp trước số đếm 'three of...'."
+      },
+      {
+        "id": "pos-84-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["parents", "Both", "my", "enjoy", "on", "gardening", "Sunday", "mornings"],
+        "answer": "Both my parents enjoy gardening on Sunday mornings",
+        "explanation": "Tiền hạn định 'Both' đứng trước tính từ sở hữu 'my' và danh từ số nhiều 'parents', theo sau bởi động từ 'enjoy + V-ing (gardening)'."
+      }
+    ]
+  },
+  "86": {
+    "id": "86",
+    "titleEn": "Demonstrative Pronouns and Demonstrative Adjectives",
+    "titleVi": "Đại từ chỉ định và tính từ chỉ định",
+    "category": "Từ loại",
+    "level": "A1-B1",
+    "summary": "Bốn từ chỉ định 'this, that, these, those' vừa có thể đóng vai trò Tính từ chỉ định (đứng trước danh từ để xác định danh từ đó), vừa có thể làm Đại từ chỉ định (đứng độc lập thay cho danh từ hoặc cả một ý đã nhắc tới). Chúng phân biệt theo số lượng (số ít / số nhiều) và khoảng cách không gian hoặc thời gian (gần / xa).",
+    "signals": [
+      "Tính từ chỉ định (Demonstrative Adjective): This / That + N(số ít/không đếm được)  |  These / Those + N(số nhiều)",
+      "Đại từ chỉ định (Demonstrative Pronoun): This / That / These / Those đứng một mình (This is my desk.)",
+      "Khoảng cách gần / hiện tại: this (số ít), these (số nhiều)  ≠  Khoảng cách xa / quá khứ: that (số ít), those (số nhiều)",
+      "So sánh tránh lặp danh từ: that of (thay cho N số ít/không đếm được)  |  those of (thay cho N số nhiều)"
+    ],
+    "sections": [
+      {
+        "heading": "1. Phân biệt theo số lượng và khoảng cách (Không gian & Thời gian)",
+        "body": "'This' (số ít) và 'these' (số nhiều) dùng để chỉ người, vật hoặc sự việc ở gần người nói về mặt không gian, hoặc đang diễn ra ở hiện tại / sắp xảy ra. Ngược lại, 'that' (số ít) và 'those' (số nhiều) chỉ đối tượng ở xa hơn về không gian, hoặc thuộc về quá khứ / đã kết thúc.",
+        "formulas": [
+          "Gần / Hiện tại: This + N(số ít / không đếm được) + V(số ít)  |  These + N(số nhiều) + V(số nhiều)",
+          "Xa / Quá khứ: That + N(số ít / không đếm được) + V(số ít)  |  Those + N(số nhiều) + V(số nhiều)"
+        ],
+        "examples": [
+          {
+            "en": "This morning I feel energetic, unlike that cold morning last week.",
+            "vi": "Sáng nay tôi thấy tràn đầy năng lượng, khác hẳn buổi sáng lạnh lẽo tuần trước."
+          },
+          {
+            "en": "These folders on my desk belong to today's project, while those on the top shelf are from last year.",
+            "vi": "Những tập hồ sơ trên bàn tôi thuộc dự án hôm nay, còn những tập trên kệ cao kia là từ năm ngoái."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'this/that' với danh từ số nhiều hoặc 'these/those' với danh từ số ít: 'these kind of books' → đúng: 'this kind of book' hoặc 'these kinds of books'."
+        ]
+      },
+      {
+        "heading": "2. Phân biệt Tính từ chỉ định và Đại từ chỉ định",
+        "body": "Cùng là 4 từ 'this, that, these, those', nhưng nếu đứng ngay trước danh từ (hoặc cụm 'tính từ + danh từ') thì chúng là Tính từ chỉ định (còn gọi là Từ hạn định chỉ định). Nếu đứng độc lập làm chủ ngữ hoặc tân ngữ (không có danh từ theo sau) thì chúng là Đại từ chỉ định.",
+        "formulas": [
+          "Tính từ chỉ định: This / That / These / Those + (Adj) + Noun → This jacket is warm.",
+          "Đại từ chỉ định: This / That / These / Those + V (hoặc sau V / Giới từ) → This is my jacket. / Look at those!"
+        ],
+        "examples": [
+          {
+            "en": "That documentary was inspiring — did you enjoy that as much as I did?",
+            "vi": "Bộ phim tài liệu đó thật truyền cảm hứng — bạn có thích nó nhiều như tôi không? ('That' đầu: tính từ chỉ định; 'that' sau: đại từ chỉ định)"
+          },
+          {
+            "en": "Hello, this is Minh speaking. Is that Hoa?",
+            "vi": "Xin chào, tôi là Minh đây. Có phải Hoa ở đầu dây kia không? (Cách dùng đặc trưng khi nói chuyện điện thoại)"
+          }
+        ],
+        "commonMistakes": [
+          "Thêm mạo từ hoặc tính từ sở hữu ngay sau từ chỉ định: 'this the house', 'that my pen' → đúng: 'this house', 'that pen of mine'."
+        ]
+      },
+      {
+        "heading": "3. Dùng 'That of' và 'Those of' trong câu so sánh để tránh lặp từ",
+        "body": "Trong văn viết chuẩn và học thuật, khi so sánh tính chất của hai đối tượng khác nhau, thay vì lặp lại danh từ đã nêu ở vế đầu, ta dùng đại từ chỉ định 'that' (cho danh từ số ít / không đếm được) hoặc 'those' (cho danh từ số nhiều) đi với giới từ 'of / in'.",
+        "formulas": [
+          "N(số ít / không đếm được) + ... + than + that of + ...",
+          "N(số nhiều) + ... + than + those of + ..."
+        ],
+        "examples": [
+          {
+            "en": "The air quality in the countryside is much fresher than that of a big city.",
+            "vi": "Chất lượng không khí ở vùng quê trong lành hơn nhiều so với chất lượng không khí ở thành phố lớn. ('that' thay cho 'the air quality')"
+          },
+          {
+            "en": "The rules of badminton are simpler than those of tennis.",
+            "vi": "Luật chơi cầu lông đơn giản hơn luật chơi quần vợt. ('those' thay cho 'the rules')"
+          }
+        ],
+        "commonMistakes": [
+          "So sánh khập khiễng khi quên 'that of / those of': 'The population of Hanoi is larger than Hue' (so sánh dân số với tên thành phố!) → đúng: 'larger than that of Hue'."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Khi trả lời câu hỏi chứa đại từ chỉ định ở chủ ngữ ('What is this?', 'Are those your keys?'), ta thường chuyển sang đại từ nhân xưng 'it' (cho this/that) hoặc 'they' (cho these/those): 'It's a bookmark', 'Yes, they are'.",
+      "Cụm 'Those who + V(số nhiều)' dùng để chỉ 'những người mà...' rất phổ biến trong văn viết và danh ngôn ('Those who keep learning stay young'). Không dùng 'They who' trong tiếng Anh hiện đại.",
+      "Trong kể chuyện thân mật, 'this/these' đôi khi dùng để giới thiệu nhân vật/chi tiết mới gây chú ý ('Then this strange bird landed on my balcony'), còn 'that' nhấn mạnh điều người nghe đã biết."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Tính từ chỉ định (Demonstrative Adjective)",
+      "rightLabel": "Đại từ chỉ định (Demonstrative Pronoun)",
+      "rows": [
+        {
+          "aspect": "Vị trí & Cấu trúc",
+          "left": "Bắt buộc đứng trước danh từ (This book, Those trees)",
+          "right": "Đứng độc lập, KHÔNG có danh từ theo sau"
+        },
+        {
+          "aspect": "Chức năng ngữ pháp",
+          "left": "Bổ nghĩa, xác định cho danh từ đứng sau nó",
+          "right": "Thay thế danh từ để làm chủ ngữ, tân ngữ hoặc sau giới từ"
+        },
+        {
+          "aspect": "Dùng trong so sánh",
+          "left": "Không thay thế trực tiếp danh từ đứng một mình",
+          "right": "Dùng 'that of / those of' thay cho danh từ đã nêu"
+        },
+        {
+          "aspect": "Ví dụ",
+          "left": "These exercises help strengthen your memory.",
+          "right": "These are the best exercises in this chapter."
+        }
+      ]
+    },
+    "relatedTopics": [4, 84, 94],
+    "exercises": [
+      {
+        "id": "pos-86-ex1",
+        "type": "multiple-choice",
+        "question": "The salaries of senior engineers here are higher than ________ in smaller startups.",
+        "options": ["that", "those", "this", "it"],
+        "answer": "those",
+        "explanation": "Đại từ chỉ định thay thế cho danh từ số nhiều 'the salaries' ở vế so sánh phía sau phải là 'those'. 'that' và 'it' chỉ thay cho danh từ số ít/không đếm được, còn 'this' dùng cho đối tượng gần chứ không dùng trong mẫu so sánh 'that of / those of'."
+      },
+      {
+        "id": "pos-86-ex2",
+        "type": "multiple-choice",
+        "question": "________ kind of traditional music has been preserved for centuries.",
+        "options": ["These", "Those", "This", "They"],
+        "answer": "This",
+        "explanation": "Danh từ 'kind' ở dạng số ít và động từ chia số ít ('has been preserved') nên chỉ có 'This' hòa hợp đúng. 'These' và 'Those' đi với danh từ số nhiều ('kinds'), còn 'They' là đại từ nhân xưng không đứng trước danh từ."
+      },
+      {
+        "id": "pos-86-ex3",
+        "type": "multiple-choice",
+        "question": "________ who wish to join the robotics club should sign up before Friday.",
+        "options": ["They", "These", "Those", "That"],
+        "answer": "Those",
+        "explanation": "Cấu trúc trang trọng chỉ 'những người mà...' luôn là 'Those who + V(số nhiều)'. Tiếng Anh hiện đại không dùng 'They who', 'These who' hay 'That who' ở đây."
+      },
+      {
+        "id": "pos-86-ex4",
+        "type": "fill-blank",
+        "question": "— What is that on the top shelf? — ________ (That / It) is an antique brass compass.",
+        "answer": "It",
+        "explanation": "Khi trả lời câu hỏi dùng 'this/that' làm chủ ngữ ('What is that?'), đại từ ở câu trả lời chuyển sang 'It' ('It is...')."
+      },
+      {
+        "id": "pos-86-ex5",
+        "type": "fill-blank",
+        "question": "Look at ________ (that / those) colorful lanterns hanging across the street over there!",
+        "answer": "those",
+        "explanation": "Danh từ 'lanterns' ở số nhiều và ở xa ('over there') nên dùng tính từ chỉ định 'those' (không dùng số ít 'that')."
+      },
+      {
+        "id": "pos-86-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["is", "The", "here", "climate", "much", "than", "cooler", "that", "of", "the", "capital"],
+        "answer": "The climate here is much cooler than that of the capital",
+        "explanation": "Dùng đại từ chỉ định số ít 'that' trong 'than that of the capital' để thay thế cho danh từ không đếm được 'the climate' ở vế đầu."
+      }
+    ]
+  },
+  "87": {
+    "id": "87",
+    "titleEn": "Quantifiers (Some, Any, Few, Little, Each, Every, Both, Neither)",
+    "titleVi": "Cách sử dụng từ chỉ định lượng",
+    "category": "Từ loại",
+    "level": "A2-C1",
+    "summary": "Từ chỉ định lượng (Quantifiers) đứng trước danh từ (hoặc làm đại từ với 'of') để nêu rõ số lượng hay phạm vi đối tượng. Trọng tâm quan trọng nhất là phân biệt 'some / any', cặp mang sắc thái tích cực/tiêu cực 'a few / few' và 'a little / little', cùng các từ phân phối 'each / every / both / either / neither'.",
+    "signals": [
+      "some (câu khẳng định, lời mời/yêu cầu lịch sự)  ≠  any (câu phủ định, nghi vấn thông thường, 'bất kỳ')",
+      "a few / few + N(đếm được số nhiều)  ≠  a little / little + N(không đếm được)",
+      "a few / a little = một ít, đủ dùng (tích cực)  ≠  few / little = rất ít, thiếu (tiêu cực)",
+      "both (cả 2, V số nhiều)  ≠  either (1 trong 2, V số ít)  ≠  neither (không cái nào trong 2, V số ít)"
+    ],
+    "sections": [
+      {
+        "heading": "1. Phân biệt Some và Any",
+        "body": "Cả 'some' (một vài, một ít) và 'any' (nào, chút nào) đều dùng được cho danh từ đếm được số nhiều và danh từ không đếm được. Thông thường, 'some' dùng trong câu khẳng định, còn 'any' dùng trong câu phủ định và câu hỏi. Tuy nhiên, 'some' vẫn dùng trong câu hỏi khi mời mọc hoặc đề nghị lịch sự (kỳ vọng câu trả lời là Có), còn 'any' dùng trong câu khẳng định khi mang nghĩa 'bất kỳ ai/cái gì'.",
+        "formulas": [
+          "Khẳng định: There is some milk. / Some students stayed late.",
+          "Mời / Đề nghị / Xin phép: Would you like some tea? / Can I borrow some paper?",
+          "Phủ định & Hỏi thông thường: We don't have any tickets. / Do you have any questions?",
+          "Khẳng định nghĩa 'bất kỳ': You can choose any topic you like."
+        ],
+        "examples": [
+          {
+            "en": "Would you like some fresh lemonade while waiting?",
+            "vi": "Bạn có muốn dùng một chút nước chanh tươi trong lúc chờ đợi không?"
+          },
+          {
+            "en": "Feel free to ask me if you have any questions about the assignment.",
+            "vi": "Cứ thoải mái hỏi tôi nếu bạn có bất kỳ câu hỏi nào về bài tập."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'some' sau từ mang nghĩa phủ định như 'hardly, never, without, rarely': 'He left without some money' → đúng: 'He left without any money'."
+        ]
+      },
+      {
+        "heading": "2. Phân biệt Few / A few và Little / A little",
+        "body": "Trước hết xác định loại danh từ: 'few / a few' chỉ đi với danh từ đếm được số nhiều; 'little / a little' chỉ đi với danh từ không đếm được. Sau đó xét sắc thái: có chữ 'a' ('a few / a little') mang nghĩa tích cực ('có một ít, vẫn đủ để làm gì'); không có chữ 'a' ('few / little') mang nghĩa tiêu cực ('rất ít, gần như không có, không đủ').",
+        "formulas": [
+          "a few + N(đếm được số nhiều) = một vài (đủ dùng)  ≠  few + N(đếm được số nhiều) = rất ít (hầu như không)",
+          "a little + N(không đếm được) = một chút (đủ dùng)  ≠  little + N(không đếm được) = rất ít (không đủ)"
+        ],
+        "examples": [
+          {
+            "en": "She has a few close friends in town, so she never feels lonely.",
+            "vi": "Cô ấy có vài người bạn thân ở thị trấn nên không bao giờ thấy cô đơn. (tích cực)"
+          },
+          {
+            "en": "Few people know about this hidden waterfall because it is far from the main road.",
+            "vi": "Rất ít người biết về thác nước ẩn này vì nó ở xa đường chính. (tiêu cực / hiếm)"
+          },
+          {
+            "en": "Hurry up! We have very little time left before the bus arrives.",
+            "vi": "Nhanh lên! Chúng ta còn rất ít thời gian trước khi xe buýt tới. (không đủ)"
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'few/a few' cho danh từ không đếm được hoặc 'little/a little' cho danh từ đếm được: 'a little books', 'a few water' → SAI.",
+          "Viết 'only few' hoặc 'only little': sau 'only' phải dùng 'a few / a little' ('only a few tickets left')."
+        ]
+      },
+      {
+        "heading": "3. Các từ định lượng phân phối: Each, Every, Both, Either, Neither, All, None",
+        "body": "Nhóm từ này dùng để nói về từng cá nhân hoặc tổng thể của một nhóm. 'Both, either, neither' chỉ dùng cho nhóm đúng 2 đối tượng; 'all, none, every' dùng cho nhóm từ 3 trở lên; 'each' dùng cho từ 2 trở lên khi nhấn mạnh từng cá thể riêng lẻ. Lưu ý cách chia động từ số ít hay số nhiều đi kèm.",
+        "formulas": [
+          "Each / Every + N(số ít) + V(số ít)  |  Each of + the + N(số nhiều) + V(số ít)",
+          "Both + (of the) + N(số nhiều) + V(số nhiều)",
+          "Either / Neither + N(số ít) + V(số ít)  |  Either / Neither of + the + N(số nhiều) + V(số ít - trang trọng)"
+        ],
+        "examples": [
+          {
+            "en": "Both candidates were well prepared, but neither of them had worked abroad.",
+            "vi": "Cả hai ứng viên đều chuẩn bị kỹ, nhưng không ai trong hai người từng làm việc ở nước ngoài."
+          },
+          {
+            "en": "You can take either bus — they both stop near the central post office.",
+            "vi": "Bạn có thể bắt một trong hai tuyến xe buýt — cả hai đều dừng gần bưu điện trung tâm."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'neither' kèm động từ phủ định (lỗi phủ định kép): 'Neither of them didn't come' → đúng: 'Neither of them came'.",
+          "Dùng 'both' cho 3 đối tượng trở lên hoặc 'all' cho chỉ 2 đối tượng (nên dùng 'both' cho 2 và 'all' cho từ 3 trở lên)."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Khi có từ mang nghĩa phủ định ngầm như 'hardly, scarcely, seldom, rarely, without, refuse, fail', phải dùng 'any / anything / anyone' thay vì 'some' ('She refused to give any details').",
+      "'Most + N' nói chung chung không có 'the' ('Most students like music'), còn 'Most of + the/my/these + N' nói về một nhóm cụ thể ('Most of the students in my class like music' — KHÔNG viết 'Most of students').",
+      "'No + N' dùng trước danh từ ('I have no ideas'), còn 'None' là đại từ không đi trực tiếp trước danh từ ('How many ideas do you have? — None.' hoặc 'None of my friends...')."
+    ],
+    "comparisonTable": {
+      "leftLabel": "A few / A little (Tích cực)",
+      "rightLabel": "Few / Little (Tiêu cực)",
+      "rows": [
+        {
+          "aspect": "Ý nghĩa & Sắc thái",
+          "left": "Có một vài / một chút, đủ để dùng hoặc làm gì",
+          "right": "Rất ít, hầu như không có, không đủ dùng"
+        },
+        {
+          "aspect": "Danh từ đi kèm",
+          "left": "a few (+ N số nhiều); a little (+ N không đếm được)",
+          "right": "few (+ N số nhiều); little (+ N không đếm được)"
+        },
+        {
+          "aspect": "Phó từ hay đi cùng",
+          "left": "only a few, quite a few (= khá nhiều!), just a little",
+          "right": "very few, very little, so few, too little"
+        },
+        {
+          "aspect": "Ví dụ đối chiếu",
+          "left": "I have a little flour left, so I can still bake a small cake.",
+          "right": "I have little flour left, so I cannot bake a cake today."
+        }
+      ]
+    },
+    "relatedTopics": [19, 20, 84, 104],
+    "exercises": [
+      {
+        "id": "pos-87-ex1",
+        "type": "multiple-choice",
+        "question": "Don't worry, we still have ________ time before the train leaves, so we can grab a quick coffee.",
+        "options": ["few", "a few", "little", "a little"],
+        "answer": "a little",
+        "explanation": "'Time' là danh từ không đếm được nên loại 'few' và 'a few'. Ngữ cảnh tích cực (vẫn còn chút thời gian đủ để mua cà phê) nên chọn 'a little'; 'little' mang nghĩa gần như không còn đủ thời gian."
+      },
+      {
+        "id": "pos-87-ex2",
+        "type": "multiple-choice",
+        "question": "Could I have ________ warm water to take my medicine, please?",
+        "options": ["some", "any", "few", "many"],
+        "answer": "some",
+        "explanation": "Trong câu hỏi yêu cầu/nhờ vả lịch sự mong đợi câu trả lời 'Có', tiếng Anh dùng 'some'. 'any' dùng cho câu hỏi thông tin thông thường; 'few' và 'many' sai vì 'water' là danh từ không đếm được."
+      },
+      {
+        "id": "pos-87-ex3",
+        "type": "multiple-choice",
+        "question": "There were two bridges across the stream, but ________ of them was wide enough for a truck.",
+        "options": ["both", "all", "neither", "none"],
+        "answer": "neither",
+        "explanation": "Có 2 cây cầu ('two bridges'), vế sau nối bằng 'but' mang nghĩa phủ định và động từ chia số ít 'was', nên phải chọn 'neither' (= không cây nào trong 2 cây). 'both' chia số nhiều và mang nghĩa khẳng định; 'all' và 'none' dùng cho từ 3 đối tượng trở lên."
+      },
+      {
+        "id": "pos-87-ex4",
+        "type": "fill-blank",
+        "question": "He solved the puzzle completely without ________ (some / any) help from anyone.",
+        "answer": "any",
+        "explanation": "Giới từ 'without' (không có) mang nghĩa phủ định ngầm nên phải dùng 'any', không dùng 'some'."
+      },
+      {
+        "id": "pos-87-ex5",
+        "type": "fill-blank",
+        "question": "Only ________ (few / a few) seats remain for Saturday's concert, so book early.",
+        "answer": "a few",
+        "explanation": "Sau 'Only' với danh từ đếm được số nhiều 'seats' phải dùng 'a few' ('only a few seats'), không viết 'only few'."
+      },
+      {
+        "id": "pos-87-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["solutions", "Neither", "of", "the", "completely", "is", "free", "of", "risk"],
+        "answer": "Neither of the solutions is completely free of risk",
+        "explanation": "Cụm 'Neither of + the + N(số nhiều)' chia động từ số ít chuẩn ngữ pháp là 'is', theo sau bởi 'completely free of risk'."
+      }
+    ]
+  },
+  "94": {
+    "id": "94",
+    "titleEn": "Possessive Adjectives",
+    "titleVi": "Tính từ sở hữu",
+    "category": "Từ loại",
+    "level": "A1-B1",
+    "summary": "Tính từ sở hữu (Possessive Adjectives: my, your, his, her, its, our, their) là một nhóm Từ hạn định đứng trước danh từ để chỉ rõ danh từ đó thuộc về ai hoặc có liên hệ với ai. Dù đơn giản, người học rất dễ nhầm giữa tính từ sở hữu với đại từ sở hữu và các cặp từ đồng âm như 'its / it's' hay 'their / they're / there'.",
+    "signals": [
+      "7 hình thức cố định: my, your, his, her, its, our, their (KHÔNG thêm -s khi danh từ theo sau là số nhiều)",
+      "Vị trí bắt buộc: Tính từ sở hữu + (Tính từ) + Danh từ (my new laptop, their ideas)",
+      "Không dùng mạo từ (a/an/the) hoặc từ chỉ định (this/that) cùng lúc trước tính từ sở hữu",
+      "Chú ý đồng âm: its ≠ it's | their ≠ they're ≠ there | your ≠ you're | whose ≠ who's"
+    ],
+    "sections": [
+      {
+        "heading": "1. Bảy Tính từ sở hữu và quy tắc vị trí trong cụm danh từ",
+        "body": "Tính từ sở hữu phụ thuộc hoàn toàn vào NGƯỜI/VẬT SỞ HỮU (chủ nhân), KHÔNG phụ thuộc vào số lượng hay giới tính của vật bị sở hữu. Do đó, hình thức của tính từ sở hữu không bao giờ thêm '-s' dù danh từ đi sau là số nhiều ('our house' và 'our houses'). Chúng luôn đứng trước danh từ và mọi tính từ bổ nghĩa khác.",
+        "formulas": [
+          "I → my | you → your | he → his | she → her | it → its | we → our | they → their",
+          "Cấu trúc: Possessive Adj + (Adv) + (Adj) + Noun(số ít hoặc số nhiều)"
+        ],
+        "examples": [
+          {
+            "en": "Lan always shares her study notes with her classmates.",
+            "vi": "Lan luôn chia sẻ ghi chép học tập của cô ấy với các bạn cùng lớp."
+          },
+          {
+            "en": "Our school upgraded its science laboratory last semester.",
+            "vi": "Trường chúng tôi đã nâng cấp phòng thí nghiệm khoa học của trường vào học kỳ trước. ('its' thay cho 'our school')"
+          }
+        ],
+        "commonMistakes": [
+          "Thêm '-s' vào tính từ sở hữu khi danh từ đứng sau là số nhiều: 'ours books', 'theirs bags' → đúng: 'our books', 'their bags'.",
+          "Dùng lẫn lộn 'his' và 'her' khi chủ sở hữu không cùng giới tính với người nói: trong tiếng Anh, chọn 'his' hay 'her' dựa vào chủ sở hữu trong câu, không dựa vào giới tính người bị sở hữu ('Minh loves his mother', không dùng 'her mother' nếu nói mẹ của Minh)."
+        ]
+      },
+      {
+        "heading": "2. Cách dùng bắt buộc với bộ phận cơ thể, quần áo và từ 'own'",
+        "body": "Trong tiếng Việt, ta hay nói 'Tôi rửa tay' hoặc 'Cô ấy đeo kính' mà lược bỏ chữ 'của tôi / của cô ấy'. Trong tiếng Anh, khi nói về bộ phận cơ thể, quần áo, đồ dùng cá nhân hoặc người thân thuộc về ai đó, ta bắt buộc phải dùng tính từ sở hữu trước danh từ (chứ không dùng 'the'). Để nhấn mạnh 'của riêng ai', ta thêm 'own' ngay sau tính từ sở hữu.",
+        "formulas": [
+          "Tính từ sở hữu + bộ phận cơ thể / quần áo / đồ cá nhân (wash my hands, put on your jacket)",
+          "Nhấn mạnh: Tính từ sở hữu + own + Noun (my own bedroom, their own business)"
+        ],
+        "examples": [
+          {
+            "en": "Don't forget to put on your raincoat before leaving the house.",
+            "vi": "Đừng quên mặc áo mưa vào trước khi ra khỏi nhà nhé."
+          },
+          {
+            "en": "He injured his ankle while playing basketball yesterday.",
+            "vi": "Hôm qua cậu ấy bị chấn thương mắt cá chân khi chơi bóng rổ."
+          },
+          {
+            "en": "After graduating, she hopes to start her own design studio.",
+            "vi": "Sau khi tốt nghiệp, cô ấy hy vọng sẽ mở xưởng thiết kế của riêng mình."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng mạo từ 'the' thay cho tính từ sở hữu với bộ phận cơ thể: 'He broke the arm' → đúng: 'He broke his arm'.",
+          "Dùng 'of my own' sai vị trí trước danh từ: viết 'my own room' (trước danh từ) hoặc 'a room of my own' (sau danh từ)."
+        ]
+      },
+      {
+        "heading": "3. Phân biệt Tính từ sở hữu với Đại từ sở hữu và Các cặp đồng âm",
+        "body": "Tính từ sở hữu (my, your, her, our, their) LUÔN phải có danh từ theo sau, còn Đại từ sở hữu (mine, yours, hers, ours, theirs) đứng độc lập để thay thế cho cả cụm 'Tính từ sở hữu + danh từ'. Bên cạnh đó, cần kiểm tra kỹ dấu nháy đơn (') để không nhầm tính từ sở hữu với dạng viết tắt của 'is / are / has'.",
+        "formulas": [
+          "my + N = mine | your + N = yours | her + N = hers | our + N = ours | their + N = theirs",
+          "its (của nó) ≠ it's (it is / it has)  |  their (của họ) ≠ they're (they are) ≠ there (ở đó)",
+          "your (của bạn) ≠ you're (you are)  |  whose (của ai) ≠ who's (who is / who has)"
+        ],
+        "examples": [
+          {
+            "en": "Their presentation was concise, while ours included more visual charts.",
+            "vi": "Bài thuyết trình của họ súc tích, còn bài của chúng tôi có nhiều biểu đồ trực quan hơn."
+          },
+          {
+            "en": "The town is famous for its ancient bridges, and it's also known for friendly locals.",
+            "vi": "Thị trấn nổi tiếng với những cây cầu cổ của nó, và nơi đây cũng được biết đến nhờ người dân thân thiện."
+          }
+        ],
+        "commonMistakes": [
+          "Đặt đại từ sở hữu đứng trước danh từ: 'Ours teacher is kind' → đúng: 'Our teacher is kind'.",
+          "Viết sai chính tả 'it's' thay cho tính từ sở hữu 'its': 'The dog wagged it's tail' → đúng: 'its tail'."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Khi chủ ngữ là đại từ bất định chỉ người không rõ giới tính (everyone, somebody, anyone, nobody, each student), tiếng Anh hiện đại ưu tiên dùng tính từ sở hữu trung tính số ít 'their' ('Someone left their scarf on the chair', 'Everyone must bring their ID card').",
+      "Trong một số cụm động từ chỉ hành động tác động trực tiếp vào bộ phận cơ thể của người khác (khi người đó đã là tân ngữ đứng trước), tiếng Anh lại dùng 'the' chứ không dùng tính từ sở hữu: 'She patted him on the shoulder', 'The ball hit me in the face'.",
+      "Lưu ý hình thức 'his' dùng giống hệt nhau ở cả Tính từ sở hữu ('his bike') và Đại từ sở hữu ('This bike is his'); còn 'its' hầu như chỉ dùng làm Tính từ sở hữu (rất hiếm khi đứng một mình làm đại từ)."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Tính từ sở hữu (Possessive Adjective)",
+      "rightLabel": "Đại từ sở hữu / Viết tắt dễ nhầm",
+      "rows": [
+        {
+          "aspect": "Vị trí & Vai trò",
+          "left": "Bắt buộc đứng trước danh từ (my bag, our plan)",
+          "right": "Đại từ sở hữu đứng một mình không có N (mine, ours)"
+        },
+        {
+          "aspect": "its vs it's",
+          "left": "its + N = của nó (its color, its leaves)",
+          "right": "it's = it is / it has (It's raining / It's been great)"
+        },
+        {
+          "aspect": "their vs they're / there",
+          "left": "their + N = của họ (their homework)",
+          "right": "they're = they are | there = ở đó / có..."
+        },
+        {
+          "aspect": "your / whose vs viết tắt",
+          "left": "your + N (của bạn) | whose + N (của ai)",
+          "right": "you're = you are | who's = who is / who has"
+        }
+      ]
+    },
+    "relatedTopics": [4, 74, 84, 86],
+    "exercises": [
+      {
+        "id": "pos-94-ex1",
+        "type": "multiple-choice",
+        "question": "The students handed in ________ science projects before the noon deadline.",
+        "options": ["they're", "there", "their", "theirs"],
+        "answer": "their",
+        "explanation": "Trước cụm danh từ 'science projects' cần tính từ sở hữu 'their' (của họ). 'they're' là viết tắt của 'they are', 'there' chỉ nơi chốn, còn 'theirs' là đại từ sở hữu không đứng trước danh từ."
+      },
+      {
+        "id": "pos-94-ex2",
+        "type": "multiple-choice",
+        "question": "________ backpack was left beside the basketball court after practice?",
+        "options": ["Who's", "Whose", "Who", "Whom"],
+        "answer": "Whose",
+        "explanation": "Đứng trước danh từ 'backpack' để hỏi quyền sở hữu ('ba lô của ai') phải dùng từ hạn định sở hữu 'Whose'. 'Who's' là viết tắt của 'Who is / Who has', còn 'Who' và 'Whom' là đại từ không bổ nghĩa sở hữu trước danh từ."
+      },
+      {
+        "id": "pos-94-ex3",
+        "type": "multiple-choice",
+        "question": "Your essay has a strong conclusion, and ________ needs only a bit more evidence.",
+        "options": ["our", "ours", "we", "us"],
+        "answer": "ours",
+        "explanation": "Vị trí làm chủ ngữ đứng độc lập (không có danh từ theo sau, mang nghĩa 'bài luận của chúng tôi' = our essay) phải dùng đại từ sở hữu 'ours'. 'our' là tính từ sở hữu cần danh từ đi sau, còn 'we' (chúng tôi) và 'us' (tân ngữ) sai nghĩa và sai ngữ pháp."
+      },
+      {
+        "id": "pos-94-ex4",
+        "type": "fill-blank",
+        "question": "Wait a moment — let me wash ________ (the / my) hands before we start dinner.",
+        "answer": "my",
+        "explanation": "Với bộ phận cơ thể của chính chủ ngữ ('hands'), tiếng Anh dùng tính từ sở hữu 'my' ('wash my hands'), không dùng mạo từ 'the' như cách nói lược bỏ trong tiếng Việt."
+      },
+      {
+        "id": "pos-94-ex5",
+        "type": "fill-blank",
+        "question": "Look at that oak tree; ________ (it's / its) branches stretch across the whole garden.",
+        "answer": "its",
+        "explanation": "Đứng trước danh từ 'branches' (những cành cây của nó) phải dùng tính từ sở hữu 'its' (không có dấu nháy đơn). 'it's' nghĩa là 'it is / it has' nên sai."
+      },
+      {
+        "id": "pos-94-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["should", "Everyone", "bring", "own", "their", "notebook", "to", "the", "workshop"],
+        "answer": "Everyone should bring their own notebook to the workshop",
+        "explanation": "Đại từ bất định 'Everyone' kết hợp tính từ sở hữu trung tính 'their' và từ nhấn mạnh 'own' trước danh từ 'notebook'."
+      }
+    ]
+  }
+}

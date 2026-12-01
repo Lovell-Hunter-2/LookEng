@@ -1,0 +1,922 @@
+[
+  {
+    "id": "story-short-1",
+    "category": "Truyện ngắn",
+    "title": "The Old Lantern in the Rain",
+    "titleVi": "Chiếc đèn lồng cũ trong mưa",
+    "level": "A2+",
+    "author": "Nguyên tác LookEng",
+    "summary": "Câu chuyện ngắn về một buổi tối mưa và chiếc đèn lồng cũ ở góc phố nhỏ.",
+    "paragraphs": [
+      {
+        "en": "Every autumn, heavy rain swept across the narrow cobblestone street near the river.",
+        "vi": "Mỗi độ thu về, những cơn mưa nặng hạt lại quét qua con phố lát đá hẹp gần bờ sông."
+      },
+      {
+        "en": "On the corner stood a small bookshop with a warm brass lantern hanging above its wooden door.",
+        "vi": "Ở góc phố có một hiệu sách nhỏ với chiếc đèn lồng bằng đồng ấm áp treo phía trên cánh cửa gỗ."
+      },
+      {
+        "en": "Minh often hurried past that shop after work, holding a wet umbrella and thinking about tomorrow's tasks.",
+        "vi": "Minh thường vội vã đi ngang qua hiệu sách ấy sau giờ làm, tay cầm chiếc ô ướt sũng và nghĩ ngợi về công việc ngày mai."
+      },
+      {
+        "en": "One evening, a sudden gust of wind blew his umbrella inside out, so he stepped under the shop's awning for shelter.",
+        "vi": "Một buổi tối nọ, cơn gió bất chợt thổi lật ngược chiếc ô của anh, nên anh bước vào dưới mái hiên hiệu sách để trú mưa."
+      },
+      {
+        "en": "Inside, an elderly shopkeeper smiled and offered him a dry towel and a cup of hot ginger tea.",
+        "vi": "Bên trong, một ông chủ tiệm lớn tuổi mỉm cười đưa cho anh chiếc khăn khô và một tách trà gừng nóng."
+      },
+      {
+        "en": "As Minh waited for the storm to calm, he picked up an old bilingual notebook resting near the window.",
+        "vi": "Trong lúc chờ cơn mưa ngớt dần, Minh cầm lên một cuốn sổ tay song ngữ cũ đặt gần khung cửa sổ."
+      },
+      {
+        "en": "Page by page, he read simple reflections on patience, quiet mornings, and the joy of learning slowly.",
+        "vi": "Từng trang một, anh đọc những dòng suy ngẫm giản dị về sự kiên nhẫn, những buổi sáng yên bình và niềm vui học hỏi từ tốn."
+      },
+      {
+        "en": "When the rain finally softened, Minh thanked the shopkeeper and promised to return the next weekend—not just to shelter from the storm, but to read.",
+        "vi": "Khi cơn mưa cuối cùng dịu lại, Minh cảm ơn ông chủ tiệm và hứa cuối tuần sau sẽ quay lại — không chỉ để trú mưa, mà để đọc sách."
+      }
+    ]
+  },
+  {
+    "id": "story-short-2",
+    "category": "Truyện ngắn",
+    "title": "A Letter Across the Sea",
+    "titleVi": "Bức thư vượt đại dương",
+    "level": "A2",
+    "author": "Nguyên tác LookEng",
+    "summary": "Hai người bạn viết thư tay trao đổi ngôn ngữ suốt một năm trời.",
+    "paragraphs": [
+      {
+        "en": "Linh met Clara during a summer volunteer camp in the central highlands.",
+        "vi": "Linh gặp Clara trong một trại tình nguyện mùa hè ở vùng cao nguyên miền Trung."
+      },
+      {
+        "en": "Before Clara flew back to Ireland, the two friends promised to write one handwritten letter each month.",
+        "vi": "Trước khi Clara bay trở về Ireland, hai người bạn hứa sẽ viết cho nhau một bức thư tay mỗi tháng."
+      },
+      {
+        "en": "Linh wrote in English so she could practice expressing her everyday thoughts naturally.",
+        "vi": "Linh viết bằng tiếng Anh để luyện tập cách diễn đạt những suy nghĩ thường ngày một cách tự nhiên."
+      },
+      {
+        "en": "In return, Clara wrote short replies filled with friendly corrections and small sketches of rainy Dublin streets.",
+        "vi": "Đáp lại, Clara gửi những bức hồi âm ngắn kèm các gợi ý sửa câu thân thiện và vài bức ký họa đường phố Dublin ngày mưa."
+      },
+      {
+        "en": "At first, Linh needed an hour and a dictionary to finish a single paragraph.",
+        "vi": "Ban đầu, Linh mất cả tiếng đồng hồ cùng cuốn từ điển mới viết xong một đoạn văn."
+      },
+      {
+        "en": "By winter, however, words flowed onto the paper without hesitation, carrying stories of street markets and spring blossoms.",
+        "vi": "Thế nhưng đến mùa đông, câu chữ đã tuôn chảy trên trang giấy chẳng chút ngập ngừng, mang theo chuyện chợ phiên và hoa nở mùa xuân."
+      },
+      {
+        "en": "Language, Linh realized, grows strongest when it carries real friendship across distance.",
+        "vi": "Linh nhận ra rằng ngôn ngữ phát triển mạnh mẽ nhất khi nó chuyên chở tình bạn chân thành vượt qua khoảng cách."
+      }
+    ]
+  },
+  {
+    "id": "story-short-3",
+    "category": "Truyện ngắn",
+    "title": "The Last Train to the Coast",
+    "titleVi": "Chuyến tàu cuối ra vùng biển",
+    "level": "A2+",
+    "author": "Nguyên tác LookEng",
+    "summary": "Cuộc trò chuyện bất ngờ trên chuyến tàu đêm giúp Huy tìm lại cảm hứng học ngoại ngữ.",
+    "paragraphs": [
+      {
+        "en": "Huy boarded the evening train just two minutes before the silver doors slid shut.",
+        "vi": "Huy lên chuyến tàu buổi tối chỉ hai phút trước khi cánh cửa bạc khép lại."
+      },
+      {
+        "en": "The carriage was nearly empty, except for a retired teacher reading a paperback beside the window.",
+        "vi": "Toa tàu gần như trống vắng, ngoại trừ một thầy giáo về hưu đang đọc cuốn sách bìa mềm bên khung cửa sổ."
+      },
+      {
+        "en": "When the train passed a quiet valley, the teacher noticed Huy staring tiredly at an English vocabulary list.",
+        "vi": "Khi đoàn tàu lướt qua một thung lũng yên tĩnh, thầy giáo nhận thấy Huy đang nhìn mệt mỏi vào tờ danh sách từ vựng tiếng Anh."
+      },
+      {
+        "en": "\"Trying to remember twenty words in one night?\" the older man asked with a gentle laugh.",
+        "vi": "\"Cậu đang cố nhớ hai mươi từ trong một tối sao?\" người đàn ông lớn tuổi hỏi kèm tiếng cười hiền hậu."
+      },
+      {
+        "en": "Huy nodded and admitted that he always forgot new verbs as soon as the week ended.",
+        "vi": "Huy gật đầu và thú nhận rằng mình luôn quên sạch các động từ mới ngay khi tuần kết thúc."
+      },
+      {
+        "en": "The teacher closed his book and suggested a simpler game: describe three ordinary things outside the window in short sentences.",
+        "vi": "Thầy giáo gấp sách lại và gợi ý một trò chơi đơn giản hơn: hãy tả ba điều bình dị ngoài cửa sổ bằng những câu ngắn."
+      },
+      {
+        "en": "For the next forty minutes, they named fishing boats, distant harbor lights, and clouds drifting above the dark hills.",
+        "vi": "Suốt bốn mươi phút tiếp theo, họ gọi tên những chiếc thuyền đánh cá, ánh đèn bến cảng xa xa và đám mây trôi trên những ngọn đồi tối."
+      },
+      {
+        "en": "By the time the train reached the coastal station, Huy felt wide awake, holding a page full of living phrases instead of lonely words.",
+        "vi": "Khi tàu tới ga ven biển, Huy thấy mình hoàn toàn tỉnh táo, trong tay là trang giấy đầy những cụm từ sống động thay vì những từ đơn lẻ."
+      }
+    ]
+  },
+  {
+    "id": "story-short-4",
+    "category": "Truyện ngắn",
+    "title": "The Clockmaker's Apprentice",
+    "titleVi": "Người học việc của bác thợ đồng hồ",
+    "level": "B1",
+    "author": "Nguyên tác LookEng",
+    "summary": "Bài học về sự tỉ mỉ và nhịp điệu tự nhiên qua tiệm đồng hồ cổ của bác An.",
+    "paragraphs": [
+      {
+        "en": "Above the noisy flower market stood a tiny workshop where old wall clocks ticked in calm harmony.",
+        "vi": "Phía trên khu chợ hoa ồn ã có một xưởng nhỏ nơi những chiếc đồng hồ treo tường cổ tích tắc hòa nhịp êm đềm."
+      },
+      {
+        "en": "Every afternoon after school, sixteen-year-old Mai helped her grandfather clean dusty gears with a soft brush.",
+        "vi": "Mỗi buổi chiều sau giờ học, cô bé Mai mười sáu tuổi lại giúp ông ngoại lau sạch những bánh răng bám bụi bằng chiếc chổi lông mềm."
+      },
+      {
+        "en": "She used to rush through each task, eager to finish quickly and check messages on her phone.",
+        "vi": "Trước đây em thường làm vội cho xong mọi việc để nhanh chóng kiểm tra tin nhắn trên điện thoại."
+      },
+      {
+        "en": "One Tuesday, a tiny brass spring slipped from her tweezers and bounced into a corner behind a wooden cabinet.",
+        "vi": "Một ngày thứ Ba, chiếc lò xo đồng nhỏ xíu tuột khỏi nhíp của em và nảy vào góc khuất sau chiếc tủ gỗ."
+      },
+      {
+        "en": "Instead of scolding her, her grandfather sat down beside her and held a small flashlight steady along the floor.",
+        "vi": "Thay vì trách mắng, ông ngoại ngồi xuống bên cạnh em và giữ chắc chiếc đèn pin nhỏ rọi sát mặt sàn."
+      },
+      {
+        "en": "\"A clock never skips a second to reach noon faster,\" he said quietly while they searched together.",
+        "vi": "\"Đồng hồ chẳng bao giờ nhảy cóc một giây để chạm tới buổi trưa nhanh hơn đâu,\" ông nhẹ nhàng nói trong lúc hai ông cháu cùng tìm."
+      },
+      {
+        "en": "Ten minutes later, Mai spotted the golden reflection near the baseboard and placed the spring back into its slot with steady hands.",
+        "vi": "Mười phút sau, Mai trông thấy ánh kim lóe lên gần chân tường và đặt chiếc lò xo trở lại khe khớp bằng đôi tay vững vàng."
+      },
+      {
+        "en": "When the clock began chiming five clear notes, Mai understood that patience turns clumsy effort into quiet skill.",
+        "vi": "Khi chiếc đồng hồ ngân vang năm tiếng chuông trong trẻo, Mai hiểu ra rằng sự kiên nhẫn biến những nỗ lực vụng về thành tay nghề điềm tĩnh."
+      }
+    ]
+  },
+  {
+    "id": "story-short-5",
+    "category": "Truyện ngắn",
+    "title": "A Shared Umbrella on Tuesday",
+    "titleVi": "Chiếc ô chung ngày thứ Ba",
+    "level": "A2+",
+    "author": "Nguyên tác LookEng",
+    "summary": "Một cơn mưa bất chợt ngoài cổng trường đại học gắn kết hai người bạn cùng lớp.",
+    "paragraphs": [
+      {
+        "en": "Dark clouds gathered over the university courtyard just as the afternoon lecture ended.",
+        "vi": "Những đám mây đen kéo tới phủ kín sân trường đại học đúng lúc buổi học chiều vừa kết thúc."
+      },
+      {
+        "en": "Trang stood by the glass doors, realizing she had left her raincoat inside her locker on the fourth floor.",
+        "vi": "Trang đứng bên cánh cửa kính, chợt nhận ra mình đã để quên áo mưa trong tủ đồ ở tầng bốn."
+      },
+      {
+        "en": "Beside her, David, an exchange student from Melbourne, held a wide navy umbrella and checked the bus schedule.",
+        "vi": "Bên cạnh cô, David, một sinh viên trao đổi đến từ Melbourne, đang cầm chiếc ô xanh than rộng bản và xem giờ xe buýt."
+      },
+      {
+        "en": "\"Are you heading toward the metro stop?\" he asked politely, gesturing toward the soaked walkway.",
+        "vi": "\"Bạn có đi về phía trạm tàu điện không?\" cậu lịch sự hỏi, ra hiệu về phía lối đi ướt đẫm nước mưa."
+      },
+      {
+        "en": "They walked slowly under one umbrella, sharing stories about spicy street food and funny local idioms.",
+        "vi": "Họ bước chậm rãi dưới chung một tán ô, kể cho nhau nghe chuyện món ăn đường phố cay nồng và những thành ngữ địa phương thú vị."
+      },
+      {
+        "en": "Trang taught David how to say \"a sudden shower\" in Vietnamese, while he explained why Australians shorten long words.",
+        "vi": "Trang dạy David cách nói \"mưa rào bất chợt\" bằng tiếng Việt, còn cậu giải thích vì sao người Úc hay rút gọn các từ dài."
+      },
+      {
+        "en": "By the time they reached the dry station roof, the rain had turned an ordinary Tuesday walk into the best speaking practice of the month.",
+        "vi": "Khi cả hai bước tới mái che khô ráo của nhà ga, cơn mưa đã biến quãng đường chiều thứ Ba bình thường thành buổi luyện nói tuyệt vời nhất trong tháng."
+      }
+    ]
+  },
+  {
+    "id": "story-micro-1",
+    "category": "Truyện ngắn",
+    "title": "Two Keys on the Kitchen Table",
+    "titleVi": "Hai chiếc chìa khóa trên bàn bếp",
+    "level": "A2",
+    "author": "Truyện cực ngắn · Nguyên tác LookEng",
+    "summary": "Truyện cực ngắn ấm áp về thói quen nhỏ của hai chị em sống xa nhà.",
+    "paragraphs": [
+      {
+        "en": "Every Friday night, Lan placed two silver keys side by side on the wooden kitchen table.",
+        "vi": "Mỗi tối thứ Sáu, Lan luôn đặt hai chiếc chìa khóa bạc cạnh nhau trên chiếc bàn gỗ trong bếp."
+      },
+      {
+        "en": "Her younger sister, Vy, worked late shifts at a neighborhood bakery across town.",
+        "vi": "Em gái cô là Vy thường làm ca muộn tại một tiệm bánh ở phía bên kia thành phố."
+      },
+      {
+        "en": "One key opened their front door, and the other belonged to a small tin box filled with warm almond biscuits.",
+        "vi": "Một chiếc chìa khóa mở cửa trước, còn chiếc kia mở hộp thiếc nhỏ đựng đầy bánh quy hạnh nhân ấm giòn."
+      },
+      {
+        "en": "Beside the box sat a sticky note written in simple English: \"You did well today. Rest now.\"",
+        "vi": "Bên cạnh hộp bánh có tờ giấy nhớ viết bằng tiếng Anh giản dị: \"Hôm nay em đã làm rất tốt. Nghỉ ngơi nhé.\""
+      },
+      {
+        "en": "Vy never met Lan awake after midnight, yet she always answered with a tiny drawing of a smiling moon.",
+        "vi": "Vy chẳng mấy khi gặp chị còn thức sau nửa đêm, nhưng cô bé luôn đáp lại bằng hình vẽ nhỏ xíu một vầng trăng đang cười."
+      },
+      {
+        "en": "Sometimes two short lines on paper carry more warmth than an hour of hurried conversation.",
+        "vi": "Đôi khi hai dòng chữ ngắn trên giấy lại mang theo nhiều hơi ấm hơn cả một giờ trò chuyện vội vàng."
+      }
+    ]
+  },
+  {
+    "id": "story-micro-2",
+    "category": "Truyện ngắn",
+    "title": "The Note Inside the Library Book",
+    "titleVi": "Mẩu giấy trong cuốn sách thư viện",
+    "level": "A2",
+    "author": "Truyện cực ngắn · Nguyên tác LookEng",
+    "summary": "Truyện cực ngắn về lời nhắn ẩn danh giúp một độc giả vượt qua kỳ thi nói.",
+    "paragraphs": [
+      {
+        "en": "While preparing for an English speaking test, Tuan borrowed a worn grammar guide from the city library.",
+        "vi": "Trong lúc chuẩn bị cho kỳ thi nói tiếng Anh, Tuấn mượn một cuốn sách ngữ pháp sờn gáy từ thư viện thành phố."
+      },
+      {
+        "en": "Near page forty-two, a folded yellow bookmark slipped gently onto his desk.",
+        "vi": "Gần trang bốn mươi hai, một chiếc thẻ đánh dấu sách màu vàng gấp đôi khẽ trượt xuống mặt bàn của cậu."
+      },
+      {
+        "en": "On the card, neat blue ink read: \"Don't worry about small mistakes. Keep speaking clearly.\"",
+        "vi": "Trên tấm thẻ, nét mực xanh ngay ngắn viết: \"Đừng lo về những lỗi nhỏ. Cứ tiếp tục nói thật rõ ràng nhé.\""
+      },
+      {
+        "en": "Tuan smiled, pinned the card above his lamp, and practiced reading aloud for twenty minutes every evening.",
+        "vi": "Tuấn mỉm cười, kẹp tấm thẻ phía trên đèn bàn và luyện đọc to suốt hai mươi phút mỗi tối."
+      },
+      {
+        "en": "After passing the exam with confidence, he returned the book to the shelf.",
+        "vi": "Sau khi tự tin vượt qua kỳ thi, cậu mang cuốn sách trả lại lên kệ thư viện."
+      },
+      {
+        "en": "Inside the same page, he added one new line below the first message: \"Thank you. Now it is the next reader's turn.\"",
+        "vi": "Ngay trang sách ấy, cậu viết thêm một dòng mới bên dưới lời nhắn cũ: \"Cảm ơn bạn. Giờ là lượt của người đọc tiếp theo.\""
+      }
+    ]
+  },
+  {
+    "id": "story-fable-1",
+    "category": "Truyện ngụ ngôn",
+    "title": "The Fox and the Grapes",
+    "titleVi": "Con cáo và chùm nho",
+    "level": "A2+",
+    "author": "Aesop (Public Domain)",
+    "summary": "Chú cáo không với tới chùm nho chín và tự an ủi rằng nho vẫn còn xanh.",
+    "paragraphs": [
+      {
+        "en": "One hot summer afternoon, a hungry fox was walking through an orchard when he spotted a bunch of ripe grapes hanging high on a vine.",
+        "vi": "Một buổi chiều hè oi bức, chú cáo đói bụng đang dạo bước qua vườn cây ăn quả thì trông thấy một chùm nho chín mọng treo cao trên giàn."
+      },
+      {
+        "en": "The dark purple fruit glistened in the sunlight, and the fox's mouth watered immediately.",
+        "vi": "Những quả nho tím sẫm óng ánh dưới nắng khiến chú cáo thèm thuồng ngay lập tức."
+      },
+      {
+        "en": "\"Just the thing to quench my thirst,\" he thought, stepping back a few paces to take a running leap.",
+        "vi": "\"Đúng thứ để giải cơn khát của mình đây rồi,\" cáo thầm nghĩ rồi lùi lại vài bước để lấy đà nhảy vọt lên."
+      },
+      {
+        "en": "He sprang into the air with all his strength, yet his jaws snapped only empty air well below the branch.",
+        "vi": "Chú tung mình lên không trung bằng tất cả sức lực, nhưng hàm răng chỉ đớp trúng khoảng không bên dưới cành nho khá xa."
+      },
+      {
+        "en": "Determined not to fail, the fox tried again and again until his legs grew weary and his breath came short.",
+        "vi": "Quyết không chịu thua, cáo thử hết lần này đến lần khác cho tới khi đôi chân rã rời và hơi thở hổn hển."
+      },
+      {
+        "en": "At last, realizing the grapes were completely out of reach, he turned away with his nose in the air.",
+        "vi": "Cuối cùng, nhận ra chùm nho hoàn toàn ngoài tầm với, chú quay lưng bỏ đi với vẻ mặt hếch mũi kiêu kỳ."
+      },
+      {
+        "en": "\"Those grapes are surely sour anyway,\" he muttered. \"I would not eat them even if they fell at my feet.\"",
+        "vi": "\"Đằng nào mấy quả nho đó chắc chắn cũng chua loét,\" cáo lẩm bẩm. \"Có rụng ngay dưới chân ta cũng chẳng thèm ăn.\""
+      },
+      {
+        "en": "Moral: It is easy to despise what you cannot attain.",
+        "vi": "Bài học: Người ta rất dễ chê bai thứ mà mình không thể đạt được."
+      }
+    ]
+  },
+  {
+    "id": "story-fable-2",
+    "category": "Truyện ngụ ngôn",
+    "title": "The Tortoise and the Hare",
+    "titleVi": "Rùa và Thỏ",
+    "level": "A2",
+    "author": "Aesop (Public Domain)",
+    "summary": "Cuộc đua giữa thỏ nhanh nhẹn chủ quan và rùa chậm rãi nhưng kiên trì.",
+    "paragraphs": [
+      {
+        "en": "A speedy hare once boasted loudly before all the forest animals that nobody could ever defeat him in a race.",
+        "vi": "Xưa có chú thỏ nhanh nhẹn từng khoe khoang ầm ĩ trước muôn thú trong rừng rằng chẳng ai có thể thắng nổi mình trong một cuộc đua."
+      },
+      {
+        "en": "Quietly, a tortoise stepped forward and offered to race him along the meadow path.",
+        "vi": "Lặng lẽ, một chú rùa bước lên và ngỏ lời thi chạy cùng thỏ dọc theo con đường đồng cỏ."
+      },
+      {
+        "en": "The hare laughed heartily at the idea, yet he agreed just for amusement.",
+        "vi": "Thỏ bật cười sảng khoái trước lời thách đấu ấy, nhưng vẫn đồng ý chỉ để mua vui."
+      },
+      {
+        "en": "When the race began, the hare dashed ahead like the wind and soon left the tortoise far out of sight.",
+        "vi": "Khi cuộc đua bắt đầu, thỏ phóng vút lên như gió và chẳng mấy chốc bỏ rùa lại tít phía sau khuất tầm mắt."
+      },
+      {
+        "en": "Confident of an effortless victory, the hare lay down beneath a shady oak tree to take a short nap.",
+        "vi": "Tin chắc chiến thắng nằm gọn trong tay, thỏ ngả lưng dưới gốc cây sồi râm mát để chợp mắt một lát."
+      },
+      {
+        "en": "Meanwhile, the tortoise kept moving forward step by step, never pausing to look back or complain.",
+        "vi": "Trong lúc đó, rùa vẫn kiên trì tiến bước từng bước một, chẳng dừng lại ngoái nhìn hay than phiền."
+      },
+      {
+        "en": "Hours later, the hare awoke with a start—only to see the steady tortoise crossing the finish line ahead of him.",
+        "vi": "Nhiều giờ sau, thỏ giật mình tỉnh giấc — chỉ kịp thấy chú rùa bền bỉ đang bước qua vạch đích trước mình."
+      },
+      {
+        "en": "Moral: Slow and steady wins the race.",
+        "vi": "Bài học: Chậm mà chắc sẽ giành chiến thắng."
+      }
+    ]
+  },
+  {
+    "id": "story-fable-3",
+    "category": "Truyện ngụ ngôn",
+    "title": "The Oak Tree and the Reed",
+    "titleVi": "Cây sồi và bụi lau",
+    "level": "A2",
+    "author": "Aesop (Public Domain, adapted)",
+    "summary": "Bài học ngụ ngôn về sự mềm dẻo giúp vượt qua giông bão cuộc đời.",
+    "paragraphs": [
+      {
+        "en": "Beside a clear river stood a proud oak tree whose thick trunk never bent in the breeze.",
+        "vi": "Bên dòng sông trong vắt mọc lên một cây sồi kiêu hãnh với thân gỗ dày chẳng bao giờ chịu cúi trước làn gió."
+      },
+      {
+        "en": "Down near the water grew slender green reeds that swayed softly whenever the wind passed by.",
+        "vi": "Sát mép nước là những khóm lau xanh mảnh mai khẽ đung đưa mỗi khi có ngọn gió thổi qua."
+      },
+      {
+        "en": "\"How weak you look!\" the oak called down. \"Even a tiny gust makes you bow to the mud.\"",
+        "vi": "\"Các ngươi trông thật yếu ớt!\" cây sồi cất tiếng gọi xuống. \"Chỉ một cơn gió nhỏ cũng khiến các ngươi rạp sát mặt bùn.\""
+      },
+      {
+        "en": "The reeds said nothing, calmly bending their leaves with the evening air.",
+        "vi": "Bụi lau không đáp lời, chỉ điềm tĩnh nghiêng tán lá theo làn gió chiều."
+      },
+      {
+        "en": "That night, a fierce autumn storm swept across the valley with howling wind and heavy rain.",
+        "vi": "Đêm đó, một cơn bão mùa thu dữ dội quét qua thung lũng kèm tiếng gió gào và mưa xối xả."
+      },
+      {
+        "en": "The reeds bowed low until the storm passed, rising unharmed at sunrise, while the rigid oak lay uprooted across the bank.",
+        "vi": "Bụi lau rạp mình xuống thấp cho tới khi bão tan rồi vươn thẳng bình yên lúc bình minh, trong khi cây sồi cứng cỏi lại bật gốc nằm ngang bờ sông."
+      },
+      {
+        "en": "Moral: Flexibility often carries greater strength than stubborn pride.",
+        "vi": "Bài học: Sự mềm dẻo thích nghi thường mang lại sức mạnh lớn hơn lòng kiêu hãnh cứng nhắc."
+      }
+    ]
+  },
+  {
+    "id": "story-fairy-1",
+    "category": "Truyện cổ tích",
+    "title": "The Elves and the Shoemaker",
+    "titleVi": "Các chú lùn và bác thợ giày",
+    "level": "A2+",
+    "author": "Brothers Grimm (Public Domain, adapted)",
+    "summary": "Hai chú lùn tốt bụng âm thầm giúp bác thợ giày nghèo vượt qua khó khăn.",
+    "paragraphs": [
+      {
+        "en": "Once upon a time, an honest shoemaker became so poor that he had only enough leather left to make one last pair of shoes.",
+        "vi": "Ngày xửa ngày xưa, có một bác thợ giày lương thiện nghèo đến mức chỉ còn đủ da để đóng một đôi giày cuối cùng."
+      },
+      {
+        "en": "In the evening, he cut out the leather carefully and left it on his workbench to sew the next morning.",
+        "vi": "Buổi tối, bác cẩn thận cắt sẵn miếng da rồi để trên bàn thợ để sáng hôm sau khâu tiếp."
+      },
+      {
+        "en": "When dawn broke, he gasped in amazement: a pair of finely stitched shoes stood ready on the table!",
+        "vi": "Khi bình minh ló rạng, bác sửng sốt thốt lên: một đôi giày khâu tinh xảo đã hoàn thành ngay ngắn trên bàn!"
+      },
+      {
+        "en": "Soon a traveler bought the shoes for a generous price, allowing the shoemaker to buy leather for two more pairs.",
+        "vi": "Chẳng lâu sau, một người khách đi đường mua đôi giày với giá hậu hĩnh, giúp bác có tiền mua da làm thêm hai đôi nữa."
+      },
+      {
+        "en": "Night after night, the mysterious helpers finished his work, until the shoemaker and his wife decided to stay awake and watch.",
+        "vi": "Đêm này qua đêm khác, những người bạn bí ẩn vẫn âm thầm làm giúp, cho đến khi vợ chồng bác quyết định thức đêm để xem."
+      },
+      {
+        "en": "At midnight, two tiny elves tiptoed in, stitched briskly with neat fingers, and vanished before sunrise.",
+        "vi": "Lúc nửa đêm, hai chú lùn tí hon rón rén bước vào, khâu thoăn thoắt bằng đôi tay khéo léo rồi biến mất trước lúc mặt trời mọc."
+      },
+      {
+        "en": "In gratitude, the couple sewed warm little coats and tiny shoes for the elves, who danced joyfully and never needed to return again.",
+        "vi": "Để tỏ lòng biết ơn, hai vợ chồng may tặng các chú lùn những chiếc áo ấm nhỏ xinh và đôi giày tí hon; các chú vui sướng nhảy múa và bác thợ giày từ đó sống sung túc mãi mãi."
+      }
+    ]
+  },
+  {
+    "id": "story-fairy-2",
+    "category": "Truyện cổ tích",
+    "title": "The Emperor's Nightingale",
+    "titleVi": "Chim họa mi của Hoàng đế",
+    "level": "B1",
+    "author": "Hans Christian Andersen (Public Domain, adapted)",
+    "summary": "Tiếng hót chân thật của chim họa mi rừng xanh làm rung động trái tim nhà vua.",
+    "paragraphs": [
+      {
+        "en": "Far inside a quiet cedar forest near a grand palace lived a small gray nightingale whose song healed weary hearts.",
+        "vi": "Sâu trong khu rừng tuyết tùng yên tĩnh gần một cung điện nguy nga có chú chim họa mi xám nhỏ bé với tiếng hót xoa dịu những trái tim mỏi mệt."
+      },
+      {
+        "en": "Travelers from distant lands wrote poems about the bird, until the Emperor heard of it and invited the nightingale to court.",
+        "vi": "Lữ khách từ phương xa viết thơ ca ngợi chú chim, cho tới khi Hoàng đế nghe tiếng và mời họa mi vào cung."
+      },
+      {
+        "en": "When the nightingale sang in the marble hall, tears of pure joy shone in the Emperor's eyes.",
+        "vi": "Khi họa mi cất tiếng hót giữa đại sảnh cẩm thạch, những giọt lệ hạnh phúc lấp lánh nơi khóe mắt Hoàng đế."
+      },
+      {
+        "en": "Later, a jewel-covered mechanical bird arrived as a gift, singing the exact same tune thirty times without tiring.",
+        "vi": "Ít lâu sau, một chú chim máy nạm ngọc được dâng tặng, hát lặp đi lặp lại đúng một giai điệu suốt ba mươi lần không biết mệt."
+      },
+      {
+        "en": "Everyone praised the glittering toy, and the real nightingale quietly flew back to the green woods.",
+        "vi": "Mọi người hết lời khen ngợi món đồ chơi lấp lánh, còn chim họa mi thật lặng lẽ bay trở về rừng xanh."
+      },
+      {
+        "en": "Years later, the mechanical springs snapped, and the Emperor fell gravely ill in silence.",
+        "vi": "Nhiều năm sau, dây cót chim máy bị gãy, và Hoàng đế lâm bệnh nặng trong sự tĩnh lặng u buồn."
+      },
+      {
+        "en": "Hearing of his sorrow, the little nightingale returned to the windowsill and sang freely, restoring warmth and strength to the ruler's heart.",
+        "vi": "Hay tin nhà vua buồn bã, chú họa mi nhỏ bay về bên bậu cửa sổ và cất tiếng hát tự do, mang lại hơi ấm và sinh lực cho trái tim nhà vua."
+      }
+    ]
+  },
+  {
+    "id": "story-fairy-3",
+    "category": "Truyện cổ tích",
+    "title": "The Three Golden Apples",
+    "titleVi": "Ba quả táo vàng",
+    "level": "A2+",
+    "author": "Truyện cổ tích cải biên LookEng",
+    "summary": "Chàng trai trẻ lên đường tìm ba quả táo vàng và khám phá giá trị của lòng tốt trên hành trình.",
+    "paragraphs": [
+      {
+        "en": "Long ago, a gentle queen fell ill and wished only to taste an apple from the eastern silver orchard.",
+        "vi": "Ngày xưa, có một hoàng hậu hiền từ lâm bệnh và chỉ mong được nếm một trái táo từ khu vườn bạc ở phương Đông."
+      },
+      {
+        "en": "Her youngest son, Julian, packed a loaf of bread and walked bravely toward the misty mountains.",
+        "vi": "Người con trai út của bà là Julian gói một ổ bánh mì rồi dũng cảm bước về phía dãy núi mờ sương."
+      },
+      {
+        "en": "Along the rocky path, he met an injured sparrow and wrapped its wing in a clean handkerchief.",
+        "vi": "Dọc con đường đá, chàng bắt gặp một chú chim sẻ bị thương và dùng chiếc khăn tay sạch băng lại đôi cánh cho chú."
+      },
+      {
+        "en": "Farther on, he shared half his bread with an old woodcutter resting beside a frozen brook.",
+        "vi": "Đi xa hơn nữa, chàng chia nửa ổ bánh mì cho một bác tiều phu già đang ngồi nghỉ bên con suối đóng băng."
+      },
+      {
+        "en": "Grateful for his kindness, the woodcutter gave Julian a brass compass that pointed straight toward hidden gardens.",
+        "vi": "Cảm động trước tấm lòng nhân hậu ấy, bác tiều phu tặng Julian chiếc la bàn đồng luôn chỉ thẳng tới những khu vườn ẩn giấu."
+      },
+      {
+        "en": "At sunset, the sparrow guided him past thick hedges to a quiet tree bearing three shining golden apples.",
+        "vi": "Khi hoàng hôn buông xuống, chú chim sẻ dẫn chàng xuyên qua hàng rào rậm tới một gốc cây yên tĩnh trĩu ba quả táo vàng rực rỡ."
+      },
+      {
+        "en": "Julian picked the fruit respectfully, planted three seeds in return, and hurried home before winter deepened.",
+        "vi": "Julian trân trọng hái lấy quả, gieo lại ba hạt giống đền đáp rồi vội vã trở về trước khi mùa đông thêm giá buốt."
+      },
+      {
+        "en": "The queen recovered with her very first bite, reminded that kindness always prepares the road ahead.",
+        "vi": "Hoàng hậu bình phục ngay từ miếng táo đầu tiên, thầm nhớ rằng lòng tốt luôn mở sẵn con đường phía trước."
+      }
+    ]
+  },
+  {
+    "id": "story-joke-1",
+    "category": "Truyện cười",
+    "title": "The Helpful Echo",
+    "titleVi": "Tiếng vang biết giúp đỡ",
+    "level": "A2",
+    "author": "Nguyên tác LookEng",
+    "summary": "Chuyện vui nhẹ nhàng về tiếng vang trên đỉnh núi và câu trả lời bất ngờ.",
+    "paragraphs": [
+      {
+        "en": "Two friends hiked up a misty valley to test the famous echo near the cliffs.",
+        "vi": "Hai người bạn leo lên một thung lũng mờ sương để thử tiếng vang nổi tiếng gần vách đá."
+      },
+      {
+        "en": "The first friend cupped his hands and shouted proudly, \"Who is the smartest person here?\"",
+        "vi": "Người bạn thứ nhất chụm tay lại và hét lớn đầy tự hào: \"Ai là người thông minh nhất ở đây?\""
+      },
+      {
+        "en": "Seconds later, the mountain echoed back clearly: \"...person here... person here...\"",
+        "vi": "Vài giây sau, ngọn núi vọng lại rõ mồn một: \"...ở đây... ở đây...\""
+      },
+      {
+        "en": "His companion smiled and whispered, \"Wait, let me try a simpler question in English.\"",
+        "vi": "Người bạn đồng hành mỉm cười thì thầm: \"Khoan đã, để tôi thử hỏi một câu đơn giản hơn bằng tiếng Anh xem.\""
+      },
+      {
+        "en": "He shouted across the canyon, \"Should we eat lunch now?\"",
+        "vi": "Anh ta hét vang qua hẻm núi: \"Chúng ta nên ăn trưa bây giờ chưa?\""
+      },
+      {
+        "en": "Before the echo even returned, both backpacks were already open on the grass.",
+        "vi": "Thậm chí trước khi tiếng vang kịp vọng về, cả hai chiếc ba lô đã mở sẵn trên bãi cỏ."
+      }
+    ]
+  },
+  {
+    "id": "story-joke-2",
+    "category": "Truyện cười",
+    "title": "The Polite Alarm Clock",
+    "titleVi": "Chiếc đồng hồ báo thức quá lịch sự",
+    "level": "A2",
+    "author": "Nguyên tác LookEng",
+    "summary": "Chiếc đồng hồ báo thức quá lịch sự khiến chủ nhân ngủ quên luôn buổi sáng.",
+    "paragraphs": [
+      {
+        "en": "Nam bought a smart speaker because he wanted to practice listening to English every morning.",
+        "vi": "Nam mua một chiếc loa thông minh vì muốn luyện nghe tiếng Anh mỗi sáng."
+      },
+      {
+        "en": "He carefully set a polite wake-up message: \"Good morning, please wake up whenever you feel ready.\"",
+        "vi": "Anh cẩn thận cài lời nhắc thức dậy thật lịch sự: \"Chào buổi sáng, xin hãy thức dậy bất cứ khi nào bạn thấy sẵn sàng.\""
+      },
+      {
+        "en": "At six o'clock, the speaker chimed softly and delivered the gentle invitation.",
+        "vi": "Đúng sáu giờ, chiếc loa ngân khẽ và phát ra lời mời nhẹ nhàng ấy."
+      },
+      {
+        "en": "Half asleep, Nam replied politely, \"Thank you, I am not ready yet.\"",
+        "vi": "Trong cơn ngái ngủ, Nam lịch sự đáp lại: \"Cảm ơn nhé, tôi vẫn chưa sẵn sàng.\""
+      },
+      {
+        "en": "The speaker replied, \"Have a pleasant rest,\" and stayed completely silent until nine.",
+        "vi": "Chiếc loa đáp: \"Chúc bạn nghỉ ngơi dễ chịu,\" rồi im bặt hoàn toàn cho đến tận chín giờ."
+      },
+      {
+        "en": "That afternoon, Nam changed his alarm back to a loud bell and kept the polite English greetings for teatime.",
+        "vi": "Chiều hôm đó, Nam đổi báo thức về tiếng chuông lớn và chỉ để dành lời chào tiếng Anh lịch sự cho giờ uống trà."
+      }
+    ]
+  },
+  {
+    "id": "story-joke-3",
+    "category": "Truyện cười",
+    "title": "The Patient Gardener's Cat",
+    "titleVi": "Chú mèo của bác làm vườn kiên nhẫn",
+    "level": "A2",
+    "author": "Nguyên tác LookEng",
+    "summary": "Bác làm vườn tưởng mèo cưng thích nghe học tiếng Anh, ai dè là vì lý do khác.",
+    "paragraphs": [
+      {
+        "en": "Mr. Binh loved practicing English sentences aloud while watering tomatoes in his backyard.",
+        "vi": "Bác Bình rất thích luyện đọc câu tiếng Anh thành tiếng trong lúc tưới cà chua ở sân sau."
+      },
+      {
+        "en": "Every afternoon, his orange cat, Butter, sat patiently beside his boots and listened without blinking.",
+        "vi": "Mỗi buổi chiều, chú mèo vàng tên Bơ lại ngồi ngoan bên cạnh đôi ủng của bác và lắng nghe không chớp mắt."
+      },
+      {
+        "en": "Mr. Binh felt proud and told his neighbor, \"Even Butter understands present simple tense now!\"",
+        "vi": "Bác Bình tự hào lắm, bèn khoe với hàng xóm: \"Ngay cả con Bơ giờ cũng hiểu thì hiện tại đơn rồi đấy!\""
+      },
+      {
+        "en": "The next day, Mr. Binh stayed silent for ten minutes while trimming dry leaves.",
+        "vi": "Hôm sau, bác Bình giữ im lặng suốt mười phút trong lúc tỉa lá khô."
+      },
+      {
+        "en": "Butter immediately walked away, tapped the kitchen jar with his paw, and stared at the dried fish snacks.",
+        "vi": "Con Bơ lập tức bỏ đi, lấy chân khều chiếc lọ trong bếp rồi nhìn chằm chằm vào món cá khô ăn vặt."
+      },
+      {
+        "en": "Mr. Binh laughed and realized his loyal student only showed up at four o'clock because that was teatime—and fish time.",
+        "vi": "Bác Bình bật cười và nhận ra cậu học trò trung thành chỉ có mặt lúc bốn giờ vì đó là giờ uống trà — và cũng là giờ ăn cá."
+      }
+    ]
+  },
+  {
+    "id": "story-joke-4",
+    "category": "Truyện cười",
+    "title": "The Tourist and the Two-Word Menu",
+    "titleVi": "Vị khách du lịch và thực đơn hai chữ",
+    "level": "A2+",
+    "author": "Nguyên tác LookEng",
+    "summary": "Tình huống hiểu nhầm dễ thương khi gọi món giữa quán nhỏ buổi trưa.",
+    "paragraphs": [
+      {
+        "en": "Leo was proud of memorizing two polite phrases before visiting a small riverside town.",
+        "vi": "Leo rất tự hào vì đã thuộc lòng hai câu lịch sự trước khi ghé thăm một thị trấn nhỏ ven sông."
+      },
+      {
+        "en": "At lunch, he pointed at a chalkboard menu and asked cheerfully, \"What is your special today?\"",
+        "vi": "Vào bữa trưa, anh chỉ lên tấm bảng thực đơn và vui vẻ hỏi: \"Hôm nay quán có món đặc biệt gì ạ?\""
+      },
+      {
+        "en": "The busy waiter smiled quickly and answered, \"Chef's choice!\" before hurrying to another table.",
+        "vi": "Cậu phục vụ bận rộn mỉm cười nhanh rồi đáp: \"Món tùy đầu bếp chọn!\" trước khi vội bước sang bàn khác."
+      },
+      {
+        "en": "Thinking \"Chef's choice\" was the actual name of a famous noodle soup, Leo wrote it carefully in his notebook.",
+        "vi": "Tưởng \"Chef's choice\" là tên thật của một món bún nổi tiếng, Leo cẩn thận chép ngay vào sổ tay."
+      },
+      {
+        "en": "Five minutes later, he received a huge bowl of grilled fish, sweet potatoes, and mango salad—and loved every bite.",
+        "vi": "Năm phút sau, anh nhận được một phần lớn gồm cá nướng, khoai lang và gỏi xoài — và thích mê từng miếng."
+      },
+      {
+        "en": "When he tried to order \"Chef's choice\" again the next evening, he ended up with blueberry pancakes and finally learned what the phrase meant.",
+        "vi": "Khi anh thử gọi lại món \"Chef's choice\" vào tối hôm sau, anh lại nhận được bánh kếp việt quất và rốt cuộc mới hiểu cụm từ đó nghĩa là gì."
+      }
+    ]
+  },
+  {
+    "id": "story-essay-1",
+    "category": "Bài luận mẫu",
+    "title": "Why Reading Bilingual Stories Improves Language Fluency",
+    "titleVi": "Vì sao đọc truyện song ngữ giúp cải thiện độ trôi chảy",
+    "level": "B1",
+    "author": "Nguyên tác LookEng (Opinion Essay)",
+    "summary": "Bài luận mẫu dạng nêu quan điểm (Opinion) về lợi ích của việc đọc song ngữ.",
+    "paragraphs": [
+      {
+        "en": "Learning a foreign language often feels overwhelming when learners memorize isolated word lists without context.",
+        "vi": "Việc học ngoại ngữ thường tạo cảm giác quá tải khi người học chỉ ghi nhớ danh sách từ rời rạc mà thiếu ngữ cảnh."
+      },
+      {
+        "en": "In my view, reading bilingual stories is one of the most enjoyable and practical ways to bridge this gap.",
+        "vi": "Theo quan điểm của tôi, đọc truyện song ngữ là một trong những cách thú vị và thiết thực nhất để thu hẹp khoảng cách đó."
+      },
+      {
+        "en": "First, stories present grammar and vocabulary inside natural situations, helping readers see how words connect in real sentences.",
+        "vi": "Thứ nhất, các câu chuyện đặt ngữ pháp và từ vựng vào tình huống tự nhiên, giúp người đọc thấy cách từ ngữ liên kết trong câu thực tế."
+      },
+      {
+        "en": "Second, having a Vietnamese translation nearby lowers frustration whenever an unfamiliar idiom or phrase appears.",
+        "vi": "Thứ hai, việc có bản dịch tiếng Việt ngay bên cạnh giúp giảm cảm giác nản lòng mỗi khi gặp một thành ngữ hay cụm từ lạ."
+      },
+      {
+        "en": "Readers can focus on the flow of the plot first, then revisit individual English expressions at their own pace.",
+        "vi": "Người đọc có thể tập trung theo dõi mạch truyện trước, sau đó quay lại xem từng cách diễn đạt tiếng Anh theo nhịp độ riêng."
+      },
+      {
+        "en": "In conclusion, spending fifteen minutes a day with bilingual texts builds both reading confidence and lasting memory.",
+        "vi": "Tóm lại, dành mười lăm phút mỗi ngày với văn bản song ngữ giúp xây dựng cả sự tự tin khi đọc lẫn trí nhớ bền vững."
+      }
+    ]
+  },
+  {
+    "id": "story-essay-2",
+    "category": "Bài luận mẫu",
+    "title": "A Peaceful Morning at My Favorite Neighborhood Park",
+    "titleVi": "Buổi sáng yên bình tại công viên gần nhà",
+    "level": "A2+",
+    "author": "Nguyên tác LookEng (Descriptive Essay)",
+    "summary": "Bài luận mẫu dạng miêu tả địa điểm (Describing a place) về công viên buổi sớm.",
+    "paragraphs": [
+      {
+        "en": "Just two blocks from my home lies a quiet neighborhood park shaded by tall tamarind trees.",
+        "vi": "Chỉ cách nhà tôi hai dãy phố là một công viên khu phố yên tĩnh rợp bóng những hàng me cao."
+      },
+      {
+        "en": "At six in the morning, golden sunlight filters through the leaves and sparkles on the cool stone paths.",
+        "vi": "Lúc sáu giờ sáng, ánh nắng vàng xuyên qua tán lá và lấp lánh trên những lối đi lát đá mát rượi."
+      },
+      {
+        "en": "Elderly neighbors stroll slowly beside the lotus pond while young runners pace along the outer track.",
+        "vi": "Các bác hàng xóm lớn tuổi tản bộ chậm rãi bên hồ sen trong khi những người trẻ chạy bộ dọc đường vòng bên ngoài."
+      },
+      {
+        "en": "Near the eastern bench, the air carries the faint scent of roasted coffee and damp earth after night dew.",
+        "vi": "Gần băng ghế phía đông, không khí thoảng hương cà phê rang và mùi đất ẩm sau làn sương đêm."
+      },
+      {
+        "en": "I often sit there with a small notebook to review ten new English words before the city grows busy.",
+        "vi": "Tôi thường ngồi đó với cuốn sổ tay nhỏ để ôn lại mười từ tiếng Anh mới trước khi thành phố trở nên nhộn nhịp."
+      },
+      {
+        "en": "That peaceful hour reminds me that calm surroundings make learning feel effortless and refreshing.",
+        "vi": "Một giờ yên bình ấy nhắc tôi rằng không gian thư thái giúp việc học trở nên nhẹ nhàng và đầy hứng khởi."
+      }
+    ]
+  },
+  {
+    "id": "story-essay-3",
+    "category": "Bài luận mẫu",
+    "title": "Small Daily Habits That Transform English Listening",
+    "titleVi": "Những thói quen nhỏ hằng ngày giúp nâng cao kỹ năng nghe",
+    "level": "B1",
+    "author": "Nguyên tác LookEng (Opinion Essay)",
+    "summary": "Bài luận mẫu A2–B1 bàn về thói quen nghe tiếng Anh đều đặn 10 phút mỗi ngày.",
+    "paragraphs": [
+      {
+        "en": "Many learners believe that improving English listening requires two hours of intense study every evening.",
+        "vi": "Nhiều người học tin rằng muốn cải thiện kỹ năng nghe tiếng Anh thì phải học tập trung suốt hai tiếng mỗi tối."
+      },
+      {
+        "en": "In reality, short daily habits often produce steadier progress than rare weekend study marathons.",
+        "vi": "Trên thực tế, những thói quen ngắn hằng ngày thường mang lại tiến bộ vững chắc hơn nhiều so với việc học dồn vào cuối tuần."
+      },
+      {
+        "en": "For example, listening to one short paragraph while preparing breakfast helps the ear adjust to natural rhythm.",
+        "vi": "Ví dụ, nghe một đoạn văn ngắn trong lúc chuẩn bị bữa sáng giúp đôi tai làm quen dần với nhịp điệu tự nhiên."
+      },
+      {
+        "en": "Reading along with a written text once, then listening again with closed eyes, also trains attention to connected speech.",
+        "vi": "Đọc theo văn bản một lần rồi nhắm mắt nghe lại cũng rèn luyện khả năng bắt kịp âm nối giữa các từ."
+      },
+      {
+        "en": "Whenever an unfamiliar word appears, pausing briefly to check its meaning keeps curiosity alive without breaking focus.",
+        "vi": "Mỗi khi gặp một từ lạ, việc dừng lại tra nghĩa nhanh giúp duy trì sự tò mò mà không làm đứt mạch tập trung."
+      },
+      {
+        "en": "Over a single month, ten relaxed minutes a day adds up to five full hours of attentive listening.",
+        "vi": "Chỉ sau một tháng, mười phút thư thả mỗi ngày sẽ cộng dồn thành năm giờ nghe tập trung trọn vẹn."
+      },
+      {
+        "en": "Therefore, consistency matters far more than speed when building lasting comprehension.",
+        "vi": "Vì vậy, sự đều đặn quan trọng hơn tốc độ rất nhiều khi xây dựng khả năng nghe hiểu lâu dài."
+      }
+    ]
+  },
+  {
+    "id": "story-essay-4",
+    "category": "Bài luận mẫu",
+    "title": "Cooking Dinner Together Without Screens",
+    "titleVi": "Cùng nhau nấu bữa tối không màn hình",
+    "level": "A2+",
+    "author": "Nguyên tác LookEng (Reflective Essay)",
+    "summary": "Bài luận mẫu trình độ A2+ kể về lợi ích của bữa tối gia đình không điện thoại.",
+    "paragraphs": [
+      {
+        "en": "Modern life keeps family members busy, and phones often sit beside every plate at dinnertime.",
+        "vi": "Cuộc sống hiện đại khiến các thành viên gia đình bận rộn, và điện thoại thường đặt ngay cạnh từng đĩa thức ăn vào giờ cơm tối."
+      },
+      {
+        "en": "Two months ago, our household decided to leave all screens in another room for one hour each evening.",
+        "vi": "Hai tháng trước, gia đình tôi quyết định để mọi màn hình ở phòng khác trong một giờ mỗi buổi tối."
+      },
+      {
+        "en": "At first, the kitchen felt strangely quiet while we washed vegetables and stirred hot soup.",
+        "vi": "Ban đầu, căn bếp có vẻ yên ắng lạ thường trong lúc cả nhà cùng rửa rau và khuấy nồi canh nóng."
+      },
+      {
+        "en": "Soon, however, my younger brother started asking about English names for spices and kitchen tools.",
+        "vi": "Thế nhưng chẳng bao lâu sau, em trai tôi bắt đầu hỏi tên tiếng Anh của các loại gia vị và dụng cụ bếp."
+      },
+      {
+        "en": "We turned cooking into a friendly game, naming actions like chopping, boiling, and tasting in simple sentences.",
+        "vi": "Chúng tôi biến việc nấu ăn thành một trò chơi vui vẻ, gọi tên những hành động như thái, đun sôi và nếm thử bằng các câu đơn giản."
+      },
+      {
+        "en": "Not only did our meals taste warmer, but everyone felt genuinely heard after a long day.",
+        "vi": "Không chỉ bữa cơm thấy ấm áp hơn, mà ai cũng cảm nhận được sự lắng nghe chân thành sau một ngày dài."
+      },
+      {
+        "en": "Stepping away from screens for an hour proved that real conversation needs space to grow.",
+        "vi": "Tạm rời màn hình một giờ đã chứng minh rằng những cuộc trò chuyện thực sự luôn cần khoảng lặng để nảy nở."
+      }
+    ]
+  },
+  {
+    "id": "story-news-1",
+    "category": "Báo song ngữ",
+    "title": "Community Book Corners Expand Across Local Cafés",
+    "titleVi": "Góc đọc sách cộng đồng lan rộng tại các quán cà phê",
+    "level": "A2+",
+    "author": "Bản tin mẫu LookEng (Ví dụ hư cấu)",
+    "summary": "Bản tin mẫu hư cấu về mô hình góc đọc sách miễn phí tại các quán cà phê địa phương.",
+    "paragraphs": [
+      {
+        "en": "Neighborhood cafés in several districts have introduced free bilingual bookshelves to encourage daily reading habits among young visitors.",
+        "vi": "Nhiều quán cà phê khu dân cư tại một số quận đã đặt kệ sách song ngữ miễn phí nhằm khuyến khích thói quen đọc hằng ngày cho bạn trẻ."
+      },
+      {
+        "en": "Each wooden shelf holds around forty short story collections, pocket dictionaries, and learner magazines donated by local readers.",
+        "vi": "Mỗi kệ gỗ đặt khoảng bốn mươi tập truyện ngắn, từ điển bỏ túi và tạp chí học ngoại ngữ do bạn đọc địa phương quyên góp."
+      },
+      {
+        "en": "Visitors can borrow a book to read with their morning drink or swap one finished title for another.",
+        "vi": "Khách ghé quán có thể mượn sách đọc cùng đồ uống buổi sáng hoặc trao đổi một cuốn đã đọc xong lấy cuốn khác."
+      },
+      {
+        "en": "According to café organizers, weekend reading clubs have also formed naturally around the tables.",
+        "vi": "Theo chia sẻ của các chủ quán, những câu lạc bộ đọc sách cuối tuần cũng dần hình thành tự nhiên quanh các bàn trà."
+      },
+      {
+        "en": "Participants say discussing a short paragraph in pairs makes new phrases much easier to remember.",
+        "vi": "Người tham gia cho biết việc cùng bạn thảo luận một đoạn văn ngắn giúp ghi nhớ cụm từ mới dễ dàng hơn nhiều."
+      },
+      {
+        "en": "Organizers hope more quiet corners will join the volunteer reading network before the autumn semester begins.",
+        "vi": "Ban tổ chức hy vọng sẽ có thêm nhiều góc quán yên tĩnh tham gia mạng lưới đọc sách tình nguyện trước kỳ học mùa thu."
+      }
+    ]
+  },
+  {
+    "id": "story-news-2",
+    "category": "Báo song ngữ",
+    "title": "Weekend Cycling Paths Welcome Morning Commuters",
+    "titleVi": "Tuyến đường xe đạp ven sông đón người đi làm buổi sáng",
+    "level": "A2+",
+    "author": "Bản tin mẫu LookEng (Ví dụ hư cấu)",
+    "summary": "Bản tin mẫu hư cấu về tuyến đường xe đạp ven sông dành cho người dân cuối tuần.",
+    "paragraphs": [
+      {
+        "en": "A newly repainted riverside cycling lane opened early Saturday morning, drawing families and students out into the fresh breeze.",
+        "vi": "Một làn đường xe đạp ven sông vừa được sơn mới đã mở cửa từ sáng sớm thứ Bảy, thu hút các gia đình và sinh viên ra hít thở gió mát."
+      },
+      {
+        "en": "Clear green signs mark rest stops every two kilometers, offering shaded benches and drinking water stations.",
+        "vi": "Các biển chỉ dẫn màu xanh rõ nét đánh dấu điểm dừng chân sau mỗi hai ki-lô-mét, có ghế nghỉ râm mát và trạm nước uống."
+      },
+      {
+        "en": "Local volunteers stationed at the main bridge handed out bilingual safety maps to first-time riders.",
+        "vi": "Các tình nguyện viên địa phương trực tại cây cầu chính đã phát bản đồ an toàn song ngữ cho người mới tham gia."
+      },
+      {
+        "en": "Many commuters noted that riding thirty minutes before work boosted both their mood and daytime focus.",
+        "vi": "Nhiều người đi làm nhận xét rằng đạp xe ba mươi phút trước giờ làm giúp cải thiện cả tâm trạng lẫn sự tập trung trong ngày."
+      },
+      {
+        "en": "City planners plan to add solar-powered lights along the path later this year for safe evening rides.",
+        "vi": "Các nhà quy hoạch dự kiến lắp thêm đèn năng lượng mặt trời dọc tuyến đường vào cuối năm để phục vụ người đạp xe buổi tối."
+      }
+    ]
+  },
+  {
+    "id": "story-info-1",
+    "category": "Báo song ngữ",
+    "title": "How Public Libraries Became Quiet Community Hubs",
+    "titleVi": "Cách các thư viện công cộng trở thành điểm tựa cộng đồng",
+    "level": "B1",
+    "author": "Bài đọc thông tin LookEng",
+    "summary": "Bài đọc thông tin song ngữ về vai trò bền bỉ của thư viện công cộng trong đời sống học tập hiện đại.",
+    "paragraphs": [
+      {
+        "en": "For generations, public libraries have offered more than tall shelves of printed books.",
+        "vi": "Qua nhiều thế hệ, thư viện công cộng luôn mang lại nhiều giá trị hơn những kệ sách in cao ngất."
+      },
+      {
+        "en": "They serve as open rooms where students, workers, and older residents can read calmly without needing to buy anything.",
+        "vi": "Đó là những không gian mở nơi học sinh, người đi làm và người cao tuổi có thể đọc sách yên tĩnh mà chẳng cần phải mua bất kỳ thứ gì."
+      },
+      {
+        "en": "In many towns, librarians organize weekly conversation circles for newcomers practicing everyday English.",
+        "vi": "Ở nhiều thị trấn, thủ thư còn tổ chức các nhóm trò chuyện hằng tuần cho người mới đến luyện tiếng Anh giao tiếp."
+      },
+      {
+        "en": "Modern libraries also provide quiet study desks, free Wi-Fi, and graded readers designed specifically for language learners.",
+        "vi": "Thư viện hiện đại ngày nay còn bố trí bàn học yên tĩnh, Wi-Fi miễn phí và các bộ sách phân cấp dành riêng cho người học ngoại ngữ."
+      },
+      {
+        "en": "Research on reading habits consistently shows that having a calm physical space helps learners stay focused longer.",
+        "vi": "Nhiều nghiên cứu về thói quen đọc đều cho thấy việc có một không gian thực tế êm ả giúp người học giữ tập trung lâu hơn."
+      },
+      {
+        "en": "Children who visit libraries early often grow up viewing curiosity and reading as welcoming lifelong companions.",
+        "vi": "Trẻ nhỏ sớm làm quen với thư viện thường lớn lên cùng suy nghĩ rằng sự tò mò và việc đọc sách là người bạn đồng hành suốt đời."
+      },
+      {
+        "en": "Even in an age of fast digital search, stepping into a sunlit reading hall still slows down busy thoughts.",
+        "vi": "Ngay cả trong thời đại tìm kiếm số nhanh chóng, việc bước vào một phòng đọc tràn ngập nắng vẫn giúp làm chậm lại những dòng suy nghĩ vội vàng."
+      },
+      {
+        "en": "Whether on paper or on a screen, shared access to stories keeps communities connected and curious.",
+        "vi": "Dù trên trang giấy hay màn hình, cơ hội tiếp cận tri thức chung luôn giữ cho cộng đồng gắn kết và ham học hỏi."
+      }
+    ]
+  }
+]

@@ -1,0 +1,124 @@
+{
+  "stressRules": [
+    { "id": 1, "rule": "Danh từ và tính từ 2 âm tiết thường nhấn âm tiết thứ 1", "examples": ["'paper", "'happy", "'water", "'clever"] },
+    { "id": 2, "rule": "Động từ và giới từ 2 âm tiết thường nhấn âm tiết thứ 2", "examples": ["be'gin", "de'cide", "be'tween", "a'mong"] },
+    { "id": 3, "rule": "Từ kết thúc bằng -tion, -sion, -ic, -ical nhấn âm ngay trước hậu tố", "examples": ["na'tion", "de'cision", "scien'tific", "mu'sical"] },
+    { "id": 4, "rule": "Từ kết thúc bằng -ity, -ety, -graphy, -logy nhấn âm thứ 3 từ cuối lên", "examples": ["a'bility", "so'ciety", "ge'ography", "tech'nology"] },
+    { "id": 5, "rule": "Từ kết thúc bằng -ee, -eer, -ese, -oo, -ique nhấn ngay chính âm tiết cuối", "examples": ["refu'gee", "volun'teer", "Japa'nese", "u'nique"] },
+    { "id": 6, "rule": "Động từ có 3 âm tiết trở lên đuôi -ate, -ize, -ise nhấn âm 3 từ cuối lên", "examples": ["'celebrate", "'organize", "'memorize"] },
+    { "id": 7, "rule": "Các hậu tố -ment, -ness, -ful, -less, -ly, -able thường không làm đổi trọng âm gốc", "examples": ["de'velopment", "'kindness", "'beautiful", "'comfortably"] },
+    { "id": 8, "rule": "Tiền tố phổ biến (un-, im-, in-, dis-, re-, mis-) thường không mang trọng âm", "examples": ["un'likely", "im'portant", "disa'gree", "re'write"] },
+    { "id": 9, "rule": "Danh từ ghép thường nhấn trọng âm ở từ đầu tiên", "examples": ["'bookstore", "'notebook", "'sunshine", "'keyboard"] },
+    { "id": 10, "rule": "Tính từ ghép và động từ ghép thường nhấn ở thành phần thứ hai", "examples": ["well-'known", "hard-'working", "under'stand", "over'come"] },
+    { "id": 11, "rule": "Từ hai âm tiết vừa là danh từ vừa là động từ: danh từ nhấn 1, động từ nhấn 2", "examples": ["'record / re'cord", "'present / pre'sent", "'export / ex'port"] }
+  ],
+  "sEsRules": [
+    {
+      "sound": "/s/",
+      "condition": "Sau các phụ âm vô thanh: /p/, /t/, /k/, /f/, /θ/",
+      "examples": [
+        { "word": "stops", "ipa": "/stɒps/" },
+        { "word": "cats", "ipa": "/kæts/" },
+        { "word": "books", "ipa": "/bʊks/" },
+        { "word": "laughs", "ipa": "/lɑːfs/" },
+        { "word": "months", "ipa": "/mʌnθs/" }
+      ]
+    },
+    {
+      "sound": "/ɪz/",
+      "condition": "Sau các âm xuýt: /s/, /z/, /ʃ/, /tʃ/, /dʒ/, /ʒ/ (-s, -ss, -x, -sh, -ch, -ge, -ce)",
+      "examples": [
+        { "word": "watches", "ipa": "/ˈwɒtʃɪz/" },
+        { "word": "boxes", "ipa": "/ˈbɒksɪz/" },
+        { "word": "washes", "ipa": "/ˈwɒʃɪz/" },
+        { "word": "changes", "ipa": "/ˈtʃeɪndʒɪz/" },
+        { "word": "buses", "ipa": "/ˈbʌsɪz/" }
+      ]
+    },
+    {
+      "sound": "/z/",
+      "condition": "Sau nguyên âm và các phụ âm hữu thanh còn lại",
+      "examples": [
+        { "word": "dogs", "ipa": "/dɒɡz/" },
+        { "word": "pens", "ipa": "/penz/" },
+        { "word": "plays", "ipa": "/pleɪz/" },
+        { "word": "calls", "ipa": "/kɔːlz/" },
+        { "word": "trees", "ipa": "/triːz/" }
+      ]
+    }
+  ],
+  "edRules": [
+    {
+      "sound": "/ɪd/",
+      "condition": "Sau âm cuối /t/ hoặc /d/",
+      "examples": [
+        { "word": "wanted", "ipa": "/ˈwɒntɪd/" },
+        { "word": "needed", "ipa": "/ˈniːdɪd/" },
+        { "word": "started", "ipa": "/ˈstɑːtɪd/" },
+        { "word": "decided", "ipa": "/dɪˈsaɪdɪd/" }
+      ]
+    },
+    {
+      "sound": "/t/",
+      "condition": "Sau các phụ âm vô thanh: /p/, /k/, /f/, /s/, /ʃ/, /tʃ/, /θ/",
+      "examples": [
+        { "word": "worked", "ipa": "/wɜːkt/" },
+        { "word": "watched", "ipa": "/wɒtʃt/" },
+        { "word": "washed", "ipa": "/wɒʃt/" },
+        { "word": "stopped", "ipa": "/stɒpt/" },
+        { "word": "kissed", "ipa": "/kɪst/" }
+      ]
+    },
+    {
+      "sound": "/d/",
+      "condition": "Sau nguyên âm và các phụ âm hữu thanh còn lại",
+      "examples": [
+        { "word": "played", "ipa": "/pleɪd/" },
+        { "word": "cleaned", "ipa": "/kliːnd/" },
+        { "word": "loved", "ipa": "/lʌvd/" },
+        { "word": "opened", "ipa": "/ˈəʊpənd/" },
+        { "word": "carried", "ipa": "/ˈkærid/" }
+      ]
+    }
+  ],
+  "ipaChart": {
+    "vowels": [
+      { "symbol": "/iː/", "example": "see", "vi": "i dài (kéo dài hơi)" },
+      { "symbol": "/ɪ/", "example": "sit", "vi": "i ngắn, thả lỏng môi" },
+      { "symbol": "/e/", "example": "bed", "vi": "e ngắn" },
+      { "symbol": "/æ/", "example": "cat", "vi": "e bẹt (mở rộng hàm)" },
+      { "symbol": "/ɑː/", "example": "father", "vi": "a dài" },
+      { "symbol": "/ɒ/", "example": "hot", "vi": "o ngắn" },
+      { "symbol": "/ɔː/", "example": "saw", "vi": "o dài, tròn môi" },
+      { "symbol": "/ʊ/", "example": "book", "vi": "u ngắn" },
+      { "symbol": "/uː/", "example": "food", "vi": "u dài" },
+      { "symbol": "/ʌ/", "example": "cup", "vi": "â ngắn" },
+      { "symbol": "/ɜː/", "example": "bird", "vi": "ơ dài (uốn lưỡi nhẹ)" },
+      { "symbol": "/ə/", "example": "about", "vi": "ơ ngắn (âm schwa không nhấn)" },
+      { "symbol": "/eɪ/", "example": "day", "vi": "nguyên âm đôi ê-i" },
+      { "symbol": "/aɪ/", "example": "time", "vi": "nguyên âm đôi a-i" },
+      { "symbol": "/ɔɪ/", "example": "boy", "vi": "nguyên âm đôi o-i" },
+      { "symbol": "/aʊ/", "example": "now", "vi": "nguyên âm đôi a-u" },
+      { "symbol": "/əʊ/", "example": "go", "vi": "nguyên âm đôi ơ-u" }
+    ],
+    "consonants": [
+      { "symbol": "/p/", "example": "pen", "vi": "âm bật vô thanh" },
+      { "symbol": "/b/", "example": "bad", "vi": "âm bật hữu thanh" },
+      { "symbol": "/t/", "example": "tea", "vi": "bật hơi nhẹ đầu lưỡi" },
+      { "symbol": "/d/", "example": "did", "vi": "hữu thanh đầu lưỡi" },
+      { "symbol": "/k/", "example": "cat", "vi": "bật cuống họng vô thanh" },
+      { "symbol": "/g/", "example": "get", "vi": "cuống họng hữu thanh" },
+      { "symbol": "/f/", "example": "fall", "vi": "răng trên chạm môi dưới" },
+      { "symbol": "/v/", "example": "voice", "vi": "rung dây thanh như /f/" },
+      { "symbol": "/θ/", "example": "think", "vi": "đặt đầu lưỡi giữa hai hàm răng, thổi hơi" },
+      { "symbol": "/ð/", "example": "this", "vi": "giống /θ/ nhưng có rung cổ" },
+      { "symbol": "/s/", "example": "sun", "vi": "âm gió vô thanh" },
+      { "symbol": "/z/", "example": "zoo", "vi": "âm gió hữu thanh" },
+      { "symbol": "/ʃ/", "example": "she", "vi": "chu môi đẩy hơi (sh)" },
+      { "symbol": "/ʒ/", "example": "vision", "vi": "chu môi hữu thanh" },
+      { "symbol": "/tʃ/", "example": "chair", "vi": "ch bật hơi" },
+      { "symbol": "/dʒ/", "example": "just", "vi": "giờ bật hữu thanh" },
+      { "symbol": "/ŋ/", "example": "sing", "vi": "âm mũi ng" }
+    ]
+  }
+}

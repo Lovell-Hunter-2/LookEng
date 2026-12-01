@@ -1,0 +1,782 @@
+[
+  {
+    "id": "q-1",
+    "en": "Knowledge is power, and a steady mind turns every obstacle into a stepping stone.",
+    "author": "Francis Bacon (adapted)",
+    "vi": "Tri thức là sức mạnh, và một tâm trí vững vàng biến mọi trở ngại thành bàn đạp tiến lên.",
+    "vocab": [
+      { "word": "knowledge", "ipa": "/ˈnɒl.ɪdʒ/", "pos": "noun", "vi": "tri thức, kiến thức" },
+      { "word": "power", "ipa": "/ˈpaʊ.ər/", "pos": "noun", "vi": "sức mạnh, quyền năng" },
+      { "word": "steady", "ipa": "/ˈsted.i/", "pos": "adjective", "vi": "vững vàng, ổn định" },
+      { "word": "obstacle", "ipa": "/ˈɒb.stə.kəl/", "pos": "noun", "vi": "trở ngại, chướng ngại vật" },
+      { "word": "stepping stone", "ipa": "/ˈstep.ɪŋ stəʊn/", "pos": "noun", "vi": "bàn đạp, bước đệm" }
+    ]
+  },
+  {
+    "id": "q-2",
+    "en": "It does not matter how slowly you go as long as you do not stop.",
+    "author": "Confucius",
+    "vi": "Bạn đi chậm thế nào không quan trọng, miễn là bạn không dừng lại.",
+    "vocab": [
+      { "word": "matter", "ipa": "/ˈmæt.ər/", "pos": "verb", "vi": "quan trọng, có ý nghĩa" },
+      { "word": "slowly", "ipa": "/ˈsləʊ.li/", "pos": "adverb", "vi": "một cách chậm rãi" },
+      { "word": "go", "ipa": "/ɡəʊ/", "pos": "verb", "vi": "tiến bước, đi" },
+      { "word": "as long as", "ipa": "/æz lɒŋ æz/", "pos": "conjunction", "vi": "miễn là" },
+      { "word": "stop", "ipa": "/stɒp/", "pos": "verb", "vi": "dừng lại" }
+    ]
+  },
+  {
+    "id": "q-3",
+    "en": "We are what we repeatedly do. Excellence, then, is not an act, but a habit.",
+    "author": "Aristotle (Will Durant paraphrase)",
+    "vi": "Chúng ta là những gì ta lặp đi lặp lại. Sự xuất sắc không phải là một hành động đơn lẻ, mà là một thói quen.",
+    "vocab": [
+      { "word": "repeatedly", "ipa": "/rɪˈpiː.tɪd.li/", "pos": "adverb", "vi": "lặp đi lặp lại" },
+      { "word": "excellence", "ipa": "/ˈek.səl.əns/", "pos": "noun", "vi": "sự xuất sắc, ưu tú" },
+      { "word": "act", "ipa": "/ækt/", "pos": "noun", "vi": "hành động" },
+      { "word": "habit", "ipa": "/ˈhæb.ɪt/", "pos": "noun", "vi": "thói quen" },
+      { "word": "then", "ipa": "/ðen/", "pos": "adverb", "vi": "do đó, vậy thì" }
+    ]
+  },
+  {
+    "id": "q-4",
+    "en": "An investment in knowledge pays the best interest.",
+    "author": "Benjamin Franklin",
+    "vi": "Đầu tư vào tri thức luôn mang lại lợi tức tốt nhất.",
+    "vocab": [
+      { "word": "investment", "ipa": "/ɪnˈvest.mənt/", "pos": "noun", "vi": "sự đầu tư" },
+      { "word": "knowledge", "ipa": "/ˈnɒl.ɪdʒ/", "pos": "noun", "vi": "kiến thức, tri thức" },
+      { "word": "pay", "ipa": "/peɪ/", "pos": "verb", "vi": "trả, mang lại" },
+      { "word": "best", "ipa": "/best/", "pos": "adjective", "vi": "tốt nhất" },
+      { "word": "interest", "ipa": "/ˈɪn.trəst/", "pos": "noun", "vi": "lợi tức, tiền lãi, sự quan tâm" }
+    ]
+  },
+  {
+    "id": "q-5",
+    "en": "Tell me and I forget, teach me and I may remember, involve me and I learn.",
+    "author": "Benjamin Franklin",
+    "vi": "Hãy nói cho tôi và tôi sẽ quên, dạy tôi và tôi có thể nhớ, cho tôi tham gia và tôi sẽ học được.",
+    "vocab": [
+      { "word": "tell", "ipa": "/tel/", "pos": "verb", "vi": "kể, nói cho biết" },
+      { "word": "forget", "ipa": "/fəˈɡet/", "pos": "verb", "vi": "quên" },
+      { "word": "teach", "ipa": "/tiːtʃ/", "pos": "verb", "vi": "dạy dỗ" },
+      { "word": "remember", "ipa": "/rɪˈmem.bər/", "pos": "verb", "vi": "ghi nhớ" },
+      { "word": "involve", "ipa": "/ɪnˈvɒlv/", "pos": "verb", "vi": "lôi cuốn tham gia" }
+    ]
+  },
+  {
+    "id": "q-6",
+    "en": "A journey of a thousand miles begins with a single step.",
+    "author": "Laozi",
+    "vi": "Hành trình vạn dặm bắt đầu từ một bước chân đầu tiên.",
+    "vocab": [
+      { "word": "journey", "ipa": "/ˈdʒɜː.ni/", "pos": "noun", "vi": "chuyến hành trình" },
+      { "word": "thousand", "ipa": "/ˈθaʊ.zənd/", "pos": "number", "vi": "một nghìn" },
+      { "word": "mile", "ipa": "/maɪl/", "pos": "noun", "vi": "dặm (đơn vị đo độ dài)" },
+      { "word": "begin", "ipa": "/bɪˈɡɪn/", "pos": "verb", "vi": "bắt đầu" },
+      { "word": "single", "ipa": "/ˈsɪŋ.ɡəl/", "pos": "adjective", "vi": "đơn lẻ, duy nhất" }
+    ]
+  },
+  {
+    "id": "q-7",
+    "en": "The happiness of your life depends upon the quality of your thoughts.",
+    "author": "Marcus Aurelius",
+    "vi": "Hạnh phúc của cuộc đời bạn phụ thuộc vào chất lượng những suy nghĩ của bạn.",
+    "vocab": [
+      { "word": "happiness", "ipa": "/ˈhæp.i.nəs/", "pos": "noun", "vi": "niềm hạnh phúc" },
+      { "word": "life", "ipa": "/laɪf/", "pos": "noun", "vi": "cuộc sống, cuộc đời" },
+      { "word": "depend", "ipa": "/dɪˈpend/", "pos": "verb", "vi": "phụ thuộc" },
+      { "word": "quality", "ipa": "/ˈkwɒl.ə.ti/", "pos": "noun", "vi": "chất lượng" },
+      { "word": "thought", "ipa": "/θɔːt/", "pos": "noun", "vi": "suy nghĩ, tư tưởng" }
+    ]
+  },
+  {
+    "id": "q-8",
+    "en": "Waste no more time arguing about what a good man should be. Be one.",
+    "author": "Marcus Aurelius",
+    "vi": "Đừng phí thời gian tranh cãi thế nào là một người tốt. Hãy trở thành người như vậy.",
+    "vocab": [
+      { "word": "waste", "ipa": "/weɪst/", "pos": "verb", "vi": "lãng phí" },
+      { "word": "time", "ipa": "/taɪm/", "pos": "noun", "vi": "thời gian" },
+      { "word": "argue", "ipa": "/ˈɑːɡ.juː/", "pos": "verb", "vi": "tranh luận, tranh cãi" },
+      { "word": "good", "ipa": "/ɡʊd/", "pos": "adjective", "vi": "tốt, lương thiện" },
+      { "word": "should", "ipa": "/ʃʊd/", "pos": "modal", "vi": "nên" }
+    ]
+  },
+  {
+    "id": "q-9",
+    "en": "Luck is what happens when preparation meets opportunity.",
+    "author": "Seneca",
+    "vi": "May mắn là điều xảy ra khi sự chuẩn bị gặp đúng cơ hội.",
+    "vocab": [
+      { "word": "luck", "ipa": "/lʌk/", "pos": "noun", "vi": "sự may mắn" },
+      { "word": "happen", "ipa": "/ˈhæp.ən/", "pos": "verb", "vi": "xảy ra" },
+      { "word": "preparation", "ipa": "/ˌprep.ərˈeɪ.ʃən/", "pos": "noun", "vi": "sự chuẩn bị" },
+      { "word": "meet", "ipa": "/miːt/", "pos": "verb", "vi": "gặp gỡ, hội tụ" },
+      { "word": "opportunity", "ipa": "/ˌɒp.əˈtʃuː.nə.ti/", "pos": "noun", "vi": "cơ hội" }
+    ]
+  },
+  {
+    "id": "q-10",
+    "en": "Difficulties strengthen the mind, as labor does the body.",
+    "author": "Seneca",
+    "vi": "Khó khăn tôi luyện tâm trí, cũng như lao động rèn luyện thân thể.",
+    "vocab": [
+      { "word": "difficulty", "ipa": "/ˈdɪf.ɪ.kəl.ti/", "pos": "noun", "vi": "khó khăn, thử thách" },
+      { "word": "strengthen", "ipa": "/ˈstreŋ.θən/", "pos": "verb", "vi": "làm mạnh mẽ thêm" },
+      { "word": "mind", "ipa": "/maɪnd/", "pos": "noun", "vi": "tâm trí, tinh thần" },
+      { "word": "labor", "ipa": "/ˈleɪ.bər/", "pos": "noun", "vi": "sự lao động" },
+      { "word": "body", "ipa": "/ˈbɒd.i/", "pos": "noun", "vi": "cơ thể, thân thể" }
+    ]
+  },
+  {
+    "id": "q-11",
+    "en": "He who is not courageous enough to take risks will accomplish nothing in life.",
+    "author": "Public Domain Proverb",
+    "vi": "Người không đủ can đảm chấp nhận rủi ro sẽ chẳng đạt được thành tựu nào trong đời.",
+    "vocab": [
+      { "word": "courageous", "ipa": "/kəˈreɪ.dʒəs/", "pos": "adjective", "vi": "can đảm, dũng cảm" },
+      { "word": "enough", "ipa": "/ɪˈnʌf/", "pos": "adverb", "vi": "đủ" },
+      { "word": "risk", "ipa": "/rɪsk/", "pos": "noun", "vi": "rủi ro, mạo hiểm" },
+      { "word": "accomplish", "ipa": "/əˈkʌm.plɪʃ/", "pos": "verb", "vi": "hoàn thành, đạt được" },
+      { "word": "nothing", "ipa": "/ˈnʌθ.ɪŋ/", "pos": "pronoun", "vi": "không gì cả" }
+    ]
+  },
+  {
+    "id": "q-12",
+    "en": "Nothing in life is to be feared, it is only to be understood.",
+    "author": "Marie Curie",
+    "vi": "Không có gì trong cuộc sống đáng để sợ hãi, tất cả chỉ cần được thấu hiểu.",
+    "vocab": [
+      { "word": "life", "ipa": "/laɪf/", "pos": "noun", "vi": "cuộc sống" },
+      { "word": "fear", "ipa": "/fɪər/", "pos": "verb", "vi": "sợ hãi" },
+      { "word": "only", "ipa": "/ˈəʊn.li/", "pos": "adverb", "vi": "chỉ" },
+      { "word": "understand", "ipa": "/ˌʌn.dəˈstænd/", "pos": "verb", "vi": "hiểu, thấu hiểu" },
+      { "word": "nothing", "ipa": "/ˈnʌθ.ɪŋ/", "pos": "pronoun", "vi": "không có gì" }
+    ]
+  },
+  {
+    "id": "q-13",
+    "en": "What we know is a drop, what we don't know is an ocean.",
+    "author": "Isaac Newton",
+    "vi": "Những gì chúng ta biết chỉ là một giọt nước, những gì ta chưa biết là cả một đại dương.",
+    "vocab": [
+      { "word": "know", "ipa": "/nəʊ/", "pos": "verb", "vi": "biết" },
+      { "word": "drop", "ipa": "/drɒp/", "pos": "noun", "vi": "giọt nước" },
+      { "word": "ocean", "ipa": "/ˈəʊ.ʃən/", "pos": "noun", "vi": "đại dương" },
+      { "word": "what", "ipa": "/wɒt/", "pos": "pronoun", "vi": "những điều mà" },
+      { "word": "is", "ipa": "/ɪz/", "pos": "verb", "vi": "là" }
+    ]
+  },
+  {
+    "id": "q-14",
+    "en": "If I have seen further, it is by standing on the shoulders of giants.",
+    "author": "Isaac Newton",
+    "vi": "Nếu tôi nhìn xa hơn người khác, đó là nhờ đứng trên vai những người khổng lồ.",
+    "vocab": [
+      { "word": "further", "ipa": "/ˈfɜː.ðər/", "pos": "adverb", "vi": "xa hơn" },
+      { "word": "stand", "ipa": "/stænd/", "pos": "verb", "vi": "đứng" },
+      { "word": "shoulder", "ipa": "/ˈʃəʊl.dər/", "pos": "noun", "vi": "bờ vai" },
+      { "word": "giant", "ipa": "/ˈdʒaɪ.ənt/", "pos": "noun", "vi": "người khổng lồ" },
+      { "word": "seen", "ipa": "/siːn/", "pos": "verb", "vi": "nhìn thấy (V3 của see)" }
+    ]
+  },
+  {
+    "id": "q-15",
+    "en": "The secret of getting ahead is getting started.",
+    "author": "Mark Twain",
+    "vi": "Bí quyết để vượt lên phía trước là bắt đầu ngay bây giờ.",
+    "vocab": [
+      { "word": "secret", "ipa": "/ˈsiː.krət/", "pos": "noun", "vi": "bí quyết, bí mật" },
+      { "word": "get ahead", "ipa": "/ɡet əˈhed/", "pos": "phrasal verb", "vi": "tiến bộ, vượt lên" },
+      { "word": "start", "ipa": "/stɑːt/", "pos": "verb", "vi": "bắt đầu" },
+      { "word": "getting", "ipa": "/ˈɡet.ɪŋ/", "pos": "verb", "vi": "trở nên, bắt đầu" },
+      { "word": "of", "ipa": "/ɒv/", "pos": "preposition", "vi": "của" }
+    ]
+  },
+  {
+    "id": "q-16",
+    "en": "Kindness is a language which the deaf can hear and the blind can see.",
+    "author": "Mark Twain",
+    "vi": "Lòng tốt là thứ ngôn ngữ mà người điếc có thể nghe và người mù có thể thấy.",
+    "vocab": [
+      { "word": "kindness", "ipa": "/ˈkaɪnd.nəs/", "pos": "noun", "vi": "lòng tốt, sự tử tế" },
+      { "word": "language", "ipa": "/ˈlæŋ.ɡwɪdʒ/", "pos": "noun", "vi": "ngôn ngữ" },
+      { "word": "deaf", "ipa": "/def/", "pos": "adjective", "vi": "bị điếc" },
+      { "word": "blind", "ipa": "/blaɪnd/", "pos": "adjective", "vi": "bị mù" },
+      { "word": "hear", "ipa": "/hɪər/", "pos": "verb", "vi": "nghe thấy" }
+    ]
+  },
+  {
+    "id": "q-17",
+    "en": "Do not go where the path may lead, go instead where there is no path and leave a trail.",
+    "author": "Ralph Waldo Emerson",
+    "vi": "Đừng đi theo lối mòn có sẵn, hãy đi đến nơi chưa có đường và tự tạo nên dấu ấn.",
+    "vocab": [
+      { "word": "path", "ipa": "/pɑːθ/", "pos": "noun", "vi": "con đường mòn, lối đi" },
+      { "word": "lead", "ipa": "/liːd/", "pos": "verb", "vi": "dẫn dắt, dẫn tới" },
+      { "word": "instead", "ipa": "/ɪnˈsted/", "pos": "adverb", "vi": "thay vào đó" },
+      { "word": "leave", "ipa": "/liːv/", "pos": "verb", "vi": "để lại" },
+      { "word": "trail", "ipa": "/treɪl/", "pos": "noun", "vi": "dấu vết, lối đi mới" }
+    ]
+  },
+  {
+    "id": "q-18",
+    "en": "Write it on your heart that every day is the best day in the year.",
+    "author": "Ralph Waldo Emerson",
+    "vi": "Hãy khắc ghi trong tim rằng mỗi ngày đều là ngày tuyệt vời nhất trong năm.",
+    "vocab": [
+      { "word": "write", "ipa": "/raɪt/", "pos": "verb", "vi": "viết, khắc ghi" },
+      { "word": "heart", "ipa": "/hɑːt/", "pos": "noun", "vi": "trái tim" },
+      { "word": "every", "ipa": "/ˈev.ri/", "pos": "determiner", "vi": "mỗi, mọi" },
+      { "word": "best", "ipa": "/best/", "pos": "adjective", "vi": "tốt nhất" },
+      { "word": "year", "ipa": "/jɪər/", "pos": "noun", "vi": "năm" }
+    ]
+  },
+  {
+    "id": "q-19",
+    "en": "Success is to be measured not so much by the position one has reached as by the obstacles overcome.",
+    "author": "Booker T. Washington",
+    "vi": "Thành công không hẳn đo bằng vị trí bạn đạt tới mà bằng những trở ngại bạn đã vượt qua.",
+    "vocab": [
+      { "word": "success", "ipa": "/səkˈses/", "pos": "noun", "vi": "sự thành công" },
+      { "word": "measure", "ipa": "/ˈmeʒ.ər/", "pos": "verb", "vi": "đo lường, đánh giá" },
+      { "word": "position", "ipa": "/pəˈzɪʃ.ən/", "pos": "noun", "vi": "vị trí, địa vị" },
+      { "word": "reach", "ipa": "/riːtʃ/", "pos": "verb", "vi": "đạt tới, vươn tới" },
+      { "word": "overcome", "ipa": "/ˌəʊ.vəˈkʌm/", "pos": "verb", "vi": "vượt qua" }
+    ]
+  },
+  {
+    "id": "q-20",
+    "en": "Go confidently in the direction of your dreams and live the life you have imagined.",
+    "author": "Henry David Thoreau",
+    "vi": "Hãy tự tin tiến về phía ước mơ của bạn và sống cuộc đời mà bạn từng hình dung.",
+    "vocab": [
+      { "word": "confidently", "ipa": "/ˈkɒn.fɪ.dənt.li/", "pos": "adverb", "vi": "một cách tự tin" },
+      { "word": "direction", "ipa": "/daɪˈrek.ʃən/", "pos": "noun", "vi": "phương hướng" },
+      { "word": "dream", "ipa": "/driːm/", "pos": "noun", "vi": "giấc mơ, ước mơ" },
+      { "word": "live", "ipa": "/lɪv/", "pos": "verb", "vi": "sống" },
+      { "word": "imagine", "ipa": "/ɪˈmædʒ.ɪn/", "pos": "verb", "vi": "tưởng tượng, hình dung" }
+    ]
+  },
+  {
+    "id": "q-21",
+    "en": "All our dreams can come true if we have the courage to pursue them.",
+    "author": "Classic Maxim",
+    "vi": "Mọi ước mơ đều có thể thành hiện thực nếu ta đủ can đảm theo đuổi chúng.",
+    "vocab": [
+      { "word": "dream", "ipa": "/driːm/", "pos": "noun", "vi": "ước mơ" },
+      { "word": "come true", "ipa": "/kʌm truː/", "pos": "phrase", "vi": "trở thành sự thật" },
+      { "word": "courage", "ipa": "/ˈkʌr.ɪdʒ/", "pos": "noun", "vi": "lòng dũng cảm" },
+      { "word": "pursue", "ipa": "/pəˈsjuː/", "pos": "verb", "vi": "theo đuổi" },
+      { "word": "all", "ipa": "/ɔːl/", "pos": "determiner", "vi": "tất cả" }
+    ]
+  },
+  {
+    "id": "q-22",
+    "en": "Give me six hours to chop down a tree and I will spend the first four sharpening the axe.",
+    "author": "Abraham Lincoln (attributed)",
+    "vi": "Cho tôi sáu giờ để đốn một cái cây, tôi sẽ dành bốn giờ đầu để mài rìu.",
+    "vocab": [
+      { "word": "hour", "ipa": "/aʊər/", "pos": "noun", "vi": "giờ đồng hồ" },
+      { "word": "chop", "ipa": "/tʃɒp/", "pos": "verb", "vi": "chặt, đốn" },
+      { "word": "spend", "ipa": "/spend/", "pos": "verb", "vi": "dành (thời gian)" },
+      { "word": "sharpen", "ipa": "/ˈʃɑː.pən/", "pos": "verb", "vi": "mài sắc" },
+      { "word": "axe", "ipa": "/æks/", "pos": "noun", "vi": "cái rìu" }
+    ]
+  },
+  {
+    "id": "q-23",
+    "en": "The best way to predict the future is to create it.",
+    "author": "Abraham Lincoln (attributed)",
+    "vi": "Cách tốt nhất để dự đoán tương lai là tự mình kiến tạo nên nó.",
+    "vocab": [
+      { "word": "way", "ipa": "/weɪ/", "pos": "noun", "vi": "cách thức" },
+      { "word": "predict", "ipa": "/prɪˈdɪkt/", "pos": "verb", "vi": "dự đoán" },
+      { "word": "future", "ipa": "/ˈfjuː.tʃər/", "pos": "noun", "vi": "tương lai" },
+      { "word": "create", "ipa": "/kriˈeɪt/", "pos": "verb", "vi": "tạo ra, kiến tạo" },
+      { "word": "best", "ipa": "/best/", "pos": "adjective", "vi": "tốt nhất" }
+    ]
+  },
+  {
+    "id": "q-24",
+    "en": "This above all: to thine own self be true.",
+    "author": "William Shakespeare",
+    "vi": "Trên hết mọi điều: hãy luôn trung thực với chính bản thân mình.",
+    "vocab": [
+      { "word": "above", "ipa": "/əˈbʌv/", "pos": "preposition", "vi": "trên hết" },
+      { "word": "own", "ipa": "/əʊn/", "pos": "adjective", "vi": "của riêng mình" },
+      { "word": "self", "ipa": "/self/", "pos": "noun", "vi": "bản thân" },
+      { "word": "true", "ipa": "/truː/", "pos": "adjective", "vi": "chân thật, trung thực" },
+      { "word": "all", "ipa": "/ɔːl/", "pos": "pronoun", "vi": "tất cả" }
+    ]
+  },
+  {
+    "id": "q-25",
+    "en": "We know what we are, but know not what we may be.",
+    "author": "William Shakespeare",
+    "vi": "Chúng ta biết hiện tại mình là ai, nhưng chưa biết mình có thể trở thành người thế nào.",
+    "vocab": [
+      { "word": "know", "ipa": "/nəʊ/", "pos": "verb", "vi": "biết" },
+      { "word": "what", "ipa": "/wɒt/", "pos": "pronoun", "vi": "điều gì" },
+      { "word": "but", "ipa": "/bʌt/", "pos": "conjunction", "vi": "nhưng" },
+      { "word": "may", "ipa": "/meɪ/", "pos": "modal", "vi": "có thể" },
+      { "word": "be", "ipa": "/biː/", "pos": "verb", "vi": "trở thành, tồn tại" }
+    ]
+  },
+  {
+    "id": "q-26",
+    "en": "Learning never exhausts the mind; it only opens new horizons.",
+    "author": "Leonardo da Vinci (adapted)",
+    "vi": "Việc học không bao giờ làm tâm trí kiệt sức; nó chỉ mở ra những chân trời mới.",
+    "vocab": [
+      { "word": "learning", "ipa": "/ˈlɜː.nɪŋ/", "pos": "noun", "vi": "việc học tập" },
+      { "word": "exhaust", "ipa": "/ɪɡˈzɔːst/", "pos": "verb", "vi": "làm kiệt sức" },
+      { "word": "mind", "ipa": "/maɪnd/", "pos": "noun", "vi": "trí óc, tâm trí" },
+      { "word": "open", "ipa": "/ˈəʊ.pən/", "pos": "verb", "vi": "mở ra" },
+      { "word": "horizon", "ipa": "/həˈraɪ.zən/", "pos": "noun", "vi": "chân trời" }
+    ]
+  },
+  {
+    "id": "q-27",
+    "en": "Simplicity is the ultimate sophistication.",
+    "author": "Leonardo da Vinci (attributed)",
+    "vi": "Sự giản dị chính là đỉnh cao của nét tinh tế.",
+    "vocab": [
+      { "word": "simplicity", "ipa": "/sɪmˈplɪs.ə.ti/", "pos": "noun", "vi": "sự giản dị, đơn giản" },
+      { "word": "ultimate", "ipa": "/ˈʌl.tɪ.mət/", "pos": "adjective", "vi": "tối thượng, đỉnh cao" },
+      { "word": "sophistication", "ipa": "/səˌfɪs.tɪˈkeɪ.ʃən/", "pos": "noun", "vi": "sự tinh tế, sâu sắc" },
+      { "word": "the", "ipa": "/ðə/", "pos": "article", "vi": "mạo từ xác định" },
+      { "word": "is", "ipa": "/ɪz/", "pos": "verb", "vi": "là" }
+    ]
+  },
+  {
+    "id": "q-28",
+    "en": "There is no substitute for hard work and patient curiosity.",
+    "author": "Thomas Edison (adapted)",
+    "vi": "Không gì có thể thay thế được sự chăm chỉ và lòng tò mò kiên nhẫn.",
+    "vocab": [
+      { "word": "substitute", "ipa": "/ˈsʌb.stɪ.tjuːt/", "pos": "noun", "vi": "vật/người thay thế" },
+      { "word": "hard work", "ipa": "/hɑːd wɜːk/", "pos": "noun", "vi": "sự lao động chăm chỉ" },
+      { "word": "patient", "ipa": "/ˈpeɪ.ʃənt/", "pos": "adjective", "vi": "kiên nhẫn" },
+      { "word": "curiosity", "ipa": "/ˌkjʊə.riˈɒs.ə.ti/", "pos": "noun", "vi": "sự tò mò, ham học hỏi" },
+      { "word": "for", "ipa": "/fɔːr/", "pos": "preposition", "vi": "cho, thay cho" }
+    ]
+  },
+  {
+    "id": "q-29",
+    "en": "The roots of education are bitter, but the fruit is sweet.",
+    "author": "Aristotle",
+    "vi": "Gốc rễ của việc học có thể đắng chát, nhưng trái ngọt thu được lại vô cùng thơm lành.",
+    "vocab": [
+      { "word": "root", "ipa": "/ruːt/", "pos": "noun", "vi": "gốc rễ" },
+      { "word": "education", "ipa": "/ˌed.jʊˈkeɪ.ʃən/", "pos": "noun", "vi": "giáo dục, sự học" },
+      { "word": "bitter", "ipa": "/ˈbɪt.ər/", "pos": "adjective", "vi": "đắng, gian nan" },
+      { "word": "fruit", "ipa": "/fruːt/", "pos": "noun", "vi": "trái cây, thành quả" },
+      { "word": "sweet", "ipa": "/swiːt/", "pos": "adjective", "vi": "ngọt ngào" }
+    ]
+  },
+  {
+    "id": "q-30",
+    "en": "Knowing yourself is the beginning of all wisdom.",
+    "author": "Aristotle",
+    "vi": "Thấu hiểu chính mình là khởi nguồn của mọi sự thông tuệ.",
+    "vocab": [
+      { "word": "know", "ipa": "/nəʊ/", "pos": "verb", "vi": "hiểu biết" },
+      { "word": "yourself", "ipa": "/jɔːˈself/", "pos": "pronoun", "vi": "chính bản thân bạn" },
+      { "word": "beginning", "ipa": "/bɪˈɡɪn.ɪŋ/", "pos": "noun", "vi": "sự khởi đầu" },
+      { "word": "wisdom", "ipa": "/ˈwɪz.dəm/", "pos": "noun", "vi": "sự khôn ngoan, thông tuệ" },
+      { "word": "all", "ipa": "/ɔːl/", "pos": "determiner", "vi": "tất cả" }
+    ]
+  },
+  {
+    "id": "q-31",
+    "en": "The only true wisdom is in knowing you know nothing.",
+    "author": "Socrates",
+    "vi": "Sự thông thái đích thực nằm ở việc biết rằng mình còn nhiều điều chưa biết.",
+    "vocab": [
+      { "word": "true", "ipa": "/truː/", "pos": "adjective", "vi": "đích thực, đúng đắn" },
+      { "word": "wisdom", "ipa": "/ˈwɪz.dəm/", "pos": "noun", "vi": "sự thông thái" },
+      { "word": "only", "ipa": "/ˈəʊn.li/", "pos": "adjective", "vi": "duy nhất" },
+      { "word": "know", "ipa": "/nəʊ/", "pos": "verb", "vi": "biết" },
+      { "word": "nothing", "ipa": "/ˈnʌθ.ɪŋ/", "pos": "pronoun", "vi": "không gì cả" }
+    ]
+  },
+  {
+    "id": "q-32",
+    "en": "Be kind, for everyone you meet is fighting a hard battle.",
+    "author": "Plato (attributed)",
+    "vi": "Hãy tử tế, bởi mỗi người bạn gặp đều đang chiến đấu với một trận chiến khó khăn của riêng họ.",
+    "vocab": [
+      { "word": "kind", "ipa": "/kaɪnd/", "pos": "adjective", "vi": "tử tế, tốt bụng" },
+      { "word": "everyone", "ipa": "/ˈev.ri.wʌn/", "pos": "pronoun", "vi": "mọi người" },
+      { "word": "meet", "ipa": "/miːt/", "pos": "verb", "vi": "gặp gỡ" },
+      { "word": "fight", "ipa": "/faɪt/", "pos": "verb", "vi": "chiến đấu, vật lộn" },
+      { "word": "battle", "ipa": "/ˈbæt.əl/", "pos": "noun", "vi": "trận chiến, thử thách" }
+    ]
+  },
+  {
+    "id": "q-33",
+    "en": "Wealth consists not in having great possessions, but in having few wants.",
+    "author": "Epictetus",
+    "vi": "Sự giàu có không nằm ở việc sở hữu nhiều tài sản, mà ở việc ít ham muốn.",
+    "vocab": [
+      { "word": "wealth", "ipa": "/welθ/", "pos": "noun", "vi": "sự giàu có" },
+      { "word": "consist", "ipa": "/kənˈsɪst/", "pos": "verb", "vi": "gồm có, nằm ở" },
+      { "word": "possession", "ipa": "/pəˈzeʃ.ən/", "pos": "noun", "vi": "tài sản, vật sở hữu" },
+      { "word": "few", "ipa": "/fjuː/", "pos": "determiner", "vi": "ít" },
+      { "word": "want", "ipa": "/wɒnt/", "pos": "noun", "vi": "ham muốn, nhu cầu" }
+    ]
+  },
+  {
+    "id": "q-34",
+    "en": "It is not what happens to you, but how you react to it that matters.",
+    "author": "Epictetus",
+    "vi": "Điều quan trọng không phải là chuyện gì xảy đến với bạn, mà là cách bạn phản ứng trước chuyện đó.",
+    "vocab": [
+      { "word": "happen", "ipa": "/ˈhæp.ən/", "pos": "verb", "vi": "xảy ra" },
+      { "word": "react", "ipa": "/riˈækt/", "pos": "verb", "vi": "phản ứng" },
+      { "word": "matter", "ipa": "/ˈmæt.ər/", "pos": "verb", "vi": "có ý nghĩa, quan trọng" },
+      { "word": "how", "ipa": "/haʊ/", "pos": "adverb", "vi": "như thế nào" },
+      { "word": "to", "ipa": "/tuː/", "pos": "preposition", "vi": "đối với" }
+    ]
+  },
+  {
+    "id": "q-35",
+    "en": "Reading is to the mind what exercise is to the body.",
+    "author": "Joseph Addison",
+    "vi": "Đọc sách đối với tâm trí cũng giống như tập thể dục đối với cơ thể.",
+    "vocab": [
+      { "word": "reading", "ipa": "/ˈriː.dɪŋ/", "pos": "noun", "vi": "việc đọc sách" },
+      { "word": "mind", "ipa": "/maɪnd/", "pos": "noun", "vi": "tâm trí" },
+      { "word": "exercise", "ipa": "/ˈek.sə.saɪz/", "pos": "noun", "vi": "sự luyện tập thể chất" },
+      { "word": "body", "ipa": "/ˈbɒd.i/", "pos": "noun", "vi": "cơ thể" },
+      { "word": "what", "ipa": "/wɒt/", "pos": "pronoun", "vi": "điều tương tự như" }
+    ]
+  },
+  {
+    "id": "q-36",
+    "en": "A room without books is like a body without a soul.",
+    "author": "Marcus Tullius Cicero",
+    "vi": "Một căn phòng không có sách chẳng khác nào một cơ thể thiếu đi linh hồn.",
+    "vocab": [
+      { "word": "room", "ipa": "/ruːm/", "pos": "noun", "vi": "căn phòng" },
+      { "word": "without", "ipa": "/wɪˈðaʊt/", "pos": "preposition", "vi": "không có" },
+      { "word": "book", "ipa": "/bʊk/", "pos": "noun", "vi": "quyển sách" },
+      { "word": "like", "ipa": "/laɪk/", "pos": "preposition", "vi": "giống như" },
+      { "word": "soul", "ipa": "/səʊl/", "pos": "noun", "vi": "linh hồn" }
+    ]
+  },
+  {
+    "id": "q-37",
+    "en": "While there is life, there is hope.",
+    "author": "Marcus Tullius Cicero",
+    "vi": "Còn sự sống là còn hy vọng.",
+    "vocab": [
+      { "word": "while", "ipa": "/waɪl/", "pos": "conjunction", "vi": "trong khi, miễn là" },
+      { "word": "there", "ipa": "/ðeər/", "pos": "adverb", "vi": "ở đó, có" },
+      { "word": "life", "ipa": "/laɪf/", "pos": "noun", "vi": "sự sống" },
+      { "word": "hope", "ipa": "/həʊp/", "pos": "noun", "vi": "niềm hy vọng" },
+      { "word": "is", "ipa": "/ɪz/", "pos": "verb", "vi": "tồn tại, là" }
+    ]
+  },
+  {
+    "id": "q-38",
+    "en": "Patience is bitter, but its fruit is sweet.",
+    "author": "Jean-Jacques Rousseau",
+    "vi": "Kiên nhẫn có vị đắng, nhưng quả ngọt của nó lại vô cùng xứng đáng.",
+    "vocab": [
+      { "word": "patience", "ipa": "/ˈpeɪ.ʃəns/", "pos": "noun", "vi": "sự kiên nhẫn" },
+      { "word": "bitter", "ipa": "/ˈbɪt.ər/", "pos": "adjective", "vi": "đắng, cay đắng" },
+      { "word": "fruit", "ipa": "/fruːt/", "pos": "noun", "vi": "trái ngọt, kết quả" },
+      { "word": "sweet", "ipa": "/swiːt/", "pos": "adjective", "vi": "ngọt ngào" },
+      { "word": "its", "ipa": "/ɪts/", "pos": "determiner", "vi": "của nó" }
+    ]
+  },
+  {
+    "id": "q-39",
+    "en": "Fortune favors the brave and rewards those who persist.",
+    "author": "Virgil (adapted)",
+    "vi": "Vận may mỉm cười với người dũng cảm và tưởng thưởng cho ai bền bỉ.",
+    "vocab": [
+      { "word": "fortune", "ipa": "/ˈfɔː.tʃuːn/", "pos": "noun", "vi": "vận may, cơ hội" },
+      { "word": "favor", "ipa": "/ˈfeɪ.vər/", "pos": "verb", "vi": "ưu ái, ủng hộ" },
+      { "word": "brave", "ipa": "/breɪv/", "pos": "adjective", "vi": "dũng cảm" },
+      { "word": "reward", "ipa": "/rɪˈwɔːd/", "pos": "verb", "vi": "tưởng thưởng" },
+      { "word": "persist", "ipa": "/pəˈsɪst/", "pos": "verb", "vi": "kiên trì, bền bỉ" }
+    ]
+  },
+  {
+    "id": "q-40",
+    "en": "There is no charm equal to tenderness of heart.",
+    "author": "Jane Austen",
+    "vi": "Không có nét duyên dáng nào sánh bằng sự dịu dàng xuất phát từ trái tim.",
+    "vocab": [
+      { "word": "charm", "ipa": "/tʃɑːm/", "pos": "noun", "vi": "sức hấp dẫn, nét duyên" },
+      { "word": "equal", "ipa": "/ˈiː.kwəl/", "pos": "adjective", "vi": "ngang bằng" },
+      { "word": "tenderness", "ipa": "/ˈten.də.nəs/", "pos": "noun", "vi": "sự dịu dàng, ân cần" },
+      { "word": "heart", "ipa": "/hɑːt/", "pos": "noun", "vi": "trái tim" },
+      { "word": "no", "ipa": "/nəʊ/", "pos": "determiner", "vi": "không có" }
+    ]
+  },
+  {
+    "id": "q-41",
+    "en": "A person who never made a mistake never tried anything new.",
+    "author": "Albert Einstein (attributed)",
+    "vi": "Người chưa từng mắc sai lầm là người chưa từng thử bất kỳ điều gì mới mẻ.",
+    "vocab": [
+      { "word": "person", "ipa": "/ˈpɜː.sən/", "pos": "noun", "vi": "con người" },
+      { "word": "mistake", "ipa": "/mɪˈsteɪk/", "pos": "noun", "vi": "lỗi lầm, sai sót" },
+      { "word": "try", "ipa": "/traɪ/", "pos": "verb", "vi": "thử, cố gắng" },
+      { "word": "anything", "ipa": "/ˈen.i.θɪŋ/", "pos": "pronoun", "vi": "bất cứ điều gì" },
+      { "word": "new", "ipa": "/njuː/", "pos": "adjective", "vi": "mới mẻ" }
+    ]
+  },
+  {
+    "id": "q-42",
+    "en": "Learn from yesterday, live for today, hope for tomorrow.",
+    "author": "Albert Einstein (attributed)",
+    "vi": "Học từ ngày hôm qua, sống cho hôm nay và hy vọng vào ngày mai.",
+    "vocab": [
+      { "word": "learn", "ipa": "/lɜːn/", "pos": "verb", "vi": "học hỏi" },
+      { "word": "yesterday", "ipa": "/ˈjes.tə.deɪ/", "pos": "noun", "vi": "ngày hôm qua" },
+      { "word": "today", "ipa": "/təˈdeɪ/", "pos": "noun", "vi": "ngày hôm nay" },
+      { "word": "hope", "ipa": "/həʊp/", "pos": "verb", "vi": "hy vọng" },
+      { "word": "tomorrow", "ipa": "/təˈmɒr.əʊ/", "pos": "noun", "vi": "ngày mai" }
+    ]
+  },
+  {
+    "id": "q-43",
+    "en": "Every new word you master is a key that unlocks a wider world.",
+    "author": "Tác giả LookEng",
+    "vi": "Mỗi từ mới bạn làm chủ được là một chiếc chìa khóa mở ra thế giới rộng lớn hơn.",
+    "vocab": [
+      { "word": "master", "ipa": "/ˈmɑː.stər/", "pos": "verb", "vi": "làm chủ, thành thạo" },
+      { "word": "key", "ipa": "/kiː/", "pos": "noun", "vi": "chìa khóa" },
+      { "word": "unlock", "ipa": "/ʌnˈlɒk/", "pos": "verb", "vi": "mở khóa" },
+      { "word": "wide", "ipa": "/waɪd/", "pos": "adjective", "vi": "rộng lớn" },
+      { "word": "world", "ipa": "/wɜːld/", "pos": "noun", "vi": "thế giới" }
+    ]
+  },
+  {
+    "id": "q-44",
+    "en": "Consistency beats intensity when building a lifelong habit.",
+    "author": "Tác giả LookEng",
+    "vi": "Sự đều đặn chiến thắng cường độ nhất thời khi bạn xây dựng một thói quen suốt đời.",
+    "vocab": [
+      { "word": "consistency", "ipa": "/kənˈsɪs.tən.si/", "pos": "noun", "vi": "sự kiên trì đều đặn" },
+      { "word": "beat", "ipa": "/biːt/", "pos": "verb", "vi": "đánh bại, vượt trội hơn" },
+      { "word": "intensity", "ipa": "/ɪnˈten.sə.ti/", "pos": "noun", "vi": "cường độ mạnh" },
+      { "word": "build", "ipa": "/bɪld/", "pos": "verb", "vi": "xây dựng" },
+      { "word": "lifelong", "ipa": "/ˈlaɪf.lɒŋ/", "pos": "adjective", "vi": "suốt đời" }
+    ]
+  },
+  {
+    "id": "q-45",
+    "en": "Listening carefully is the quietest path to speaking fluently.",
+    "author": "Tác giả LookEng",
+    "vi": "Lắng nghe chăm chú là con đường êm ả nhất dẫn tới khả năng nói lưu loát.",
+    "vocab": [
+      { "word": "listen", "ipa": "/ˈlɪs.ən/", "pos": "verb", "vi": "lắng nghe" },
+      { "word": "carefully", "ipa": "/ˈkeə.fəl.i/", "pos": "adverb", "vi": "một cách cẩn thận" },
+      { "word": "quiet", "ipa": "/ˈkwaɪ.ət/", "pos": "adjective", "vi": "yên tĩnh, êm ả" },
+      { "word": "speak", "ipa": "/spiːk/", "pos": "verb", "vi": "nói" },
+      { "word": "fluently", "ipa": "/ˈfluː.ənt.li/", "pos": "adverb", "vi": "trôi chảy, lưu loát" }
+    ]
+  },
+  {
+    "id": "q-46",
+    "en": "Mistakes are proof that you are practicing outside your comfort zone.",
+    "author": "Tác giả LookEng",
+    "vi": "Sai sót là bằng chứng cho thấy bạn đang rèn luyện vượt ra ngoài vùng an toàn.",
+    "vocab": [
+      { "word": "mistake", "ipa": "/mɪˈsteɪk/", "pos": "noun", "vi": "lỗi sai" },
+      { "word": "proof", "ipa": "/pruːf/", "pos": "noun", "vi": "bằng chứng" },
+      { "word": "practice", "ipa": "/ˈpræk.tɪs/", "pos": "verb", "vi": "luyện tập" },
+      { "word": "outside", "ipa": "/ˌaʊtˈsaɪd/", "pos": "preposition", "vi": "bên ngoài" },
+      { "word": "comfort zone", "ipa": "/ˈkʌm.fət zəʊn/", "pos": "noun", "vi": "vùng an toàn" }
+    ]
+  },
+  {
+    "id": "q-47",
+    "en": "Ten minutes of daily review keeps hundreds of words alive in memory.",
+    "author": "Tác giả LookEng",
+    "vi": "Mười phút ôn tập mỗi ngày giúp hàng trăm từ vựng luôn sống động trong trí nhớ.",
+    "vocab": [
+      { "word": "minute", "ipa": "/ˈmɪn.ɪt/", "pos": "noun", "vi": "phút" },
+      { "word": "daily", "ipa": "/ˈdeɪ.li/", "pos": "adjective", "vi": "hằng ngày" },
+      { "word": "review", "ipa": "/rɪˈvjuː/", "pos": "noun", "vi": "sự ôn tập" },
+      { "word": "alive", "ipa": "/əˈlaɪv/", "pos": "adjective", "vi": "sống động, tồn tại" },
+      { "word": "memory", "ipa": "/ˈmem.ər.i/", "pos": "noun", "vi": "trí nhớ" }
+    ]
+  },
+  {
+    "id": "q-48",
+    "en": "A calm heart sees solutions where a rushed mind sees only confusion.",
+    "author": "Tác giả LookEng",
+    "vi": "Trái tim bình tĩnh nhìn thấy giải pháp ở nơi tâm trí vội vã chỉ thấy rối bời.",
+    "vocab": [
+      { "word": "calm", "ipa": "/kɑːm/", "pos": "adjective", "vi": "bình tĩnh, điềm đạm" },
+      { "word": "solution", "ipa": "/səˈluː.ʃən/", "pos": "noun", "vi": "giải pháp" },
+      { "word": "rushed", "ipa": "/rʌʃt/", "pos": "adjective", "vi": "vội vã, hấp tấp" },
+      { "word": "confusion", "ipa": "/kənˈfjuː.ʒən/", "pos": "noun", "vi": "sự bối rối, hỗn loạn" },
+      { "word": "see", "ipa": "/siː/", "pos": "verb", "vi": "nhìn thấy" }
+    ]
+  },
+  {
+    "id": "q-49",
+    "en": "Read what inspires you today so you can express yourself clearly tomorrow.",
+    "author": "Tác giả LookEng",
+    "vi": "Hãy đọc những gì truyền cảm hứng cho bạn hôm nay để ngày mai bạn diễn đạt mạch lạc hơn.",
+    "vocab": [
+      { "word": "inspire", "ipa": "/ɪnˈspaɪər/", "pos": "verb", "vi": "truyền cảm hứng" },
+      { "word": "express", "ipa": "/ɪkˈspres/", "pos": "verb", "vi": "diễn đạt, bày tỏ" },
+      { "word": "clearly", "ipa": "/ˈklɪə.li/", "pos": "adverb", "vi": "rõ ràng, mạch lạc" },
+      { "word": "yourself", "ipa": "/jɔːˈself/", "pos": "pronoun", "vi": "chính bạn" },
+      { "word": "read", "ipa": "/riːd/", "pos": "verb", "vi": "đọc" }
+    ]
+  },
+  {
+    "id": "q-50",
+    "en": "Small progress repeated every morning builds remarkable confidence by year's end.",
+    "author": "Tác giả LookEng",
+    "vi": "Những tiến bộ nhỏ lặp lại mỗi sáng sẽ tạo nên sự tự tin đáng kinh ngạc vào cuối năm.",
+    "vocab": [
+      { "word": "progress", "ipa": "/ˈprəʊ.ɡres/", "pos": "noun", "vi": "sự tiến bộ" },
+      { "word": "repeat", "ipa": "/rɪˈpiːt/", "pos": "verb", "vi": "lặp lại" },
+      { "word": "remarkable", "ipa": "/rɪˈmɑː.kə.bəl/", "pos": "adjective", "vi": "đáng chú ý, xuất sắc" },
+      { "word": "confidence", "ipa": "/ˈkɒn.fɪ.dəns/", "pos": "noun", "vi": "sự tự tin" },
+      { "word": "morning", "ipa": "/ˈmɔː.nɪŋ/", "pos": "noun", "vi": "buổi sáng" }
+    ]
+  },
+  {
+    "id": "q-51",
+    "en": "Courage does not roar; sometimes it is the quiet voice saying I will try again tomorrow.",
+    "author": "Public Domain Reflection",
+    "vi": "Lòng dũng cảm không gầm vang; đôi khi đó chỉ là tiếng nói khẽ rằng ngày mai tôi sẽ thử lại.",
+    "vocab": [
+      { "word": "courage", "ipa": "/ˈkʌr.ɪdʒ/", "pos": "noun", "vi": "lòng dũng cảm" },
+      { "word": "roar", "ipa": "/rɔːr/", "pos": "verb", "vi": "gầm vang" },
+      { "word": "sometimes", "ipa": "/ˈsʌm.taɪmz/", "pos": "adverb", "vi": "đôi khi" },
+      { "word": "voice", "ipa": "/vɔɪs/", "pos": "noun", "vi": "giọng nói, tiếng nói" },
+      { "word": "try", "ipa": "/traɪ/", "pos": "verb", "vi": "thử, cố gắng" }
+    ]
+  },
+  {
+    "id": "q-52",
+    "en": "Measure your growth by how kindly you speak to others and to yourself.",
+    "author": "Tác giả LookEng",
+    "vi": "Hãy đo sự trưởng thành của bạn bằng cách bạn nói chuyện tử tế với mọi người và với chính mình.",
+    "vocab": [
+      { "word": "measure", "ipa": "/ˈmeʒ.ər/", "pos": "verb", "vi": "đo lường" },
+      { "word": "growth", "ipa": "/ɡrəʊθ/", "pos": "noun", "vi": "sự trưởng thành, phát triển" },
+      { "word": "kindly", "ipa": "/ˈkaɪnd.li/", "pos": "adverb", "vi": "một cách tử tế" },
+      { "word": "speak", "ipa": "/spiːk/", "pos": "verb", "vi": "nói chuyện" },
+      { "word": "others", "ipa": "/ˈʌð.əz/", "pos": "pronoun", "vi": "những người khác" }
+    ]
+  },
+  {
+    "id": "q-53",
+    "en": "Curiosity turns ordinary afternoons into adventures of discovery.",
+    "author": "Tác giả LookEng",
+    "vi": "Tính tò mò biến những buổi chiều bình thường thành những chuyến phiêu lưu khám phá.",
+    "vocab": [
+      { "word": "curiosity", "ipa": "/ˌkjʊə.riˈɒs.ə.ti/", "pos": "noun", "vi": "sự tò mò" },
+      { "word": "turn", "ipa": "/tɜːn/", "pos": "verb", "vi": "biến đổi" },
+      { "word": "ordinary", "ipa": "/ˈɔː.dɪn.ər.i/", "pos": "adjective", "vi": "bình thường" },
+      { "word": "adventure", "ipa": "/ədˈven.tʃər/", "pos": "noun", "vi": "chuyến phiêu lưu" },
+      { "word": "discovery", "ipa": "/dɪˈskʌv.ər.i/", "pos": "noun", "vi": "sự khám phá" }
+    ]
+  },
+  {
+    "id": "q-54",
+    "en": "A gentle word can open an iron gate where anger only builds a wall.",
+    "author": "Traditional Proverb",
+    "vi": "Lời nói nhẹ nhàng có thể mở cánh cổng sắt, nơi cơn giận chỉ dựng lên thêm bức tường.",
+    "vocab": [
+      { "word": "gentle", "ipa": "/ˈdʒen.təl/", "pos": "adjective", "vi": "nhẹ nhàng, dịu dàng" },
+      { "word": "iron", "ipa": "/ˈaɪ.ən/", "pos": "noun", "vi": "sắt" },
+      { "word": "gate", "ipa": "/ɡeɪt/", "pos": "noun", "vi": "cánh cổng" },
+      { "word": "anger", "ipa": "/ˈæŋ.ɡər/", "pos": "noun", "vi": "cơn giận dữ" },
+      { "word": "wall", "ipa": "/wɔːl/", "pos": "noun", "vi": "bức tường" }
+    ]
+  },
+  {
+    "id": "q-55",
+    "en": "Keep your notebook close, because fleeting ideas often hold tomorrow's answers.",
+    "author": "Tác giả LookEng",
+    "vi": "Hãy giữ cuốn sổ tay bên mình, vì những ý tưởng thoáng qua thường chứa câu trả lời cho ngày mai.",
+    "vocab": [
+      { "word": "notebook", "ipa": "/ˈnəʊt.bʊk/", "pos": "noun", "vi": "sổ tay" },
+      { "word": "close", "ipa": "/kləʊs/", "pos": "adverb", "vi": "gần gũi" },
+      { "word": "fleeting", "ipa": "/ˈfliː.tɪŋ/", "pos": "adjective", "vi": "thoáng qua, chóng tàn" },
+      { "word": "idea", "ipa": "/aɪˈdɪə/", "pos": "noun", "vi": "ý tưởng" },
+      { "word": "answer", "ipa": "/ˈɑːn.sər/", "pos": "noun", "vi": "câu trả lời" }
+    ]
+  },
+  {
+    "id": "q-56",
+    "en": "True mastery comes from revisiting simple basics with fresh attention.",
+    "author": "Tác giả LookEng",
+    "vi": "Sự tinh thông thực sự đến từ việc xem lại những kiến thức cơ bản với sự tập trung mới mẻ.",
+    "vocab": [
+      { "word": "mastery", "ipa": "/ˈmɑː.stər.i/", "pos": "noun", "vi": "sự tinh thông, làm chủ" },
+      { "word": "revisit", "ipa": "/ˌriːˈvɪz.ɪt/", "pos": "verb", "vi": "xem lại, thăm lại" },
+      { "word": "basic", "ipa": "/ˈbeɪ.sɪk/", "pos": "noun", "vi": "điều cơ bản" },
+      { "word": "fresh", "ipa": "/freʃ/", "pos": "adjective", "vi": "tươi mới" },
+      { "word": "attention", "ipa": "/əˈten.ʃən/", "pos": "noun", "vi": "sự chú ý" }
+    ]
+  },
+  {
+    "id": "q-57",
+    "en": "Gratitude transforms enough into abundance and turns routine into joy.",
+    "author": "Tác giả LookEng",
+    "vi": "Lòng biết ơn biến sự vừa đủ thành sung túc và biến thói quen thường nhật thành niềm vui.",
+    "vocab": [
+      { "word": "gratitude", "ipa": "/ˈɡræt.ɪ.tʃuːd/", "pos": "noun", "vi": "lòng biết ơn" },
+      { "word": "transform", "ipa": "/trænsˈfɔːm/", "pos": "verb", "vi": "chuyển hóa, biến đổi" },
+      { "word": "abundance", "ipa": "/əˈbʌn.dəns/", "pos": "noun", "vi": "sự dồi dào, sung túc" },
+      { "word": "routine", "ipa": "/ruːˈtiːn/", "pos": "noun", "vi": "thói quen hằng ngày" },
+      { "word": "joy", "ipa": "/dʒɔɪ/", "pos": "noun", "vi": "niềm vui" }
+    ]
+  },
+  {
+    "id": "q-58",
+    "en": "Better to light a single candle than to complain about the darkness.",
+    "author": "Traditional Proverb",
+    "vi": "Thắp lên một ngọn nến còn hơn ngồi than vãn về bóng tối.",
+    "vocab": [
+      { "word": "light", "ipa": "/laɪt/", "pos": "verb", "vi": "thắp sáng" },
+      { "word": "single", "ipa": "/ˈsɪŋ.ɡəl/", "pos": "adjective", "vi": "duy nhất, một" },
+      { "word": "candle", "ipa": "/ˈkæn.dəl/", "pos": "noun", "vi": "ngọn nến" },
+      { "word": "complain", "ipa": "/kəmˈpleɪn/", "pos": "verb", "vi": "phàn nàn, than vãn" },
+      { "word": "darkness", "ipa": "/ˈdɑːk.nəs/", "pos": "noun", "vi": "bóng tối" }
+    ]
+  },
+  {
+    "id": "q-59",
+    "en": "Language grows alive when you share stories across cultures with an open heart.",
+    "author": "Tác giả LookEng",
+    "vi": "Ngôn ngữ trở nên sống động khi bạn sẻ chia những câu chuyện liên văn hóa bằng tấm lòng rộng mở.",
+    "vocab": [
+      { "word": "grow", "ipa": "/ɡrəʊ/", "pos": "verb", "vi": "trở nên, phát triển" },
+      { "word": "share", "ipa": "/ʃeər/", "pos": "verb", "vi": "chia sẻ" },
+      { "word": "story", "ipa": "/ˈstɔː.ri/", "pos": "noun", "vi": "câu chuyện" },
+      { "word": "culture", "ipa": "/ˈkʌl.tʃər/", "pos": "noun", "vi": "nền văn hóa" },
+      { "word": "open", "ipa": "/ˈəʊ.pən/", "pos": "adjective", "vi": "cởi mở" }
+    ]
+  },
+  {
+    "id": "q-60",
+    "en": "Start where you stand, use what you have, and improve one detail each day.",
+    "author": "Tác giả LookEng",
+    "vi": "Bắt đầu từ nơi bạn đang đứng, dùng những gì bạn có và cải thiện một chi tiết mỗi ngày.",
+    "vocab": [
+      { "word": "start", "ipa": "/stɑːt/", "pos": "verb", "vi": "bắt đầu" },
+      { "word": "stand", "ipa": "/stænd/", "pos": "verb", "vi": "đứng" },
+      { "word": "use", "ipa": "/juːz/", "pos": "verb", "vi": "sử dụng" },
+      { "word": "improve", "ipa": "/ɪmˈpruːv/", "pos": "verb", "vi": "cải thiện" },
+      { "word": "detail", "ipa": "/ˈdiː.teɪl/", "pos": "noun", "vi": "chi tiết" }
+    ]
+  }
+]

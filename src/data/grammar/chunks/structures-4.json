@@ -1,0 +1,1835 @@
+{
+  "75": {
+    "id": "75",
+    "titleEn": "Commonly Confused English Structures",
+    "titleVi": "Cấu trúc tiếng Anh thường nhầm lẫn",
+    "category": "Cấu trúc",
+    "level": "A2-B1",
+    "summary": "Nhiều lỗi ngữ pháp phổ biến xảy ra không phải vì thiếu từ vựng, mà do trộn lẫn các cặp cấu trúc có nghĩa tiếng Việt giống nhau nhưng khác hoàn toàn về từ loại theo sau. Bài học này hệ thống lại các cặp hay nhầm nhất ở trình độ A2–B1 như 'because / because of', 'although / despite', thể nhờ vả 'have sth done', và cặp 'hard / hardly', 'beside / besides'.",
+    "signals": [
+      "Mệnh đề (S + V) vs. Cụm danh từ: because / although + S + V  ≠  because of / despite + N / V-ing",
+      "Nhờ/Thuê làm bị động: S + have / get + O(vật) + V3/ed  (KHÔNG viết 'have + vật + to V0' ❌)",
+      "Nghĩa khác hẳn nhau: hard (chăm chỉ / cứng) ≠ hardly (hầu như không)  |  beside (bên cạnh) ≠ besides (ngoài ra)",
+      "Trạng thái vs. Tác động: lie – lay – lain (nằm, nội động từ)  ≠  lay – laid – laid (đặt/đẻ, ngoại động từ)"
+    ],
+    "sections": [
+      {
+        "heading": "1. Nhầm Mệnh đề với Cụm danh từ: 'Because / Although' vs. 'Because of / Despite'",
+        "body": "Hai cặp liên từ–giới từ này cùng diễn tả Nguyên nhân ('vì') và Nhượng bộ ('mặc dù') nhưng tuyệt đối không thể thay thế bừa bãi. 'Because', 'since', 'although', 'though', 'even though' là LIÊN TỪ nên theo sau phải có đủ Chủ ngữ + Động từ (S + V). Ngược lại, 'because of', 'due to', 'despite', 'in spite of' là GIỚI TỪ nên theo sau CHỈ ĐƯỢC LÀ Danh từ, Cụm danh từ hoặc V-ing (hoặc thêm '... the fact that + S + V').",
+        "formulas": [
+          "because / although / even though + S + V",
+          "because of / due to / despite / in spite of + N / Cụm N / V-ing"
+        ],
+        "examples": [
+          {
+            "en": "Although the ferry was crowded, everyone enjoyed the sea breeze. ⇔ Despite the crowded ferry, everyone enjoyed the sea breeze.",
+            "vi": "Mặc dù chuyến phà đông đúc, ai nấy đều tận hưởng làn gió biển."
+          },
+          {
+            "en": "We postponed the outdoor picnic because of the sudden thunderstorm.",
+            "vi": "Chúng tôi hoãn buổi dã ngoại ngoài trời vì cơn giông bất ngờ. (cụm N → dùng 'because of')"
+          }
+        ],
+        "commonMistakes": [
+          "Viết thừa chữ 'of' sau 'despite': 'Despite of the rain, we walked' ❌ → đúng: 'Despite the rain' hoặc 'In spite of the rain' ✓.",
+          "Đặt mệnh đề ngay sau 'because of': 'Because of it rained, we stayed in' ❌ → đúng: 'Because it rained...' hoặc 'Because of the rain...' ✓."
+        ]
+      },
+      {
+        "heading": "2. Thể nhờ vả 'Have / Get something done' và Cặp 'Make vs. Do'",
+        "body": "Khi bạn mang xe đi sửa hay ra tiệm cắt tóc (tức KHÔNG tự làm mà nhờ/thuê thợ làm cho mình), cấu trúc chuẩn là 'have / get + tân ngữ VẬT + V3/ed'. Lưu ý đừng nhầm với 'make + người + V0' (bắt/làm ai đó làm gì — đã học ở bài 28) hay 'have + người + V0' (nhờ ai đó làm gì chủ động). Ngoài ra, phân biệt nhanh 'do' (công việc, bài tập, hoạt động chung: 'do homework, do the dishes') với 'make' (tạo ra vật mới, quyết định, sai sót: 'make a mistake, make a decision, make breakfast').",
+        "formulas": [
+          "Bị động nhờ vả: S + have / get + O(vật) + V3/ed  (I had my bicycle repaired yesterday.)",
+          "Chủ động nhờ bảo: S + have + O(người) + V0  |  S + get + O(người) + to V0"
+        ],
+        "examples": [
+          {
+            "en": "She is going to have her laptop keyboard cleaned at the repair shop this afternoon.",
+            "vi": "Chiều nay cô ấy sẽ mang bàn phím máy tính đi vệ sinh ở tiệm sửa chữa. (vật + V3 'cleaned')"
+          },
+          {
+            "en": "Please don't be afraid to make mistakes when practicing English dialogues.",
+            "vi": "Xin đừng ngại mắc lỗi khi luyện tập các đoạn hội thoại tiếng Anh. (dùng 'make mistakes', không dùng 'do')"
+          }
+        ],
+        "commonMistakes": [
+          "Dùng V0 cho tân ngữ vật trong thể nhờ vả: 'I had my hair cutted' hoặc 'I had my watch repair' ❌ → đúng: 'had my hair cut' / 'had my watch repaired' ✓."
+        ]
+      },
+      {
+        "heading": "3. Các cặp gần mặt chữ nhưng khác nghĩa: 'Hard / Hardly', 'Beside / Besides', 'Lie / Lay'",
+        "body": "Rất nhiều câu trắc nghiệm đánh bẫy bằng các từ nhìn na ná nhau. 'Hard' vừa là tính từ (cứng, khó) vừa là trạng từ (chăm chỉ, mạnh: 'work hard'); còn 'hardly' lại mang nghĩa phủ định 'hầu như không' ('hardly ever'). 'Beside' là giới từ vị trí 'bên cạnh', còn 'besides' mang nghĩa 'ngoài ra / bên cạnh đó'. Cuối cùng, 'lie' (nằm xuống, quá khứ là 'lay', V3 'lain') không cần tân ngữ, còn 'lay' (đặt/để vật gì xuống, quá khứ 'laid') luôn có tân ngữ phía sau.",
+        "formulas": [
+          "work hard (làm việc chăm chỉ)  ≠  hardly work (hầu như chẳng làm việc)",
+          "sit beside me (ngồi cạnh tôi)  ≠  Besides, ... / besides + N (ngoài ra / bên cạnh...)",
+          "lie down (tự nằm xuống)  ≠  lay the book on the desk (đặt quyển sách lên bàn)"
+        ],
+        "examples": [
+          {
+            "en": "She studied hard all semester, so she had hardly any trouble with the final essay.",
+            "vi": "Cô ấy học rất chăm suốt học kỳ nên hầu như không gặp khó khăn gì với bài luận cuối kỳ."
+          },
+          {
+            "en": "Put the spare notebook beside the lamp; besides, remember to pack two blue pens.",
+            "vi": "Hãy đặt quyển vở dự phòng cạnh chiếc đèn; ngoài ra, nhớ bỏ thêm hai cây bút xanh nhé."
+          }
+        ],
+        "commonMistakes": [
+          "Thêm '-ly' với nghĩa 'chăm chỉ': 'He works hardly' ❌ (sai thành 'anh ấy hầu như không làm việc!') → đúng: 'He works hard' ✓."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Khi dùng 'used to' (đã từng — nhắc ngắn lại bài 18), nhớ tách bạch với 'be/get used to + V-ing' (đã/đang quen với): rất nhiều người vẫn viết nhầm 'I am used to wake up early' ❌.",
+      "Cấu trúc 'no longer' đứng trước động từ thường ('He no longer lives here') tương đương với 'not ... any longer / any more' đặt cuối câu ('He doesn't live here any more').",
+      "Tránh nhầm 'almost' (gần như: phải đứng trước từ định lượng/động từ, như 'almost everyone') với 'most' (hầu hết: 'most students' hoặc 'most of the students' — không nói 'almost students' ❌)."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Cấu trúc / Từ loại A",
+      "rightLabel": "Cấu trúc / Từ loại dễ nhầm B",
+      "rows": [
+        {
+          "aspect": "Nguyên nhân & Nhượng bộ",
+          "left": "because / although + S + V (Mệnh đề)",
+          "right": "because of / despite / in spite of + N / V-ing"
+        },
+        {
+          "aspect": "Nhờ vả bị động vs. chủ động",
+          "left": "have + O(vật) + V3/ed (have my car washed)",
+          "right": "have + O(người) + V0 (have Tom wash my car)"
+        },
+        {
+          "aspect": "Trạng từ gần mặt chữ",
+          "left": "hard (chăm chỉ) | beside (bên cạnh)",
+          "right": "hardly (hầu như không) | besides (ngoài ra)"
+        },
+        {
+          "aspect": "Ví dụ đối chiếu",
+          "left": "Despite the cold wind, we cycled to the lake.",
+          "right": "Although the wind was cold, we cycled to the lake."
+        }
+      ]
+    },
+    "relatedTopics": [18, 28, 76],
+    "exercises": [
+      {
+        "id": "struct-75-ex1",
+        "type": "multiple-choice",
+        "question": "________ the heavy morning fog, the ferry left the harbor right on schedule.",
+        "options": ["Although", "Because", "Despite", "In spite"],
+        "answer": "Despite",
+        "explanation": "Phía sau là cụm danh từ 'the heavy morning fog' và vế sau mang nghĩa tương phản (sương mù nhưng vẫn chạy đúng giờ) nên chọn giới từ 'Despite'. 'Although' và 'Because' cần mệnh đề S + V; 'In spite' thiếu chữ 'of'."
+      },
+      {
+        "id": "struct-75-ex2",
+        "type": "multiple-choice",
+        "question": "Minh had his bicycle brakes ________ at the neighborhood shop before the weekend ride.",
+        "options": ["check", "checked", "to check", "checking"],
+        "answer": "checked",
+        "explanation": "Cấu trúc nhờ/thuê thợ làm giúp cho đồ vật là 'have + O(vật) + V3/ed' → 'checked'."
+      },
+      {
+        "id": "struct-75-ex3",
+        "type": "multiple-choice",
+        "question": "The street was so quiet after midnight that we could ________ hear a single car.",
+        "options": ["hard", "hardly", "almost", "nearly"],
+        "answer": "hardly",
+        "explanation": "Ngữ cảnh đường phố rất yên tĩnh nên 'hầu như không thể nghe thấy tiếng xe nào' → trạng từ mang nghĩa phủ định 'hardly' ('could hardly hear'). 'hard' sai nghĩa; 'almost' và 'nearly' không đứng trước động từ kiểu phủ định thay cho 'not'."
+      },
+      {
+        "id": "struct-75-ex4",
+        "type": "fill-blank",
+        "question": "We couldn't play badminton outdoors because ________ (of / for) the strong gusts of wind.",
+        "answer": "of",
+        "explanation": "Trước cụm danh từ 'the strong gusts of wind', cụm giới từ chỉ nguyên nhân là 'because of' → 'of'."
+      },
+      {
+        "id": "struct-75-ex5",
+        "type": "fill-blank",
+        "question": "Lan sits ________ (beside / besides) the window during every morning reading session.",
+        "answer": "beside",
+        "explanation": "Chỉ vị trí địa lý 'ngồi bên cạnh cửa sổ' dùng giới từ 'beside' (không có '-s'). 'besides' nghĩa là 'ngoài ra / bên cạnh đó'."
+      },
+      {
+        "id": "struct-75-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["Despite", "the", "heavy", "rain", "they", "arrived", "on", "time"],
+        "answer": "Despite the heavy rain they arrived on time",
+        "explanation": "Cụm nhượng bộ 'Despite the heavy rain' + mệnh đề chính 'they arrived on time'."
+      }
+    ]
+  },
+  "77": {
+    "id": "77",
+    "titleEn": "Structures with So and Such",
+    "titleVi": "Cấu trúc so và such",
+    "category": "Cấu trúc",
+    "level": "A2-B1",
+    "summary": "Nếu bài 83 chỉ đối chiếu 'so, too, very' ở góc độ mức độ và bài 85 ghép 4 cấu trúc kết quả chung, thì bài học này đào sâu toàn bộ quy tắc hình thức của riêng 'so' và 'such': cách đặt mạo từ 'a/an' với danh từ số ít/số nhiều/không đếm được, ngoại lệ bắt buộc dùng 'so' với 'many/much/few/little', cấu trúc đặc biệt 'so + Adj + a/an + N' và cụm 'such as'.",
+    "signals": [
+      "SO + Tính từ / Trạng từ (+ that + S + V)  |  Hoặc cảm thán: Why is it SO quiet?",
+      "SUCH + (a / an) + (Tính từ) + Danh từ (+ that + S + V)  — bỏ 'a/an' với số nhiều & không đếm được!",
+      "Ngoại lệ định lượng: SO + many / much / few / little + N  ≠  SUCH + a lot of + N",
+      "Mở rộng liệt kê: such as + N / V-ing (= như là...)  |  Cấu trúc trang trọng: so + Adj + a/an + N"
+    ],
+    "sections": [
+      {
+        "heading": "1. Quy tắc mạo từ và Danh từ sau 'Such' vs. 'So'",
+        "body": "Lỗi phổ biến nhất khi dùng 'such' không phải là nhầm với 'so', mà là QUÊN hoặc THỪA chữ 'a / an'! Hãy kiểm tra danh từ trung tâm ngay sau tính từ: (1) Nếu là danh từ đếm được SỐ ÍT ('movie, day, idea'), BẮT BUỘC có 'a/an' ('such a helpful tip'); (2) Nếu là danh từ SỐ NHIỀU ('friends, books') hoặc KHÔNG ĐẾM ĐƯỢC ('weather, traffic, advice'), tuyệt đối KHÔNG dùng 'a/an' ('such nice weather'). Trong khi đó, 'so' đứng trực tiếp trước Tính từ hoặc Trạng từ đứng lẻ không kèm danh từ phía sau.",
+        "formulas": [
+          "such + a / an + (Adj) + Danh từ đếm được số ít",
+          "such + (Adj) + Danh từ số nhiều / Danh từ không đếm được  (KHÔNG có 'a/an' ❌)",
+          "so + Adj / Adv  (khi không có danh từ theo sau)"
+        ],
+        "examples": [
+          {
+            "en": "We had such lovely weather in Hoi An that we walked along the river every evening.",
+            "vi": "Chúng tôi gặp thời tiết đẹp đến nỗi tối nào cũng đi bộ dọc bờ sông ở Hội An. ('weather' không đếm được → không 'a')"
+          },
+          {
+            "en": "They are such patient mentors that beginners never feel shy asking questions.",
+            "vi": "Họ là những người hướng dẫn kiên nhẫn đến nỗi người mới không bao giờ ngại đặt câu hỏi. ('mentors' số nhiều → không 'a')"
+          }
+        ],
+        "commonMistakes": [
+          "Thêm 'a' trước danh từ không đếm được hoặc số nhiều: 'such a good news' / 'such a warm days' ❌ → đúng: 'such good news' / 'such warm days' ✓.",
+          "Thiếu 'a' trước danh từ số ít: 'It was such long flight' ❌ → đúng: 'such a long flight' ✓."
+        ]
+      },
+      {
+        "heading": "2. Ngoại lệ định lượng ('so many/much/few/little') và Mẫu 'so + Adj + a/an + N'",
+        "body": "Dù bình thường cứ có Danh từ là dùng 'such', nhưng nếu cụm danh từ đó mở đầu bằng bốn từ chỉ số lượng 'many, much, few, little' thì BẮT BUỘC dùng 'so' ('so much noise', 'so few seats'). Ngược lại, với cụm 'a lot of' thì phải dùng 'such' ('such a lot of noise'). Ngoài ra, trong văn phong trang trọng hơn một chút, ta có thể gặp trật tự 'so + Adj + a/an + N(số ít)' tương đương với 'such + a/an + Adj + N' ('so clear an example = such a clear example').",
+        "formulas": [
+          "so + many / few + N(số nhiều)  |  so + much / little + N(không đếm được)",
+          "such + a lot of + N  (cùng nghĩa với 'so many/much + N')",
+          "such + a/an + Adj + N(số ít)  ⇔  so + Adj + a/an + N(số ít)"
+        ],
+        "examples": [
+          {
+            "en": "There was so much noise in the hall that nobody heard the announcement. (= such a lot of noise)",
+            "vi": "Trong hội trường ồn ào đến mức chẳng ai nghe thấy thông báo. ('much' → dùng 'so')"
+          },
+          {
+            "en": "It was so unusual a rainbow that everyone stopped to take a photo.",
+            "vi": "Đó là một cầu vồng kỳ lạ đến nỗi ai nấy đều dừng lại chụp ảnh. (= such an unusual rainbow)"
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'such' trước 'many / much / little / few': 'such many books' / 'such little time' ❌ → đúng: 'so many books' / 'so little time' ✓."
+        ]
+      },
+      {
+        "heading": "3. 'So / Such' đứng độc lập để cảm thán và Cụm mở rộng 'Such as'",
+        "body": "'So' và 'such' không nhất thiết phải đi kèm 'that...': chúng dùng cực nhiều một mình để bày tỏ cảm xúc mạnh trong giao tiếp ('Thank you, you're so kind!', 'He's such a good listener!'). Bên cạnh đó, cụm giới từ 'such as + N / V-ing' dùng để đưa ra ví dụ minh họa (= 'like / for example') và rất hay xuất hiện trong bài viết mô tả thói quen học tập hay sở thích.",
+        "formulas": [
+          "Cảm thán giao tiếp: That's so sweet! / It was such a relief!",
+          "Liệt kê ví dụ: Danh từ chung + such as + ví dụ A, B(, and C)"
+        ],
+        "examples": [
+          {
+            "en": "Daily habits such as reading short stories and reviewing flashcards keep vocabulary fresh.",
+            "vi": "Những thói quen hằng ngày như đọc truyện ngắn và ôn thẻ từ vựng giúp từ ngữ luôn tươi mới."
+          },
+          {
+            "en": "Don't rush — there's no need to be in such a hurry on Sunday morning!",
+            "vi": "Đừng vội — sáng Chủ nhật chẳng việc gì phải vội vàng đến thế đâu!"
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'such as' nối với mệnh đề đầy đủ S + V: 'such as you practice daily' ❌ → dùng 'for example, you can...' hoặc đổi thành danh từ/V-ing 'such as practicing daily' ✓."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Lưu ý chữ 'little': nếu 'little' mang nghĩa SỐ LƯỢNG ÍT (không đếm được) thì dùng 'so little time' ('ít thời gian quá'); nhưng nếu 'little' là tính từ KÍCH THƯỚC 'nhỏ bé' đi với danh từ đếm được thì lại dùng 'such' ('such a little puppy', 'such little shoes'!).",
+      "Trong văn viết trang trọng, khi đưa 'So + Adj/Adv' hoặc 'Such + be + N' lên ĐẦU câu để nhấn mạnh cảm xúc mạnh mẽ, phải ĐẢO NGỮ động từ/trợ động từ lên trước chủ ngữ ('So fast did he run that nobody caught him' / 'Such was the wind that trees bent').",
+      "Cụm 'so ... as to V0' (rất trang trọng) hoặc 'such ... as to V0' đôi khi xuất hiện trong văn viết: 'He was so kind as to carry my bag'."
+    ],
+    "comparisonTable": {
+      "leftLabel": "So (+ Adj / Adv / Định lượng)",
+      "rightLabel": "Such (+ Cụm Danh từ)",
+      "rows": [
+        {
+          "aspect": "Với danh từ đếm được số ít",
+          "left": "so + Adj + a/an + N (ít gặp, trang trọng)",
+          "right": "such + a/an + Adj + N (phổ biến nhất)"
+        },
+        {
+          "aspect": "Với danh từ số nhiều / KĐĐ",
+          "left": "Chỉ dùng khi tách riêng Adj (The news was so good)",
+          "right": "such + Adj + N (KHÔNG có 'a/an': such good news)"
+        },
+        {
+          "aspect": "Với từ chỉ số lượng",
+          "left": "so many / so much / so few / so little + N",
+          "right": "such a lot of + N (KHÔNG viết 'such many' ❌)"
+        },
+        {
+          "aspect": "Lưu ý chữ 'little'",
+          "left": "so little water (rất ít nước — số lượng)",
+          "right": "such a little kitten (mèo con bé xíu — kích cỡ)"
+        }
+      ]
+    },
+    "relatedTopics": [85, 83, 103],
+    "exercises": [
+      {
+        "id": "struct-77-ex1",
+        "type": "multiple-choice",
+        "question": "We enjoyed ________ in Da Lat that nobody wanted to fly home early.",
+        "options": [
+          "so pleasant weather",
+          "such a pleasant weather",
+          "such pleasant weather",
+          "a such pleasant weather"
+        ],
+        "answer": "such pleasant weather",
+        "explanation": "'weather' là danh từ KHÔNG đếm được nên theo sau 'such' không dùng mạo từ 'a/an' → 'such pleasant weather'. 'so' không đứng trước cụm danh từ kiểu này."
+      },
+      {
+        "id": "struct-77-ex2",
+        "type": "multiple-choice",
+        "question": "There were ________ useful sample sentences in the handbook that beginners understood every rule.",
+        "options": ["such many", "so many", "such much", "so much"],
+        "answer": "so many",
+        "explanation": "Trước từ định lượng 'many' + danh từ đếm được số nhiều ('sample sentences') bắt buộc dùng 'so' → 'so many'."
+      },
+      {
+        "id": "struct-77-ex3",
+        "type": "multiple-choice",
+        "question": "Outdoor activities ________ cycling and morning jogging help relieve exam stress.",
+        "options": ["so as", "such as", "so that", "such that"],
+        "answer": "such as",
+        "explanation": "Để liệt kê ví dụ minh họa sau danh từ chung ('Outdoor activities'), dùng cụm 'such as' (= như là)."
+      },
+      {
+        "id": "struct-77-ex4",
+        "type": "fill-blank",
+        "question": "Look at that tiny basket — I have never seen such ________ (a / -) little puppy before!",
+        "answer": "a",
+        "explanation": "Ở đây 'little' chỉ kích cỡ 'nhỏ bé' đi với danh từ đếm được số ít 'puppy' nên bắt buộc phải có mạo từ 'a' ('such a little puppy')."
+      },
+      {
+        "id": "struct-77-ex5",
+        "type": "fill-blank",
+        "question": "She had ________ (so / such) little free time last month that she couldn't join the book club.",
+        "answer": "so",
+        "explanation": "'little free time' mang nghĩa số lượng ít (danh từ không đếm được 'time') nên bắt buộc dùng 'so little', không dùng 'such little'."
+      },
+      {
+        "id": "struct-77-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["It", "was", "such", "a", "clear", "explanation", "that", "everyone", "understood"],
+        "answer": "It was such a clear explanation that everyone understood",
+        "explanation": "Cấu trúc 'It was + such a + Adj (clear) + N (explanation) + that + mệnh đề kết quả (everyone understood)'."
+      }
+    ]
+  },
+  "78": {
+    "id": "78",
+    "titleEn": "Special Sentence Structures in English",
+    "titleVi": "Cấu trúc đặc biệt trong tiếng Anh",
+    "category": "Cấu trúc",
+    "level": "B1",
+    "summary": "Khi học lên trình độ B1, ngoài các cấu trúc cơ bản bạn sẽ gặp những mẫu câu đặc biệt giúp biến đổi giọng văn tự nhiên, khách quan hoặc giàu sức nhấn mạnh hơn. Bài này tập trung vào 4 cấu trúc đặc biệt chưa có bài chuyên sâu riêng: Bị động khách quan ('It is said that...'), Tân ngữ giả ('find it + Adj + to V'), Phẩm chất con người ('It is kind of sb to V'), và 'No matter + Wh-word' cùng trợ động từ nhấn mạnh.",
+    "signals": [
+      "Bị động khách quan: It is said / believed / reported that + S + V  ⇔  S + is/are said + to V0 / to have V3",
+      "Tân ngữ giả 'it': S + find / think / consider + IT + Adj + to V0  (I find it easy to learn...)",
+      "Đánh giá tính cách vs. sự việc: It is kind OF sb to V0  ≠  It is important FOR sb to V0",
+      "Bất kể thế nào: No matter + how / what / who / where...  (= However / Whatever / Whoever...)"
+    ],
+    "sections": [
+      {
+        "heading": "1. Bị động khách quan (Impersonal Passive: 'It is said that...' / 'S is said to V')",
+        "body": "Trong tin tức, báo chí hoặc khi thuật lại lời đồn đại khách quan mà không nêu rõ ai nói ('Người ta nói rằng...', 'Theo báo cáo thì...'), tiếng Anh dùng các động từ tường thuật 'say, think, believe, report, expect' ở hai dạng bị động đặc biệt. Dạng 1 dùng chủ ngữ giả 'It is + V3 + that + mệnh đề'. Dạng 2 đưa chủ ngữ của mệnh đề sau lên đầu câu và nối với 'to V0' (nếu xảy ra cùng lúc/tương lai) hoặc 'to have V3' (nếu đã xảy ra trước đó trong quá khứ).",
+        "formulas": [
+          "Dạng 1: It + is / was + said / believed / reported + that + S2 + V2",
+          "Dạng 2 (cùng thời): S2 + am/is/are + said / believed + to V0",
+          "Dạng 2 (xảy ra trước): S2 + am/is/are + said / believed + to have + V3/ed"
+        ],
+        "examples": [
+          {
+            "en": "It is believed that the ancient wooden bridge is over three hundred years old. ⇔ The ancient wooden bridge is believed to be over three hundred years old.",
+            "vi": "Người ta tin rằng cây cầu gỗ cổ này đã hơn ba trăm năm tuổi. (cùng hiện tại → 'to be')"
+          },
+          {
+            "en": "He is said to have walked across three provinces during his youth.",
+            "vi": "Người ta kể rằng ông ấy từng đi bộ qua ba tỉnh vào thời trẻ. (xảy ra trong quá khứ → 'to have walked')"
+          }
+        ],
+        "commonMistakes": [
+          "Dùng V-ing hoặc mệnh đề sau 'S is said': 'The bridge is believed being old' ❌ → phải dùng nguyên mẫu có 'to': 'is believed to be old' ✓."
+        ]
+      },
+      {
+        "heading": "2. Tân ngữ giả 'Find it + Adj + to V0' và 'It is + Adj + OF sb vs. FOR sb'",
+        "body": "Khi muốn nhận xét rằng việc làm gì đó dễ, khó, thú vị đối với bản thân ('Tôi thấy việc nghe podcast rất hữu ích'), ta KHÔNG đặt động từ 'to listen' ngay sau 'find' mà phải dùng TÂN NGỮ GIẢ 'it' làm cầu nối: 'I find IT useful to listen...'. Bên cạnh đó, nhớ phân biệt: nếu tính từ khen/chê TÍNH CÁCH người làm ('kind, generous, polite, careless, silly'), dùng 'It is + Adj + OF + sb + to V0'; nếu tính từ đánh giá TÍNH CHẤT sự việc ('important, easy, dangerous'), dùng 'FOR + sb'.",
+        "formulas": [
+          "S + find / think / consider / make + IT + Adj + (for sb) + to V0",
+          "Phẩm chất con người: It is + kind / nice / brave / careless + OF + sb + to V0",
+          "Tính chất việc: It is + necessary / easy / hard + FOR + sb + to V0"
+        ],
+        "examples": [
+          {
+            "en": "Many learners find it helpful to read example sentences aloud twice.",
+            "vi": "Nhiều người học thấy việc đọc to các câu ví dụ hai lần rất hữu ích. (bắt buộc có 'it')"
+          },
+          {
+            "en": "It was very generous of Linh to share all her color-coded study cards with the class.",
+            "vi": "Linh thật hào phóng khi chia sẻ toàn bộ bộ thẻ học tập phân màu của mình cho cả lớp. ('generous' → dùng 'of')"
+          }
+        ],
+        "commonMistakes": [
+          "Quên tân ngữ giả 'it': 'I find very hard to wake up at 5 a.m.' ❌ → đúng: 'I find it very hard to wake up at 5 a.m.' ✓.",
+          "Dùng 'for' với tính từ khen chê con người: 'It was careless for him to leave the door open' ❌ → đúng: 'careless of him' ✓."
+        ]
+      },
+      {
+        "heading": "3. 'No matter + Wh-word' và Trợ động từ nhấn mạnh 'Do / Does / Did + V0'",
+        "body": "Để nói 'Bất kể thế nào / Dù cho ai / Dù ở đâu cũng không làm thay đổi kết quả', dùng 'No matter + what / who / where / when / how (+ Adj/Adv) + S + V' (tương ứng lần lượt với 'Whatever, Whoever, Wherever, Whenever, However'). Ngoài ra, trong câu khẳng định thông thường ở Hiện tại đơn hoặc Quá khứ đơn, bạn có thể đặt 'do / does / did' ngay trước động từ nguyên mẫu V0 để NHẤN MẠNH sự thật ('Tôi có gọi thật mà!', 'Hãy giữ im lặng giùm đi!').",
+        "formulas": [
+          "No matter + how + Adj/Adv + S + V, ...  ⇔  However + Adj/Adv + S + V, ...",
+          "No matter + what / who / where + S + V, ...  ⇔  Whatever / Whoever / Wherever...",
+          "Nhấn mạnh khẳng định: S + do / does / did + V0  |  Mệnh lệnh lịch sự: Do + V0!"
+        ],
+        "examples": [
+          {
+            "en": "No matter how busy our weekday gets, we still practice speaking for ten minutes.",
+            "vi": "Dù ngày trong tuần có bận rộn đến đâu, chúng tôi vẫn luyện nói mười phút. (= However busy...)"
+          },
+          {
+            "en": "Believe me, I did double-check the departure time before leaving the house!",
+            "vi": "Tin mình đi, lúc rời nhà mình ĐÃ kiểm tra lại giờ khởi hành thật rồi mà! (nhấn mạnh quá khứ bằng 'did + V0')"
+          }
+        ],
+        "commonMistakes": [
+          "Chia quá khứ cho động từ chính sau trợ động từ nhấn mạnh 'did': 'I did checked the lock' ❌ → đúng: 'I did check the lock' ✓.",
+          "Quên đặt Tính từ/Trạng từ ngay sau 'No matter how': 'No matter how it is hard' ❌ → đúng: 'No matter how hard it is' ✓."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Phân biệt câu chẻ nhấn mạnh đã học ở bài mẫu câu (`pattern-12`: 'It is/was + thành phần nhấn mạnh + that...') với bị động khách quan ('It is said that...'): trong bị động khách quan, 'that...' là nội dung tin tức/đồn đại chứ không nhấn mạnh một từ đơn lẻ.",
+      "Cấu trúc 'No matter how...' khi viết lại thành 'However...' thì phần đầu vẫn giữ y nguyên trật tự 'However + Adj/Adv + S + V', KHÔNG thêm dấu phẩy sau 'However' (khác hẳn từ nối 'However, ...' nghĩa là 'Tuy nhiên'!).",
+      "Trong 'find it + Adj + to V0', nếu bổ ngữ là một danh từ ngắn không có 'to V' phía sau thì không cần 'it' ('I find this dictionary useful'), chỉ khi có cụm 'to V0' hay mệnh đề 'that' phía sau mới chèn 'it'!"
+    ],
+    "comparisonTable": {
+      "leftLabel": "Cấu trúc đặc biệt",
+      "rightLabel": "Điểm ngữ pháp bắt buộc lưu ý",
+      "rows": [
+        {
+          "aspect": "Bị động khách quan",
+          "left": "S + is said + to V0 / to have V3",
+          "right": "Dùng 'to V0' (hiện tại) vs. 'to have V3' (đã qua)"
+        },
+        {
+          "aspect": "Tân ngữ giả 'it'",
+          "left": "find + IT + Adj + to V0",
+          "right": "KHÔNG bỏ quên 'it' trước tính từ nếu có 'to V0' phía sau"
+        },
+        {
+          "aspect": "Giới từ sau 'It is + Adj'",
+          "left": "It is kind / polite OF sb to V0",
+          "right": "It is important / easy FOR sb to V0"
+        },
+        {
+          "aspect": "Nhấn mạnh khẳng định",
+          "left": "She DOES care! / I DID lock it!",
+          "right": "Động từ sau 'do/does/did' trở về nguyên mẫu V0"
+        }
+      ]
+    },
+    "relatedTopics": [10, 45, 74],
+    "exercises": [
+      {
+        "id": "struct-78-ex1",
+        "type": "multiple-choice",
+        "question": "The ancient stone temple is believed ________ built nearly four centuries ago.",
+        "options": ["to be", "to have been", "being", "having been"],
+        "answer": "to have been",
+        "explanation": "Bị động khách quan ('is believed') nói về sự kiện đã hoàn tất từ bốn thế kỷ trước ('nearly four centuries ago') nên dùng nguyên mẫu hoàn thành bị động → 'to have been'."
+      },
+      {
+        "id": "struct-78-ex2",
+        "type": "multiple-choice",
+        "question": "Many beginners find ________ much easier to remember idioms when they picture a funny scene.",
+        "options": ["that", "this", "it", "them"],
+        "answer": "it",
+        "explanation": "Cấu trúc tân ngữ giả bắt buộc dùng đại từ 'it' đứng sau 'find' để thay thế cho cụm 'to remember idioms...' phía sau → 'find it much easier to...'."
+      },
+      {
+        "id": "struct-78-ex3",
+        "type": "multiple-choice",
+        "question": "No matter ________ the mountain trail becomes, our team plans to reach the viewpoint before noon.",
+        "options": [
+          "how steep",
+          "what steep",
+          "how steeply",
+          "steep how"
+        ],
+        "answer": "how steep",
+        "explanation": "Sau 'No matter how' kéo ngay tính từ 'steep' (đi với động từ nối 'becomes') lên trước chủ ngữ 'the mountain trail' → 'how steep'."
+      },
+      {
+        "id": "struct-78-ex4",
+        "type": "fill-blank",
+        "question": "It was very thoughtful ________ (of / for) your neighbors to water our balcony plants while we were away.",
+        "answer": "of",
+        "explanation": "Tính từ 'thoughtful' (chu đáo) đánh giá phẩm chất/hành xử tốt của con người nên đi với giới từ 'of' ('It is + Adj + OF + sb + to V0')."
+      },
+      {
+        "id": "struct-78-ex5",
+        "type": "fill-blank",
+        "question": "Believe me, I really did ________ (send) the confirmation email before five o'clock!",
+        "answer": "send",
+        "explanation": "Khi dùng trợ động từ 'did' để nhấn mạnh hành động khẳng định ở quá khứ, động từ chính theo sau giữ nguyên mẫu không 'to' → 'send'."
+      },
+      {
+        "id": "struct-78-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["It", "was", "very", "kind", "of", "you", "to", "help", "me", "today"],
+        "answer": "It was very kind of you to help me today",
+        "explanation": "Cấu trúc khen phẩm chất 'It was very kind of you + to V (to help me today)'."
+      }
+    ]
+  },
+  "79": {
+    "id": "79",
+    "titleEn": "Essential English Structures — Part 1 (Verbs & Adjectives)",
+    "titleVi": "40 cấu trúc tiếng Anh - Phần 1",
+    "category": "Cấu trúc",
+    "level": "A2-B1",
+    "summary": "Thay vì học thuộc rời rạc, Phần 1 tổng hợp nhóm cấu trúc Động từ và Tính từ cốt lõi có tần suất cao nhất trong giao tiếp và bài thi (không trùng các cấu trúc đơn lẻ đã học riêng như 'want, try, agree, suggest, good at, interested in'). Trọng tâm chia thành 3 nhóm ứng dụng: Thói quen & Mong chờ ('look forward to, can't help'), Cảm xúc & Trở ngại ('have trouble, prevent from'), và Thành công & Giá trị ('manage vs. succeed, worth').",
+    "signals": [
+      "Giới từ 'to' đi với V-ing (bẫy lớn): look forward to + V-ing  |  be accustomed to + V-ing",
+      "Cụm V-ing cố định: can't help + V-ing | it's no use / no good + V-ing | be worth + V-ing | have difficulty (in) + V-ing",
+      "Động từ + Giới từ chuẩn: prevent / stop + sb + FROM + V-ing | apologize TO sb FOR sth | blame sb FOR sth",
+      "Thành công: manage + to V0  =  succeed IN + V-ing  |  be capable OF + V-ing"
+    ],
+    "sections": [
+      {
+        "heading": "1. Nhóm Mong chờ, Quen thuộc & Phản xạ tự nhiên (+ V-ing)",
+        "body": "Nhóm cấu trúc này cực kỳ dễ mất điểm vì hai bẫy chính: thứ nhất là chữ 'to' trong 'look forward to' (mong chờ) và 'be/get accustomed to' (quen với) là GIỚI TỪ nên theo sau phải là V-ing hoặc Danh từ; thứ hai là các cụm cảm thán/bắt buộc như 'can't help + V-ing' (không nhịn được), 'it's no use / it's no good + V-ing' (làm gì cũng vô ích) và 'have difficulty / trouble + V-ing' (gặp khó khăn khi làm gì) ĐỀU đi với V-ing.",
+        "formulas": [
+          "look forward TO + V-ing / N  (háo hức mong đợi — KHÔNG dùng V0 ❌)",
+          "can't help + V-ing (không kìm được)  |  it's no use / no good + V-ing (vô ích thôi)",
+          "have difficulty / trouble / a hard time + (in) + V-ing  (KHÔNG dùng 'to V0' ❌)"
+        ],
+        "examples": [
+          {
+            "en": "I am really looking forward to meeting our exchange partners at the airport tomorrow.",
+            "vi": "Tôi đang rất mong chờ được gặp các bạn sinh viên trao đổi ở sân bay vào ngày mai. (to + V-ing)"
+          },
+          {
+            "en": "It is no use complaining about the drizzle; let's put on rain ponchos and go.",
+            "vi": "Than phiền về cơn mưa phùn cũng chẳng ích gì đâu; hãy mặc áo mưa vào rồi đi thôi."
+          }
+        ],
+        "commonMistakes": [
+          "Chia V0 sau 'look forward to': 'I look forward to hear from you' ❌ → đúng: 'look forward to hearing from you' ✓.",
+          "Dùng 'to V' sau 'have difficulty': 'I had trouble to pronounce that word' ❌ → đúng: 'had trouble pronouncing' ✓."
+        ]
+      },
+      {
+        "heading": "2. Nhóm Cảm xúc, Ngăn chặn & Xin lỗi (+ Giới từ chuẩn)",
+        "body": "Khi diễn tả thái độ thích thú mạnh mẽ hoặc chán ngán, ta dùng tính từ + giới từ + V-ing/N: 'be keen on / fond of' (rất thích, say mê), 'be fed up with / tired of' (chán ngấy). Với động từ tương tác: 'prevent / stop + sb + from + V-ing' (ngăn ai làm gì), 'apologize TO sb FOR + V-ing/N' (xin lỗi ai vì việc gì), và 'blame sb FOR sth' (đổ lỗi cho ai vì việc gì).",
+        "formulas": [
+          "be keen ON / be fond OF / be crazy ABOUT + N / V-ing  (yêu thích)",
+          "be fed up WITH / be tired OF + N / V-ing  (chán ngán)",
+          "prevent / stop + sb + FROM + V-ing  |  apologize TO sb FOR + V-ing/N"
+        ],
+        "examples": [
+          {
+            "en": "Heavy roadwork prevented the tour bus from reaching the waterfall before sunset.",
+            "vi": "Việc sửa đường lớn đã ngăn chiếc xe buýt du lịch tới được thác nước trước hoàng hôn."
+          },
+          {
+            "en": "Minh apologized to the group leader for arriving ten minutes late.",
+            "vi": "Minh đã xin lỗi trưởng nhóm vì đến trễ mười phút. (apologize TO ai FOR việc gì)"
+          }
+        ],
+        "commonMistakes": [
+          "Quên 'to' trước người được xin lỗi hoặc dùng nhầm 'sorry': 'apologize her for being late' ❌ → đúng: 'apologize to her for being late' ✓."
+        ]
+      },
+      {
+        "heading": "3. Nhóm Khả năng, Thành công & Đánh giá giá trị",
+        "body": "Để nói 'xoay xở làm được việc khó', cặp đối xứng nổi tiếng nhất là 'manage + to V0' vs. 'succeed in + V-ing' (cả hai đều hàm ý ĐÃ LÀM ĐƯỢC thật sự, khác với 'try to V0' có thể thất bại). Tương tự, 'be capable of + V-ing' (= có khả năng làm gì) đối xứng với 'be able to + V0'. Cuối cùng, cấu trúc 'be worth + V-ing' mang nghĩa 'đáng để làm gì' (chủ ngữ có thể là vật: 'This museum is worth visiting' — KHÔNG dùng bị động 'worth being visited' ❌!).",
+        "formulas": [
+          "manage + to V0  ⇔  succeed IN + V-ing  (thành công làm được việc khó)",
+          "be capable OF + V-ing  ⇔  be able + to V0  (có khả năng)",
+          "S + be + worth + V-ing / N  (đáng công / đáng giá — KHÔNG dùng 'to V0' ❌)"
+        ],
+        "examples": [
+          {
+            "en": "Even with a tight budget, they managed to publish the school magazine on time. (= succeeded in publishing)",
+            "vi": "Dù ngân sách eo hẹp, họ vẫn xoay xở xuất bản kịp tạp chí của trường đúng hạn."
+          },
+          {
+            "en": "The botanical garden is definitely worth visiting when the lotus pond blooms.",
+            "vi": "Vườn bách thảo chắc chắn rất đáng ghé thăm vào mùa hồ sen nở hoa. (luôn dùng chủ động V-ing: 'worth visiting')"
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'to V' sau 'be worth': 'This novel is worth to read' ❌ → đúng: 'This novel is worth reading' ✓.",
+          "Dùng 'succeed + to V0': 'She succeeded to pass the test' ❌ → đúng: 'succeeded in passing the test' ✓."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Mẹo tổng quát cho nhóm Phần 1: Hễ sau động từ/tính từ có GIỚI TỪ ('to' trong 'look forward to', 'from', 'of', 'in', 'with', 'for', 'on', 'about') thì theo sau LUÔN là Danh từ hoặc V-ing!",
+      "Động từ 'prevent' trong ngữ pháp chuẩn Anh–Anh có thể lược 'from' ('prevent them leaving'), nhưng trong bài thi và tiếng Anh chuẩn quốc tế, giữ đầy đủ 'prevent + sb + from + V-ing' luôn an toàn nhất.",
+      "Phân biệt 'be tired of + V-ing' (chán ngấy về tinh thần) với 'be tired from + V-ing/N' (mệt mỏi về thể chất sau khi làm gì: 'tired from running')."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Nhóm đi với V-ing (hoặc Giới từ + V-ing)",
+      "rightLabel": "Nhóm tương đương đi với to V0",
+      "rows": [
+        {
+          "aspect": "Mong đợi & Quen thuộc",
+          "left": "look forward to + V-ing / accustomed to + V-ing",
+          "right": "expect + to V0 / hope + to V0"
+        },
+        {
+          "aspect": "Thành công & Khả năng",
+          "left": "succeed in + V-ing / capable of + V-ing",
+          "right": "manage + to V0 / be able + to V0"
+        },
+        {
+          "aspect": "Vô ích & Đáng giá",
+          "left": "it's no use + V-ing / be worth + V-ing",
+          "right": "there's no point in + V-ing"
+        },
+        {
+          "aspect": "Ví dụ đối chiếu",
+          "left": "He succeeded in fixing the printer.",
+          "right": "He managed to fix the printer."
+        }
+      ]
+    },
+    "relatedTopics": [80, 93, 2],
+    "exercises": [
+      {
+        "id": "struct-79-ex1",
+        "type": "multiple-choice",
+        "question": "I am really looking forward ________ our exchange classmates at the station tomorrow morning.",
+        "options": ["to meet", "meeting", "to meeting", "meet"],
+        "answer": "to meeting",
+        "explanation": "Trong cụm 'look forward to', chữ 'to' là giới từ nên theo sau bắt buộc là danh động từ V-ing → 'to meeting'."
+      },
+      {
+        "id": "struct-79-ex2",
+        "type": "multiple-choice",
+        "question": "Heavy roadwork prevented the tour bus ________ reaching the coastal lighthouse before sunset.",
+        "options": ["to", "from", "against", "of"],
+        "answer": "from",
+        "explanation": "Cấu trúc chuẩn mang nghĩa 'ngăn cản ai/cái gì làm việc gì' là 'prevent + O + FROM + V-ing' → 'from'."
+      },
+      {
+        "id": "struct-79-ex3",
+        "type": "multiple-choice",
+        "question": "Even with only two days left, the volunteers succeeded ________ organizing the entire book swap.",
+        "options": ["to", "on", "in", "at"],
+        "answer": "in",
+        "explanation": "Động từ 'succeed' luôn đi với giới từ 'in' + V-ing ('succeed in organizing'), tương đương với 'manage to organize'."
+      },
+      {
+        "id": "struct-79-ex4",
+        "type": "fill-blank",
+        "question": "The historic wooden museum is definitely worth ________ (visit) during your trip.",
+        "answer": "visiting",
+        "explanation": "Cấu trúc 'be worth + V-ing' (đáng làm gì) luôn dùng dạng V-ing chủ động bất chấp chủ ngữ là đồ vật/địa điểm → 'visiting'."
+      },
+      {
+        "id": "struct-79-ex5",
+        "type": "fill-blank",
+        "question": "Many beginners have trouble ________ (pronounce) final consonant clusters clearly.",
+        "answer": "pronouncing",
+        "explanation": "Cấu trúc 'have trouble / difficulty + (in) + V-ing' luôn dùng V-ing (không dùng 'to V0') → 'pronouncing'."
+      },
+      {
+        "id": "struct-79-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["I", "am", "really", "looking", "forward", "to", "visiting", "my", "grandparents"],
+        "answer": "I am really looking forward to visiting my grandparents",
+        "explanation": "Cấu trúc 'I am really looking forward to + V-ing (visiting my grandparents)'."
+      }
+    ]
+  },
+  "80": {
+    "id": "80",
+    "titleEn": "Essential English Structures — Part 2 (Conjunctions & Clause Patterns)",
+    "titleVi": "40 cấu trúc tiếng Anh - Phần 2",
+    "category": "Cấu trúc",
+    "level": "A2-B1",
+    "summary": "Tiếp nối Phần 1 (Động từ & Tính từ), Phần 2 tổng hợp nhóm cấu trúc Mệnh đề, Liên từ cặp và Sở thích so sánh thông dụng ở trình độ A2–B1: cặp liên từ tương quan ('not only... but also', 'neither... nor', 'either... or'), cặp ưu tiên ('prefer... to' vs. 'rather than'), điều kiện mở rộng ('as long as / provided that'), và cặp quá khứ nối tiếp ('hardly... when' vs. 'no sooner... than').",
+    "signals": [
+      "Cặp liên từ song song: both A and B (số nhiều)  |  not only A but also B / either A or B / neither A nor B (theo B!)",
+      "Ưu tiên lựa chọn: prefer + V-ing + TO + V-ing  ≠  prefer + to V0 + RATHER THAN + V0",
+      "Điều kiện tương đương 'if': as long as / so long as / provided (that) + S + V(HTĐ)",
+      "Vừa mới ... thì đã: hardly / scarcely + had + S + V3 + WHEN + S + V2  |  no sooner ... THAN ..."
+    ],
+    "sections": [
+      {
+        "heading": "1. Cặp liên từ tương quan và Quy tắc hòa hợp Chủ ngữ – Động từ",
+        "body": "Bốn cặp liên từ 'both... and', 'not only... but also', 'either... or' (hoặc... hoặc) và 'neither... nor' (không... cũng không) đòi hỏi hai vế A và B phải CÂN XỨNG VỀ TỪ LOẠI (danh từ đi với danh từ, động từ đi với động từ). Về chia động từ khi nối hai chủ ngữ: 'Both A and B' luôn chia SỐ NHIỀU; còn 3 cặp 'either... or', 'neither... nor' và 'not only... but also' chia động từ theo chủ ngữ ĐỨNG GẦN ĐỘNG TỪ NHẤT (tức là theo B!).",
+        "formulas": [
+          "Both A and B + V(số nhiều)  (Both Linh and Mai are coming.)",
+          "Neither A nor B / Either A or B / Not only A but also B + V(chia theo B!)"
+        ],
+        "examples": [
+          {
+            "en": "Neither the projector nor the two spare speakers were working properly before class.",
+            "vi": "Cả máy chiếu lẫn hai chiếc loa dự phòng đều không hoạt động ổn định trước giờ học. (chia theo 'speakers' → 'were')"
+          },
+          {
+            "en": "This pocket app is not only free to use offline but also easy to navigate.",
+            "vi": "Ứng dụng bỏ túi này không chỉ miễn phí khi dùng ngoại tuyến mà còn dễ thao tác. (hai tính từ song song)"
+          }
+        ],
+        "commonMistakes": [
+          "Chia số nhiều cho 'neither... nor' khi chủ ngữ B là số ít: 'Neither the boys nor Minh are here' ❌ → chia theo 'Minh' (gần động từ nhất): 'is here' ✓.",
+          "Thêm phủ định thừa với 'neither... nor': 'Neither Lan nor Hoa didn't come' ❌ → bản thân 'neither/nor' đã phủ định nên dùng 'came' ✓."
+        ]
+      },
+      {
+        "heading": "2. Cấu trúc Sở thích & Thay thế: 'Prefer', 'Instead of' và 'Rather than'",
+        "body": "Đừng trộn lẫn hai giới từ đi với 'prefer'! Khi so sánh hai Danh từ hoặc hai V-ing, 'prefer' dùng giới từ 'TO' ('prefer tea to coffee', 'prefer cycling to walking' — KHÔNG dùng 'than' ❌). Chỉ khi dùng với động từ nguyên mẫu có 'to' ('prefer to V0') mới dùng 'rather than + V0' ở vế sau. Ngoài ra, 'instead of + N / V-ing' đặt trước phương án bị thay thế.",
+        "formulas": [
+          "S + prefer + N1 / V-ing1 + TO + N2 / V-ing2  (KHÔNG dùng 'than' ❌)",
+          "S + prefer + to V1 + RATHER THAN + (to) V2  (hoặc would rather + V1 + THAN + V2)",
+          "instead of + N / V-ing = thay vì làm gì"
+        ],
+        "examples": [
+          {
+            "en": "She prefers reading paper books to scrolling on tiny phone screens at night.",
+            "vi": "Buổi tối cô ấy thích đọc sách giấy hơn là lướt màn hình điện thoại nhỏ xíu. (prefer V-ing TO V-ing)"
+          },
+          {
+            "en": "Instead of skipping unfamiliar words, try guessing their meaning from surrounding clues.",
+            "vi": "Thay vì bỏ qua những từ lạ, hãy thử đoán nghĩa của chúng qua các manh mối xung quanh."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'than' sau 'prefer + V-ing': 'I prefer swimming than running' ❌ → đúng: 'prefer swimming to running' ✓."
+        ]
+      },
+      {
+        "heading": "3. Điều kiện 'As long as / Provided that' và Hai việc sát nhau 'Hardly... when / No sooner... than'",
+        "body": "Trong câu điều kiện, 'as long as / so long as' và 'provided (that)' mang nghĩa 'miễn là / với điều kiện là' (= 'if' nhấn mạnh) nên cũng chia Hiện tại đơn, KHÔNG dùng 'will' ngay sau chúng. Ở cấp độ B1 mở rộng, cặp 'No sooner... than' và 'Hardly / Scarcely... when' diễn tả 'vừa mới xong việc A thì ngay lập tức việc B xảy ra' (việc A chia Quá khứ hoàn thành, việc B chia Quá khứ đơn).",
+        "formulas": [
+          "S + will/can + V0 + as long as / provided (that) + S + V(HTĐ)",
+          "S + had hardly + V3 + WHEN + S + V2  |  Hardly + had + S + V3 + when + S + V2",
+          "S + had no sooner + V3 + THAN + S + V2  |  No sooner + had + S + V3 + than + S + V2"
+        ],
+        "examples": [
+          {
+            "en": "You can borrow my study tablet as long as you return it fully charged tonight.",
+            "vi": "Bạn có thể mượn máy tính bảng học tập của tôi miễn là tối nay trả lại khi pin đã sạc đầy."
+          },
+          {
+            "en": "No sooner had we stepped under the café awning than heavy rain began to pour.",
+            "vi": "Chúng tôi vừa mới bước vào dưới mái hiên quán cà phê thì mưa nặng hạt bắt đầu trút xuống. (no sooner ... than)"
+          }
+        ],
+        "commonMistakes": [
+          "Tráo nhầm cặp từ nối: viết 'No sooner ... when' hoặc 'Hardly ... than' ❌ → nhớ mẹo: 'no soonER' (đuôi so sánh '-er') đi với 'THAN', còn 'hardly / scarcely' đi với 'WHEN'!"
+        ]
+      }
+    ],
+    "specialCases": [
+      "Trong văn nói thân mật, khi nối hai chủ ngữ bằng 'neither... nor' số ít nhưng muốn nghe tự nhiên có thể dùng động từ theo chủ ngữ B, tuy nhiên trong mọi bài thi ngữ pháp vẫn chấm chặt quy tắc 'chia theo danh từ đứng sau nor/or/but also'.",
+      "Chú ý hai nghĩa của 'as long as': nghĩa điều kiện ('miễn là' → chia HTĐ) khác với nghĩa so sánh độ dài ('dài bằng' → 'This bridge is as long as that one').",
+      "Với 'neither / either' đứng một mình trước danh từ số ít ('neither answer is correct'), động từ luôn chia SỐ ÍT."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Cấu trúc Phần 2 (Mẫu chuẩn)",
+      "rightLabel": "Lỗi sai cần tránh",
+      "rows": [
+        {
+          "aspect": "Chia động từ cặp liên từ",
+          "left": "Either A or B + V(theo B) | Both A and B + V(số nhiều)",
+          "right": "Chia nhầm theo A hoặc luôn chia số nhiều với 'neither... nor'"
+        },
+        {
+          "aspect": "Sở thích với 'prefer'",
+          "left": "prefer + V-ing + TO + V-ing",
+          "right": "Dùng 'than' thay 'to' sau V-ing ❌"
+        },
+        {
+          "aspect": "Hai việc nối tiếp tức thì",
+          "left": "No sooner... THAN  |  Hardly / Scarcely... WHEN",
+          "right": "Trộn lẫn 'No sooner... when' ❌"
+        },
+        {
+          "aspect": "Ví dụ đối chiếu",
+          "left": "Neither Mai nor her brothers like spicy food.",
+          "right": "I prefer walking in the park to sitting indoors."
+        }
+      ]
+    },
+    "relatedTopics": [79, 62, 10],
+    "exercises": [
+      {
+        "id": "struct-80-ex1",
+        "type": "multiple-choice",
+        "question": "Neither the projector nor the two classroom speakers ________ working properly this morning.",
+        "options": ["is", "was", "were", "has been"],
+        "answer": "were",
+        "explanation": "Với cấu trúc 'Neither A nor B', động từ chia theo chủ ngữ B đứng gần nó nhất ('the two classroom speakers' là số nhiều) nên chọn 'were'."
+      },
+      {
+        "id": "struct-80-ex2",
+        "type": "multiple-choice",
+        "question": "My sister prefers listening to calm acoustic music ________ watching noisy TV shows.",
+        "options": ["than", "to", "over", "from"],
+        "answer": "to",
+        "explanation": "Cấu trúc so sánh sở thích giữa hai V-ing là 'prefer + V-ing + TO + V-ing' → 'to'. Không dùng 'than' trong mẫu này."
+      },
+      {
+        "id": "struct-80-ex3",
+        "type": "multiple-choice",
+        "question": "No sooner had we stepped under the station roof ________ a sudden summer downpour started.",
+        "options": ["when", "than", "then", "until"],
+        "answer": "than",
+        "explanation": "Cặp từ nối cố định là 'No sooner ... THAN ...' (so sánh hơn '-er' luôn đi với 'than'). 'when' đi với 'Hardly / Scarcely'."
+      },
+      {
+        "id": "struct-80-ex4",
+        "type": "fill-blank",
+        "question": "You may borrow my grammar book as ________ (long / far) as you keep the pages clean.",
+        "answer": "long",
+        "explanation": "Cụm liên từ điều kiện mang nghĩa 'miễn là / với điều kiện là' là 'as long as' → 'long'. ('as far as' nghĩa là 'theo như tôi biết / xa tới tận')."
+      },
+      {
+        "id": "struct-80-ex5",
+        "type": "fill-blank",
+        "question": "________ (Instead / Rather) of copying definitions word for word, write one short example of your own.",
+        "answer": "Instead",
+        "explanation": "Cụm giới từ đứng trước V-ing mang nghĩa 'thay vì' là 'Instead of + V-ing' → 'Instead'. ('Rather than' không đi với 'of')."
+      },
+      {
+        "id": "struct-80-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["She", "prefers", "reading", "paper", "books", "to", "scrolling", "on", "phones"],
+        "answer": "She prefers reading paper books to scrolling on phones",
+        "explanation": "Cấu trúc 'She prefers + V-ing (reading paper books) + to + V-ing (scrolling on phones)'."
+      }
+    ]
+  },
+  "81": {
+    "id": "81",
+    "titleEn": "Most Common Everyday English Structures",
+    "titleVi": "Cấu trúc tiếng Anh thông dụng nhất",
+    "category": "Cấu trúc",
+    "level": "A2",
+    "summary": "Bài học này tập trung vào những khung câu nền tảng có tần suất xuất hiện cao nhất trong giao tiếp và viết đoạn văn ngắn A2–B1: cấu trúc chỉ sự tồn tại ('There is / used to be / seems to be'), động từ nối giác quan ('look / sound / feel + Adj' vs. 'like + N'), câu hỏi phân biệt ngoại hình–tính cách ('What is she like?' vs. 'What does she look like?'), và cặp giải thích nguyên nhân–kết quả ('That's why...' vs. 'That's because...').",
+    "signals": [
+      "Tồn tại & Biến thể: There is / are + N  |  There used to be + N (từng có)  |  There seems to be + N",
+      "Động từ giác quan: S + look / sound / smell / taste / feel + Tính từ  |  + LIKE + Cụm danh từ",
+      "Hỏi mô tả vs. tính cách: What does sb look like? (ngoại hình)  ≠  What is sb like? (tính cách / tổng quan)",
+      "Nối ý nhanh: That's WHY + kết quả (Đó là lý do vì sao...)  ≠  That's BECAUSE + nguyên nhân (Đó là bởi vì...)"
+    ],
+    "sections": [
+      {
+        "heading": "1. Khung câu Tồn tại ('There is / There are') và Các biến thể hữu ích",
+        "body": "Để nói 'Có một thứ gì đó tồn tại ở một nơi', tuyệt đối KHÔNG dịch từng chữ tiếng Việt thành 'Have a book on the desk' ❌ mà phải dùng chủ ngữ giả 'There + be + Danh từ' (chia 'is' hay 'are' theo danh từ ĐẦU TIÊN đứng ngay sau nó!). Khi kể về quá khứ từng có hoặc phỏng đoán có vẻ có, ta ghép 'There used to be...' và 'There seems / appears to be...'.",
+        "formulas": [
+          "There is + N(số ít / không đếm được)  |  There are + N(số nhiều)",
+          "There + used to be + N (ngày xưa từng có)  |  There + seems to be + N (dường như có)",
+          "SAI ❌: On the table has two pens.  →  ĐÚNG ✓: There are two pens on the table."
+        ],
+        "examples": [
+          {
+            "en": "There is a quiet reading corner and six large desks on the second floor.",
+            "vi": "Có một góc đọc yên tĩnh và sáu chiếc bàn lớn ở tầng hai. (chia 'is' theo 'a quiet reading corner' đứng đầu!)"
+          },
+          {
+            "en": "There used to be an old banyan tree right beside our elementary school gate.",
+            "vi": "Ngày xưa từng có một cây đa cổ thụ ngay cạnh cổng trường tiểu học của chúng tôi."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'have / has' không có chủ ngữ người để chỉ sự tồn tại: 'In my town has a night market' ❌ → đúng: 'There is a night market in my town' ✓."
+        ]
+      },
+      {
+        "heading": "2. Động từ giác quan ('Look / Sound / Feel') và Hỏi Ngoại hình vs. Tính cách",
+        "body": "Năm động từ giác quan 'look (trông), sound (nghe), smell (có mùi), taste (có vị), feel (cảm thấy)' là ĐỘNG TỪ NỐI: đi trực tiếp với TÍNH TỪ (không dùng trạng từ '-ly'!), hoặc dùng 'like + Danh từ' nếu ví von giống cái gì ('sounds like a great plan'). Bên cạnh đó, nhớ tách bạch hai câu hỏi hay lẫn: 'What does he look like?' hỏi về NGOẠI HÌNH bên ngoài, còn 'What is he like?' hỏi về TÍNH CÁCH (hoặc đặc điểm thời tiết/một thành phố: 'What's Da Nang like?').",
+        "formulas": [
+          "S + look / sound / smell / taste / feel + Tính từ  (You look tired. / That sounds great!)",
+          "S + look / sound / taste + LIKE + Danh từ  (It tastes like fresh mango.)",
+          "What does X look like? (trông ra sao?)  ≠  What is X like? (tính tình / chất lượng thế nào?)"
+        ],
+        "examples": [
+          {
+            "en": "Your plan sounds wonderful! It sounds like a relaxing weekend by the coast.",
+            "vi": "Kế hoạch của bạn nghe tuyệt quá! Nghe giống một cuối tuần thư giãn bên bờ biển đấy. (Adj vs. like + N)"
+          },
+          {
+            "en": "What is your new English partner like? — She is friendly, patient, and very organized.",
+            "vi": "Bạn học tiếng Anh mới của bạn là người thế nào? — Bạn ấy thân thiện, kiên nhẫn và rất ngăn nắp. (hỏi tính cách)"
+          }
+        ],
+        "commonMistakes": [
+          "Dùng trạng từ sau động từ giác quan: 'The soup smells deliciously' ❌ → đúng: 'smells delicious' ✓.",
+          "Trả lời 'I like...' cho câu hỏi 'What is she like?': chữ 'like' ở đây là giới từ nghĩa 'như thế nào', KHÔNG phải động từ 'thích'!"
+        ]
+      },
+      {
+        "heading": "3. Khung nối ý cửa miệng: 'That's why...' vs. 'That's because...' và 'How far / How long'",
+        "body": "Trong hội thoại và đoạn văn ngắn, để liên kết câu trước với câu sau một cách tự nhiên, người bản xứ cực hay dùng 'That's why + KẾT QUẢ' ('Đó là lý do tại sao...') và 'That's because + NGUYÊN NHÂN' ('Đó là bởi vì...'). Ngoài ra, khi hỏi khoảng cách địa lý dùng 'How far is it from A to B?', còn hỏi thời lượng di chuyển dùng 'How long does it take (to go from A to B)?'.",
+        "formulas": [
+          "[Nguyên nhân]. That's WHY + [Kết quả].  (He missed the alarm. That's why he was late.)",
+          "[Kết quả]. That's BECAUSE + [Nguyên nhân].  (He was late. That's because he missed the alarm.)",
+          "How far is it from A to B?  (It's about 3 kilometers.)"
+        ],
+        "examples": [
+          {
+            "en": "She listens to short English stories every morning. That's why her pronunciation sounds so natural.",
+            "vi": "Cô ấy nghe truyện tiếng Anh ngắn mỗi sáng. Đó là lý do vì sao phát âm của cô ấy nghe tự nhiên đến vậy."
+          },
+          {
+            "en": "How far is it from the train station to the central market? — About fifteen minutes on foot.",
+            "vi": "Từ ga tàu tới chợ trung tâm bao xa? — Khoảng mười lăm phút đi bộ."
+          }
+        ],
+        "commonMistakes": [
+          "Đổi ngược 'That's why' và 'That's because': hãy nhớ sau 'because' LUÔN là lý do/nguyên nhân, sau 'why' là hệ quả!"
+        ]
+      }
+    ],
+    "specialCases": [
+      "Trong câu 'There + be + A and B', động từ 'be' chia theo danh từ A đứng gần nó nhất ('There is a pen and two notebooks' ✓, dù tổng cộng có 3 món).",
+      "Với cấu trúc 'What does she like?' (không có 'look' và dùng trợ động từ 'does'), lúc này 'like' mới là ĐỘNG TỪ mang nghĩa 'Cô ấy thích gì?' ('She likes jazz and cycling').",
+      "Từ 'look / feel' cũng có trường hợp dùng trạng từ nếu mang nghĩa hành động có chủ ý, ví dụ 'She looked carefully at the map' (nhìn chăm chú — hành động) khác với 'She looked happy' (trông có vẻ vui — nối tính từ)."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Mẫu câu hỏi / nối ý A",
+      "rightLabel": "Mẫu dễ nhầm B",
+      "rows": [
+        {
+          "aspect": "Tồn tại tại một nơi",
+          "left": "There is / are + N + nơi chốn",
+          "right": "S(người) + have / has + N (sở hữu, KHÔNG dùng chỉ tồn tại)"
+        },
+        {
+          "aspect": "Hỏi ngoại hình vs. tính cách",
+          "left": "What does he look like? (cao, tóc đen...)",
+          "right": "What is he like? (hòa đồng, chăm chỉ...) / What does he like? (thích gì)"
+        },
+        {
+          "aspect": "Động từ giác quan",
+          "left": "look / sound / taste + Tính từ",
+          "right": "look / sound / taste + LIKE + Danh từ"
+        },
+        {
+          "aspect": "Nguyên nhân vs. Kết quả",
+          "left": "That's WHY + Kết quả",
+          "right": "That's BECAUSE + Nguyên nhân"
+        }
+      ]
+    },
+    "relatedTopics": [71, 75, 15],
+    "exercises": [
+      {
+        "id": "struct-81-ex1",
+        "type": "multiple-choice",
+        "question": "There ________ a small wooden bench and four flower pots along the sunny balcony.",
+        "options": ["is", "are", "have", "has"],
+        "answer": "is",
+        "explanation": "Trong cấu trúc liệt kê 'There + be + A and B', động từ 'be' chia theo danh từ đứng ngay sau nó ('a small wooden bench' là số ít) → 'is'. Không dùng 'have/has' để chỉ sự tồn tại."
+      },
+      {
+        "id": "struct-81-ex2",
+        "type": "multiple-choice",
+        "question": "A: '________?' — B: 'She is patient, cheerful, and always ready to help classmates.'",
+        "options": [
+          "What does she look like",
+          "What is she like",
+          "What does she like",
+          "How does she look"
+        ],
+        "answer": "What is she like",
+        "explanation": "Câu trả lời mô tả TÍNH CÁCH ('patient, cheerful...') nên câu hỏi tương ứng là 'What is she like?'. 'What does she look like?' hỏi ngoại hình; 'What does she like?' hỏi sở thích."
+      },
+      {
+        "id": "struct-81-ex3",
+        "type": "multiple-choice",
+        "question": "The fresh mango juice smells ________ and tastes like summer in a glass!",
+        "options": ["sweetly", "sweet", "sweetness", "like sweet"],
+        "answer": "sweet",
+        "explanation": "Động từ nối giác quan 'smells' đi trực tiếp với TÍNH TỪ → 'sweet'. Không dùng trạng từ 'sweetly' hay 'like' trước tính từ đứng một mình."
+      },
+      {
+        "id": "struct-81-ex4",
+        "type": "fill-blank",
+        "question": "He stayed up until 2 a.m. finishing his slides. That's ________ (why / because) he looked sleepy at breakfast.",
+        "answer": "why",
+        "explanation": "Vế sau ('he looked sleepy at breakfast') là KẾT QUẢ của việc thức khuya ở câu trước nên dùng 'That's why' → 'why'."
+      },
+      {
+        "id": "struct-81-ex5",
+        "type": "fill-blank",
+        "question": "There ________ (used / use) to be an old bookshop at this street corner ten years ago.",
+        "answer": "used",
+        "explanation": "Diễn tả điều từng tồn tại trong quá khứ nhưng nay không còn dùng cấu trúc 'There used to be...' → 'used'."
+      },
+      {
+        "id": "struct-81-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["That", "is", "why", "we", "decided", "to", "leave", "early", "today"],
+        "answer": "That is why we decided to leave early today",
+        "explanation": "Cấu trúc giải thích kết quả 'That is why + mệnh đề (we decided to leave early today)'."
+      }
+    ]
+  },
+  "82": {
+    "id": "82",
+    "titleEn": "Conversational English Structures",
+    "titleVi": "Cấu trúc tiếng Anh giao tiếp",
+    "category": "Cấu trúc",
+    "level": "A2-B1",
+    "summary": "Nắm vững ngữ pháp viết chưa đủ để nói chuyện tự nhiên nếu bạn chưa quen các khung câu giao tiếp trực tiếp. Bài học này tổng hợp 3 nhóm cấu trúc hội thoại thiết yếu ngoài đời thực: Mở đầu & Xin lặp lại thông tin khi nghe chưa rõ, Trình bày quan điểm & Làm mềm ý kiến trái chiều lịch sự, và Đề nghị giúp đỡ – Đáp lại lời cảm ơn – Chào kết thúc tự nhiên.",
+    "signals": [
+      "Hỏi thăm & Xin lặp lại: How have you been? | Could you say that again? | Sorry, I didn't catch that.",
+      "Nêu ý kiến & Phản hồi mềm: In my view... | I see what you mean, but... | To be honest / Actually...",
+      "Đề nghị giúp & Đáp cảm ơn: Would you like a hand with...? | Don't mention it / My pleasure / Anytime.",
+      "Xin lỗi & Kết thúc lịch sự: I'm afraid I have to run. | Talk to you soon! | Take care!"
+    ],
+    "sections": [
+      {
+        "heading": "1. Mở đầu hội thoại, Hỏi thăm & Xin nói lại khi chưa nghe kịp",
+        "body": "Trong giao tiếp tự nhiên, ngoài câu sách giáo khoa 'How are you? — I'm fine, thank you', người bản xứ thường hỏi 'How's it going?' hoặc 'How have you been?' (khi đã lâu không gặp). Nếu nghe chưa rõ câu vừa rồi, tránh nói 'Repeat!' (nghe như ra lệnh!), mà hãy dùng cấu trúc lịch sự 'Could you say that again, please?' hoặc 'Sorry, I didn't quite catch that'. Để hỏi nghĩa hoặc làm rõ ý, dùng 'What do you mean by...?' hoặc 'Do you mean...?'.",
+        "formulas": [
+          "Hỏi thăm: How's it going? / How have you been?  →  Pretty good, thanks! / Not bad at all.",
+          "Xin nhắc lại lịch sự: Could you say that again? / Could you speak a little more slowly?",
+          "Xin xác nhận ý: Sorry, I didn't catch the last part. / What do you mean by '...'?"
+        ],
+        "examples": [
+          {
+            "en": "A: 'Hey Mai, how have you been lately?' — B: 'Pretty busy with exams, honestly, how about you?'",
+            "vi": "A: 'Chào Mai, dạo này bạn thế nào rồi?' — B: 'Thật lòng là khá bận ôn thi, còn bạn thì sao?'"
+          },
+          {
+            "en": "Sorry, I didn't quite catch the room number — could you say that again, please?",
+            "vi": "Xin lỗi, tôi nghe chưa kịp số phòng — bạn nhắc lại giúp tôi được không?"
+          }
+        ],
+        "commonMistakes": [
+          "Trả lời 'Nothing' hoặc nói 'Say again!' cụt lủn khi nghe chưa rõ: hãy thêm 'Sorry / Could you...' để giữ phép lịch sự."
+        ]
+      },
+      {
+        "heading": "2. Nêu quan điểm, Đồng tình & Bất đồng lịch sự (Làm mềm câu nói)",
+        "body": "Trong thảo luận nhóm bằng tiếng Anh, nói thẳng 'You are wrong!' hoặc 'I disagree!' nghe rất gay gắt. Người giao tiếp khéo luôn thừa nhận một phần ý đối phương trước khi đưa ra góc nhìn khác bằng khung 'I see what you mean, but...', 'That's a good point, though I think...' hoặc mở đầu bằng 'To be honest / Actually' (thật ra thì...). Khi đồng ý, dùng những câu phản hồi giàu cảm xúc như 'That makes total sense!' hoặc 'I couldn't agree more!'.",
+        "formulas": [
+          "Đưa quan điểm: From my point of view, ... / As far as I'm concerned, ...",
+          "Phản biện mềm: I see your point, but... / That makes sense, although...",
+          "Đồng tình tự nhiên: Good point! / That sounds fair. / I totally agree with that."
+        ],
+        "examples": [
+          {
+            "en": "I see what you mean about studying late, though personally I focus better early in the morning.",
+            "vi": "Tôi hiểu ý bạn về việc học khuya, dù cá nhân tôi tập trung tốt hơn vào sáng sớm."
+          },
+          {
+            "en": "That makes a lot of sense — breaking the checklist into small steps really saves time.",
+            "vi": "Nghe rất hợp lý đấy — chia danh sách việc thành các bước nhỏ thực sự tiết kiệm thời gian."
+          }
+        ],
+        "commonMistakes": [
+          "Mở đầu quan điểm bằng 'According to me, ...' ❌ (không dùng 'according to' với 'me / I'!) → đúng: 'In my opinion, ...' hoặc 'According to the report, ...' ✓."
+        ]
+      },
+      {
+        "heading": "3. Đề nghị giúp đỡ, Đáp lại lời cảm ơn & Rời đi lịch sự",
+        "body": "Khi thấy bạn đang ôm chồng sách nặng hay loay hoay mở cửa, mẫu câu giao tiếp tự nhiên nhất là 'Would you like a hand with + N?' (= Cần mình phụ một tay không?) hoặc 'Let me help you with that'. Khi được người khác cảm ơn, tránh cứ lặp lại mãi 'You're welcome' bằng cách xen kẽ 'No problem!', 'Don't mention it' (= Không có chi), hoặc 'My pleasure!'. Khi cần kết thúc cuộc nói chuyện, mở bằng 'I'm afraid I have to run / get going' để không bị đột ngột.",
+        "formulas": [
+          "Đề nghị giúp: Would you like a hand with + N? / Can I give you a hand?",
+          "Đáp cảm ơn: No problem! / Don't mention it! / My pleasure! / Happy to help!",
+          "Xin phép kết thúc: I'm afraid I have to get going now. Catch you later!"
+        ],
+        "examples": [
+          {
+            "en": "A: 'Those boxes look heavy — would you like a hand with them?' — B: 'Thanks so much! That's very kind of you.' — A: 'My pleasure!'",
+            "vi": "A: 'Mấy thùng đó trông nặng đấy — bạn có cần mình phụ một tay không?' — B: 'Cảm ơn nhiều nhé! Bạn thật tốt bụng.' — A: 'Rất sẵn lòng!'"
+          },
+          {
+            "en": "It was great catching up with you, but I'm afraid I have to run to my next class. Take care!",
+            "vi": "Nói chuyện lại với bạn vui lắm, nhưng tiếc là mình phải chạy qua lớp tiếp theo rồi. Giữ gìn sức khỏe nhé!"
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'Never mind' để đáp lại lời cảm ơn ('Thank you!' — 'Never mind!' ❌): 'Never mind' dùng để an ủi khi người khác XIN LỖI ('Sorry I broke your pen' — 'Never mind!'), KHÔNG dùng đáp lại lời cảm ơn!"
+        ]
+      }
+    ],
+    "specialCases": [
+      "Phân biệt câu đáp 'Anytime!' (khi đáp lại lời cảm ơn = 'Lúc nào cũng sẵn lòng, đừng ngại') với 'You're welcome' và 'No worries'.",
+      "Từ 'Actually' trong giao tiếp KHÔNG mang nghĩa 'hiện tại' (như nhiều người hay nhầm sang 'currently'), mà mang nghĩa 'thật ra thì / thực tế là' để đính chính nhẹ nhàng.",
+      "Trong câu hỏi thăm 'How do you do?' (rất trang trọng, ít dùng ngày nay với giới trẻ), câu đáp chuẩn cùng kiểu lịch sự ngày xưa cũng là 'How do you do?' — còn ngày nay thay bằng 'Nice to meet you!'."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Cách nói Giao tiếp tự nhiên",
+      "rightLabel": "Lỗi dịch từng chữ cần tránh",
+      "rows": [
+        {
+          "aspect": "Nêu ý kiến cá nhân",
+          "left": "In my opinion, ... / Personally, I think...",
+          "right": "According to me, ... ❌"
+        },
+        {
+          "aspect": "Đáp lại lời cảm ơn",
+          "left": "My pleasure! / Don't mention it! / Anytime!",
+          "right": "Never mind! ❌ (chỉ dùng đáp lại lời xin lỗi)"
+        },
+        {
+          "aspect": "Xin nhắc lại câu vừa nghe",
+          "left": "Could you say that again? / Pardon?",
+          "right": "Repeat again! ❌ (thiếu lịch sự và thừa từ)"
+        },
+        {
+          "aspect": "Thể hiện sự thông cảm/xin rút lui",
+          "left": "I'm afraid I have to run.",
+          "right": "I fear I must go now. ❌ (nghe thiếu tự nhiên)"
+        }
+      ]
+    },
+    "relatedTopics": [71, 90, 44],
+    "exercises": [
+      {
+        "id": "struct-82-ex1",
+        "type": "multiple-choice",
+        "question": "A: 'Thank you so much for lending me your umbrella!' — B: '________ I'm glad I had an extra one.'",
+        "options": [
+          "Never mind!",
+          "Don't mention it!",
+          "No, thanks!",
+          "Say that again!"
+        ],
+        "answer": "Don't mention it!",
+        "explanation": "Để đáp lại một lời cảm ơn một cách lịch sự, tự nhiên dùng 'Don't mention it!' (= Không có chi). 'Never mind!' chỉ dùng khi đáp lại lời xin lỗi."
+      },
+      {
+        "id": "struct-82-ex2",
+        "type": "multiple-choice",
+        "question": "________, reviewing a few words every morning works much better than cramming at midnight.",
+        "options": [
+          "According to me",
+          "In my opinion",
+          "For my think",
+          "To my say"
+        ],
+        "answer": "In my opinion",
+        "explanation": "Để mở đầu quan điểm cá nhân chuẩn tự nhiên, dùng 'In my opinion' (tuyệt đối không viết 'According to me')."
+      },
+      {
+        "id": "struct-82-ex3",
+        "type": "multiple-choice",
+        "question": "A: 'Your backpack looks really heavy. Would you like ________ with it?' — B: 'Oh, thanks! That's so kind of you.'",
+        "options": [
+          "a hand",
+          "an arm",
+          "a help",
+          "the finger"
+        ],
+        "answer": "a hand",
+        "explanation": "Cụm giao tiếp cố định mang nghĩa 'Bạn có cần mình giúp một tay không?' là 'Would you like a hand (with sth)?' → 'a hand'."
+      },
+      {
+        "id": "struct-82-ex4",
+        "type": "fill-blank",
+        "question": "Sorry, the train noise drowned out your voice — I didn't quite ________ (catch / take) what you said.",
+        "answer": "catch",
+        "explanation": "Cụm giao tiếp cố định khi nghe chưa rõ là 'I didn't (quite) catch that / what you said' → 'catch'."
+      },
+      {
+        "id": "struct-82-ex5",
+        "type": "fill-blank",
+        "question": "I see what you ________ (mean / tell) about studying outdoors, though it gets windy after four.",
+        "answer": "mean",
+        "explanation": "Khung phản biện mềm lịch sự để công nhận góc nhìn của người kia là 'I see what you mean (about...)' → 'mean'."
+      },
+      {
+        "id": "struct-82-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["Could", "you", "say", "that", "again", "a", "little", "more", "slowly"],
+        "answer": "Could you say that again a little more slowly",
+        "explanation": "Câu nhờ nhắc lại lịch sự 'Could you say that again + a little more slowly'."
+      }
+    ]
+  },
+  "89": {
+    "id": "89",
+    "titleEn": "Clauses and Phrases of Purpose",
+    "titleVi": "Mệnh đề chỉ mục đích (to, in order to, so as to, so that)",
+    "category": "Cấu trúc",
+    "level": "A2-B1",
+    "summary": "Diễn đạt mục đích ('để làm gì') trong tiếng Anh chia làm hai nhánh rõ rệt: CỤM TỪ chỉ mục đích ('to V0 / in order to V0 / so as to V0' — dùng khi hai vế CÙNG chủ ngữ, đã giới thiệu ở bài 22) và MỆNH ĐỀ chỉ mục đích ('so that / in order that + S + modal + V0' — bắt buộc dùng khi hai vế KHÁC chủ ngữ). Ngoài ra, cần phân biệt cách chỉ công dụng đồ vật bằng 'for + V-ing / N'.",
+    "signals": [
+      "Cùng chủ ngữ (Cụm từ): S + V + to / in order (not) to / so as (not) to + V0",
+      "Khác chủ ngữ hoặc nêu rõ động từ khiếm khuyết (Mệnh đề): S1 + V1 + so that / in order that + S2 + can/could/will/would + V0",
+      "Chỉ công dụng của đồ vật: S(vật) + be used FOR + V-ing / N  (≠  I use this pen TO write)",
+      "Phòng hờ tình huống xấu: in case + S + V(HTĐ / QKĐ)  (= phòng khi...)"
+    ],
+    "sections": [
+      {
+        "heading": "1. Cụm từ chỉ mục đích ('to / in order to / so as to') — Khi CÙNG chủ ngữ",
+        "body": "Khi chủ ngữ thực hiện hành động chính và chủ ngữ thực hiện mục đích là CÙNG MỘT NGƯỜI, cách gọn nhất là dùng cụm 'to V0', 'in order to V0' hoặc 'so as to V0' (như đã nắm ở bài 22). Điểm cần nhấn mạnh thêm ở góc độ tổng hợp câu: ở thể phủ định ('để không bị muộn'), bạn KHÔNG được dùng 'not to V0' đứng một mình, mà BẮT BUỘC phải dùng 'in order not to V0' hoặc 'so as not to V0'. Ngoài ra, 'to V0' và 'in order to V0' có thể đảo lên đầu câu, còn 'so as to' thì đặt ở giữa câu.",
+        "formulas": [
+          "Khẳng định: S + V + to / in order to / so as to + V0",
+          "Phủ định: S + V + in order NOT to / so as NOT to + V0  (KHÔNG dùng 'not to V0' đơn lẻ ❌)"
+        ],
+        "examples": [
+          {
+            "en": "She wrote down every new idiom in a pocket notebook in order not to forget them.",
+            "vi": "Cô ấy ghi lại mọi thành ngữ mới vào sổ tay bỏ túi để không quên chúng. (phủ định cùng chủ ngữ)"
+          },
+          {
+            "en": "To save battery on long train rides, turn down your screen brightness.",
+            "vi": "Để tiết kiệm pin trên những chuyến tàu dài, hãy giảm độ sáng màn hình."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'for to V0' hoặc 'not to V0' lẻ: 'I woke up early not to miss the bus' ❌ → đúng: 'in order not to miss the bus' ✓."
+        ]
+      },
+      {
+        "heading": "2. Mệnh đề chỉ mục đích ('So that / In order that') — Khi KHÁC chủ ngữ",
+        "body": "Khi người thực hiện hành động và người hưởng mục đích là HAI CHỦ THỂ KHÁC NHAU (ví dụ: 'Tôi nói chậm lại để CÁC HỌC VIÊN có thể hiểu'), bạn KHÔNG thể dùng 'to V0' đơn thuần, mà phải dùng MỆNH ĐỀ mục đích mở đầu bằng 'so that' hoặc 'in order that' (trang trọng hơn). Trong mệnh đề 'so that', động từ thường đi kèm động từ khiếm khuyết: 'can / will / may' nếu vế chính ở hiện tại/tương lai, và 'could / would / might' nếu vế chính ở quá khứ.",
+        "formulas": [
+          "Vế chính Hiện tại / Tương lai + so that / in order that + S2 + can / will / may (+ not) + V0",
+          "Vế chính Quá khứ + so that / in order that + S2 + could / would / might (+ not) + V0"
+        ],
+        "examples": [
+          {
+            "en": "The guide spoke clearly into the microphone so that visitors at the back could hear every word.",
+            "vi": "Người hướng dẫn nói rõ vào micro để khách tham quan ở hàng cuối có thể nghe rõ từng chữ. (quá khứ → 'could hear')"
+          },
+          {
+            "en": "I keep an offline dictionary on my phone so that I can look up words anywhere.",
+            "vi": "Tôi giữ một từ điển ngoại tuyến trên điện thoại để có thể tra từ ở bất cứ đâu."
+          }
+        ],
+        "commonMistakes": [
+          "Quên lùi 'can / will' thành 'could / would' khi động từ chính ở quá khứ: 'He turned on the lamp so that we can read' ❌ → đúng: 'so that we could read' ✓.",
+          "Dùng 'so as to' với cả mệnh đề S + V: 'so as to we can pass' ❌ → phải dùng 'so that we can pass' ✓."
+        ]
+      },
+      {
+        "heading": "3. Quy đổi Cụm ⇔ Mệnh đề và Phân biệt 'For + V-ing' (Công dụng đồ vật)",
+        "body": "Trong bài viết lại câu, có hai phép chuyển cốt lõi: (1) Nếu hai vế cùng chủ ngữ, bỏ 'so that + S + can/could' để rút gọn thành 'in order to / so as to + V0'; (2) Nếu hai vế khác chủ ngữ mà vẫn muốn dùng cụm 'in order to', ta phải chèn 'for + O' vào giữa: 'in order for + sb + to V0'. Đặc biệt chú ý giới từ 'for': KHÔNG dùng 'for + V-ing' để chỉ mục đích hành động của con người (*I went to the shop for buying milk* ❌ → phải dùng 'to buy milk' ✓); chỉ dùng 'for + V-ing / N' để nói về CÔNG DỤNG CHUNG CỦA ĐỒ VẬT ('A thermometer is used for measuring fever').",
+        "formulas": [
+          "Cùng chủ ngữ: S + V + in order to V0  ⇔  S + V + so that + S + can/could + V0",
+          "Khác chủ ngữ: S1 + V + so that + S2 + can/could + V0  ⇔  S1 + V + in order for + O2 + to V0",
+          "Công dụng đồ vật: X is used FOR + V-ing / N  ≠  Người hành động: S + V + TO + V0"
+        ],
+        "examples": [
+          {
+            "en": "This cloth bag is used for carrying fresh groceries, and I brought it to reduce plastic waste.",
+            "vi": "Chiếc túi vải này dùng để đựng đồ đi chợ (công dụng vật → for carrying), và tôi mang nó theo để giảm rác thải nhựa (mục đích người → to reduce)."
+          },
+          {
+            "en": "She wrote the schedule in large letters so that her little brother wouldn't forget his chores.",
+            "vi": "Cô ấy viết lịch bằng chữ to để cậu em trai không quên việc nhà."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'for + V-ing' cho mục đích di chuyển của người: 'He went to the library for studying' ❌ → đúng: 'to study' (hoặc 'for a study session' nếu là danh từ)."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Trong văn nói hằng ngày, chữ 'that' trong 'so that' đôi khi được lược bỏ ('Take a map so you don't get lost'), nhưng trong văn viết chuẩn và bài thi nên giữ đầy đủ 'so that' (tránh nhầm với 'so' chỉ kết quả = 'vì vậy').",
+      "Nếu câu mục đích mang nghĩa 'làm việc A phòng trường hợp việc B bất lợi xảy ra', dùng 'in case + S + V(HTĐ/QKĐ)' chứ không dùng 'so that not': 'Bring a coat in case it gets windy' (mang áo khoác phòng khi trời nổi gió).",
+      "Trong văn phong trang trọng cổ điển có từ nối 'lest + S + (should) + V0' mang nghĩa 'kẻo mà / để tránh việc...' ('Write it down lest you forget')."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Cụm từ mục đích (to / in order to / so as to)",
+      "rightLabel": "Mệnh đề mục đích (so that / in order that)",
+      "rows": [
+        {
+          "aspect": "Thành phần theo sau",
+          "left": "Động từ nguyên mẫu V0 (hoặc 'for + O + to V0')",
+          "right": "Mệnh đề đầy đủ S + can/could/will/would + V0"
+        },
+        {
+          "aspect": "Chủ ngữ hai vế",
+          "left": "Mặc định cùng chủ ngữ",
+          "right": "Dùng tự do cả khi CÙNG hoặc KHÁC chủ ngữ"
+        },
+        {
+          "aspect": "Thể phủ định",
+          "left": "in order NOT to V0 / so as NOT to V0",
+          "right": "so that + S + won't / wouldn't / can't / couldn't + V0"
+        },
+        {
+          "aspect": "Ví dụ đối chiếu",
+          "left": "He whispered in order not to wake the baby.",
+          "right": "He whispered so that he wouldn't wake the baby."
+        }
+      ]
+    },
+    "relatedTopics": [22, 12, 85],
+    "exercises": [
+      {
+        "id": "struct-89-ex1",
+        "type": "multiple-choice",
+        "question": "The instructor spoke slowly into the microphone ________ everyone in the back row could hear clearly.",
+        "options": ["in order to", "so as to", "so that", "in case of"],
+        "answer": "so that",
+        "explanation": "Phía sau là một mệnh đề hoàn chỉnh có chủ ngữ riêng ('everyone in the back row could hear...') nên bắt buộc dùng liên từ mở mệnh đề mục đích 'so that'. 'in order to' và 'so as to' chỉ đi với động từ nguyên mẫu V0."
+      },
+      {
+        "id": "struct-89-ex2",
+        "type": "multiple-choice",
+        "question": "She set two alarms on her clock ________ oversleep before the morning bus.",
+        "options": [
+          "not to",
+          "in order not to",
+          "so that not to",
+          "for not"
+        ],
+        "answer": "in order not to",
+        "explanation": "Khi diễn tả mục đích phủ định ở dạng cụm động từ nguyên mẫu, bắt buộc dùng 'in order not to V0' hoặc 'so as not to V0' (không đứng lẻ 'not to V0')."
+      },
+      {
+        "id": "struct-89-ex3",
+        "type": "multiple-choice",
+        "question": "A pocket thermos is mainly used ________ keeping herbal tea warm on winter hikes.",
+        "options": ["to", "for", "so that", "in order"],
+        "answer": "for",
+        "explanation": "Khi nói về CÔNG DỤNG CHUNG của một đồ vật ('A pocket thermos is used...'), cấu trúc chuẩn là 'be used FOR + V-ing' → 'for'. (Nếu dùng 'to' thì động từ sau phải là nguyên mẫu 'keep', không phải 'keeping')."
+      },
+      {
+        "id": "struct-89-ex4",
+        "type": "fill-blank",
+        "question": "He turned off his phone notifications so that he ________ (can / could) finish reading the chapter in peace.",
+        "answer": "could",
+        "explanation": "Động từ ở mệnh đề chính ('turned off') chia Quá khứ đơn nên trong mệnh đề 'so that' phải lùi động từ khiếm khuyết về quá khứ → 'could'."
+      },
+      {
+        "id": "struct-89-ex5",
+        "type": "fill-blank",
+        "question": "I walked to the stationery store ________ (buy) a pack of blank index cards.",
+        "answer": "to buy",
+        "explanation": "Diễn đạt mục đích của hành động con người cùng chủ ngữ dùng nguyên mẫu chỉ mục đích 'to V0' → 'to buy' (không dùng 'for buying')."
+      },
+      {
+        "id": "struct-89-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["He", "spoke", "slowly", "so", "that", "every", "student", "could", "understand"],
+        "answer": "He spoke slowly so that every student could understand",
+        "explanation": "Cấu trúc mệnh đề mục đích quá khứ 'He spoke slowly + so that + every student could understand'."
+      }
+    ]
+  },
+  "107": {
+    "id": "107",
+    "titleEn": "Useful Sentence Patterns — Part 1 (Time, Frequency & Duration)",
+    "titleVi": "Một số cấu trúc thông dụng (phần 1)",
+    "category": "Cấu trúc",
+    "level": "A2-B1",
+    "summary": "Chuỗi 3 bài 'Một số cấu trúc thông dụng' được chia rõ theo từng chủ điểm giao tiếp thực tế để không trùng lặp. Phần 1 tập trung vào nhóm Thời gian, Tần suất và Độ dài hành động: cấu trúc 'Not ... until' (mãi cho đến khi... mới), 'As soon as / Once' với mốc tương lai, cách diễn đạt tần suất đều đặn ('every other day', 'once in a while'), và khung quy đổi 'spend / take' với 'began / since'.",
+    "signals": [
+      "Mãi đến lúc ... mới: S + didn't + V0 + until + mốc/mệnh đề  (hoặc đảo nhấn mạnh: Not until ... did + S + V0)",
+      "Ngay khi (tương lai): As soon as / Once + S + V(HTĐ / HTHT), S + will / can + V0",
+      "Chu kỳ & Tần suất tự nhiên: every other day (cách nhật) | once in a while (thỉnh thoảng) | twice a week",
+      "Đo độ dài hành động: S + spend + thời gian + V-ing  ⇔  It takes + (sb) + thời gian + to V0"
+    ],
+    "sections": [
+      {
+        "heading": "1. 'Until' vs. 'Not ... until' (Mãi cho đến khi... mới)",
+        "body": "'Until' (hoặc 'till' trong văn nói) chỉ một hành động KÉO DÀI liên tục cho tới một mốc dừng ('The library stays open until 9 p.m.'). Ngược lại, 'Not ... until' lại chỉ một hành động CHƯA HỀ XẢY RA trước đó, mãi đến mốc thời gian ấy MỚI BẮT ĐẦU ('I didn't recognize him until he smiled'). Khi muốn nhấn mạnh mạnh mẽ bằng cách đưa 'Not until...' lên đầu câu, nhớ ĐẢO NGỮ ở mệnh đề chính phía sau!",
+        "formulas": [
+          "Liên tục tới mốc dừng: S + V(kéo dài) + until + mốc thời gian / S + V",
+          "Mãi tới khi ... mới: S + didn't / won't + V0 + until + mốc / S + V(HTĐ/QKĐ)",
+          "Nhấn mạnh đầu câu: Not until + mốc/mệnh đề + did/will + S + V0"
+        ],
+        "examples": [
+          {
+            "en": "The study room stays open until nine o'clock, so we still have plenty of time.",
+            "vi": "Phòng tự học mở cửa cho tới tận 9 giờ tối, nên chúng ta vẫn còn nhiều thời gian."
+          },
+          {
+            "en": "She didn't realize she had left her keys inside until she reached the front gate.",
+            "vi": "Cô ấy không nhận ra mình đã để quên chìa khóa bên trong mãi cho tới khi ra tới cổng trước."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'until' cho một mốc hạn chót hoàn thành một việc đơn lẻ: 'Please return the book until Friday' ❌ → hạn chót ('trước/hạn cuối là thứ Sáu') phải dùng 'by Friday' ✓!"
+        ]
+      },
+      {
+        "heading": "2. 'As soon as / Once' và Quy tắc KHÔNG dùng 'will' trong mệnh đề thời gian",
+        "body": "Khi nối hai sự kiện xảy ra nối tiếp ngay lập tức trong tương lai ('Ngay khi tàu tới, tôi sẽ gọi bạn'), ta dùng 'As soon as' (ngay khi) hoặc 'Once' (một khi đã...). Quy tắc cốt lõi giống 'when/while': mệnh đề ngay sau 'as soon as / once / until' KHÔNG BAO GIỜ chia 'will', mà chia Hiện tại đơn (hoặc Hiện tại hoàn thành để nhấn mạnh việc làm xong hẳn rồi).",
+        "formulas": [
+          "As soon as / Once + S + V(HTĐ / HTHT), S + will / can / mệnh lệnh + V0",
+          "Quá khứ nối tiếp: As soon as + S + V2/ed, S + V2/ed"
+        ],
+        "examples": [
+          {
+            "en": "As soon as the rain stops, we will ride our bikes down to the lake.",
+            "vi": "Ngay khi trời tạnh mưa, chúng tôi sẽ đạp xe xuống hồ. (KHÔNG viết 'as soon as the rain will stop' ❌)"
+          },
+          {
+            "en": "Once you have saved the offline guide, you can read every lesson without Wi-Fi.",
+            "vi": "Một khi bạn đã lưu tài liệu ngoại tuyến xong, bạn có thể đọc mọi bài học mà không cần Wi-Fi."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'will' sau 'as soon as': 'Call me as soon as you will arrive' ❌ → đúng: 'as soon as you arrive' ✓."
+        ]
+      },
+      {
+        "heading": "3. Các mẫu chỉ Tần suất ('Every other day') và Độ dài ('Spend / Take')",
+        "body": "Ngoài các trạng từ quen thuộc ('always, often, sometimes'), tiếng Anh có nhiều cụm thời gian cực hữu ích: 'every other day' (cách ngày / hai ngày một lần), 'once in a while / from time to time' (thỉnh thoảng đôi lúc), và 'all day long' (suốt cả ngày). Khi chuyển đổi qua lại câu hỏi độ dài thời gian, nhớ cặp 'How long does it take (you) to V0?' tương đương với 'How much time do you spend + V-ing?'.",
+        "formulas": [
+          "every other day / week = cách một ngày / cách một tuần một lần",
+          "It takes + (sb) + time + to V0  ⇔  S + spend(s) + time + V-ing"
+        ],
+        "examples": [
+          {
+            "en": "I water the balcony herbs every other morning and review flashcards once a day.",
+            "vi": "Tôi tưới rau thơm ban công cách ngày một lần vào buổi sáng và ôn thẻ từ vựng mỗi ngày một lần."
+          },
+          {
+            "en": "Once in a while, our whole club meets outdoors to practice describing nature.",
+            "vi": "Thỉnh thoảng, cả câu lạc bộ chúng tôi lại họp mặt ngoài trời để luyện miêu tả thiên nhiên."
+          }
+        ],
+        "commonMistakes": [
+          "Nhầm 'every two days' (2 ngày/lần = cách nhật) với 'every other day' (cùng nghĩa!) và viết thừa 's' sau 'every day' khi dùng trạng ngữ ('every days' ❌ → đúng: 'every day' ✓)."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Nhớ phân biệt 'until' (liên tục cho tới lúc...) và 'by' (hoàn tất trước hoặc đúng hạn chót lúc...): 'Wait here until 5 p.m.' (đợi liên tục tới 5 giờ) vs. 'Finish your essay by 5 p.m.' (nộp xong trước 5 giờ).",
+      "Phân biệt 'every day' (2 từ, trạng ngữ: mỗi ngày — 'I read every day') với 'everyday' (1 từ, tính từ đứng trước danh từ: hằng ngày — 'everyday English').",
+      "Trong câu với 'It took me 30 minutes to walk home', khi đổi sang 'spend', phải bỏ 'to' và chuyển động từ thành V-ing ('I spent 30 minutes walking home')."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Until & As soon as",
+      "rightLabel": "By & Spend / Take",
+      "rows": [
+        {
+          "aspect": "Mốc dừng vs. Hạn chót",
+          "left": "until + mốc (kéo dài liên tục tới lúc đó)",
+          "right": "by + mốc (xong trước hoặc muộn nhất là lúc đó)"
+        },
+        {
+          "aspect": "Thì tương lai sau liên từ",
+          "left": "As soon as / Until + HTĐ (KHÔNG dùng 'will')",
+          "right": "Mệnh đề chính dùng 'will / can / mệnh lệnh'"
+        },
+        {
+          "aspect": "Tần suất & Tính từ",
+          "left": "every day (trạng ngữ: mỗi ngày)",
+          "right": "everyday (tính từ: thường ngày, trước danh từ)"
+        },
+        {
+          "aspect": "Ví dụ đối chiếu",
+          "left": "It took Minh an hour to tidy his desk.",
+          "right": "Minh spent an hour tidying his desk."
+        }
+      ]
+    },
+    "relatedTopics": [40, 41, 96],
+    "exercises": [
+      {
+        "id": "struct-107-ex1",
+        "type": "multiple-choice",
+        "question": "As soon as the train ________ at the central station, please send me a short text.",
+        "options": ["will arrive", "arrives", "arrived", "is going to arrive"],
+        "answer": "arrives",
+        "explanation": "Trong mệnh đề thời gian chỉ tương lai bắt đầu bằng 'As soon as', không dùng 'will / be going to' mà chia Hiện tại đơn theo chủ ngữ số ít 'the train' → 'arrives'."
+      },
+      {
+        "id": "struct-107-ex2",
+        "type": "multiple-choice",
+        "question": "Please submit your grammar worksheet ________ Friday at 5 p.m. — late entries cannot be checked.",
+        "options": ["until", "by", "since", "for"],
+        "answer": "by",
+        "explanation": "Hành động nộp bài diễn ra xong trước hoặc đúng hạn chót ('chậm nhất là 5 giờ chiều thứ Sáu') phải dùng giới từ 'by', không dùng 'until' (vốn chỉ hành động kéo dài liên tục)."
+      },
+      {
+        "id": "struct-107-ex3",
+        "type": "multiple-choice",
+        "question": "Not until she reached the bus stop ________ that she had left her transit card on the table.",
+        "options": [
+          "she noticed",
+          "did she notice",
+          "she did notice",
+          "noticed she"
+        ],
+        "answer": "did she notice",
+        "explanation": "Khi đưa cụm 'Not until + mệnh đề quá khứ' lên đầu câu để nhấn mạnh, mệnh đề chính phía sau bắt buộc phải đảo ngữ mượn trợ động từ 'did' → 'did she notice'."
+      },
+      {
+        "id": "struct-107-ex4",
+        "type": "fill-blank",
+        "question": "It took Linh forty minutes ________ (sort) her vocabulary cards by topic.",
+        "answer": "to sort",
+        "explanation": "Cấu trúc 'It takes / took + sb + khoảng thời gian + to V0' luôn dùng nguyên mẫu có 'to' → 'to sort'."
+      },
+      {
+        "id": "struct-107-ex5",
+        "type": "fill-blank",
+        "question": "Listening to short audio clips ________ (every day / everyday) helps train your ear naturally.",
+        "answer": "every day",
+        "explanation": "Đứng cuối cụm làm trạng ngữ chỉ tần suất ('mỗi ngày') phải viết tách hai chữ 'every day' (còn 'everyday' là tính từ đứng trước danh từ)."
+      },
+      {
+        "id": "struct-107-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["The", "library", "stays", "open", "until", "nine", "o'clock", "every", "Friday"],
+        "answer": "The library stays open until nine o'clock every Friday",
+        "explanation": "Chủ ngữ 'The library' + 'stays open' + giới từ thời gian 'until nine o'clock every Friday'."
+      }
+    ]
+  },
+  "108": {
+    "id": "108",
+    "titleEn": "Useful Sentence Patterns — Part 2 (Advice, Indirect Requests & Warnings)",
+    "titleVi": "Một số cấu trúc thông dụng (phần 2)",
+    "category": "Cấu trúc",
+    "level": "A2-B1",
+    "summary": "Tiếp theo Phần 1 (Thời gian), Phần 2 tổng hợp nhóm cấu trúc Khuyên bảo, Nhờ vả gián tiếp và Cảnh báo thường ngày (không lặp lại 'Why don't we' hay 'Would you mind'): lời khuyên đặt mình vào vị trí người nghe ('If I were you...'), câu hỏi nhờ vả siêu lịch sự ('I wonder if you could...'), nhắc nhở chắc chắn ('Make sure that...'), và cảnh báo hậu quả ('Otherwise / Or else').",
+    "signals": [
+      "Khuyên nhủ đặt mình vào vị trí bạn: If I were you, I would + V0  |  You ought to + V0 (= should)",
+      "Nhờ vả / Hỏi thông tin gián tiếp: I wonder if + S + could / would + V0 (trật tự S + V, không đảo ngữ)",
+      "Nhắc nhở cẩn thận: Make sure (that) + S + V(HTĐ)  |  Be careful not to + V0",
+      "Cảnh báo hậu quả: Mệnh lệnh / Nên làm A; otherwise / or else, S + will / might + V0"
+    ],
+    "sections": [
+      {
+        "heading": "1. Lời khuyên: 'If I were you...' và 'Ought to'",
+        "body": "Khi khuyên bạn bè nhẹ nhàng và dễ nghe hơn là dùng mệnh lệnh, câu điều kiện giả định 'If I were you, I would...' (Nếu mình là bạn, mình sẽ...) cực kỳ hiệu quả — lưu ý dùng 'were' thay cho 'was' trong câu văn chuẩn mực dù chủ ngữ là 'I'. Ngoài ra, 'ought to + V0' đồng nghĩa với 'should + V0' (nên làm), dạng phủ định là 'oughtn't to V0' (nhưng trong giao tiếp, 'shouldn't' tự nhiên hơn).",
+        "formulas": [
+          "If I were you, I'd (= I would) + (not) + V0  (khuyên nhẹ nhàng)",
+          "S + ought to + V0  ⇔  S + should + V0  (phủ định: ought not to V0)"
+        ],
+        "examples": [
+          {
+            "en": "If I were you, I would back up those audio recordings before updating the phone.",
+            "vi": "Nếu là bạn, mình sẽ sao lưu mấy bản ghi âm đó trước khi cập nhật điện thoại."
+          },
+          {
+            "en": "We ought to double-check the ferry timetable because holiday schedules change.",
+            "vi": "Chúng ta nên kiểm tra kỹ lại lịch phà vì lịch ngày lễ hay thay đổi."
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'will' sau 'If I were you': 'If I were you, I will go' ❌ → phải dùng 'would' ('I would go') ✓.",
+          "Quên chữ 'to' sau 'ought': 'You ought rest more' ❌ → đúng: 'You ought to rest more' ✓."
+        ]
+      },
+      {
+        "heading": "2. Nhờ vả gián tiếp lịch sự: 'I wonder if...' và 'Could you possibly...'",
+        "body": "Khi nhờ người lạ, thầy cô hay đồng nghiệp một việc hơi lớn, mở đầu bằng 'I wonder if you could...' hoặc 'Do you happen to know...' làm câu nói mềm và lịch sự hẳn lên. Điểm ngữ pháp QUAN TRỌNG NHẤT: dù bắt đầu bằng 'Do you know / Could you tell me / I wonder if...', phần mệnh đề phía sau LUÔN giữ trật tự TRẦN THUẬT (S + V), tuyệt đối không đảo ngữ câu hỏi và không dùng dấu chấm hỏi nếu câu mở đầu bằng 'I wonder if...'!",
+        "formulas": [
+          "I wonder if + S + could / would + V0.  (Tôi tự hỏi liệu bạn có thể... — kết bằng dấu chấm!)",
+          "Could you tell me + Wh-word + S + V?  (trật tự S + V sau Wh-word)",
+          "Could you possibly + V0...?  (Bạn có thể vui lòng... giúp được không?)"
+        ],
+        "examples": [
+          {
+            "en": "I wonder if you could recommend a quiet study corner near the north gate.",
+            "vi": "Không biết bạn có thể gợi ý giúp mình một góc học yên tĩnh gần cổng bắc được không."
+          },
+          {
+            "en": "Could you tell me when the afternoon shuttle bus leaves? (KHÔNG viết '...when does the bus leave?')",
+            "vi": "Bạn cho tôi hỏi mấy giờ xe buýt trung chuyển buổi chiều khởi hành vậy?"
+          }
+        ],
+        "commonMistakes": [
+          "Đảo trợ động từ trong mệnh đề phụ sau 'Could you tell me / I wonder if': 'I wonder if could you help me' ❌ → đúng: 'I wonder if you could help me' ✓."
+        ]
+      },
+      {
+        "heading": "3. Nhắc nhở 'Make sure' và Cảnh báo 'Be careful not to / Otherwise'",
+        "body": "Trong hướng dẫn, biển báo và lời dặn dò hằng ngày, 'Make sure (that) + S + V(HTĐ)' nghĩa là 'Hãy đảm bảo rằng...' (nhớ chia Hiện tại đơn dù dặn cho tương lai, KHÔNG dùng 'will'!). Để cảnh báo tránh lỗi, dùng 'Be careful not to + V0' hoặc 'Watch out for + N' (Coi chừng...). Để nêu hậu quả nếu không nghe theo lời khuyên, nối bằng '; otherwise,' hoặc ', or else' (= kẻo không thì...).",
+        "formulas": [
+          "Make sure (that) + S + V(Hiện tại đơn)  (KHÔNG dùng 'will' ❌)",
+          "Be careful (not) to + V0  |  Watch out for + N (Cẩn thận kẻo / Coi chừng...)",
+          "Mệnh lệnh / Lời khuyên + , or else / ; otherwise, + hậu quả"
+        ],
+        "examples": [
+          {
+            "en": "Make sure you lock the bicycle chain securely before heading into the museum.",
+            "vi": "Hãy chắc chắn là bạn khóa xích xe đạp cẩn thận trước khi bước vào bảo tàng nhé. (HTĐ 'lock')"
+          },
+          {
+            "en": "Label your flashcard folders clearly; otherwise, you might mix up Level A2 and B1 sets.",
+            "vi": "Hãy dán nhãn các thư mục thẻ từ rõ ràng; nếu không thì bạn có thể lẫn lộn bộ trình độ A2 và B1 đấy."
+          }
+        ],
+        "commonMistakes": [
+          "Đặt 'don't' sau 'Be careful': 'Be careful don't drop the glass' ❌ → đúng: 'Be careful not to drop the glass' ✓."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Trong 'I wonder if...', bạn có thể dùng cả 'I was wondering if you could...' (thì Quá khứ tiếp diễn) để tăng thêm một bậc lịch sự, khiêm nhường khi nhờ vả!",
+      "Lưu ý câu 'If I were you' chỉ dùng ở hiện tại; nếu muốn trách/khuyên hồi tưởng việc ĐÃ QUA trong quá khứ ('Nếu lúc đó là bạn, mình đã không làm thế'), dùng Điều kiện Loại 3: 'If I had been you, I would have + V3'.",
+      "Chữ 'or' đứng giữa câu sau một mệnh lệnh cũng mang nghĩa tương đương 'otherwise / or else' ('Put on your sweater, or you'll catch a cold')."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Mẫu câu chuẩn (A2–B1)",
+      "rightLabel": "Lỗi sai cần tránh",
+      "rows": [
+        {
+          "aspect": "Nhờ vả gián tiếp",
+          "left": "I wonder if you could turn down the music.",
+          "right": "I wonder if could you turn down... ❌ (đảo sai)"
+        },
+        {
+          "aspect": "Khuyên bảo",
+          "left": "If I were you, I'd start early. / You ought to rest.",
+          "right": "If I were you, I will start... ❌ / ought rest ❌"
+        },
+        {
+          "aspect": "Nhắc nhở tương lai",
+          "left": "Make sure you bring your ID card.",
+          "right": "Make sure you will bring... ❌"
+        },
+        {
+          "aspect": "Cảnh báo hành động",
+          "left": "Be careful not to spill the tea.",
+          "right": "Be careful don't spill the tea. ❌"
+        }
+      ]
+    },
+    "relatedTopics": [90, 59, 62],
+    "exercises": [
+      {
+        "id": "struct-108-ex1",
+        "type": "multiple-choice",
+        "question": "If I ________ you, I would save a backup copy of those study notes on a drive.",
+        "options": ["am", "was", "would be", "were"],
+        "answer": "were",
+        "explanation": "Cấu trúc đưa ra lời khuyên giả định ở hiện tại là 'If I WERE you, I would + V0' (dùng 'were' chuẩn ngữ pháp cho mọi ngôi trong mệnh đề Điều kiện Loại 2)."
+      },
+      {
+        "id": "struct-108-ex2",
+        "type": "multiple-choice",
+        "question": "Excuse me, I wonder if ________ tell me which platform the coastal train leaves from.",
+        "options": [
+          "could you",
+          "you could",
+          "can you",
+          "you can to"
+        ],
+        "answer": "you could",
+        "explanation": "Trong câu hỏi/nhờ vả gián tiếp bắt đầu bằng 'I wonder if...', mệnh đề phía sau giữ nguyên trật tự trần thuật Chủ ngữ + Động từ → 'you could'."
+      },
+      {
+        "id": "struct-108-ex3",
+        "type": "multiple-choice",
+        "question": "Be careful ________ the wet ink on the poster before it finishes drying.",
+        "options": [
+          "don't touch",
+          "not touching",
+          "not to touch",
+          "to not touching"
+        ],
+        "answer": "not to touch",
+        "explanation": "Cấu trúc cảnh báo chuẩn là 'Be careful + (not) + to V0' → 'not to touch'."
+      },
+      {
+        "id": "struct-108-ex4",
+        "type": "fill-blank",
+        "question": "Make sure you ________ (check) the microphone battery before the presentation starts.",
+        "answer": "check",
+        "explanation": "Sau cụm nhắc nhở 'Make sure (that) + S...', chia Hiện tại đơn thay cho tương lai → 'check'."
+      },
+      {
+        "id": "struct-108-ex5",
+        "type": "fill-blank",
+        "question": "Write down the locker password right away; ________ (otherwise / unless), you might forget it.",
+        "answer": "otherwise",
+        "explanation": "Đứng sau dấu chấm phẩy (;) và trước dấu phẩy (,) để nêu hậu quả nếu không làm vế trước dùng trạng từ nối 'otherwise' (= nếu không thì). 'unless' là liên từ nối mệnh đề phụ, không đứng độc lập giữa ';' và ','."
+      },
+      {
+        "id": "struct-108-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["I", "wonder", "if", "you", "could", "turn", "down", "the", "radio"],
+        "answer": "I wonder if you could turn down the radio",
+        "explanation": "Mẫu nhờ vả lịch sự 'I wonder if + S (you) + could + V0 (turn down the radio)'."
+      }
+    ]
+  },
+  "109": {
+    "id": "109",
+    "titleEn": "Useful Sentence Patterns — Part 3 (Cause, Contrast & Addition)",
+    "titleVi": "Một số cấu trúc thông dụng (phần 3)",
+    "category": "Cấu trúc",
+    "level": "A2-B1",
+    "summary": "Khép lại chuỗi 3 phần, Phần 3 tập trung vào các cấu trúc liên kết ý mạch lạc trong đoạn văn và bài nói B1: phân biệt sắc thái tích cực/tiêu cực của 'Thanks to' vs. 'Because of / Owing to', cấu trúc tương phản 'Even so' và dấu câu với 'However / Therefore', cùng cách mở rộng và tóm lược ý bằng 'In addition (to)', 'Moreover' và 'All in all'.",
+    "signals": [
+      "Nguyên nhân sắc thái rõ: Thanks to + N (nhờ có — kết quả TỐT)  ≠  Owing to / Due to + N (do — thường tiêu cực/khách quan)",
+      "Liên từ nguyên nhân đầu câu: Since / As + S + V, S + V  (Vì... nên... — KHÔNG dùng thêm 'so' ở vế sau!)",
+      "Tương phản & Kết nối câu: Câu 1. However / Therefore, Câu 2.  |  Even so, ... (Dù vậy thì vẫn...)",
+      "Bổ sung & Kết luận: In addition TO + N / V-ing  |  In addition, S + V  |  All in all / In short, ..."
+    ],
+    "sections": [
+      {
+        "heading": "1. Nhóm Nguyên nhân: 'Thanks to' (Tích cực) vs. 'Owing to', và 'As / Since'",
+        "body": "Đừng dùng 'Thanks to' (nhờ có) cho một sự cố xấu hay thiên tai! 'Thanks to + N' chỉ dùng khi kết quả phía sau là ĐIỀU TỐT ĐẸP ('Thanks to her clear notes, everyone passed'). Với nguyên nhân khách quan hoặc tiêu cực (trễ chuyến, hỏng máy), dùng 'because of', 'due to' hoặc 'owing to'. Khi dùng mệnh đề nguyên nhân đứng đầu câu, 'As' và 'Since' mang nghĩa 'bởi vì' rất tự nhiên — lưu ý cực quan trọng: ĐÃ dùng 'Because / As / Since' ở đầu câu thì KHÔNG BAO GIỜ viết thêm chữ 'so' ở đầu vế hai!",
+        "formulas": [
+          "Tốt đẹp: Thanks to + N / Cụm N, Mệnh đề kết quả tích cực",
+          "Khách quan/Xấu: Owing to / Due to / Because of + N / Cụm N, Mệnh đề kết quả",
+          "Since / As + S1 + V1, S2 + V2  (CẤM thêm 'so' trước S2 ❌)"
+        ],
+        "examples": [
+          {
+            "en": "Thanks to the offline audio library, students in remote areas can practice listening anytime.",
+            "vi": "Nhờ có thư viện âm thanh ngoại tuyến, học sinh ở vùng xa có thể luyện nghe bất cứ lúc nào. (tích cực → Thanks to)"
+          },
+          {
+            "en": "Since the reading room was completely full, we studied at the courtyard tables.",
+            "vi": "Vì phòng đọc đã kín chỗ, chúng tôi học ở mấy chiếc bàn ngoài sân. (KHÔNG viết 'Since..., so we studied' ❌)"
+          }
+        ],
+        "commonMistakes": [
+          "Dùng 'Thanks to' cho hậu quả xấu: 'Thanks to the storm, our roof leaked' ❌ → đúng: 'Owing to / Because of the storm,...' ✓.",
+          "Viết thừa cặp 'Because/Since ... so ...' hoặc 'Although ... but ...' trong cùng một câu tiếng Anh!"
+        ]
+      },
+      {
+        "heading": "2. Nhóm Tương phản & Hệ quả: 'However', 'Therefore' và 'Even so'",
+        "body": "'However' (tuy nhiên) và 'Therefore' (vì vậy) là TRẠNG TỪ NỐI, KHÔNG phải liên từ như 'but' hay 'so'. Do đó, bạn không được nối hai câu đầy đủ chỉ bằng một dấu phẩy với 'however' (*It rained, however, we went* ❌ — lỗi chạy câu!). Phải tách bằng dấu chấm (.), dấu chấm phẩy (;), hoặc đặt 'however' ở đầu câu thứ hai kèm dấu phẩy. Cụm 'Even so,' (= ngay cả như vậy / tuy thế vẫn...) dùng rất tự nhiên khi thừa nhận một trở ngại ở câu trước nhưng vẫn làm ngược lại ở câu sau.",
+        "formulas": [
+          "Câu 1. However / Therefore / Even so, Câu 2.",
+          "Câu 1; however / therefore, Câu 2.  (KHÔNG viết 'Câu 1, however, Câu 2' ❌)"
+        ],
+        "examples": [
+          {
+            "en": "The mountain road is narrow and winding; however, the scenery at the top is breathtaking.",
+            "vi": "Con đường núi hẹp và quanh co; tuy nhiên, phong cảnh trên đỉnh thật ngoạn mục. (dùng dấu chấm phẩy ';')"
+          },
+          {
+            "en": "The dictionary doesn't cover rare slang. Even so, it is ideal for daily A2–B1 study.",
+            "vi": "Cuốn từ điển không bao gồm tiếng lóng hiếm gặp. Tuy thế, nó vẫn lý tưởng cho việc học A2–B1 hằng ngày."
+          }
+        ],
+        "commonMistakes": [
+          "Nối hai mệnh đề độc lập bằng dấu phẩy + 'however / therefore': 'He practiced daily, therefore, he improved fast' ❌ → đổi dấu phẩy đầu thành ';' hoặc '.' ✓."
+        ]
+      },
+      {
+        "heading": "3. Nhóm Bổ sung & Tóm tắt: 'In addition (to)', 'Moreover' và 'All in all'",
+        "body": "Để thêm một luận điểm hoặc thông tin hỗ trợ mà không lặp mãi chữ 'and', hãy tách rõ: 'In addition,' / 'Moreover,' / 'Furthermore,' đứng đầu câu kèm dấu phẩy (theo sau là S + V); còn 'In addition TO + Danh từ / V-ing' (hoặc 'Besides + N / V-ing') là cụm giới từ đi thẳng với danh từ/V-ing rồi mới tới mệnh đề chính. Để khép lại một đoạn nói hay viết ngắn, dùng 'All in all,' (nói chung lại) hoặc 'In short,' (tóm lại).",
+        "formulas": [
+          "In addition / Moreover / Furthermore, S + V  (Thêm vào đó,...)",
+          "In addition TO + N / V-ing, S + V  (Bên cạnh cái gì / việc làm gì,...)",
+          "All in all, S + V  |  In short, S + V  (Tóm lại / Nhìn chung,...)"
+        ],
+        "examples": [
+          {
+            "en": "In addition to reading bilingual stories, she writes two summary lines every night.",
+            "vi": "Bên cạnh việc đọc truyện song ngữ, cô ấy còn viết hai dòng tóm tắt mỗi tối. (có 'to' → V-ing)"
+          },
+          {
+            "en": "All in all, studying fifteen minutes a day beats one tiring marathon session on Sunday.",
+            "vi": "Nhìn chung lại, học mười lăm phút mỗi ngày hiệu quả hơn hẳn một buổi học dồn mệt mỏi vào Chủ nhật."
+          }
+        ],
+        "commonMistakes": [
+          "Thiếu 'to' khi đặt danh từ/V-ing sau 'In addition': 'In addition reading, she listens to podcasts' ❌ → đúng: 'In addition to reading,...' ✓."
+        ]
+      }
+    ],
+    "specialCases": [
+      "Trong văn viết trang trọng, 'However' có thể kẹp vào giữa chủ ngữ và động từ với hai dấu phẩy bao quanh ('The hotel was expensive; the service, however, was outstanding').",
+      "Chú ý 'Because' luôn đứng được cả đầu câu lẫn giữa câu; còn 'Since / As' (nghĩa nguyên nhân) thường chuộng đứng ở ĐẦU câu hơn để tránh nhầm với 'since' chỉ thời gian ('kể từ khi') ở giữa câu!",
+      "Cặp đồng nghĩa với 'All in all' dùng tốt trong bài luận B1 gồm 'In conclusion,' (kết luận trang trọng) và 'To sum up,'."
+    ],
+    "comparisonTable": {
+      "leftLabel": "Cụm giới từ (+ N / V-ing)",
+      "rightLabel": "Trạng từ nối & Liên từ (+ Mệnh đề)",
+      "rows": [
+        {
+          "aspect": "Nguyên nhân",
+          "left": "Thanks to (tốt) / Owing to / Due to + N",
+          "right": "Since / As + S + V (không thêm 'so' ở vế sau)"
+        },
+        {
+          "aspect": "Tương phản",
+          "left": "Despite / In spite of + N / V-ing",
+          "right": "However, / Even so, + S + V (sau '.' hoặc ';')"
+        },
+        {
+          "aspect": "Bổ sung thông tin",
+          "left": "In addition TO / Besides + N / V-ing",
+          "right": "In addition, / Moreover, + S + V"
+        },
+        {
+          "aspect": "Ví dụ đối chiếu",
+          "left": "In addition to grammar, the app offers stories.",
+          "right": "It offers grammar; in addition, it has stories."
+        }
+      ]
+    },
+    "relatedTopics": [75, 49, 108],
+    "exercises": [
+      {
+        "id": "struct-109-ex1",
+        "type": "multiple-choice",
+        "question": "________ the clear offline audio clips, our pronunciation improved noticeably in just one month.",
+        "options": ["Owing to", "Thanks to", "Because", "Since"],
+        "answer": "Thanks to",
+        "explanation": "Theo sau là cụm danh từ ('the clear offline audio clips') và vế chính mang kết quả TÍCH CỰC ('improved noticeably') nên chọn 'Thanks to' (= nhờ có). 'Because' và 'Since' cần mệnh đề S + V."
+      },
+      {
+        "id": "struct-109-ex2",
+        "type": "multiple-choice",
+        "question": "________ to organizing grammar lessons by level, the library includes 360 irregular verbs.",
+        "options": ["Moreover", "Furthermore", "In addition", "Therefore"],
+        "answer": "In addition",
+        "explanation": "Phía sau có chữ 'to + V-ing (organizing...)' nên chỉ duy nhất 'In addition' kết hợp thành cụm giới từ 'In addition to + V-ing' → 'In addition'."
+      },
+      {
+        "id": "struct-109-ex3",
+        "type": "multiple-choice",
+        "question": "The coastal hike was steeper than expected; ________, every walker made it safely to the lighthouse.",
+        "options": ["even so", "therefore", "besides", "in short"],
+        "answer": "even so",
+        "explanation": "Hai vế mang nghĩa tương phản nhẹ (đường dốc hơn dự kiến, DÙ VẬY ai cũng lên tới hải đăng an toàn) nên chọn 'even so'. 'therefore' (vì vậy), 'besides' (ngoài ra) và 'in short' (tóm lại) sai quan hệ logic."
+      },
+      {
+        "id": "struct-109-ex4",
+        "type": "fill-blank",
+        "question": "Since the reading room was full, ________ (we / so we) practiced our dialogue in the garden.",
+        "answer": "we",
+        "explanation": "Đã có liên từ nguyên nhân 'Since' ở đầu câu thì vế sau tuyệt đối không dùng thêm 'so' → 'we'."
+      },
+      {
+        "id": "struct-109-ex5",
+        "type": "fill-blank",
+        "question": "All ________ (in / on) all, consistent daily review is the secret to lasting progress.",
+        "answer": "in",
+        "explanation": "Cụm từ nối tóm tắt ý mang nghĩa 'Nhìn chung lại' là 'All in all' → 'in'."
+      },
+      {
+        "id": "struct-109-ex6",
+        "type": "sentence-order",
+        "question": "Sắp xếp các từ sau thành câu hoàn chỉnh:",
+        "tokens": ["Thanks", "to", "your", "clear", "guide", "we", "solved", "the", "problem"],
+        "answer": "Thanks to your clear guide we solved the problem",
+        "explanation": "Cụm nguyên nhân tích cực 'Thanks to your clear guide' + mệnh đề kết quả 'we solved the problem'."
+      }
+    ]
+  }
+}

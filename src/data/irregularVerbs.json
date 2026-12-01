@@ -1,0 +1,4322 @@
+[
+  {
+    "v1": "abide",
+    "v2": "abode / abided",
+    "v3": "abode / abided",
+    "ipa": "/əˈbaɪd/",
+    "meaningVi": "tuân theo, chịu đựng, lưu trú",
+    "patternGroup": "variants",
+    "example": {
+      "en": "All members must abide by the club rules.",
+      "vi": "Mọi thành viên phải tuân theo nội quy câu lạc bộ."
+    }
+  },
+  {
+    "v1": "alight",
+    "v2": "alighted / alit",
+    "v3": "alighted / alit",
+    "ipa": "/əˈlaɪt/",
+    "meaningVi": "bước xuống, đáp xuống",
+    "patternGroup": "variants",
+    "example": {
+      "en": "A butterfly alighted gently on the leaf.",
+      "vi": "Một con bướm nhẹ nhàng đáp xuống chiếc lá."
+    }
+  },
+  {
+    "v1": "arise",
+    "v2": "arose",
+    "v3": "arisen",
+    "ipa": "/əˈraɪz/",
+    "meaningVi": "nảy sinh, phát sinh",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "Several technical problems arose during the test.",
+      "vi": "Một vài sự cố kỹ thuật đã phát sinh trong lúc thử nghiệm."
+    }
+  },
+  {
+    "v1": "awake",
+    "v2": "awoke",
+    "v3": "awoken",
+    "ipa": "/əˈweɪk/",
+    "meaningVi": "tỉnh giấc, đánh thức",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "She awoke early to watch the sunrise.",
+      "vi": "Cô ấy thức dậy sớm để ngắm bình minh."
+    }
+  },
+  {
+    "v1": "babysit",
+    "v2": "babysat",
+    "v3": "babysat",
+    "ipa": "/ˈbeɪbisɪt/",
+    "meaningVi": "trông trẻ",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "My sister babysat our neighbor's son last night.",
+      "vi": "Chị tôi đã trông bé trai nhà hàng xóm tối qua."
+    }
+  },
+  {
+    "v1": "backbite",
+    "v2": "backbit",
+    "v3": "backbitten",
+    "ipa": "/ˈbækbaɪt/",
+    "meaningVi": "nói xấu sau lưng",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "Honest friends never backbite each other.",
+      "vi": "Những người bạn chân thành không bao giờ nói xấu sau lưng nhau."
+    }
+  },
+  {
+    "v1": "backslide",
+    "v2": "backslid",
+    "v3": "backslid / backslidden",
+    "ipa": "/ˈbækslaɪd/",
+    "meaningVi": "tái phạm, sa sút trở lại",
+    "patternGroup": "variants",
+    "example": {
+      "en": "Without daily review, learners easily backslide.",
+      "vi": "Nếu không ôn tập hằng ngày, người học dễ bị sa sút trở lại."
+    }
+  },
+  {
+    "v1": "be",
+    "v2": "was / were",
+    "v3": "been",
+    "ipa": "/biː/",
+    "meaningVi": "thì, là, ở",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "They have been close friends since primary school.",
+      "vi": "Họ đã là bạn thân từ hồi tiểu học."
+    }
+  },
+  {
+    "v1": "bear",
+    "v2": "bore",
+    "v3": "borne",
+    "ipa": "/beər/",
+    "meaningVi": "mang, chịu đựng, sinh",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "He bore the heavy responsibility with calm.",
+      "vi": "Anh ấy đã gánh vác trách nhiệm nặng nề một cách điềm tĩnh."
+    }
+  },
+  {
+    "v1": "beat",
+    "v2": "beat",
+    "v3": "beaten",
+    "ipa": "/biːt/",
+    "meaningVi": "đánh, đập, đánh bại",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "Our school team beat the defending champions yesterday.",
+      "vi": "Đội trường chúng tôi đã đánh bại đương kim vô địch hôm qua."
+    }
+  },
+  {
+    "v1": "become",
+    "v2": "became",
+    "v3": "become",
+    "ipa": "/bɪˈkʌm/",
+    "meaningVi": "trở nên, trở thành",
+    "patternGroup": "v1_v3_same",
+    "example": {
+      "en": "Reading bilingual stories soon became his favorite habit.",
+      "vi": "Đọc truyện song ngữ sớm trở thành thói quen yêu thích của cậu ấy."
+    }
+  },
+  {
+    "v1": "befall",
+    "v2": "befell",
+    "v3": "befallen",
+    "ipa": "/bɪˈfɔːl/",
+    "meaningVi": "xảy đến, ập đến",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "No harm befell the travelers during the storm.",
+      "vi": "Không có tai họa nào xảy đến với đoàn lữ hành trong cơn bão."
+    }
+  },
+  {
+    "v1": "beget",
+    "v2": "begot",
+    "v3": "begotten",
+    "ipa": "/bɪˈɡet/",
+    "meaningVi": "sinh ra, gây ra",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "Kindness often begets kindness in return.",
+      "vi": "Lòng tốt thường sinh ra lòng tốt đáp lại."
+    }
+  },
+  {
+    "v1": "begin",
+    "v2": "began",
+    "v3": "begun",
+    "ipa": "/bɪˈɡɪn/",
+    "meaningVi": "bắt đầu",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "The morning class began promptly at eight.",
+      "vi": "Buổi học sáng bắt đầu đúng 8 giờ."
+    }
+  },
+  {
+    "v1": "behold",
+    "v2": "beheld",
+    "v3": "beheld",
+    "ipa": "/bɪˈhəʊld/",
+    "meaningVi": "ngắm nhìn, chiêm ngưỡng",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "They beheld a breathtaking view from the mountain top.",
+      "vi": "Họ đã chiêm ngưỡng khung cảnh ngoạn mục từ đỉnh núi."
+    }
+  },
+  {
+    "v1": "bend",
+    "v2": "bent",
+    "v3": "bent",
+    "ipa": "/bend/",
+    "meaningVi": "uốn cong, bẻ cong, cúi xuống",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "She bent down to pick up the fallen notebook.",
+      "vi": "Cô ấy cúi xuống nhặt cuốn vở bị rơi."
+    }
+  },
+  {
+    "v1": "bereave",
+    "v2": "bereft / bereaved",
+    "v3": "bereft / bereaved",
+    "ipa": "/bɪˈriːv/",
+    "meaningVi": "cướp mất, làm mất người thân",
+    "patternGroup": "variants",
+    "example": {
+      "en": "The tragedy left the family bereft of hope.",
+      "vi": "Bi kịch khiến gia đình rơi vào cảnh mất hết hy vọng."
+    }
+  },
+  {
+    "v1": "beseech",
+    "v2": "besought / beseeched",
+    "v3": "besought / beseeched",
+    "ipa": "/bɪˈsiːtʃ/",
+    "meaningVi": "van xin, khẩn cầu",
+    "patternGroup": "variants",
+    "example": {
+      "en": "The villagers besought the council for clean water.",
+      "vi": "Dân làng khẩn cầu hội đồng hỗ trợ nước sạch."
+    }
+  },
+  {
+    "v1": "beset",
+    "v2": "beset",
+    "v3": "beset",
+    "ipa": "/bɪˈset/",
+    "meaningVi": "bao vây, bủa vây",
+    "patternGroup": "all_same",
+    "example": {
+      "en": "Financial worries beset the small workshop last year.",
+      "vi": "Nỗi lo tài chính đã bủa vây xưởng nhỏ vào năm ngoái."
+    }
+  },
+  {
+    "v1": "bespeak",
+    "v2": "bespoke",
+    "v3": "bespoken",
+    "ipa": "/bɪˈspiːk/",
+    "meaningVi": "chứng tỏ, đặt làm riêng",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "His calm voice bespoke years of experience.",
+      "vi": "Giọng nói điềm tĩnh của ông chứng tỏ nhiều năm kinh nghiệm."
+    }
+  },
+  {
+    "v1": "bestride",
+    "v2": "bestrode",
+    "v3": "bestridden",
+    "ipa": "/bɪˈstraɪd/",
+    "meaningVi": "cưỡi lên, bước qua, đứng dạng chân",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "The stone statue bestrode the narrow canal.",
+      "vi": "Bức tượng đá đứng bắc ngang con kênh nhỏ."
+    }
+  },
+  {
+    "v1": "bet",
+    "v2": "bet",
+    "v3": "bet",
+    "ipa": "/bet/",
+    "meaningVi": "đánh cược, cá cược",
+    "patternGroup": "all_same",
+    "example": {
+      "en": "I bet you will pass the exam with flying colors.",
+      "vi": "Tôi cá là bạn sẽ vượt qua kỳ thi với điểm số xuất sắc."
+    }
+  },
+  {
+    "v1": "betake",
+    "v2": "betook",
+    "v3": "betaken",
+    "ipa": "/bɪˈteɪk/",
+    "meaningVi": "tìm đến, đi đến, chuyên tâm vào",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "We betook ourselves to the quiet reading room.",
+      "vi": "Chúng tôi tìm đến phòng đọc yên tĩnh."
+    }
+  },
+  {
+    "v1": "bid",
+    "v2": "bid / bade",
+    "v3": "bid / bidden",
+    "ipa": "/bɪd/",
+    "meaningVi": "trả giá, đấu thầu, chào, ra lệnh",
+    "patternGroup": "variants",
+    "example": {
+      "en": "She bid two hundred dollars for the antique clock.",
+      "vi": "Cô ấy trả giá hai trăm đô la cho chiếc đồng hồ cổ."
+    }
+  },
+  {
+    "v1": "bind",
+    "v2": "bound",
+    "v3": "bound",
+    "ipa": "/baɪnd/",
+    "meaningVi": "trói, buộc, đóng gáy sách",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "They bound the old magazines into one neat volume.",
+      "vi": "Họ đóng các cuốn tạp chí cũ thành một tập gọn gàng."
+    }
+  },
+  {
+    "v1": "bite",
+    "v2": "bit",
+    "v3": "bitten",
+    "ipa": "/baɪt/",
+    "meaningVi": "cắn, ngoạm",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "Be careful not to get bitten by mosquitoes outdoors.",
+      "vi": "Cẩn thận kẻo bị muỗi đốt khi ở ngoài trời."
+    }
+  },
+  {
+    "v1": "bleed",
+    "v2": "bled",
+    "v3": "bled",
+    "ipa": "/bliːd/",
+    "meaningVi": "chảy máu",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "His finger bled slightly after the paper cut.",
+      "vi": "Ngón tay anh ấy chảy máu nhẹ sau khi bị giấy cứa."
+    }
+  },
+  {
+    "v1": "bless",
+    "v2": "blest / blessed",
+    "v3": "blest / blessed",
+    "ipa": "/bles/",
+    "meaningVi": "ban phước, chúc phúc",
+    "patternGroup": "variants",
+    "example": {
+      "en": "The elders blessed the young couple on their wedding day.",
+      "vi": "Các bậc cao niên chúc phúc cho đôi trẻ trong ngày cưới."
+    }
+  },
+  {
+    "v1": "blow",
+    "v2": "blew",
+    "v3": "blown",
+    "ipa": "/bləʊ/",
+    "meaningVi": "thổi",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "A cool breeze blew across the lake at dusk.",
+      "vi": "Một làn gió mát thổi qua mặt hồ lúc hoàng hôn."
+    }
+  },
+  {
+    "v1": "break",
+    "v2": "broke",
+    "v3": "broken",
+    "ipa": "/breɪk/",
+    "meaningVi": "làm vỡ, gãy, phá vỡ",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "Someone accidentally broke the teacup on the shelf.",
+      "vi": "Ai đó đã vô tình làm vỡ chiếc tách trà trên kệ."
+    }
+  },
+  {
+    "v1": "breastfeed",
+    "v2": "breastfed",
+    "v3": "breastfed",
+    "ipa": "/ˈbrestfiːd/",
+    "meaningVi": "cho con bú",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "She breastfed her baby for the first twelve months.",
+      "vi": "Cô ấy đã cho con bú mẹ suốt mười hai tháng đầu."
+    }
+  },
+  {
+    "v1": "breed",
+    "v2": "bred",
+    "v3": "bred",
+    "ipa": "/briːd/",
+    "meaningVi": "nuôi dưỡng, gây giống, sinh sản",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "The farm has bred rare orchids for ten years.",
+      "vi": "Trang trại đã nhân giống các loài lan quý suốt mười năm."
+    }
+  },
+  {
+    "v1": "bring",
+    "v2": "brought",
+    "v3": "brought",
+    "ipa": "/brɪŋ/",
+    "meaningVi": "mang lại, đem đến",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "Don't forget to bring your dictionary to class.",
+      "vi": "Đừng quên mang theo từ điển đến lớp nhé."
+    }
+  },
+  {
+    "v1": "broadcast",
+    "v2": "broadcast",
+    "v3": "broadcast",
+    "ipa": "/ˈbrɔːdkɑːst/",
+    "meaningVi": "phát sóng, truyền thanh",
+    "patternGroup": "all_same",
+    "example": {
+      "en": "The radio station broadcast the live concert nationwide.",
+      "vi": "Đài phát thanh đã phát sóng trực tiếp buổi hòa nhạc trên toàn quốc."
+    }
+  },
+  {
+    "v1": "browbeat",
+    "v2": "browbeat",
+    "v3": "browbeaten",
+    "ipa": "/ˈbraʊbiːt/",
+    "meaningVi": "nạt nộ, hăm dọa",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "Nobody should browbeat a witness into changing testimony.",
+      "vi": "Không ai được phép hăm dọa nhân chứng để thay đổi lời khai."
+    }
+  },
+  {
+    "v1": "build",
+    "v2": "built",
+    "v3": "built",
+    "ipa": "/bɪld/",
+    "meaningVi": "xây dựng",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "They built a community library near the river.",
+      "vi": "Họ đã xây dựng một thư viện cộng đồng gần bờ sông."
+    }
+  },
+  {
+    "v1": "burn",
+    "v2": "burnt / burned",
+    "v3": "burnt / burned",
+    "ipa": "/bɜːn/",
+    "meaningVi": "đốt cháy, bỏng",
+    "patternGroup": "variants",
+    "example": {
+      "en": "I accidentally burnt the toast while checking my phone.",
+      "vi": "Tôi vô tình làm cháy bánh mì nướng khi đang xem điện thoại."
+    }
+  },
+  {
+    "v1": "burst",
+    "v2": "burst",
+    "v3": "burst",
+    "ipa": "/bɜːst/",
+    "meaningVi": "nổ tung, vỡ òa",
+    "patternGroup": "all_same",
+    "example": {
+      "en": "The audience burst into applause after her speech.",
+      "vi": "Khán giả vỡ òa trong tràng pháo tay sau bài phát biểu của cô ấy."
+    }
+  },
+  {
+    "v1": "bust",
+    "v2": "bust / busted",
+    "v3": "bust / busted",
+    "ipa": "/bʌst/",
+    "meaningVi": "phá hỏng, làm vỡ, bắt giữ",
+    "patternGroup": "variants",
+    "example": {
+      "en": "They busted the old lock to open the wooden shed.",
+      "vi": "Họ đã phá chiếc khóa cũ để mở nhà kho bằng gỗ."
+    }
+  },
+  {
+    "v1": "buy",
+    "v2": "bought",
+    "v3": "bought",
+    "ipa": "/baɪ/",
+    "meaningVi": "mua",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "We bought fresh matcha powder from a local shop.",
+      "vi": "Chúng tôi đã mua bột matcha tươi ở một cửa hàng địa phương."
+    }
+  },
+  {
+    "v1": "cast",
+    "v2": "cast",
+    "v3": "cast",
+    "ipa": "/kɑːst/",
+    "meaningVi": "ném, quăng, phân vai, đúc",
+    "patternGroup": "all_same",
+    "example": {
+      "en": "The director cast a young actor in the lead role.",
+      "vi": "Đạo diễn đã chọn một diễn viên trẻ vào vai chính."
+    }
+  },
+  {
+    "v1": "catch",
+    "v2": "caught",
+    "v3": "caught",
+    "ipa": "/kætʃ/",
+    "meaningVi": "bắt, chụp lấy, bắt kịp",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "We ran quickly and caught the last ferry.",
+      "vi": "Chúng tôi chạy nhanh và kịp lên chuyến phà cuối cùng."
+    }
+  },
+  {
+    "v1": "chide",
+    "v2": "chid / chided",
+    "v3": "chidden / chided",
+    "ipa": "/tʃaɪd/",
+    "meaningVi": "quở mắng, trách móc",
+    "patternGroup": "variants",
+    "example": {
+      "en": "She gently chided him for forgetting his umbrella.",
+      "vi": "Cô ấy nhẹ nhàng trách anh ấy vì quên mang ô."
+    }
+  },
+  {
+    "v1": "choose",
+    "v2": "chose",
+    "v3": "chosen",
+    "ipa": "/tʃuːz/",
+    "meaningVi": "chọn lựa",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "Have you chosen a topic for your essay yet?",
+      "vi": "Bạn đã chọn được chủ đề cho bài luận chưa?"
+    }
+  },
+  {
+    "v1": "cleave",
+    "v2": "cleft / clove",
+    "v3": "cleft / cloven",
+    "ipa": "/kliːv/",
+    "meaningVi": "chẻ, tách đôi",
+    "patternGroup": "variants",
+    "example": {
+      "en": "Lightning cleft the ancient oak tree in two.",
+      "vi": "Tia sét đã chẻ đôi cây sồi cổ thụ."
+    }
+  },
+  {
+    "v1": "cling",
+    "v2": "clung",
+    "v3": "clung",
+    "ipa": "/klɪŋ/",
+    "meaningVi": "bám chặt, dính chặt",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "The little child clung tightly to his mother's hand.",
+      "vi": "Đứa trẻ nắm chặt lấy tay mẹ."
+    }
+  },
+  {
+    "v1": "clothe",
+    "v2": "clad / clothed",
+    "v3": "clad / clothed",
+    "ipa": "/kləʊð/",
+    "meaningVi": "mặc quần áo, phủ lên",
+    "patternGroup": "variants",
+    "example": {
+      "en": "The hills were clad in green mist at dawn.",
+      "vi": "Những ngọn đồi được bao phủ trong làn sương xanh lúc bình minh."
+    }
+  },
+  {
+    "v1": "come",
+    "v2": "came",
+    "v3": "come",
+    "ipa": "/kʌm/",
+    "meaningVi": "đến, tới",
+    "patternGroup": "v1_v3_same",
+    "example": {
+      "en": "They came back from Hue earlier than expected.",
+      "vi": "Họ đã trở về từ Huế sớm hơn dự kiến."
+    }
+  },
+  {
+    "v1": "cost",
+    "v2": "cost",
+    "v3": "cost",
+    "ipa": "/kɒst/",
+    "meaningVi": "trị giá, tốn kém",
+    "patternGroup": "all_same",
+    "example": {
+      "en": "Repairing the bicycle only cost fifty thousand dong.",
+      "vi": "Sửa chiếc xe đạp chỉ tốn năm mươi nghìn đồng."
+    }
+  },
+  {
+    "v1": "creep",
+    "v2": "crept",
+    "v3": "crept",
+    "ipa": "/kriːp/",
+    "meaningVi": "bò, trườn, lẻn đi",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "The cat crept silently toward the garden fence.",
+      "vi": "Con mèo rón rén bò về phía hàng rào khu vườn."
+    }
+  },
+  {
+    "v1": "crossbreed",
+    "v2": "crossbred",
+    "v3": "crossbred",
+    "ipa": "/ˈkrɒsbriːd/",
+    "meaningVi": "lai giống",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "Researchers crossbred two rice varieties for higher yield.",
+      "vi": "Các nhà nghiên cứu đã lai tạo hai giống lúa để tăng năng suất."
+    }
+  },
+  {
+    "v1": "crosscut",
+    "v2": "crosscut",
+    "v3": "crosscut",
+    "ipa": "/ˈkrɒskʌt/",
+    "meaningVi": "cắt ngang, đan xen cảnh",
+    "patternGroup": "all_same",
+    "example": {
+      "en": "The editor crosscut between two scenes to build tension.",
+      "vi": "Người dựng phim đã cắt đan xen hai cảnh để tạo kịch tính."
+    }
+  },
+  {
+    "v1": "crow",
+    "v2": "crew / crowed",
+    "v3": "crowed",
+    "ipa": "/krəʊ/",
+    "meaningVi": "gáy (gà), khoe khoang",
+    "patternGroup": "variants",
+    "example": {
+      "en": "The rooster crowed loudly just before sunrise.",
+      "vi": "Chú gà trống gáy vang ngay trước lúc mặt trời mọc."
+    }
+  },
+  {
+    "v1": "cut",
+    "v2": "cut",
+    "v3": "cut",
+    "ipa": "/kʌt/",
+    "meaningVi": "cắt, chặt",
+    "patternGroup": "all_same",
+    "example": {
+      "en": "She cut the fruit into small pieces for everyone.",
+      "vi": "Cô ấy cắt trái cây thành từng miếng nhỏ cho mọi người."
+    }
+  },
+  {
+    "v1": "daydream",
+    "v2": "daydreamt / daydreamed",
+    "v3": "daydreamt / daydreamed",
+    "ipa": "/ˈdeɪdriːm/",
+    "meaningVi": "mơ mộng ban ngày",
+    "patternGroup": "variants",
+    "example": {
+      "en": "He often daydreamed while staring out the train window.",
+      "vi": "Cậu ấy thường mơ mộng khi nhìn ra ngoài cửa sổ tàu."
+    }
+  },
+  {
+    "v1": "deal",
+    "v2": "dealt",
+    "v3": "dealt",
+    "ipa": "/diːl/",
+    "meaningVi": "xử lý, đối phó, chia bài",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "The support team dealt with the request promptly.",
+      "vi": "Đội ngũ hỗ trợ đã xử lý yêu cầu rất kịp thời."
+    }
+  },
+  {
+    "v1": "deep-freeze",
+    "v2": "deep-froze",
+    "v3": "deep-frozen",
+    "ipa": "/ˌdiːp ˈfriːz/",
+    "meaningVi": "cấp đông sâu",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "They deep-froze the fresh berries for winter.",
+      "vi": "Họ đã cấp đông sâu những quả mọng tươi để dành cho mùa đông."
+    }
+  },
+  {
+    "v1": "dig",
+    "v2": "dug",
+    "v3": "dug",
+    "ipa": "/dɪɡ/",
+    "meaningVi": "đào, bới",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "Volunteers dug small holes to plant young trees.",
+      "vi": "Các tình nguyện viên đã đào hố nhỏ để trồng cây non."
+    }
+  },
+  {
+    "v1": "disprove",
+    "v2": "disproved",
+    "v3": "disproved / disproven",
+    "ipa": "/ˌdɪsˈpruːv/",
+    "meaningVi": "bác bỏ, chứng minh sai",
+    "patternGroup": "variants",
+    "example": {
+      "en": "New measurements quickly disproved the old theory.",
+      "vi": "Các phép đo mới nhanh chóng bác bỏ giả thuyết cũ."
+    }
+  },
+  {
+    "v1": "dive",
+    "v2": "dived / dove",
+    "v3": "dived",
+    "ipa": "/daɪv/",
+    "meaningVi": "lặn, lao xuống",
+    "patternGroup": "variants",
+    "example": {
+      "en": "The swimmers dived gracefully into the clear pool.",
+      "vi": "Các vận động viên bơi lội đã lao xuống hồ nước trong xanh."
+    }
+  },
+  {
+    "v1": "do",
+    "v2": "did",
+    "v3": "done",
+    "ipa": "/duː/",
+    "meaningVi": "làm",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "Have you done all the grammar exercises yet?",
+      "vi": "Bạn đã làm hết các bài tập ngữ pháp chưa?"
+    }
+  },
+  {
+    "v1": "draw",
+    "v2": "drew",
+    "v3": "drawn",
+    "ipa": "/drɔː/",
+    "meaningVi": "vẽ, kéo, rút ra",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "She drew a simple map to show the way.",
+      "vi": "Cô ấy vẽ một tấm bản đồ đơn giản để chỉ đường."
+    }
+  },
+  {
+    "v1": "dream",
+    "v2": "dreamt / dreamed",
+    "v3": "dreamt / dreamed",
+    "ipa": "/driːm/",
+    "meaningVi": "mơ, mơ ước",
+    "patternGroup": "variants",
+    "example": {
+      "en": "Last night I dreamt that I spoke English fluently.",
+      "vi": "Tối qua tôi mơ thấy mình nói tiếng Anh trôi chảy."
+    }
+  },
+  {
+    "v1": "drink",
+    "v2": "drank",
+    "v3": "drunk",
+    "ipa": "/drɪŋk/",
+    "meaningVi": "uống",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "We drank warm green tea after dinner.",
+      "vi": "Chúng tôi đã uống trà xanh ấm sau bữa tối."
+    }
+  },
+  {
+    "v1": "drive",
+    "v2": "drove",
+    "v3": "driven",
+    "ipa": "/draɪv/",
+    "meaningVi": "lái xe, thúc đẩy",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "He drove carefully along the mountain pass.",
+      "vi": "Anh ấy lái xe cẩn thận dọc theo con đèo."
+    }
+  },
+  {
+    "v1": "dwell",
+    "v2": "dwelt / dwelled",
+    "v3": "dwelt / dwelled",
+    "ipa": "/dwel/",
+    "meaningVi": "trú ngụ, ở, suy nghĩ dai dẳng",
+    "patternGroup": "variants",
+    "example": {
+      "en": "Do not dwell too long on past mistakes.",
+      "vi": "Đừng bận tâm quá lâu về những sai lầm trong quá khứ."
+    }
+  },
+  {
+    "v1": "eat",
+    "v2": "ate",
+    "v3": "eaten",
+    "ipa": "/iːt/",
+    "meaningVi": "ăn",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "We ate fresh spring rolls at a family restaurant.",
+      "vi": "Chúng tôi đã ăn gỏi cuốn tươi tại một quán ăn gia đình."
+    }
+  },
+  {
+    "v1": "fall",
+    "v2": "fell",
+    "v3": "fallen",
+    "ipa": "/fɔːl/",
+    "meaningVi": "ngã, rơi, giảm xuống",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "Yellow leaves have fallen across the quiet yard.",
+      "vi": "Lá vàng đã rơi đầy khắp khoảng sân yên tĩnh."
+    }
+  },
+  {
+    "v1": "feed",
+    "v2": "fed",
+    "v3": "fed",
+    "ipa": "/fiːd/",
+    "meaningVi": "cho ăn, nuôi",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "Have you fed the cat this morning?",
+      "vi": "Sáng nay bạn đã cho mèo ăn chưa?"
+    }
+  },
+  {
+    "v1": "feel",
+    "v2": "felt",
+    "v3": "felt",
+    "ipa": "/fiːl/",
+    "meaningVi": "cảm thấy",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "She felt relieved after finishing the final presentation.",
+      "vi": "Cô ấy cảm thấy nhẹ nhõm sau khi hoàn thành bài thuyết trình cuối."
+    }
+  },
+  {
+    "v1": "fight",
+    "v2": "fought",
+    "v3": "fought",
+    "ipa": "/faɪt/",
+    "meaningVi": "chiến đấu, đấu tranh",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "They fought hard to protect the coastal forest.",
+      "vi": "Họ đã đấu tranh hết mình để bảo vệ khu rừng ven biển."
+    }
+  },
+  {
+    "v1": "find",
+    "v2": "found",
+    "v3": "found",
+    "ipa": "/faɪnd/",
+    "meaningVi": "tìm thấy",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "I finally found my lost library card in my coat pocket.",
+      "vi": "Cuối cùng tôi cũng tìm thấy thẻ thư viện bị mất trong túi áo khoác."
+    }
+  },
+  {
+    "v1": "fit",
+    "v2": "fit / fitted",
+    "v3": "fit / fitted",
+    "ipa": "/fɪt/",
+    "meaningVi": "vừa vặn, lắp vừa",
+    "patternGroup": "variants",
+    "example": {
+      "en": "This quiet desk fit neatly in the corner.",
+      "vi": "Chiếc bàn nhỏ này đặt vừa vặn ở góc phòng."
+    }
+  },
+  {
+    "v1": "flee",
+    "v2": "fled",
+    "v3": "fled",
+    "ipa": "/fliː/",
+    "meaningVi": "chạy trốn, tháo chạy",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "The startled birds fled into the tall trees.",
+      "vi": "Đàn chim giật mình bay trốn vào những tán cây cao."
+    }
+  },
+  {
+    "v1": "fling",
+    "v2": "flung",
+    "v3": "flung",
+    "ipa": "/flɪŋ/",
+    "meaningVi": "tung, quăng mạnh",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "He flung open the window to let fresh air in.",
+      "vi": "Anh ấy đẩy tung cửa sổ để đón không khí trong lành."
+    }
+  },
+  {
+    "v1": "floodlight",
+    "v2": "floodlit",
+    "v3": "floodlit",
+    "ipa": "/ˈflʌdlaɪt/",
+    "meaningVi": "chiếu đèn pha rọi sáng",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "Powerful lamps floodlit the stadium for the night match.",
+      "vi": "Hệ thống đèn pha đã chiếu sáng rực sân vận động cho trận đấu tối."
+    }
+  },
+  {
+    "v1": "fly",
+    "v2": "flew",
+    "v3": "flown",
+    "ipa": "/flaɪ/",
+    "meaningVi": "bay",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "She has flown to Singapore twice for conferences.",
+      "vi": "Cô ấy đã bay tới Singapore hai lần để dự hội thảo."
+    }
+  },
+  {
+    "v1": "forbear",
+    "v2": "forbore",
+    "v3": "forborne",
+    "ipa": "/fɔːˈbeər/",
+    "meaningVi": "kiềm chế, nhịn",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "He forbore from making any hasty criticism.",
+      "vi": "Ông ấy đã kiềm chế không đưa ra lời chỉ trích vội vàng nào."
+    }
+  },
+  {
+    "v1": "forbid",
+    "v2": "forbade",
+    "v3": "forbidden",
+    "ipa": "/fəˈbɪd/",
+    "meaningVi": "cấm đoán",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "The museum forbade visitors from using flash photography.",
+      "vi": "Bảo tàng cấm khách tham quan chụp ảnh có đèn flash."
+    }
+  },
+  {
+    "v1": "force-feed",
+    "v2": "force-fed",
+    "v3": "force-fed",
+    "ipa": "/ˈfɔːsfiːd/",
+    "meaningVi": "ép ăn, nhồi nhét",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "Language learners shouldn't be force-fed rules without context.",
+      "vi": "Người học ngoại ngữ không nên bị nhồi nhét quy tắc thiếu ngữ cảnh."
+    }
+  },
+  {
+    "v1": "forecast",
+    "v2": "forecast",
+    "v3": "forecast",
+    "ipa": "/ˈfɔːkɑːst/",
+    "meaningVi": "dự báo",
+    "patternGroup": "all_same",
+    "example": {
+      "en": "The weather bureau forecast heavy rain for the weekend.",
+      "vi": "Đài khí tượng dự báo sẽ có mưa lớn vào cuối tuần."
+    }
+  },
+  {
+    "v1": "forego",
+    "v2": "forewent",
+    "v3": "foregone",
+    "ipa": "/fɔːˈɡəʊ/",
+    "meaningVi": "đi trước, xảy ra trước",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "The conclusion seemed foregone after the opening remarks.",
+      "vi": "Kết cục dường như đã định sẵn sau phần phát biểu mở đầu."
+    }
+  },
+  {
+    "v1": "foreknow",
+    "v2": "foreknew",
+    "v3": "foreknown",
+    "ipa": "/fɔːˈnəʊ/",
+    "meaningVi": "biết trước",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "Nobody could have foreknown the sudden shift in climate.",
+      "vi": "Không ai có thể biết trước sự thay đổi đột ngột của khí hậu."
+    }
+  },
+  {
+    "v1": "forerun",
+    "v2": "foreran",
+    "v3": "forerun",
+    "ipa": "/fɔːˈrʌn/",
+    "meaningVi": "báo trước, đi trước",
+    "patternGroup": "v1_v3_same",
+    "example": {
+      "en": "Dark clouds foreran the approaching autumn storm.",
+      "vi": "Những đám mây đen báo hiệu cơn bão mùa thu đang tới."
+    }
+  },
+  {
+    "v1": "foresee",
+    "v2": "foresaw",
+    "v3": "foreseen",
+    "ipa": "/fɔːˈsiː/",
+    "meaningVi": "thấy trước, dự liệu trước",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "We hadn't foreseen how popular the offline mode would be.",
+      "vi": "Chúng tôi đã không lường trước việc chế độ offline lại được ưa chuộng đến vậy."
+    }
+  },
+  {
+    "v1": "foreshow",
+    "v2": "foreshowed",
+    "v3": "foreshown / foreshowed",
+    "ipa": "/fɔːˈʃəʊ/",
+    "meaningVi": "báo hiệu trước",
+    "patternGroup": "variants",
+    "example": {
+      "en": "Early signs foreshowed a bumper harvest this season.",
+      "vi": "Những dấu hiệu sớm báo hiệu một mùa màng bội thu."
+    }
+  },
+  {
+    "v1": "foretell",
+    "v2": "foretold",
+    "v3": "foretold",
+    "ipa": "/fɔːˈtel/",
+    "meaningVi": "tiên đoán, nói trước",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "The ancient tale foretold the hero's return.",
+      "vi": "Câu chuyện cổ đã tiên đoán sự trở về của người anh hùng."
+    }
+  },
+  {
+    "v1": "forget",
+    "v2": "forgot",
+    "v3": "forgotten",
+    "ipa": "/fəˈɡet/",
+    "meaningVi": "quên",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "I almost forgot to back up my study flashcards.",
+      "vi": "Tôi suýt nữa quên sao lưu bộ thẻ ôn tập của mình."
+    }
+  },
+  {
+    "v1": "forgive",
+    "v2": "forgave",
+    "v3": "forgiven",
+    "ipa": "/fəˈɡɪv/",
+    "meaningVi": "tha thứ",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "She forgave her friend's careless remark immediately.",
+      "vi": "Cô ấy tha thứ ngay cho câu nói vô ý của bạn mình."
+    }
+  },
+  {
+    "v1": "forgo",
+    "v2": "forwent",
+    "v3": "forgone",
+    "ipa": "/fɔːˈɡəʊ/",
+    "meaningVi": "từ bỏ, nhịn không làm",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "He forwent dessert in order to stay healthy.",
+      "vi": "Anh ấy kiêng món tráng miệng để giữ sức khỏe."
+    }
+  },
+  {
+    "v1": "forsake",
+    "v2": "forsook",
+    "v3": "forsaken",
+    "ipa": "/fəˈseɪk/",
+    "meaningVi": "ruồng bỏ, từ bỏ",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "She never forsook her dream of becoming a teacher.",
+      "vi": "Cô ấy chưa bao giờ từ bỏ ước mơ trở thành giáo viên."
+    }
+  },
+  {
+    "v1": "forswear",
+    "v2": "forswore",
+    "v3": "forsworn",
+    "ipa": "/fɔːˈsweər/",
+    "meaningVi": "thề bỏ, thề gian",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "The author forswore all distractions while finishing the novel.",
+      "vi": "Tác giả đã kiên quyết gạt bỏ mọi xao nhãng khi hoàn thành tiểu thuyết."
+    }
+  },
+  {
+    "v1": "freeze",
+    "v2": "froze",
+    "v3": "frozen",
+    "ipa": "/friːz/",
+    "meaningVi": "đóng băng, đông cứng",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "The mountain lake froze overnight in January.",
+      "vi": "Hồ trên núi đã đóng băng qua đêm vào tháng Giêng."
+    }
+  },
+  {
+    "v1": "frostbite",
+    "v2": "frostbit",
+    "v3": "frostbitten",
+    "ipa": "/ˈfrɒstbaɪt/",
+    "meaningVi": "làm tê cóng, bỏng lạnh",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "Two climbers were frostbitten near the icy ridge.",
+      "vi": "Hai nhà leo núi đã bị tê cóng gần sườn núi băng."
+    }
+  },
+  {
+    "v1": "gainsay",
+    "v2": "gainsaid",
+    "v3": "gainsaid",
+    "ipa": "/ˌɡeɪnˈseɪ/",
+    "meaningVi": "phủ nhận, cãi lại",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "Nobody could gainsay the accuracy of her data.",
+      "vi": "Không ai có thể phủ nhận độ chính xác trong số liệu của cô ấy."
+    }
+  },
+  {
+    "v1": "get",
+    "v2": "got",
+    "v3": "got / gotten",
+    "ipa": "/ɡet/",
+    "meaningVi": "có được, nhận được, trở nên",
+    "patternGroup": "variants",
+    "example": {
+      "en": "He got a scholarship after months of preparation.",
+      "vi": "Cậu ấy đã nhận được học bổng sau nhiều tháng chuẩn bị."
+    }
+  },
+  {
+    "v1": "gild",
+    "v2": "gilt / gilded",
+    "v3": "gilt / gilded",
+    "ipa": "/ɡɪld/",
+    "meaningVi": "mạ vàng, dát vàng",
+    "patternGroup": "variants",
+    "example": {
+      "en": "Artisans gilded the wooden frames by hand.",
+      "vi": "Các nghệ nhân đã dát vàng những khung gỗ bằng tay."
+    }
+  },
+  {
+    "v1": "gird",
+    "v2": "girt / girded",
+    "v3": "girt / girded",
+    "ipa": "/ɡɜːd/",
+    "meaningVi": "thắt đai, bao quanh",
+    "patternGroup": "variants",
+    "example": {
+      "en": "They girded themselves for the challenging final round.",
+      "vi": "Họ chuẩn bị tinh thần vững vàng cho vòng chung kết đầy thử thách."
+    }
+  },
+  {
+    "v1": "give",
+    "v2": "gave",
+    "v3": "given",
+    "ipa": "/ɡɪv/",
+    "meaningVi": "cho, tặng, đưa",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "My teacher gave us helpful tips on pronunciation.",
+      "vi": "Giáo viên đã cho chúng tôi những mẹo phát âm rất hữu ích."
+    }
+  },
+  {
+    "v1": "go",
+    "v2": "went",
+    "v3": "gone",
+    "ipa": "/ɡəʊ/",
+    "meaningVi": "đi",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "We went to the book fair together last Saturday.",
+      "vi": "Thứ Bảy tuần trước chúng tôi đã cùng nhau đi hội sách."
+    }
+  },
+  {
+    "v1": "grind",
+    "v2": "ground",
+    "v3": "ground",
+    "ipa": "/ɡraɪnd/",
+    "meaningVi": "xay, nghiền, mài",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "She ground fresh coffee beans before breakfast.",
+      "vi": "Cô ấy xay hạt cà phê mới trước bữa sáng."
+    }
+  },
+  {
+    "v1": "grow",
+    "v2": "grew",
+    "v3": "grown",
+    "ipa": "/ɡrəʊ/",
+    "meaningVi": "mọc, trồng, phát triển",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "His vocabulary has grown steadily this year.",
+      "vi": "Vốn từ vựng của anh ấy đã tăng đều đặn trong năm nay."
+    }
+  },
+  {
+    "v1": "hamstring",
+    "v2": "hamstrung",
+    "v3": "hamstrung",
+    "ipa": "/ˈhæmstrɪŋ/",
+    "meaningVi": "làm tê liệt, cản trở nặng",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "Poor planning hamstrung the project from the start.",
+      "vi": "Kế hoạch kém đã cản trở dự án ngay từ đầu."
+    }
+  },
+  {
+    "v1": "hand-feed",
+    "v2": "hand-fed",
+    "v3": "hand-fed",
+    "ipa": "/ˈhændfiːd/",
+    "meaningVi": "mớm ăn, cho ăn bằng tay",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "The keeper hand-fed the rescued baby bird.",
+      "vi": "Người chăm sóc đã đút ăn bằng tay cho chú chim non được giải cứu."
+    }
+  },
+  {
+    "v1": "handwrite",
+    "v2": "handwrote",
+    "v3": "handwritten",
+    "ipa": "/ˌhændˈraɪt/",
+    "meaningVi": "viết tay",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "She handwrote every thank-you card herself.",
+      "vi": "Cô ấy tự tay viết từng tấm thiệp cảm ơn."
+    }
+  },
+  {
+    "v1": "hang",
+    "v2": "hung",
+    "v3": "hung",
+    "ipa": "/hæŋ/",
+    "meaningVi": "treo, móc (nghĩa treo cổ: hanged)",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "We hung a small calendar above the desk.",
+      "vi": "Chúng tôi đã treo một tờ lịch nhỏ phía trên bàn học."
+    }
+  },
+  {
+    "v1": "have",
+    "v2": "had",
+    "v3": "had",
+    "ipa": "/hæv/",
+    "meaningVi": "có, sở hữu",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "They had a productive study session this morning.",
+      "vi": "Sáng nay họ đã có một buổi học rất hiệu quả."
+    }
+  },
+  {
+    "v1": "hear",
+    "v2": "heard",
+    "v3": "heard",
+    "ipa": "/hɪər/",
+    "meaningVi": "nghe",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "I heard an inspiring podcast on the bus.",
+      "vi": "Tôi đã nghe một tập podcast truyền cảm hứng trên xe buýt."
+    }
+  },
+  {
+    "v1": "heave",
+    "v2": "hove / heaved",
+    "v3": "hove / heaved",
+    "ipa": "/hiːv/",
+    "meaningVi": "nhấc bổng, kéo mạnh, thở hắt",
+    "patternGroup": "variants",
+    "example": {
+      "en": "They heaved the heavy crate onto the truck.",
+      "vi": "Họ hợp sức nhấc thùng hàng nặng lên xe tải."
+    }
+  },
+  {
+    "v1": "hew",
+    "v2": "hewed",
+    "v3": "hewn / hewed",
+    "ipa": "/hjuː/",
+    "meaningVi": "đẽo, chặt, đục",
+    "patternGroup": "variants",
+    "example": {
+      "en": "Workers hewed steps straight into the hillside rock.",
+      "vi": "Những người thợ đã đẽo bậc thang trực tiếp vào sườn đá."
+    }
+  },
+  {
+    "v1": "hide",
+    "v2": "hid",
+    "v3": "hidden",
+    "ipa": "/haɪd/",
+    "meaningVi": "giấu, trốn",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "The shy kitten hid behind the bookshelf.",
+      "vi": "Chú mèo con nhút nhát trốn sau giá sách."
+    }
+  },
+  {
+    "v1": "hit",
+    "v2": "hit",
+    "v3": "hit",
+    "ipa": "/hɪt/",
+    "meaningVi": "đánh, đụng, trúng",
+    "patternGroup": "all_same",
+    "example": {
+      "en": "The tennis ball hit the top of the net.",
+      "vi": "Quả bóng tennis đập trúng mép trên của lưới."
+    }
+  },
+  {
+    "v1": "hold",
+    "v2": "held",
+    "v3": "held",
+    "ipa": "/həʊld/",
+    "meaningVi": "cầm, nắm, giữ, tổ chức",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "The university held an English speaking contest last week.",
+      "vi": "Trường đại học đã tổ chức cuộc thi nói tiếng Anh tuần trước."
+    }
+  },
+  {
+    "v1": "housesit",
+    "v2": "housesat",
+    "v3": "housesat",
+    "ipa": "/ˈhaʊssɪt/",
+    "meaningVi": "trông nhà hộ",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "Minh housesat for his aunt while she traveled abroad.",
+      "vi": "Minh đã trông nhà giúp dì trong lúc dì đi du lịch nước ngoài."
+    }
+  },
+  {
+    "v1": "hurt",
+    "v2": "hurt",
+    "v3": "hurt",
+    "ipa": "/hɜːt/",
+    "meaningVi": "làm đau, tổn thương",
+    "patternGroup": "all_same",
+    "example": {
+      "en": "My ankle hurt after I slipped on the wet stairs.",
+      "vi": "Cổ chân tôi bị đau sau khi trượt chân trên bậc cầu thang ướt."
+    }
+  },
+  {
+    "v1": "inbreed",
+    "v2": "inbred",
+    "v3": "inbred",
+    "ipa": "/ˌɪnˈbriːd/",
+    "meaningVi": "gây giống thuần, giao phối cận huyết",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "Biologists warned against inbred populations in small reserves.",
+      "vi": "Các nhà sinh học cảnh báo về tình trạng cận huyết ở khu bảo tồn nhỏ."
+    }
+  },
+  {
+    "v1": "inlay",
+    "v2": "inlaid",
+    "v3": "inlaid",
+    "ipa": "/ˌɪnˈleɪ/",
+    "meaningVi": "khảm, cẩn (gỗ, ngọc trai)",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "The wooden box was inlaid with mother-of-pearl.",
+      "vi": "Chiếc hộp gỗ được khảm xà cừ rất tinh xảo."
+    }
+  },
+  {
+    "v1": "input",
+    "v2": "input / inputted",
+    "v3": "input / inputted",
+    "ipa": "/ˈɪnpʊt/",
+    "meaningVi": "nhập dữ liệu",
+    "patternGroup": "variants",
+    "example": {
+      "en": "She input all thirty new words into her list.",
+      "vi": "Cô ấy đã nhập cả ba mươi từ mới vào danh sách của mình."
+    }
+  },
+  {
+    "v1": "inset",
+    "v2": "inset",
+    "v3": "inset",
+    "ipa": "/ˌɪnˈset/",
+    "meaningVi": "lồng vào, ghép vào",
+    "patternGroup": "all_same",
+    "example": {
+      "en": "The silver ring was inset with a tiny green stone.",
+      "vi": "Chiếc nhẫn bạc được gắn lồng một viên đá xanh nhỏ."
+    }
+  },
+  {
+    "v1": "interbreed",
+    "v2": "interbred",
+    "v3": "interbred",
+    "ipa": "/ˌɪntəˈbriːd/",
+    "meaningVi": "lai giống chéo",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "Two closely related species interbred naturally in the valley.",
+      "vi": "Hai loài có họ hàng gần đã giao phối tự nhiên trong thung lũng."
+    }
+  },
+  {
+    "v1": "intercut",
+    "v2": "intercut",
+    "v3": "intercut",
+    "ipa": "/ˌɪntəˈkʌt/",
+    "meaningVi": "cắt ghép xen kẽ",
+    "patternGroup": "all_same",
+    "example": {
+      "en": "The documentary intercut archival footage with interviews.",
+      "vi": "Bộ phim tài liệu lồng xen kẽ tư liệu cũ với các cuộc phỏng vấn."
+    }
+  },
+  {
+    "v1": "interweave",
+    "v2": "interwove",
+    "v3": "interwoven",
+    "ipa": "/ˌɪntəˈwiːv/",
+    "meaningVi": "dệt xen, đan xen",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "The author interwove history and folklore seamlessly.",
+      "vi": "Tác giả đã đan xen lịch sử và văn hóa dân gian rất mượt mà."
+    }
+  },
+  {
+    "v1": "keep",
+    "v2": "kept",
+    "v3": "kept",
+    "ipa": "/kiːp/",
+    "meaningVi": "giữ, duy trì",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "He kept a daily journal to practice writing.",
+      "vi": "Anh ấy giữ thói quen viết nhật ký hằng ngày để luyện viết."
+    }
+  },
+  {
+    "v1": "kneel",
+    "v2": "knelt / kneeled",
+    "v3": "knelt / kneeled",
+    "ipa": "/niːl/",
+    "meaningVi": "quỳ xuống",
+    "patternGroup": "variants",
+    "example": {
+      "en": "She knelt on the mat to tie the child's shoes.",
+      "vi": "Cô ấy quỳ xuống tấm thảm để buộc dây giày cho đứa bé."
+    }
+  },
+  {
+    "v1": "knit",
+    "v2": "knit / knitted",
+    "v3": "knit / knitted",
+    "ipa": "/nɪt/",
+    "meaningVi": "đan len, gắn kết",
+    "patternGroup": "variants",
+    "example": {
+      "en": "My grandmother knit a warm scarf for winter.",
+      "vi": "Bà tôi đã đan một chiếc khăn ấm cho mùa đông."
+    }
+  },
+  {
+    "v1": "know",
+    "v2": "knew",
+    "v3": "known",
+    "ipa": "/nəʊ/",
+    "meaningVi": "biết, quen biết",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "I have known him since we were university freshmen.",
+      "vi": "Tôi quen anh ấy từ khi chúng tôi còn là sinh viên năm nhất."
+    }
+  },
+  {
+    "v1": "lade",
+    "v2": "laded",
+    "v3": "laden / laded",
+    "ipa": "/leɪd/",
+    "meaningVi": "chất hàng, chất đầy",
+    "patternGroup": "variants",
+    "example": {
+      "en": "The fruit trees were heavily laden with ripe mangoes.",
+      "vi": "Những cây ăn quả trĩu nặng xoài chín."
+    }
+  },
+  {
+    "v1": "lay",
+    "v2": "laid",
+    "v3": "laid",
+    "ipa": "/leɪ/",
+    "meaningVi": "đặt, để, đẻ trứng",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "Please check where you laid your glasses.",
+      "vi": "Hãy xem lại bạn đã đặt kính ở đâu."
+    }
+  },
+  {
+    "v1": "lead",
+    "v2": "led",
+    "v3": "led",
+    "ipa": "/liːd/",
+    "meaningVi": "dẫn dắt, lãnh đạo",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "The guide led our group through the old town.",
+      "vi": "Hướng dẫn viên đã dẫn đoàn chúng tôi đi qua khu phố cổ."
+    }
+  },
+  {
+    "v1": "lean",
+    "v2": "leant / leaned",
+    "v3": "leant / leaned",
+    "ipa": "/liːn/",
+    "meaningVi": "dựa vào, nghiêng",
+    "patternGroup": "variants",
+    "example": {
+      "en": "He leaned his bicycle against the brick wall.",
+      "vi": "Cậu ấy dựng nghiêng chiếc xe đạp vào bức tường gạch."
+    }
+  },
+  {
+    "v1": "leap",
+    "v2": "leapt / leaped",
+    "v3": "leapt / leaped",
+    "ipa": "/liːp/",
+    "meaningVi": "nhảy vọt",
+    "patternGroup": "variants",
+    "example": {
+      "en": "The deer leapt gracefully over the wooden fence.",
+      "vi": "Chú hươu nhảy vọt qua hàng rào gỗ thật uyển chuyển."
+    }
+  },
+  {
+    "v1": "learn",
+    "v2": "learnt / learned",
+    "v3": "learnt / learned",
+    "ipa": "/lɜːn/",
+    "meaningVi": "học hỏi",
+    "patternGroup": "variants",
+    "example": {
+      "en": "We learnt five useful idioms today.",
+      "vi": "Hôm nay chúng tôi đã học được năm thành ngữ hữu ích."
+    }
+  },
+  {
+    "v1": "leave",
+    "v2": "left",
+    "v3": "left",
+    "ipa": "/liːv/",
+    "meaningVi": "rời đi, để lại",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "The train left the station five minutes ago.",
+      "vi": "Đoàn tàu đã rời ga cách đây năm phút."
+    }
+  },
+  {
+    "v1": "lend",
+    "v2": "lent",
+    "v3": "lent",
+    "ipa": "/lend/",
+    "meaningVi": "cho mượn",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "Lan kindly lent me her grammar workbook.",
+      "vi": "Lan đã tốt bụng cho tôi mượn cuốn sách bài tập ngữ pháp."
+    }
+  },
+  {
+    "v1": "let",
+    "v2": "let",
+    "v3": "let",
+    "ipa": "/let/",
+    "meaningVi": "cho phép, để cho",
+    "patternGroup": "all_same",
+    "example": {
+      "en": "My parents let me join the weekend study group.",
+      "vi": "Bố mẹ cho phép tôi tham gia nhóm học cuối tuần."
+    }
+  },
+  {
+    "v1": "lie",
+    "v2": "lay",
+    "v3": "lain",
+    "ipa": "/laɪ/",
+    "meaningVi": "nằm xuống (nghĩa nói dối: lied)",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "After the long hike, he lay down to rest.",
+      "vi": "Sau chuyến đi bộ đường dài, anh ấy nằm xuống nghỉ ngơi."
+    }
+  },
+  {
+    "v1": "light",
+    "v2": "lit / lighted",
+    "v3": "lit / lighted",
+    "ipa": "/laɪt/",
+    "meaningVi": "thắp sáng, đốt đèn",
+    "patternGroup": "variants",
+    "example": {
+      "en": "Colorful lanterns lit up the riverfront street.",
+      "vi": "Những chiếc đèn lồng rực rỡ thắp sáng con phố ven sông."
+    }
+  },
+  {
+    "v1": "lip-read",
+    "v2": "lip-read",
+    "v3": "lip-read",
+    "ipa": "/ˈlɪpriːd/",
+    "meaningVi": "đọc khẩu hình miệng",
+    "patternGroup": "all_same",
+    "example": {
+      "en": "She lip-read the speaker's words across the noisy hall.",
+      "vi": "Cô ấy đọc được khẩu hình miệng của diễn giả qua hội trường ồn ào."
+    }
+  },
+  {
+    "v1": "lose",
+    "v2": "lost",
+    "v3": "lost",
+    "ipa": "/luːz/",
+    "meaningVi": "mất, đánh mất, thua",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "Don't worry if you lost your notes; we have backups.",
+      "vi": "Đừng lo nếu bạn làm mất ghi chú; chúng ta có bản sao lưu."
+    }
+  },
+  {
+    "v1": "make",
+    "v2": "made",
+    "v3": "made",
+    "ipa": "/meɪk/",
+    "meaningVi": "làm, chế tạo, khiến cho",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "My grandmother made delicious sticky rice cakes.",
+      "vi": "Bà tôi đã làm những chiếc bánh chưng rất ngon."
+    }
+  },
+  {
+    "v1": "mean",
+    "v2": "meant",
+    "v3": "meant",
+    "ipa": "/miːn/",
+    "meaningVi": "có nghĩa là, định nói",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "I meant to call you last night, but I fell asleep.",
+      "vi": "Tối qua tôi định gọi cho bạn nhưng lại ngủ quên mất."
+    }
+  },
+  {
+    "v1": "meet",
+    "v2": "met",
+    "v3": "met",
+    "ipa": "/miːt/",
+    "meaningVi": "gặp gỡ, đáp ứng",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "We met at the library to review for the test.",
+      "vi": "Chúng tôi gặp nhau ở thư viện để ôn thi."
+    }
+  },
+  {
+    "v1": "melt",
+    "v2": "melted",
+    "v3": "melted / molten",
+    "ipa": "/melt/",
+    "meaningVi": "tan chảy, nấu chảy",
+    "patternGroup": "variants",
+    "example": {
+      "en": "The morning sun quickly melted the frost.",
+      "vi": "Ánh nắng buổi sáng nhanh chóng làm tan lớp sương giá."
+    }
+  },
+  {
+    "v1": "miscast",
+    "v2": "miscast",
+    "v3": "miscast",
+    "ipa": "/ˌmɪsˈkɑːst/",
+    "meaningVi": "phân vai sai",
+    "patternGroup": "all_same",
+    "example": {
+      "en": "Critics felt the lead actor was slightly miscast.",
+      "vi": "Giới phê bình cho rằng vai chính được phân chưa thật phù hợp."
+    }
+  },
+  {
+    "v1": "misdeal",
+    "v2": "misdealt",
+    "v3": "misdealt",
+    "ipa": "/ˌmɪsˈdiːl/",
+    "meaningVi": "chia bài nhầm, xử lý sai",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "He misdealt the cards and had to start over.",
+      "vi": "Anh ấy chia bài nhầm nên phải chia lại từ đầu."
+    }
+  },
+  {
+    "v1": "misdo",
+    "v2": "misdid",
+    "v3": "misdone",
+    "ipa": "/ˌmɪsˈduː/",
+    "meaningVi": "làm sai, làm hỏng",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "If the step is misdone, the calculation will fail.",
+      "vi": "Nếu bước đó làm sai, phép tính sẽ bị lỗi."
+    }
+  },
+  {
+    "v1": "mishear",
+    "v2": "misheard",
+    "v3": "misheard",
+    "ipa": "/ˌmɪsˈhɪər/",
+    "meaningVi": "nghe nhầm",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "Sorry, I misheard the time of the meeting.",
+      "vi": "Xin lỗi, tôi đã nghe nhầm giờ họp."
+    }
+  },
+  {
+    "v1": "mislay",
+    "v2": "mislaid",
+    "v3": "mislaid",
+    "ipa": "/ˌmɪsˈleɪ/",
+    "meaningVi": "để lạc mất, quên chỗ để",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "I seem to have mislaid my reading glasses again.",
+      "vi": "Hình như tôi lại để lạc mất kính đọc sách nữa rồi."
+    }
+  },
+  {
+    "v1": "mislead",
+    "v2": "misled",
+    "v3": "misled",
+    "ipa": "/ˌmɪsˈliːd/",
+    "meaningVi": "làm lạc hướng, lừa dối",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "The outdated sign misled many visitors.",
+      "vi": "Tấm biển chỉ dẫn cũ kỹ đã khiến nhiều du khách đi nhầm đường."
+    }
+  },
+  {
+    "v1": "misread",
+    "v2": "misread",
+    "v3": "misread",
+    "ipa": "/ˌmɪsˈriːd/",
+    "meaningVi": "đọc nhầm, hiểu sai ý",
+    "patternGroup": "all_same",
+    "example": {
+      "en": "I misread the question and answered the opposite.",
+      "vi": "Tôi đã đọc nhầm câu hỏi và trả lời ngược lại."
+    }
+  },
+  {
+    "v1": "misspell",
+    "v2": "misspelt / misspelled",
+    "v3": "misspelt / misspelled",
+    "ipa": "/ˌmɪsˈspel/",
+    "meaningVi": "viết sai chính tả",
+    "patternGroup": "variants",
+    "example": {
+      "en": "Many learners misspell 'definitely' at first.",
+      "vi": "Nhiều người học ban đầu hay viết sai chính tả từ 'definitely'."
+    }
+  },
+  {
+    "v1": "misspend",
+    "v2": "misspent",
+    "v3": "misspent",
+    "ipa": "/ˌmɪsˈspend/",
+    "meaningVi": "tiêu phí, phung phí",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "He regretted having misspent his youth.",
+      "vi": "Anh ấy hối tiếc vì đã phung phí tuổi trẻ."
+    }
+  },
+  {
+    "v1": "mistake",
+    "v2": "mistook",
+    "v3": "mistaken",
+    "ipa": "/mɪˈsteɪk/",
+    "meaningVi": "nhầm lẫn, hiểu sai",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "I mistook your umbrella for mine because they look identical.",
+      "vi": "Tôi đã nhận nhầm chiếc ô của bạn thành của tôi vì chúng giống hệt nhau."
+    }
+  },
+  {
+    "v1": "misunderstand",
+    "v2": "misunderstood",
+    "v3": "misunderstood",
+    "ipa": "/ˌmɪsʌndəˈstænd/",
+    "meaningVi": "hiểu lầm",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "She completely misunderstood my polite suggestion.",
+      "vi": "Cô ấy đã hiểu lầm hoàn toàn gợi ý lịch sự của tôi."
+    }
+  },
+  {
+    "v1": "mow",
+    "v2": "mowed",
+    "v3": "mown / mowed",
+    "ipa": "/məʊ/",
+    "meaningVi": "cắt cỏ",
+    "patternGroup": "variants",
+    "example": {
+      "en": "My dad mowed the front lawn every other Sunday.",
+      "vi": "Bố tôi cắt cỏ sân trước cứ hai tuần một lần vào Chủ nhật."
+    }
+  },
+  {
+    "v1": "offset",
+    "v2": "offset",
+    "v3": "offset",
+    "ipa": "/ˌɒfˈset/",
+    "meaningVi": "bù đắp, cân bằng",
+    "patternGroup": "all_same",
+    "example": {
+      "en": "Planting new trees helped offset the carbon emissions.",
+      "vi": "Trồng thêm cây mới giúp bù đắp lượng khí thải carbon."
+    }
+  },
+  {
+    "v1": "outbid",
+    "v2": "outbid",
+    "v3": "outbid",
+    "ipa": "/ˌaʊtˈbɪd/",
+    "meaningVi": "trả giá cao hơn",
+    "patternGroup": "all_same",
+    "example": {
+      "en": "Another collector outbid him at the last second.",
+      "vi": "Một nhà sưu tập khác đã trả giá cao hơn anh ấy ở giây cuối cùng."
+    }
+  },
+  {
+    "v1": "outdo",
+    "v2": "outdid",
+    "v3": "outdone",
+    "ipa": "/ˌaʊtˈduː/",
+    "meaningVi": "làm giỏi hơn, vượt mặt",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "The students outdid themselves in the school play.",
+      "vi": "Các học sinh đã thể hiện xuất sắc vượt mong đợi trong vở kịch trường."
+    }
+  },
+  {
+    "v1": "outfight",
+    "v2": "outfought",
+    "v3": "outfought",
+    "ipa": "/ˌaʊtˈfaɪt/",
+    "meaningVi": "chiến đấu giỏi hơn",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "The smaller team outfought the favorites in spirit.",
+      "vi": "Đội yếu hơn đã thi đấu ngoan cường hơn đội hạt giống."
+    }
+  },
+  {
+    "v1": "outfly",
+    "v2": "outflew",
+    "v3": "outflown",
+    "ipa": "/ˌaʊtˈflaɪ/",
+    "meaningVi": "bay nhanh hơn, bay xa hơn",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "The falcon easily outflew the flock of pigeons.",
+      "vi": "Con chim ưng dễ dàng bay vượt đàn bồ câu."
+    }
+  },
+  {
+    "v1": "outgrow",
+    "v2": "outgrew",
+    "v3": "outgrown",
+    "ipa": "/ˌaʊtˈɡrəʊ/",
+    "meaningVi": "lớn nhanh hơn, mặc chật, vượt khỏi",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "My little brother outgrew his winter coat in six months.",
+      "vi": "Em trai tôi đã mặc chật chiếc áo khoác mùa đông chỉ sau sáu tháng."
+    }
+  },
+  {
+    "v1": "output",
+    "v2": "output / outputted",
+    "v3": "output / outputted",
+    "ipa": "/ˈaʊtpʊt/",
+    "meaningVi": "xuất ra, sản xuất",
+    "patternGroup": "variants",
+    "example": {
+      "en": "The solar panels output clean electricity all afternoon.",
+      "vi": "Các tấm pin mặt trời đã sản xuất điện sạch suốt cả buổi chiều."
+    }
+  },
+  {
+    "v1": "outride",
+    "v2": "outrode",
+    "v3": "outridden",
+    "ipa": "/ˌaʊtˈraɪd/",
+    "meaningVi": "cưỡi/đạp xe nhanh hơn",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "She outrode the rest of the cycling club up the hill.",
+      "vi": "Cô ấy đã đạp xe vượt qua các thành viên khác khi leo dốc."
+    }
+  },
+  {
+    "v1": "outrun",
+    "v2": "outran",
+    "v3": "outrun",
+    "ipa": "/ˌaʊtˈrʌn/",
+    "meaningVi": "chạy nhanh hơn, vượt xa",
+    "patternGroup": "v1_v3_same",
+    "example": {
+      "en": "Demand for the dictionary app soon outran expectations.",
+      "vi": "Nhu cầu đối với ứng dụng từ điển nhanh chóng vượt xa kỳ vọng."
+    }
+  },
+  {
+    "v1": "outsell",
+    "v2": "outsold",
+    "v3": "outsold",
+    "ipa": "/ˌaʊtˈsel/",
+    "meaningVi": "bán chạy hơn",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "The pocket edition outsold the hardcover version.",
+      "vi": "Ấn bản bỏ túi bán chạy hơn bản bìa cứng."
+    }
+  },
+  {
+    "v1": "outshine",
+    "v2": "outshone",
+    "v3": "outshone",
+    "ipa": "/ˌaʊtˈʃaɪn/",
+    "meaningVi": "tỏa sáng hơn, làm lu mờ",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "Her clarity outshone every other presentation.",
+      "vi": "Sự mạch lạc của cô ấy nổi bật hơn hẳn mọi bài thuyết trình khác."
+    }
+  },
+  {
+    "v1": "outspeak",
+    "v2": "outspoke",
+    "v3": "outspoken",
+    "ipa": "/ˌaʊtˈspiːk/",
+    "meaningVi": "nói trội hơn, phát biểu thẳng",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "She outspoke the panel on student welfare.",
+      "vi": "Cô ấy phát biểu thẳng thắn hơn cả ban hội đồng về phúc lợi sinh viên."
+    }
+  },
+  {
+    "v1": "outspend",
+    "v2": "outspent",
+    "v3": "outspent",
+    "ipa": "/ˌaʊtˈspend/",
+    "meaningVi": "chi tiêu nhiều hơn",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "Small cafes cannot outspend major chains on ads.",
+      "vi": "Các quán cà phê nhỏ khó chi nhiều tiền quảng cáo bằng chuỗi lớn."
+    }
+  },
+  {
+    "v1": "outswim",
+    "v2": "outswam",
+    "v3": "outswum",
+    "ipa": "/ˌaʊtˈswɪm/",
+    "meaningVi": "bơi nhanh hơn, bơi xa hơn",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "She outswam everyone in the 200-meter freestyle.",
+      "vi": "Cô ấy bơi nhanh hơn tất cả mọi người ở cự ly 200m tự do."
+    }
+  },
+  {
+    "v1": "outthink",
+    "v2": "outthought",
+    "v3": "outthought",
+    "ipa": "/ˌaʊtˈθɪŋk/",
+    "meaningVi": "suy nghĩ sắc sảo hơn",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "The chess champion outthought his opponent in twenty moves.",
+      "vi": "Nhà vô địch cờ vua đã tính nước sâu hơn đối thủ trong hai mươi nước đi."
+    }
+  },
+  {
+    "v1": "outwrite",
+    "v2": "outwrote",
+    "v3": "outwritten",
+    "ipa": "/ˌaʊtˈraɪt/",
+    "meaningVi": "viết hay hơn, viết nhanh hơn",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "The young journalist outwrote several veteran columnists.",
+      "vi": "Nhà báo trẻ viết sắc sảo hơn nhiều cây bút kỳ cựu."
+    }
+  },
+  {
+    "v1": "overbuild",
+    "v2": "overbuilt",
+    "v3": "overbuilt",
+    "ipa": "/ˌəʊvəˈbɪld/",
+    "meaningVi": "xây dựng quá mức cần thiết",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "Developers overbuilt hotels along the quiet coast.",
+      "vi": "Các nhà đầu tư đã xây quá nhiều khách sạn dọc bờ biển yên tĩnh."
+    }
+  },
+  {
+    "v1": "overcast",
+    "v2": "overcast",
+    "v3": "overcast",
+    "ipa": "/ˌəʊvəˈkɑːst/",
+    "meaningVi": "che phủ u ám, vắt sổ",
+    "patternGroup": "all_same",
+    "example": {
+      "en": "Heavy gray clouds overcast the sky before noon.",
+      "vi": "Mây xám dày đặc phủ kín bầu trời trước buổi trưa."
+    }
+  },
+  {
+    "v1": "overcome",
+    "v2": "overcame",
+    "v3": "overcome",
+    "ipa": "/ˌəʊvəˈkʌm/",
+    "meaningVi": "vượt qua, khắc phục",
+    "patternGroup": "v1_v3_same",
+    "example": {
+      "en": "She overcame stage fright by practicing every morning.",
+      "vi": "Cô ấy đã vượt qua nỗi sợ sân khấu nhờ luyện tập mỗi sáng."
+    }
+  },
+  {
+    "v1": "overdo",
+    "v2": "overdid",
+    "v3": "overdone",
+    "ipa": "/ˌəʊvəˈduː/",
+    "meaningVi": "làm quá đà, nấu quá chín",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "I overdid the workout yesterday and feel sore today.",
+      "vi": "Hôm qua tôi tập quá sức nên hôm nay thấy đau nhức."
+    }
+  },
+  {
+    "v1": "overdraw",
+    "v2": "overdrew",
+    "v3": "overdrawn",
+    "ipa": "/ˌəʊvəˈdrɔː/",
+    "meaningVi": "rút quá số dư, phóng đại",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "He accidentally overdrew his bank account last month.",
+      "vi": "Tháng trước anh ấy vô tình rút quá số dư tài khoản."
+    }
+  },
+  {
+    "v1": "overeat",
+    "v2": "overate",
+    "v3": "overeaten",
+    "ipa": "/ˌəʊvərˈiːt/",
+    "meaningVi": "ăn quá no, ăn quá mức",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "Everyone overate at the traditional Tet feast.",
+      "vi": "Mọi người đều ăn quá no trong bữa tiệc Tết truyền thống."
+    }
+  },
+  {
+    "v1": "overfeed",
+    "v2": "overfed",
+    "v3": "overfed",
+    "ipa": "/ˌəʊvəˈfiːd/",
+    "meaningVi": "cho ăn quá mức",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "Never overfeed goldfish; small portions keep the water clean.",
+      "vi": "Đừng cho cá vàng ăn quá nhiều; khẩu phần nhỏ giúp nước sạch hơn."
+    }
+  },
+  {
+    "v1": "overfly",
+    "v2": "overflew",
+    "v3": "overflown",
+    "ipa": "/ˌəʊvəˈflaɪ/",
+    "meaningVi": "bay qua bên trên",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "The research aircraft overflew the river delta.",
+      "vi": "Máy bay nghiên cứu đã bay qua vùng đồng bằng sông."
+    }
+  },
+  {
+    "v1": "overgrow",
+    "v2": "overgrew",
+    "v3": "overgrown",
+    "ipa": "/ˌəʊvəˈɡrəʊ/",
+    "meaningVi": "mọc um tùm, lớn quá cỡ",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "Weeds soon overgrew the abandoned garden path.",
+      "vi": "Cỏ dại nhanh chóng mọc um tùm khắp lối đi khu vườn bỏ hoang."
+    }
+  },
+  {
+    "v1": "overhang",
+    "v2": "overhung",
+    "v3": "overhung",
+    "ipa": "/ˌəʊvəˈhæŋ/",
+    "meaningVi": "nhô ra, treo lơ lửng phía trên",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "Bamboo branches overhung the peaceful village stream.",
+      "vi": "Những cành tre rủ bóng nhô ra trên con suối làng yên bình."
+    }
+  },
+  {
+    "v1": "overhear",
+    "v2": "overheard",
+    "v3": "overheard",
+    "ipa": "/ˌəʊvəˈhɪər/",
+    "meaningVi": "nghe lỏm, tình cờ nghe thấy",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "I overheard two tourists praising Vietnamese coffee.",
+      "vi": "Tôi tình cờ nghe thấy hai du khách khen ngợi cà phê Việt Nam."
+    }
+  },
+  {
+    "v1": "overlay",
+    "v2": "overlaid",
+    "v3": "overlaid",
+    "ipa": "/ˌəʊvəˈleɪ/",
+    "meaningVi": "phủ lên, dát lên",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "The craftsman overlaid the tray with thin lacquer.",
+      "vi": "Người thợ thủ công đã phủ một lớp sơn mài mỏng lên chiếc khay."
+    }
+  },
+  {
+    "v1": "overpay",
+    "v2": "overpaid",
+    "v3": "overpaid",
+    "ipa": "/ˌəʊvəˈpeɪ/",
+    "meaningVi": "trả quá cao, trả thừa",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "I realized I had overpaid for the souvenir.",
+      "vi": "Tôi nhận ra mình đã trả giá quá đắt cho món quà lưu niệm."
+    }
+  },
+  {
+    "v1": "override",
+    "v2": "overrode",
+    "v3": "overridden",
+    "ipa": "/ˌəʊvəˈraɪd/",
+    "meaningVi": "gạt bỏ, ghi đè, lấn át",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "The safety switch overrode the manual setting.",
+      "vi": "Công tắc an toàn đã ghi đè thiết lập thủ công."
+    }
+  },
+  {
+    "v1": "overrun",
+    "v2": "overran",
+    "v3": "overrun",
+    "ipa": "/ˌəʊvəˈrʌn/",
+    "meaningVi": "tràn ngập, chạy quá giờ/hạn",
+    "patternGroup": "v1_v3_same",
+    "example": {
+      "en": "The workshop overran by fifteen minutes due to Q&A.",
+      "vi": "Buổi hội thảo kéo dài quá giờ mười lăm phút do phần hỏi đáp."
+    }
+  },
+  {
+    "v1": "oversee",
+    "v2": "oversaw",
+    "v3": "overseen",
+    "ipa": "/ˌəʊvəˈsiː/",
+    "meaningVi": "giám sát, trông nom",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "She oversaw the translation of forty bilingual stories.",
+      "vi": "Cô ấy phụ trách giám sát việc biên dịch bốn mươi truyện song ngữ."
+    }
+  },
+  {
+    "v1": "oversell",
+    "v2": "oversold",
+    "v3": "oversold",
+    "ipa": "/ˌəʊvəˈsel/",
+    "meaningVi": "bán quá số lượng, thổi phồng",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "The airline accidentally oversold seats on the morning flight.",
+      "vi": "Hãng hàng không vô tình bán quá số ghế trên chuyến bay sáng."
+    }
+  },
+  {
+    "v1": "overshoot",
+    "v2": "overshot",
+    "v3": "overshot",
+    "ipa": "/ˌəʊvəˈʃuːt/",
+    "meaningVi": "vượt lố, bắn quá đích",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "The cyclist overshot the turn and had to double back.",
+      "vi": "Người đi xe đạp đã đi quá khúc rẽ và phải quay lại."
+    }
+  },
+  {
+    "v1": "oversleep",
+    "v2": "overslept",
+    "v3": "overslept",
+    "ipa": "/ˌəʊvəˈsliːp/",
+    "meaningVi": "ngủ quên, ngủ quá giờ",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "I overslept because my alarm battery died.",
+      "vi": "Tôi ngủ quên vì pin đồng hồ báo thức bị hết."
+    }
+  },
+  {
+    "v1": "overspend",
+    "v2": "overspent",
+    "v3": "overspent",
+    "ipa": "/ˌəʊvəˈspend/",
+    "meaningVi": "chi tiêu quá tay",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "He overspent on new gadgets and ran short of savings.",
+      "vi": "Anh ấy chi tiêu quá tay vào đồ công nghệ nên hụt tiền tiết kiệm."
+    }
+  },
+  {
+    "v1": "overtake",
+    "v2": "overtook",
+    "v3": "overtaken",
+    "ipa": "/ˌəʊvəˈteɪk/",
+    "meaningVi": "vượt lên, đuổi kịp",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "The green car safely overtook the slow truck.",
+      "vi": "Chiếc xe màu xanh đã vượt qua chiếc xe tải chậm một cách an toàn."
+    }
+  },
+  {
+    "v1": "overthink",
+    "v2": "overthought",
+    "v3": "overthought",
+    "ipa": "/ˌəʊvəˈθɪŋk/",
+    "meaningVi": "suy nghĩ quá nhiều",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "Don't overthink simple everyday conversations.",
+      "vi": "Đừng suy nghĩ quá phức tạp về những cuộc trò chuyện đơn giản hằng ngày."
+    }
+  },
+  {
+    "v1": "overthrow",
+    "v2": "overthrew",
+    "v3": "overthrown",
+    "ipa": "/ˌəʊvəˈθrəʊ/",
+    "meaningVi": "lật đổ, đánh đổ",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "The rebels overthrew the corrupt governor.",
+      "vi": "Phe nổi dậy đã lật đổ viên thống đốc tham nhũng."
+    }
+  },
+  {
+    "v1": "overwrite",
+    "v2": "overwrote",
+    "v3": "overwritten",
+    "ipa": "/ˌəʊvəˈraɪt/",
+    "meaningVi": "ghi đè, viết dài dòng",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "The update overwrote the outdated configuration file.",
+      "vi": "Bản cập nhật đã ghi đè lên tệp cấu hình cũ."
+    }
+  },
+  {
+    "v1": "partake",
+    "v2": "partook",
+    "v3": "partaken",
+    "ipa": "/pɑːˈteɪk/",
+    "meaningVi": "tham gia, chia sẻ, dùng chung",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "All guests partook of the warm harvest meal.",
+      "vi": "Mọi vị khách đều cùng chung vui bữa cơm mùa gặt ấm áp."
+    }
+  },
+  {
+    "v1": "pay",
+    "v2": "paid",
+    "v3": "paid",
+    "ipa": "/peɪ/",
+    "meaningVi": "trả tiền, thanh toán",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "She paid for the dictionaries in cash.",
+      "vi": "Cô ấy đã trả tiền mặt cho những cuốn từ điển."
+    }
+  },
+  {
+    "v1": "plead",
+    "v2": "pled / pleaded",
+    "v3": "pled / pleaded",
+    "ipa": "/pliːd/",
+    "meaningVi": "bào chữa, khẩn nài",
+    "patternGroup": "variants",
+    "example": {
+      "en": "He pleaded for one more chance to submit the form.",
+      "vi": "Anh ấy khẩn nài thêm một cơ hội để nộp biểu mẫu."
+    }
+  },
+  {
+    "v1": "prebuild",
+    "v2": "prebuilt",
+    "v3": "prebuilt",
+    "ipa": "/ˌpriːˈbɪld/",
+    "meaningVi": "xây sẵn, dựng sẵn",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "They prebuilt the offline word index to speed up search.",
+      "vi": "Họ đã dựng sẵn chỉ mục từ vựng offline để tăng tốc tìm kiếm."
+    }
+  },
+  {
+    "v1": "prepay",
+    "v2": "prepaid",
+    "v3": "prepaid",
+    "ipa": "/ˌpriːˈpeɪ/",
+    "meaningVi": "trả tiền trước",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "She prepaid the annual library membership online.",
+      "vi": "Cô ấy đã thanh toán trước phí thẻ thư viện cả năm."
+    }
+  },
+  {
+    "v1": "preset",
+    "v2": "preset",
+    "v3": "preset",
+    "ipa": "/ˌpriːˈset/",
+    "meaningVi": "cài đặt sẵn",
+    "patternGroup": "all_same",
+    "example": {
+      "en": "I preset the alarm for 6 a.m. every weekday.",
+      "vi": "Tôi đặt sẵn báo thức lúc 6 giờ sáng mỗi ngày trong tuần."
+    }
+  },
+  {
+    "v1": "proofread",
+    "v2": "proofread",
+    "v3": "proofread",
+    "ipa": "/ˈpruːfriːd/",
+    "meaningVi": "đọc soát lỗi bản in/văn bản",
+    "patternGroup": "all_same",
+    "example": {
+      "en": "Please proofread your essay before handing it in.",
+      "vi": "Hãy đọc soát lỗi bài luận trước khi nộp nhé."
+    }
+  },
+  {
+    "v1": "prove",
+    "v2": "proved",
+    "v3": "proven / proved",
+    "ipa": "/pruːv/",
+    "meaningVi": "chứng minh",
+    "patternGroup": "variants",
+    "example": {
+      "en": "Daily practice proved to be the fastest way to improve.",
+      "vi": "Việc luyện tập hằng ngày đã chứng tỏ là cách tiến bộ nhanh nhất."
+    }
+  },
+  {
+    "v1": "put",
+    "v2": "put",
+    "v3": "put",
+    "ipa": "/pʊt/",
+    "meaningVi": "đặt, để",
+    "patternGroup": "all_same",
+    "example": {
+      "en": "He put the dictionary back on the wooden shelf.",
+      "vi": "Anh ấy đặt cuốn từ điển trở lại kệ gỗ."
+    }
+  },
+  {
+    "v1": "quick-freeze",
+    "v2": "quick-froze",
+    "v3": "quick-frozen",
+    "ipa": "/ˌkwɪk ˈfriːz/",
+    "meaningVi": "cấp đông nhanh",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "The factory quick-froze the seafood right after harvest.",
+      "vi": "Nhà máy đã cấp đông nhanh hải sản ngay sau khi thu hoạch."
+    }
+  },
+  {
+    "v1": "quit",
+    "v2": "quit",
+    "v3": "quit",
+    "ipa": "/kwɪt/",
+    "meaningVi": "từ bỏ, nghỉ việc, thoát",
+    "patternGroup": "all_same",
+    "example": {
+      "en": "She quit her stressful commute to work closer to home.",
+      "vi": "Cô ấy nghỉ việc xa nhà để làm việc gần gia đình hơn."
+    }
+  },
+  {
+    "v1": "read",
+    "v2": "read",
+    "v3": "read",
+    "ipa": "/riːd/",
+    "meaningVi": "đọc",
+    "patternGroup": "all_same",
+    "example": {
+      "en": "I read two short bilingual articles last night.",
+      "vi": "Tối qua tôi đã đọc hai bài báo song ngữ ngắn."
+    }
+  },
+  {
+    "v1": "rebind",
+    "v2": "rebound",
+    "v3": "rebound",
+    "ipa": "/ˌriːˈbaɪnd/",
+    "meaningVi": "đóng gáy sách lại, buộc lại",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "The library rebound the worn-out dictionary.",
+      "vi": "Thư viện đã đóng gáy lại cuốn từ điển bị sờn cũ."
+    }
+  },
+  {
+    "v1": "rebroadcast",
+    "v2": "rebroadcast",
+    "v3": "rebroadcast",
+    "ipa": "/ˌriːˈbrɔːdkɑːst/",
+    "meaningVi": "phát sóng lại",
+    "patternGroup": "all_same",
+    "example": {
+      "en": "The channel rebroadcast the science special on Sunday.",
+      "vi": "Kênh truyền hình phát sóng lại chương trình khoa học đặc biệt vào Chủ nhật."
+    }
+  },
+  {
+    "v1": "rebuild",
+    "v2": "rebuilt",
+    "v3": "rebuilt",
+    "ipa": "/ˌriːˈbɪld/",
+    "meaningVi": "xây dựng lại",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "Neighbors rebuilt the wooden footbridge together.",
+      "vi": "Hàng xóm đã cùng nhau xây dựng lại cây cầu gỗ."
+    }
+  },
+  {
+    "v1": "recast",
+    "v2": "recast",
+    "v3": "recast",
+    "ipa": "/ˌriːˈkɑːst/",
+    "meaningVi": "đúc lại, viết lại, phân vai lại",
+    "patternGroup": "all_same",
+    "example": {
+      "en": "She recast the paragraph in simpler English.",
+      "vi": "Cô ấy viết lại đoạn văn bằng tiếng Anh đơn giản hơn."
+    }
+  },
+  {
+    "v1": "recut",
+    "v2": "recut",
+    "v3": "recut",
+    "ipa": "/ˌriːˈkʌt/",
+    "meaningVi": "cắt lại, biên tập lại",
+    "patternGroup": "all_same",
+    "example": {
+      "en": "The director recut the final scene for clarity.",
+      "vi": "Đạo diễn đã cắt dựng lại cảnh cuối cho rõ ràng hơn."
+    }
+  },
+  {
+    "v1": "redeal",
+    "v2": "redealt",
+    "v3": "redealt",
+    "ipa": "/ˌriːˈdiːl/",
+    "meaningVi": "chia bài lại, phân bổ lại",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "They redealt the deck for a fresh round.",
+      "vi": "Họ chia lại bộ bài cho một ván mới."
+    }
+  },
+  {
+    "v1": "redo",
+    "v2": "redid",
+    "v3": "redone",
+    "ipa": "/ˌriːˈduː/",
+    "meaningVi": "làm lại",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "He redid the messy diagram cleanly.",
+      "vi": "Cậu ấy đã vẽ lại sơ đồ rối mắt cho sạch đẹp hơn."
+    }
+  },
+  {
+    "v1": "redraw",
+    "v2": "redrew",
+    "v3": "redrawn",
+    "ipa": "/ˌriːˈdrɔː/",
+    "meaningVi": "vẽ lại, vạch lại",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "City planners redrew the bus routes this autumn.",
+      "vi": "Các nhà quy hoạch đã vạch lại tuyến xe buýt vào mùa thu này."
+    }
+  },
+  {
+    "v1": "refit",
+    "v2": "refit / refitted",
+    "v3": "refit / refitted",
+    "ipa": "/ˌriːˈfɪt/",
+    "meaningVi": "lắp lại, trang bị lại",
+    "patternGroup": "variants",
+    "example": {
+      "en": "Workers refitted the study room with quiet lamps.",
+      "vi": "Các thợ đã lắp lại hệ thống đèn dịu mắt cho phòng học."
+    }
+  },
+  {
+    "v1": "regrow",
+    "v2": "regrew",
+    "v3": "regrown",
+    "ipa": "/ˌriːˈɡrəʊ/",
+    "meaningVi": "mọc lại, trồng lại",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "The pruned mint plant regrew fresh leaves within two weeks.",
+      "vi": "Cây bạc hà sau khi tỉa đã mọc lại lá non chỉ trong hai tuần."
+    }
+  },
+  {
+    "v1": "rehang",
+    "v2": "rehung",
+    "v3": "rehung",
+    "ipa": "/ˌriːˈhæŋ/",
+    "meaningVi": "treo lại",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "We rehung the framed painting slightly higher.",
+      "vi": "Chúng tôi treo lại bức tranh đóng khung cao hơn một chút."
+    }
+  },
+  {
+    "v1": "rehear",
+    "v2": "reheard",
+    "v3": "reheard",
+    "ipa": "/ˌriːˈhɪər/",
+    "meaningVi": "nghe lại, xét xử lại",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "The panel reheard the student's appeal on Friday.",
+      "vi": "Hội đồng đã nghe lại đơn trình bày của sinh viên vào thứ Sáu."
+    }
+  },
+  {
+    "v1": "relearn",
+    "v2": "relearnt / relearned",
+    "v3": "relearnt / relearned",
+    "ipa": "/ˌriːˈlɜːn/",
+    "meaningVi": "học lại",
+    "patternGroup": "variants",
+    "example": {
+      "en": "She relearnt basic phonetics to fix old habits.",
+      "vi": "Cô ấy học lại ngữ âm cơ bản để sửa các thói quen cũ."
+    }
+  },
+  {
+    "v1": "relight",
+    "v2": "relit / relighted",
+    "v3": "relit / relighted",
+    "ipa": "/ˌriːˈlaɪt/",
+    "meaningVi": "thắp sáng lại, nhóm lại",
+    "patternGroup": "variants",
+    "example": {
+      "en": "The breeze blew out the candle, so I relit it.",
+      "vi": "Cơn gió thổi tắt ngọn nến nên tôi thắp lại."
+    }
+  },
+  {
+    "v1": "remake",
+    "v2": "remade",
+    "v3": "remade",
+    "ipa": "/ˌriːˈmeɪk/",
+    "meaningVi": "làm lại, dựng lại",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "The studio remade the classic animated film.",
+      "vi": "Xưởng phim đã dựng lại bộ phim hoạt hình kinh điển."
+    }
+  },
+  {
+    "v1": "rend",
+    "v2": "rent",
+    "v3": "rent",
+    "ipa": "/rend/",
+    "meaningVi": "xé toạc, làm tan nát",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "A sudden thunderclap rent the night silence.",
+      "vi": "Tiếng sấm bất ngờ xé tan màn đêm tĩnh lặng."
+    }
+  },
+  {
+    "v1": "repay",
+    "v2": "repaid",
+    "v3": "repaid",
+    "ipa": "/rɪˈpeɪ/",
+    "meaningVi": "trả lại tiền, đền đáp",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "He repaid the loan two months ahead of schedule.",
+      "vi": "Anh ấy đã trả hết khoản vay sớm hơn hai tháng."
+    }
+  },
+  {
+    "v1": "reread",
+    "v2": "reread",
+    "v3": "reread",
+    "ipa": "/ˌriːˈriːd/",
+    "meaningVi": "đọc lại",
+    "patternGroup": "all_same",
+    "example": {
+      "en": "I reread the grammar notes before the quiz.",
+      "vi": "Tôi đọc lại phần ghi chú ngữ pháp trước bài kiểm tra."
+    }
+  },
+  {
+    "v1": "rerun",
+    "v2": "reran",
+    "v3": "rerun",
+    "ipa": "/ˌriːˈrʌn/",
+    "meaningVi": "chạy lại, chiếu lại",
+    "patternGroup": "v1_v3_same",
+    "example": {
+      "en": "The developer reran all unit tests after the fix.",
+      "vi": "Lập trình viên chạy lại toàn bộ bài kiểm thử sau khi sửa lỗi."
+    }
+  },
+  {
+    "v1": "resell",
+    "v2": "resold",
+    "v3": "resold",
+    "ipa": "/ˌriːˈsel/",
+    "meaningVi": "bán lại",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "She resold her old textbooks to younger students.",
+      "vi": "Cô ấy bán lại sách giáo khoa cũ cho các bạn khóa dưới."
+    }
+  },
+  {
+    "v1": "resend",
+    "v2": "resent",
+    "v3": "resent",
+    "ipa": "/ˌriːˈsend/",
+    "meaningVi": "gửi lại",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "Could you check if they resent the confirmation link?",
+      "vi": "Bạn kiểm tra giúp xem họ đã gửi lại liên kết xác nhận chưa?"
+    }
+  },
+  {
+    "v1": "reset",
+    "v2": "reset",
+    "v3": "reset",
+    "ipa": "/ˌriːˈset/",
+    "meaningVi": "đặt lại, thiết lập lại",
+    "patternGroup": "all_same",
+    "example": {
+      "en": "I reset the quiz timer and tried again.",
+      "vi": "Tôi đặt lại bộ đếm giờ làm bài và thử lại."
+    }
+  },
+  {
+    "v1": "resew",
+    "v2": "resewed",
+    "v3": "resewn / resewed",
+    "ipa": "/ˌriːˈsəʊ/",
+    "meaningVi": "khâu lại, may lại",
+    "patternGroup": "variants",
+    "example": {
+      "en": "She resewed the loose button onto her jacket.",
+      "vi": "Cô ấy khâu lại chiếc cúc bị lỏng trên áo khoác."
+    }
+  },
+  {
+    "v1": "retake",
+    "v2": "retook",
+    "v3": "retaken",
+    "ipa": "/ˌriːˈteɪk/",
+    "meaningVi": "thi lại, lấy lại",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "He retook the placement test and got a higher score.",
+      "vi": "Cậu ấy thi lại bài xếp lớp và đạt điểm cao hơn."
+    }
+  },
+  {
+    "v1": "reteach",
+    "v2": "retaught",
+    "v3": "retaught",
+    "ipa": "/ˌriːˈtiːtʃ/",
+    "meaningVi": "dạy lại",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "The tutor retaught passive voice using clearer charts.",
+      "vi": "Gia sư dạy lại câu bị động bằng sơ đồ dễ hiểu hơn."
+    }
+  },
+  {
+    "v1": "retell",
+    "v2": "retold",
+    "v3": "retold",
+    "ipa": "/ˌriːˈtel/",
+    "meaningVi": "kể lại",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "The grandfather retold folk tales to his grandchildren.",
+      "vi": "Ông nội kể lại những câu chuyện cổ tích cho các cháu nghe."
+    }
+  },
+  {
+    "v1": "rethink",
+    "v2": "rethought",
+    "v3": "rethought",
+    "ipa": "/ˌriːˈθɪŋk/",
+    "meaningVi": "suy nghĩ lại, cân nhắc lại",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "We rethought our study schedule to fit morning reading.",
+      "vi": "Chúng tôi sắp xếp lại lịch học để chừa thời gian đọc buổi sáng."
+    }
+  },
+  {
+    "v1": "retread",
+    "v2": "retrod",
+    "v3": "retrodden",
+    "ipa": "/ˌriːˈtred/",
+    "meaningVi": "đi lại lối cũ, đắp lại lốp",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "The hikers retrod the mountain trail at sunrise.",
+      "vi": "Nhóm leo núi đi lại con đường mòn trên núi lúc bình minh."
+    }
+  },
+  {
+    "v1": "rewind",
+    "v2": "rewound",
+    "v3": "rewound",
+    "ipa": "/ˌriːˈwaɪnd/",
+    "meaningVi": "tua lại",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "I rewound the audio track to catch the pronunciation.",
+      "vi": "Tôi tua lại đoạn âm thanh để nghe kỹ cách phát âm."
+    }
+  },
+  {
+    "v1": "rewrite",
+    "v2": "rewrote",
+    "v3": "rewritten",
+    "ipa": "/ˌriːˈraɪt/",
+    "meaningVi": "viết lại",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "She rewrote the conclusion to make it more concise.",
+      "vi": "Cô ấy viết lại phần kết cho súc tích hơn."
+    }
+  },
+  {
+    "v1": "rid",
+    "v2": "rid",
+    "v3": "rid",
+    "ipa": "/rɪd/",
+    "meaningVi": "giải thoát, loại bỏ",
+    "patternGroup": "all_same",
+    "example": {
+      "en": "The tidy layout rid the screen of distractions.",
+      "vi": "Bố cục gọn gàng giúp màn hình loại bỏ những chi tiết gây xao nhãng."
+    }
+  },
+  {
+    "v1": "ride",
+    "v2": "rode",
+    "v3": "ridden",
+    "ipa": "/raɪd/",
+    "meaningVi": "cưỡi, đạp xe, đi xe",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "Every afternoon they rode bicycles along the river path.",
+      "vi": "Mỗi buổi chiều họ đạp xe dọc theo con đường ven sông."
+    }
+  },
+  {
+    "v1": "ring",
+    "v2": "rang",
+    "v3": "rung",
+    "ipa": "/rɪŋ/",
+    "meaningVi": "rung chuông, gọi điện",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "The school bell rang just as we finished.",
+      "vi": "Chuông trường reo đúng lúc chúng tôi vừa làm xong."
+    }
+  },
+  {
+    "v1": "rise",
+    "v2": "rose",
+    "v3": "risen",
+    "ipa": "/raɪz/",
+    "meaningVi": "mọc lên, tăng lên, đứng dậy",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "Morning mist rose gently above the rice fields.",
+      "vi": "Sương sớm nhẹ nhàng bay lên trên những cánh đồng lúa."
+    }
+  },
+  {
+    "v1": "roughcast",
+    "v2": "roughcast",
+    "v3": "roughcast",
+    "ipa": "/ˈrʌfkɑːst/",
+    "meaningVi": "trát nhám, phác thảo thô",
+    "patternGroup": "all_same",
+    "example": {
+      "en": "Builders roughcast the outer wall before painting.",
+      "vi": "Thợ xây trát nhám bức tường ngoài trước khi sơn."
+    }
+  },
+  {
+    "v1": "run",
+    "v2": "ran",
+    "v3": "run",
+    "ipa": "/rʌn/",
+    "meaningVi": "chạy, vận hành",
+    "patternGroup": "v1_v3_same",
+    "example": {
+      "en": "She ran five kilometers around the park before breakfast.",
+      "vi": "Cô ấy chạy năm cây số quanh công viên trước bữa sáng."
+    }
+  },
+  {
+    "v1": "saw",
+    "v2": "sawed",
+    "v3": "sawn / sawed",
+    "ipa": "/sɔː/",
+    "meaningVi": "cưa",
+    "patternGroup": "variants",
+    "example": {
+      "en": "The carpenter sawed the pine plank to size.",
+      "vi": "Người thợ mộc đã cưa tấm gỗ thông đúng kích thước."
+    }
+  },
+  {
+    "v1": "say",
+    "v2": "said",
+    "v3": "said",
+    "ipa": "/seɪ/",
+    "meaningVi": "nói",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "He said that consistency matters more than speed.",
+      "vi": "Anh ấy nói rằng sự kiên trì quan trọng hơn tốc độ."
+    }
+  },
+  {
+    "v1": "see",
+    "v2": "saw",
+    "v3": "seen",
+    "ipa": "/siː/",
+    "meaningVi": "nhìn thấy, hiểu",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "Have you seen the new pronunciation chart?",
+      "vi": "Bạn đã xem bảng phiên âm mới chưa?"
+    }
+  },
+  {
+    "v1": "seek",
+    "v2": "sought",
+    "v3": "sought",
+    "ipa": "/siːk/",
+    "meaningVi": "tìm kiếm",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "Travelers sought shelter under the old banyan tree.",
+      "vi": "Người qua đường tìm chỗ trú mưa dưới gốc cây đa cổ thụ."
+    }
+  },
+  {
+    "v1": "sell",
+    "v2": "sold",
+    "v3": "sold",
+    "ipa": "/sel/",
+    "meaningVi": "bán",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "The street stall sold fresh iced matcha all summer.",
+      "vi": "Quán nhỏ bên đường bán trà sữa matcha suốt cả mùa hè."
+    }
+  },
+  {
+    "v1": "send",
+    "v2": "sent",
+    "v3": "sent",
+    "ipa": "/send/",
+    "meaningVi": "gửi đi",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "I sent the bilingual notes to my study partner.",
+      "vi": "Tôi đã gửi bản ghi chú song ngữ cho bạn học cùng."
+    }
+  },
+  {
+    "v1": "set",
+    "v2": "set",
+    "v3": "set",
+    "ipa": "/set/",
+    "meaningVi": "đặt, thiết lập, lặn (mặt trời)",
+    "patternGroup": "all_same",
+    "example": {
+      "en": "She set a daily goal of twenty review cards.",
+      "vi": "Cô ấy đặt mục tiêu ôn hai mươi thẻ mỗi ngày."
+    }
+  },
+  {
+    "v1": "sew",
+    "v2": "sewed",
+    "v3": "sewn / sewed",
+    "ipa": "/səʊ/",
+    "meaningVi": "may vá",
+    "patternGroup": "variants",
+    "example": {
+      "en": "My mother sewed a pocket onto the canvas tote bag.",
+      "vi": "Mẹ tôi đã may thêm một ngăn túi vào chiếc túi vải bố."
+    }
+  },
+  {
+    "v1": "shake",
+    "v2": "shook",
+    "v3": "shaken",
+    "ipa": "/ʃeɪk/",
+    "meaningVi": "lắc, rung, bắt tay",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "The two teammates shook hands warmly after the match.",
+      "vi": "Hai đồng đội bắt tay nhau thân thiện sau trận đấu."
+    }
+  },
+  {
+    "v1": "shave",
+    "v2": "shaved",
+    "v3": "shaved / shaven",
+    "ipa": "/ʃeɪv/",
+    "meaningVi": "cạo râu, bào mỏng",
+    "patternGroup": "variants",
+    "example": {
+      "en": "He shaved quickly before heading to the office.",
+      "vi": "Anh ấy cạo râu nhanh trước khi tới văn phòng."
+    }
+  },
+  {
+    "v1": "shear",
+    "v2": "sheared",
+    "v3": "shorn / sheared",
+    "ipa": "/ʃɪər/",
+    "meaningVi": "xén lông (cừu), cắt tỉa",
+    "patternGroup": "variants",
+    "example": {
+      "en": "Farmers sheared the sheep in early spring.",
+      "vi": "Nông dân xén lông cừu vào đầu mùa xuân."
+    }
+  },
+  {
+    "v1": "shed",
+    "v2": "shed",
+    "v3": "shed",
+    "ipa": "/ʃed/",
+    "meaningVi": "rơi, rụng, trút bỏ",
+    "patternGroup": "all_same",
+    "example": {
+      "en": "The trees shed their dry leaves in late autumn.",
+      "vi": "Cây cối rụng lá khô vào cuối thu."
+    }
+  },
+  {
+    "v1": "shine",
+    "v2": "shone",
+    "v3": "shone",
+    "ipa": "/ʃaɪn/",
+    "meaningVi": "chiếu sáng, tỏa sáng (đánh bóng: shined)",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "Warm sunlight shone through the classroom window.",
+      "vi": "Ánh nắng ấm áp chiếu qua khung cửa sổ lớp học."
+    }
+  },
+  {
+    "v1": "shoe",
+    "v2": "shod",
+    "v3": "shod",
+    "ipa": "/ʃuː/",
+    "meaningVi": "đóng móng ngựa, mang giày",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "The blacksmith shod the workhorse carefully.",
+      "vi": "Người thợ rèn đóng móng cho con ngựa thồ rất cẩn thận."
+    }
+  },
+  {
+    "v1": "shoot",
+    "v2": "shot",
+    "v3": "shot",
+    "ipa": "/ʃuːt/",
+    "meaningVi": "bắn, quay phim, chụp nhanh",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "They shot a short travel video in Hoi An.",
+      "vi": "Họ đã quay một đoạn video du lịch ngắn ở Hội An."
+    }
+  },
+  {
+    "v1": "show",
+    "v2": "showed",
+    "v3": "shown / showed",
+    "ipa": "/ʃəʊ/",
+    "meaningVi": "cho xem, chỉ ra",
+    "patternGroup": "variants",
+    "example": {
+      "en": "The teacher showed us how to link sounds smoothly.",
+      "vi": "Cô giáo đã chỉ cho chúng tôi cách nối âm mượt mà."
+    }
+  },
+  {
+    "v1": "shrink",
+    "v2": "shrank",
+    "v3": "shrunk",
+    "ipa": "/ʃrɪŋk/",
+    "meaningVi": "co lại, thu hẹp",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "The wool sweater shrank because it was washed in hot water.",
+      "vi": "Chiếc áo len bị co lại vì giặt bằng nước nóng."
+    }
+  },
+  {
+    "v1": "shut",
+    "v2": "shut",
+    "v3": "shut",
+    "ipa": "/ʃʌt/",
+    "meaningVi": "đóng lại",
+    "patternGroup": "all_same",
+    "example": {
+      "en": "Please shut the door quietly when you leave.",
+      "vi": "Vui lòng khép cửa nhẹ nhàng khi bạn ra về."
+    }
+  },
+  {
+    "v1": "sight-read",
+    "v2": "sight-read",
+    "v3": "sight-read",
+    "ipa": "/ˈsaɪtriːd/",
+    "meaningVi": "đọc/chơi nhạc thị tấu ngay không cần tập trước",
+    "patternGroup": "all_same",
+    "example": {
+      "en": "The pianist sight-read the unfamiliar score effortlessly.",
+      "vi": "Nghệ sĩ dương cầm nhìn bản nhạc mới và đàn ngay không chút vất vả."
+    }
+  },
+  {
+    "v1": "simulcast",
+    "v2": "simulcast",
+    "v3": "simulcast",
+    "ipa": "/ˈsɪməlkɑːst/",
+    "meaningVi": "phát sóng đồng thời trên nhiều kênh",
+    "patternGroup": "all_same",
+    "example": {
+      "en": "The network simulcast the documentary on radio and web.",
+      "vi": "Đài đã phát sóng đồng thời bộ phim tài liệu trên radio và web."
+    }
+  },
+  {
+    "v1": "sing",
+    "v2": "sang",
+    "v3": "sung",
+    "ipa": "/sɪŋ/",
+    "meaningVi": "hát",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "The children sang cheerful songs around the campfire.",
+      "vi": "Bọn trẻ hát những bài ca vui tươi quanh lửa trại."
+    }
+  },
+  {
+    "v1": "sink",
+    "v2": "sank",
+    "v3": "sunk",
+    "ipa": "/sɪŋk/",
+    "meaningVi": "chìm xuống",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "The heavy pebble sank straight to the bottom.",
+      "vi": "Viên sỏi nặng chìm thẳng xuống đáy."
+    }
+  },
+  {
+    "v1": "sit",
+    "v2": "sat",
+    "v3": "sat",
+    "ipa": "/sɪt/",
+    "meaningVi": "ngồi",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "We sat by the window and practiced speaking together.",
+      "vi": "Chúng tôi ngồi bên cửa sổ và cùng nhau luyện nói."
+    }
+  },
+  {
+    "v1": "slay",
+    "v2": "slew",
+    "v3": "slain",
+    "ipa": "/sleɪ/",
+    "meaningVi": "tiêu diệt, hạ gục",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "In the legend, the brave knight slew the fierce dragon.",
+      "vi": "Trong truyền thuyết, hiệp sĩ dũng cảm đã hạ gục con rồng hung dữ."
+    }
+  },
+  {
+    "v1": "sleep",
+    "v2": "slept",
+    "v3": "slept",
+    "ipa": "/sliːp/",
+    "meaningVi": "ngủ",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "I slept soundly for eight hours after the trip.",
+      "vi": "Tôi ngủ say suốt tám tiếng đồng hồ sau chuyến đi."
+    }
+  },
+  {
+    "v1": "slide",
+    "v2": "slid",
+    "v3": "slid",
+    "ipa": "/slaɪd/",
+    "meaningVi": "trượt",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "She slid the bookmark gently between the pages.",
+      "vi": "Cô ấy kẹp nhẹ chiếc thẻ đánh dấu trang vào giữa cuốn sách."
+    }
+  },
+  {
+    "v1": "sling",
+    "v2": "slung",
+    "v3": "slung",
+    "ipa": "/slɪŋ/",
+    "meaningVi": "ném, đeo quàng qua vai",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "He slung his backpack over one shoulder.",
+      "vi": "Cậu ấy khoác chiếc ba lô lên một bên vai."
+    }
+  },
+  {
+    "v1": "slink",
+    "v2": "slunk",
+    "v3": "slunk",
+    "ipa": "/slɪŋk/",
+    "meaningVi": "lẻn đi, lén lút chuồn đi",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "The fox slunk silently into the bushes.",
+      "vi": "Con cáo lén lút lẻn vào bụi rậm."
+    }
+  },
+  {
+    "v1": "slit",
+    "v2": "slit",
+    "v3": "slit",
+    "ipa": "/slɪt/",
+    "meaningVi": "rạch, xẻ",
+    "patternGroup": "all_same",
+    "example": {
+      "en": "He slit the envelope open with a letter opener.",
+      "vi": "Anh ấy rạch mở phong bì bằng dao rọc giấy."
+    }
+  },
+  {
+    "v1": "smell",
+    "v2": "smelt / smelled",
+    "v3": "smelt / smelled",
+    "ipa": "/smel/",
+    "meaningVi": "ngửi thấy, có mùi",
+    "patternGroup": "variants",
+    "example": {
+      "en": "The kitchen smelt wonderful when the bread baked.",
+      "vi": "Gian bếp thơm nức khi bánh mì được nướng chín."
+    }
+  },
+  {
+    "v1": "smite",
+    "v2": "smote",
+    "v3": "smitten",
+    "ipa": "/smaɪt/",
+    "meaningVi": "đánh mạnh, làm say mê",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "Travelers were smitten by the serene beauty of the lake.",
+      "vi": "Du khách bị mê hoặc bởi vẻ đẹp thanh bình của mặt hồ."
+    }
+  },
+  {
+    "v1": "sneak",
+    "v2": "snuck / sneaked",
+    "v3": "snuck / sneaked",
+    "ipa": "/sniːk/",
+    "meaningVi": "lẻn vào, lén lút",
+    "patternGroup": "variants",
+    "example": {
+      "en": "The puppy snuck into the kitchen looking for treats.",
+      "vi": "Chú cún lẻn vào bếp tìm đồ ăn vặt."
+    }
+  },
+  {
+    "v1": "sow",
+    "v2": "sowed",
+    "v3": "sown / sowed",
+    "ipa": "/səʊ/",
+    "meaningVi": "gieo hạt",
+    "patternGroup": "variants",
+    "example": {
+      "en": "Farmers sowed vegetable seeds before the spring rain.",
+      "vi": "Nông dân gieo hạt rau trước những cơn mưa xuân."
+    }
+  },
+  {
+    "v1": "speak",
+    "v2": "spoke",
+    "v3": "spoken",
+    "ipa": "/spiːk/",
+    "meaningVi": "nói chuyện",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "She spoke clearly so everyone in the hall understood.",
+      "vi": "Cô ấy nói rõ ràng để mọi người trong hội trường đều hiểu."
+    }
+  },
+  {
+    "v1": "speed",
+    "v2": "sped / speeded",
+    "v3": "sped / speeded",
+    "ipa": "/spiːd/",
+    "meaningVi": "tăng tốc, phóng nhanh",
+    "patternGroup": "variants",
+    "example": {
+      "en": "The express train sped past the green valley.",
+      "vi": "Đoàn tàu tốc hành lao nhanh qua thung lũng xanh."
+    }
+  },
+  {
+    "v1": "spell",
+    "v2": "spelt / spelled",
+    "v3": "spelt / spelled",
+    "ipa": "/spel/",
+    "meaningVi": "đánh vần",
+    "patternGroup": "variants",
+    "example": {
+      "en": "Could you check how that surname is spelt?",
+      "vi": "Bạn kiểm tra giúp xem họ đó được đánh vần thế nào nhé?"
+    }
+  },
+  {
+    "v1": "spellbind",
+    "v2": "spellbound",
+    "v3": "spellbound",
+    "ipa": "/ˈspelbaɪnd/",
+    "meaningVi": "mê hoặc, làm say đắm",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "The storyteller spellbound the whole room for an hour.",
+      "vi": "Người kể chuyện đã mê hoặc cả căn phòng suốt một giờ."
+    }
+  },
+  {
+    "v1": "spend",
+    "v2": "spent",
+    "v3": "spent",
+    "ipa": "/spend/",
+    "meaningVi": "tiêu xài, dành thời gian",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "I spent twenty minutes reviewing irregular verbs.",
+      "vi": "Tôi đã dành hai mươi phút ôn lại động từ bất quy tắc."
+    }
+  },
+  {
+    "v1": "spill",
+    "v2": "spilt / spilled",
+    "v3": "spilt / spilled",
+    "ipa": "/spɪl/",
+    "meaningVi": "làm đổ, tràn",
+    "patternGroup": "variants",
+    "example": {
+      "en": "Oops, I spilt a little milk on the saucer.",
+      "vi": "Ôi, tôi làm đổ một chút sữa ra đĩa lót tách."
+    }
+  },
+  {
+    "v1": "spin",
+    "v2": "spun",
+    "v3": "spun",
+    "ipa": "/spɪn/",
+    "meaningVi": "quay, xoay tròn, kéo sợi",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "The top spun steadily on the wooden floor.",
+      "vi": "Con quay xoay tròn đều đặn trên sàn gỗ."
+    }
+  },
+  {
+    "v1": "spit",
+    "v2": "spat / spit",
+    "v3": "spat / spit",
+    "ipa": "/spɪt/",
+    "meaningVi": "nhổ, phun",
+    "patternGroup": "variants",
+    "example": {
+      "en": "The campfire spat tiny sparks into the night air.",
+      "vi": "Đống lửa trại bắn ra những tia lửa nhỏ vào không khí đêm."
+    }
+  },
+  {
+    "v1": "split",
+    "v2": "split",
+    "v3": "split",
+    "ipa": "/splɪt/",
+    "meaningVi": "chia tách, chẻ",
+    "patternGroup": "all_same",
+    "example": {
+      "en": "We split the long reading passage into four parts.",
+      "vi": "Chúng tôi chia bài đọc dài thành bốn phần."
+    }
+  },
+  {
+    "v1": "spoil",
+    "v2": "spoilt / spoiled",
+    "v3": "spoilt / spoiled",
+    "ipa": "/spɔɪl/",
+    "meaningVi": "làm hỏng, chiều hư",
+    "patternGroup": "variants",
+    "example": {
+      "en": "Heavy rain spoilt our outdoor picnic plan.",
+      "vi": "Cơn mưa lớn đã làm hỏng kế hoạch dã ngoại ngoài trời."
+    }
+  },
+  {
+    "v1": "spoon-feed",
+    "v2": "spoon-fed",
+    "v3": "spoon-fed",
+    "ipa": "/ˈspuːnfiːd/",
+    "meaningVi": "đút bằng thìa, mớm sẵn kiến thức",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "Good teachers encourage inquiry rather than spoon-feeding answers.",
+      "vi": "Giáo viên giỏi khuyến khích tự tìm tòi thay vì mớm sẵn đáp án."
+    }
+  },
+  {
+    "v1": "spotlight",
+    "v2": "spotlit / spotlighted",
+    "v3": "spotlit / spotlighted",
+    "ipa": "/ˈspɒtlaɪt/",
+    "meaningVi": "chiếu đèn rọi, làm nổi bật",
+    "patternGroup": "variants",
+    "example": {
+      "en": "The exhibition spotlit young local illustrators.",
+      "vi": "Buổi triển lãm đã tôn vinh các họa sĩ minh họa trẻ địa phương."
+    }
+  },
+  {
+    "v1": "spread",
+    "v2": "spread",
+    "v3": "spread",
+    "ipa": "/spred/",
+    "meaningVi": "lan truyền, trải ra",
+    "patternGroup": "all_same",
+    "example": {
+      "en": "News of the free library spread quickly across town.",
+      "vi": "Tin về thư viện miễn phí nhanh chóng lan truyền khắp thị trấn."
+    }
+  },
+  {
+    "v1": "spring",
+    "v2": "sprang",
+    "v3": "sprung",
+    "ipa": "/sprɪŋ/",
+    "meaningVi": "nhảy bật lên, nảy ra",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "A bright idea sprang into her mind during lunch.",
+      "vi": "Một ý tưởng hay chợt nảy ra trong đầu cô ấy lúc ăn trưa."
+    }
+  },
+  {
+    "v1": "stand",
+    "v2": "stood",
+    "v3": "stood",
+    "ipa": "/stænd/",
+    "meaningVi": "đứng, chịu đựng",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "Everyone stood up to applaud the guest speaker.",
+      "vi": "Mọi người đều đứng dậy vỗ tay chào đón diễn giả khách mời."
+    }
+  },
+  {
+    "v1": "stave",
+    "v2": "stove / staved",
+    "v3": "stove / staved",
+    "ipa": "/steɪv/",
+    "meaningVi": "đập thủng, ngăn chặn tạm thời",
+    "patternGroup": "variants",
+    "example": {
+      "en": "Quick repairs staved off a serious leak.",
+      "vi": "Việc sửa chữa kịp thời đã ngăn chặn một vụ rò rỉ nghiêm trọng."
+    }
+  },
+  {
+    "v1": "steal",
+    "v2": "stole",
+    "v3": "stolen",
+    "ipa": "/stiːl/",
+    "meaningVi": "ăn trộm, đánh cắp",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "Someone stole the unlocked bicycle outside the shop.",
+      "vi": "Ai đó đã lấy trộm chiếc xe đạp không khóa ngoài cửa hàng."
+    }
+  },
+  {
+    "v1": "stick",
+    "v2": "stuck",
+    "v3": "stuck",
+    "ipa": "/stɪk/",
+    "meaningVi": "dán, dính, mắc kẹt",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "She stuck colorful note tabs along the textbook margins.",
+      "vi": "Cô ấy dán các mảnh giấy ghi chú nhiều màu dọc mép sách."
+    }
+  },
+  {
+    "v1": "sting",
+    "v2": "stung",
+    "v3": "stung",
+    "ipa": "/stɪŋ/",
+    "meaningVi": "châm, đốt (ong), làm nhói đau",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "A bee stung his wrist while he watered the garden.",
+      "vi": "Một con ong đốt vào cổ tay anh ấy khi đang tưới vườn."
+    }
+  },
+  {
+    "v1": "stink",
+    "v2": "stank",
+    "v3": "stunk",
+    "ipa": "/stɪŋk/",
+    "meaningVi": "bốc mùi hôi",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "The forgotten gym bag stank after sitting in the sun.",
+      "vi": "Chiếc túi tập thể dục bị bỏ quên bốc mùi sau khi phơi nắng."
+    }
+  },
+  {
+    "v1": "strew",
+    "v2": "strewed",
+    "v3": "strewn / strewed",
+    "ipa": "/struː/",
+    "meaningVi": "rắc, rải rác",
+    "patternGroup": "variants",
+    "example": {
+      "en": "Petals were strewn along the garden walkway.",
+      "vi": "Những cánh hoa được rải dọc theo lối đi trong vườn."
+    }
+  },
+  {
+    "v1": "stride",
+    "v2": "strode",
+    "v3": "stridden",
+    "ipa": "/straɪd/",
+    "meaningVi": "bước sải dài",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "Confidently, she strode onto the stage.",
+      "vi": "Cô ấy tự tin sải bước lên sân khấu."
+    }
+  },
+  {
+    "v1": "strike",
+    "v2": "struck",
+    "v3": "struck",
+    "ipa": "/straɪk/",
+    "meaningVi": "đánh, điểm (giờ), đình công",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "The clock tower struck nine just as we arrived.",
+      "vi": "Tháp đồng hồ điểm chín tiếng chuông đúng lúc chúng tôi tới."
+    }
+  },
+  {
+    "v1": "string",
+    "v2": "strung",
+    "v3": "strung",
+    "ipa": "/strɪŋ/",
+    "meaningVi": "xâu chuỗi, căng dây",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "They strung warm fairy lights across the balcony.",
+      "vi": "Họ giăng dải đèn vàng ấm áp ngang ban công."
+    }
+  },
+  {
+    "v1": "strive",
+    "v2": "strove / strived",
+    "v3": "striven / strived",
+    "ipa": "/straɪv/",
+    "meaningVi": "phấn đấu, nỗ lực",
+    "patternGroup": "variants",
+    "example": {
+      "en": "She strove every day to speak with greater confidence.",
+      "vi": "Cô ấy nỗ lực mỗi ngày để nói chuyện tự tin hơn."
+    }
+  },
+  {
+    "v1": "sublet",
+    "v2": "sublet",
+    "v3": "sublet",
+    "ipa": "/ˌsʌbˈlet/",
+    "meaningVi": "cho thuê lại",
+    "patternGroup": "all_same",
+    "example": {
+      "en": "He sublet his apartment for the summer break.",
+      "vi": "Anh ấy cho thuê lại căn hộ của mình trong kỳ nghỉ hè."
+    }
+  },
+  {
+    "v1": "sunburn",
+    "v2": "sunburnt / sunburned",
+    "v3": "sunburnt / sunburned",
+    "ipa": "/ˈsʌnbɜːn/",
+    "meaningVi": "làm cháy nắng",
+    "patternGroup": "variants",
+    "example": {
+      "en": "My shoulders got sunburnt at the beach yesterday.",
+      "vi": "Vai tôi bị cháy nắng ở bãi biển hôm qua."
+    }
+  },
+  {
+    "v1": "swear",
+    "v2": "swore",
+    "v3": "sworn",
+    "ipa": "/sweər/",
+    "meaningVi": "thề, tuyên thệ, chửi thề",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "He swore to keep the study notes confidential.",
+      "vi": "Cậu ấy thề sẽ giữ bí mật bộ tài liệu ôn tập."
+    }
+  },
+  {
+    "v1": "sweat",
+    "v2": "sweat / sweated",
+    "v3": "sweat / sweated",
+    "ipa": "/swet/",
+    "meaningVi": "đổ mồ hôi",
+    "patternGroup": "variants",
+    "example": {
+      "en": "We sweated buckets climbing the steep stone steps.",
+      "vi": "Chúng tôi đổ mồ hôi đầm đìa khi leo những bậc đá dốc."
+    }
+  },
+  {
+    "v1": "sweep",
+    "v2": "swept",
+    "v3": "swept",
+    "ipa": "/swiːp/",
+    "meaningVi": "quét, càn quét",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "She swept the porch clean every morning.",
+      "vi": "Cô ấy quét dọn hiên nhà sạch sẽ mỗi sáng."
+    }
+  },
+  {
+    "v1": "swell",
+    "v2": "swelled",
+    "v3": "swollen / swelled",
+    "ipa": "/swel/",
+    "meaningVi": "sưng lên, phồng lên",
+    "patternGroup": "variants",
+    "example": {
+      "en": "His sprained ankle swelled up within an hour.",
+      "vi": "Cổ chân bị bong gân của anh ấy sưng lên trong vòng một giờ."
+    }
+  },
+  {
+    "v1": "swim",
+    "v2": "swam",
+    "v3": "swum",
+    "ipa": "/swɪm/",
+    "meaningVi": "bơi",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "They swam ten laps in the community pool.",
+      "vi": "Họ bơi mười vòng tại bể bơi cộng đồng."
+    }
+  },
+  {
+    "v1": "swing",
+    "v2": "swung",
+    "v3": "swung",
+    "ipa": "/swɪŋ/",
+    "meaningVi": "đung đưa, vung",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "The children swung happily on the park swings.",
+      "vi": "Bọn trẻ đung đưa vui vẻ trên những chiếc xích đu công viên."
+    }
+  },
+  {
+    "v1": "take",
+    "v2": "took",
+    "v3": "taken",
+    "ipa": "/teɪk/",
+    "meaningVi": "cầm, lấy, mang, mất (thời gian)",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "It took me ten minutes to memorize five verbs.",
+      "vi": "Tôi mất mười phút để thuộc năm động từ."
+    }
+  },
+  {
+    "v1": "teach",
+    "v2": "taught",
+    "v3": "taught",
+    "ipa": "/tiːtʃ/",
+    "meaningVi": "dạy học",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "Ms. Hoa taught us how to distinguish 'since' and 'for'.",
+      "vi": "Cô Hoa dạy chúng tôi cách phân biệt 'since' và 'for'."
+    }
+  },
+  {
+    "v1": "tear",
+    "v2": "tore",
+    "v3": "torn",
+    "ipa": "/teər/",
+    "meaningVi": "xé rách",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "He accidentally tore the corner of the page.",
+      "vi": "Cậu ấy vô tình làm rách góc trang sách."
+    }
+  },
+  {
+    "v1": "telecast",
+    "v2": "telecast",
+    "v3": "telecast",
+    "ipa": "/ˈtelɪkɑːst/",
+    "meaningVi": "truyền hình trực tiếp/phát sóng TV",
+    "patternGroup": "all_same",
+    "example": {
+      "en": "The station telecast the charity concert live.",
+      "vi": "Đài truyền hình đã phát sóng trực tiếp đêm nhạc từ thiện."
+    }
+  },
+  {
+    "v1": "tell",
+    "v2": "told",
+    "v3": "told",
+    "ipa": "/tel/",
+    "meaningVi": "kể, bảo, nói cho biết",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "She told me a funny short story in English.",
+      "vi": "Cô ấy kể cho tôi nghe một câu chuyện cười ngắn bằng tiếng Anh."
+    }
+  },
+  {
+    "v1": "test-drive",
+    "v2": "test-drove",
+    "v3": "test-driven",
+    "ipa": "/ˈtest draɪv/",
+    "meaningVi": "lái thử (xe)",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "He test-drove the electric scooter before buying it.",
+      "vi": "Anh ấy đã lái thử chiếc xe điện trước khi quyết định mua."
+    }
+  },
+  {
+    "v1": "test-fly",
+    "v2": "test-flew",
+    "v3": "test-flown",
+    "ipa": "/ˈtest flaɪ/",
+    "meaningVi": "bay thử nghiệm",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "Pilots test-flew the lightweight glider at dawn.",
+      "vi": "Phi công đã bay thử chiếc tàu lượn nhẹ lúc bình minh."
+    }
+  },
+  {
+    "v1": "think",
+    "v2": "thought",
+    "v3": "thought",
+    "ipa": "/θɪŋk/",
+    "meaningVi": "suy nghĩ",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "I thought carefully before choosing the right tense.",
+      "vi": "Tôi đã suy nghĩ kỹ trước khi chọn thì đúng."
+    }
+  },
+  {
+    "v1": "thrive",
+    "v2": "throve / thrived",
+    "v3": "thriven / thrived",
+    "ipa": "/θraɪv/",
+    "meaningVi": "phát triển mạnh, thịnh vượng",
+    "patternGroup": "variants",
+    "example": {
+      "en": "The reading club thrived thanks to dedicated volunteers.",
+      "vi": "Câu lạc bộ đọc sách phát triển mạnh nhờ các tình nguyện viên tâm huyết."
+    }
+  },
+  {
+    "v1": "throw",
+    "v2": "threw",
+    "v3": "thrown",
+    "ipa": "/θrəʊ/",
+    "meaningVi": "ném, liệng",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "She threw the paper plane across the courtyard.",
+      "vi": "Cô ấy ném chiếc máy bay giấy bay qua sân."
+    }
+  },
+  {
+    "v1": "thrust",
+    "v2": "thrust",
+    "v3": "thrust",
+    "ipa": "/θrʌst/",
+    "meaningVi": "đẩy mạnh, đâm, nhét",
+    "patternGroup": "all_same",
+    "example": {
+      "en": "He thrust his hands deep into his warm coat pockets.",
+      "vi": "Anh ấy đút sâu hai tay vào túi áo khoác ấm."
+    }
+  },
+  {
+    "v1": "tread",
+    "v2": "trod",
+    "v3": "trodden",
+    "ipa": "/tred/",
+    "meaningVi": "giẫm lên, bước đi",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "Watch where you tread along the mossy stone path.",
+      "vi": "Hãy nhìn kỹ bước chân trên con đường đá phủ rêu."
+    }
+  },
+  {
+    "v1": "troubleshoot",
+    "v2": "troubleshot",
+    "v3": "troubleshot",
+    "ipa": "/ˈtrʌblʃuːt/",
+    "meaningVi": "gỡ lỗi, xử lý sự cố",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "She troubleshot the audio issue in under two minutes.",
+      "vi": "Cô ấy đã khắc phục sự cố âm thanh chỉ trong chưa đầy hai phút."
+    }
+  },
+  {
+    "v1": "typecast",
+    "v2": "typecast",
+    "v3": "typecast",
+    "ipa": "/ˈtaɪpkɑːst/",
+    "meaningVi": "đóng khung một kiểu vai diễn",
+    "patternGroup": "all_same",
+    "example": {
+      "en": "Directors often typecast him as a stern detective.",
+      "vi": "Các đạo diễn thường đóng khung anh ấy vào vai thám tử nghiêm nghị."
+    }
+  },
+  {
+    "v1": "typeset",
+    "v2": "typeset",
+    "v3": "typeset",
+    "ipa": "/ˈtaɪpset/",
+    "meaningVi": "sắp chữ, dàn trang in",
+    "patternGroup": "all_same",
+    "example": {
+      "en": "They typeset the bilingual booklet using clear fonts.",
+      "vi": "Họ dàn trang cuốn sách nhỏ song ngữ bằng phông chữ rõ nét."
+    }
+  },
+  {
+    "v1": "typewrite",
+    "v2": "typewrote",
+    "v3": "typewritten",
+    "ipa": "/ˈtaɪpraɪt/",
+    "meaningVi": "đánh máy chữ",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "The vintage manuscript was neatly typewritten.",
+      "vi": "Bản thảo cổ được đánh máy chữ rất ngay ngắn."
+    }
+  },
+  {
+    "v1": "unbend",
+    "v2": "unbent",
+    "v3": "unbent",
+    "ipa": "/ˌʌnˈbend/",
+    "meaningVi": "duỗi thẳng lại, thư giãn",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "He unbent the wire hook using pliers.",
+      "vi": "Anh ấy nắn thẳng lại chiếc móc dây thép bằng kìm."
+    }
+  },
+  {
+    "v1": "unbind",
+    "v2": "unbound",
+    "v3": "unbound",
+    "ipa": "/ˌʌnˈbaɪnd/",
+    "meaningVi": "cởi trói, tháo gáy sách",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "The archivist unbound the fragile pages to scan them.",
+      "vi": "Người lưu trữ tháo gáy các trang sách mỏng để số hóa."
+    }
+  },
+  {
+    "v1": "underbid",
+    "v2": "underbid",
+    "v3": "underbid",
+    "ipa": "/ˌʌndəˈbɪd/",
+    "meaningVi": "bỏ thầu thấp hơn",
+    "patternGroup": "all_same",
+    "example": {
+      "en": "The local team underbid larger firms for the contract.",
+      "vi": "Đội địa phương đã bỏ giá thầu thấp hơn các công ty lớn."
+    }
+  },
+  {
+    "v1": "underbuy",
+    "v2": "underbought",
+    "v3": "underbought",
+    "ipa": "/ˌʌndəˈbaɪ/",
+    "meaningVi": "mua thiếu số lượng",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "We underbought notebooks for the new semester.",
+      "vi": "Chúng tôi đã mua thiếu vở cho học kỳ mới."
+    }
+  },
+  {
+    "v1": "undercut",
+    "v2": "undercut",
+    "v3": "undercut",
+    "ipa": "/ˌʌndəˈkʌt/",
+    "meaningVi": "bán phá giá, làm suy yếu",
+    "patternGroup": "all_same",
+    "example": {
+      "en": "Online stores undercut traditional shops on price.",
+      "vi": "Các cửa hàng trực tuyến bán giá thấp hơn cửa hàng truyền thống."
+    }
+  },
+  {
+    "v1": "underfeed",
+    "v2": "underfed",
+    "v3": "underfed",
+    "ipa": "/ˌʌndəˈfiːd/",
+    "meaningVi": "cho ăn thiếu chất/thiếu bữa",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "The stray dog looked thin and underfed.",
+      "vi": "Chú chó đi lạc trông gầy gò và thiếu ăn."
+    }
+  },
+  {
+    "v1": "undergo",
+    "v2": "underwent",
+    "v3": "undergone",
+    "ipa": "/ˌʌndəˈɡəʊ/",
+    "meaningVi": "trải qua",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "The old train station underwent a full renovation.",
+      "vi": "Nhà ga cũ đã trải qua một đợt tu sửa toàn diện."
+    }
+  },
+  {
+    "v1": "underlay",
+    "v2": "underlaid",
+    "v3": "underlaid",
+    "ipa": "/ˌʌndəˈleɪ/",
+    "meaningVi": "lót bên dưới, kê dưới",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "Workers underlaid the wooden floor with soundproof foam.",
+      "vi": "Thợ đã lót xốp cách âm bên dưới sàn gỗ."
+    }
+  },
+  {
+    "v1": "underlie",
+    "v2": "underlay",
+    "v3": "underlain",
+    "ipa": "/ˌʌndəˈlaɪ/",
+    "meaningVi": "làm nền tảng, nằm bên dưới",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "Clear examples underlay every grammar rule in the guide.",
+      "vi": "Các ví dụ rõ ràng làm nền tảng cho mọi quy tắc ngữ pháp trong tài liệu."
+    }
+  },
+  {
+    "v1": "underpay",
+    "v2": "underpaid",
+    "v3": "underpaid",
+    "ipa": "/ˌʌndəˈpeɪ/",
+    "meaningVi": "trả lương thấp hơn mức xứng đáng",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "Part-time interns should never be underpaid.",
+      "vi": "Thực tập sinh bán thời gian không bao giờ nên bị trả lương thấp hơn công sức."
+    }
+  },
+  {
+    "v1": "undersell",
+    "v2": "undersold",
+    "v3": "undersold",
+    "ipa": "/ˌʌndəˈsel/",
+    "meaningVi": "bán rẻ hơn, đánh giá thấp",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "Never undersell your own hard-earned skills.",
+      "vi": "Đừng bao giờ tự hạ thấp những kỹ năng mà bạn dày công rèn luyện."
+    }
+  },
+  {
+    "v1": "understand",
+    "v2": "understood",
+    "v3": "understood",
+    "ipa": "/ˌʌndəˈstænd/",
+    "meaningVi": "hiểu",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "Now I understood why 'since' needs a starting point.",
+      "vi": "Giờ tôi đã hiểu vì sao 'since' cần một mốc khởi đầu."
+    }
+  },
+  {
+    "v1": "undertake",
+    "v2": "undertook",
+    "v3": "undertaken",
+    "ipa": "/ˌʌndəˈteɪk/",
+    "meaningVi": "đảm nhận, cam kết thực hiện",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "She undertook the task of editing the vocabulary list.",
+      "vi": "Cô ấy đã đảm nhận nhiệm vụ biên tập danh sách từ vựng."
+    }
+  },
+  {
+    "v1": "underwrite",
+    "v2": "underwrote",
+    "v3": "underwritten",
+    "ipa": "/ˌʌndəˈraɪt/",
+    "meaningVi": "bảo lãnh, tài trợ",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "A local foundation underwrote the community reading project.",
+      "vi": "Một quỹ địa phương đã tài trợ cho dự án đọc sách cộng đồng."
+    }
+  },
+  {
+    "v1": "undo",
+    "v2": "undid",
+    "v3": "undone",
+    "ipa": "/ʌnˈduː/",
+    "meaningVi": "hoàn tác, tháo gỡ",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "She undid the knot and opened the parcel.",
+      "vi": "Cô ấy tháo nút thắt và mở gói bưu phẩm."
+    }
+  },
+  {
+    "v1": "unfreeze",
+    "v2": "unfroze",
+    "v3": "unfrozen",
+    "ipa": "/ˌʌnˈfriːz/",
+    "meaningVi": "rã đông, giải tỏa",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "The frozen pond slowly unfroze in early March.",
+      "vi": "Mặt hồ đóng băng từ từ tan ra vào đầu tháng Ba."
+    }
+  },
+  {
+    "v1": "unlearn",
+    "v2": "unlearnt / unlearned",
+    "v3": "unlearnt / unlearned",
+    "ipa": "/ˌʌnˈlɜːn/",
+    "meaningVi": "tập bỏ thói quen/kiến thức sai",
+    "patternGroup": "variants",
+    "example": {
+      "en": "It took time to unlearn word-for-word translation.",
+      "vi": "Cần thời gian để bỏ thói quen dịch từng chữ một."
+    }
+  },
+  {
+    "v1": "unstick",
+    "v2": "unstuck",
+    "v3": "unstuck",
+    "ipa": "/ˌʌnˈstɪk/",
+    "meaningVi": "gỡ ra, tách chỗ dính",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "She gently unstuck the two damp pages.",
+      "vi": "Cô ấy nhẹ nhàng tách hai trang sách bị dính ẩm."
+    }
+  },
+  {
+    "v1": "unwind",
+    "v2": "unwound",
+    "v3": "unwound",
+    "ipa": "/ˌʌnˈwaɪnd/",
+    "meaningVi": "tháo cuộn, thư giãn",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "Listening to calm acoustic music helped me unwind.",
+      "vi": "Nghe nhạc acoustic êm dịu giúp tôi thư giãn."
+    }
+  },
+  {
+    "v1": "uphold",
+    "v2": "upheld",
+    "v3": "upheld",
+    "ipa": "/ʌpˈhəʊld/",
+    "meaningVi": "duy trì, ủng hộ, giữ vững",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "The committee upheld high academic standards.",
+      "vi": "Ủy ban luôn giữ vững các tiêu chuẩn học thuật cao."
+    }
+  },
+  {
+    "v1": "upset",
+    "v2": "upset",
+    "v3": "upset",
+    "ipa": "/ʌpˈset/",
+    "meaningVi": "làm buồn, làm đảo lộn",
+    "patternGroup": "all_same",
+    "example": {
+      "en": "The sudden schedule change upset our weekend plan.",
+      "vi": "Việc thay đổi lịch đột ngột đã làm đảo lộn kế hoạch cuối tuần."
+    }
+  },
+  {
+    "v1": "wake",
+    "v2": "woke",
+    "v3": "woken",
+    "ipa": "/weɪk/",
+    "meaningVi": "thức dậy, đánh thức",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "I woke up at six and reviewed ten flashcards.",
+      "vi": "Tôi thức dậy lúc 6 giờ và ôn mười thẻ từ vựng."
+    }
+  },
+  {
+    "v1": "waylay",
+    "v2": "waylaid",
+    "v3": "waylaid",
+    "ipa": "/ˌweɪˈleɪ/",
+    "meaningVi": "chặn đường (để hỏi hoặc phục kích)",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "Reporters waylaid the coach outside the stadium.",
+      "vi": "Các phóng viên đón chặn hỏi chuyện huấn luyện viên ngoài sân vận động."
+    }
+  },
+  {
+    "v1": "wear",
+    "v2": "wore",
+    "v3": "worn",
+    "ipa": "/weər/",
+    "meaningVi": "mặc, đội, đeo, mòn",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "She wore a traditional ao dai to the graduation ceremony.",
+      "vi": "Cô ấy mặc áo dài truyền thống trong lễ tốt nghiệp."
+    }
+  },
+  {
+    "v1": "weave",
+    "v2": "wove",
+    "v3": "woven",
+    "ipa": "/wiːv/",
+    "meaningVi": "dệt, đan",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "Local artisans wove colorful bamboo baskets.",
+      "vi": "Các nghệ nhân địa phương đan những chiếc giỏ tre nhiều màu sắc."
+    }
+  },
+  {
+    "v1": "wed",
+    "v2": "wed / wedded",
+    "v3": "wed / wedded",
+    "ipa": "/wed/",
+    "meaningVi": "kết hôn",
+    "patternGroup": "variants",
+    "example": {
+      "en": "They wed in a small garden ceremony last spring.",
+      "vi": "Họ kết hôn trong một buổi lễ nhỏ ngoài vườn vào mùa xuân năm ngoái."
+    }
+  },
+  {
+    "v1": "weep",
+    "v2": "wept",
+    "v3": "wept",
+    "ipa": "/wiːp/",
+    "meaningVi": "khóc lóc, rơi lệ",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "She wept tears of joy when her name was called.",
+      "vi": "Cô ấy bật khóc vì vui sướng khi tên mình được xướng lên."
+    }
+  },
+  {
+    "v1": "wet",
+    "v2": "wet / wetted",
+    "v3": "wet / wetted",
+    "ipa": "/wet/",
+    "meaningVi": "làm ướt",
+    "patternGroup": "variants",
+    "example": {
+      "en": "He wet the paintbrush before dipping it in watercolor.",
+      "vi": "Cậu ấy nhúng ướt cọ vẽ trước khi chấm màu nước."
+    }
+  },
+  {
+    "v1": "win",
+    "v2": "won",
+    "v3": "won",
+    "ipa": "/wɪn/",
+    "meaningVi": "chiến thắng, giành được",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "Our debate team won first prize at the city finals.",
+      "vi": "Đội tranh biện của chúng tôi đã giành giải nhất chung kết thành phố."
+    }
+  },
+  {
+    "v1": "wind",
+    "v2": "wound",
+    "v3": "wound",
+    "ipa": "/waɪnd/",
+    "meaningVi": "quấn, cuộn, lên dây cót",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "The narrow river wound gently through the green hills.",
+      "vi": "Dòng sông nhỏ uốn lượn nhẹ nhàng qua những ngọn đồi xanh."
+    }
+  },
+  {
+    "v1": "withdraw",
+    "v2": "withdrew",
+    "v3": "withdrawn",
+    "ipa": "/wɪðˈdrɔː/",
+    "meaningVi": "rút lui, rút tiền",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "She withdrew some cash at the ATM near the station.",
+      "vi": "Cô ấy rút một ít tiền mặt ở cây ATM gần nhà ga."
+    }
+  },
+  {
+    "v1": "withhold",
+    "v2": "withheld",
+    "v3": "withheld",
+    "ipa": "/wɪðˈhəʊld/",
+    "meaningVi": "giữ lại, từ chối cung cấp",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "The witness withheld nothing during the inquiry.",
+      "vi": "Nhân chứng không giấu giếm bất cứ điều gì trong cuộc điều tra."
+    }
+  },
+  {
+    "v1": "withstand",
+    "v2": "withstood",
+    "v3": "withstood",
+    "ipa": "/wɪðˈstænd/",
+    "meaningVi": "chịu đựng, chống chọi lại",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "The stone lighthouse withstood strong coastal winds.",
+      "vi": "Ngọn hải đăng bằng đá đã chống chọi vững vàng trước gió biển mạnh."
+    }
+  },
+  {
+    "v1": "wring",
+    "v2": "wrung",
+    "v3": "wrung",
+    "ipa": "/rɪŋ/",
+    "meaningVi": "vắt, vặn",
+    "patternGroup": "v2_v3_same",
+    "example": {
+      "en": "She wrung out the wet towel before hanging it up.",
+      "vi": "Cô ấy vắt ráo chiếc khăn ướt trước khi phơi lên."
+    }
+  },
+  {
+    "v1": "write",
+    "v2": "wrote",
+    "v3": "written",
+    "ipa": "/raɪt/",
+    "meaningVi": "viết",
+    "patternGroup": "all_different",
+    "example": {
+      "en": "I have written three short paragraphs in English today.",
+      "vi": "Hôm nay tôi đã viết được ba đoạn văn ngắn bằng tiếng Anh."
+    }
+  }
+]

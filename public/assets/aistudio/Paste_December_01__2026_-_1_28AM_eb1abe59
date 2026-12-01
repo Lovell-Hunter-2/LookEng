@@ -1,0 +1,332 @@
+You are a senior full-stack engineer. Build a COMPLETE, production-ready, offline-first Progressive Web App called "Tra Từ" for Vietnamese learners of English. Implement every feature below in full. Do not leave placeholders, TODO comments, or "coming soon" screens. UI text is in Vietnamese; code, comments, and identifiers are in English.
+
+=====================================
+0. OUTPUT RULES
+=====================================
+- Generate the complete project as separate files with full code in each file.
+- If your output is cut off, the user will reply "continue". Resume from the exact file where you stopped, without repeating finished files.
+- Required top-level folders: src/, api/, lib/, public/, src/data/.
+
+=====================================
+1. TECH STACK
+=====================================
+- Vite + React 18 + TypeScript (strict) + Tailwind CSS
+- react-router-dom using HashRouter
+- vite-plugin-pwa (Workbox) for manifest and service worker
+- Dexie (IndexedDB) for all user data and offline caches
+- lucide-react for icons
+- zustand for global state
+- Vercel Serverless Functions in /api (ES modules, Node runtime) for every call that needs a secret key or an upstream that blocks browsers
+- Do NOT use Firebase. Do NOT call any AI API or dictionary API directly from the browser. All external calls go through /api/* routes.
+- Secrets are read only with process.env inside /api and lib/. Never use the VITE_ prefix for secrets.
+- package.json must contain "type": "module".
+
+=====================================
+2. PROJECT FILES
+=====================================
+- package.json, vite.config.ts (with VitePWA), tsconfig.json, tailwind.config.ts, index.html
+- public/icons/ (SVG icons, plus 192 and 512 PNG placeholders described in comments if you cannot embed binaries), public/data/wordlist.json
+- api/health.js, api/en/[word].js, api/vi/[word].js, api/ai.js
+- lib/http.js (shared helpers: json response, validation, timeout fetch), lib/dictapi.js, lib/cambridge.js, lib/tracau.js, lib/minhqnd.js, lib/wiktionary.js, lib/ai.js
+- src/ (described in sections 4 to 11)
+- src/data/ JSON files (section 9)
+- README.md and .env.example
+
+=====================================
+3. SERVER API
+=====================================
+General rules for all dictionary routes:
+- Accept only GET. Normalize the word: trim, lowercase, collapse spaces. Validate: 1 to 60 characters, letters (Unicode), apostrophe, hyphen, space. Otherwise return 400 {"error":"invalid_word"}.
+- Use a fetch helper with AbortSignal.timeout(8000). Wrap every upstream call in try/catch. Never return stack traces or keys.
+- Success: 200 with JSON and header Cache-Control: "s-maxage=604800, stale-while-revalidate=86400".
+- Not found: 404 {"error":"not_found","suggestions":[]}.
+- All upstreams failed: 503 {"error":"upstream_unavailable"}.
+
+GET /api/health
+Return {"ok":true,"sources":{"tracau":bool,"cambridge":bool,"minhqnd":bool,"dictionaryapi":true,"wiktionary":true},"ai":[...names of AI providers that have keys configured]}. Return booleans and provider names only, never key values.
+
+GET /api/en/[word]   (Vercel dynamic route; read the value from req.query.word)
+- If env CAMBRIDGE_UPSTREAM is set: request in parallel ${CAMBRIDGE_UPSTREAM}/api/dictionary/en/{word} and ${CAMBRIDGE_UPSTREAM}/api/dictionary/uk/{word}. Map them with lib/cambridge.js. The response format of that server is not fully verified, so map defensively: read fields such as word, pronunciation, definition, pos, text, examples, and ignore anything missing.
+- Always also request https://api.dictionaryapi.dev/api/v2/entries/en/{word}. Map it with lib/dictapi.js. Use its audio when Cambridge has none.
+- If Cambridge is not configured or returned nothing, use dictionaryapi.dev alone.
+- Return the common EN shape:
+  {
+    "word": "can",
+    "entries": [
+      {
+        "partOfSpeech": "verb",
+        "pronunciations": { "uk": { "ipa": "/kæn/", "audio": "https://... or null" }, "us": { "ipa": "/kæn/", "audio": "https://... or null" } },
+        "senses": [
+          { "definition": "...", "examples": [ { "en": "...", "vi": null } ], "synonyms": ["..."], "labels": ["..."] }
+        ]
+      }
+    ],
+    "sources": [ { "name": "...", "url": "...", "license": "..." } ]
+  }
+- Only list in "sources" the providers that actually contributed data. Fix protocol-relative audio URLs ("//...") by prefixing "https:".
+
+GET /api/vi/[word]
+Try providers in this order and return the first one that yields at least one sense:
+1. Tra Câu (lib/tracau.js): if env TRACAU_KEY is set, GET https://api.tracau.vn/${TRACAU_KEY}/s/${encodeURIComponent(word)}/${TRACAU_LANG || "en"}.
+   The response format is not fully known. Parse defensively: if JSON, walk the object recursively and collect objects that contain a Vietnamese meaning field (keys such as meaning, nghia, nghĩa, definition, vi, translation, dich) and optional example fields (keys such as example, vidu, ví dụ, en, vi). Map each to {"partOfSpeech": "", "meaningVi": "...", "examples": [{"en": "...", "vi": "..."}]}. If nothing matches, return null. If the response is not JSON, strip HTML tags and return null if no meaningful text is found.
+   Attach the debug path: if env DEBUG_RAW === "1" and query debug=1, return the raw upstream JSON so the shape can be inspected.
+2. minhqnd (lib/minhqnd.js): only if env MINHQND_URL is set. Request `${MINHQND_URL}${encodeURIComponent(word)}`. Map defensively with the same logic. Treat any failure as null.
+3. Wiktionary tiếng Việt (lib/wiktionary.js): GET https://vi.wiktionary.org/w/api.php?action=parse&page={word}&prop=wikitext&format=json&formatversion=2 with a User-Agent header such as "TraTuApp/1.0 (personal learning app)". Find the English section (a header containing "Tiếng Anh" or "English"). Within it, track the most recent "===" header as the part of speech. Keep lines starting with "#" but not "#:" or "#*". Remove {{...}} templates and convert [[a|b]] or [[a]] to plain text. Each remaining line becomes a sense with meaningVi. Source license: "CC BY-SA 4.0".
+- Output: {"word": "...", "senses": [{"partOfSpeech": "...", "meaningVi": "...", "examples": [{"en": "...", "vi": "..."}]}], "sources": [only the provider that produced the data]}
+
+POST /api/ai
+Body (JSON): { "task": string, "input": any, "provider"?: string, "lang"?: "vi" }
+Tasks:
+- "explain_word": input is a word. Return JSON: {"simple": "short English definition at A2 level", "vi": "Vietnamese explanation of usage and nuance, 2 to 4 sentences", "examples": [{"en": "...", "vi": "..."}] with 3 items}
+- "more_examples": input is a word. Return JSON: {"examples": [{"en": "...", "vi": "..."}] with 5 items}
+- "grammar_topic": input is a topic title in Vietnamese or English. Return JSON: {"summary": "...", "sections": [{"heading": "...", "body": "...", "formulas": ["..."], "examples": [{"en": "...", "vi": "..."}], "commonMistakes": ["..."]}]} with 3 to 6 sections. Write it for Vietnamese learners.
+- "story": input is {"category": "...", "theme": "optional string"}. Write an original short bilingual story. Return JSON: {"title": "...", "paragraphs": [{"en": "...", "vi": "..."}]} with 6 to 12 paragraphs. Do not copy any existing copyrighted text.
+- "chat": input is {"messages": [{"role": "user" | "assistant", "content": "..."}]}. Act as a friendly English tutor who answers in Vietnamese by default and gives English examples. Return plain text, not JSON.
+For every JSON task: the system prompt must require JSON only, with no markdown fences. Parse safely: strip ```json fences, find the first "{" and last "}", then JSON.parse inside try/catch. If parsing fails, return 502 {"error":"bad_ai_output"}.
+
+Provider chain (lib/ai.js):
+- Default order: ["gemini", "groq", "openrouter", "cloudflare"]. If body.provider is given and configured, try it first, then the rest.
+- Only providers with keys configured are tried.
+- On any error, 429, or timeout, move to the next provider. If all fail, return 503 {"error":"ai_unavailable"}.
+- Include the provider name in the successful response as "provider".
+- Providers:
+  * gemini: env GEMINI_API_KEY, GEMINI_MODEL (default "gemini-2.0-flash"). POST https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent with header "x-goog-api-key" and body {contents:[{role:"user",parts:[{text}]}], systemInstruction:{parts:[{text}]}, generationConfig:{temperature:0.7, maxOutputTokens:1500}}. Read candidates[0].content.parts[0].text.
+  * groq: env GROQ_API_KEY, GROQ_MODEL (default "llama-3.3-70b-versatile"). POST https://api.groq.com/openai/v1/chat/completions (OpenAI format, Bearer auth). Read choices[0].message.content.
+  * openrouter: env OPENROUTER_API_KEY, OPENROUTER_MODEL (default "openrouter/auto"). POST https://openrouter.ai/api/v1/chat/completions (OpenAI format). Send headers "HTTP-Referer" and "X-Title": "Tra Tu". Read choices[0].message.content.
+  * cloudflare: env CF_ACCOUNT_ID, CF_API_TOKEN, CF_AI_MODEL (default "@cf/meta/llama-3.1-8b-instruct"). POST https://api.cloudflare.com/client/v4/accounts/{CF_ACCOUNT_ID}/ai/run/{CF_AI_MODEL} with Bearer token and body {messages:[...]}. Read result.response.
+- Model names may be changed through env variables without code changes. Make that clear in README.md.
+- Rate limit /api/ai: in-memory, 30 requests per minute per IP (best effort). Return 429 when exceeded.
+- Never log keys.
+
+=====================================
+4. FRONTEND DATA LAYER
+=====================================
+- src/services/api.ts: typed wrappers for /api/en/{w}, /api/vi/{w}, /api/ai, /api/health. Use relative URLs. Return discriminated results: {ok:true,data} | {ok:false,reason:"not_found"|"offline"|"unavailable",suggestions?}.
+- src/services/db.ts (Dexie, version 1):
+  * lookups: "&key" (key = "en:word" or "vi:word"), word, lang, data, cachedAt
+  * history: "++id, word, lang, searchedAt"
+  * favorites: "&id" (id = "word:{w}" or "quote:{id}"), type, payload, addedAt
+  * lists: "++id, name, createdAt"
+  * listWords: "++id, listId, word, meaningVi, notes, addedAt"
+  * cards: "++id, &cardKey, front, back, source, ease, interval, reps, lapses, dueAt"
+  * grammarCache: "&topicId", content, cachedAt
+  * storyCache: "&id", story, cachedAt
+  * progress: "&storyId", paragraphIndex, updatedAt
+  * settings: "&key" (single row key "app")
+  * stats: "&day" (YYYY-MM-DD), reviewed (for streak)
+- src/services/wordIndex.ts: loads /data/wordlist.json once, builds a sorted array with a prefix map. Returns up to 8 suggestions: prefix matches first (in list order, which is frequency order), then substring matches. Case-insensitive. Must respond in under 50 ms.
+- src/services/audio.ts: play(url) with HTMLAudioElement. If url is missing or playback fails, fall back to speechSynthesis with "en-GB" for UK and "en-US" for US.
+- src/services/sm2.ts: SM-2 scheduler. Grades: again(0), hard(3), good(4), easy(5). Start interval 1 day, then 6 days, then interval times ease. Minimum ease 1.3.
+- src/services/quotes.ts: daily quote selection using a stable hash of the date, so it stays the same all day.
+- src/store/useApp.ts (zustand): theme, online status, server health, lastDictTab, toast queue.
+
+=====================================
+5. LAYOUT AND NAVIGATION
+=====================================
+- Mobile (below 1024px):
+  * Top app bar: app name "Tra Từ" on the left, online status dot, settings icon on the right.
+  * Fixed bottom navigation with 5 items: "Tra từ" (Search), "Từ vựng" (BookA), "Ngữ pháp" (BookOpen), "Ôn tập" (Layers), "Khác" (MoreHorizontal). Respect env(safe-area-inset-bottom).
+  * "Khác" page lists: Truyện song ngữ, Danh ngôn, Hỏi AI, Yêu thích, Lịch sử, Cài đặt, Giới thiệu & nguồn.
+- Desktop (1024px and up):
+  * Fixed left sidebar, 248px wide, with the same 5 items labeled, plus the "Khác" group expanded (Truyện song ngữ, Danh ngôn, Hỏi AI, Yêu thích, Lịch sử) and Cài đặt and Giới thiệu at the bottom.
+  * Content area centered. Dictionary results use a single centered column with max-width 720px. Grids on other pages use max-width 1100px.
+  * Do NOT use a two-column dictionary layout.
+- Offline banner at the top when navigator.onLine is false or /api/health fails. It explains that the app is working offline with saved content.
+- Keyboard: "/" focuses the search box on desktop, Esc clears it.
+- Page transitions are subtle and disabled when reduce motion is on.
+
+=====================================
+6. HOME: TRA TỪ (the most important screen)
+=====================================
+Top to bottom:
+- Greeting line based on time of day ("Chào buổi sáng!", "Chào buổi chiều!", "Chào buổi tối!") and today's date in Vietnamese format. Below it, a small pill: "Tra từ · Nghe phát âm · Học mỗi ngày".
+- Large search field (height 56px, radius 18px, search icon left, clear button right). Placeholder: "Nhập từ cần tra...". Autocomplete dropdown shows up to 8 suggestions from wordIndex. Keyboard: arrow up/down to move, Enter to select, Esc to close. Mouse and touch both work.
+- Under the search field, a segmented pill control with two options: "Anh – Anh" and "Anh – Việt". Default is "Anh – Anh" the first time. Persist the choice in settings (lastDictTab). Once the user switches to "Anh – Việt", later searches stay in Anh–Việt until they switch back to "Anh – Anh". Changing the tab re-runs the current word in the new mode, using the cache first.
+- Results area states:
+  * Empty state: a 2 by 2 grid on mobile, 4 columns on desktop, of cards:
+    - "Tra gần đây": up to 10 recent searches as tappable chips.
+    - "Câu nói hôm nay": today's quote with a link to the Danh ngôn page.
+    - "Ôn tập hôm nay": number of due cards, with a button "Bắt đầu".
+    - "Từ yêu thích": count, with a link.
+  * Loading: skeleton blocks.
+  * Anh–Anh result card (one card, single column):
+    - Headword in Nunito, large. Buttons: favorite star, add to list, copy, share (Web Share API when available).
+    - Pronunciation row: two chips, "UK" and "US", each showing the IPA text and a play button (uses the audio service).
+    - For each entry: a colored pill for the part of speech (noun: mint, verb: lavender, adjective: peach, adverb: sky, other: butter). Then numbered senses: definition, examples in italic inside a left border in a soft tint, synonyms as pills that search that word when tapped, labels as small muted tags. Under each sense, a small button "Giải thích bằng AI" that calls /api/ai task explain_word and shows the result inline with a "Nội dung do AI tạo" note. Add "Thêm ví dụ" which calls more_examples.
+  * Anh–Việt result card:
+    - Headword, then senses grouped by part of speech when available. Each sense shows the Vietnamese meaning in bold, then examples: English line, then Vietnamese line in muted color.
+    - If Anh–Việt returns nothing: a message "Chưa có nghĩa tiếng Việt cho từ này" with a button "Hỏi AI" that calls explain_word and shows the Vietnamese explanation.
+  * Not found (both tabs): friendly card with clickable suggestion chips from the server response, plus "Hỏi AI về từ này".
+  * Offline and not cached: "Bạn đang offline và từ này chưa được lưu. Hãy thử lại khi có mạng."
+  * Served from cache: small badge "Đã lưu offline".
+  * Footer on every result, always visible: "Nguồn: " followed by each source name as a link, with its license. For Tra Câu, the footer text must read exactly "Nguồn: Tra Câu (tracau.vn)".
+- After every successful search: save to lookups cache and history (avoid duplicating the last entry).
+
+=====================================
+7. VOCABULARY (Từ vựng)
+=====================================
+Top segmented tabs: "Động từ bất quy tắc", "Từ loại", "Phát âm", "Danh sách của tôi".
+- Irregular verbs: search box, sort by alphabet. Desktop shows a table with columns V1, V2, V3, nghĩa tiếng Việt, and a play button on V1. Mobile shows cards with the same data. Include at least 150 common irregular verbs in src/data/irregularVerbs.json. Each row has a button "Thêm vào ôn tập".
+- Parts of speech: reference cards for noun (countable and uncountable), verb types (transitive, intransitive, linking, modal, auxiliary), adjective (position, -ed and -ing forms), adverb (position, types), preposition, determiners, pronouns. Each card has a short Vietnamese explanation and 3 examples with Vietnamese translations. Data in src/data/partsOfSpeech.json.
+- Pronunciation: stress rules (at least 10 patterns), "s/es" pronunciation (/s/, /z/, /ɪz/) and "ed" pronunciation (/t/, /d/, /ɪd/) with example words, each with a play button. Include a short IPA key chart of common vowels and consonants with example words. Data in src/data/pronunciation.json.
+- My lists: create, rename, delete lists. Add a word manually (word, Vietnamese meaning, notes) or from a search result. Tap a word to look it up. Button "Thêm vào ôn tập" for a whole list.
+
+=====================================
+8. GRAMMAR (Ngữ pháp)
+=====================================
+- Header with search box and filter chips: "Tất cả", "Thì", "Động từ", "Câu", "Từ loại", "Cấu trúc", "Khác".
+- Topic list as cards: number, title, small badge "Đã đọc" when read. Full list, in this exact order (id = number):
+1 Các thì trong tiếng Anh; 2 Các dạng thức của động từ; 3 Động từ khiếm khuyết; 4 Các loại từ; 5 So sánh trong tiếng Anh; 6 Câu bị động; 7 Câu gián tiếp; 8 Câu giả định; 9 Cấu tạo từ; 10 Đảo ngữ; 11 Sự kết hợp từ; 12 Mệnh đề; 13 Cụm động từ; 14 Một số động từ đặc biệt (need, dare, to be, get); 15 Câu hỏi trong tiếng Anh; 16 Lối nói phụ họa; 17 Câu phủ định; 18 Cách sử dụng một số cấu trúc; 19 Các cụm từ diễn tả số lượng; 20 Much, many, a lot of và lots of; 21 Sự phù hợp về thời gian giữa hai vế của một câu; 22 Cấu trúc so as to và in order to; 23 Cấu trúc want; 24 Cấu trúc responsible; 25 Cấu trúc demand; 26 Cấu trúc forget; 27 Cách dùng in, on và at; 28 Cấu trúc make; 29 Cấu trúc during; 30 Các cặp từ ghép; 31 Trật tự trạng từ; 32 Cấu trúc explain; 33 Cấu trúc good at; 34 Cấu trúc depend on; 35 Cấu trúc propose; 36 Cấu trúc decide; 37 Cấu trúc but for; 38 Cấu trúc can't stand; 39 Cấu trúc mean; 40 Cấu trúc the last time; 41 Cấu trúc waste time; 42 Cấu trúc request; 43 Cấu trúc before; 44 Cấu trúc why don't we; 45 Cấu trúc it is necessary; 46 Cấu trúc need; 47 Cấu trúc different; 48 Cấu trúc appreciate; 49 Cấu trúc contrary; 50 Cấu trúc intend; 51 Cấu trúc pretend; 52 Cấu trúc since và for; 53 Cấu trúc suggest; 54 Cấu trúc vị ngữ; 55 Cấu trúc chủ ngữ; 56 Cấu trúc so far; 57 Cấu trúc how often; 58 Cấu trúc if only; 59 Cấu trúc câu điều kiện if; 60 Cấu trúc interested in; 61 Cấu trúc only if; 62 Cấu trúc unless; 63 Cấu trúc after; 64 Cấu trúc agree; 65 Cấu trúc invite; 66 Cấu trúc how long; 67 Cấu trúc try; 68 Danh từ số nhiều không có quy tắc; 69 Những lỗi ngữ pháp thường gặp; 70 So sánh hơn, so sánh nhất; 71 Ngữ pháp cơ bản trong giao tiếp cần biết; 72 Câu điều kiện; 73 Dấu hiệu nhận biết và cách sử dụng các thì; 74 Cách sử dụng đại từ 'It'; 75 Cấu trúc tiếng Anh thường nhầm lẫn; 76 Tổng hợp giới từ; 77 Cấu trúc so và such; 78 Cấu trúc đặc biệt trong tiếng Anh; 79 40 cấu trúc tiếng Anh - Phần 1; 80 40 cấu trúc tiếng Anh - Phần 2; 81 Cấu trúc tiếng Anh thông dụng nhất; 82 Cấu trúc tiếng Anh giao tiếp; 83 Cách dùng so, too và very; 84 Determiners - Từ hạn định; 85 Cấu trúc enough to, too to, so that, such that; 86 Đại từ chỉ định và tính từ chỉ định; 87 Cách sử dụng từ chỉ định lượng; 88 Cấu trúc câu đề nghị; 89 Mệnh đề chỉ mục đích (to, in order to, so as to, so that); 90 Cấu trúc would you mind, do you mind; 91 Cách đặt câu hỏi; 92 Mệnh đề quan hệ; 93 Danh động từ; 94 Tính từ sở hữu; 95 Động từ có quy tắc và động từ bất quy tắc; 96 Cấu trúc when, while; 97 Trợ động từ; 98 Ngoại động từ và nội động từ; 99 Câu hỏi đuôi; 100 Câu cầu khiến; 101 Câu so sánh; 102 Câu ước; 103 Câu cảm thán với what và how; 104 Sự hòa hợp giữa chủ ngữ và động từ; 105 Ngữ âm; 106 100 cụm từ thường gặp; 107 Một số cấu trúc thông dụng (phần 1); 108 Một số cấu trúc thông dụng (phần 2); 109 Một số cấu trúc thông dụng (phần 3); 110 Đọc hiểu; 111 Bảng động từ bất quy tắc.
+- Topic reader: title, summary, sections (heading, body, formulas in a monospace tinted box, examples with English and Vietnamese, common mistakes as a list). Buttons: "Thêm ví dụ vào ôn tập", "Đánh dấu đã đọc", "Hỏi AI thêm".
+- Content sources:
+  * Write full, original content yourself in src/data/grammar/core.json for topics 1, 3, 5, 6, 7, 17, 70, 72, 73, and 88. Each must be complete and accurate for Vietnamese learners.
+  * All other topics: on first open, call /api/ai task grammar_topic with the title, show a loading state, render the result, and save it to grammarCache for offline use. On failure, show an error with a retry button. Label AI-generated content clearly: "Nội dung do AI biên soạn, nên đối chiếu thêm với sách ngữ pháp."
+
+=====================================
+9. REVIEW (Ôn tập)
+=====================================
+- Dashboard: cards for "Hôm nay cần ôn", "Thẻ mới", "Tổng số thẻ", and "Chuỗi ngày" (consecutive days with at least one review). Buttons: "Bắt đầu ôn" and "Làm quiz".
+- Flashcards: flip card (front is the word or prompt, back is the meaning and example). Grade buttons: "Lại" (again), "Khó" (hard), "Tốt" (good), "Dễ" (easy). Shortcuts: Space to flip, 1 to 4 to grade. Scheduling uses SM-2 stored in cards. Show the count left in the session.
+- Cards come from: favorites, grammar examples, irregular verbs, custom lists, and "Thêm vào ôn tập" buttons. Avoid duplicates using cardKey.
+- Quiz: choose direction "Anh → Việt" or "Việt → Anh". 10 questions, each with 4 options (one correct, three distractors from other cards). Show a score and a list of wrong answers with a button "Ôn lại". Requires at least 4 cards, otherwise show a friendly empty state.
+- Empty state for the whole page explains how to add cards.
+
+=====================================
+10. KHÁC (Other pages)
+=====================================
+A) Truyện song ngữ
+- Categories with counts: Truyện ngắn, Truyện cổ tích, Truyện cười, Truyện ngụ ngôn, Bài luận mẫu, Báo song ngữ, Châm ngôn hay.
+- Ship at least 4 complete, original or public-domain bilingual stories in src/data/stories/ (two for Truyện ngắn, two fables for Truyện ngụ ngôn, such as Aesop's "The Fox and the Grapes" and "The Tortoise and the Hare"), with full English and Vietnamese paragraphs.
+- Other categories without stories show "Tạo truyện mới bằng AI", which calls /api/ai task story and saves the result to storyCache.
+- Reader: paragraphs with English and Vietnamese. Toggle: "Cả hai", "Chỉ Anh", "Chỉ Việt". Tapping any English word opens the lookup (bottom sheet on mobile, side panel on desktop) using the same result component as Tra từ. Reading progress saved in progress and shown as "Tiếp tục đọc" on the list. Font size control.
+
+B) Danh ngôn (Quotes)
+- 30 quotes in src/data/quotes.json. Use only public-domain quotes or original quotes you write, with the author name. Do not use copyrighted modern quotes.
+- Searchable list. Each card shows the English quote, author, a "Dịch" toggle for the Vietnamese translation, copy, favorite, and read-aloud button.
+
+C) Hỏi AI (Chat)
+- Chat interface with rounded bubbles and a bottom input. Provider selector: "Tự động", "Gemini", "Groq", "OpenRouter", "Cloudflare". Keep the last 30 messages in memory. "Xóa cuộc trò chuyện" button. When offline, show a disabled state with a message.
+- Include a quick-prompt row: "Giải thích thì hiện tại hoàn thành", "Cho tôi 5 câu ví dụ", "Sửa lỗi câu này".
+
+D) Yêu thích
+- Tabs: "Từ", "Câu nói". Search, remove, and tap a word to look it up.
+
+E) Lịch sử
+- List grouped by day. Tap to search again. "Xóa lịch sử" with confirmation.
+
+F) Cài đặt
+- Theme: Sáng, Tối, Theo hệ thống.
+- Default dictionary tab: Anh – Anh or Anh – Việt.
+- Font size: S, M, L. Reduce motion toggle.
+- AI provider order: a sortable list (drag or up and down buttons).
+- Service status: reads /api/health and shows each source as active or inactive (Tra Câu, dictionaryapi.dev, Cambridge, minhqnd, Wiktionary, AI providers).
+- Export all data as one JSON file. Import JSON (merge). Clear caches (lookups, grammar, stories). Delete all data with a double confirmation.
+
+G) Giới thiệu & nguồn
+- Short description of the app, version number, and an "Cài đặt ứng dụng" button when the install prompt is available.
+- Sources and licenses:
+  * Tra Câu (tracau.vn): used with permission. Attribution "Nguồn: Tra Câu (tracau.vn)".
+  * Wiktionary tiếng Việt (vi.wiktionary.org): CC BY-SA 4.0.
+  * Free Dictionary API (dictionaryapi.dev).
+  * Cambridge Dictionary: shown only if configured.
+  * minhqnd: shown only if configured.
+  * AI providers: Gemini, Groq, OpenRouter, Cloudflare Workers AI.
+
+=====================================
+11. PWA AND OFFLINE
+=====================================
+- manifest: name "Tra Từ", short_name "Tra Từ", display "standalone", start_url "./", theme_color and background_color set to the cream background, icons 192 and 512 (maskable).
+- Service worker (vite-plugin-pwa, injectManifest or generateSW) with Workbox:
+  * Precache the app shell, all of /data/ (including wordlist.json), and icons.
+  * /api/en/* and /api/vi/*: NetworkFirst with a 3-second timeout, cache name "dict-api", max 300 entries, max age 30 days.
+  * Audio files from dictionary and tracau hosts: CacheFirst, max 300 entries.
+  * Google Fonts: CacheFirst, 1 year.
+  * /api/ai: NetworkOnly. The app caches AI results in Dexie instead.
+- Install prompt: capture beforeinstallprompt, show an install button in Cài đặt and Giới thiệu, hide it when the app is already installed.
+- Offline behavior that must work:
+  * UI, grammar (static content plus previously generated topics), vocabulary, stories (static plus previously generated), quotes, flashcards, favorites, lists, history, and every word searched before.
+  * A new word offline: show the offline message and suggestions from wordIndex.
+  * AI features offline: disabled with a clear message.
+- Fonts: Nunito for headings and Be Vietnam Pro for body text, loaded from Google Fonts with a Vietnamese subset and system fallbacks.
+
+=====================================
+12. DESIGN SYSTEM (pastel, soft, easy on the eyes)
+=====================================
+Backgrounds and surfaces are pastel. Text is dark and highly readable. All colors are CSS variables, with light and dark themes.
+
+Light theme:
+--bg: #FBF6EF (warm cream)
+--surface: #FFFFFF
+--surface-2: #F5EFE6 (muted cream)
+--border: #EAE1D5
+--text: #2B2730 (warm charcoal)
+--text-muted: #6F6878
+--primary: #C9BDF5 (lavender) with text #2B2730, hover #BBAEF0
+--mint: #BDEBD8
+--peach: #FFD6BA
+--pink: #F9CFE0
+--sky: #C9E8F7
+--butter: #FBE8A6
+--success: #A8E0C0
+--danger: #F6B3B3 (use dark text on these)
+
+Dark theme:
+--bg: #1F1C26
+--surface: #2A2632
+--surface-2: #332E3D
+--border: #3F3949
+--text: #F4EFF7
+--text-muted: #B9B0C4
+Pastel accents at about 70% saturation. Text on accent backgrounds stays #1F1C26.
+
+Rules:
+- Every text and background pair must meet WCAG AA contrast (4.5:1 for body text). Add a comment next to each pair you use.
+- Cards: radius 20px, 1px border, soft shadow (0 6px 20px rgba(60, 40, 80, 0.06)).
+- Inputs: radius 16px. Pills: radius 999px.
+- Spacing: 16px page padding on mobile, 32px on desktop.
+- Headings: Nunito 600 to 700. Body: Be Vietnam Pro 400 to 500, line-height 1.6.
+- Icons: outlined, stroke width 1.75.
+- Motion: 200ms ease, disabled when reduce motion is on.
+- Visual language: warm cream background, white rounded cards, a segmented pill switcher at the top of each section, horizontal chip strips where they fit, a soft decorative blob in one corner of hero cards. No heavy gradients, no neon colors, no text on saturated backgrounds.
+
+=====================================
+13. QUALITY
+=====================================
+- TypeScript strict. No "any" unless commented.
+- Every list has loading, empty, and error states.
+- All icon-only buttons have aria-label. Visible focus rings.
+- Layout must work at 375px, 768px, and 1280px widths.
+- Small reusable components. Keep files under about 300 lines.
+- README.md must include: local setup (npm install, npm run dev, npm run build, npm run preview), deployment on Vercel (import the GitHub repo, framework preset Vite, add environment variables, redeploy), the environment variable table from section 14, how to edit JSON content in src/data, how to change AI models with env variables, and how to test offline (Chrome DevTools, Application, Service Workers, tick Offline).
+- .env.example lists every variable from section 14 with empty values and comments.
+
+=====================================
+14. ENVIRONMENT VARIABLES (read only in /api and lib/)
+=====================================
+TRACAU_KEY: Tra Câu API key (enables Anh–Việt from Tra Câu)
+TRACAU_LANG: default "en"
+CAMBRIDGE_UPSTREAM: optional, base URL of a Cambridge server
+MINHQND_URL: optional, base URL for minhqnd lookups
+GEMINI_API_KEY, GEMINI_MODEL
+GROQ_API_KEY, GROQ_MODEL
+OPENROUTER_API_KEY, OPENROUTER_MODEL
+CF_ACCOUNT_ID, CF_API_TOKEN, CF_AI_MODEL
+DEBUG_RAW: optional, set to "1" only for debugging
+
+Missing optional variables must never break the app. A provider without its key is skipped, and Cài đặt shows which sources are active.
+
+=====================================
+15. BUILD ORDER
+=====================================
+Complete each step fully before the next:
+(1) project config, PWA, theme tokens, responsive shell;
+(2) all api/ routes and lib/ helpers;
+(3) services, Dexie schema, wordIndex, audio;
+(4) Tra từ home with autocomplete, both tabs, all result states;
+(5) Từ vựng;
+(6) Ngữ pháp;
+(7) Ôn tập;
+(8) Khác: stories, quotes, Hỏi AI, favorites, history, settings, about;
+(9) README.md and .env.example.
+
+Start now and output all files completely, in order.
