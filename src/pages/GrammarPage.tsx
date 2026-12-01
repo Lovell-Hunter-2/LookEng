@@ -10,6 +10,7 @@ import {
   ArrowRight,
   RotateCcw,
 } from 'lucide-react';
+import { ClickableEnglishText } from '../components/ClickableEnglishText';
 import {
   GRAMMAR_CATEGORIES as CATEGORIES,
   GRAMMAR_TOPICS as TOPICS,
@@ -312,7 +313,9 @@ export function GrammarPage() {
                 <p className="text-xs font-bold text-[var(--text-muted)]">Ví dụ:</p>
                 {sec.examples.map((ex, ei) => (
                   <div key={ei} className="p-3 rounded-[16px] app-surface-2 text-sm">
-                    <p className="font-semibold">{ex.en}</p>
+                    <p className="font-semibold">
+                      <ClickableEnglishText text={ex.en} sourceLabel="Ngữ pháp" />
+                    </p>
                     <p className="text-[var(--text-muted)]">{ex.vi}</p>
                   </div>
                 ))}

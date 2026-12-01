@@ -29,8 +29,12 @@ import {
   type StoryDisplayMode,
   type StoryFontSize,
 } from '../services/storyUtils';
+import {
+  buildLocalTranslationMap,
+  lookupLocalWordTranslation,
+} from '../services/storyPopoverUtils';
 import { useApp } from '../store/useApp';
-import type { StoryCategory, StoryItem, StoryLevel } from '../types';
+import type { LocalWordTranslation, StoryCategory, StoryItem, StoryLevel } from '../types';
 
 const DISPLAY_MODES: Array<{ id: StoryDisplayMode; label: string }> = [
   { id: 'both', label: 'Song ngữ' },
@@ -44,6 +48,7 @@ const LEVEL_FILTERS: Array<{ id: 'all' | StoryLevel; label: string }> = [
   { id: 'A2+', label: 'A2+' },
   { id: 'B1', label: 'B1' },
   { id: 'B2', label: 'B2' },
+  { id: 'C1', label: 'C1' },
 ];
 
 const FONT_ORDER: StoryFontSize[] = ['sm', 'md', 'lg'];
@@ -81,6 +86,7 @@ export function StoriesPage() {
   const [activeWordLookup, setActiveWordLookup] = useState<{
     word: string;
     anchorEl: HTMLButtonElement;
+    detectedLocal?: LocalWordTranslation | null;
   } | null>(null);
 
   const bookRef = useRef<StoryBookFlipHandle | null>(null);
@@ -149,6 +155,13 @@ export function StoriesPage() {
     if (!activeStory) return [];
     return paginateStoryParagraphs(activeStory.paragraphs, displayLang, readerScale);
   }, [activeStory, displayLang, readerScale]);
+
+  const activeStoryVocabMap = useMemo(() => {
+    if (!activeStory?.keyVocab?.length) return null;
+    return buildLocalTranslationMap(
+      activeStory.keyVocab.map((kv) => ({ word: kv.word, meaningVi: kv.vi }))
+    );
+  }, [activeStory]);
 
   const stopSpeech = useCallback(() => {
     setIsSpeaking(false);
@@ -555,7 +568,9 @@ export function StoriesPage() {
             bookRef.current?.turnToPage(0);
           }}
           onBackToList={handleCloseStory}
-          onWordClick={(word, anchorEl) => setActiveWordLookup({ word, anchorEl })}
+          onWordClick={(word, anchorEl, detectedLocal) =>
+            setActiveWordLookup({ word, anchorEl, detectedLocal: detectedLocal ?? null })
+          }
         />
 
         {/* Bottom Thumb-Zone Navigation & Progress Bar */}
@@ -577,7 +592,7 @@ export function StoriesPage() {
               </p>
               <p className="text-[11px] font-medium text-[var(--text-muted)] tabular-nums">
                 Tiến độ {readingPercent}%
-                <span className="hidden sm:inline"> · Vuốt hoặc dùng phím ← →</span>
+                <span className="hidden sm:inline"> · Kéo chuột, vuốt hoặc dùng phím ← →</span>
               </p>
             </div>
 
@@ -611,8 +626,16 @@ export function StoriesPage() {
           <StoryWordPopover
             word={activeWordLookup.word}
             anchorEl={activeWordLookup.anchorEl}
+            localTranslation={
+              lookupLocalWordTranslation(activeStoryVocabMap, activeWordLookup.word) ??
+              activeWordLookup.detectedLocal ??
+              null
+            }
+            sourceLabel="Truyện song ngữ"
             onSelectWord={(nextWord) =>
-              setActiveWordLookup((prev) => (prev ? { ...prev, word: nextWord } : null))
+              setActiveWordLookup((prev) =>
+                prev ? { ...prev, word: nextWord, detectedLocal: null } : null
+              )
             }
             onClose={() => setActiveWordLookup(null)}
           />

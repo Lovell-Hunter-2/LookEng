@@ -1,6 +1,13 @@
+import { PHRASES_LIBRARY } from '../data/phrases';
+
+const PHRASE_SUGGESTIONS: string[] = Array.from(
+  new Set(PHRASES_LIBRARY.map((p) => p.phrase.trim().toLowerCase()).filter(Boolean))
+);
+
 let wordsList: string[] = [];
 let prefixMap = new Map<string, string[]>();
 let loadingPromise: Promise<void> | null = null;
+let phrasesIndexEnabled = false;
 
 export function buildWordIndex(words: string[]): void {
   const unique = Array.from(
@@ -25,6 +32,7 @@ export function buildWordIndex(words: string[]): void {
 }
 
 export async function loadWordIndex(): Promise<void> {
+  phrasesIndexEnabled = true;
   if (wordsList.length > 0) return;
   if (loadingPromise) return loadingPromise;
 
@@ -37,38 +45,70 @@ export async function loadWordIndex(): Promise<void> {
         buildWordIndex(data.filter((item): item is string => typeof item === 'string'));
       }
     } catch {
-      // Ignore fetch failure offline if not cached yet
+      // Ignore fetch failure offline if not cached yet; PHRASE_SUGGESTIONS remain available
     }
   })();
 
   return loadingPromise;
 }
 
-export function getSuggestions(query: string, limit = 8): string[] {
+export function getSuggestions(
+  query: string,
+  limit = 8,
+  options?: { includePhrases?: boolean }
+): string[] {
   const q = query.trim().toLowerCase();
-  if (!q || wordsList.length === 0) return [];
+  const includePhrases = options?.includePhrases ?? phrasesIndexEnabled;
+  if (!q || (wordsList.length === 0 && !includePhrases)) return [];
 
   const results: string[] = [];
   const seen = new Set<string>();
 
-  const bucketKey = q.length >= 2 ? q.slice(0, 2) : q.slice(0, 1);
-  const candidates = prefixMap.get(bucketKey) || wordsList;
+  const pushUnique = (item: string): boolean => {
+    if (seen.has(item)) return false;
+    seen.add(item);
+    results.push(item);
+    return results.length >= limit;
+  };
 
-  // 1. Prefix matches first (in list order, which is frequency order)
-  for (const w of candidates) {
-    if (w.startsWith(q)) {
-      results.push(w);
-      seen.add(w);
-      if (results.length >= limit) return results;
+  // Multi-word queries prioritize phrase/collocation/phrasal-verb matches first
+  if (includePhrases && q.includes(' ')) {
+    for (const p of PHRASE_SUGGESTIONS) {
+      if (p.startsWith(q) && pushUnique(p)) return results;
+    }
+    for (const p of PHRASE_SUGGESTIONS) {
+      if (p.includes(q) && pushUnique(p)) return results;
     }
   }
 
-  // 2. Substring matches
-  for (const w of wordsList) {
-    if (!seen.has(w) && w.includes(q)) {
-      results.push(w);
-      seen.add(w);
-      if (results.length >= limit) return results;
+  if (wordsList.length > 0) {
+    const bucketKey = q.length >= 2 ? q.slice(0, 2) : q.slice(0, 1);
+    const candidates = prefixMap.get(bucketKey) || wordsList;
+
+    // 1. Word prefix matches first (in list order, which is frequency order)
+    for (const w of candidates) {
+      if (w.startsWith(q) && pushUnique(w)) return results;
+    }
+
+    // 2. Single-token prefix matches from phrases library (if space remains)
+    if (includePhrases && !q.includes(' ')) {
+      for (const p of PHRASE_SUGGESTIONS) {
+        if (p.startsWith(q) && pushUnique(p)) return results;
+      }
+    }
+
+    // 3. Word substring matches
+    for (const w of wordsList) {
+      if (w.includes(q) && pushUnique(w)) return results;
+    }
+  }
+
+  if (includePhrases) {
+    for (const p of PHRASE_SUGGESTIONS) {
+      if (p.startsWith(q) && pushUnique(p)) return results;
+    }
+    for (const p of PHRASE_SUGGESTIONS) {
+      if (p.includes(q) && pushUnique(p)) return results;
     }
   }
 

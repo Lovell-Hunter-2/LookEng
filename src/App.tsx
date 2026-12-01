@@ -11,6 +11,7 @@ import { HistoryPage } from './pages/HistoryPage';
 import { HomePage } from './pages/HomePage';
 import { IdiomsPage } from './pages/IdiomsPage';
 import { MorePage } from './pages/MorePage';
+import { PhrasesPage } from './pages/PhrasesPage';
 import { QuotesPage } from './pages/QuotesPage';
 import { ReviewPage } from './pages/ReviewPage';
 import { SettingsPage } from './pages/SettingsPage';
@@ -59,6 +60,7 @@ export default function App() {
           <Route path="/grammar" element={<GrammarPage />} />
           <Route path="/review" element={<ReviewPage />} />
           <Route path="/more" element={<MorePage />} />
+          <Route path="/phrases" element={<PhrasesPage />} />
           <Route path="/stories" element={<StoriesPage />} />
           <Route path="/quotes" element={<QuotesPage />} />
           <Route path="/idioms" element={<IdiomsPage />} />

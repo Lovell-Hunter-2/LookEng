@@ -20,6 +20,7 @@ export {
 export {
   ALL_IDIOMS,
   EN_IDIOMS,
+  PHRASAL_VERBS,
   STATIC_PROVERBS,
   STATIC_QUOTES,
   VI_IDIOMS,
@@ -38,16 +39,42 @@ export {
 } from './stories';
 
 export {
+  SHADOWING_CATEGORIES,
+  SHADOWING_CATEGORY_VI_MAP,
+  SHADOWING_SCRIPT_LEVELS,
+  SHADOWING_SCRIPTS,
   SHADOWING_SENTENCES,
   SHADOWING_TOPICS,
+  getShadowingLibraryStats,
+  type ShadowingAccent,
+  type ShadowingAudioAssets,
+  type ShadowingCategory,
+  type ShadowingKeyVocab,
   type ShadowingLevel,
+  type ShadowingLibraryStats,
+  type ShadowingScript,
+  type ShadowingScriptLevel,
+  type ShadowingSegment,
   type ShadowingSentence,
   type ShadowingTopic,
 } from './shadowing';
 
+export {
+  COLLOCATION_PHRASES,
+  EXPRESSION_PHRASES,
+  PHRASAL_VERB_PHRASES,
+  PHRASES_LIBRARY,
+  PHRASE_LEVELS,
+  PHRASE_TOPICS,
+  PHRASE_TYPES,
+  getPhrasesLibraryStats,
+} from './phrases';
+
 import type { KnowledgeLibraryOverview } from '../types';
 import { getExpressionsLibraryStats } from './expressions';
 import { getGrammarCoverageStats } from './grammar';
+import { getPhrasesLibraryStats } from './phrases';
+import { SHADOWING_SENTENCES, getShadowingLibraryStats } from './shadowing';
 import { getStoriesLibraryStats } from './stories';
 import { getVocabLibraryStats } from './vocab';
 
@@ -55,7 +82,9 @@ export function getKnowledgeLibraryOverview(): KnowledgeLibraryOverview {
   const grammar = getGrammarCoverageStats();
   const vocab = getVocabLibraryStats();
   const expr = getExpressionsLibraryStats();
+  const phrases = getPhrasesLibraryStats();
   const stories = getStoriesLibraryStats();
+  const shadowing = getShadowingLibraryStats();
 
   const pronunciationTotal =
     vocab.stressRulesTotal +
@@ -121,6 +150,18 @@ export function getKnowledgeLibraryOverview(): KnowledgeLibraryOverview {
         status: expr.idiomsTotal > 0 ? 'complete' : 'missing',
       },
       {
+        id: 'phrases',
+        name: 'Phrasal Verbs, Collocations & Expressions',
+        dataFiles: [
+          'src/data/phrases/phrasalVerbs.json',
+          'src/data/phrases/collocations.json',
+          'src/data/phrases/expressions.json',
+        ],
+        totalItems: phrases.totalPhrases,
+        readyItems: phrases.totalPhrases,
+        status: phrases.totalPhrases >= 300 ? 'complete' : phrases.totalPhrases > 0 ? 'partial' : 'missing',
+      },
+      {
         id: 'proverbs',
         name: 'Châm ngôn hay',
         dataFiles: ['src/data/proverbs.json'],
@@ -149,6 +190,21 @@ export function getKnowledgeLibraryOverview(): KnowledgeLibraryOverview {
         totalItems: stories.totalStories,
         readyItems: stories.totalStories,
         status: stories.totalStories > 0 ? 'complete' : 'missing',
+      },
+      {
+        id: 'shadowing',
+        name: 'Luyện nghe-nói Shadowing',
+        dataFiles: [
+          'src/data/shadowing.ts',
+          'src/data/shadowing/a2.json',
+          'src/data/shadowing/a2plus.json',
+          'src/data/shadowing/b1.json',
+          'src/data/shadowing/b2.json',
+          'src/data/shadowing/c1.json',
+        ],
+        totalItems: SHADOWING_SENTENCES.length + shadowing.totalScripts,
+        readyItems: SHADOWING_SENTENCES.length + shadowing.totalScripts,
+        status: shadowing.totalScripts >= 45 ? 'complete' : 'partial',
       },
     ],
   };

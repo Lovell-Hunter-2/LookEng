@@ -2,6 +2,7 @@ import React from 'react';
 import { NavLink, useLocation, useNavigate } from 'react-router-dom';
 import {
   BookA,
+  BookMarked,
   BookOpen,
   BookText,
   Headphones,
@@ -21,6 +22,7 @@ import {
 } from 'lucide-react';
 import { useApp } from '../store/useApp';
 import { LookupModal } from './LookupModal';
+import { PWAInstallButton } from './PWAInstallButton';
 import { ToastContainer } from './ToastContainer';
 
 const PRIMARY_NAV = [
@@ -31,6 +33,7 @@ const PRIMARY_NAV = [
 ];
 
 const SECONDARY_NAV = [
+  { to: '/phrases', label: 'Phrases & Collocations', icon: BookMarked },
   { to: '/stories', label: 'Truyện song ngữ', icon: BookText },
   { to: '/quotes', label: 'Danh ngôn', icon: Quote },
   { to: '/idioms', label: 'Thành ngữ & Tục ngữ', icon: ScrollText },
@@ -63,22 +66,25 @@ export function Layout({ children }: { children: React.ReactNode }) {
     <div className="min-h-screen flex flex-col lg:flex-row bg-[var(--bg)] text-[var(--text)]">
       {/* Desktop Sidebar (248px) */}
       <aside className="hidden lg:flex lg:flex-col lg:w-[248px] lg:fixed lg:inset-y-0 lg:left-0 bg-[var(--sidebar-bg)] border-r border-[var(--border)] z-30">
-        <div className="px-5 py-5 flex items-center justify-between border-b border-[var(--border)]">
-          <NavLink
-            to="/"
-            className="inline-flex items-center gap-2.5 font-display text-2xl font-extrabold tracking-tight text-[var(--text)]"
-          >
-            <img
-              src="/icons/LookEng-192x192.png"
-              alt=""
-              className="w-8 h-8 rounded-lg object-contain shrink-0"
-            />
-            <span>LookEng</span>
-          </NavLink>
+        <div className="px-4 py-4 flex items-center justify-between gap-2 border-b border-[var(--border)]">
+          <div className="flex items-center gap-2 min-w-0">
+            <NavLink
+              to="/"
+              className="inline-flex items-center gap-2 font-display text-xl font-extrabold tracking-tight text-[var(--text)] shrink-0"
+            >
+              <img
+                src="/icons/LookEng-192x192.png"
+                alt=""
+                className="w-7 h-7 rounded-lg object-contain shrink-0"
+              />
+              <span>LookEng</span>
+            </NavLink>
+            <PWAInstallButton compact />
+          </div>
           <span
             title={isOfflineMode ? 'Chế độ offline' : 'Đang trực tuyến'}
             aria-label={isOfflineMode ? 'Offline' : 'Online'}
-            className={`w-2.5 h-2.5 rounded-full ${
+            className={`w-2.5 h-2.5 rounded-full shrink-0 ${
               isOfflineMode ? 'bg-[var(--secondary)]' : 'bg-[var(--primary)]'
             }`}
           />
@@ -165,18 +171,21 @@ export function Layout({ children }: { children: React.ReactNode }) {
       </aside>
 
       {/* Mobile Top Bar */}
-      <header className="lg:hidden sticky top-0 z-30 h-13 px-4 flex items-center justify-between bg-[var(--sidebar-bg)]/95 backdrop-blur-md border-b border-[var(--border)]">
-        <NavLink
-          to="/"
-          className="inline-flex items-center gap-2 font-display text-xl font-extrabold tracking-tight text-[var(--text)]"
-        >
-          <img
-            src="/icons/LookEng-192x192.png"
-            alt=""
-            className="w-7 h-7 rounded-lg object-contain shrink-0"
-          />
-          <span>LookEng</span>
-        </NavLink>
+      <header className="lg:hidden sticky top-0 z-30 h-13 px-4 flex items-center justify-between gap-2 bg-[var(--sidebar-bg)]/95 backdrop-blur-md border-b border-[var(--border)]">
+        <div className="flex items-center gap-2 min-w-0">
+          <NavLink
+            to="/"
+            className="inline-flex items-center gap-2 font-display text-xl font-extrabold tracking-tight text-[var(--text)] shrink-0"
+          >
+            <img
+              src="/icons/LookEng-192x192.png"
+              alt=""
+              className="w-7 h-7 rounded-lg object-contain shrink-0"
+            />
+            <span>LookEng</span>
+          </NavLink>
+          <PWAInstallButton compact />
+        </div>
         <div className="flex items-center gap-2">
           <span
             title={isOfflineMode ? 'Đang offline' : 'Đang trực tuyến'}

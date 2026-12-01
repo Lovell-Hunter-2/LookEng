@@ -10,10 +10,16 @@ import type {
   AiProvider,
   DictTab,
   FontSizeMode,
+  LocalWordTranslation,
   ServerHealth,
   ThemeMode,
   ToastMessage,
 } from '../types';
+
+export interface LookupModalOptions {
+  localTranslation?: LocalWordTranslation | null;
+  sourceLabel?: string | null;
+}
 
 interface AppState {
   initialized: boolean;
@@ -28,14 +34,34 @@ interface AppState {
   health: ServerHealth | null;
   toasts: ToastMessage[];
   lookupModalWord: string | null;
+  lookupAnchorEl: HTMLElement | null;
+  lookupLocalTranslation: LocalWordTranslation | null;
+  lookupSourceLabel: string | null;
+  dictInputDraft: string;
+  translateDraft: string;
+  translateDirection: 'en-vi' | 'vi-en';
+  pendingTranslateHandoff: {
+    text: string;
+    direction: 'en-vi' | 'vi-en';
+    autoRun: boolean;
+  } | null;
   init: () => Promise<void>;
   refreshHealth: () => Promise<void>;
   setOnline: (online: boolean) => void;
   setLastDictTab: (tab: DictTab) => Promise<void>;
+  setDictInputDraft: (value: string) => void;
+  setTranslateDraft: (value: string) => void;
+  setTranslateDirection: (dir: 'en-vi' | 'vi-en') => void;
+  handoffToTranslate: (text: string, direction: 'en-vi' | 'vi-en', autoRun?: boolean) => void;
+  clearTranslateHandoff: () => void;
   updateSettings: (partial: Partial<Omit<AppSettingsRecord, 'key'>>) => Promise<void>;
   pushToast: (text: string, tone?: ToastMessage['tone']) => void;
   removeToast: (id: string) => void;
-  openLookupModal: (word: string | null) => void;
+  openLookupModal: (
+    word: string | null,
+    anchorEl?: HTMLElement | null,
+    options?: LookupModalOptions
+  ) => void;
 }
 
 function applyThemeToDom(_theme: ThemeMode, fontSize: FontSizeMode, reduceMotion: boolean) {
@@ -62,6 +88,13 @@ export const useApp = create<AppState>((set, get) => ({
   health: null,
   toasts: [],
   lookupModalWord: null,
+  lookupAnchorEl: null,
+  lookupLocalTranslation: null,
+  lookupSourceLabel: null,
+  dictInputDraft: '',
+  translateDraft: '',
+  translateDirection: 'en-vi',
+  pendingTranslateHandoff: null,
 
   init: async () => {
     const settings = await ensureSettings();
@@ -108,6 +141,35 @@ export const useApp = create<AppState>((set, get) => ({
     await db.settings.put({ ...current, lastDictTab: tab });
   },
 
+  setDictInputDraft: (value: string) => {
+    set({ dictInputDraft: value });
+  },
+
+  setTranslateDraft: (value: string) => {
+    set({ translateDraft: value });
+  },
+
+  setTranslateDirection: (dir: 'en-vi' | 'vi-en') => {
+    set({ translateDirection: dir });
+  },
+
+  handoffToTranslate: (text: string, direction: 'en-vi' | 'vi-en', autoRun = true) => {
+    set({
+      dictInputDraft: text,
+      translateDraft: text,
+      translateDirection: direction,
+      pendingTranslateHandoff: {
+        text,
+        direction,
+        autoRun,
+      },
+    });
+  },
+
+  clearTranslateHandoff: () => {
+    set({ pendingTranslateHandoff: null });
+  },
+
   updateSettings: async (partial) => {
     const current = await ensureSettings();
     const updated: AppSettingsRecord = { ...current, ...partial };
@@ -135,7 +197,31 @@ export const useApp = create<AppState>((set, get) => ({
     set((state) => ({ toasts: state.toasts.filter((t) => t.id !== id) }));
   },
 
-  openLookupModal: (word) => {
-    set({ lookupModalWord: word });
+  openLookupModal: (word, anchorEl, options) => {
+    if (!word) {
+      set({
+        lookupModalWord: null,
+        lookupAnchorEl: null,
+        lookupLocalTranslation: null,
+        lookupSourceLabel: null,
+      });
+      return;
+    }
+    set((state) => ({
+      lookupModalWord: word,
+      lookupAnchorEl: anchorEl !== undefined ? anchorEl : state.lookupAnchorEl,
+      lookupLocalTranslation:
+        options && 'localTranslation' in options
+          ? (options.localTranslation ?? null)
+          : anchorEl !== undefined
+            ? null
+            : state.lookupLocalTranslation,
+      lookupSourceLabel:
+        options && 'sourceLabel' in options
+          ? (options.sourceLabel ?? null)
+          : anchorEl !== undefined
+            ? null
+            : state.lookupSourceLabel,
+    }));
   },
 }));

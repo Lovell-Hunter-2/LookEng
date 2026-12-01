@@ -1,0 +1,562 @@
+[
+  {
+    "id": "pv-1",
+    "text": "look after",
+    "ipa": "/lʊk ˈɑːftər/",
+    "meaningVi": "chăm sóc, trông nom ai đó hoặc thứ gì đó",
+    "meaningEn": "to take care of or be responsible for someone or something",
+    "separable": false,
+    "synonyms": ["care for", "tend"],
+    "verbForms": ["look", "looks", "looked", "looking"],
+    "example": {
+      "en": "I look after my younger brother while our parents are at work.",
+      "vi": "Tôi trông nom em trai trong lúc bố mẹ đi làm."
+    }
+  },
+  {
+    "id": "pv-2",
+    "text": "give up",
+    "ipa": "/ɡɪv ʌp/",
+    "meaningVi": "từ bỏ, bỏ cuộc hoặc thôi không làm một thói quen nữa",
+    "meaningEn": "to stop doing or trying something; to quit a habit",
+    "separable": true,
+    "synonyms": ["quit", "abandon"],
+    "verbForms": ["give", "gives", "gave", "given", "giving"],
+    "example": {
+      "en": "She gave up smoking last year for her health.",
+      "vi": "Cô ấy đã bỏ thuốc lá vào năm ngoái vì sức khỏe."
+    }
+  },
+  {
+    "id": "pv-3",
+    "text": "take off",
+    "ipa": "/teɪk ɒf/",
+    "meaningVi": "cất cánh (máy bay); cởi ra (quần áo, giày); trở nên thành công nhanh chóng",
+    "meaningEn": "to leave the ground (aircraft); to remove clothing; to become successful rapidly",
+    "separable": true,
+    "synonyms": ["remove", "depart"],
+    "verbForms": ["take", "takes", "took", "taken", "taking"],
+    "example": {
+      "en": "Please take off your shoes before entering the room.",
+      "vi": "Vui lòng cởi giày trước khi bước vào phòng."
+    }
+  },
+  {
+    "id": "pv-4",
+    "text": "put off",
+    "ipa": "/pʊt ɒf/",
+    "meaningVi": "trì hoãn, hoãn lại đến lúc khác",
+    "meaningEn": "to delay or postpone an event or task to a later time",
+    "separable": true,
+    "synonyms": ["postpone", "delay"],
+    "verbForms": ["put", "puts", "putting"],
+    "example": {
+      "en": "We had to put off the outdoor picnic because of heavy rain.",
+      "vi": "Chúng tôi đành phải hoãn buổi dã ngoại ngoài trời vì mưa lớn."
+    }
+  },
+  {
+    "id": "pv-5",
+    "text": "find out",
+    "ipa": "/faɪnd aʊt/",
+    "meaningVi": "tìm ra, phát hiện ra thông tin hoặc sự thật",
+    "meaningEn": "to discover a fact or piece of information",
+    "separable": false,
+    "synonyms": ["discover", "uncover"],
+    "verbForms": ["find", "finds", "found", "finding"],
+    "example": {
+      "en": "Let's check the schedule to find out when the train arrives.",
+      "vi": "Hãy xem lịch trình để tìm hiểu xem khi nào tàu đến."
+    }
+  },
+  {
+    "id": "pv-6",
+    "text": "carry on",
+    "ipa": "/ˈkæri ɒn/",
+    "meaningVi": "tiếp tục làm việc gì đó dù có khó khăn hoặc gián đoạn",
+    "meaningEn": "to continue doing something",
+    "separable": false,
+    "synonyms": ["continue", "persist"],
+    "verbForms": ["carry", "carries", "carried", "carrying"],
+    "example": {
+      "en": "Even after a long day, she carried on reading her novel.",
+      "vi": "Ngay cả sau một ngày dài, cô ấy vẫn tiếp tục đọc tiểu thuyết."
+    }
+  },
+  {
+    "id": "pv-7",
+    "text": "turn on",
+    "ipa": "/tɜːrn ɒn/",
+    "meaningVi": "bật lên (đèn, thiết bị, máy móc)",
+    "meaningEn": "to switch on a light, machine, or device",
+    "separable": true,
+    "synonyms": ["switch on", "activate"],
+    "verbForms": ["turn", "turns", "turned", "turning"],
+    "example": {
+      "en": "Could you turn on the desk lamp? It is getting dark.",
+      "vi": "Bạn bật giúp mình đèn bàn được không? Trời đang tối dần rồi."
+    }
+  },
+  {
+    "id": "pv-8",
+    "text": "turn off",
+    "ipa": "/tɜːrn ɒf/",
+    "meaningVi": "tắt đi (đèn, thiết bị, nguồn điện)",
+    "meaningEn": "to switch off a light, machine, or device",
+    "separable": true,
+    "synonyms": ["switch off", "shut down"],
+    "verbForms": ["turn", "turns", "turned", "turning"],
+    "example": {
+      "en": "Remember to turn off the air conditioner before leaving.",
+      "vi": "Nhớ tắt máy điều hòa trước khi ra ngoài nhé."
+    }
+  },
+  {
+    "id": "pv-9",
+    "text": "turn down",
+    "ipa": "/tɜːrn daʊn/",
+    "meaningVi": "từ chối (lời mời, đề nghị); vặn nhỏ lại (âm lượng, nhiệt độ)",
+    "meaningEn": "to refuse an offer or request; to lower volume or heat",
+    "separable": true,
+    "synonyms": ["reject", "refuse", "lower"],
+    "verbForms": ["turn", "turns", "turned", "turning"],
+    "example": {
+      "en": "He turned down the job offer because the commute was too long.",
+      "vi": "Anh ấy đã từ chối lời mời làm việc vì quãng đường đi lại quá xa."
+    }
+  },
+  {
+    "id": "pv-10",
+    "text": "figure out",
+    "ipa": "/ˈfɪɡjər aʊt/",
+    "meaningVi": "hiểu ra, tìm ra cách giải quyết một vấn đề",
+    "meaningEn": "to understand or solve something after thinking carefully",
+    "separable": true,
+    "synonyms": ["solve", "understand"],
+    "verbForms": ["figure", "figures", "figured", "figuring"],
+    "example": {
+      "en": "It took me twenty minutes to figure out this math puzzle.",
+      "vi": "Tôi mất hai mươi phút mới giải ra bài toán đố này."
+    }
+  },
+  {
+    "id": "pv-11",
+    "text": "break down",
+    "ipa": "/breɪk daʊn/",
+    "meaningVi": "bị hỏng (xe, máy móc); suy sụp tinh thần; chia nhỏ vấn đề để phân tích",
+    "meaningEn": "to stop working (machine/vehicle); to lose emotional control; to divide into smaller parts",
+    "separable": true,
+    "synonyms": ["malfunction", "collapse", "analyze"],
+    "verbForms": ["break", "breaks", "broke", "broken", "breaking"],
+    "example": {
+      "en": "Our bus broke down halfway to the mountain village.",
+      "vi": "Xe buýt của chúng tôi bị hỏng giữa đường đến ngôi làng trên núi."
+    }
+  },
+  {
+    "id": "pv-12",
+    "text": "run out of",
+    "ipa": "/rʌn aʊt əv/",
+    "meaningVi": "cạn kiệt, dùng hết sạch thứ gì đó",
+    "meaningEn": "to have no more of something left",
+    "separable": false,
+    "synonyms": ["exhaust", "deplete"],
+    "verbForms": ["run", "runs", "ran", "running"],
+    "example": {
+      "en": "We ran out of coffee beans this morning, so let's buy more.",
+      "vi": "Sáng nay nhà hết sạch hạt cà phê rồi, mình đi mua thêm nhé."
+    }
+  },
+  {
+    "id": "pv-13",
+    "text": "get over",
+    "ipa": "/ɡet ˈəʊvər/",
+    "meaningVi": "vượt qua (nỗi buồn, cú sốc, bệnh tật hoặc khó khăn)",
+    "meaningEn": "to recover from an illness, shock, or difficult experience",
+    "separable": false,
+    "synonyms": ["recover from", "overcome"],
+    "verbForms": ["get", "gets", "got", "gotten", "getting"],
+    "example": {
+      "en": "It took him weeks to get over a bad cold.",
+      "vi": "Anh ấy mất vài tuần mới khỏi hẳn trận cảm nặng."
+    }
+  },
+  {
+    "id": "pv-14",
+    "text": "pick up",
+    "ipa": "/pɪk ʌp/",
+    "meaningVi": "nhặt lên; đón ai đó bằng xe; học lỏm hoặc tiếp thu nhanh một kỹ năng",
+    "meaningEn": "to lift something; to collect someone; to learn something casually",
+    "separable": true,
+    "synonyms": ["collect", "lift", "acquire"],
+    "verbForms": ["pick", "picks", "picked", "picking"],
+    "example": {
+      "en": "Dad will pick me up at the station at five.",
+      "vi": "Bố sẽ đón tôi ở nhà ga lúc năm giờ."
+    }
+  },
+  {
+    "id": "pv-15",
+    "text": "set up",
+    "ipa": "/set ʌp/",
+    "meaningVi": "thiết lập, cài đặt, thành lập hoặc sắp xếp chuẩn bị",
+    "meaningEn": "to establish, arrange, or configure something",
+    "separable": true,
+    "synonyms": ["establish", "arrange", "install"],
+    "verbForms": ["set", "sets", "setting"],
+    "example": {
+      "en": "They set up a small reading club in the neighborhood.",
+      "vi": "Họ đã thành lập một câu lạc bộ đọc sách nhỏ trong khu phố."
+    }
+  },
+  {
+    "id": "pv-16",
+    "text": "bring up",
+    "ipa": "/brɪŋ ʌp/",
+    "meaningVi": "nuôi dưỡng (con cái); nhắc đến hoặc nêu ra một chủ đề",
+    "meaningEn": "to raise a child; to mention a topic in conversation",
+    "separable": true,
+    "synonyms": ["raise", "mention"],
+    "verbForms": ["bring", "brings", "brought", "bringing"],
+    "example": {
+      "en": "She brought up an interesting point during the discussion.",
+      "vi": "Cô ấy đã nêu ra một ý rất thú vị trong buổi thảo luận."
+    }
+  },
+  {
+    "id": "pv-17",
+    "text": "come across",
+    "ipa": "/kʌm əˈkrɒs/",
+    "meaningVi": "tình cờ bắt gặp hoặc tìm thấy thứ gì đó",
+    "meaningEn": "to find or meet someone or something by chance",
+    "separable": false,
+    "synonyms": ["encounter", "stumble upon"],
+    "verbForms": ["come", "comes", "came", "coming"],
+    "example": {
+      "en": "I came across an old photo album while cleaning the attic.",
+      "vi": "Tôi tình cờ thấy một cuốn album ảnh cũ khi dọn gác mái."
+    }
+  },
+  {
+    "id": "pv-18",
+    "text": "look forward to",
+    "ipa": "/lʊk ˈfɔːrwərd tuː/",
+    "meaningVi": "mong chờ, háo hức chờ đợi điều gì đó sắp tới",
+    "meaningEn": "to feel excited and pleased about something that is going to happen",
+    "separable": false,
+    "synonyms": ["anticipate", "await"],
+    "verbForms": ["look", "looks", "looked", "looking"],
+    "example": {
+      "en": "I look forward to seeing you at the book fair.",
+      "vi": "Tôi rất mong được gặp bạn tại hội sách."
+    }
+  },
+  {
+    "id": "pv-19",
+    "text": "put up with",
+    "ipa": "/pʊt ʌp wɪð/",
+    "meaningVi": "chịu đựng, nhẫn nhịn điều gì khó chịu mà không than phiền",
+    "meaningEn": "to tolerate or accept an unpleasant situation or person",
+    "separable": false,
+    "synonyms": ["tolerate", "endure"],
+    "verbForms": ["put", "puts", "putting"],
+    "example": {
+      "en": "It is hard to put up with loud construction noise every morning.",
+      "vi": "Thật khó mà chịu nổi tiếng ồn công trình mỗi sáng."
+    }
+  },
+  {
+    "id": "pv-20",
+    "text": "make up",
+    "ipa": "/meɪk ʌp/",
+    "meaningVi": "bịa chuyện; làm hòa sau khi cãi vã; trang điểm; chiếm tỷ lệ",
+    "meaningEn": "to invent a story; to reconcile after an argument; to apply cosmetics",
+    "separable": true,
+    "synonyms": ["invent", "reconcile", "form"],
+    "verbForms": ["make", "makes", "made", "making"],
+    "example": {
+      "en": "Don't make up excuses—just tell the truth.",
+      "vi": "Đừng bịa lý do nữa — cứ nói thật đi."
+    }
+  },
+  {
+    "id": "pv-21",
+    "text": "check out",
+    "ipa": "/tʃek aʊt/",
+    "meaningVi": "làm thủ tục trả phòng; xem thử, kiểm tra xem thứ gì đó thế nào",
+    "meaningEn": "to leave a hotel after paying; to inspect or look at something",
+    "separable": true,
+    "synonyms": ["inspect", "examine"],
+    "verbForms": ["check", "checks", "checked", "checking"],
+    "example": {
+      "en": "Check out this quiet café near the library.",
+      "vi": "Ghé xem thử quán cà phê yên tĩnh gần thư viện này đi."
+    }
+  },
+  {
+    "id": "pv-22",
+    "text": "work out",
+    "ipa": "/wɜːrk aʊt/",
+    "meaningVi": "tập thể dục; tính toán ra hoặc giải quyết ổn thỏa",
+    "meaningEn": "to exercise; to solve a problem or have a good result",
+    "separable": true,
+    "synonyms": ["exercise", "solve", "succeed"],
+    "verbForms": ["work", "works", "worked", "working"],
+    "example": {
+      "en": "She works out three times a week to stay energetic.",
+      "vi": "Cô ấy tập thể dục ba lần một tuần để giữ năng lượng."
+    }
+  },
+  {
+    "id": "pv-23",
+    "text": "slow down",
+    "ipa": "/sləʊ daʊn/",
+    "meaningVi": "chậm lại, giảm tốc độ hoặc sống chậm lại để nghỉ ngơi",
+    "meaningEn": "to reduce speed or become less busy",
+    "separable": true,
+    "synonyms": ["decelerate", "relax"],
+    "verbForms": ["slow", "slows", "slowed", "slowing"],
+    "example": {
+      "en": "You need to slow down when driving through school zones.",
+      "vi": "Bạn cần giảm tốc độ khi lái xe qua khu vực trường học."
+    }
+  },
+  {
+    "id": "pv-24",
+    "text": "catch up",
+    "ipa": "/kætʃ ʌp/",
+    "meaningVi": "bắt kịp tiến độ; trò chuyện hỏi thăm nhau sau thời gian xa cách",
+    "meaningEn": "to reach the same level as others; to talk with someone about recent news",
+    "separable": false,
+    "synonyms": ["keep pace", "reconnect"],
+    "verbForms": ["catch", "catches", "caught", "catching"],
+    "example": {
+      "en": "Let's meet for tea this weekend and catch up.",
+      "vi": "Cuối tuần này gặp nhau uống trà và trò chuyện nhé."
+    }
+  },
+  {
+    "id": "pv-25",
+    "text": "hang out",
+    "ipa": "/hæŋ aʊt/",
+    "meaningVi": "đi chơi, tụ tập thư giãn cùng bạn bè",
+    "meaningEn": "to spend time relaxing or socializing with friends",
+    "separable": false,
+    "synonyms": ["socialize", "relax"],
+    "verbForms": ["hang", "hangs", "hung", "hanging"],
+    "example": {
+      "en": "After class, the students like to hang out at the park.",
+      "vi": "Sau giờ học, sinh viên thích tụ tập thư giãn ở công viên."
+    }
+  },
+  {
+    "id": "pv-26",
+    "text": "wake up",
+    "ipa": "/weɪk ʌp/",
+    "meaningVi": "thức dậy, tỉnh giấc hoặc đánh thức ai đó dậy",
+    "meaningEn": "to stop sleeping or cause someone to stop sleeping",
+    "separable": true,
+    "synonyms": ["awaken", "get up"],
+    "verbForms": ["wake", "wakes", "woke", "woken", "waking"],
+    "example": {
+      "en": "I usually wake up at six thirty without an alarm.",
+      "vi": "Tôi thường thức dậy lúc sáu giờ rưỡi mà không cần chuông báo."
+    }
+  },
+  {
+    "id": "pv-27",
+    "text": "grow up",
+    "ipa": "/ɡrəʊ ʌp/",
+    "meaningVi": "lớn lên, trưởng thành",
+    "meaningEn": "to develop from a child into an adult",
+    "separable": false,
+    "synonyms": ["mature", "develop"],
+    "verbForms": ["grow", "grows", "grew", "grown", "growing"],
+    "example": {
+      "en": "She grew up in a coastal town before moving to the city.",
+      "vi": "Cô ấy lớn lên ở một thị trấn ven biển trước khi chuyển lên thành phố."
+    }
+  },
+  {
+    "id": "pv-28",
+    "text": "show up",
+    "ipa": "/ʃəʊ ʌp/",
+    "meaningVi": "xuất hiện, có mặt ở nơi hẹn",
+    "meaningEn": "to arrive or appear at an event or meeting",
+    "separable": false,
+    "synonyms": ["appear", "arrive"],
+    "verbForms": ["show", "shows", "showed", "shown", "showing"],
+    "example": {
+      "en": "Almost everyone showed up on time for the workshop.",
+      "vi": "Hầu như mọi người đều có mặt đúng giờ cho buổi hội thảo."
+    }
+  },
+  {
+    "id": "pv-29",
+    "text": "fill out",
+    "ipa": "/fɪl aʊt/",
+    "meaningVi": "điền đầy đủ thông tin vào mẫu đơn",
+    "meaningEn": "to write all required information on a form or document",
+    "separable": true,
+    "synonyms": ["complete", "fill in"],
+    "verbForms": ["fill", "fills", "filled", "filling"],
+    "example": {
+      "en": "Please fill out this registration form in blue ink.",
+      "vi": "Vui lòng điền mẫu đăng ký này bằng bút mực xanh."
+    }
+  },
+  {
+    "id": "pv-30",
+    "text": "hand in",
+    "ipa": "/hænd ɪn/",
+    "meaningVi": "nộp bài, giao nộp tài liệu cho giáo viên hoặc cấp trên",
+    "meaningEn": "to submit homework, a report, or a document",
+    "separable": true,
+    "synonyms": ["submit", "turn in"],
+    "verbForms": ["hand", "hands", "handed", "handing"],
+    "example": {
+      "en": "Students must hand in their essays by Friday afternoon.",
+      "vi": "Học sinh phải nộp bài luận trước chiều thứ Sáu."
+    }
+  },
+  {
+    "id": "pv-31",
+    "text": "keep up",
+    "ipa": "/kiːp ʌp/",
+    "meaningVi": "duy trì phong độ; theo kịp ai đó hoặc tốc độ công việc",
+    "meaningEn": "to maintain the same speed, standard, or effort",
+    "separable": true,
+    "synonyms": ["maintain", "sustain"],
+    "verbForms": ["keep", "keeps", "kept", "keeping"],
+    "example": {
+      "en": "You have improved so much—keep up the great work!",
+      "vi": "Bạn đã tiến bộ rất nhiều — hãy tiếp tục phát huy nhé!"
+    }
+  },
+  {
+    "id": "pv-32",
+    "text": "point out",
+    "ipa": "/pɔɪnt aʊt/",
+    "meaningVi": "chỉ ra, lưu ý để người khác nhận thấy điều gì đó",
+    "meaningEn": "to draw attention to a fact, detail, or mistake",
+    "separable": true,
+    "synonyms": ["highlight", "indicate"],
+    "verbForms": ["point", "points", "pointed", "pointing"],
+    "example": {
+      "en": "Thank you for pointing out that spelling mistake.",
+      "vi": "Cảm ơn bạn đã chỉ ra lỗi chính tả đó."
+    }
+  },
+  {
+    "id": "pv-33",
+    "text": "call off",
+    "ipa": "/kɔːl ɒf/",
+    "meaningVi": "hủy bỏ một sự kiện, kế hoạch đã định trước",
+    "meaningEn": "to cancel a planned event or activity",
+    "separable": true,
+    "synonyms": ["cancel", "abort"],
+    "verbForms": ["call", "calls", "called", "calling"],
+    "example": {
+      "en": "The organizers called off the match due to the storm.",
+      "vi": "Ban tổ chức đã hủy trận đấu vì cơn bão."
+    }
+  },
+  {
+    "id": "pv-34",
+    "text": "deal with",
+    "ipa": "/diːl wɪð/",
+    "meaningVi": "xử lý, giải quyết một tình huống, vấn đề hoặc đối tượng",
+    "meaningEn": "to handle or manage a problem, task, or situation",
+    "separable": false,
+    "synonyms": ["handle", "manage"],
+    "verbForms": ["deal", "deals", "dealt", "dealing"],
+    "example": {
+      "en": "Calm communication helps us deal with difficult situations.",
+      "vi": "Giao tiếp bình tĩnh giúp chúng ta xử lý những tình huống khó khăn."
+    }
+  },
+  {
+    "id": "pv-35",
+    "text": "look up",
+    "ipa": "/lʊk ʌp/",
+    "meaningVi": "tra cứu thông tin (từ điển, số điện thoại); trở nên khá hơn",
+    "meaningEn": "to search for information in a dictionary or reference; to improve",
+    "separable": true,
+    "synonyms": ["search", "consult"],
+    "verbForms": ["look", "looks", "looked", "looking"],
+    "example": {
+      "en": "Whenever you read, look up unfamiliar words in context.",
+      "vi": "Mỗi khi đọc sách, hãy tra nghĩa những từ lạ theo ngữ cảnh."
+    }
+  },
+  {
+    "id": "pv-36",
+    "text": "go through",
+    "ipa": "/ɡəʊ θruː/",
+    "meaningVi": "trải qua (giai đoạn khó khăn); xem xét kỹ lưỡng tài liệu",
+    "meaningEn": "to experience something difficult; to examine carefully",
+    "separable": false,
+    "synonyms": ["experience", "review"],
+    "verbForms": ["go", "goes", "went", "gone", "going"],
+    "example": {
+      "en": "Let's go through the checklist together before submitting.",
+      "vi": "Hãy cùng rà soát lại danh sách kiểm tra trước khi nộp nhé."
+    }
+  },
+  {
+    "id": "pv-37",
+    "text": "end up",
+    "ipa": "/end ʌp/",
+    "meaningVi": "cuối cùng lại dẫn đến kết quả hoặc tình huống nào đó",
+    "meaningEn": "to finally reach a state, place, or decision",
+    "separable": false,
+    "synonyms": ["eventually become", "wind up"],
+    "verbForms": ["end", "ends", "ended", "ending"],
+    "example": {
+      "en": "We got lost at first, yet we ended up discovering a lovely bakery.",
+      "vi": "Ban đầu chúng tôi bị lạc, nhưng cuối cùng lại tìm thấy một tiệm bánh rất dễ thương."
+    }
+  },
+  {
+    "id": "pv-38",
+    "text": "hold on",
+    "ipa": "/həʊld ɒn/",
+    "meaningVi": "chờ một chút; nắm chặt lấy thứ gì đó",
+    "meaningEn": "to wait for a short time; to grip tightly",
+    "separable": false,
+    "synonyms": ["wait", "hang on"],
+    "verbForms": ["hold", "holds", "held", "holding"],
+    "example": {
+      "en": "Hold on a second—I will grab a pen to write that down.",
+      "vi": "Chờ một chút nhé — mình lấy cây bút để ghi lại ngay."
+    }
+  },
+  {
+    "id": "pv-39",
+    "text": "put on",
+    "ipa": "/pʊt ɒn/",
+    "meaningVi": "mặc vào, đội vào (quần áo, mũ); bật (nhạc); tăng cân",
+    "meaningEn": "to dress oneself in clothing; to play music; to gain weight",
+    "separable": true,
+    "synonyms": ["wear", "dress in"],
+    "verbForms": ["put", "puts", "putting"],
+    "example": {
+      "en": "Put on a warm jacket before stepping into the evening breeze.",
+      "vi": "Hãy mặc áo khoác ấm trước khi ra ngoài đón gió tối nhé."
+    }
+  },
+  {
+    "id": "pv-40",
+    "text": "get along with",
+    "ipa": "/ɡet əˈlɒŋ wɪð/",
+    "meaningVi": "hòa thuận, có mối quan hệ tốt đẹp với ai đó",
+    "meaningEn": "to have a friendly and harmonious relationship with someone",
+    "separable": false,
+    "synonyms": ["get on with", "harmonize"],
+    "verbForms": ["get", "gets", "got", "gotten", "getting"],
+    "example": {
+      "en": "She gets along with all of her teammates.",
+      "vi": "Cô ấy hòa thuận với tất cả các đồng đội của mình."
+    }
+  }
+]

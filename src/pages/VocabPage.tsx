@@ -9,6 +9,7 @@ import {
   Trash2,
   Volume2,
 } from 'lucide-react';
+import { ClickableEnglishText } from '../components/ClickableEnglishText';
 import { IrregularVerbsSection } from '../components/IrregularVerbsSection';
 import { PARTS_OF_SPEECH, PRONUNCIATION_DATA } from '../data/vocab';
 import { speakText } from '../services/audio';
@@ -240,7 +241,13 @@ export function VocabPage() {
                     className="p-3 rounded-[16px] bg-[var(--surface-2)]/60 border border-[var(--border)]/60 text-sm flex items-start justify-between gap-2"
                   >
                     <div>
-                      <p className="font-medium">{ex.en}</p>
+                      <p className="font-medium">
+                        <ClickableEnglishText
+                          text={ex.en}
+                          boldWords={ex.focusWord ? [ex.focusWord] : undefined}
+                          sourceLabel="Từ loại"
+                        />
+                      </p>
                       <p className="text-xs text-[var(--text-muted)] mt-0.5">{ex.vi}</p>
                     </div>
                     <button

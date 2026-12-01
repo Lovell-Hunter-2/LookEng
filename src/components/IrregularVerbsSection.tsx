@@ -17,6 +17,7 @@ import {
   X,
   XCircle,
 } from 'lucide-react';
+import { ClickableEnglishText } from './ClickableEnglishText';
 import { IRREGULAR_VERBS } from '../data/vocab';
 import { speakText } from '../services/audio';
 import {
@@ -736,7 +737,12 @@ export function IrregularVerbsSection() {
                                 <Volume2 className="w-3 h-3" strokeWidth={1.75} />
                               </button>
                               <div>
-                                <p className="italic">{v.example.en}</p>
+                                <p className="italic">
+                                  <ClickableEnglishText
+                                    text={v.example.en}
+                                    sourceLabel="Động từ bất quy tắc"
+                                  />
+                                </p>
                                 <p>{v.example.vi}</p>
                               </div>
                             </div>
@@ -899,7 +905,12 @@ export function IrregularVerbsSection() {
                           <Volume2 className="w-3 h-3" strokeWidth={1.75} />
                         </button>
                         <div>
-                          <p className="italic text-[var(--text)]">{v.example.en}</p>
+                          <p className="italic text-[var(--text)]">
+                            <ClickableEnglishText
+                              text={v.example.en}
+                              sourceLabel="Động từ bất quy tắc"
+                            />
+                          </p>
                           <p className="mt-0.5">{v.example.vi}</p>
                         </div>
                       </div>
@@ -1039,7 +1050,13 @@ export function IrregularVerbsSection() {
                     className="w-full max-w-[560px] p-3.5 rounded-[16px] app-surface-2 text-left flex items-start justify-between gap-2"
                   >
                     <div className="text-sm space-y-0.5">
-                      <p className="font-medium">{activeCard.example.en}</p>
+                      <p className="font-medium">
+                        <ClickableEnglishText
+                          text={activeCard.example.en}
+                          stopPropagation
+                          sourceLabel="Động từ bất quy tắc"
+                        />
+                      </p>
                       <p className="text-xs text-[var(--text-muted)]">{activeCard.example.vi}</p>
                     </div>
                     <button

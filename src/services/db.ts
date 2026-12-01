@@ -21,6 +21,14 @@ export interface LookupRecord {
   cachedAt: number;
 }
 
+export interface DefinitionTranslationRecord {
+  key: string; // "vi:<normalized_en_definition>"
+  sourceText: string;
+  targetLang: 'vi';
+  translatedText: string;
+  cachedAt: number;
+}
+
 export interface HistoryRecord {
   id?: number;
   word: string;
@@ -119,6 +127,8 @@ export interface TranslationRecord {
   mode?: 'standard' | 'advanced';
   sourceText: string;
   paragraphs: TranslationParagraph[];
+  isWordByWord?: boolean;
+  fallbackNotice?: string;
   createdAt: number;
 }
 
@@ -142,8 +152,8 @@ export interface AiQuoteRecord {
 }
 
 export interface ModuleProgressRecord {
-  key: string; // e.g., "grammar:1", "vocab:business:0", "verb:go"
-  module: 'grammar' | 'vocab' | 'verb' | 'idiom' | 'quote' | 'story';
+  key: string; // e.g., "grammar:1", "vocab:business:0", "verb:go", "shadowing:shadow-a2-1", "phrase:phr-pv-001"
+  module: 'grammar' | 'vocab' | 'verb' | 'idiom' | 'quote' | 'story' | 'shadowing' | 'phrase';
   itemId: string;
   completed: boolean;
   score?: number;
@@ -181,6 +191,7 @@ export class TraTuDatabase extends Dexie {
   aiQuotes!: Table<AiQuoteRecord, string>;
   moduleProgress!: Table<ModuleProgressRecord, string>;
   wrongExercises!: Table<WrongExerciseRecord, number>;
+  definitionTranslations!: Table<DefinitionTranslationRecord, string>;
 
   constructor() {
     super('TraTuDB');
@@ -202,11 +213,16 @@ export class TraTuDatabase extends Dexie {
       quoteVocabCache: '&quoteId, cachedAt',
       aiQuotes: '&id, createdAt',
     };
-    this.version(1).stores(v1Stores);
-    this.version(2).stores({
+    const v2Stores = {
       ...v1Stores,
       moduleProgress: '&key, module, itemId, completed, updatedAt',
       wrongExercises: '++id, module, topicId, exerciseId, createdAt',
+    };
+    this.version(1).stores(v1Stores);
+    this.version(2).stores(v2Stores);
+    this.version(3).stores({
+      ...v2Stores,
+      definitionTranslations: '&key, targetLang, cachedAt',
     });
   }
 }
@@ -330,6 +346,7 @@ export async function exportAllDataJson(): Promise<string> {
     aiQuotes: await db.aiQuotes.toArray(),
     moduleProgress: await db.moduleProgress.toArray(),
     wrongExercises: await db.wrongExercises.toArray(),
+    definitionTranslations: await db.definitionTranslations.toArray(),
   };
   return JSON.stringify(payload, null, 2);
 }
@@ -361,8 +378,14 @@ export async function importAllDataJson(rawJson: string): Promise<void> {
       db.aiQuotes,
       db.moduleProgress,
       db.wrongExercises,
+      db.definitionTranslations,
     ],
     async () => {
+      if (Array.isArray(data.definitionTranslations)) {
+        await db.definitionTranslations.bulkPut(
+          data.definitionTranslations as DefinitionTranslationRecord[]
+        );
+      }
       if (Array.isArray(data.moduleProgress)) {
         await db.moduleProgress.bulkPut(data.moduleProgress as ModuleProgressRecord[]);
       }

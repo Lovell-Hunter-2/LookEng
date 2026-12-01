@@ -11,13 +11,16 @@ import { PageFlip } from 'page-flip';
 import { Bookmark, Check, RotateCcw, Star, Volume2 } from 'lucide-react';
 import { ClickableEnglishText } from './ClickableEnglishText';
 import {
+  canStartMouseDragFlip,
+  detectHorizontalSwipe,
   estimateReadingMinutes,
   getStoryLevel,
+  shouldActivateMouseDragFlip,
   type StoryDisplayMode,
   type StoryFontSize,
   type StoryPageData,
 } from '../services/storyUtils';
-import type { StoryItem } from '../types';
+import type { LocalWordTranslation, StoryItem } from '../types';
 
 export interface StoryBookFlipHandle {
   flipNext: () => void;
@@ -41,7 +44,11 @@ interface StoryBookFlipProps {
   onToggleFavorite: () => void;
   onRestartStory: () => void;
   onBackToList: () => void;
-  onWordClick?: (word: string, anchorEl: HTMLButtonElement) => void;
+  onWordClick?: (
+    word: string,
+    anchorEl: HTMLButtonElement,
+    detectedLocal?: LocalWordTranslation | null
+  ) => void;
 }
 
 const EN_SIZE_CLASS: Record<StoryFontSize, string> = {
@@ -193,13 +200,6 @@ export const StoryBookFlip = React.forwardRef<StoryBookFlipHandle, StoryBookFlip
 
       const clampedStart = Math.max(0, Math.min(latestPageIndexRef.current, pageContainers.length - 1));
 
-      const handleStageMouseDownCapture = (event: MouseEvent) => {
-        if (document.querySelector('[data-testid="story-word-popover"]')) {
-          event.stopPropagation();
-        }
-      };
-      stageEl.addEventListener('mousedown', handleStageMouseDownCapture, true);
-
       const pf = new PageFlip(mountEl, {
         width: metrics.pageWidth,
         height: metrics.pageHeight,
@@ -218,10 +218,11 @@ export const StoryBookFlip = React.forwardRef<StoryBookFlipHandle, StoryBookFlip
         mobileScrollSupport: true,
         swipeDistance: 35,
         clickEventForward: true,
-        useMouseEvents: true,
-        // Keep hover completely inert so moving cursor near book edges/corners never folds or turns pages
+        // Disable StPageFlip's global mousemove/mousedown/mouseup listeners completely so
+        // hovering near edges/corners, selecting text, or dismissing StoryWordPopover never flips pages.
+        useMouseEvents: false,
         showPageCorners: false,
-        disableFlipByClick: true,
+        disableFlipByClick: false,
       });
 
       pf.on('flip', (e: { data?: unknown }) => {
@@ -237,8 +238,239 @@ export const StoryBookFlip = React.forwardRef<StoryBookFlipHandle, StoryBookFlip
       pf.loadFromHTML(pageContainers);
       pageFlipRef.current = pf;
 
+      // Deliberate click-and-drag page flip with mouse (NO hover/mousemove listeners when mouse button is up)
+      let activeDragCleanup: (() => void) | null = null;
+
+      const handleMouseDown = (e: MouseEvent) => {
+        const target = e.target as HTMLElement | null;
+        const bookEl = (mountEl.querySelector('.stf__block') as HTMLElement | null) ?? mountEl;
+        const bookRect = bookEl.getBoundingClientRect();
+        if (bookRect.width <= 0 || bookRect.height <= 0) return;
+
+        const isInteractiveTarget = Boolean(
+          target?.closest(
+            'button, a, input, textarea, select, [data-story-word-btn="true"], [data-word-popover-btn="true"]'
+          )
+        );
+        const isInsideTextParagraph = Boolean(target?.closest('p'));
+
+        if (
+          !canStartMouseDragFlip({
+            button: e.button,
+            popoverOpen: Boolean(document.querySelector('[data-testid="story-word-popover"]')),
+            isInteractiveTarget,
+            isInsideTextParagraph,
+            clientX: e.clientX,
+            stageLeft: bookRect.left,
+            stageWidth: bookRect.width,
+          })
+        ) {
+          return;
+        }
+
+        const startClientX = e.clientX;
+        const startClientY = e.clientY;
+        const startTime = Date.now();
+        let dragActive = false;
+        let dragDirection: 'next' | 'prev' | null = null;
+
+        const toLocalPoint = (clientX: number, clientY: number) => ({
+          x: clientX - bookRect.left,
+          y: Math.max(2, Math.min(bookRect.height - 2, clientY - bookRect.top)),
+        });
+
+        const cleanupListeners = () => {
+          window.removeEventListener('mousemove', handleWindowMouseMove);
+          window.removeEventListener('mouseup', handleWindowMouseUp);
+          window.removeEventListener('blur', handleWindowBlur);
+          if (activeDragCleanup === cleanupListeners) {
+            activeDragCleanup = null;
+          }
+        };
+
+        const cancelActiveDrag = () => {
+          cleanupListeners();
+          if (dragActive && !effectiveReduceMotion) {
+            const resetPoint = toLocalPoint(startClientX, startClientY);
+            pf.userStop(resetPoint, false);
+          }
+          dragActive = false;
+          dragDirection = null;
+        };
+
+        const handleWindowBlur = () => {
+          cancelActiveDrag();
+        };
+
+        const handleWindowMouseMove = (moveEvent: MouseEvent) => {
+          // If primary mouse button was released outside the window, cancel cleanly
+          if ((moveEvent.buttons & 1) === 0) {
+            cancelActiveDrag();
+            return;
+          }
+
+          const curPos = toLocalPoint(moveEvent.clientX, moveEvent.clientY);
+
+          if (!dragActive) {
+            if (
+              !shouldActivateMouseDragFlip({
+                startX: startClientX,
+                startY: startClientY,
+                currentX: moveEvent.clientX,
+                currentY: moveEvent.clientY,
+              })
+            ) {
+              return;
+            }
+
+            const dir: 'next' | 'prev' = moveEvent.clientX < startClientX ? 'next' : 'prev';
+            const cur = pf.getCurrentPageIndex();
+            const canGoNext = metrics.isSpread
+              ? cur + 2 < pageContainers.length
+              : cur < pageContainers.length - 1;
+            const canGoPrev = cur > 0;
+
+            if ((dir === 'next' && !canGoNext) || (dir === 'prev' && !canGoPrev)) {
+              cleanupListeners();
+              return;
+            }
+
+            dragActive = true;
+            dragDirection = dir;
+            window.getSelection()?.removeAllRanges();
+            moveEvent.preventDefault();
+
+            if (!effectiveReduceMotion) {
+              const rawStart = toLocalPoint(startClientX, startClientY);
+              const anchoredStart = {
+                x:
+                  dir === 'next'
+                    ? Math.max(rawStart.x, bookRect.width * 0.68)
+                    : Math.min(rawStart.x, bookRect.width * 0.32),
+                y: rawStart.y,
+              };
+              pf.startUserTouch(anchoredStart);
+              pf.userMove(curPos, false);
+            }
+            return;
+          }
+
+          moveEvent.preventDefault();
+          if (!effectiveReduceMotion) {
+            pf.userMove(curPos, false);
+          }
+        };
+
+        const handleWindowMouseUp = (upEvent: MouseEvent) => {
+          cleanupListeners();
+          if (!dragActive || !dragDirection) return;
+
+          const endPos = toLocalPoint(upEvent.clientX, upEvent.clientY);
+          const swipeDir = detectHorizontalSwipe({
+            startX: startClientX,
+            startY: startClientY,
+            endX: upEvent.clientX,
+            endY: upEvent.clientY,
+            durationMs: Date.now() - startTime,
+            minDistancePx: 55,
+            maxDurationMs: 750,
+          });
+
+          if (effectiveReduceMotion) {
+            const dx = upEvent.clientX - startClientX;
+            const threshold = Math.max(55, bookRect.width * 0.22);
+            if (swipeDir === 'next' || (dragDirection === 'next' && -dx >= threshold)) {
+              pf.turnToNextPage();
+            } else if (swipeDir === 'prev' || (dragDirection === 'prev' && dx >= threshold)) {
+              pf.turnToPrevPage();
+            }
+          } else if (swipeDir && swipeDir === dragDirection) {
+            // Assist crisp deliberate horizontal drags so the curl finishes smoothly across the spine
+            const commitX = metrics.isSpread
+              ? swipeDir === 'next'
+                ? Math.min(endPos.x, bookRect.width * 0.35)
+                : Math.max(endPos.x, bookRect.width * 0.65)
+              : swipeDir === 'next'
+                ? Math.min(endPos.x, -12)
+                : Math.max(endPos.x, bookRect.width + 12);
+            const commitPos = { x: commitX, y: endPos.y };
+            pf.userMove(commitPos, false);
+            pf.userStop(commitPos, false);
+          } else {
+            pf.userStop(endPos, false);
+          }
+
+          dragActive = false;
+          dragDirection = null;
+        };
+
+        activeDragCleanup?.();
+        activeDragCleanup = cleanupListeners;
+        window.addEventListener('mousemove', handleWindowMouseMove);
+        window.addEventListener('mouseup', handleWindowMouseUp);
+        window.addEventListener('blur', handleWindowBlur);
+      };
+
+      // Preserve deliberate horizontal touch swipes on touch devices
+      let touchStart: { x: number; y: number; time: number } | null = null;
+      const handleTouchStart = (e: TouchEvent) => {
+        if (e.touches.length !== 1) {
+          touchStart = null;
+          return;
+        }
+        if (document.querySelector('[data-testid="story-word-popover"]')) {
+          touchStart = null;
+          return;
+        }
+        const t = e.touches[0];
+        touchStart = { x: t.clientX, y: t.clientY, time: Date.now() };
+      };
+
+      const handleTouchEnd = (e: TouchEvent) => {
+        if (!touchStart || e.changedTouches.length === 0) return;
+        const start = touchStart;
+        touchStart = null;
+        if (document.querySelector('[data-testid="story-word-popover"]')) return;
+        const t = e.changedTouches[0];
+        const dir = detectHorizontalSwipe({
+          startX: start.x,
+          startY: start.y,
+          endX: t.clientX,
+          endY: t.clientY,
+          durationMs: Date.now() - start.time,
+        });
+        if (!dir) return;
+        const cur = pf.getCurrentPageIndex();
+        if (dir === 'next' && cur < pageContainers.length - 1) {
+          if (effectiveReduceMotion) {
+            pf.turnToNextPage();
+          } else {
+            pf.flipNext('bottom' as never);
+          }
+        } else if (dir === 'prev' && cur > 0) {
+          if (effectiveReduceMotion) {
+            pf.turnToPrevPage();
+          } else {
+            pf.flipPrev('bottom' as never);
+          }
+        }
+      };
+
+      const handleTouchCancel = () => {
+        touchStart = null;
+      };
+
+      stageEl.addEventListener('mousedown', handleMouseDown);
+      stageEl.addEventListener('touchstart', handleTouchStart, { passive: true });
+      stageEl.addEventListener('touchend', handleTouchEnd, { passive: true });
+      stageEl.addEventListener('touchcancel', handleTouchCancel, { passive: true });
+
       return () => {
-        stageEl.removeEventListener('mousedown', handleStageMouseDownCapture, true);
+        activeDragCleanup?.();
+        stageEl.removeEventListener('mousedown', handleMouseDown);
+        stageEl.removeEventListener('touchstart', handleTouchStart);
+        stageEl.removeEventListener('touchend', handleTouchEnd);
+        stageEl.removeEventListener('touchcancel', handleTouchCancel);
         pageFlipRef.current = null;
         try {
           pf.destroy();
@@ -268,16 +500,8 @@ export const StoryBookFlip = React.forwardRef<StoryBookFlipHandle, StoryBookFlip
       if (cur <= 0) return;
       if (effectiveReduceMotion) {
         pf.turnToPrevPage();
-        return;
-      }
-      // Temporarily allow programmatic flipPrev in portrait mode where Flip.ts omits rect.left offset in isPointOnCorners
-      const settings = pf.getSettings();
-      const prevDisableByClick = settings.disableFlipByClick;
-      settings.disableFlipByClick = false;
-      try {
+      } else {
         pf.flipPrev('bottom' as never);
-      } finally {
-        settings.disableFlipByClick = prevDisableByClick;
       }
     }, [effectiveReduceMotion]);
 

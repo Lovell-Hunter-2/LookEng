@@ -31,6 +31,9 @@ import {
   PARTS_OF_SPEECH,
   PRONUNCIATION_DATA,
   SENTENCE_PATTERNS,
+  SHADOWING_CATEGORIES,
+  SHADOWING_SCRIPT_LEVELS,
+  SHADOWING_SCRIPTS,
   SHADOWING_SENTENCES,
   SHADOWING_TOPICS,
   STATIC_PROVERBS,
@@ -43,26 +46,41 @@ import {
   VI_IDIOMS,
   getGrammarCoverageStats,
   getKnowledgeLibraryOverview,
+  getShadowingLibraryStats,
   getStoriesCoverageReport,
 } from '../data/index.ts';
 import {
+  buildShadowingVocabMap,
   classifySentenceLevel,
+  computeScriptCompletion,
   computeShadowingProgress,
   countEnglishWords,
+  countScriptWords,
+  filterShadowingScripts,
   filterShadowingSentences,
+  formatDurationLabel,
+  getSegmentTextForAccent,
   isSpeechSynthesisSupported,
+  selectVoiceForAccent,
 } from './shadowingUtils.ts';
 import {
   MISSING_VI_FALLBACK,
+  canStartMouseDragFlip,
   countStoryEnglishWords,
+  detectHorizontalSwipe,
   estimateReadingMinutes,
   filterStories,
   findPageForParagraph,
   getPageEnglishSpeechText,
   getStoryLevel,
   paginateStoryParagraphs,
+  shouldActivateMouseDragFlip,
 } from './storyUtils.ts';
-import { computePopoverPosition } from './storyPopoverUtils.ts';
+import {
+  buildLocalTranslationMap,
+  computePopoverPosition,
+  lookupLocalWordTranslation,
+} from './storyPopoverUtils.ts';
 import type { GrammarContent, IrregularVerb, StoryItem } from '../types/index.ts';
 
 test('reviewSm2 schedules intervals and resets lapses cleanly', () => {
@@ -1341,7 +1359,7 @@ test('irregularVerbUtils filters, checks dual-form answers, and builds 4-option 
 test('unified knowledge library exports normalized schemas for all modules offline', () => {
   const overview = getKnowledgeLibraryOverview();
   assert.equal(overview.offlineReady, true);
-  assert.equal(overview.modules.length, 8);
+  assert.equal(overview.modules.length, 10);
 
   assert.equal(GRAMMAR_TOPICS.length, 111);
   assert.equal(SENTENCE_PATTERNS.length, 15);
@@ -1371,7 +1389,7 @@ test('unified knowledge library exports normalized schemas for all modules offli
   assert.equal(STATIC_QUOTES.length, 60);
   assert.ok(STATIC_QUOTES.every((q) => Array.isArray(q.vocab) && q.vocab.length > 0));
   assert.equal(STORY_CATEGORIES.length, 7);
-  assert.equal(STATIC_STORIES.length, 60);
+  assert.equal(STATIC_STORIES.length, 134);
 });
 
 test('shadowing dataset and utilities validate topics, word-count levels, filtering, and progress', () => {
@@ -1414,8 +1432,8 @@ test('shadowing dataset and utilities validate topics, word-count levels, filter
   assert.equal(isSpeechSynthesisSupported(), false);
 });
 
-test('offline bilingual stories dataset has 72 valid stories, tracks A2-C1 quota accurately, and validates Batch 1 (12 B1) + Batch 2 (12 B2) + Batch 3 (12 B1) + Batch 4 (12 B2)', () => {
-  assert.equal(STATIC_STORIES.length, 72);
+test('offline bilingual stories dataset has 134 valid stories, completes A2-C1 quota, and validates Batch 1-9 including Batch 9 (10 C1, 2 B1, 2 B2)', () => {
+  assert.equal(STATIC_STORIES.length, 134);
   const seenIds = new Set<string>();
   const seenTitles = new Set<string>();
   const validLevels = new Set(['A2', 'A2+', 'B1', 'B2', 'C1']);
@@ -1586,6 +1604,351 @@ test('offline bilingual stories dataset has 72 valid stories, tracks A2-C1 quota
     );
   }
 
+  const batch5A2Ids = [
+    'story-a2-daily-1',
+    'story-a2-friend-1',
+    'story-a2-family-1',
+    'story-a2-study-1',
+    'story-a2-work-1',
+    'story-a2-travel-1',
+    'story-a2-kindness-1',
+    'story-a2-growth-1',
+  ];
+  assert.equal(batch5A2Ids.length, 8);
+
+  for (const id of batch5A2Ids) {
+    const found = STATIC_STORIES.find((s) => s.id === id);
+    assert.ok(found, `Missing Batch 5 A2 story ${id}`);
+    assert.equal(found.level, 'A2', `Expected A2 level for ${id}`);
+    assert.ok(
+      found.sourceType === 'adaptation' || found.sourceType === 'original',
+      `Missing valid sourceType for ${id}`
+    );
+    assert.ok((found.genre || '').trim().length > 0, `Missing genre for ${id}`);
+    assert.ok((found.topic || '').trim().length > 0, `Missing topic for ${id}`);
+    assert.ok((found.sourceNote || '').trim().length > 0, `Missing sourceNote for ${id}`);
+    assert.ok((found.summary || '').trim().length > 0, `Missing summary for ${id}`);
+    assert.ok(
+      Array.isArray(found.keyVocab) && found.keyVocab.length === 6,
+      `Expected 6 keyVocab entries for Batch 5 A2 story ${id}`
+    );
+    const wordCount = countStoryEnglishWords(found.paragraphs);
+    assert.ok(
+      wordCount >= 350 && wordCount <= 650,
+      `Expected 350-650 EN words for Batch 5 A2 story ${id}, got ${wordCount}`
+    );
+  }
+
+  const batch6B2Ids = [
+    'story-b2-classic-8',
+    'story-b2-classic-9',
+    'story-b2-classic-10',
+    'story-b2-ethics-1',
+    'story-b2-social-3',
+    'story-b2-history-3',
+    'story-b2-mystery-5',
+    'story-b2-env-1',
+    'story-b2-adv-3',
+    'story-b2-scifi-1',
+    'story-b2-psych-3',
+    'story-b2-essay-3',
+  ];
+  assert.equal(batch6B2Ids.length, 12);
+
+  for (const id of batch6B2Ids) {
+    const found = STATIC_STORIES.find((s) => s.id === id);
+    assert.ok(found, `Missing Batch 6 B2 story ${id}`);
+    assert.equal(found.level, 'B2', `Expected B2 level for ${id}`);
+    assert.ok(
+      found.sourceType === 'adaptation' || found.sourceType === 'original',
+      `Missing valid sourceType for ${id}`
+    );
+    assert.ok((found.genre || '').trim().length > 0, `Missing genre for ${id}`);
+    assert.ok((found.topic || '').trim().length > 0, `Missing topic for ${id}`);
+    assert.ok((found.sourceNote || '').trim().length > 0, `Missing sourceNote for ${id}`);
+    assert.ok((found.summary || '').trim().length > 0, `Missing summary for ${id}`);
+    assert.ok(
+      Array.isArray(found.keyVocab) && found.keyVocab.length === 6,
+      `Expected 6 keyVocab entries for Batch 6 B2 story ${id}`
+    );
+    assert.ok(
+      found.paragraphs.every((p) => p.en.trim().length > 0 && p.vi.trim().length > 0),
+      `Expected aligned non-empty EN/VI paragraphs for ${id}`
+    );
+    const wordCount = countStoryEnglishWords(found.paragraphs);
+    assert.ok(
+      wordCount >= 1000 && wordCount <= 1700,
+      `Expected 1000-1700 EN words for Batch 6 B2 story ${id}, got ${wordCount}`
+    );
+  }
+
+  const batch7B1Ids = [
+    'story-b1-friend-1',
+    'story-b1-work-2',
+    'story-b1-family-2',
+    'story-b1-kind-1',
+    'story-b1-travel-1',
+    'story-b1-problem-1',
+    'story-b1-growth-1',
+    'story-b1-mys-3',
+  ];
+  assert.equal(batch7B1Ids.length, 8);
+
+  for (const id of batch7B1Ids) {
+    const found = STATIC_STORIES.find((s) => s.id === id);
+    assert.ok(found, `Missing Batch 7 B1 story ${id}`);
+    assert.equal(found.level, 'B1', `Expected B1 level for ${id}`);
+    assert.ok(
+      found.sourceType === 'adaptation' || found.sourceType === 'original',
+      `Missing valid sourceType for ${id}`
+    );
+    assert.ok((found.genre || '').trim().length > 0, `Missing genre for ${id}`);
+    assert.ok((found.topic || '').trim().length > 0, `Missing topic for ${id}`);
+    assert.ok((found.sourceNote || '').trim().length > 0, `Missing sourceNote for ${id}`);
+    assert.ok((found.summary || '').trim().length > 0, `Missing summary for ${id}`);
+    assert.ok(
+      Array.isArray(found.keyVocab) && found.keyVocab.length === 6,
+      `Expected 6 keyVocab entries for Batch 7 B1 story ${id}`
+    );
+    assert.ok(
+      found.paragraphs.every((p) => p.en.trim().length > 0 && p.vi.trim().length > 0),
+      `Expected aligned non-empty EN/VI paragraphs for ${id}`
+    );
+    const wordCount = countStoryEnglishWords(found.paragraphs);
+    assert.ok(
+      wordCount >= 700 && wordCount <= 1200,
+      `Expected 700-1200 EN words for Batch 7 B1 story ${id}, got ${wordCount}`
+    );
+  }
+
+  const batch8C1Ids = [
+    'story-c1-lit-1',
+    'story-c1-psych-1',
+    'story-c1-ethics-1',
+    'story-c1-history-1',
+    'story-c1-mystery-1',
+    'story-c1-scifi-1',
+    'story-c1-social-1',
+    'story-c1-tech-1',
+    'story-c1-culture-1',
+    'story-c1-essay-1',
+  ];
+  assert.equal(batch8C1Ids.length, 10);
+
+  for (const id of batch8C1Ids) {
+    const found = STATIC_STORIES.find((s) => s.id === id);
+    assert.ok(found, `Missing Batch 8 C1 story ${id}`);
+    assert.equal(found.level, 'C1', `Expected C1 level for ${id}`);
+    assert.ok(
+      found.sourceType === 'adaptation' || found.sourceType === 'original',
+      `Missing valid sourceType for ${id}`
+    );
+    assert.ok((found.genre || '').trim().length > 0, `Missing genre for ${id}`);
+    assert.ok((found.topic || '').trim().length > 0, `Missing topic for ${id}`);
+    assert.ok((found.sourceNote || '').trim().length > 0, `Missing sourceNote for ${id}`);
+    assert.ok((found.summary || '').trim().length > 0, `Missing summary for ${id}`);
+    assert.ok(
+      Array.isArray(found.keyVocab) && found.keyVocab.length === 6,
+      `Expected 6 keyVocab entries for Batch 8 C1 story ${id}`
+    );
+    assert.ok(
+      found.paragraphs.every((p) => p.en.trim().length > 0 && p.vi.trim().length > 0),
+      `Expected aligned non-empty EN/VI paragraphs for ${id}`
+    );
+    const wordCount = countStoryEnglishWords(found.paragraphs);
+    assert.ok(
+      wordCount >= 1600 && wordCount <= 2300,
+      `Expected 1600-2300 EN words for Batch 8 C1 story ${id}, got ${wordCount}`
+    );
+  }
+
+  const batch8A2PlusIds = [
+    'story-a2p-friend-1',
+    'story-a2p-work-1',
+    'story-a2p-family-1',
+    'story-a2p-travel-1',
+    'story-a2p-problem-1',
+    'story-a2p-kind-1',
+    'story-a2p-mys-1',
+  ];
+  assert.equal(batch8A2PlusIds.length, 7);
+
+  for (const id of batch8A2PlusIds) {
+    const found = STATIC_STORIES.find((s) => s.id === id);
+    assert.ok(found, `Missing Batch 8 A2+ story ${id}`);
+    assert.equal(found.level, 'A2+', `Expected A2+ level for ${id}`);
+    assert.equal(found.sourceType, 'original', `Expected original sourceType for ${id}`);
+    assert.ok((found.genre || '').trim().length > 0, `Missing genre for ${id}`);
+    assert.ok((found.topic || '').trim().length > 0, `Missing topic for ${id}`);
+    assert.ok((found.sourceNote || '').trim().length > 0, `Missing sourceNote for ${id}`);
+    assert.ok((found.summary || '').trim().length > 0, `Missing summary for ${id}`);
+    assert.ok(
+      Array.isArray(found.keyVocab) && found.keyVocab.length === 6,
+      `Expected 6 keyVocab entries for Batch 8 A2+ story ${id}`
+    );
+    assert.ok(
+      found.paragraphs.every((p) => p.en.trim().length > 0 && p.vi.trim().length > 0),
+      `Expected aligned non-empty EN/VI paragraphs for ${id}`
+    );
+    const wordCount = countStoryEnglishWords(found.paragraphs);
+    assert.ok(
+      wordCount >= 600 && wordCount <= 900,
+      `Expected 600-900 EN words for Batch 8 A2+ story ${id}, got ${wordCount}`
+    );
+  }
+
+  const batch8A2Ids = ['story-a2-neighbor-1', 'story-a2-hobby-1'];
+  assert.equal(batch8A2Ids.length, 2);
+
+  for (const id of batch8A2Ids) {
+    const found = STATIC_STORIES.find((s) => s.id === id);
+    assert.ok(found, `Missing Batch 8 A2 story ${id}`);
+    assert.equal(found.level, 'A2', `Expected A2 level for ${id}`);
+    assert.equal(found.sourceType, 'original', `Expected original sourceType for ${id}`);
+    assert.ok((found.genre || '').trim().length > 0, `Missing genre for ${id}`);
+    assert.ok((found.topic || '').trim().length > 0, `Missing topic for ${id}`);
+    assert.ok((found.sourceNote || '').trim().length > 0, `Missing sourceNote for ${id}`);
+    assert.ok((found.summary || '').trim().length > 0, `Missing summary for ${id}`);
+    assert.ok(
+      Array.isArray(found.keyVocab) && found.keyVocab.length === 6,
+      `Expected 6 keyVocab entries for Batch 8 A2 story ${id}`
+    );
+    assert.ok(
+      found.paragraphs.every((p) => p.en.trim().length > 0 && p.vi.trim().length > 0),
+      `Expected aligned non-empty EN/VI paragraphs for ${id}`
+    );
+    const wordCount = countStoryEnglishWords(found.paragraphs);
+    assert.ok(
+      wordCount >= 350 && wordCount <= 650,
+      `Expected 350-650 EN words for Batch 8 A2 story ${id}, got ${wordCount}`
+    );
+  }
+
+  const batch8B1 = STATIC_STORIES.find((s) => s.id === 'story-b1-comm-1');
+  assert.ok(batch8B1, 'Missing Batch 8 B1 story story-b1-comm-1');
+  assert.equal(batch8B1.level, 'B1');
+  assert.equal(batch8B1.sourceType, 'original');
+  assert.ok((batch8B1.genre || '').trim().length > 0);
+  assert.ok((batch8B1.topic || '').trim().length > 0);
+  assert.ok((batch8B1.sourceNote || '').trim().length > 0);
+  assert.ok((batch8B1.summary || '').trim().length > 0);
+  assert.ok(Array.isArray(batch8B1.keyVocab) && batch8B1.keyVocab.length === 6);
+  assert.ok(batch8B1.paragraphs.every((p) => p.en.trim().length > 0 && p.vi.trim().length > 0));
+  const batch8B1Words = countStoryEnglishWords(batch8B1.paragraphs);
+  assert.ok(
+    batch8B1Words >= 700 && batch8B1Words <= 1200,
+    `Expected 700-1200 EN words for Batch 8 B1 story, got ${batch8B1Words}`
+  );
+
+  const batch9C1Ids = [
+    'story-c1-lit-2',
+    'story-c1-econ-1',
+    'story-c1-env-1',
+    'story-c1-med-1',
+    'story-c1-hist-2',
+    'story-c1-forensic-1',
+    'story-c1-urban-1',
+    'story-c1-essay-2',
+    'story-c1-craft-1',
+    'story-c1-music-1',
+  ];
+  assert.equal(batch9C1Ids.length, 10);
+
+  for (const id of batch9C1Ids) {
+    const found = STATIC_STORIES.find((s) => s.id === id);
+    assert.ok(found, `Missing Batch 9 C1 story ${id}`);
+    assert.equal(found.level, 'C1', `Expected C1 level for ${id}`);
+    assert.ok(
+      found.sourceType === 'adaptation' || found.sourceType === 'original',
+      `Missing valid sourceType for ${id}`
+    );
+    assert.ok((found.genre || '').trim().length > 0, `Missing genre for ${id}`);
+    assert.ok((found.topic || '').trim().length > 0, `Missing topic for ${id}`);
+    assert.ok((found.sourceNote || '').trim().length > 0, `Missing sourceNote for ${id}`);
+    assert.ok((found.summary || '').trim().length > 0, `Missing summary for ${id}`);
+    assert.ok(
+      Array.isArray(found.keyVocab) && found.keyVocab.length === 6,
+      `Expected 6 keyVocab entries for Batch 9 C1 story ${id}`
+    );
+    assert.ok(
+      found.paragraphs.every((p) => p.en.trim().length > 0 && p.vi.trim().length > 0),
+      `Expected aligned non-empty EN/VI paragraphs for ${id}`
+    );
+    const wordCount = countStoryEnglishWords(found.paragraphs);
+    assert.ok(
+      wordCount >= 1600 && wordCount <= 2300,
+      `Expected 1600-2300 EN words for Batch 9 C1 story ${id}, got ${wordCount}`
+    );
+  }
+
+  const batch9B1Ids = ['story-b1-work-3', 'story-b1-essay-3'];
+  assert.equal(batch9B1Ids.length, 2);
+
+  for (const id of batch9B1Ids) {
+    const found = STATIC_STORIES.find((s) => s.id === id);
+    assert.ok(found, `Missing Batch 9 B1 story ${id}`);
+    assert.equal(found.level, 'B1', `Expected B1 level for ${id}`);
+    assert.equal(found.sourceType, 'original', `Expected original sourceType for ${id}`);
+    assert.ok((found.genre || '').trim().length > 0, `Missing genre for ${id}`);
+    assert.ok((found.topic || '').trim().length > 0, `Missing topic for ${id}`);
+    assert.ok((found.sourceNote || '').trim().length > 0, `Missing sourceNote for ${id}`);
+    assert.ok((found.summary || '').trim().length > 0, `Missing summary for ${id}`);
+    assert.ok(
+      Array.isArray(found.keyVocab) && found.keyVocab.length === 6,
+      `Expected 6 keyVocab entries for Batch 9 B1 story ${id}`
+    );
+    assert.ok(
+      found.paragraphs.every((p) => p.en.trim().length > 0 && p.vi.trim().length > 0),
+      `Expected aligned non-empty EN/VI paragraphs for ${id}`
+    );
+    const wordCount = countStoryEnglishWords(found.paragraphs);
+    assert.ok(
+      wordCount >= 700 && wordCount <= 1200,
+      `Expected 700-1200 EN words for Batch 9 B1 story ${id}, got ${wordCount}`
+    );
+  }
+
+  const batch9B2Ids = ['story-b2-civic-1', 'story-b2-psych-4'];
+  assert.equal(batch9B2Ids.length, 2);
+
+  for (const id of batch9B2Ids) {
+    const found = STATIC_STORIES.find((s) => s.id === id);
+    assert.ok(found, `Missing Batch 9 B2 story ${id}`);
+    assert.equal(found.level, 'B2', `Expected B2 level for ${id}`);
+    assert.equal(found.sourceType, 'original', `Expected original sourceType for ${id}`);
+    assert.ok((found.genre || '').trim().length > 0, `Missing genre for ${id}`);
+    assert.ok((found.topic || '').trim().length > 0, `Missing topic for ${id}`);
+    assert.ok((found.sourceNote || '').trim().length > 0, `Missing sourceNote for ${id}`);
+    assert.ok((found.summary || '').trim().length > 0, `Missing summary for ${id}`);
+    assert.ok(
+      Array.isArray(found.keyVocab) && found.keyVocab.length === 6,
+      `Expected 6 keyVocab entries for Batch 9 B2 story ${id}`
+    );
+    assert.ok(
+      found.paragraphs.every((p) => p.en.trim().length > 0 && p.vi.trim().length > 0),
+      `Expected aligned non-empty EN/VI paragraphs for ${id}`
+    );
+    const wordCount = countStoryEnglishWords(found.paragraphs);
+    assert.ok(
+      wordCount >= 1000 && wordCount <= 1700,
+      `Expected 1000-1700 EN words for Batch 9 B2 story ${id}, got ${wordCount}`
+    );
+  }
+
+  // Verify no duplicate EN or VI titles across entire story library
+  const seenEnTitles = new Set<string>();
+  const seenViTitles = new Set<string>();
+  for (const story of STATIC_STORIES) {
+    const enKey = story.title.trim().toLowerCase();
+    assert.ok(!seenEnTitles.has(enKey), `Duplicate EN title: ${story.title}`);
+    seenEnTitles.add(enKey);
+    const viKey = (story.titleVi || '').trim().toLowerCase();
+    if (viKey) {
+      assert.ok(!seenViTitles.has(viKey), `Duplicate VI title: ${story.titleVi}`);
+      seenViTitles.add(viKey);
+    }
+  }
+
   // Verify A2-C1 target quota & real current counts
   assert.equal(STORY_LIBRARY_TOTAL_TARGET, 134);
   assert.equal(STORY_LIBRARY_QUOTA.A2.target, 18);
@@ -1607,25 +1970,62 @@ test('offline bilingual stories dataset has 72 valid stories, tracks A2-C1 quota
     STORY_BATCH_ROADMAP.find((b) => b.batchId === 'batch-5-b2')?.status,
     'completed'
   );
+  assert.equal(
+    STORY_BATCH_ROADMAP.find((b) => b.batchId === 'batch-5-a2')?.status,
+    'completed'
+  );
+  assert.equal(
+    STORY_BATCH_ROADMAP.find((b) => b.batchId === 'batch-6-b2')?.status,
+    'completed'
+  );
+  assert.equal(
+    STORY_BATCH_ROADMAP.find((b) => b.batchId === 'batch-7-b1')?.status,
+    'completed'
+  );
+  assert.equal(
+    STORY_BATCH_ROADMAP.find((b) => b.batchId === 'batch-8-b1')?.status,
+    'completed'
+  );
+  assert.equal(
+    STORY_BATCH_ROADMAP.find((b) => b.batchId === 'batch-7-a2')?.status,
+    'completed'
+  );
+  assert.equal(
+    STORY_BATCH_ROADMAP.find((b) => b.batchId === 'batch-8-c1')?.status,
+    'completed'
+  );
+  assert.equal(
+    STORY_BATCH_ROADMAP.find((b) => b.batchId === 'batch-3-b1')?.status,
+    'completed'
+  );
+  assert.equal(
+    STORY_BATCH_ROADMAP.find((b) => b.batchId === 'batch-6b-b2')?.status,
+    'completed'
+  );
+  assert.equal(
+    STORY_BATCH_ROADMAP.find((b) => b.batchId === 'batch-9-c1')?.status,
+    'completed'
+  );
+  assert.ok(STORY_BATCH_ROADMAP.every((b) => b.status === 'completed'));
 
   const report = getStoriesCoverageReport(STATIC_STORIES);
-  assert.equal(report.totalStories, 72);
+  assert.equal(report.totalStories, 134);
   assert.equal(report.totalTarget, 134);
-  assert.equal(report.totalMissingToTarget, 62);
+  assert.equal(report.totalMissingToTarget, 0);
   assert.equal(report.duplicateIds.length, 0);
-  assert.equal(report.byLevel.A2.current, 8);
-  assert.equal(report.byLevel.A2.missingToTarget, 10);
-  assert.equal(report.byLevel['A2+'].current, 11);
-  assert.equal(report.byLevel['A2+'].missingToTarget, 7);
-  assert.equal(report.byLevel.B1.current, 29);
-  assert.equal(report.byLevel.B1.missingToTarget, 11);
-  assert.equal(report.byLevel.B2.current, 24);
-  assert.equal(report.byLevel.B2.missingToTarget, 14);
-  assert.equal(report.byLevel.C1.current, 0);
-  assert.equal(report.byLevel.C1.missingToTarget, 20);
+  assert.equal(report.byLevel.A2.current, 18);
+  assert.equal(report.byLevel.A2.missingToTarget, 0);
+  assert.equal(report.byLevel['A2+'].current, 18);
+  assert.equal(report.byLevel['A2+'].missingToTarget, 0);
+  assert.equal(report.byLevel.B1.current, 40);
+  assert.equal(report.byLevel.B1.missingToTarget, 0);
+  assert.equal(report.byLevel.B2.current, 38);
+  assert.equal(report.byLevel.B2.missingToTarget, 0);
+  assert.equal(report.byLevel.C1.current, 20);
+  assert.equal(report.byLevel.C1.missingToTarget, 0);
   assert.equal(report.bySourceType['public-domain'], 2);
-  assert.equal(report.bySourceType.adaptation, 17);
-  assert.equal(report.bySourceType.original, 53);
+  assert.equal(report.bySourceType.adaptation, 22);
+  assert.equal(report.bySourceType.original, 110);
 });
 
 test('storyUtils pagination, progress lookup, reading metrics, filtering, and missing-VI fallback work reliably', () => {
@@ -1693,7 +2093,27 @@ test('storyUtils pagination, progress lookup, reading metrics, filtering, and mi
     (sum, category) => sum + filterStories(STATIC_STORIES, { category, level: 'B2' }).length,
     0
   );
-  assert.equal(totalB2AcrossCategories, 24);
+  assert.equal(totalB2AcrossCategories, 38);
+  const totalC1AcrossCategories = STORY_CATEGORIES.reduce(
+    (sum, category) => sum + filterStories(STATIC_STORIES, { category, level: 'C1' }).length,
+    0
+  );
+  assert.equal(totalC1AcrossCategories, 20);
+  const totalA2PlusAcrossCategories = STORY_CATEGORIES.reduce(
+    (sum, category) => sum + filterStories(STATIC_STORIES, { category, level: 'A2+' }).length,
+    0
+  );
+  assert.equal(totalA2PlusAcrossCategories, 18);
+  const totalA2AcrossCategories = STORY_CATEGORIES.reduce(
+    (sum, category) => sum + filterStories(STATIC_STORIES, { category, level: 'A2' }).length,
+    0
+  );
+  assert.equal(totalA2AcrossCategories, 18);
+  const totalB1AcrossCategories = STORY_CATEGORIES.reduce(
+    (sum, category) => sum + filterStories(STATIC_STORIES, { category, level: 'B1' }).length,
+    0
+  );
+  assert.equal(totalB1AcrossCategories, 40);
 
   const filteredFavs = filterStories(STATIC_STORIES, {
     category: 'Báo song ngữ',
@@ -1758,6 +2178,252 @@ test('computePopoverPosition keeps floating Story Reader popover inside viewport
   assert.ok(mobilePos.top + Math.min(260, mobilePos.maxHeight) <= 844 - 76);
   assert.ok(mobilePos.left >= 10 && mobilePos.left + 358 <= 380);
 });
+
+test('detectHorizontalSwipe classifies deliberate touch swipes and StoryBookFlip disables mouse/hover auto-flip', () => {
+  // Deliberate swipe left -> next page
+  assert.equal(
+    detectHorizontalSwipe({ startX: 280, startY: 320, endX: 160, endY: 330, durationMs: 220 }),
+    'next'
+  );
+  // Deliberate swipe right -> prev page
+  assert.equal(
+    detectHorizontalSwipe({ startX: 100, startY: 320, endX: 220, endY: 310, durationMs: 240 }),
+    'prev'
+  );
+  // Vertical scroll ignored
+  assert.equal(
+    detectHorizontalSwipe({ startX: 200, startY: 400, endX: 140, endY: 220, durationMs: 200 }),
+    null
+  );
+  // Short tap ignored
+  assert.equal(
+    detectHorizontalSwipe({ startX: 200, startY: 300, endX: 185, endY: 302, durationMs: 80 }),
+    null
+  );
+  // Slow drag ignored
+  assert.equal(
+    detectHorizontalSwipe({ startX: 300, startY: 300, endX: 150, endY: 300, durationMs: 900 }),
+    null
+  );
+
+  // Guard against accidental re-enabling of StPageFlip hover/mouse auto-flip while verifying deliberate click-and-drag
+  const flipSrc = fs.readFileSync(path.resolve('src/components/StoryBookFlip.tsx'), 'utf8');
+  assert.ok(flipSrc.includes('useMouseEvents: false'));
+  assert.ok(flipSrc.includes('showPageCorners: false'));
+  assert.ok(flipSrc.includes('canStartMouseDragFlip'));
+  assert.ok(flipSrc.includes('shouldActivateMouseDragFlip'));
+
+  // Mouse drag-to-flip eligibility rules
+  assert.equal(
+    canStartMouseDragFlip({
+      button: 0,
+      popoverOpen: false,
+      isInteractiveTarget: false,
+      isInsideTextParagraph: false,
+      clientX: 400,
+      stageLeft: 100,
+      stageWidth: 900,
+    }),
+    true
+  );
+  // Right-click, open popover, or clicking interactive button/word never drags
+  assert.equal(
+    canStartMouseDragFlip({
+      button: 2,
+      popoverOpen: false,
+      isInteractiveTarget: false,
+      isInsideTextParagraph: false,
+      clientX: 400,
+      stageLeft: 100,
+      stageWidth: 900,
+    }),
+    false
+  );
+  assert.equal(
+    canStartMouseDragFlip({
+      button: 0,
+      popoverOpen: true,
+      isInteractiveTarget: false,
+      isInsideTextParagraph: false,
+      clientX: 950,
+      stageLeft: 100,
+      stageWidth: 900,
+    }),
+    false
+  );
+  assert.equal(
+    canStartMouseDragFlip({
+      button: 0,
+      popoverOpen: false,
+      isInteractiveTarget: true,
+      isInsideTextParagraph: false,
+      clientX: 950,
+      stageLeft: 100,
+      stageWidth: 900,
+    }),
+    false
+  );
+  // Inside inner paragraph -> preserve native text selection; near outer edge -> allow edge grip drag
+  assert.equal(
+    canStartMouseDragFlip({
+      button: 0,
+      popoverOpen: false,
+      isInteractiveTarget: false,
+      isInsideTextParagraph: true,
+      clientX: 450,
+      stageLeft: 100,
+      stageWidth: 900,
+    }),
+    false
+  );
+  assert.equal(
+    canStartMouseDragFlip({
+      button: 0,
+      popoverOpen: false,
+      isInteractiveTarget: false,
+      isInsideTextParagraph: true,
+      clientX: 970,
+      stageLeft: 100,
+      stageWidth: 900,
+    }),
+    true
+  );
+
+  // Drag activation threshold ignores clicks/micro-jiggles & vertical drags
+  assert.equal(
+    shouldActivateMouseDragFlip({ startX: 800, startY: 300, currentX: 795, currentY: 301 }),
+    false
+  );
+  assert.equal(
+    shouldActivateMouseDragFlip({ startX: 800, startY: 300, currentX: 785, currentY: 340 }),
+    false
+  );
+  assert.equal(
+    shouldActivateMouseDragFlip({ startX: 800, startY: 300, currentX: 780, currentY: 303 }),
+    true
+  );
+});
+
+test('buildLocalTranslationMap and lookupLocalWordTranslation resolve exact, inflected, and multi-word local entries offline', () => {
+  const map = buildLocalTranslationMap([
+    { word: 'patience', meaningVi: 'sự kiên nhẫn', ipa: '/ˈpeɪ.ʃəns/', pos: 'n' },
+    { word: 'walk', meaningVi: 'đi bộ', pos: 'v' },
+    { word: 'carry on', meaningVi: 'tiếp tục kiên trì', pos: 'phr.v' },
+  ]);
+
+  assert.equal(lookupLocalWordTranslation(map, 'Patience')?.meaningVi, 'sự kiên nhẫn');
+  assert.equal(lookupLocalWordTranslation(map, 'walked')?.meaningVi, 'đi bộ');
+  assert.equal(lookupLocalWordTranslation(map, 'walking')?.meaningVi, 'đi bộ');
+  assert.equal(lookupLocalWordTranslation(map, 'carry')?.meaningVi, 'tiếp tục kiên trì');
+  assert.equal(lookupLocalWordTranslation(map, 'carry')?.note, 'carry on');
+  assert.equal(lookupLocalWordTranslation(map, 'unknownword'), null);
+});
+
+test('expanded Shadowing library validates 45 scripts (9 per CEFR level A2-C1), 5 categories, unique IDs/titles, and realistic word counts', () => {
+  assert.equal(SHADOWING_SCRIPTS.length, 45);
+  assert.equal(SHADOWING_SENTENCES.length, 24);
+  assert.deepEqual(SHADOWING_SCRIPT_LEVELS, ['A2', 'A2+', 'B1', 'B2', 'C1']);
+  assert.deepEqual(SHADOWING_CATEGORIES, [
+    'Everyday English',
+    'Work & Study',
+    'Travel & Situations',
+    'Stories & Narration',
+    'Opinions & Speaking',
+  ]);
+
+  const stats = getShadowingLibraryStats();
+  assert.equal(stats.totalScripts, 45);
+  assert.equal(stats.byLevel.A2, 9);
+  assert.equal(stats.byLevel['A2+'], 9);
+  assert.equal(stats.byLevel.B1, 9);
+  assert.equal(stats.byLevel.B2, 9);
+  assert.equal(stats.byLevel.C1, 9);
+  assert.equal(stats.staticAudioCount.uk, 0);
+  assert.equal(stats.staticAudioCount.us, 0);
+
+  for (const cat of SHADOWING_CATEGORIES) {
+    assert.ok(stats.byCategory[cat] >= 7, `Expected >=7 scripts in category ${cat}`);
+  }
+
+  const seenIds = new Set<string>(SHADOWING_SENTENCES.map((s) => s.id));
+  const seenTitles = new Set<string>();
+  const minWordsByLevel: Record<string, number> = {
+    A2: 65,
+    'A2+': 100,
+    B1: 135,
+    B2: 230,
+    C1: 335,
+  };
+
+  for (const script of SHADOWING_SCRIPTS) {
+    assert.ok(!seenIds.has(script.id), `Duplicate shadowing id: ${script.id}`);
+    seenIds.add(script.id);
+
+    const normalizedTitle = script.title.trim().toLowerCase();
+    assert.ok(!seenTitles.has(normalizedTitle), `Duplicate script title: ${script.title}`);
+    seenTitles.add(normalizedTitle);
+
+    assert.ok(SHADOWING_SCRIPT_LEVELS.includes(script.level));
+    assert.ok(SHADOWING_CATEGORIES.includes(script.category));
+    assert.ok(script.title.trim().length > 0 && script.titleVi.trim().length > 0);
+    assert.ok(script.summary.trim().length > 10 && script.purpose.trim().length > 10);
+    assert.ok(script.durationSec > 0 && script.durationLabel.trim().length > 0);
+    assert.equal(script.audio.uk, null);
+    assert.equal(script.audio.us, null);
+    assert.ok(script.segments.length >= 6, `Too few segments in ${script.id}`);
+    assert.ok(script.keyVocab.length >= 4, `Too few keyVocab items in ${script.id}`);
+
+    for (const seg of script.segments) {
+      assert.ok(seg.id.trim().length > 0);
+      assert.ok(seg.en.trim().length > 0, `Empty EN segment in ${script.id}`);
+      assert.ok(seg.vi.trim().length > 0, `Empty VI segment in ${script.id}`);
+    }
+
+    const words = countScriptWords(script, 'us');
+    assert.ok(
+      words >= minWordsByLevel[script.level],
+      `Expected >=${minWordsByLevel[script.level]} words in ${script.id} (${script.level}), got ${words}`
+    );
+  }
+});
+
+test('shadowing script helpers resolve UK/US variants, voice selection, filtering, vocab map, and completion progress', () => {
+  const sample = SHADOWING_SCRIPTS.find((s) => s.id === 'shadow-a2-1')!;
+  const ukSeg = sample.segments.find((s) => Boolean(s.enUk))!;
+  assert.notEqual(ukSeg.enUk, ukSeg.en);
+  assert.equal(getSegmentTextForAccent(ukSeg, 'us'), ukSeg.en);
+  assert.equal(getSegmentTextForAccent(ukSeg, 'uk'), ukSeg.enUk);
+
+  const voices = [
+    { name: 'Google US English', lang: 'en-US' },
+    { name: 'Daniel', lang: 'en-GB' },
+    { name: 'French Voice', lang: 'fr-FR' },
+  ];
+  assert.equal(selectVoiceForAccent(voices, 'uk')?.name, 'Daniel');
+  assert.equal(selectVoiceForAccent(voices, 'us')?.name, 'Google US English');
+
+  const b2Work = filterShadowingScripts(SHADOWING_SCRIPTS, 'B2', 'Work & Study', '');
+  assert.ok(b2Work.length >= 2);
+  assert.ok(b2Work.every((s) => s.level === 'B2' && s.category === 'Work & Study'));
+
+  const searchRes = filterShadowingScripts(SHADOWING_SCRIPTS, 'all', 'all', 'Architectural Memory');
+  assert.equal(searchRes.length, 1);
+  assert.equal(searchRes[0].id, 'shadow-c1-9');
+
+  const completion = computeScriptCompletion(SHADOWING_SCRIPTS, new Set(['shadow-a2-1', 'shadow-b2-1']));
+  assert.equal(completion.completedCount, 2);
+  assert.equal(completion.totalCount, 45);
+  assert.equal(completion.percent, 4);
+
+  assert.equal(formatDurationLabel(42), '~42 giây');
+  assert.equal(formatDurationLabel(60), '~1 phút');
+  assert.equal(formatDurationLabel(136), '~2 phút 16 giây');
+
+  const vocabMap = buildShadowingVocabMap(sample.keyVocab);
+  assert.equal(vocabMap['medium']?.meaningVi, 'cỡ vừa');
+});
+
+
 
 
 

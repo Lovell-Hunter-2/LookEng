@@ -1,0 +1,827 @@
+[
+  {
+    "id": "shadow-b2-1",
+    "level": "B2",
+    "category": "Work & Study",
+    "topic": "Điều hòa bất đồng ý kiến giữa các phòng ban trong cuộc họp",
+    "title": "Facilitating Disagreement in a Cross-Functional Meeting",
+    "titleVi": "Điều hòa bất đồng trong cuộc họp liên phòng ban",
+    "summary": "Cách lắng nghe hai luồng ý kiến trái ngược giữa đội kỹ thuật và kinh doanh để đi đến quyết định chung an toàn và khả thi.",
+    "purpose": "Luyện ngôn ngữ trung lập, tóm tắt quan điểm và dẫn dắt đồng thuận ở trình độ B2.",
+    "durationSec": 136,
+    "durationLabel": "~2 phút 16 giây",
+    "audio": { "uk": null, "us": null },
+    "segments": [
+      {
+        "id": "shadow-b2-1-s1",
+        "en": "Before we wrap up today's planning session, I want to pause and look squarely at the disagreement between our engineering and marketing teams.",
+        "vi": "Trước khi khép lại buổi lập kế hoạch hôm nay, tôi muốn dừng lại một chút để nhìn thẳng vào bất đồng giữa nhóm kỹ thuật và nhóm tiếp thị.",
+        "focusNote": "Nhấn cụm 'look squarely at' để tạo sự thẳng thắn bình tĩnh."
+      },
+      {
+        "id": "shadow-b2-1-s2",
+        "en": "For the past two days, messages in our shared channel have grown tense, largely because both groups feel responsible for very different risks.",
+        "vi": "Suốt hai ngày qua, tin nhắn trong kênh chung trở nên căng thẳng hơn, phần lớn vì cả hai nhóm đều cảm thấy mình phải chịu trách nhiệm cho những rủi ro rất khác nhau.",
+        "focusNote": "Đọc mượt mệnh đề nguyên nhân 'largely because...'."
+      },
+      {
+        "id": "shadow-b2-1-s3",
+        "en": "From a customer growth perspective, launching the redesigned onboarding flow before the spring campaign could capture valuable sign-ups while attention is high.",
+        "vi": "Dưới góc độ tăng trưởng người dùng, việc tung ra quy trình chào mừng mới trước chiến dịch mùa xuân có thể thu hút nhiều lượt đăng ký giá trị khi sự chú ý đang cao.",
+        "focusNote": "Ngắt nhẹ sau 'perspective,' và nhấn 'capture valuable sign-ups'."
+      },
+      {
+        "id": "shadow-b2-1-s4",
+        "en": "Marketing has already booked partner newsletters and social placements for Monday, so delaying the entire release feels like wasting a rare seasonal window.",
+        "vi": "Bộ phận tiếp thị đã đặt sẵn bản tin đối tác và vị trí truyền thông cho thứ Hai, nên việc lùi toàn bộ đợt phát hành giống như bỏ lỡ một cơ hội theo mùa hiếm có.",
+        "focusNote": "Nhấn nhẹ 'rare seasonal window'."
+      },
+      {
+        "id": "shadow-b2-1-s5",
+        "en": "At the same time, the engineering leads raised a valid concern: rushing untested payment checks could create support tickets that overwhelm our staff.",
+        "vi": "Đồng thời, các trưởng nhóm kỹ thuật cũng nêu lên một lo ngại xác đáng: việc đẩy nhanh các bước kiểm tra thanh toán chưa thử nghiệm kỹ có thể tạo ra lượng yêu cầu hỗ trợ làm quá tải nhân sự.",
+        "focusNote": "Dừng nửa nhịp ở dấu hai chấm sau 'concern:'."
+      },
+      {
+        "id": "shadow-b2-1-s6",
+        "en": "Worse still, if checkout errors occur on a live campaign day, frustrated buyers rarely blame a single feature—they lose confidence in the whole service.",
+        "vi": "Tệ hơn nữa, nếu lỗi thanh toán xảy ra đúng ngày chạy chiến dịch, người mua bực bội hiếm khi chỉ trách một tính năng — họ mất niềm tin vào toàn bộ dịch vụ.",
+        "focusNote": "Nhấn mạnh 'rarely blame a single feature'."
+      },
+      {
+        "id": "shadow-b2-1-s7",
+        "en": "When two departments pull in opposite directions like this, the friction rarely comes from stubbornness; both sides are trying to protect the same product.",
+        "vi": "Khi hai bộ phận kéo theo hai hướng ngược nhau như vậy, sự căng thẳng hiếm khi xuất phát từ sự cố chấp; cả hai phía đều đang cố bảo vệ cùng một sản phẩm.",
+        "focusNote": "Nhấn nhẹ 'stubbornness' rồi hạ giọng chắc ở vế sau dấu chấm phẩy."
+      },
+      {
+        "id": "shadow-b2-1-s8",
+        "en": "Rather than treating this as an all-or-nothing choice between shipping on Monday or waiting six weeks, let's separate what genuinely carries risk from what does not.",
+        "vi": "Thay vì coi đây là lựa chọn được ăn cả ngã về không giữa việc phát hành vào thứ Hai hay chờ sáu tuần, hãy tách bạch phần thực sự tiềm ẩn rủi ro với phần an toàn.",
+        "focusNote": "Đọc mượt cụm 'all-or-nothing choice'."
+      },
+      {
+        "id": "shadow-b2-1-s9",
+        "en": "Could we release the simplified welcome screen for the campaign next week while keeping the existing checkout engine unchanged until automated tests pass?",
+        "vi": "Chúng ta có thể phát hành màn hình chào mừng tinh gọn cho chiến dịch tuần tới, trong khi giữ nguyên hệ thống thanh toán hiện tại cho đến khi kiểm thử tự động đạt yêu cầu không?",
+        "focusNote": "Giữ hơi đều ở câu hỏi đề xuất dài có mệnh đề 'while'."
+      },
+      {
+        "id": "shadow-b2-1-s10",
+        "en": "That phased compromise lets marketing meet its promotional deadline without asking developers to compromise stability or work late through the weekend.",
+        "vi": "Giải pháp dung hòa theo từng giai đoạn đó giúp nhóm tiếp thị kịp hạn chót quảng bá mà không buộc lập trình viên đánh đổi độ ổn định hay làm thêm cuối tuần.",
+        "focusNote": "Nhấn cụm 'phased compromise' và 'without asking'."
+      },
+      {
+        "id": "shadow-b2-1-s11",
+        "en": "Let's test this middle path with a five-percent rollout on Tuesday morning and review the error metrics together forty-eight hours later.",
+        "vi": "Hãy thử phương án trung dung này với mức triển khai năm phần trăm vào sáng thứ Ba rồi cùng xem lại chỉ số lỗi sau bốn mươi tám giờ.",
+        "focusNote": "Chốt lại với tông dứt khoát, rõ mốc thời gian."
+      },
+      {
+        "id": "shadow-b2-1-s12",
+        "en": "If both leads confirm this split works by noon, I will update the roadmap and circulate a clear summary before everyone signs off.",
+        "vi": "Nếu trưởng hai nhóm xác nhận phương án tách phần này ổn trước trưa, tôi sẽ cập nhật lộ trình và gửi bản tóm tắt rõ ràng trước khi mọi người kết thúc ngày làm việc.",
+        "focusNote": "Đọc dứt khoát cụm 'circulate a clear summary'."
+      }
+    ],
+    "keyVocab": [
+      { "word": "cross-functional", "ipa": "/ˌkrɒsˈfʌŋkʃənəl/", "pos": "adj", "vi": "liên phòng ban" },
+      { "word": "valid concern", "ipa": "/ˈvælɪd kənˈsɜːn/", "pos": "collocation", "vi": "mối lo ngại xác đáng" },
+      { "word": "overwhelm", "ipa": "/ˌəʊvəˈwelm/", "pos": "v", "vi": "làm quá tải" },
+      { "word": "phased", "ipa": "/feɪzd/", "pos": "adj", "vi": "theo từng giai đoạn" },
+      { "word": "compromise", "ipa": "/ˈkɒmprəmaɪz/", "pos": "n/v", "vi": "sự dung hòa / đánh đổi" }
+    ]
+  },
+  {
+    "id": "shadow-b2-2",
+    "level": "B2",
+    "category": "Opinions & Speaking",
+    "topic": "Thiết lập ranh giới dùng thiết bị số mà không tách biệt khỏi đời sống",
+    "title": "Setting Digital Boundaries Without Missing Real Connection",
+    "titleVi": "Đặt ranh giới với thiết bị số mà không đánh mất kết nối thật",
+    "summary": "Bàn về cách giảm thông báo gây xao nhãng mà vẫn giữ kết nối thuận tiện với bạn bè, đồng nghiệp và gia đình.",
+    "purpose": "Luyện cách trình bày quan điểm cân bằng, tránh cực đoan trong chủ đề công nghệ.",
+    "durationSec": 135,
+    "durationLabel": "~2 phút 15 giây",
+    "audio": { "uk": null, "us": null },
+    "segments": [
+      {
+        "id": "shadow-b2-2-s1",
+        "en": "Articles about digital minimalism often suggest deleting every messaging app and locking your phone in a drawer for weeks, yet most adults cannot live that way.",
+        "vi": "Các bài viết về tối giản kỹ thuật số thường khuyên xóa hết ứng dụng nhắn tin và cất điện thoại vào ngăn kéo nhiều tuần, nhưng đa số người trưởng thành không thể sống như vậy.",
+        "focusNote": "Nhấn đối lập ở 'yet most adults cannot live that way'."
+      },
+      {
+        "id": "shadow-b2-2-s2",
+        "en": "Between coordinating family errands, confirming work schedules, and keeping up with friends in distant cities, smartphones genuinely hold modern daily life together.",
+        "vi": "Từ việc sắp xếp việc nhà, xác nhận lịch làm việc cho tới giữ liên lạc với bạn bè ở xa, điện thoại thông minh thực sự gắn kết nhịp sống hằng ngày hiện đại.",
+        "focusNote": "Đọc mượt chuỗi ba cụm danh động từ liệt kê."
+      },
+      {
+        "id": "shadow-b2-2-s3",
+        "en": "When someone disappears completely offline without warning, relatives worry and teammates scramble to find answers through slower channels.",
+        "vi": "Khi một người biến mất hoàn toàn khỏi mạng mà không báo trước, người thân sẽ lo lắng còn đồng nghiệp phải chật vật tìm câu trả lời qua các kênh chậm hơn.",
+        "focusNote": "Nhấn cặp tương phản 'relatives worry' và 'teammates scramble'."
+      },
+      {
+        "id": "shadow-b2-2-s4",
+        "en": "The real problem is rarely the tool itself; it is the habit of letting uninvited alerts interrupt every quiet moment of concentration or rest.",
+        "vi": "Vấn đề thực sự hiếm khi nằm ở bản thân công cụ; nó nằm ở thói quen để các thông báo không mời mà tới cắt ngang từng khoảnh khắc tập trung hoặc nghỉ ngơi yên tĩnh.",
+        "focusNote": "Ngắt nhẹ ở dấu chấm phẩy để nhấn vế định nghĩa vấn đề."
+      },
+      {
+        "id": "shadow-b2-2-s5",
+        "en": "Even a brief buzz during deep reading forces our attention to switch tasks, leaving a mental fog that lingers long after we lock the screen again.",
+        "vi": "Ngay cả một tiếng rung ngắn giữa lúc đọc sâu cũng buộc sự chú ý của ta chuyển hướng, để lại lớp sương mờ tâm trí kéo dài rất lâu sau khi ta khóa màn hình lại.",
+        "focusNote": "Đọc rõ cụm 'lingers long after'."
+      },
+      {
+        "id": "shadow-b2-2-s6",
+        "en": "Over the last six months, I found a practical balance by turning off sound badges for everything except direct phone calls and immediate family chats.",
+        "vi": "Trong sáu tháng qua, tôi tìm được điểm cân bằng thực tế bằng cách tắt âm thanh và chấm thông báo cho mọi thứ trừ cuộc gọi trực tiếp và nhóm gia đình thân thiết.",
+        "focusNote": "Nhấn rõ 'practical balance'."
+      },
+      {
+        "id": "shadow-b2-2-s7",
+        "en": "I also moved social feeds off my home screen into a secondary folder so opening them requires a deliberate decision rather than muscle memory.",
+        "vi": "Tôi cũng chuyển các ứng dụng mạng xã hội khỏi màn hình chính vào một thư mục phụ để việc mở chúng đòi hỏi một quyết định có ý thức thay vì phản xạ quen tay.",
+        "focusNote": "Nhấn cặp đối lập 'deliberate decision' và 'muscle memory'."
+      },
+      {
+        "id": "shadow-b2-2-s8",
+        "en": "Instead of checking work threads forty times a day in five-second bursts, I open group channels intentionally at ten, two, and five.",
+        "vi": "Thay vì mở luồng tin công việc bốn mươi lần mỗi ngày theo từng nhịp năm giây, tôi chủ động kiểm tra kênh nhóm vào lúc mười giờ, hai giờ và năm giờ.",
+        "focusNote": "Nhấn trạng từ 'intentionally' trước cụm giờ."
+      },
+      {
+        "id": "shadow-b2-2-s9",
+        "en": "To avoid leaving colleagues uncertain, I set a short status note explaining that urgent issues always deserve a quick phone call.",
+        "vi": "Để không khiến đồng nghiệp băn khoăn, tôi đặt dòng trạng thái ngắn giải thích rằng các việc khẩn cấp luôn có thể gọi điện trực tiếp.",
+        "focusNote": "Đọc mượt cụm 'leaving colleagues uncertain'."
+      },
+      {
+        "id": "shadow-b2-2-s10",
+        "en": "Friends actually noticed that my replies became warmer and more thoughtful once I stopped answering mid-conversation over dinner.",
+        "vi": "Bạn bè thậm chí nhận ra câu trả lời của tôi ấm áp và chu đáo hơn hẳn kể từ khi tôi ngừng vừa ăn tối vừa nhắn tin giữa chừng.",
+        "focusNote": "Đọc liền mạch 'warmer and more thoughtful'."
+      },
+      {
+        "id": "shadow-b2-2-s11",
+        "en": "Healthy boundaries do not require rejecting technology altogether; they simply return the choice of when to engage back to human hands.",
+        "vi": "Những ranh giới lành mạnh không đòi hỏi ta phải quay lưng hoàn toàn với công nghệ; chúng chỉ đơn giản trả lại quyền lựa chọn thời điểm tương tác về tay con người.",
+        "focusNote": "Nhấn cụm 'return the choice' ở cuối."
+      },
+      {
+        "id": "shadow-b2-2-s12",
+        "en": "When you silence the noise without disconnecting from people, focus stops feeling like a lonely sacrifice.",
+        "vi": "Khi bạn làm dịu tiếng ồn mà không cắt đứt với mọi người, sự tập trung sẽ không còn mang cảm giác hy sinh cô độc nữa.",
+        "focusNote": "Kết bài với nhịp chậm rãi, giàu tính thuyết phục."
+      }
+    ],
+    "keyVocab": [
+      { "word": "minimalism", "ipa": "/ˈmɪnɪməlɪzəm/", "pos": "n", "vi": "chủ nghĩa tối giản" },
+      { "word": "errand", "ipa": "/ˈerənd/", "pos": "n", "vi": "việc vặt cần đi làm" },
+      { "word": "uninvited", "ipa": "/ˌʌnɪnˈvaɪtɪd/", "pos": "adj", "vi": "không được mời, đột ngột" },
+      { "word": "intentionally", "ipa": "/ɪnˈtenʃənəli/", "pos": "adv", "vi": "có chủ đích" },
+      { "word": "sacrifice", "ipa": "/ˈsækrɪfaɪs/", "pos": "n", "vi": "sự hy sinh" }
+    ]
+  },
+  {
+    "id": "shadow-b2-3",
+    "level": "B2",
+    "category": "Stories & Narration",
+    "topic": "Vượt qua cảm giác hụt hẫng sau buổi thuyết trình khó khăn",
+    "title": "Rebuilding Confidence After a Tough Client Presentation",
+    "titleVi": "Lấy lại tự tin sau buổi thuyết trình căng thẳng với khách hàng",
+    "summary": "Kể lại lần lúng túng trước câu hỏi hóc búa của khách hàng và cách biến thất bại thành quy trình chuẩn bị vững vàng hơn.",
+    "purpose": "Luyện kể câu chuyện trưởng thành nghề nghiệp với sắc thái cảm xúc chân thực.",
+    "durationSec": 138,
+    "durationLabel": "~2 phút 18 giây",
+    "audio": { "uk": null, "us": null },
+    "segments": [
+      {
+        "id": "shadow-b2-3-s1",
+        "en": "Two years ago, I walked out of a client pitch convinced that I had just given the worst presentation of my entire career.",
+        "vi": "Hai năm trước, tôi bước ra khỏi buổi thuyết trình với khách hàng mà tin chắc rằng mình vừa có bài nói tệ nhất trong suốt sự nghiệp.",
+        "focusNote": "Nhấn nhẹ 'worst presentation' để mở đầu đầy kịch tính."
+      },
+      {
+        "id": "shadow-b2-3-s2",
+        "en": "I had spent an entire week polishing slide layouts and memorizing smooth transitions, assuming visual polish would carry the room.",
+        "vi": "Tôi đã dành trọn một tuần trau chuốt bố cục trang chiếu và học thuộc các câu chuyển ý mượt mà, cứ ngỡ vẻ ngoài chỉn chu sẽ chinh phục cả phòng họp.",
+        "enUk": "I had spent an entire week polishing slide layouts and memorising smooth transitions, assuming visual polish would carry the room.",
+        "focusNote": "Đọc rõ cụm 'assuming visual polish would carry the room'."
+      },
+      {
+        "id": "shadow-b2-3-s3",
+        "en": "During the first ten minutes, my slides flowed smoothly, and the client's operations director nodded along with our timeline.",
+        "vi": "Trong mười phút đầu, các trang chiếu chạy khá trôi chảy và giám đốc vận hành phía khách hàng cũng gật đầu tán thành lộ trình.",
+        "focusNote": "Nhịp điệu tự tin, nhẹ nhàng tương phản với đoạn sau."
+      },
+      {
+        "id": "shadow-b2-3-s4",
+        "en": "Then their finance officer asked how our shipping forecast would behave if fuel prices jumped twenty percent—and my mind went completely blank.",
+        "vi": "Rồi giám đốc tài chính của họ hỏi dự báo vận chuyển sẽ biến động thế nào nếu giá nhiên liệu tăng vọt hai mươi phần trăm — và đầu óc tôi bỗng trống rỗng.",
+        "focusNote": "Ngừng nhẹ trước 'and my mind went completely blank'."
+      },
+      {
+        "id": "shadow-b2-3-s5",
+        "en": "Instead of calmly admitting I needed to verify the spreadsheet, I rambled through vague guesses while staring down at my notes.",
+        "vi": "Thay vì bình tĩnh thừa nhận tôi cần kiểm tra lại bảng tính, tôi lại nói lan man những phỏng đoán mơ hồ trong khi cúi gằm nhìn tài liệu.",
+        "focusNote": "Phát âm rõ động từ 'rambled' và 'vague guesses'."
+      },
+      {
+        "id": "shadow-b2-3-s6",
+        "en": "Watching the client politely close their notebooks five minutes early stung far worse than any blunt criticism could have.",
+        "vi": "Nhìn phía khách hàng lịch sự gập sổ tay lại sớm năm phút khiến tôi nhói lòng hơn bất kỳ lời phê bình thẳng thắn nào.",
+        "focusNote": "Nhấn động từ 'stung far worse'."
+      },
+      {
+        "id": "shadow-b2-3-s7",
+        "en": "That evening, I replayed every awkward pause in my head until my manager invited me to break down the meeting objectively the next morning.",
+        "vi": "Tối hôm đó, tôi tua đi tua lại từng khoảng lặng ngượng ngùng trong đầu cho tới khi quản lý mời tôi ngồi phân tích lại buổi họp một cách khách quan vào sáng hôm sau.",
+        "focusNote": "Nhấn nhẹ trạng từ 'objectively'."
+      },
+      {
+        "id": "shadow-b2-3-s8",
+        "en": "Looking at the recording without self-blame, we saw that our core proposal was actually strong; only my backup numbers for edge cases were missing.",
+        "vi": "Xem lại bản ghi mà không tự trách, chúng tôi thấy đề xuất cốt lõi thực ra rất vững; chỉ thiếu mỗi số liệu dự phòng cho các tình huống ngoại lệ.",
+        "focusNote": "Nhấn cặp đối lập 'core proposal' và 'edge cases'."
+      },
+      {
+        "id": "shadow-b2-3-s9",
+        "en": "From that afternoon onward, I changed how I prepare: before finalizing any deck, I write down the five hardest questions a skeptical listener could ask.",
+        "vi": "Từ buổi chiều đó trở đi, tôi thay đổi cách chuẩn bị: trước khi chốt bất kỳ bộ tài liệu nào, tôi viết ra năm câu hỏi khó nhất mà một người nghe hoài nghi có thể đặt ra.",
+        "enUk": "From that afternoon onwards, I changed how I prepare: before finalising any deck, I write down the five hardest questions a sceptical listener could ask.",
+        "focusNote": "Dừng nửa nhịp ở dấu hai chấm để nhấn quy trình mới."
+      },
+      {
+        "id": "shadow-b2-3-s10",
+        "en": "We sent a concise one-page sensitivity table within twenty-four hours, and I promised myself never to bluff when a question catches me off guard.",
+        "vi": "Chúng tôi gửi bảng phân tích độ nhạy gói gọn một trang trong vòng hai mươi bốn giờ, và tôi tự hứa sẽ không bao giờ nói chống chế khi bị hỏi bất ngờ.",
+        "focusNote": "Đọc rõ thành ngữ 'catches me off guard'."
+      },
+      {
+        "id": "shadow-b2-3-s11",
+        "en": "Two weeks later, that same finance officer thanked us for acknowledging the gap quickly rather than hiding behind empty confidence.",
+        "vi": "Hai tuần sau, chính vị giám đốc tài chính ấy đã cảm ơn chúng tôi vì đã thẳng thắn nhìn nhận khoảng trống dữ liệu nhanh chóng thay vì giấu sau vẻ tự tin sáo rỗng.",
+        "focusNote": "Nhấn cụm 'empty confidence'."
+      },
+      {
+        "id": "shadow-b2-3-s12",
+        "en": "Ironically, that uncomfortable afternoon built more real credibility with the client—and far steadier poise inside me—than an effortless win ever could.",
+        "vi": "Trớ trêu thay, buổi chiều khó chịu ấy lại tạo dựng uy tín thật với khách hàng — và sự điềm tĩnh vững vàng trong tôi — hơn bất kỳ chiến thắng dễ dàng nào.",
+        "focusNote": "Chốt câu sâu lắng với 'Ironically,'."
+      }
+    ],
+    "keyVocab": [
+      { "word": "ramble", "ipa": "/ˈræmbəl/", "pos": "v", "vi": "nói lan man, dài dòng" },
+      { "word": "vague", "ipa": "/veɪɡ/", "pos": "adj", "vi": "mơ hồ, chung chung" },
+      { "word": "objectively", "ipa": "/əbˈdʒektɪvli/", "pos": "adv", "vi": "một cách khách quan" },
+      { "word": "bluff", "ipa": "/blʌf/", "pos": "v", "vi": "nói lấp liếm, chống chế" },
+      { "word": "poise", "ipa": "/pɔɪz/", "pos": "n", "vi": "phong thái điềm tĩnh" }
+    ]
+  },
+  {
+    "id": "shadow-b2-4",
+    "level": "B2",
+    "category": "Everyday English",
+    "topic": "Ứng xử khéo léo về tiền bạc và chi phí khi đi ăn chơi cùng bạn thân",
+    "title": "Navigating Financial Conversations Among Close Friends",
+    "titleVi": "Ứng xử tinh tế khi nói chuyện tiền bạc giữa bạn thân",
+    "summary": "Thảo luận về cách chọn địa điểm vừa túi tiền, nói rõ ngân sách trước chuyến đi nhóm và giữ tình bạn bền vững.",
+    "purpose": "Rèn kỹ năng giao tiếp tinh tế trong các tình huống nhạy cảm về tài chính cá nhân.",
+    "durationSec": 130,
+    "durationLabel": "~2 phút 10 giây",
+    "audio": { "uk": null, "us": null },
+    "segments": [
+      {
+        "id": "shadow-b2-4-s1",
+        "en": "Even among close friends who share almost everything, money remains one of the last topics people feel awkward bringing up directly.",
+        "vi": "Ngay cả giữa những người bạn thân chia sẻ gần như mọi chuyện, tiền bạc vẫn là một trong những chủ đề cuối cùng mà mọi người thấy ngại đề cập trực tiếp.",
+        "focusNote": "Nhấn nhẹ 'awkward bringing up directly'."
+      },
+      {
+        "id": "shadow-b2-4-s2",
+        "en": "Too often, one person chooses an upscale restaurant for a birthday dinner while two others quietly worry about how the bill will be split afterward.",
+        "vi": "Quá thường xuyên xảy ra cảnh một người chọn nhà hàng sang trọng cho tiệc sinh nhật trong khi hai người khác âm thầm lo lắng lát nữa hóa đơn sẽ chia thế nào.",
+        "enUk": "Too often, one person chooses an upmarket restaurant for a birthday dinner while two others quietly worry about how the bill will be split afterwards.",
+        "focusNote": "Ngắt hơi nhẹ trước 'while two others'."
+      },
+      {
+        "id": "shadow-b2-4-s3",
+        "en": "Rather than speaking up, someone on a tighter budget may invent a sudden headache or drift away from the group chat altogether.",
+        "vi": "Thay vì lên tiếng, một người đang có ngân sách eo hẹp có thể bịa ra cơn đau đầu đột ngột hoặc dần rút khỏi nhóm trò chuyện chung.",
+        "focusNote": "Nhấn động từ 'invent' và 'drift away'."
+      },
+      {
+        "id": "shadow-b2-4-s4",
+        "en": "People rarely skip gatherings out of stinginess; more often, they are prioritizing family savings, debt repayment, or an uncertain freelance month.",
+        "vi": "Mọi người hiếm khi từ chối tụ họp vì keo kiệt; phần nhiều là họ đang ưu tiên tiết kiệm cho gia đình, trả nợ hoặc trải qua một tháng thu nhập tự do bấp bênh.",
+        "enUk": "People rarely skip gatherings out of stinginess; more often, they are prioritising family savings, debt repayment, or an uncertain freelance month.",
+        "focusNote": "Đọc rõ danh từ 'stinginess' và 'repayment'."
+      },
+      {
+        "id": "shadow-b2-4-s5",
+        "en": "I have learned that stating a budget range upfront actually removes tension rather than creating it.",
+        "vi": "Tôi nhận ra rằng việc nói rõ khoảng ngân sách ngay từ đầu thực ra giúp giải tỏa căng thẳng chứ không hề gây ngại.",
+        "focusNote": "Nhấn vào trạng từ 'upfront'."
+      },
+      {
+        "id": "shadow-b2-4-s6",
+        "en": "Saying something simple like, 'I am trying to keep dinner under three hundred thousand this week—how about street noodles or cooking at my place?' gives everyone breathing room.",
+        "vi": "Nói một câu đơn giản như 'Tuần này mình cố giữ bữa tối dưới ba trăm nghìn — hay mình ăn quán bình dân hoặc về nhà mình nấu nhé?' sẽ giúp ai cũng dễ thở hơn.",
+        "focusNote": "Thể hiện ngữ điệu tự nhiên khi đọc đoạn trích dẫn trực tiếp."
+      },
+      {
+        "id": "shadow-b2-4-s7",
+        "en": "Almost every time one person names a comfortable price limit first, two others sigh with relief and admit they wanted something simpler too.",
+        "vi": "Gần như lần nào một người nêu trước mức chi dễ chịu, hai người khác cũng thở phào nhẹ nhõm và thú nhận họ cũng muốn chọn chỗ giản dị hơn.",
+        "focusNote": "Đọc mượt cụm 'sigh with relief'."
+      },
+      {
+        "id": "shadow-b2-4-s8",
+        "en": "Similarly, on group trips, deciding early whether expenses are shared equally or paid individually prevents quiet resentment from building over small receipts.",
+        "vi": "Tương tự, trong các chuyến đi nhóm, thống nhất sớm xem chi phí chia đều hay ai dùng nấy trả giúp tránh bực dọc âm ỉ từ những hóa đơn nhỏ.",
+        "focusNote": "Phát âm rõ 'resentment'."
+      },
+      {
+        "id": "shadow-b2-4-s9",
+        "en": "When someone orders only sparkling water while others order multiple rounds of cocktails, splitting the tab blindly down the middle rarely feels fair.",
+        "vi": "Khi một người chỉ gọi nước khoáng có ga còn những người khác gọi nhiều lượt cocktail, chia đều hóa đơn một cách máy móc hiếm khi tạo cảm giác công bằng.",
+        "focusNote": "Nhấn cụm 'splitting the tab blindly'."
+      },
+      {
+        "id": "shadow-b2-4-s10",
+        "en": "Clear habits—like rotating who picks affordable neighborhood spots or hosting potluck game nights—keep social calendars welcoming for every paycheck.",
+        "vi": "Những thói quen rõ ràng — như luân phiên chọn quán khu phố giá vừa phải hay tổ chức tối chơi trò chơi mang đồ ăn góp — giúp lịch hẹn luôn rộng mở với mọi mức thu nhập.",
+        "enUk": "Clear habits—like rotating who picks affordable neighbourhood spots or hosting potluck game nights—keep social calendars welcoming for every paycheque.",
+        "focusNote": "Đọc mượt danh sách ví dụ giữa hai dấu gạch ngang."
+      },
+      {
+        "id": "shadow-b2-4-s11",
+        "en": "Real friendship should be measured by presence and loyalty, never by how effortlessly someone taps a bank card.",
+        "vi": "Tình bạn thật sự nên được đo bằng sự hiện diện và gắn bó, chứ không bao giờ bằng việc ai quẹt thẻ nhẹ nhàng đến đâu.",
+        "focusNote": "Nhịp kết câu rõ ràng, ấm áp."
+      }
+    ],
+    "keyVocab": [
+      { "word": "stinginess", "ipa": "/ˈstɪndʒinəs/", "pos": "n", "vi": "tính keo kiệt" },
+      { "word": "upfront", "ipa": "/ˌʌpˈfrʌnt/", "pos": "adv", "vi": "thẳng thắn ngay từ đầu" },
+      { "word": "breathing room", "ipa": "/ˈbriːðɪŋ ruːm/", "pos": "n", "vi": "khoảng thoải mái, dễ thở" },
+      { "word": "resentment", "ipa": "/rɪˈzentmənt/", "pos": "n", "vi": "sự ấm ức, bực dọc" },
+      { "word": "loyalty", "ipa": "/ˈlɔɪəlti/", "pos": "n", "vi": "lòng trung thành, sự gắn bó" }
+    ]
+  },
+  {
+    "id": "shadow-b2-5",
+    "level": "B2",
+    "category": "Travel & Situations",
+    "topic": "Xoay xở khi nhà dân vùng cao mất kết nối mạng giữa chuyến công tác",
+    "title": "Adapting When a Rural Homestay Loses Wi-Fi During Work Travel",
+    "titleVi": "Xoay xở khi nhà dân vùng quê mất mạng giữa chuyến công tác",
+    "summary": "Thương lượng chuyển cuộc họp, tận dụng điểm phát mạng gần thị trấn, xử lý công việc ngoại tuyến và giữ uy tín chuyên nghiệp.",
+    "purpose": "Thực hành kỹ năng thích nghi và giao tiếp giải quyết vấn đề khi đi công tác xa.",
+    "durationSec": 133,
+    "durationLabel": "~2 phút 13 giây",
+    "audio": { "uk": null, "us": null },
+    "segments": [
+      {
+        "id": "shadow-b2-5-s1",
+        "en": "Working remotely from a mountain valley sounds idyllic on travel blogs until a late-night thunderstorm knocks out the village fiber line.",
+        "vi": "Làm việc từ xa giữa một thung lũng miền núi nghe thật thơ mộng trên blog du lịch cho tới khi cơn giông đêm làm đứt đường cáp quang cả bản.",
+        "enUk": "Working remotely from a mountain valley sounds idyllic on travel blogs until a late-night thunderstorm knocks out the village fibre line.",
+        "focusNote": "Nhấn nhẹ từ 'idyllic' và cụm 'knocks out'."
+      },
+      {
+        "id": "shadow-b2-5-s2",
+        "en": "When I woke up at seven with a client review scheduled at nine, my homestay router blinked red and my mobile signal showed a single weak bar.",
+        "vi": "Khi tôi thức dậy lúc bảy giờ với buổi duyệt bài cùng khách hàng lúc chín giờ, bộ phát Wi-Fi nhấp nháy đèn đỏ còn sóng di động chỉ còn đúng một vạch yếu.",
+        "focusNote": "Nhịp kể mạch lạc, nhấn 'blinked red'."
+      },
+      {
+        "id": "shadow-b2-5-s3",
+        "en": "The valley road also had fallen bamboo branches blocking half the lane, meaning a quick drive back to the provincial city was out of the question.",
+        "vi": "Con đường thung lũng cũng có nhiều cành tre đổ chắn ngang nửa làn, nghĩa là việc lái xe gấp về thành phố tỉnh là bất khả thi.",
+        "focusNote": "Đọc rõ thành ngữ 'out of the question'."
+      },
+      {
+        "id": "shadow-b2-5-s4",
+        "en": "Instead of panicking or blaming the host family, who were already calling the technician, I assessed what work genuinely required live bandwidth.",
+        "vi": "Thay vì hoảng loạn hay trách gia đình chủ nhà vốn cũng đang gọi thợ sửa, tôi đánh giá xem phần việc nào thực sự cần băng thông trực tiếp.",
+        "focusNote": "Ngắt hơi nhẹ sau 'technician,'."
+      },
+      {
+        "id": "shadow-b2-5-s5",
+        "en": "While sipping hot ginger tea, I drafted the entire presentation summary offline and exported a lightweight PDF that could send even over slow data.",
+        "vi": "Trong lúc nhâm nhi trà gừng nóng, tôi soạn trọn phần tóm tắt thuyết trình ngoại tuyến và xuất một tệp PDF nhẹ có thể gửi qua mạng yếu.",
+        "focusNote": "Đọc rõ 'lightweight PDF'."
+      },
+      {
+        "id": "shadow-b2-5-s6",
+        "en": "I also compressed the prototype screenshots into a single clean folder so nothing would stall during upload once I reached stronger coverage.",
+        "vi": "Tôi cũng nén ảnh chụp màn hình bản mẫu vào một thư mục gọn nhẹ để việc tải lên không bị treo khi tôi tới được vùng sóng khỏe hơn.",
+        "focusNote": "Nhấn nhẹ 'stronger coverage'."
+      },
+      {
+        "id": "shadow-b2-5-s7",
+        "en": "Then I walked ten minutes uphill to the town post office, borrowed an outlet near the porch, and sent a clear heads-up to my team.",
+        "vi": "Sau đó tôi đi bộ mười phút lên dốc tới bưu điện thị trấn, mượn ổ cắm ngoài hiên và gửi thông báo rõ ràng cho cả nhóm.",
+        "focusNote": "Nhấn cụm 'clear heads-up'."
+      },
+      {
+        "id": "shadow-b2-5-s8",
+        "en": "Rather than pretending the connection was stable, I asked our coordinator to screen-share the local deck I had just uploaded from my phone.",
+        "vi": "Thay vì giả vờ đường truyền vẫn ổn, tôi nhờ điều phối viên chia sẻ màn hình bộ tài liệu tôi vừa tải lên từ điện thoại.",
+        "focusNote": "Đọc mượt động từ ghép 'screen-share'."
+      },
+      {
+        "id": "shadow-b2-5-s9",
+        "en": "We switched the video call to an audio-only check-in, which remained remarkably clear while saving ninety percent of the mobile data.",
+        "vi": "Chúng tôi chuyển cuộc gọi video sang trao đổi thuần âm thanh, nhờ vậy đường truyền vẫn rõ bất ngờ mà tiết kiệm chín mươi phần trăm dữ liệu di động.",
+        "focusNote": "Nhấn 'audio-only' và 'remarkably clear'."
+      },
+      {
+        "id": "shadow-b2-5-s10",
+        "en": "Even better, the client appreciated getting the summary PDF twenty minutes early so they could read key figures calmly while listening.",
+        "vi": "Tuyệt vời hơn, khách hàng rất hài lòng khi nhận bản PDF tóm tắt sớm hai mươi phút để vừa nghe vừa đối chiếu số liệu chính một cách bình tĩnh.",
+        "focusNote": "Nhấn cụm 'twenty minutes early'."
+      },
+      {
+        "id": "shadow-b2-5-s11",
+        "en": "By keeping backup documents local and staying transparent early, a potential travel disaster turned into a surprisingly productive morning.",
+        "vi": "Nhờ lưu sẵn tài liệu trên máy và báo trước minh bạch từ sớm, một sự cố du lịch tiềm ẩn đã biến thành buổi sáng làm việc hiệu quả bất ngờ.",
+        "focusNote": "Nhấn 'transparent early' và kết câu chắc chắn."
+      }
+    ],
+    "keyVocab": [
+      { "word": "idyllic", "ipa": "/ɪˈdɪlɪk/", "pos": "adj", "vi": "thơ mộng, yên bình" },
+      { "word": "bandwidth", "ipa": "/ˈbændwɪdθ/", "pos": "n", "vi": "băng thông mạng" },
+      { "word": "heads-up", "ipa": "/ˌhedz ˈʌp/", "pos": "n", "vi": "lời báo trước" },
+      { "word": "transparent", "ipa": "/trænsˈpærənt/", "pos": "adj", "vi": "minh bạch, rõ ràng" },
+      { "word": "productive", "ipa": "/prəˈdʌktɪv/", "pos": "adj", "vi": "năng suất, hiệu quả" }
+    ]
+  },
+  {
+    "id": "shadow-b2-6",
+    "level": "B2",
+    "category": "Opinions & Speaking",
+    "topic": "Giá trị xã hội và môi trường của các buổi sửa đồ cộng đồng",
+    "title": "Why Repair Cafés Teach More Than Just Fixing Appliances",
+    "titleVi": "Vì sao các buổi sửa đồ cộng đồng mang lại nhiều giá trị hơn việc sửa máy",
+    "summary": "Phân tích lợi ích của văn hóa tự sửa đồ: giảm rác thải điện tử, kết nối thế hệ, truyền nghề và hiểu cách đồ vật vận hành.",
+    "purpose": "Rèn kỹ năng phát triển luận điểm xã hội B2 mạch lạc với ví dụ cụ thể.",
+    "durationSec": 135,
+    "durationLabel": "~2 phút 15 giây",
+    "audio": { "uk": null, "us": null },
+    "segments": [
+      {
+        "id": "shadow-b2-6-s1",
+        "en": "At first glance, a neighborhood repair café looks like a modest weekend workshop where volunteers mend broken toasters, bicycles, and torn coat zippers.",
+        "vi": "Thoạt nhìn, một quán sửa đồ cộng đồng trông chỉ giống xưởng cuối tuần khiêm tốn nơi tình nguyện viên sửa lò nướng hỏng, xe đạp và khóa kéo áo khoác.",
+        "enUk": "At first glance, a neighbourhood repair café looks like a modest weekend workshop where volunteers mend broken toasters, bicycles, and torn coat zips.",
+        "focusNote": "Đọc mượt cụm mở đầu 'At first glance,'."
+      },
+      {
+        "id": "shadow-b2-6-s2",
+        "en": "Neighbors bring in everything from wobbly dining chairs to radios that went silent years ago, hoping an extra pair of skilled hands might save them.",
+        "vi": "Hàng xóm mang tới đủ thứ, từ chiếc ghế ăn lung lay đến chiếc đài phát thanh đã tắt tiếng nhiều năm, hy vọng một đôi tay lành nghề sẽ cứu được chúng.",
+        "enUk": "Neighbours bring in everything from wobbly dining chairs to radios that went silent years ago, hoping an extra pair of skilled hands might save them.",
+        "focusNote": "Nhấn nhẹ 'extra pair of skilled hands'."
+      },
+      {
+        "id": "shadow-b2-6-s3",
+        "en": "In an economy built around cheap replacements, throwing away a kettle because of one loose wire has become normal—even when the heating element still works perfectly.",
+        "vi": "Trong nền kinh tế xoay quanh việc thay mới giá rẻ, vứt bỏ một chiếc ấm đun chỉ vì lỏng một đầu dây đã thành bình thường — dù thanh nhiệt vẫn hoạt động hoàn hảo.",
+        "focusNote": "Nhấn nhẹ 'heating element' để làm rõ chi tiết kỹ thuật đời thường."
+      },
+      {
+        "id": "shadow-b2-6-s4",
+        "en": "Often, commercial repair shops quote nearly the price of a new appliance just to inspect a fault, quietly nudging households toward the trash bin.",
+        "vi": "Thường thì các tiệm sửa thương mại báo giá gần bằng tiền mua máy mới chỉ để kiểm tra lỗi, âm thầm đẩy các hộ gia đình hướng ra thùng rác.",
+        "enUk": "Often, commercial repair shops quote nearly the price of a new appliance just to inspect a fault, quietly nudging households toward the rubbish bin.",
+        "focusNote": "Đọc mượt cụm 'quietly nudging households'."
+      },
+      {
+        "id": "shadow-b2-6-s5",
+        "en": "What makes these community gatherings genuinely special, however, is that volunteers never take your broken lamp into a back room and hand it back fixed.",
+        "vi": "Tuy nhiên, điều khiến những buổi tụ họp cộng đồng này thực sự đặc biệt là tình nguyện viên không bao giờ mang chiếc đèn hỏng của bạn vào phòng sau rồi trả lại đồ đã xong.",
+        "focusNote": "Nhấn tương phản qua từ 'however,'."
+      },
+      {
+        "id": "shadow-b2-6-s6",
+        "en": "Instead, they sit beside you, explain how a simple switch or fuse works, and guide your own hands as you tighten the screws.",
+        "vi": "Thay vào đó, họ ngồi bên cạnh bạn, giải thích nguyên lý một công tắc hay cầu chì đơn giản và hướng dẫn chính tay bạn siết từng con ốc.",
+        "focusNote": "Giữ nhịp ấm áp, rõ ràng qua ba động từ 'sit', 'explain', 'guide'."
+      },
+      {
+        "id": "shadow-b2-6-s7",
+        "en": "That small invitation turns passive frustration into curiosity: suddenly a sealed plastic shell becomes an understandable puzzle you are allowed to open.",
+        "vi": "Lời mời nhỏ ấy biến sự bực bội thụ động thành tò mò: bỗng chốc lớp vỏ nhựa kín mít trở thành một câu đố dễ hiểu mà bạn được phép mở ra.",
+        "focusNote": "Dừng nửa nhịp ở dấu hai chấm để làm rõ ẩn dụ."
+      },
+      {
+        "id": "shadow-b2-6-s8",
+        "en": "Across that shared workbench, a retired electrician might coach a university student while a younger programmer helps someone patch a worn backpack.",
+        "vi": "Bên bàn thợ chung ấy, một thợ điện về hưu có thể hướng dẫn sinh viên đại học trong khi một lập trình viên trẻ giúp ai đó khâu lại chiếc ba lô sờn rách.",
+        "focusNote": "Nhấn tính kết nối liên thế hệ ở hình ảnh hai cặp nhân vật."
+      },
+      {
+        "id": "shadow-b2-6-s9",
+        "en": "Even when an old blender cannot be salvaged because spare gears no longer exist, visitors leave knowing why it failed and how to recycle parts safely.",
+        "vi": "Ngay cả khi một chiếc máy xay cũ không thể cứu vì bánh răng thay thế không còn sản xuất, khách ghé vẫn ra về với hiểu biết vì sao nó hỏng và cách tái chế linh kiện an toàn.",
+        "focusNote": "Nhấn nhẹ 'recycle parts safely'."
+      },
+      {
+        "id": "shadow-b2-6-s10",
+        "en": "Beyond keeping dozens of kilograms of plastic and copper out of landfills each month, repairing things shifts how people view ownership itself.",
+        "vi": "Ngoài việc giữ hàng chục ki-lô-gam nhựa và đồng khỏi bãi rác mỗi tháng, việc sửa đồ còn thay đổi cách con người nhìn nhận quyền sở hữu.",
+        "focusNote": "Đọc rõ danh từ 'landfills' và 'ownership'."
+      },
+      {
+        "id": "shadow-b2-6-s11",
+        "en": "Once you understand what lies inside the objects you use daily, you feel less helpless as a consumer and far more connected to your street.",
+        "vi": "Một khi hiểu bên trong những vật dụng dùng hằng ngày có gì, bạn sẽ bớt cảm giác bất lực của người tiêu dùng và gắn bó hơn nhiều với con phố mình sống.",
+        "focusNote": "Nhấn cụm 'less helpless' và 'far more connected'."
+      }
+    ],
+    "keyVocab": [
+      { "word": "at first glance", "ipa": "/ət fɜːst ɡlɑːns/", "pos": "phrase", "vi": "thoạt nhìn ban đầu" },
+      { "word": "fuse", "ipa": "/fjuːz/", "pos": "n", "vi": "cầu chì" },
+      { "word": "landfill", "ipa": "/ˈlændfɪl/", "pos": "n", "vi": "bãi chôn lấp rác" },
+      { "word": "helpless", "ipa": "/ˈhelpləs/", "pos": "adj", "vi": "bất lực, bó tay" },
+      { "word": "ownership", "ipa": "/ˈəʊnəʃɪp/", "pos": "n", "vi": "quyền sở hữu" }
+    ]
+  },
+  {
+    "id": "shadow-b2-7",
+    "level": "B2",
+    "category": "Work & Study",
+    "topic": "Thiết kế hệ thống ghi chú bền vững phục vụ học tập và nghiên cứu",
+    "title": "Designing a Sustainable Note-Taking System for Research",
+    "titleVi": "Xây dựng hệ thống ghi chép bền vững cho việc nghiên cứu",
+    "summary": "Giải thích lý do không nên sao chép nguyên văn máy móc và cách viết lại ý chính bằng ngôn ngữ của mình để phục vụ viết báo cáo.",
+    "purpose": "Luyện diễn đạt quy trình tư duy học thuật bằng từ vựng chuẩn xác, tự nhiên.",
+    "durationSec": 128,
+    "durationLabel": "~2 phút 08 giây",
+    "audio": { "uk": null, "us": null },
+    "segments": [
+      {
+        "id": "shadow-b2-7-s1",
+        "en": "Many enthusiastic learners start a new research project by collecting hundreds of highlighted articles, yet six months later they still struggle to locate a single useful quote.",
+        "vi": "Nhiều người học nhiệt huyết bắt đầu dự án nghiên cứu mới bằng cách gom hàng trăm bài báo bôi vàng, nhưng sáu tháng sau vẫn loay hoay không tìm nổi một trích dẫn hữu ích.",
+        "focusNote": "Nhấn đối lập giữa 'hundreds of highlighted articles' và 'a single useful quote'."
+      },
+      {
+        "id": "shadow-b2-7-s2",
+        "en": "Copying paragraphs straight from books feels productive in the moment, because the folder grows quickly, even though real understanding has barely begun.",
+        "vi": "Sao chép nguyên đoạn từ sách mang lại cảm giác làm việc hiệu quả ngay lúc đó vì thư mục phình ra nhanh chóng, dù sự thấu hiểu thực sự mới chỉ bắt đầu rất ít.",
+        "focusNote": "Đọc mượt cụm 'even though real understanding'."
+      },
+      {
+        "id": "shadow-b2-7-s3",
+        "en": "I learned that lesson the hard way during my final university paper, when I faced three hundred pages of raw excerpts without a clear outline.",
+        "vi": "Tôi học bài học đó khá chật vật trong luận văn năm cuối đại học, khi phải đối diện ba trăm trang trích đoạn thô mà không có dàn ý rõ ràng.",
+        "focusNote": "Nhấn cụm 'raw excerpts'."
+      },
+      {
+        "id": "shadow-b2-7-s4",
+        "en": "A sustainable note-taking system treats capture and synthesis as two separate stages rather than one messy pile.",
+        "vi": "Một hệ thống ghi chép bền vững tách việc thu thập và việc tổng hợp thành hai giai đoạn riêng biệt thay vì dồn thành một đống lộn xộn.",
+        "focusNote": "Nhấn cặp khái niệm 'capture' và 'synthesis'."
+      },
+      {
+        "id": "shadow-b2-7-s5",
+        "en": "While reading, I jot down brief reactions in the margin or record page numbers without breaking my flow.",
+        "vi": "Trong lúc đọc, tôi ghi nhanh cảm nhận ngắn bên lề hoặc đánh dấu số trang mà không làm đứt mạch đọc.",
+        "focusNote": "Nhấn cụm 'without breaking my flow'."
+      },
+      {
+        "id": "shadow-b2-7-s6",
+        "en": "Stopping every two minutes to format colorful headings might look tidy, yet it fractures concentration before an author finishes building an argument.",
+        "vi": "Dừng lại hai phút một lần để căn chỉnh tiêu đề màu mè trông có vẻ gọn gàng, nhưng nó làm đứt mạch tập trung trước khi tác giả kịp dựng xong lập luận.",
+        "enUk": "Stopping every two minutes to format colourful headings might look tidy, yet it fractures concentration before an author finishes building an argument.",
+        "focusNote": "Phát âm rõ động từ 'fractures'."
+      },
+      {
+        "id": "shadow-b2-7-s7",
+        "en": "Later that evening, I rewrite only the ideas worth keeping in my own plain sentences, always noting why the point matters to a specific question.",
+        "vi": "Tối hôm đó, tôi chỉ viết lại những ý đáng giữ bằng câu văn giản dị của riêng mình, luôn ghi chú vì sao luận điểm ấy quan trọng với một câu hỏi cụ thể.",
+        "focusNote": "Ngắt hơi nhẹ trước 'always noting why'."
+      },
+      {
+        "id": "shadow-b2-7-s8",
+        "en": "If a passage merely repeats something I already know well, I let it go instead of cluttering my archive out of fear of missing out.",
+        "vi": "Nếu một đoạn văn chỉ lặp lại điều tôi đã biết rõ, tôi bỏ qua thay vì nhồi đầy kho lưu trữ chỉ vì sợ bỏ sót.",
+        "focusNote": "Nhấn cụm 'cluttering my archive'."
+      },
+      {
+        "id": "shadow-b2-7-s9",
+        "en": "Writing in your own words acts as an honest comprehension test: if you cannot state an argument simply, you have not mastered it yet.",
+        "vi": "Viết lại bằng lời của chính mình đóng vai trò bài kiểm tra đọc hiểu trung thực: nếu không thể diễn đạt một lập luận thật đơn giản, nghĩa là bạn chưa nắm vững nó.",
+        "focusNote": "Dừng nửa nhịp ở dấu hai chấm để nhấn quy tắc vàng."
+      },
+      {
+        "id": "shadow-b2-7-s10",
+        "en": "Every Friday afternoon, spending twenty minutes linking related notes across topics often sparks fresh comparisons I never saw while reading linearly.",
+        "vi": "Mỗi chiều thứ Sáu, dành hai mươi phút liên kết các ghi chú cùng mạch xuyên suốt các chủ đề thường khơi ra những so sánh mới mẻ mà khi đọc tuyến tính tôi chưa từng thấy.",
+        "focusNote": "Đọc mượt trạng từ 'linearly'."
+      },
+      {
+        "id": "shadow-b2-7-s11",
+        "en": "Over time, fifty clear, well-linked notes become far more valuable when drafting reports than five thousand forgotten screenshots.",
+        "vi": "Theo thời gian, năm mươi ghi chú rõ ràng và liên kết tốt trở nên giá trị hơn nhiều khi viết báo cáo so với năm nghìn ảnh chụp màn hình bị lãng quên.",
+        "focusNote": "Chốt lại tương phản 'fifty clear notes' và 'five thousand forgotten screenshots'."
+      }
+    ],
+    "keyVocab": [
+      { "word": "synthesis", "ipa": "/ˈsɪnθəsɪs/", "pos": "n", "vi": "sự tổng hợp" },
+      { "word": "jot down", "ipa": "/dʒɒt daʊn/", "pos": "phrasal v", "vi": "ghi nhanh" },
+      { "word": "comprehension", "ipa": "/ˌkɒmprɪˈhenʃən/", "pos": "n", "vi": "sự hiểu thấu" },
+      { "word": "master", "ipa": "/ˈmɑːstə/", "pos": "v", "vi": "làm chủ, nắm vững" },
+      { "word": "draft", "ipa": "/drɑːft/", "pos": "v", "vi": "soạn thảo bản nháp" }
+    ]
+  },
+  {
+    "id": "shadow-b2-8",
+    "level": "B2",
+    "category": "Stories & Narration",
+    "topic": "Hành trình hồi sinh khu đất bỏ trống thành vườn rau chung qua ba mùa hè",
+    "title": "The Community Garden That Survived Three Summers",
+    "titleVi": "Khu vườn cộng đồng vượt qua ba mùa nắng gắt",
+    "summary": "Câu chuyện thực tế về những thất bại ban đầu, việc học ủ phân, sáng kiến giữ nước và sự kiên trì gắn kết của cả khu dân cư.",
+    "purpose": "Luyện kể chuyện mang tính phóng sự nhỏ với chi tiết sinh động và nhịp văn giàu hình ảnh.",
+    "durationSec": 135,
+    "durationLabel": "~2 phút 15 giây",
+    "audio": { "uk": null, "us": null },
+    "segments": [
+      {
+        "id": "shadow-b2-8-s1",
+        "en": "When twelve residents cleared weeds from an abandoned corner lot behind Maple Street, most neighbors expected the project to fade before the first heatwave.",
+        "vi": "Khi mười hai cư dân dọn cỏ dại trên mảnh đất góc phố bỏ hoang sau đường Phong, đa số hàng xóm đều nghĩ dự án sẽ xẹp xuống trước đợt nắng nóng đầu tiên.",
+        "enUk": "When twelve residents cleared weeds from an abandoned corner plot behind Maple Street, most neighbours expected the project to fade before the first heatwave.",
+        "focusNote": "Ngắt hơi nhẹ sau 'Maple Street,'."
+      },
+      {
+        "id": "shadow-b2-8-s2",
+        "en": "For nearly four years, that fenced triangle had collected rusted paint cans, broken bricks, and tall wild grass after a small warehouse closed down.",
+        "vi": "Suốt gần bốn năm, mảnh đất tam giác có rào chắn ấy chỉ toàn vỏ lon sơn gỉ sét, gạch vỡ và cỏ dại cao ngút sau khi một nhà kho nhỏ đóng cửa.",
+        "focusNote": "Đọc nhịp đều ở chuỗi liệt kê ba hình ảnh."
+      },
+      {
+        "id": "shadow-b2-8-s3",
+        "en": "During that first June, almost everything went wrong: compacted clay soil choked young seedlings, and stray cats dug up freshly planted herb beds.",
+        "vi": "Trong tháng Sáu đầu tiên ấy, gần như mọi thứ đều trắc trở: lớp đất sét nén chặt làm nghẹt cây non, còn mèo hoang thì bới tung những luống rau thơm vừa gieo.",
+        "focusNote": "Nhấn các động từ giàu sức gợi: 'choked', 'dug up'."
+      },
+      {
+        "id": "shadow-b2-8-s4",
+        "en": "By mid-July, half the tomato leaves curled yellow under afternoon sun, and two discouraged volunteers quietly stopped showing up on Sunday mornings.",
+        "vi": "Đến giữa tháng Bảy, một nửa lá cà chua xoăn vàng dưới nắng chiều và hai tình nguyện viên nản lòng lặng lẽ ngừng tới vào sáng Chủ Nhật.",
+        "focusNote": "Nhấn nhẹ 'two discouraged volunteers'."
+      },
+      {
+        "id": "shadow-b2-8-s5",
+        "en": "Instead of abandoning the plot, Aunt Mai—who had farmed river terraces decades earlier—showed everyone how to layer kitchen scraps with dry leaves into rich compost.",
+        "vi": "Thay vì bỏ cuộc, cô Mai — người từng làm ruộng bậc thang nhiều thập kỷ trước — chỉ mọi người cách xếp lớp vỏ rau bếp với lá khô để ủ thành phân hữu cơ màu mỡ.",
+        "focusNote": "Đọc mượt phần chú thích giữa hai dấu gạch ngang."
+      },
+      {
+        "id": "shadow-b2-8-s6",
+        "en": "Meanwhile, a local carpenter built raised wooden frames from salvaged shipping pallets, and two high schoolers installed simple rainwater barrels beside the shed.",
+        "vi": "Trong lúc đó, một bác thợ mộc địa phương đóng khung luống gỗ nâng cao từ ván kê hàng tận dụng, còn hai học sinh cấp ba lắp đặt thùng hứng nước mưa bên nhà kho.",
+        "focusNote": "Nhấn nhẹ 'salvaged shipping pallets' và 'rainwater barrels'."
+      },
+      {
+        "id": "shadow-b2-8-s7",
+        "en": "We also rotated planting toward sturdy native greens and climbing beans that naturally shaded sensitive roots during peak afternoon heat.",
+        "vi": "Chúng tôi cũng chuyển sang trồng xen các loại rau bản địa khỏe khoắn và đậu leo để che bóng tự nhiên cho phần rễ nhạy cảm vào lúc nắng gắt buổi chiều.",
+        "focusNote": "Đọc rõ 'sturdy native greens'."
+      },
+      {
+        "id": "shadow-b2-8-s8",
+        "en": "By the second summer, thick mulch held morning moisture through dry weeks, and children began stopping after school to spot yellow squash blossoms.",
+        "vi": "Sang mùa hè thứ hai, lớp phủ dày giữ được độ ẩm ban mai suốt những tuần khô hạn, và bọn trẻ bắt đầu ghé lại sau giờ tan học để tìm hoa bí vàng.",
+        "focusNote": "Nhấn tính từ 'thick mulch' và 'morning moisture'."
+      },
+      {
+        "id": "shadow-b2-8-s9",
+        "en": "More unexpectedly, the shared watering roster turned quiet apartment strangers into people who knew each other's names and checked on elderly neighbors during storms.",
+        "vi": "Bất ngờ hơn, lịch trực tưới nước chung biến những người hàng xóm xa lạ trong khu chung cư thành những người thuộc tên nhau và hỏi thăm người lớn tuổi mỗi khi bão về.",
+        "enUk": "More unexpectedly, the shared watering rota turned quiet flat strangers into people who knew each other's names and checked on elderly neighbours during storms.",
+        "focusNote": "Đọc trọn ý chuyển biến xã hội ở đoạn này."
+      },
+      {
+        "id": "shadow-b2-8-s10",
+        "en": "Every Saturday morning, families lingered beside the tool bench with thermos flasks of iced tea, trading recipes alongside extra bundles of mint.",
+        "vi": "Mỗi sáng thứ Bảy, các gia đình nán lại bên bàn dụng cụ cùng bình giữ nhiệt trà đá, chia nhau công thức nấu ăn kèm những nắm rau bạc hà dư.",
+        "focusNote": "Nhấn hình ảnh đời sống ấm áp 'thermos flasks of iced tea'."
+      },
+      {
+        "id": "shadow-b2-8-s11",
+        "en": "Three summers later, the harvest basket is modest, yet the shade and trust rooted in that narrow corner feel priceless.",
+        "vi": "Ba mùa hè sau, giỏ rau thu hoạch tuy khiêm tốn, nhưng bóng mát và niềm tin bén rễ nơi góc đất hẹp ấy lại vô giá.",
+        "focusNote": "Kết chậm, nhấn từ 'priceless'."
+      }
+    ],
+    "keyVocab": [
+      { "word": "compacted", "ipa": "/kəmˈpæktɪd/", "pos": "adj", "vi": "bị nén chặt" },
+      { "word": "compost", "ipa": "/ˈkɒmpɒst/", "pos": "n", "vi": "phân ủ hữu cơ" },
+      { "word": "salvaged", "ipa": "/ˈsælvɪdʒd/", "pos": "adj", "vi": "được tận dụng lại" },
+      { "word": "moisture", "ipa": "/ˈmɔɪstʃə/", "pos": "n", "vi": "độ ẩm" },
+      { "word": "priceless", "ipa": "/ˈpraɪsləs/", "pos": "adj", "vi": "vô giá" }
+    ]
+  },
+  {
+    "id": "shadow-b2-9",
+    "level": "B2",
+    "category": "Opinions & Speaking",
+    "topic": "Giá trị của việc học sâu và vững nền tảng thay vì chạy theo tốc độ",
+    "title": "Choosing Depth Over Speed When Learning a Craft",
+    "titleVi": "Chọn chiều sâu thay vì tốc độ khi học một kỹ năng mới",
+    "summary": "Suy ngẫm về cạm bẫy của các khóa học cấp tốc và lý do nền tảng chậm mà chắc giúp vượt qua giai đoạn chững lại để tiến xa hơn.",
+    "purpose": "Luyện diễn đạt lập luận mang tính chiêm nghiệm ở trình độ B2.",
+    "durationSec": 130,
+    "durationLabel": "~2 phút 10 giây",
+    "audio": { "uk": null, "us": null },
+    "segments": [
+      {
+        "id": "shadow-b2-9-s1",
+        "en": "Almost every online course advertisement promises mastery in seven days, yet anyone who has learned music, cooking, or a language knows shortcuts rarely survive real pressure.",
+        "vi": "Hầu như quảng cáo khóa học trực tuyến nào cũng hứa hẹn thành thạo trong bảy ngày, nhưng ai từng học nhạc, nấu ăn hay ngoại ngữ đều biết đường tắt hiếm khi trụ vững trước áp lực thật.",
+        "focusNote": "Nhấn đối lập giữa 'mastery in seven days' và 'rarely survive real pressure'."
+      },
+      {
+        "id": "shadow-b2-9-s2",
+        "en": "Early progress feels thrilling when you memorize surface tricks, because you appear competent before foundational habits have actually settled in.",
+        "vi": "Bước tiến ban đầu tạo cảm giác phấn khích khi bạn thuộc vài mẹo bề mặt, vì bạn trông có vẻ thành thạo ngay cả trước khi các thói quen nền tảng kịp bén rễ.",
+        "enUk": "Early progress feels thrilling when you memorise surface tricks, because you appear competent before foundational habits have actually settled in.",
+        "focusNote": "Phát âm rõ 'competent' và 'foundational'."
+      },
+      {
+        "id": "shadow-b2-9-s3",
+        "en": "A novice speaker can imitate three impressive idioms, for example, yet freeze completely the moment a listener asks a simple follow-up question.",
+        "vi": "Chẳng hạn, một người mới học có thể bắt chước ba thành ngữ nghe rất kêu, nhưng lại đứng hình hoàn toàn ngay khi người nghe hỏi một câu nối tiếp đơn giản.",
+        "focusNote": "Nhấn nhẹ 'follow-up question'."
+      },
+      {
+        "id": "shadow-b2-9-s4",
+        "en": "Eventually, though, every skill reaches a stage where memorized scripts run out and you must respond to unfamiliar variations in real time.",
+        "vi": "Thế nhưng cuối cùng, kỹ năng nào cũng chạm tới giai đoạn mà các kịch bản học vẹt cạn dần và bạn buộc phải ứng biến với những biến thể lạ ngay tại chỗ.",
+        "enUk": "Eventually, though, every skill reaches a stage where memorised scripts run out and you must respond to unfamiliar variations in real time.",
+        "focusNote": "Ngắt nhẹ sau 'Eventually, though,'."
+      },
+      {
+        "id": "shadow-b2-9-s5",
+        "en": "That is precisely when slow, deliberate practice pays off: hours spent refining basic posture, vowel clarity, or knife control quietly compound beneath the surface.",
+        "vi": "Đó chính xác là lúc việc rèn luyện chậm rãi có chủ đích phát huy tác dụng: hàng giờ tinh chỉnh tư thế cơ bản, độ rõ nguyên âm hay cách cầm dao âm thầm tích lũy dưới bề mặt.",
+        "focusNote": "Nhấn cụm 'deliberate practice' và 'compound'."
+      },
+      {
+        "id": "shadow-b2-9-s6",
+        "en": "Because fundamentals feel repetitive at first, impatient learners often abandon them right before those quiet hours begin producing effortless accuracy.",
+        "vi": "Vì những điều căn bản ban đầu có vẻ lặp đi lặp lại, người học thiếu kiên nhẫn thường bỏ dở ngay trước khi những giờ luyện âm thầm ấy bắt đầu tạo ra độ chính xác tự nhiên.",
+        "focusNote": "Nhấn cụm 'effortless accuracy'."
+      },
+      {
+        "id": "shadow-b2-9-s7",
+        "en": "Choosing depth does not mean moving aimlessly without goals; it simply means respecting the natural pace required for judgment to mature.",
+        "vi": "Chọn chiều sâu không có nghĩa là đi vô định không mục tiêu; nó chỉ đơn giản là tôn trọng nhịp độ tự nhiên cần thiết để khả năng phán đoán chín muồi.",
+        "enUk": "Choosing depth does not mean moving aimlessly without goals; it simply means respecting the natural pace required for judgement to mature.",
+        "focusNote": "Giữ giọng trầm ổn ở định nghĩa trước và sau dấu chấm phẩy."
+      },
+      {
+        "id": "shadow-b2-9-s8",
+        "en": "Watching seasoned artisans work proves this point: what looks like effortless speed on video is usually calm familiarity built across thousands of slow repetitions.",
+        "vi": "Quan sát những nghệ nhân lâu năm làm việc chứng minh điều này: thứ trông như tốc độ nhẹ tênh trên video thường là sự thuần thục điềm tĩnh tích tụ qua hàng nghìn lần lặp chậm rãi.",
+        "focusNote": "Nhấn cụm 'calm familiarity'."
+      },
+      {
+        "id": "shadow-b2-9-s9",
+        "en": "When beginners stop comparing week-one highlights and focus on staying curious through year one, plateau periods stop feeling like failure.",
+        "vi": "Khi người mới học ngừng so sánh những điểm sáng tuần đầu và tập trung giữ sự tò mò suốt năm đầu tiên, giai đoạn chững lại sẽ không còn mang cảm giác thất bại.",
+        "focusNote": "Đọc rõ danh từ 'plateau' (/ˈplætəʊ/)."
+      },
+      {
+        "id": "shadow-b2-9-s10",
+        "en": "Instead, a flat week becomes a useful signal to slow down, listen closely, and mend one tiny habit you rushed past earlier.",
+        "vi": "Thay vào đó, một tuần dậm chân tại chỗ trở thành tín hiệu hữu ích để chậm lại, lắng nghe kỹ và chỉnh một thói quen nhỏ bạn từng lướt vội qua trước đó.",
+        "focusNote": "Nhịp điệu nhẹ nhàng, mang tính khích lệ."
+      },
+      {
+        "id": "shadow-b2-9-s11",
+        "en": "Speed impresses strangers at the start, whereas depth is what lets you enjoy the craft ten years later.",
+        "vi": "Tốc độ gây ấn tượng với người lạ lúc khởi đầu, còn chiều sâu mới là thứ giúp bạn tận hưởng tay nghề suốt mười năm sau đó.",
+        "focusNote": "Nhấn cặp đối lập 'Speed' và 'depth'."
+      }
+    ],
+    "keyVocab": [
+      { "word": "competent", "ipa": "/ˈkɒmpɪtənt/", "pos": "adj", "vi": "có năng lực, thành thạo" },
+      { "word": "deliberate", "ipa": "/dɪˈlɪbərət/", "pos": "adj", "vi": "có chủ đích, thận trọng" },
+      { "word": "compound", "ipa": "/kəmˈpaʊnd/", "pos": "v", "vi": "tích lũy nhân lên" },
+      { "word": "plateau", "ipa": "/ˈplætəʊ/", "pos": "n", "vi": "giai đoạn chững lại" },
+      { "word": "aimlessly", "ipa": "/ˈeɪmləsli/", "pos": "adv", "vi": "một cách vô định" }
+    ]
+  }
+]

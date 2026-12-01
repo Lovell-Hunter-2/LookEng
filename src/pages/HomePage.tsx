@@ -10,10 +10,13 @@ import {
   Star,
   X,
 } from 'lucide-react';
+import { ClickableEnglishText } from '../components/ClickableEnglishText';
 import { DictionaryResult } from '../components/DictionaryResult';
 import { STATIC_QUOTES } from '../data/expressions';
 import { db } from '../services/db';
 import { getDailyQuote } from '../services/quotes';
+import { detectInputType } from '../services/smartDictionary';
+import { buildLocalTranslationMap } from '../services/storyPopoverUtils';
 import { getSuggestions, loadWordIndex } from '../services/wordIndex';
 import { useApp } from '../store/useApp';
 
@@ -38,10 +41,14 @@ export function HomePage() {
   const navigate = useNavigate();
   const lastDictTab = useApp((s) => s.lastDictTab);
   const setLastDictTab = useApp((s) => s.setLastDictTab);
+  const dictInputDraft = useApp((s) => s.dictInputDraft);
+  const setDictInputDraft = useApp((s) => s.setDictInputDraft);
+  const translateDirection = useApp((s) => s.translateDirection);
+  const handoffToTranslate = useApp((s) => s.handoffToTranslate);
 
-  const initialWord = searchParams.get('q') || '';
-  const [inputValue, setInputValue] = useState(initialWord);
-  const [activeWord, setActiveWord] = useState(initialWord);
+  const queryWord = searchParams.get('q') || '';
+  const [inputValue, setInputValue] = useState(queryWord || dictInputDraft);
+  const [activeWord, setActiveWord] = useState(queryWord);
   const [suggestions, setSuggestions] = useState<string[]>([]);
   const [showDropdown, setShowDropdown] = useState(false);
   const [selectedIndex, setSelectedIndex] = useState(-1);
@@ -54,6 +61,17 @@ export function HomePage() {
   const dropdownRef = useRef<HTMLDivElement>(null);
 
   const dailyQuote = useMemo(() => getDailyQuote(STATIC_QUOTES), []);
+  const dailyQuoteVocabMap = useMemo(() => {
+    if (!dailyQuote?.vocab?.length) return undefined;
+    return buildLocalTranslationMap(
+      dailyQuote.vocab.map((v) => ({
+        word: v.word,
+        meaningVi: v.vi,
+        ipa: v.ipa,
+        pos: v.pos,
+      }))
+    );
+  }, [dailyQuote]);
 
   useEffect(() => {
     void loadWordIndex();
@@ -61,12 +79,15 @@ export function HomePage() {
 
   useEffect(() => {
     const q = searchParams.get('q') || '';
-    setActiveWord(q);
-    setInputValue(q);
     if (q) {
+      setActiveWord(q);
+      setInputValue(q);
+      setDictInputDraft(q);
       window.scrollTo({ top: 0, left: 0, behavior: 'auto' });
+    } else {
+      setActiveWord('');
     }
-  }, [searchParams]);
+  }, [searchParams, setDictInputDraft]);
 
   const loadDashboardStats = async () => {
     const hist = await db.history.orderBy('searchedAt').reverse().limit(30).toArray();
@@ -119,6 +140,7 @@ export function HomePage() {
 
   const handleInputChange = (val: string) => {
     setInputValue(val);
+    setDictInputDraft(val);
     setSelectedIndex(-1);
     if (val.trim()) {
       const list = getSuggestions(val, 8);
@@ -131,10 +153,23 @@ export function HomePage() {
   };
 
   const executeSearch = (raw: string) => {
-    const clean = raw.trim().toLowerCase().replace(/\s+/g, ' ');
-    if (!clean) return;
+    const trimmed = raw.trim();
+    if (!trimmed) return;
     setShowDropdown(false);
+
+    const detection = detectInputType(trimmed);
+    if (detection.inputType === 'sentence' || detection.inputType === 'paragraph') {
+      // Preserve original casing/punctuation and redirect to Translation only on submit
+      setInputValue(trimmed);
+      setDictInputDraft(trimmed);
+      handoffToTranslate(trimmed, translateDirection, true);
+      navigate('/translate');
+      return;
+    }
+
+    const clean = detection.normalizedTerm || trimmed.toLowerCase().replace(/\s+/g, ' ');
     setInputValue(clean);
+    setDictInputDraft(clean);
     setActiveWord(clean);
     setSearchParams({ q: clean });
   };
@@ -165,6 +200,7 @@ export function HomePage() {
 
   const handleClear = () => {
     setInputValue('');
+    setDictInputDraft('');
     setSuggestions([]);
     setShowDropdown(false);
     setActiveWord('');
@@ -204,8 +240,8 @@ export function HomePage() {
                 if (suggestions.length > 0) setShowDropdown(true);
               }}
               onKeyDown={handleKeyDown}
-              placeholder="Nhập từ cần tra..."
-              aria-label="Nhập từ cần tra"
+              placeholder="Nhập từ, cụm từ, thành ngữ hoặc câu..."
+              aria-label="Nhập từ, cụm từ, thành ngữ hoặc câu cần tra"
               aria-autocomplete="list"
               aria-expanded={showDropdown}
               className="w-full h-[56px] rounded-[16px] bg-[var(--surface)] border border-[var(--border)] pl-12 pr-28 text-base shadow-[var(--shadow-card)] focus:outline-none focus:border-[var(--primary-hover)] focus:ring-3 focus:ring-[var(--matcha)]/40"
@@ -298,8 +334,14 @@ export function HomePage() {
 
           <button
             type="button"
-            onClick={() => navigate('/translate')}
-            className="inline-flex items-center gap-2 px-4 py-2 rounded-full app-surface-2 hover:bg-[var(--peach)] text-[var(--text)] text-xs sm:text-sm font-semibold transition-colors whitespace-nowrap"
+            onClick={() => {
+              const trimmed = inputValue.trim();
+              if (trimmed) {
+                handoffToTranslate(trimmed, translateDirection, false);
+              }
+              navigate('/translate');
+            }}
+            className="inline-flex items-center gap-2 px-4 py-2 rounded-full app-surface-2 hover:bg-[var(--peach)] text-[var(--text)] text-xs sm:text-sm font-semibold transition-colors whitespace-nowrap shrink-0"
           >
             <Languages className="w-4 h-4" strokeWidth={1.75} />
             Dịch đoạn văn
@@ -366,7 +408,13 @@ export function HomePage() {
               {dailyQuote ? (
                 <div className="space-y-2">
                   <p className="text-sm font-semibold leading-relaxed line-clamp-3">
-                    &ldquo;{dailyQuote.en}&rdquo;
+                    &ldquo;
+                    <ClickableEnglishText
+                      text={dailyQuote.en}
+                      localTranslations={dailyQuoteVocabMap}
+                      sourceLabel="Câu nói hôm nay"
+                    />
+                    &rdquo;
                   </p>
                   <p className="text-xs font-medium">— {dailyQuote.author}</p>
                 </div>

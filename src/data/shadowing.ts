@@ -194,3 +194,20 @@ export const SHADOWING_SENTENCES: ShadowingSentence[] = [
     vi: 'Thử các món ăn đường phố mới khi du lịch luôn khiến cả chuyến đi khó quên.',
   },
 ];
+
+export {
+  SHADOWING_CATEGORIES,
+  SHADOWING_CATEGORY_VI_MAP,
+  SHADOWING_SCRIPT_LEVELS,
+  SHADOWING_SCRIPTS,
+  getShadowingLibraryStats,
+  type ShadowingAccent,
+  type ShadowingAudioAssets,
+  type ShadowingCategory,
+  type ShadowingKeyVocab,
+  type ShadowingLibraryStats,
+  type ShadowingScript,
+  type ShadowingScriptLevel,
+  type ShadowingSegment,
+} from './shadowing/index';
+

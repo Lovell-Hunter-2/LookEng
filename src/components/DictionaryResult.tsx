@@ -1,8 +1,12 @@
 import { useEffect, useState } from 'react';
+import { useNavigate } from 'react-router-dom';
 import {
   BookmarkPlus,
   Check,
+  ChevronDown,
+  ChevronUp,
   Copy,
+  Languages,
   Layers,
   Share2,
   Sparkles,
@@ -15,10 +19,11 @@ import {
   aiMoreExamples,
   lookupEnglish,
   lookupVietnamese,
-  type ApiResult,
+  standardTranslateText,
 } from '../services/api';
 import { playPronunciation } from '../services/audio';
 import { addCardIfNotExists, db } from '../services/db';
+import { lookupSmartTerm } from '../services/smartDictionary';
 import { getSuggestions } from '../services/wordIndex';
 import { useApp } from '../store/useApp';
 import type {
@@ -26,6 +31,7 @@ import type {
   DictSource,
   DictTab,
   EnLookupResponse,
+  SmartInputType,
   ViLookupResponse,
 } from '../types';
 import { AddToListModal } from './AddToListModal';
@@ -43,10 +49,19 @@ const POS_COLORS: Record<string, string> = {
   adverb: 'bg-[var(--sky)] text-[var(--text)]',
 };
 
+const INPUT_TYPE_LABELS: Partial<Record<SmartInputType, string>> = {
+  phrasalVerb: 'Cụm động từ (Phrasal verb)',
+  collocation: 'Cụm từ cố định (Collocation)',
+  expression: 'Cách diễn đạt (Expression)',
+  idiom: 'Thành ngữ (Idiom)',
+  phrase: 'Cụm từ',
+};
+
 function getPosClass(pos: string): string {
   const lower = pos.toLowerCase();
   if (lower.includes('noun') || lower.includes('danh từ')) return POS_COLORS.noun;
-  if (lower.includes('verb') || lower.includes('động từ')) return POS_COLORS.verb;
+  if (lower.includes('verb') || lower.includes('động từ') || lower.includes('phrasal'))
+    return POS_COLORS.verb;
   if (lower.includes('adj') || lower.includes('tính từ')) return POS_COLORS.adjective;
   if (lower.includes('adv') || lower.includes('trạng từ')) return POS_COLORS.adverb;
   return 'bg-[var(--lavender)] text-[var(--text)]';
@@ -59,10 +74,13 @@ function renderSourceFooter(sources: DictSource[]) {
       <span>Nguồn:</span>
       {sources.map((src, idx) => {
         const isTracau = src.name.toLowerCase().includes('tra câu') || src.url.includes('tracau.vn');
+        const isLocal = src.url === 'https://lookeng.local';
         return (
           <span key={`${src.name}-${idx}`} className="inline-flex items-center gap-1">
             {idx > 0 && <span aria-hidden="true">·</span>}
-            {isTracau ? (
+            {isLocal ? (
+              <span>{src.name}</span>
+            ) : isTracau ? (
               <a
                 href="https://tracau.vn"
                 target="_blank"
@@ -89,12 +107,17 @@ function renderSourceFooter(sources: DictSource[]) {
 }
 
 export function DictionaryResult({ word, mode, onSearchWord }: DictionaryResultProps) {
+  const navigate = useNavigate();
   const isOnline = useApp((s) => s.isOnline);
   const aiOrder = useApp((s) => s.aiOrder);
   const pushToast = useApp((s) => s.pushToast);
+  const translateDirection = useApp((s) => s.translateDirection);
+  const handoffToTranslate = useApp((s) => s.handoffToTranslate);
 
   const [loading, setLoading] = useState(true);
   const [fromCache, setFromCache] = useState(false);
+  const [fromLocalDataset, setFromLocalDataset] = useState(false);
+  const [inputType, setInputType] = useState<SmartInputType>('word');
   const [enData, setEnData] = useState<EnLookupResponse | null>(null);
   const [viData, setViData] = useState<ViLookupResponse | null>(null);
   const [errorState, setErrorState] = useState<
@@ -109,6 +132,11 @@ export function DictionaryResult({ word, mode, onSearchWord }: DictionaryResultP
   const [aiExplainLoading, setAiExplainLoading] = useState<Record<string, boolean>>({});
   const [extraExamples, setExtraExamples] = useState<Array<{ en: string; vi: string }>>([]);
   const [extraExLoading, setExtraExLoading] = useState(false);
+  const [viExpanded, setViExpanded] = useState(false);
+
+  const hasPendingViTranslation = Boolean(
+    mode === 'vi' && viData?.senses?.some((s) => s.isPendingTranslation)
+  );
 
   useEffect(() => {
     let cancelled = false;
@@ -117,84 +145,59 @@ export function DictionaryResult({ word, mode, onSearchWord }: DictionaryResultP
 
     setLoading(true);
     setFromCache(false);
+    setFromLocalDataset(false);
+    setInputType('word');
     setEnData(null);
     setViData(null);
     setErrorState(null);
     setAiExplanations({});
     setExtraExamples([]);
+    setViExpanded(false);
 
     void (async () => {
       const fav = await db.favorites.get(`word:${normalized}`);
       if (!cancelled) setIsFavorite(Boolean(fav));
 
-      const cacheKey = `${mode}:${normalized}`;
-      const cached = await db.lookups.get(cacheKey);
-      if (cached && !cancelled) {
-        setFromCache(true);
-        if (mode === 'en') {
-          setEnData(cached.data as EnLookupResponse);
-        } else {
-          setViData(cached.data as ViLookupResponse);
-        }
-        setLoading(false);
-
-        // Save history without duplicating consecutive identical entry
-        const lastHist = await db.history.orderBy('searchedAt').last();
-        if (!lastHist || lastHist.word !== normalized || lastHist.lang !== mode) {
-          await db.history.add({
-            word: normalized,
-            lang: mode,
-            type: 'lookup',
-            searchedAt: Date.now(),
-          });
-        }
-        return;
-      }
-
-      if (!navigator.onLine) {
-        if (!cancelled) {
-          setErrorState({
-            reason: 'offline',
-            suggestions: getSuggestions(normalized, 6),
-          });
-          setLoading(false);
-        }
-        return;
-      }
-
-      const res: ApiResult<EnLookupResponse | ViLookupResponse> =
-        mode === 'en' ? await lookupEnglish(normalized) : await lookupVietnamese(normalized);
+      const res = await lookupSmartTerm(word, mode, {
+        cache: {
+          get: (key) => db.lookups.get(key),
+          put: (rec) => db.lookups.put(rec),
+        },
+        definitionCache: {
+          get: (key) => db.definitionTranslations.get(key),
+          put: (rec) => db.definitionTranslations.put(rec),
+        },
+        translateTextsFn: standardTranslateText,
+        lookupEnFn: lookupEnglish,
+        lookupViFn: lookupVietnamese,
+        isOnlineFn: () => typeof navigator === 'undefined' || navigator.onLine !== false,
+        localSuggestions: getSuggestions(normalized, 6),
+      });
 
       if (cancelled) return;
 
+      setInputType(res.inputType);
+      setFromCache(res.fromCache);
+      setFromLocalDataset(res.fromLocalDataset);
+
       if (res.ok) {
-        if (mode === 'en') {
-          setEnData(res.data as EnLookupResponse);
-        } else {
-          setViData(res.data as ViLookupResponse);
-        }
-        await db.lookups.put({
-          key: cacheKey,
-          word: normalized,
-          lang: mode,
-          data: res.data,
-          cachedAt: Date.now(),
-        });
+        setEnData(res.enData);
+        setViData(res.viData);
+
         const lastHist = await db.history.orderBy('searchedAt').last();
-        if (!lastHist || lastHist.word !== normalized || lastHist.lang !== mode) {
+        const histTerm = res.term || normalized;
+        if (!lastHist || lastHist.word !== histTerm || lastHist.lang !== mode) {
           await db.history.add({
-            word: normalized,
+            word: histTerm,
             lang: mode,
             type: 'lookup',
             searchedAt: Date.now(),
           });
         }
       } else {
-        const localSug = getSuggestions(normalized, 6);
-        const serverSug = res.suggestions && res.suggestions.length > 0 ? res.suggestions : localSug;
         setErrorState({
-          reason: res.reason === 'not_found' ? 'not_found' : res.reason === 'offline' ? 'offline' : 'unavailable',
-          suggestions: serverSug,
+          reason: res.reason || 'not_found',
+          suggestions: res.suggestions || getSuggestions(normalized, 6),
         });
       }
       setLoading(false);
@@ -204,6 +207,40 @@ export function DictionaryResult({ word, mode, onSearchWord }: DictionaryResultP
       cancelled = true;
     };
   }, [word, mode]);
+
+  // Automatically hydrate pending offline English definitions when connectivity returns
+  useEffect(() => {
+    if (!isOnline || !hasPendingViTranslation) return;
+    let cancelled = false;
+    const normalized = word.trim().toLowerCase();
+    if (!normalized) return;
+
+    void (async () => {
+      const res = await lookupSmartTerm(word, 'vi', {
+        cache: {
+          get: (key) => db.lookups.get(key),
+          put: (rec) => db.lookups.put(rec),
+        },
+        definitionCache: {
+          get: (key) => db.definitionTranslations.get(key),
+          put: (rec) => db.definitionTranslations.put(rec),
+        },
+        translateTextsFn: standardTranslateText,
+        lookupEnFn: lookupEnglish,
+        lookupViFn: lookupVietnamese,
+        isOnlineFn: () => true,
+        localSuggestions: getSuggestions(normalized, 6),
+      });
+      if (!cancelled && res.ok && res.viData) {
+        setViData(res.viData);
+        if (res.enData) setEnData(res.enData);
+      }
+    })();
+
+    return () => {
+      cancelled = true;
+    };
+  }, [isOnline, hasPendingViTranslation, word]);
 
   const handleToggleFavorite = async () => {
     const normalized = word.trim().toLowerCase();
@@ -215,7 +252,10 @@ export function DictionaryResult({ word, mode, onSearchWord }: DictionaryResultP
     } else {
       const meaningSummary =
         mode === 'vi'
-          ? viData?.senses?.[0]?.meaningVi || ''
+          ? viData?.senses?.[0]?.meaningVi ||
+            viData?.senses?.[0]?.definitionVi ||
+            viData?.senses?.[0]?.definitionEn ||
+            ''
           : enData?.entries?.[0]?.senses?.[0]?.definition || '';
       await db.favorites.put({
         id,
@@ -238,6 +278,8 @@ export function DictionaryResult({ word, mode, onSearchWord }: DictionaryResultP
     const normalized = word.trim().toLowerCase();
     const back =
       viData?.senses?.[0]?.meaningVi ||
+      viData?.senses?.[0]?.definitionVi ||
+      viData?.senses?.[0]?.definitionEn ||
       enData?.entries?.[0]?.senses?.[0]?.definition ||
       aiExplanations['global']?.vi ||
       `Từ tiếng Anh: ${normalized}`;
@@ -341,8 +383,22 @@ export function DictionaryResult({ word, mode, onSearchWord }: DictionaryResultP
           </div>
           <h2 className="text-xl font-bold">{word}</h2>
           <p className="text-sm text-[var(--text-muted)] max-w-md mx-auto">
-            Bạn đang offline và từ này chưa được lưu. Hãy thử lại khi có mạng.
+            Bạn đang offline và mục này chưa được lưu trên máy. Hãy kết nối mạng để tra hoặc chuyển
+            sang chế độ Dịch từng từ.
           </p>
+          <div className="flex flex-wrap justify-center gap-2 pt-1">
+            <button
+              type="button"
+              onClick={() => {
+                handoffToTranslate(word, translateDirection, true);
+                navigate('/translate');
+              }}
+              className="px-4 py-2 rounded-full bg-[var(--matcha)] hover:bg-[var(--matcha-hover)] text-[var(--text)] text-sm font-semibold inline-flex items-center gap-2 whitespace-nowrap shrink-0 transition-colors"
+            >
+              <Languages className="w-4 h-4" strokeWidth={1.75} />
+              Dịch từng từ (offline)
+            </button>
+          </div>
           {errorState.suggestions.length > 0 && (
             <div className="pt-2">
               <p className="text-xs text-[var(--text-muted)] mb-2">Gợi ý từ gần giống:</p>
@@ -364,15 +420,23 @@ export function DictionaryResult({ word, mode, onSearchWord }: DictionaryResultP
       );
     }
 
-    const isViEmpty = mode === 'vi' && errorState.reason === 'not_found';
+    const isPhraseLike = inputType === 'phrase' || word.trim().includes(' ');
+    const isViEmpty = mode === 'vi' && errorState.reason === 'not_found' && !isPhraseLike;
 
     return (
       <div className="app-card p-6 space-y-4">
         <div className="flex items-start justify-between gap-3">
           <div>
+            {INPUT_TYPE_LABELS[inputType] && (
+              <p className="text-xs font-medium text-[var(--text-muted)] mb-1">
+                {INPUT_TYPE_LABELS[inputType]}
+              </p>
+            )}
             <h2 className="text-2xl font-bold">{word}</h2>
             <p className="text-sm text-[var(--text-muted)] mt-1">
-              {isViEmpty
+              {isPhraseLike
+                ? 'Không tìm thấy cụm từ này trong mục từ điển cố định. Bạn có thể dịch cụm từ này hoặc hỏi AI.'
+                : isViEmpty
                 ? 'Chưa có nghĩa tiếng Việt cho từ này.'
                 : errorState.reason === 'unavailable'
                 ? 'Máy chủ từ điển tạm thời không phản hồi. Vui lòng thử lại sau.'
@@ -399,13 +463,26 @@ export function DictionaryResult({ word, mode, onSearchWord }: DictionaryResultP
           </div>
         )}
 
-        <div className="pt-2">
+        <div className="pt-2 flex flex-wrap items-center gap-2.5">
+          {isPhraseLike && (
+            <button
+              type="button"
+              onClick={() => {
+                handoffToTranslate(word, translateDirection, true);
+                navigate('/translate');
+              }}
+              className="px-4 py-2.5 rounded-full bg-[var(--matcha)] hover:bg-[var(--matcha-hover)] text-[var(--text)] text-sm font-semibold inline-flex items-center gap-2 whitespace-nowrap shrink-0 transition-colors"
+            >
+              <Languages className="w-4 h-4" strokeWidth={1.75} />
+              Dịch cụm từ này
+            </button>
+          )}
           <button
             type="button"
             onClick={() => handleExplainAi('global')}
             disabled={aiExplainLoading['global']}
             data-loading={aiExplainLoading['global'] ? 'true' : undefined}
-            className={`px-4 py-2.5 rounded-full text-sm font-semibold inline-flex items-center gap-2 transition-colors ${
+            className={`px-4 py-2.5 rounded-full text-sm font-semibold inline-flex items-center gap-2 whitespace-nowrap shrink-0 transition-colors ${
               aiExplainLoading['global']
                 ? 'bg-[var(--accent)] text-[var(--accent-text)]'
                 : 'bg-[var(--primary)] hover:bg-[var(--primary-hover)] text-[var(--primary-text)]'
@@ -416,7 +493,7 @@ export function DictionaryResult({ word, mode, onSearchWord }: DictionaryResultP
               ? 'Đang hỏi AI...'
               : isViEmpty
               ? 'Hỏi AI'
-              : 'Hỏi AI về từ này'}
+              : 'Hỏi AI về mục này'}
           </button>
         </div>
 
@@ -446,20 +523,29 @@ export function DictionaryResult({ word, mode, onSearchWord }: DictionaryResultP
   const ukPron = firstEntry?.pronunciations?.uk;
   const usPron = firstEntry?.pronunciations?.us;
   const defaultMeaning =
-    viData?.senses?.[0]?.meaningVi || enData?.entries?.[0]?.senses?.[0]?.definition || '';
+    viData?.senses?.[0]?.meaningVi ||
+    viData?.senses?.[0]?.definitionVi ||
+    viData?.senses?.[0]?.definitionEn ||
+    enData?.entries?.[0]?.senses?.[0]?.definition ||
+    '';
+  const typeLabel = INPUT_TYPE_LABELS[inputType];
+  const metaParts = [
+    typeLabel,
+    fromLocalDataset ? 'Tra cứu nội bộ offline' : fromCache ? 'Đã lưu offline' : null,
+  ].filter(Boolean);
 
   return (
     <article className="app-card p-5 sm:p-6">
       {/* Header row */}
       <div className="flex flex-wrap items-start justify-between gap-3">
-        <div>
+        <div className="space-y-1">
+          {metaParts.length > 0 && (
+            <p className="text-xs font-medium text-[var(--text-muted)]">
+              {metaParts.join(' · ')}
+            </p>
+          )}
           <div className="flex flex-wrap items-center gap-2.5">
             <h2 className="text-3xl font-extrabold tracking-tight font-display">{headword}</h2>
-            {fromCache && (
-              <span className="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-[var(--sky)] text-[var(--text)]">
-                Đã lưu offline
-              </span>
-            )}
           </div>
         </div>
 
@@ -683,45 +769,116 @@ export function DictionaryResult({ word, mode, onSearchWord }: DictionaryResultP
         <div className="mt-6 space-y-5">
           {viData.senses.length === 0 ? (
             <div className="space-y-3">
-              <p className="text-sm text-[var(--text-muted)]">Chưa có nghĩa tiếng Việt cho từ này.</p>
-              <button
-                type="button"
-                onClick={() => handleExplainAi('global')}
-                disabled={aiExplainLoading['global']}
-                data-loading={aiExplainLoading['global'] ? 'true' : undefined}
-                className={`px-4 py-2 rounded-full text-sm font-semibold inline-flex items-center gap-2 transition-colors ${
-                  aiExplainLoading['global']
-                    ? 'bg-[var(--accent)] text-[var(--accent-text)]'
-                    : 'bg-[var(--primary)] hover:bg-[var(--primary-hover)] text-[var(--primary-text)]'
-                }`}
-              >
-                <Sparkles className="w-4 h-4" strokeWidth={1.75} />
-                {aiExplainLoading['global'] ? 'Đang hỏi AI...' : 'Hỏi AI'}
-              </button>
+              <p className="text-sm text-[var(--text-muted)]">
+                {inputType === 'phrase' || word.trim().includes(' ')
+                  ? 'Không tìm thấy cụm từ này trong mục từ điển cố định. Bạn có thể dịch cụm từ này hoặc hỏi AI.'
+                  : 'Chưa có nghĩa tiếng Việt cho từ này.'}
+              </p>
+              <div className="flex flex-wrap gap-2">
+                {(inputType === 'phrase' || word.trim().includes(' ')) && (
+                  <button
+                    type="button"
+                    onClick={() => {
+                      handoffToTranslate(word, translateDirection, true);
+                      navigate('/translate');
+                    }}
+                    className="px-4 py-2 rounded-full bg-[var(--matcha)] hover:bg-[var(--matcha-hover)] text-[var(--text)] text-sm font-semibold inline-flex items-center gap-2 whitespace-nowrap shrink-0 transition-colors"
+                  >
+                    <Languages className="w-4 h-4" strokeWidth={1.75} />
+                    Dịch cụm từ này
+                  </button>
+                )}
+                <button
+                  type="button"
+                  onClick={() => handleExplainAi('global')}
+                  disabled={aiExplainLoading['global']}
+                  data-loading={aiExplainLoading['global'] ? 'true' : undefined}
+                  className={`px-4 py-2 rounded-full text-sm font-semibold inline-flex items-center gap-2 whitespace-nowrap shrink-0 transition-colors ${
+                    aiExplainLoading['global']
+                      ? 'bg-[var(--accent)] text-[var(--accent-text)]'
+                      : 'bg-[var(--primary)] hover:bg-[var(--primary-hover)] text-[var(--primary-text)]'
+                  }`}
+                >
+                  <Sparkles className="w-4 h-4" strokeWidth={1.75} />
+                  {aiExplainLoading['global'] ? 'Đang hỏi AI...' : 'Hỏi AI'}
+                </button>
+              </div>
             </div>
           ) : (
-            <ol className="space-y-4">
-              {viData.senses.map((sense, idx) => (
-                <li key={idx} className="pb-3 border-b border-[var(--border)]/60 last:border-b-0 space-y-2">
-                  {sense.partOfSpeech && (
-                    <span className={`inline-block px-2.5 py-0.5 rounded-full text-xs font-semibold ${getPosClass(sense.partOfSpeech)}`}>
-                      {sense.partOfSpeech}
-                    </span>
+            <>
+              <ol className="space-y-4">
+                {(viExpanded ? viData.senses : viData.senses.slice(0, 8)).map((sense, idx) => (
+                  <li key={idx} className="pb-3 border-b border-[var(--border)]/60 last:border-b-0 space-y-2">
+                    {sense.partOfSpeech && (
+                      <span className={`inline-block px-2.5 py-0.5 rounded-full text-xs font-semibold ${getPosClass(sense.partOfSpeech)}`}>
+                        {sense.partOfSpeech}
+                      </span>
+                    )}
+
+                    {sense.meaningVi ? (
+                      <div className="space-y-1">
+                        <p className="text-base font-bold leading-relaxed text-[var(--text)]">
+                          {sense.meaningVi}
+                        </p>
+                        {sense.definitionVi && (
+                          <p className="text-sm leading-relaxed text-[var(--text)]">
+                            <span className="font-semibold text-[var(--text-muted)] mr-1.5">
+                              Giải thích:
+                            </span>
+                            {sense.definitionVi}
+                          </p>
+                        )}
+                        {sense.definitionEn && (
+                          <p className="text-xs italic text-[var(--text-muted)] leading-relaxed">
+                            {sense.definitionEn}
+                          </p>
+                        )}
+                      </div>
+                    ) : sense.definitionEn ? (
+                      <div className="space-y-1">
+                        <p className="text-base font-semibold leading-relaxed text-[var(--text)]">
+                          {sense.definitionEn}
+                        </p>
+                        <p className="text-xs text-[var(--text-muted)]">
+                          Đang hiển thị định nghĩa tiếng Anh (cần mạng để dịch tự động sang tiếng Việt).
+                        </p>
+                      </div>
+                    ) : null}
+
+                    {sense.examples.length > 0 && (
+                      <div className="space-y-2 pl-3 border-l-2 border-[var(--mint)] bg-[var(--surface-2)]/60 rounded-r-xl py-2 pr-3">
+                        {sense.examples.map((ex, exIdx) => (
+                          <div key={exIdx} className="text-sm">
+                            {ex.en && <p className="font-medium">{ex.en}</p>}
+                            {ex.vi && <p className="text-[var(--text-muted)]">{ex.vi}</p>}
+                          </div>
+                        ))}
+                      </div>
+                    )}
+                  </li>
+                ))}
+              </ol>
+
+              {viData.senses.length > 8 && (
+                <button
+                  type="button"
+                  onClick={() => setViExpanded((prev) => !prev)}
+                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full app-surface-2 hover:bg-[var(--border)]/60 text-xs font-bold text-[var(--text)] transition-colors"
+                >
+                  {viExpanded ? (
+                    <>
+                      <ChevronUp className="w-3.5 h-3.5" strokeWidth={2} />
+                      <span>Thu gọn nghĩa</span>
+                    </>
+                  ) : (
+                    <>
+                      <ChevronDown className="w-3.5 h-3.5" strokeWidth={2} />
+                      <span>Xem thêm {viData.senses.length - 8} nghĩa</span>
+                    </>
                   )}
-                  <p className="text-base font-bold leading-relaxed">{sense.meaningVi}</p>
-                  {sense.examples.length > 0 && (
-                    <div className="space-y-2 pl-3 border-l-2 border-[var(--mint)] bg-[var(--surface-2)]/60 rounded-r-xl py-2 pr-3">
-                      {sense.examples.map((ex, exIdx) => (
-                        <div key={exIdx} className="text-sm">
-                          {ex.en && <p className="font-medium">{ex.en}</p>}
-                          {ex.vi && <p className="text-[var(--text-muted)]">{ex.vi}</p>}
-                        </div>
-                      ))}
-                    </div>
-                  )}
-                </li>
-              ))}
-            </ol>
+                </button>
+              )}
+            </>
           )}
 
           <div className="pt-2 border-t border-[var(--border)] flex flex-wrap gap-2">

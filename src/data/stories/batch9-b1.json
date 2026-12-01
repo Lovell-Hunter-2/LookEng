@@ -1,0 +1,132 @@
+[
+  {
+    "id": "story-b1-work-3",
+    "category": "Truyện ngắn",
+    "title": "The Shared Desk Calendar at Harbor Logistics",
+    "titleVi": "Cuốn lịch bàn chung ở công ty vận tải Cảng",
+    "level": "B1",
+    "sourceType": "original",
+    "genre": "Công sở & Cộng tác",
+    "topic": "Giao tiếp nơi công sở, Quản lý thời gian & Cộng tác liên thế hệ",
+    "author": "Nguyên tác LookEng",
+    "sourceNote": "Nguyên tác LookEng — biên soạn trình độ B1 cho thư viện đọc song ngữ offline.",
+    "summary": "Nhân viên điều phối trẻ Minh Anh gặp khó khăn khi làm việc cùng chú Bình, người điều hành kỳ cựu chỉ tin dùng cuốn lịch giấy trên bàn, cho đến một chiều bão làm trễ tàu buộc cả hai kết hợp ưu điểm của hai cách làm việc.",
+    "keyVocab": [
+      { "word": "dispatcher", "vi": "nhân viên điều phối vận tải" },
+      { "word": "spreadsheet", "vi": "bảng tính điện tử" },
+      { "word": "delay", "vi": "sự chậm trễ" },
+      { "word": "reliable", "vi": "đáng tin cậy" },
+      { "word": "combine", "vi": "kết hợp" },
+      { "word": "misunderstanding", "vi": "sự hiểu lầm" }
+    ],
+    "paragraphs": [
+      {
+        "en": "When Minh Anh joined Harbor Logistics in late March, her desk sat directly across from Mr. Binh, the senior dispatcher who had coordinated coastal cargo trucks since before she finished high school. While Minh Anh opened three cloud spreadsheets every morning before her tea cooled, Mr. Binh relied on a thick blue paper desk calendar covered in neat pencil arrows and red circle marks. At first, she smiled politely at the old notebook, assuming she would quietly move the whole office onto digital schedules before the rainy season arrived.",
+        "vi": "Khi Minh Anh gia nhập công ty vận tải Cảng vào cuối tháng Ba, bàn làm việc của cô đặt đối diện ngay với chú Bình, nhân viên điều phối kỳ cựu đã sắp xếp xe tải chở hàng ven biển từ trước khi cô học xong trung học. Trong khi Minh Anh mở ba bảng tính đám mây mỗi sáng trước khi ly trà kịp nguội, chú Bình lại tin dùng một cuốn lịch bàn bìa xanh dày cộp kín những mũi tên bút chì ngay ngắn và dấu khoanh tròn đỏ. Ban đầu, cô mỉm cười lịch sự với cuốn sổ cũ ấy, thầm nghĩ mình sẽ âm thầm chuyển cả văn phòng sang lịch số trước khi mùa mưa tới."
+      },
+      {
+        "en": "During her first month, however, that quiet difference turned into daily friction. Minh Anh updated delivery slots on the shared company portal whenever a warehouse manager emailed a change, but she sometimes forgot to mention minor edits aloud across the partition. Mr. Binh, who rarely checked browser tabs while taking phone calls from drivers on the highway, continued sending trucks according to his pencil notes—leaving two cold-storage vans waiting outside a locked gate for forty minutes one Tuesday afternoon.",
+        "vi": "Tuy nhiên, trong tháng đầu tiên, sự khác biệt thầm lặng ấy biến thành va chạm hằng ngày. Minh Anh cập nhật khung giờ giao hàng trên cổng thông tin chung của công ty mỗi khi quản lý kho gửi email báo thay đổi, nhưng đôi lúc cô quên nói to những chỉnh sửa nhỏ qua vách ngăn. Chú Bình vốn ít khi kiểm tra thẻ trình duyệt trong lúc nghe điện thoại tài xế ngoài quốc lộ nên vẫn điều xe theo ghi chú bút chì — khiến hai chiếc xe tải lạnh phải đứng đợi ngoài cổng kho bị khóa suốt bốn mươi phút vào một chiều thứ Ba."
+      },
+      {
+        "en": "Both colleagues felt frustrated after that wasted trip, yet neither spoke sharply. Minh Anh believed a modern logistics team needed live online data that anyone could read from a warehouse tablet, while Mr. Binh argued softly that screens froze during power cuts and hid urgent context behind tiny drop-down boxes. For two weeks afterward, they kept a stiff politeness, sending each other brief confirmation messages without truly fixing the gap between their habits.",
+        "vi": "Cả hai đồng nghiệp đều bực bội sau chuyến xe uổng công ấy, nhưng không ai nặng lời. Minh Anh tin rằng một đội vận tải hiện đại cần dữ liệu trực tuyến tức thời để ai cũng xem được từ máy tính bảng ở kho, còn chú Bình nhẹ nhàng cho rằng màn hình hay đứng máy khi mất điện và giấu mất bối cảnh khẩn cấp sau mấy ô xổ xuống nhỏ xíu. Suốt hai tuần sau đó, họ giữ thái độ lịch sự gượng gạo, gửi cho nhau những tin nhắn xác nhận ngắn ngủi mà chẳng thực sự vá được khoảng trống giữa hai thói quen."
+      },
+      {
+        "en": "Everything changed on a humid Friday in May when an unexpected tropical squall delayed three container barges near the outer port. Within twenty minutes, the office phone rang without pause as factory supervisors asked whether evening shipments should be held until dawn or routed to inland storage. Halfway through the chaos, an electrical transformer down the street tripped, knocking out the building's fiber internet connection just as twelve trucks were waiting for final instructions.",
+        "vi": "Mọi thứ thay đổi vào một ngày thứ Sáu oi bức trong tháng Năm khi một cơn dông nhiệt đới bất ngờ làm ba sà lan chở container chậm cập bến ngoài cảng. Chỉ trong vòng hai mươi phút, điện thoại văn phòng reo không ngớt khi các giám sát nhà máy hỏi xem chuyến hàng tối nên giữ lại đến rạng sáng hay chuyển sang kho nội địa. Đúng lúc hỗn loạn nhất, một trạm biến áp cuối phố bị nhảy cầu dao, làm đứt luôn đường truyền internet cáp quang của tòa nhà ngay khi mười hai chiếc xe tải đang chờ lệnh cuối."
+      },
+      {
+        "en": "Minh Anh stared at the spinning reload icon on her monitor, feeling her shoulders tighten as her phone signal dropped to a single weak bar. Across the desk, Mr. Binh stayed remarkably calm. He pulled his blue paper calendar toward the center lamp, opened a fresh sheet beside it, and began reading off every driver's mobile number, vehicle cooling capacity, and secondary route from the neat margin notes he had written weeks earlier.",
+        "vi": "Minh Anh nhìn chằm chằm vào biểu tượng tải lại xoay tròn trên màn hình, hai vai căng cứng khi sóng điện thoại tụt xuống chỉ còn một vạch yếu ớt. Phía bên kia bàn, chú Bình giữ được sự bình tĩnh đáng kinh ngạc. Chú kéo cuốn lịch bàn bìa xanh lại gần đèn bàn trung tâm, trải thêm một tờ giấy trắng bên cạnh rồi bắt đầu đọc vanh vách số di động của từng tài xế, công suất làm lạnh của xe và tuyến đường phụ từ những dòng ghi chú lề trang gọn gàng mà chú đã viết từ nhiều tuần trước."
+      },
+      {
+        "en": "Yet Minh Anh noticed something equally important as she wrote down his instructions on paper slips. Whenever a warehouse client asked about exact pallet weights, invoice codes, or customs stamps, Mr. Binh's pencil notes lacked the detailed numbers stored inside Minh Anh's local laptop cache. Because she always exported a morning offline backup spreadsheet before lunch—a habit she learned in university—she could still read every cargo manifest offline while he handled the live voice calls.",
+        "vi": "Thế nhưng Minh Anh cũng nhận ra một điều quan trọng không kém trong lúc ghi nhanh chỉ dẫn của chú ra các mẩu giấy. Mỗi khi khách hàng kho bãi hỏi tới trọng lượng chính xác của từng kiện hàng, mã hóa đơn hay dấu thông quan, ghi chú bút chì của chú Bình lại thiếu các con số chi tiết vốn được lưu trong bộ nhớ đệm cục bộ trên máy tính xách tay của Minh Anh. Nhờ thói quen luôn xuất sẵn một bản bảng tính dự phòng ngoại tuyến vào buổi sáng trước giờ nghỉ trưa — thói quen cô học từ thời đại học — cô vẫn đọc được toàn bộ bản kê hàng hóa dù mất mạng trong lúc chú xử lý các cuộc gọi trực tiếp."
+      },
+      {
+        "en": "For nearly two hours, the two of them worked side by side like musicians reading different parts of the same score. Mr. Binh spoke warmly with anxious drivers, choosing safe high-ground parking yards and reordering morning pickups, while Minh Anh checked cargo weights, matched cold-chain temperature limits, and flagged priority medical supplies on sticky notes pinned directly onto his calendar squares. By the time the internet router blinked green again at six thirty, all twelve trucks were safely parked or rerouted without a single spoiled crate.",
+        "vi": "Trong gần hai giờ đồng hồ, hai người phối hợp nhịp nhàng cạnh nhau như những nhạc công đọc hai bè khác nhau của cùng một bản nhạc. Chú Bình trò chuyện điềm đạm với các tài xế đang lo lắng, chọn bãi đỗ nền cao an toàn và sắp xếp lại lịch nhận hàng buổi sáng, còn Minh Anh kiểm tra trọng lượng hàng, đối chiếu giới hạn nhiệt độ chuỗi lạnh và đánh dấu các lô vật tư y tế ưu tiên bằng giấy nhớ dán thẳng lên từng ô lịch của chú. Đến khi bộ phát mạng nháy đèn xanh trở lại lúc sáu giờ rưỡi, toàn bộ mười hai chiếc xe tải đã đỗ an toàn hoặc đổi tuyến ổn thỏa mà không hỏng lấy một thùng hàng."
+      },
+      {
+        "en": "After the drivers signed off, neither Minh Anh nor Mr. Binh packed their bags immediately. Sitting over two paper cups of lukewarm ginger tea, Minh Anh admitted she had underestimated how much practical judgement lived in his handwritten margins—things like which highway bridge flooded first or which security guard preferred calls ten minutes before arrival. Mr. Binh chuckled and tapped her laptop edge, confessing that her offline cargo backup had saved them from guessing weights in the dark.",
+        "vi": "Sau khi các tài xế báo đã xong việc, cả Minh Anh lẫn chú Bình đều chưa vội thu dọn túi xách. Ngồi bên hai cốc giấy trà gừng đã nguội bớt, Minh Anh thừa nhận cô từng đánh giá thấp lượng kinh nghiệm thực tế nằm trong những dòng lề viết tay của chú — những chi tiết như cây cầu quốc lộ nào ngập trước tiên hay bác bảo vệ nào muốn được gọi báo trước mười phút khi xe tới. Chú Bình bật cười gõ nhẹ vào cạnh máy tính xách tay của cô, thú nhận rằng bản sao lưu hàng hóa ngoại tuyến của cô đã cứu họ khỏi cảnh đoán mò trọng lượng trong đêm tối."
+      },
+      {
+        "en": "On Monday morning, Minh Anh did not try to replace the blue calendar, and Mr. Binh did not ignore the digital portal. Instead, they spent fifteen minutes building a simple shared routine: every morning at eight thirty, she printed a one-page cargo summary to tuck under his calendar clip, and every afternoon at four, he spent three minutes reviewing the online screen beside her while updating his pencil arrows with a red highlighter for any sudden changes.",
+        "vi": "Sáng thứ Hai, Minh Anh không tìm cách dẹp bỏ cuốn lịch xanh nữa, và chú Bình cũng không phớt lờ cổng thông tin số. Thay vào đó, họ dành mười lăm phút thiết lập một quy trình chung giản dị: tám giờ rưỡi mỗi sáng, cô in một trang tóm tắt hàng hóa kẹp dưới gáy lịch của chú, còn bốn giờ chiều mỗi ngày, chú dành ba phút rà soát màn hình trực tuyến cạnh cô trong lúc đánh dấu thêm mũi tên bút chì bằng bút dạ đỏ cho mọi thay đổi đột xuất."
+      },
+      {
+        "en": "Six months later, Harbor Logistics hired two new trainees and naturally expected the old conflict over tools to return. Instead, the newcomers found a desk where digital speed and paper clarity worked quietly together—a reminder that good teamwork rarely depends on forcing everyone to adopt the newest tool, but on connecting what each person already does reliably.",
+        "vi": "Sáu tháng sau, công ty vận tải Cảng tuyển thêm hai thực tập sinh mới và ai cũng nghĩ chuyện bất đồng về công cụ làm việc rồi sẽ quay lại. Thế nhưng những người mới đến lại thấy một chiếc bàn nơi tốc độ của công nghệ số và sự rõ ràng của trang giấy phối hợp êm thấm với nhau — như một lời nhắc rằng làm việc nhóm hiệu quả hiếm khi nằm ở việc ép mọi người dùng công cụ mới nhất, mà ở việc kết nối những gì từng người vốn đã làm thật đáng tin cậy."
+      }
+    ]
+  },
+  {
+    "id": "story-b1-essay-3",
+    "category": "Bài luận mẫu",
+    "title": "Why Borrowing Tools Builds Stronger Streets Than Owning Everything",
+    "titleVi": "Vì sao mượn dụng cụ giúp khu phố gắn kết hơn việc mua sắm mọi thứ",
+    "level": "B1",
+    "sourceType": "original",
+    "genre": "Bài luận đời sống & Cộng đồng",
+    "topic": "Tiêu dùng bền vững, Chia sẻ cộng đồng & Thói quen sống tối giản",
+    "author": "Nguyên tác LookEng",
+    "sourceNote": "Nguyên tác LookEng — bài luận mẫu trình độ B1 dành cho thư viện đọc song ngữ offline.",
+    "summary": "Bài luận B1 phân tích lý do việc mượn hoặc chia sẻ những dụng cụ ít dùng trong khu dân cư không chỉ tiết kiệm chi phí và không gian sống, mà còn tạo ra những cuộc gặp gỡ thực tế giúp hàng xóm tin tưởng nhau hơn.",
+    "keyVocab": [
+      { "word": "drill", "vi": "máy khoan" },
+      { "word": "storage", "vi": "không gian cất giữ" },
+      { "word": "borrow", "vi": "mượn" },
+      { "word": "practical", "vi": "thiết thực, thực tế" },
+      { "word": "trust", "vi": "sự tin tưởng" },
+      { "word": "repair", "vi": "sửa chữa" }
+    ],
+    "paragraphs": [
+      {
+        "en": "In most modern apartment buildings, dozens of households live only a thin wall apart while quietly buying the exact same items for tasks they do twice a year. Inside closet shelves on nearly every floor, electric drills, tall step ladders, carpet steamers, and heavy wrenches sit untouched for eleven months out of twelve. We buy them because owning feels convenient and independent, yet that independence often fills our small homes with clutter while leaving our hallways surprisingly silent.",
+        "vi": "Trong phần lớn các tòa chung cư hiện đại, hàng chục hộ gia đình sống cách nhau chỉ một bức tường mỏng nhưng lại lặng lẽ mua sắm những món đồ giống hệt nhau cho các công việc mỗi năm mới đụng tới hai lần. Trong góc tủ của hầu hết các tầng, máy khoan điện, thang gấp cao, máy giặt thảm và cờ lê cỡ lớn nằm yên bất động suốt mười một tháng trên mười hai tháng. Ta mua chúng vì cảm giác sở hữu mang lại sự tiện lợi và tự lập, nhưng chính sự tự lập ấy thường lấp đầy căn nhà nhỏ bằng đồ đạc dư thừa trong khi hành lang lại lặng lẽ đến lạ."
+      },
+      {
+        "en": "A single power drill provides a clear example of this hidden waste. According to neighborhood repair groups, an average household uses a home drill for less than twenty minutes during an entire year—usually to hang two picture frames or tighten a loose shelf bracket. Still, whenever someone moves into a new flat, one of their first errands is purchasing a brand-new plastic drill case that takes up valuable cabinet space for the next decade.",
+        "vi": "Chỉ riêng một chiếc máy khoan cầm tay đã cho thấy rõ sự lãng phí thầm lặng này. Theo các nhóm sửa chữa khu phố, một hộ gia đình trung bình sử dụng máy khoan tại nhà chưa tới hai mươi phút trong suốt cả năm — thường chỉ để treo hai khung tranh hoặc siết lại giá đỡ kệ sách bị lỏng. Vậy mà hễ ai mới chuyển vào căn hộ mới, một trong những việc đầu tiên họ làm vẫn là sắm một hộp máy khoan nhựa mới tinh chiếm mất khoảng tủ quý giá suốt cả thập kỷ sau đó."
+      },
+      {
+        "en": "When neighbors share or borrow tools instead of buying duplicates, the practical benefits appear immediately. First, families save substantial money that would otherwise go toward cheap tools that break after three uses. Second, pooling money or sharing existing equipment allows people to rely on one sturdy, high-quality ladder or sewing machine rather than twenty fragile ones. Just as importantly, keeping fewer bulky machines in small apartments frees up space for books, plants, or simple breathing room.",
+        "vi": "Khi hàng xóm chia sẻ hoặc mượn dụng cụ của nhau thay vì mua trùng lặp, những lợi ích thiết thực hiện ra ngay lập tức. Trước hết, các gia đình tiết kiệm được một khoản tiền đáng kể thay vì đổ vào những món đồ giá rẻ dễ hỏng chỉ sau ba lần dùng. Thứ hai, góp chung chi phí hoặc dùng chung thiết bị sẵn có giúp mọi người được dùng một chiếc thang hay máy khâu bền chắc, chất lượng cao thay cho hai mươi chiếc ọp ẹp. Quan trọng không kém, việc bớt tích trữ máy móc cồng kềnh trong căn hộ nhỏ sẽ trả lại không gian cho sách vở, cây xanh hay đơn giản là khoảng trống dễ thở."
+      },
+      {
+        "en": "Beyond money and closet space, however, borrowing a tool creates something much rarer in busy cities: a natural reason to knock on a neighbor's door. Many people genuinely want to know the families living across the hall, yet they hesitate because knocking without a clear purpose can feel awkward. Asking to borrow a bicycle pump for ten minutes or returning a clean saw with a small bag of tangerines removes that social stiffness immediately.",
+        "vi": "Tuy nhiên, vượt lên trên chuyện tiền bạc và chỗ cất đồ, việc mượn một món dụng cụ còn tạo ra thứ hiếm hoi hơn nhiều ở các đô thị bận rộn: một lý do tự nhiên để gõ cửa nhà hàng xóm. Nhiều người thực lòng muốn quen biết những gia đình sống đối diện hành lang, nhưng họ ngần ngại vì gõ cửa mà không có việc rõ ràng dễ gây lúng túng. Việc hỏi mượn chiếc bơm xe đạp mười phút hay trả lại chiếc cưa đã lau sạch kèm túi quýt nhỏ lập tức xóa tan sự ngượng ngùng ấy."
+      },
+      {
+        "en": "Even better, tools almost always come with useful knowledge that no online video can quite match. When an older neighbor lends you a pipe wrench, they often mention which valve under the sink turns stubbornly or lend you a spare rubber washer from their toolbox. In return, a younger resident might help install a smoke alarm battery or carry a heavy parcel up the stairs the following week, building an easy, balanced exchange of skills.",
+        "vi": "Tuyệt vời hơn nữa, dụng cụ hầu như luôn đi kèm với kinh nghiệm hữu ích mà chẳng video trực tuyến nào truyền đạt hết được. Khi một bác hàng xóm lớn tuổi cho bạn mượn chiếc kìm nước, bác ấy thường dặn thêm van nào dưới bồn rửa hay bị kẹt hoặc đưa luôn cho bạn một chiếc gioăng cao su dự phòng trong hộp đồ nghề. Đổi lại, người trẻ hơn có thể giúp bác thay pin chuông báo khói hay xách giúp kiện hàng nặng lên cầu thang vào tuần sau, tạo nên sự trao đổi kỹ năng nhẹ nhàng và cân bằng."
+      },
+      {
+        "en": "Of course, sharing equipment only works well when everyone follows clear, respectful habits. A borrowed tool should always be returned promptly, wiped clean, and checked for damage before going back to its owner. If a drill bit snaps or a ladder hinge loosens during use, honest communication and replacing the small part right away preserve goodwill far better than quiet embarrassment or excuses.",
+        "vi": "Tất nhiên, việc dùng chung thiết bị chỉ vận hành suôn sẻ khi mọi người cùng giữ những thói quen rõ ràng và tôn trọng lẫn nhau. Một món đồ mượn cần luôn được trả đúng hẹn, lau sạch sẽ và kiểm tra hư hỏng trước khi đưa lại cho chủ nhân. Nếu mũi khoan vô tình gãy hay bản lề thang bị lỏng trong lúc sử dụng, sự trao đổi thẳng thắn và chủ động thay thế chi tiết nhỏ ấy ngay lập tức sẽ giữ gìn thiện chí tốt hơn nhiều so với sự ngại ngùng im lặng hay viện cớ."
+      },
+      {
+        "en": "Some communities take this idea one step further by starting neighborhood tool libraries in community centers, cafés, or shared apartment storage rooms. For a tiny yearly membership fee or simple volunteer hours, residents can check out gardening shears, soldering irons, camping tents, or tile cutters just like borrowing a library book. In neighborhoods where these small hubs exist, people report not only fewer broken appliances thrown into landfills, but also noticeably friendlier streets.",
+        "vi": "Một số khu dân cư còn phát triển ý tưởng này tiến thêm một bước bằng cách mở thư viện dụng cụ cộng đồng tại nhà văn hóa, quán cà phê hoặc phòng kho chung của chung cư. Chỉ với một khoản phí thành viên nhỏ hằng năm hoặc vài giờ tình nguyện đơn giản, cư dân có thể mượn kéo cắt cành, mỏ hàn, lều cắm trại hay dao cắt gạch giống hệt như mượn một cuốn sách thư viện. Ở những khu phố có điểm chia sẻ nhỏ như vậy, người dân nhận thấy không chỉ lượng thiết bị hỏng vứt ra bãi rác giảm đi mà đường phố cũng trở nên thân thiện hơn rõ rệt."
+      },
+      {
+        "en": "Critics sometimes worry that relying on neighbors reduces personal freedom or creates awkward debts when someone is busy. In reality, community tool sharing does not force anyone into constant socializing or complicated rules. Most exchanges take less than three minutes at the doorway, and simple group chat lists allow residents to reply only when they are home and happy to lend an item.",
+        "vi": "Một số ý kiến lo ngại rằng việc trông cậy vào hàng xóm sẽ làm giảm tự do cá nhân hoặc tạo ra cảm giác mắc nợ khó xử khi ai đó đang bận rộn. Trên thực tế, chia sẻ dụng cụ cộng đồng không hề ép buộc ai phải giao tiếp liên tục hay tuân theo những quy định rắc rối. Hầu hết các lần mượn trả chỉ diễn ra chưa tới ba phút ngay ngưỡng cửa, và danh sách nhắn tin nhóm đơn giản cho phép cư dân chỉ phản hồi khi họ đang ở nhà và sẵn lòng cho mượn."
+      },
+      {
+        "en": "There is also a deeper confidence that grows when people realize they do not have to solve every small household problem alone. During storms, power outages, or sudden home leaks, streets where residents already know who owns a spare flashlight or extension cord respond far faster than streets full of strangers. Trust is rarely built during grand neighborhood meetings; it grows quietly through small, reliable promises kept on ordinary afternoons.",
+        "vi": "Ngoài ra còn có một sự an tâm sâu sắc nảy nở khi mọi người nhận ra mình không cần phải đơn độc xoay xở mọi trục trặc nhỏ trong nhà. Khi xảy ra bão gió, mất điện hay rò rỉ nước đột ngột, những con phố mà cư dân vốn đã biết nhà nào có đèn pin dự phòng hay ổ cắm nối dài luôn ứng phó nhanh hơn hẳn những con phố toàn người xa lạ. Niềm tin hiếm khi được xây đắp trong những cuộc họp tổ dân phố trang trọng; nó lớn lên thầm lặng qua những lời hứa nhỏ đáng tin cậy được giữ trọn vào những buổi chiều bình thường."
+      },
+      {
+        "en": "Local schools and youth clubs can encourage this mindset early by organizing weekend repair tables alongside sports or music classes. When teenagers watch parents mend a wobbly chair leg using a borrowed wood clamp instead of throwing the whole chair beside the trash bin, they learn both practical problem-solving and quiet respect for material things. Over time, a neighborhood that knows how to fix and share becomes far less wasteful—and noticeably more confident in its own hands.",
+        "vi": "Các trường học địa phương và câu lạc bộ thanh thiếu niên cũng có thể nuôi dưỡng tư duy này từ sớm bằng cách tổ chức bàn sửa chữa cuối tuần song song với lớp thể thao hay âm nhạc. Khi các bạn trẻ tận mắt thấy cha mẹ dùng chiếc cảo gỗ đi mượn để gia cố lại chân ghế lung lay thay vì vứt cả chiếc ghế ra cạnh thùng rác, các em học được cả kỹ năng giải quyết vấn đề thực tế lẫn sự trân trọng thầm lặng dành cho đồ vật. Theo thời gian, một khu phố biết sửa chữa và sẻ chia sẽ giảm lãng phí đi rất nhiều — và tự tin hơn hẳn vào đôi tay của chính mình."
+      },
+      {
+        "en": "Choosing to borrow before buying may look like a modest household habit, yet it gently reshapes how we picture a good life. Instead of measuring comfort by how many machines sit behind our own locked doors, we begin measuring it by how easily a street helps each household keep daily life running smoothly. In a crowded world, shared usefulness often turns out to be the warmest form of abundance.",
+        "vi": "Việc chọn hỏi mượn trước khi mua mới thoạt nhìn chỉ là một thói quen gia đình khiêm tốn, nhưng nó âm thầm định hình lại cách ta hình dung về một cuộc sống tốt đẹp. Thay vì đo sự tiện nghi bằng số lượng máy móc nằm sau cánh cửa khóa kín của riêng mình, ta bắt đầu đo bằng mức độ dễ dàng mà cả con phố cùng giúp mỗi gia đình vận hành đời sống hằng ngày êm ả. Trong một thế giới chật chội, sự hữu ích được sẻ chia hóa ra lại là dạng thức ấm áp nhất của sự dư dả."
+      }
+    ]
+  }
+]

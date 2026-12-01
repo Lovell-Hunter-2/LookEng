@@ -76,6 +76,20 @@ export default defineConfig(() => {
               },
             },
             {
+              urlPattern: /\/audio\/.*\.(mp3|ogg|wav|m4a)/i,
+              handler: 'CacheFirst',
+              options: {
+                cacheName: 'local-shadowing-audio',
+                expiration: {
+                  maxEntries: 200,
+                  maxAgeSeconds: 60 * 60 * 24 * 90,
+                },
+                cacheableResponse: {
+                  statuses: [0, 200],
+                },
+              },
+            },
+            {
               urlPattern: /^https:\/\/.*(dictionaryapi|oxford|cambridge|tracau).*?\.(mp3|ogg|wav|m4a)/i,
               handler: 'CacheFirst',
               options: {

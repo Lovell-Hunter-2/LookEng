@@ -1,14 +1,25 @@
 import { useEffect, useRef } from 'react';
+import { useLocation } from 'react-router-dom';
 import { X } from 'lucide-react';
 import { useApp } from '../store/useApp';
 import { DictionaryResult } from './DictionaryResult';
+import { StoryWordPopover } from './StoryWordPopover';
 
 export function LookupModal() {
+  const location = useLocation();
   const lookupModalWord = useApp((s) => s.lookupModalWord);
+  const lookupAnchorEl = useApp((s) => s.lookupAnchorEl);
+  const lookupLocalTranslation = useApp((s) => s.lookupLocalTranslation);
+  const lookupSourceLabel = useApp((s) => s.lookupSourceLabel);
   const openLookupModal = useApp((s) => s.openLookupModal);
   const lastDictTab = useApp((s) => s.lastDictTab);
   const setLastDictTab = useApp((s) => s.setLastDictTab);
   const scrollContainerRef = useRef<HTMLDivElement>(null);
+
+  // Dismiss any open word lookup popover when navigating between pages/tabs
+  useEffect(() => {
+    openLookupModal(null);
+  }, [location.pathname, location.search, openLookupModal]);
 
   useEffect(() => {
     if (lookupModalWord && scrollContainerRef.current) {
@@ -16,7 +27,38 @@ export function LookupModal() {
     }
   }, [lookupModalWord]);
 
+  useEffect(() => {
+    if (!lookupModalWord || lookupAnchorEl) return;
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        e.preventDefault();
+        openLookupModal(null);
+      }
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [lookupModalWord, lookupAnchorEl, openLookupModal]);
+
   if (!lookupModalWord) return null;
+
+  // Compact floating popover anchored beside the clicked word (no giant drawer/bar)
+  if (lookupAnchorEl && lookupAnchorEl.isConnected) {
+    return (
+      <StoryWordPopover
+        word={lookupModalWord}
+        anchorEl={lookupAnchorEl}
+        localTranslation={lookupLocalTranslation}
+        sourceLabel={lookupSourceLabel || undefined}
+        onSelectWord={(nextWord) =>
+          openLookupModal(nextWord, lookupAnchorEl, {
+            localTranslation: null,
+            sourceLabel: lookupSourceLabel,
+          })
+        }
+        onClose={() => openLookupModal(null)}
+      />
+    );
+  }
 
   return (
     <div

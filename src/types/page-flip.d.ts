@@ -25,6 +25,11 @@ declare module 'page-flip' {
     disableFlipByClick?: boolean;
   }
 
+  export interface PageFlipPoint {
+    x: number;
+    y: number;
+  }
+
   export interface PageFlipEvent {
     data?: unknown;
     object?: PageFlip;
@@ -43,6 +48,9 @@ declare module 'page-flip' {
     turnToPrevPage(): void;
     flipNext(corner?: FlipCorner): void;
     flipPrev(corner?: FlipCorner): void;
+    startUserTouch(pos: PageFlipPoint): void;
+    userMove(pos: PageFlipPoint, isTouch: boolean): void;
+    userStop(pos: PageFlipPoint, isSwipe?: boolean): void;
     on(eventName: string, callback: (e: PageFlipEvent) => void): void;
   }
 }

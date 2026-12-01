@@ -11,20 +11,27 @@ import {
   WifiOff,
   X,
 } from 'lucide-react';
-import { lookupEnglish, lookupVietnamese } from '../services/api';
+import { lookupEnglish, lookupVietnamese, standardTranslateText } from '../services/api';
 import { playPronunciation } from '../services/audio';
 import { addCardIfNotExists, db } from '../services/db';
+import {
+  enhanceVietnameseLookupWithEnglishDefinitions,
+  lookupLocalExpressionByTerm,
+  lookupSmartTerm,
+} from '../services/smartDictionary';
 import {
   computePopoverPosition,
   type PopoverPositionResult,
 } from '../services/storyPopoverUtils';
 import { getSuggestions } from '../services/wordIndex';
 import { useApp } from '../store/useApp';
-import type { EnLookupResponse, ViLookupResponse } from '../types';
+import type { EnLookupResponse, LocalWordTranslation, ViLookupResponse } from '../types';
 
 interface StoryWordPopoverProps {
   word: string;
-  anchorEl: HTMLButtonElement;
+  anchorEl: HTMLElement;
+  localTranslation?: LocalWordTranslation | null;
+  sourceLabel?: string;
   onSelectWord: (word: string) => void;
   onClose: () => void;
 }
@@ -34,11 +41,14 @@ const DEFAULT_EXPANDED_SENSES = 2;
 export function StoryWordPopover({
   word,
   anchorEl,
+  localTranslation = null,
+  sourceLabel,
   onSelectWord,
   onClose,
 }: StoryWordPopoverProps) {
   const lastDictTab = useApp((s) => s.lastDictTab);
   const setLastDictTab = useApp((s) => s.setLastDictTab);
+  const isOnline = useApp((s) => s.isOnline);
   const pushToast = useApp((s) => s.pushToast);
 
   const popoverRef = useRef<HTMLDivElement | null>(null);
@@ -99,6 +109,42 @@ export function StoryWordPopover({
 
       if (cancelled) return;
       setIsFavorite(Boolean(fav));
+
+      const localExpr = lookupLocalExpressionByTerm(normalized);
+      if (localExpr) {
+        const localRes = await lookupSmartTerm(normalized, lastDictTab, {
+          cache: {
+            get: (key) => db.lookups.get(key),
+            put: (rec) => db.lookups.put(rec),
+          },
+          definitionCache: {
+            get: (key) => db.definitionTranslations.get(key),
+            put: (rec) => db.definitionTranslations.put(rec),
+          },
+          translateTextsFn: standardTranslateText,
+          lookupEnFn: lookupEnglish,
+          isOnlineFn: () => typeof navigator === 'undefined' || navigator.onLine !== false,
+        });
+        if (cancelled) return;
+        if (localRes.ok) {
+          setFromCache(true);
+          setEnData(localRes.enData);
+          setViData(localRes.viData);
+          setLoading(false);
+
+          const lastHist = await db.history.orderBy('searchedAt').last();
+          if (!lastHist || lastHist.word !== normalized || lastHist.lang !== lastDictTab) {
+            await db.history.add({
+              word: normalized,
+              lang: lastDictTab,
+              type: 'lookup',
+              searchedAt: Date.now(),
+            });
+          }
+          return;
+        }
+      }
+
       if (cachedEn?.data) {
         setEnData(cachedEn.data as EnLookupResponse);
       }
@@ -108,7 +154,31 @@ export function StoryWordPopover({
         if (lastDictTab === 'en') {
           setEnData(cachedActive.data as EnLookupResponse);
         } else {
-          setViData(cachedActive.data as ViLookupResponse);
+          let resolvedVi = cachedActive.data as ViLookupResponse;
+          const hasPending = resolvedVi.senses.some((s) => s.isPendingTranslation);
+          if (hasPending && navigator.onLine) {
+            const enSource = (cachedEn?.data as EnLookupResponse | undefined) ?? null;
+            const hydrated = await enhanceVietnameseLookupWithEnglishDefinitions({
+              word: normalized,
+              viData: resolvedVi,
+              enData: enSource,
+              definitionCache: db.definitionTranslations,
+              translateTextsFn: standardTranslateText,
+              isOnline: true,
+            });
+            if (cancelled) return;
+            if (hydrated) {
+              resolvedVi = hydrated;
+              await db.lookups.put({
+                key: `vi:${normalized}`,
+                word: normalized,
+                lang: 'vi',
+                data: resolvedVi,
+                cachedAt: Date.now(),
+              });
+            }
+          }
+          setViData(resolvedVi);
         }
         setLoading(false);
 
@@ -125,6 +195,23 @@ export function StoryWordPopover({
       }
 
       if (!navigator.onLine) {
+        if (lastDictTab === 'vi' && cachedEn?.data) {
+          const offlineBuilt = await enhanceVietnameseLookupWithEnglishDefinitions({
+            word: normalized,
+            viData: null,
+            enData: cachedEn.data as EnLookupResponse,
+            definitionCache: db.definitionTranslations,
+            translateTextsFn: standardTranslateText,
+            isOnline: false,
+          });
+          if (cancelled) return;
+          if (offlineBuilt && offlineBuilt.senses.length > 0) {
+            setFromCache(true);
+            setViData(offlineBuilt);
+            setLoading(false);
+            return;
+          }
+        }
         if (!cancelled) {
           setErrorState({
             reason: 'offline',
@@ -171,12 +258,17 @@ export function StoryWordPopover({
         }
         setLoading(false);
       } else {
-        // Primary VI lookup + optional silent EN hydration (for IPA & UK/US audio)
+        // Primary VI lookup + EN lookup for IPA, UK/US audio, and English definitions
         const [viRes, enRes] = await Promise.all([
           lookupVietnamese(normalized),
-          cachedEn ? Promise.resolve(null) : lookupEnglish(normalized),
+          cachedEn?.data ? Promise.resolve(null) : lookupEnglish(normalized),
         ]);
         if (cancelled) return;
+
+        const resolvedEnData =
+          enRes && enRes.ok
+            ? enRes.data
+            : (cachedEn?.data as EnLookupResponse | undefined) ?? null;
 
         if (enRes && enRes.ok) {
           setEnData(enRes.data);
@@ -189,13 +281,23 @@ export function StoryWordPopover({
           });
         }
 
-        if (viRes.ok) {
-          setViData(viRes.data);
+        const enhancedVi = await enhanceVietnameseLookupWithEnglishDefinitions({
+          word: normalized,
+          viData: viRes.ok ? viRes.data : null,
+          enData: resolvedEnData,
+          definitionCache: db.definitionTranslations,
+          translateTextsFn: standardTranslateText,
+          isOnline: true,
+        });
+        if (cancelled) return;
+
+        if (enhancedVi && enhancedVi.senses.length > 0) {
+          setViData(enhancedVi);
           await db.lookups.put({
             key: `vi:${normalized}`,
             word: normalized,
             lang: 'vi',
-            data: viRes.data,
+            data: enhancedVi,
             cachedAt: Date.now(),
           });
           const lastHist = await db.history.orderBy('searchedAt').last();
@@ -210,12 +312,14 @@ export function StoryWordPopover({
         } else {
           const localSug = getSuggestions(normalized, 5);
           const serverSug =
-            viRes.suggestions && viRes.suggestions.length > 0 ? viRes.suggestions : localSug;
+            !viRes.ok && viRes.suggestions && viRes.suggestions.length > 0
+              ? viRes.suggestions
+              : localSug;
           setErrorState({
             reason:
-              viRes.reason === 'not_found'
+              !viRes.ok && viRes.reason === 'not_found'
                 ? 'not_found'
-                : viRes.reason === 'offline'
+                : !viRes.ok && viRes.reason === 'offline'
                   ? 'offline'
                   : 'unavailable',
             suggestions: serverSug,
@@ -229,6 +333,39 @@ export function StoryWordPopover({
       cancelled = true;
     };
   }, [normalized, lastDictTab]);
+
+  const hasPendingViTranslation = Boolean(
+    lastDictTab === 'vi' && viData?.senses?.some((s) => s.isPendingTranslation)
+  );
+
+  // Re-hydrate pending offline English definitions automatically once online
+  useEffect(() => {
+    if (!isOnline || !hasPendingViTranslation || !viData || !normalized) return;
+    let cancelled = false;
+    void (async () => {
+      const hydrated = await enhanceVietnameseLookupWithEnglishDefinitions({
+        word: normalized,
+        viData,
+        enData,
+        definitionCache: db.definitionTranslations,
+        translateTextsFn: standardTranslateText,
+        isOnline: true,
+      });
+      if (!cancelled && hydrated && hydrated.senses.length > 0) {
+        setViData(hydrated);
+        await db.lookups.put({
+          key: `vi:${normalized}`,
+          word: normalized,
+          lang: 'vi',
+          data: hydrated,
+          cachedAt: Date.now(),
+        });
+      }
+    })();
+    return () => {
+      cancelled = true;
+    };
+  }, [isOnline, hasPendingViTranslation, normalized, viData, enData]);
 
   // Measure and keep popover positioned cleanly inside viewport near anchorEl
   const updatePlacement = useCallback(() => {
@@ -263,7 +400,7 @@ export function StoryWordPopover({
 
   useLayoutEffect(() => {
     updatePlacement();
-  }, [updatePlacement, loading, enData, viData, errorState, expanded, lastDictTab]);
+  }, [updatePlacement, loading, enData, viData, errorState, expanded, lastDictTab, localTranslation]);
 
   useEffect(() => {
     const onResizeOrScroll = () => updatePlacement();
@@ -283,13 +420,13 @@ export function StoryWordPopover({
     };
   }, [updatePlacement]);
 
-  // Dismiss on Escape or click/tap outside (excluding story word buttons so switching is seamless)
+  // Dismiss on Escape or click/tap outside (excluding clickable word buttons so switching is seamless)
   useEffect(() => {
     const handlePointerDown = (e: PointerEvent) => {
       const target = e.target as HTMLElement | null;
       if (!target) return;
       if (popoverRef.current?.contains(target)) return;
-      if (target.closest('[data-story-word-btn="true"]')) return;
+      if (target.closest('[data-story-word-btn="true"], [data-word-popover-btn="true"]')) return;
       onCloseRef.current();
     };
 
@@ -313,6 +450,7 @@ export function StoryWordPopover({
   const firstEntry = enData?.entries?.[0];
   const ukPron = firstEntry?.pronunciations?.uk;
   const usPron = firstEntry?.pronunciations?.us;
+  const fallbackIpa = localTranslation?.ipa || null;
 
   const flatEnSenses = useMemo(() => {
     if (!enData) return [];
@@ -343,7 +481,10 @@ export function StoryWordPopover({
       pushToast(`Đã bỏ "${normalized}" khỏi Yêu thích`);
     } else {
       const meaningSummary =
+        localTranslation?.meaningVi ||
         viData?.senses?.[0]?.meaningVi ||
+        viData?.senses?.[0]?.definitionVi ||
+        viData?.senses?.[0]?.definitionEn ||
         enData?.entries?.[0]?.senses?.[0]?.definition ||
         '';
       await db.favorites.put({
@@ -365,7 +506,10 @@ export function StoryWordPopover({
 
   const handleAddToReview = async () => {
     const back =
+      localTranslation?.meaningVi ||
       viData?.senses?.[0]?.meaningVi ||
+      viData?.senses?.[0]?.definitionVi ||
+      viData?.senses?.[0]?.definitionEn ||
       enData?.entries?.[0]?.senses?.[0]?.definition ||
       `Từ tiếng Anh: ${normalized}`;
     const ex =
@@ -377,7 +521,7 @@ export function StoryWordPopover({
       front: normalized,
       back,
       example: ex,
-      source: 'Truyện song ngữ',
+      source: sourceLabel || 'Truyện song ngữ',
     });
     pushToast(
       status === 'added'
@@ -402,6 +546,9 @@ export function StoryWordPopover({
   const totalCount = lastDictTab === 'vi' ? viSenses.length : flatEnSenses.length;
   const visibleLimit = expanded ? totalCount : DEFAULT_EXPANDED_SENSES;
   const hasMore = totalCount > DEFAULT_EXPANDED_SENSES;
+  const showErrorBlock = Boolean(
+    !loading && errorState && !(lastDictTab === 'vi' && localTranslation)
+  );
 
   return createPortal(
     <div
@@ -411,6 +558,7 @@ export function StoryWordPopover({
       aria-label={`Tra nhanh từ ${headword}`}
       data-testid="story-word-popover"
       data-placement={position.placement}
+      data-popover-source={sourceLabel || 'story'}
       style={{
         top: `${position.top}px`,
         left: `${position.left}px`,
@@ -436,7 +584,7 @@ export function StoryWordPopover({
             <h3 className="font-display text-lg font-extrabold leading-tight truncate text-[var(--text)]">
               {headword}
             </h3>
-            {fromCache && (
+            {(fromCache || localTranslation) && (
               <span className="px-2 py-0.5 rounded-full bg-[var(--sky)] text-[var(--text)] text-[10px] font-bold">
                 Offline
               </span>
@@ -522,9 +670,9 @@ export function StoryWordPopover({
               className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full app-surface-2 hover:bg-[var(--sky)] text-[11px] transition-colors"
             >
               <span className="font-bold">UK</span>
-              {ukPron?.ipa && (
+              {(ukPron?.ipa || fallbackIpa) && (
                 <span className="font-mono text-[10px] text-[var(--text-muted)] max-w-[78px] truncate">
-                  {ukPron.ipa}
+                  {ukPron?.ipa || fallbackIpa}
                 </span>
               )}
               <Volume2 className="w-3.5 h-3.5 shrink-0" strokeWidth={1.75} />
@@ -537,9 +685,9 @@ export function StoryWordPopover({
               className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full app-surface-2 hover:bg-[var(--peach)] text-[11px] transition-colors"
             >
               <span className="font-bold">US</span>
-              {usPron?.ipa && (
+              {(usPron?.ipa || fallbackIpa) && (
                 <span className="font-mono text-[10px] text-[var(--text-muted)] max-w-[78px] truncate">
-                  {usPron.ipa}
+                  {usPron?.ipa || fallbackIpa}
                 </span>
               )}
               <Volume2 className="w-3.5 h-3.5 shrink-0" strokeWidth={1.75} />
@@ -550,7 +698,46 @@ export function StoryWordPopover({
 
       {/* Scrollable Concise Body */}
       <div className="flex-1 min-h-0 overflow-y-auto px-3.5 py-2.5 space-y-2.5 text-sm">
-        {loading && (
+        {/* Instant contextual translation from local app data (zero AI call) */}
+        {localTranslation && (
+          <div
+            data-testid="popover-local-translation"
+            className="p-2.5 rounded-[12px] bg-[var(--mint)]/40 border border-[var(--border)] space-y-1"
+          >
+            <div className="flex flex-wrap items-center justify-between gap-1.5">
+              <div className="flex flex-wrap items-center gap-1.5">
+                <span className="inline-block px-2 py-0.5 rounded-full bg-[var(--matcha)] text-[var(--text)] text-[10px] font-bold">
+                  Nghĩa trong ngữ cảnh
+                </span>
+                {localTranslation.pos && (
+                  <span className="inline-block px-2 py-0.5 rounded-full bg-[var(--lavender)] text-[var(--text)] text-[10px] font-bold">
+                    {localTranslation.pos}
+                  </span>
+                )}
+              </div>
+              {localTranslation.fallbackWord &&
+                localTranslation.fallbackWord.toLowerCase() !== normalized && (
+                  <button
+                    type="button"
+                    onClick={() => onSelectWord(localTranslation.fallbackWord!)}
+                    className="text-[11px] font-bold underline text-[var(--text-muted)] hover:text-[var(--text)]"
+                  >
+                    Chỉ tra &ldquo;{localTranslation.fallbackWord}&rdquo;
+                  </button>
+                )}
+            </div>
+            {localTranslation.note && (
+              <p className="text-[11px] font-semibold text-[var(--text-muted)]">
+                {localTranslation.note}
+              </p>
+            )}
+            <p className="text-sm font-bold leading-snug text-[var(--text)]">
+              {localTranslation.meaningVi}
+            </p>
+          </div>
+        )}
+
+        {loading && !localTranslation && (
           <div className="space-y-2 animate-pulse py-1" aria-busy="true">
             <div className="h-4 w-20 rounded-full bg-[var(--surface-alt)]" />
             <div className="h-3.5 w-full rounded bg-[var(--surface-alt)]" />
@@ -558,7 +745,7 @@ export function StoryWordPopover({
           </div>
         )}
 
-        {!loading && errorState && (
+        {showErrorBlock && errorState && (
           <div className="space-y-2.5 py-0.5">
             <div className="flex items-start gap-2 text-xs text-[var(--text-muted)] leading-relaxed">
               {errorState.reason === 'offline' && (
@@ -598,9 +785,11 @@ export function StoryWordPopover({
         {!loading && !errorState && lastDictTab === 'vi' && viData && (
           <>
             {viSenses.length === 0 ? (
-              <p className="text-xs text-[var(--text-muted)]">
-                Chưa có nghĩa tiếng Việt. Thử chuyển sang tab &ldquo;Anh – Anh&rdquo; ở trên.
-              </p>
+              !localTranslation && (
+                <p className="text-xs text-[var(--text-muted)]">
+                  Chưa có nghĩa tiếng Việt. Thử chuyển sang tab &ldquo;Anh – Anh&rdquo; ở trên.
+                </p>
+              )
             ) : (
               <ol className="space-y-2.5">
                 {viSenses.slice(0, visibleLimit).map((sense, idx) => (
@@ -613,9 +802,35 @@ export function StoryWordPopover({
                         {sense.partOfSpeech}
                       </span>
                     )}
-                    <p className="text-sm font-bold leading-snug text-[var(--text)]">
-                      {sense.meaningVi}
-                    </p>
+                    {sense.meaningVi ? (
+                      <div className="space-y-0.5">
+                        <p className="text-sm font-bold leading-snug text-[var(--text)]">
+                          {sense.meaningVi}
+                        </p>
+                        {sense.definitionVi && (
+                          <p className="text-xs leading-snug text-[var(--text)]">
+                            <span className="font-semibold text-[var(--text-muted)] mr-1">
+                              Giải thích:
+                            </span>
+                            {sense.definitionVi}
+                          </p>
+                        )}
+                        {sense.definitionEn && (
+                          <p className="text-[11px] italic text-[var(--text-muted)] leading-snug">
+                            {sense.definitionEn}
+                          </p>
+                        )}
+                      </div>
+                    ) : sense.definitionEn ? (
+                      <div className="space-y-0.5">
+                        <p className="text-[13.5px] font-semibold leading-snug text-[var(--text)]">
+                          {sense.definitionEn}
+                        </p>
+                        <p className="text-[11px] text-[var(--text-muted)]">
+                          Đang hiển thị định nghĩa tiếng Anh (cần mạng để dịch tự động).
+                        </p>
+                      </div>
+                    ) : null}
                     {sense.examples?.[0] && (
                       <div className="pl-2.5 border-l-2 border-[var(--matcha)] text-xs space-y-0.5">
                         {sense.examples[0].en && (

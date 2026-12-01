@@ -1,0 +1,65 @@
+[
+  {
+    "id": "story-b1-comm-1",
+    "category": "Truyện ngắn",
+    "title": "The Night the Streetlight Stayed Dark",
+    "titleVi": "Đêm ngọn đèn đường không sáng",
+    "level": "B1",
+    "sourceType": "original",
+    "genre": "Đời sống cộng đồng",
+    "topic": "Trách nhiệm công dân & Gắn kết hàng xóm",
+    "author": "Nguyên tác LookEng",
+    "sourceNote": "Nguyên tác LookEng — biên soạn trình độ B1 cho thư viện đọc song ngữ offline.",
+    "summary": "Ngọn đèn đường ở khúc cua tối đầu hẻm hỏng suốt hai tuần nhưng ai cũng nghĩ hàng xóm đã báo sửa, cho đến một buổi tối mưa khiến Tuấn quyết định tự mình gửi đơn đề nghị và phát hiện sức mạnh của sự chủ động nhỏ bé.",
+    "keyVocab": [
+      { "word": "assume", "vi": "cho rằng, mặc định là" },
+      { "word": "intersection", "vi": "ngã rẽ, giao lộ" },
+      { "word": "report", "vi": "báo cáo, phản ánh" },
+      { "word": "puddle", "vi": "vũng nước" },
+      { "word": "initiative", "vi": "sự chủ động" },
+      { "word": "neighborhood", "vi": "khu phố, xóm giềng" }
+    ],
+    "paragraphs": [
+      {
+        "en": "At the bend where Maple Lane meets the narrow canal bridge, Streetlight Number 14 had blinked nervously for three evenings before going completely dark in early October. Most residents noticed the change right away, because without that tall orange lamp, the corner turned surprisingly gloomy after six o'clock. Commuters coming home on bicycles slowed down near the concrete curb, and elderly neighbors carrying groceries held their small phone flashlights low toward the uneven paving stones.",
+        "vi": "Ngay khúc cua nơi hẻm Cây Phong nối với cây cầu hẹp bắc qua kênh, ngọn đèn đường số 14 nhấp nháy bất ổn suốt ba buổi tối rồi tắt hẳn vào đầu tháng Mười. Hầu hết cư dân đều nhận ra sự thay đổi ấy ngay lập tức, bởi nếu thiếu ngọn đèn cao màu cam đó, góc phố trở nên tối om lạ thường sau sáu giờ chiều. Người đi làm đạp xe về nhà phải đi chậm lại gần mép vỉa hè bê tông, còn các bác lớn tuổi xách đồ đi chợ phải bật đèn pin điện thoại soi sát xuống mặt gạch lát gồ ghề."
+      },
+      {
+        "en": "Yet for nearly two full weeks, nothing happened. Every morning when Tuan walked past the dark pole on his way to the bus stop, he assumed that someone on the ground floor—perhaps the corner shop owner or the retired civil servant across the street—had already called the ward maintenance office. In a busy alley of thirty households, it felt natural to believe that somebody with more free time had already taken care of a routine public problem.",
+        "vi": "Thế nhưng suốt gần hai tuần trọn vẹn, chẳng có gì thay đổi. Mỗi sáng khi Tuấn đi bộ ngang cột đèn tối thui trên đường ra trạm xe buýt, cậu đều mặc định rằng ai đó ở tầng trệt — có thể là cô chủ tiệm tạp hóa đầu hẻm hay bác cán bộ về hưu bên kia đường — hẳn đã gọi điện báo tổ bảo trì phường rồi. Trong một con hẻm đông đúc ba mươi hộ dân, thật tự nhiên khi ai cũng tin rằng đã có người nhiều thời gian rảnh hơn đứng ra lo một trục trặc công cộng bình thường như vậy."
+      },
+      {
+        "en": "On a wet Thursday evening, however, Tuan arrived home later than usual after an overtime meeting at his design studio. As he turned into Maple Lane under a steady drizzle, he saw Mrs. Hoa, the sixty-five-year-old seamstress from House Number 9, standing frozen beside the dark bend with her umbrella tilted against the wind. A shallow puddle hid a broken drain cover right beside the curb, and she was waiting nervously for someone with brighter light before stepping across.",
+        "vi": "Tuy nhiên, vào một tối thứ Năm mưa ướt, Tuấn về nhà muộn hơn thường lệ sau cuộc họp tăng ca tại xưởng thiết kế. Khi rẽ vào hẻm Cây Phong dưới cơn mưa phùn đều hạt, cậu trông thấy cô Hoa — người thợ may sáu mươi lăm tuổi ở nhà số 9 — đang đứng khựng lại bên khúc cua tối với chiếc ô nghiêng chắn gió. Một vũng nước nông che khuất nắp cống bị sứt ngay sát bó vỉa, khiến cô lo lắng đứng đợi ai đó có ánh đèn sáng hơn trước khi dám bước qua."
+      },
+      {
+        "en": "Tuan hurried over, shone his phone beam carefully across the wet stones, and walked Mrs. Hoa safely to her front gate. While shaking rain off his jacket, he asked casually when the ward repair crew had promised to fix Lamp 14. Mrs. Hoa sighed and admitted she had assumed her next-door neighbor had submitted the request, because the young couple always used the city's online service app for trash collection issues. Earlier that week, she had asked the shopkeeper too, only to learn he thought the neighborhood leader had already phoned the electric company.",
+        "vi": "Tuấn vội bước tới, rọi đèn điện thoại cẩn thận qua mặt đá ướt rồi dắt cô Hoa về tới cổng nhà an toàn. Trong lúc giũ nước mưa khỏi áo khoác, cậu tiện miệng hỏi xem đội sửa chữa phường hẹn bao giờ thay bóng đèn số 14. Cô Hoa thở dài thú nhận cô cứ tưởng cặp vợ chồng trẻ nhà sát vách đã gửi yêu cầu rồi, vì họ vẫn hay dùng ứng dụng dịch vụ đô thị báo chuyện thu gom rác. Đầu tuần trước cô cũng hỏi bác bán tạp hóa, mới hay bác ấy lại nghĩ tổ trưởng dân phố đã gọi điện cho bên điện lực từ lâu."
+      },
+      {
+        "en": "Standing under his own porch roof ten minutes later, Tuan felt slightly foolish. Thirty smart, caring households had walked past the exact same dark corner fourteen evenings in a row, each trusting an invisible 'someone else' to lift a finger. Before taking off his damp shoes, he took two clear photos of the pole number and the broken drain curb, opened the municipal maintenance portal on his laptop, and filled out the short three-minute repair form—wondering honestly if the ticket would disappear into a forgotten inbox.",
+        "vi": "Đứng dưới mái hiên nhà mình mười phút sau, Tuấn thấy hơi ngượng ngùng. Ba mươi hộ gia đình hiểu biết và biết quan tâm đã đi ngang đúng một góc phố tối thui ấy suốt mười bốn buổi tối liên tiếp, ai cũng tin cậy một 'ai khác' vô hình sẽ nhấc tay xử lý. Trước khi cởi đôi giày ẩm, cậu chụp hai tấm ảnh rõ nét mã số cột đèn và mép cống sứt, mở cổng phản ánh bảo trì của thành phố trên máy tính xách tay rồi điền biểu mẫu báo hỏng dài ba phút — lòng vẫn bán tín bán nghi chẳng biết phiếu phản ánh có rơi tõm vào hộp thư bị lãng quên hay không."
+      },
+      {
+        "en": "To his genuine surprise, a polite confirmation message arrived on his phone before nine o'clock the next morning, complete with a reference number and a forty-eight-hour inspection promise. Even more unexpectedly, when Tuan stepped outside for lunch, he noticed that someone had taped a bright yellow plastic reflector neatly around the base of Lamp 14 so evening cyclists would spot the puddle until technicians arrived. Later he learned the corner shopkeeper had noticed Tuan photographing the pole the night before and wanted to help mark the hazard right away.",
+        "vi": "Thật bất ngờ, một tin nhắn xác nhận lịch sự gửi về điện thoại cậu trước chín giờ sáng hôm sau, kèm mã hồ sơ rõ ràng và cam kết kiểm tra trong vòng bốn mươi tám giờ. Ngạc nhiên hơn nữa, khi Tuấn bước ra ngoài ăn trưa, cậu thấy ai đó đã dán một dải phản quang nhựa màu vàng tươi ngay ngắn quanh chân cột đèn số 14 để người đi xe đạp buổi tối kịp nhận ra vũng nước trong lúc chờ kỹ thuật viên tới. Sau này cậu mới biết chính bác chủ tiệm tạp hóa đã trông thấy Tuấn chụp ảnh cột đèn tối hôm trước nên muốn góp tay đánh dấu chỗ nguy hiểm ngay lập tức."
+      },
+      {
+        "en": "On Saturday afternoon, a light blue municipal truck pulled gently into Maple Lane. Two electricians wearing orange vests raised a hydraulic ladder beside the canal bridge, replaced a water-damaged relay box inside the lamp housing, and tested the switch against their palm sensors. By the time Mrs. Hoa stepped out with two glasses of iced tea, they had also logged a quick note to the road team about the chipped concrete curb beside the drain.",
+        "vi": "Chiều thứ Bảy, một chiếc xe tải nhỏ màu xanh dương của thành phố lùi nhẹ nhàng vào hẻm Cây Phong. Hai thợ điện mặc áo phản quang cam nâng thang thủy lực bên cầu kênh, thay hộp rơ-le bị ẩm nước bên trong chao đèn rồi kiểm tra công tắc bằng cảm biến bàn tay. Đến lúc cô Hoa bưng hai ly trà đá bước ra mời, các anh thợ còn kịp ghi chú nhanh chuyển sang đội duy tu đường bộ về phần mép cống bê tông bị sứt."
+      },
+      {
+        "en": "That evening at six fifteen, Tuan stood near the canal railing with his helmet tucked under his arm as Streetlight Number 14 hummed softly and flooded the bend in warm amber light. Across the narrow lane, three children immediately rolled their scooters back out onto the dry pavement, and Mrs. Hoa waved warmly from her upstairs balcony while hanging fresh towels. Nothing dramatic had happened—nobody had given a speech or won a prize—yet the whole alley felt strangely closer than it had the week before.",
+        "vi": "Sáu giờ mười lăm tối hôm ấy, Tuấn đứng gần lan can bờ kênh tay kẹp chiếc mũ bảo hiểm khi ngọn đèn đường số 14 khẽ reo lên và phủ khắp khúc cua thứ ánh sáng hổ phách ấm áp. Bên kia con hẻm nhỏ, ba đứa trẻ lập tức dắt xe trượt ra lại khoảng sân khô, còn cô Hoa vẫy tay thân thiện từ ban công tầng trên trong lúc phơi khăn mới. Chẳng có sự kiện kịch tính nào xảy ra — chẳng ai đọc diễn văn hay nhận giải thưởng — nhưng cả con hẻm bỗng mang cảm giác gắn kết hơn hẳn tuần trước đó."
+      },
+      {
+        "en": "Walking back to his apartment, Tuan added the city maintenance portal bookmark to his phone's home screen right beside his weather app. Two weeks later, when a leaning tree branch began touching an overhead internet wire three houses down, he did not wait fourteen days assuming a neighbor had already called. He photographed the branch, posted a polite note in the alley chat group so nobody filed five duplicate tickets, and watched the trimming crew arrive two mornings later.",
+        "vi": "Đi bộ về căn hộ của mình, Tuấn lưu thẳng đường dẫn cổng phản ánh đô thị ra màn hình chính điện thoại ngay cạnh ứng dụng thời tiết. Hai tuần sau, khi một cành cây nghiêng bắt đầu chạm vào dây cáp mạng cách đó ba căn nhà, cậu không còn chờ đợi mười bốn ngày vì mặc định hàng xóm đã gọi báo. Cậu chụp ảnh cành cây, nhắn một câu lịch sự trong nhóm trò chuyện của con hẻm để mọi người khỏi gửi trùng năm phiếu, rồi chứng kiến đội cắt tỉa tới xử lý hai buổi sáng sau đó."
+      },
+      {
+        "en": "Looking back, Tuan realized that civic care rarely fails because neighbors do not care about their street. More often, good intentions stall silently inside the gap between assuming someone else will act and taking three quiet minutes to be the first person who checks.",
+        "vi": "Nhìn lại chuyện đã qua, Tuấn nhận ra tinh thần cộng đồng hiếm khi thất bại vì hàng xóm vô tâm với con phố của mình. Phần nhiều, thiện chí chỉ mắc kẹt lặng lẽ trong khoảng trống giữa việc mặc định người khác sẽ làm và việc dành ra ba phút bình tĩnh để trở thành người đầu tiên kiểm tra."
+      }
+    ]
+  }
+]

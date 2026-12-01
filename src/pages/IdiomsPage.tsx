@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react';
 import { Layers, Search, Sparkles, Volume2 } from 'lucide-react';
+import { ClickableEnglishText } from '../components/ClickableEnglishText';
 import { ALL_IDIOMS as IDIOMS, EN_IDIOMS, VI_IDIOMS } from '../data/expressions';
 import { aiExplainWord } from '../services/api';
 import { speakText } from '../services/audio';
@@ -144,7 +145,9 @@ export function IdiomsPage() {
                 <p className="text-sm font-medium">{item.meaning}</p>
 
                 <div className="p-3 rounded-[16px] app-surface-2 text-xs space-y-1">
-                  <p className="font-semibold italic">{item.example.en}</p>
+                  <p className="font-semibold italic">
+                    <ClickableEnglishText text={item.example.en} sourceLabel="Thành ngữ" />
+                  </p>
                   <p className="text-[var(--text-muted)]">{item.example.vi}</p>
                 </div>
 

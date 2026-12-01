@@ -213,3 +213,95 @@ export function filterStories(
     return true;
   });
 }
+
+export interface TouchSwipeInput {
+  startX: number;
+  startY: number;
+  endX: number;
+  endY: number;
+  durationMs: number;
+  minDistancePx?: number;
+  maxDurationMs?: number;
+}
+
+/**
+ * Classifies a deliberate horizontal touch swipe into 'next' (swipe left) or 'prev' (swipe right).
+ * Rejects short taps, slow drags, and predominantly vertical scrolling gestures.
+ */
+export function detectHorizontalSwipe({
+  startX,
+  startY,
+  endX,
+  endY,
+  durationMs,
+  minDistancePx = 50,
+  maxDurationMs = 600,
+}: TouchSwipeInput): 'next' | 'prev' | null {
+  if (durationMs < 0 || durationMs > maxDurationMs) return null;
+  const dx = endX - startX;
+  const dy = endY - startY;
+  const absDx = Math.abs(dx);
+  const absDy = Math.abs(dy);
+  if (absDx < minDistancePx) return null;
+  if (absDx <= absDy * 1.5) return null;
+  return dx < 0 ? 'next' : 'prev';
+}
+
+export interface MouseDragStartInput {
+  button: number;
+  popoverOpen: boolean;
+  isInteractiveTarget: boolean;
+  isInsideTextParagraph: boolean;
+  clientX: number;
+  stageLeft: number;
+  stageWidth: number;
+  edgeGripPx?: number;
+}
+
+/**
+ * Determines whether a primary mouse-down event on the book stage may start a deliberate
+ * click-and-drag page flip without breaking interactive controls, open popovers, or text selection.
+ */
+export function canStartMouseDragFlip({
+  button,
+  popoverOpen,
+  isInteractiveTarget,
+  isInsideTextParagraph,
+  clientX,
+  stageLeft,
+  stageWidth,
+  edgeGripPx = 72,
+}: MouseDragStartInput): boolean {
+  if (button !== 0) return false;
+  if (popoverOpen) return false;
+  if (isInteractiveTarget) return false;
+  if (!isInsideTextParagraph) return true;
+  const relX = clientX - stageLeft;
+  return relX <= edgeGripPx || relX >= Math.max(0, stageWidth - edgeGripPx);
+}
+
+export interface MouseDragThresholdInput {
+  startX: number;
+  startY: number;
+  currentX: number;
+  currentY: number;
+  minHorizontalPx?: number;
+}
+
+/**
+ * Returns true only after a pressed mouse pointer moves horizontally past the dead-zone,
+ * guaranteeing that plain hover or simple clicks near edges/corners never flip pages.
+ */
+export function shouldActivateMouseDragFlip({
+  startX,
+  startY,
+  currentX,
+  currentY,
+  minHorizontalPx = 10,
+}: MouseDragThresholdInput): boolean {
+  const absDx = Math.abs(currentX - startX);
+  const absDy = Math.abs(currentY - startY);
+  return absDx >= minHorizontalPx && absDx > absDy * 1.15;
+}
+
+

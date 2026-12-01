@@ -1,0 +1,660 @@
+[
+  {
+    "id": "shadow-b1-1",
+    "level": "B1",
+    "category": "Work & Study",
+    "topic": "Điều phối cuộc họp đầu tuần ngắn gọn cho nhóm",
+    "title": "Running a Smooth Weekly Team Stand-Up",
+    "titleVi": "Điều phối buổi họp nhanh đầu tuần hiệu quả",
+    "summary": "Hướng dẫn cách mở đầu cuộc họp, giữ đúng khung thời gian 15 phút, xử lý vướng mắc và chốt đầu việc rõ người phụ trách.",
+    "purpose": "Luyện giọng điều phối công việc tự tin, mạch lạc trong nhóm nhỏ.",
+    "durationSec": 82,
+    "durationLabel": "~1 phút 22 giây",
+    "audio": { "uk": null, "us": null },
+    "segments": [
+      {
+        "id": "shadow-b1-1-s1",
+        "en": "Thanks everyone for joining on time this Monday morning. Let's keep our weekly stand-up focused so we finish within fifteen minutes.",
+        "vi": "Cảm ơn mọi người đã tham gia đúng giờ sáng thứ Hai. Chúng ta hãy giữ buổi họp nhanh thật trọng tâm để kết thúc trong vòng mười lăm phút.",
+        "focusNote": "Ngắt hơi gọn sau câu chào đầu trước khi nêu mục tiêu thời gian."
+      },
+      {
+        "id": "shadow-b1-1-s2",
+        "en": "Instead of walking through every small detail, each person only needs to share two things: what you wrapped up last week and your top priority before Wednesday.",
+        "vi": "Thay vì đi qua từng chi tiết nhỏ, mỗi người chỉ cần chia sẻ hai điều: việc bạn đã hoàn tất tuần trước và ưu tiên hàng đầu trước thứ Tư.",
+        "focusNote": "Nghỉ nửa nhịp ở dấu hai chấm để người nghe nắm cấu trúc hai ý."
+      },
+      {
+        "id": "shadow-b1-1-s3",
+        "en": "If you are waiting on feedback or blocked by missing files from another department, mention that early instead of explaining the full history right now.",
+        "vi": "Nếu bạn đang chờ phản hồi hoặc bị vướng vì thiếu tài liệu từ bộ phận khác, hãy nêu sớm thay vì giải thích toàn bộ lịch sử sự việc ngay lúc này.",
+        "focusNote": "Nhấn nhẹ động từ 'mention that early'."
+      },
+      {
+        "id": "shadow-b1-1-s4",
+        "en": "Whenever two teammates need a longer technical discussion, we will park that topic and meet separately right after this call.",
+        "vi": "Bất cứ khi nào hai thành viên cần bàn sâu hơn về kỹ thuật, chúng ta sẽ gác lại chủ đề đó và trao đổi riêng ngay sau cuộc gọi này.",
+        "focusNote": "Làm rõ cụm từ công sở tự nhiên 'park that topic'."
+      },
+      {
+        "id": "shadow-b1-1-s5",
+        "en": "Lan has volunteered to capture action items in our shared document so nobody walks away wondering who owns which task.",
+        "vi": "Lan đã xung phong ghi lại các đầu việc hành động trong tài liệu dùng chung để không ai rời họp mà phân vân ai phụ trách việc nào.",
+        "focusNote": "Nhấn rõ cụm 'action items' và 'shared document'."
+      },
+      {
+        "id": "shadow-b1-1-s6",
+        "en": "If anyone needs extra support to hit Thursday's demo deadline, please raise your hand during your turn rather than staying quiet until Wednesday night.",
+        "vi": "Nếu ai cần hỗ trợ thêm để kịp hạn trình diễn vào thứ Năm, hãy lên tiếng ngay trong lượt của mình thay vì im lặng tới tận tối thứ Tư.",
+        "focusNote": "Nhấn tương phản giữa 'during your turn' và 'Wednesday night'."
+      },
+      {
+        "id": "shadow-b1-1-s7",
+        "en": "Also remember to update the task board right after we hang up so managers can check progress without sending extra messages.",
+        "vi": "Cũng đừng quên cập nhật bảng công việc ngay sau khi kết thúc cuộc gọi để cấp quản lý xem tiến độ mà không cần nhắn hỏi thêm.",
+        "focusNote": "Đọc liền mạch cụm 'without sending extra messages'."
+      },
+      {
+        "id": "shadow-b1-1-s8",
+        "en": "Let's start with the design side first, since their draft needs review before afternoon testing begins.",
+        "vi": "Chúng ta bắt đầu với nhóm thiết kế trước nhé, vì bản nháp của các bạn cần được duyệt trước khi kiểm thử buổi chiều bắt đầu.",
+        "focusNote": "Giữ âm điệu chủ động, chuyển tiếp mượt."
+      }
+    ],
+    "keyVocab": [
+      { "word": "stand-up", "ipa": "/ˈstænd ʌp/", "pos": "n", "vi": "cuộc họp đứng cập nhật nhanh" },
+      { "word": "priority", "ipa": "/praɪˈɒrəti/", "pos": "n", "vi": "việc ưu tiên" },
+      { "word": "wrap up", "ipa": "/ræp ʌp/", "pos": "phrasal v", "vi": "hoàn tất, khép lại" },
+      { "word": "action item", "ipa": "/ˈækʃən ˈaɪtəm/", "pos": "n", "vi": "đầu việc cần thực hiện" },
+      { "word": "separately", "ipa": "/ˈseprətli/", "pos": "adv", "vi": "riêng rẽ" }
+    ]
+  },
+  {
+    "id": "shadow-b1-2",
+    "level": "B1",
+    "category": "Travel & Situations",
+    "topic": "Thương lượng trả phòng muộn hoặc gửi đồ trước chuyến bay tối",
+    "title": "Negotiating a Late Check-Out Before an Evening Flight",
+    "titleVi": "Đề nghị trả phòng muộn trước chuyến bay tối",
+    "summary": "Trao đổi với lễ tân khách sạn về giờ bay muộn, hỏi chi phí gia hạn, đề xuất phương án gửi hành lý và xác nhận chỗ ngồi làm việc.",
+    "purpose": "Luyện cách đưa ra đề nghị khéo léo và chấp nhận phương án thay thế hợp lý.",
+    "durationSec": 76,
+    "durationLabel": "~1 phút 16 giây",
+    "audio": { "uk": null, "us": null },
+    "segments": [
+      {
+        "id": "shadow-b1-2-s1",
+        "en": "Good morning! I am staying in Room 408, and according to my booking, standard check-out is at eleven.",
+        "vi": "Chào buổi sáng! Tôi đang ở Phòng 408, và theo đặt phòng thì giờ trả phòng tiêu chuẩn là mười một giờ.",
+        "focusNote": "Ngắt rõ giữa số phòng và vế 'standard check-out'."
+      },
+      {
+        "id": "shadow-b1-2-s2",
+        "en": "My flight home does not leave until nine tonight, and I also have two online meetings this afternoon.",
+        "vi": "Chuyến bay về của tôi đến chín giờ tối nay mới cất cánh, mà chiều nay tôi còn hai cuộc họp trực tuyến nữa.",
+        "focusNote": "Nhấn nhẹ 'nine tonight' và 'two online meetings'."
+      },
+      {
+        "id": "shadow-b1-2-s3",
+        "en": "Would it be possible to extend my check-out until around three or four o'clock?",
+        "vi": "Khách sạn có thể cho tôi gia hạn giờ trả phòng đến khoảng ba hoặc bốn giờ chiều được không ạ?",
+        "focusNote": "Lên giọng mềm mại ở cuối câu đề nghị."
+      },
+      {
+        "id": "shadow-b1-2-s4",
+        "en": "I completely understand if another guest has reserved the room and you need time to clean it.",
+        "vi": "Tôi hoàn toàn thông cảm nếu có khách khác đã đặt phòng này và bên mình cần thời gian dọn dẹp.",
+        "focusNote": "Nhấn nhẹ trạng từ 'completely' để tạo thiện chí."
+      },
+      {
+        "id": "shadow-b1-2-s5",
+        "en": "If staying in the room costs a half-day fee, could you tell me how much that would be?",
+        "vi": "Nếu ở lại phòng có tính phí nửa ngày thì chị báo giúp tôi mức phí là bao nhiêu nhé?",
+        "focusNote": "Nối mượt 'half-day fee'."
+      },
+      {
+        "id": "shadow-b1-2-s6",
+        "en": "Otherwise, leaving my luggage with reception at eleven and working from the quiet lounge downstairs works great too.",
+        "vi": "Nếu không được thì gửi hành lý ở lễ tân lúc mười một giờ rồi ngồi làm việc tại sảnh yên tĩnh tầng dưới cũng rất ổn ạ.",
+        "focusNote": "Nhấn nhẹ 'Otherwise,' ở đầu câu để nêu phương án dự phòng."
+      },
+      {
+        "id": "shadow-b1-2-s7",
+        "en": "Does that downstairs lounge have power outlets near the corner tables and a stable Wi-Fi signal for video calls?",
+        "vi": "Khu sảnh tầng dưới đó có ổ cắm điện gần mấy bàn góc và Wi-Fi ổn định để gọi video không ạ?",
+        "focusNote": "Đọc rõ 'power outlets' và 'stable Wi-Fi signal'."
+      },
+      {
+        "id": "shadow-b1-2-s8",
+        "en": "Also, could your staff help me book a reliable airport taxi around six thirty when traffic starts to ease?",
+        "vi": "Ngoài ra, nhân viên bên mình có thể đặt giúp tôi một chiếc taxi ra sân bay uy tín lúc khoảng sáu giờ rưỡi khi đường đỡ đông được không?",
+        "focusNote": "Ngắt nhẹ sau 'Also,' và nhấn 'reliable airport taxi'."
+      },
+      {
+        "id": "shadow-b1-2-s9",
+        "en": "Thank you so much for checking the schedule for me—I really appreciate your flexibility today.",
+        "vi": "Cảm ơn chị rất nhiều vì đã kiểm tra lại lịch phòng giúp tôi — tôi rất trân trọng sự linh hoạt của bên mình hôm nay.",
+        "focusNote": "Kết lại bằng giọng biết ơn, lịch sự."
+      }
+    ],
+    "keyVocab": [
+      { "word": "standard", "ipa": "/ˈstændəd/", "pos": "adj", "vi": "tiêu chuẩn" },
+      { "word": "extend", "ipa": "/ɪkˈstend/", "pos": "v", "vi": "gia hạn, kéo dài" },
+      { "word": "reserve", "ipa": "/rɪˈzɜːv/", "pos": "v", "vi": "đặt trước" },
+      { "word": "reception", "ipa": "/rɪˈsepʃən/", "pos": "n", "vi": "quầy lễ tân" },
+      { "word": "lounge", "ipa": "/laʊndʒ/", "pos": "n", "vi": "khu vực sảnh chờ" }
+    ]
+  },
+  {
+    "id": "shadow-b1-3",
+    "level": "B1",
+    "category": "Stories & Narration",
+    "topic": "Chuyện điện thoại sập nguồn khi đang đi du lịch một mình",
+    "title": "The Day My Phone Battery Died in Another City",
+    "titleVi": "Ngày điện thoại hết pin giữa một thành phố lạ",
+    "summary": "Kể lại sự cố mất bản đồ số giữa thành phố xa, cách xoay xở hỏi đường trực tiếp và bài học giữ bình tĩnh.",
+    "purpose": "Thực hành kể chuyện nhiều tình tiết có nguyên nhân, diễn biến và bài học rút ra.",
+    "durationSec": 84,
+    "durationLabel": "~1 phút 24 giây",
+    "audio": { "uk": null, "us": null },
+    "segments": [
+      {
+        "id": "shadow-b1-3-s1",
+        "en": "Two summers ago, I traveled alone to Hue for a weekend conference and spent Sunday exploring the city by bicycle.",
+        "vi": "Hai mùa hè trước, tôi đi công tác hội thảo cuối tuần một mình ở Huế và dành ngày Chủ Nhật đạp xe khám phá thành phố.",
+        "enUk": "Two summers ago, I travelled alone to Hue for a weekend conference and spent Sunday exploring the city by bicycle.",
+        "focusNote": "Tách rõ cụm thời gian 'Two summers ago' ở đầu."
+      },
+      {
+        "id": "shadow-b1-3-s2",
+        "en": "Because I took dozens of photos along the river and checked maps constantly, my phone shut down at four o'clock.",
+        "vi": "Vì chụp hàng chục tấm ảnh dọc bờ sông và xem bản đồ liên tục, điện thoại của tôi sập nguồn lúc bốn giờ.",
+        "focusNote": "Nhấn nhẹ 'dozens of photos' và 'shut down'."
+      },
+      {
+        "id": "shadow-b1-3-s3",
+        "en": "At first, I felt a wave of panic because I had not memorized my hotel street name or brought a power bank.",
+        "vi": "Ban đầu tôi hơi hoảng vì chưa nhớ tên đường khách sạn và cũng không mang theo sạc dự phòng.",
+        "focusNote": "Đọc rõ 'memorized' và 'power bank'."
+      },
+      {
+        "id": "shadow-b1-3-s4",
+        "en": "Instead of rushing blindly down unfamiliar roads, I pulled over beside a small stationery shop to catch my breath.",
+        "vi": "Thay vì đạp vội vào những con đường lạ, tôi tấp vào bên một tiệm văn phòng phẩm nhỏ để lấy lại bình tĩnh.",
+        "focusNote": "Nối mượt 'pulled_over' và 'catch my breath'."
+      },
+      {
+        "id": "shadow-b1-3-s5",
+        "en": "Luckily, I still carried the printed hotel business card inside my wallet, and the shop owner pointed me toward the main bridge.",
+        "vi": "May mắn là trong ví tôi vẫn còn tấm danh thiếp giấy của khách sạn, và cô chủ tiệm đã chỉ tôi hướng ra cây cầu chính.",
+        "focusNote": "Nhấn nhẹ 'Luckily,' và 'business card'."
+      },
+      {
+        "id": "shadow-b1-3-s6",
+        "en": "She even drew three quick turns on the back of a receipt so I would recognize the corner bookstore near my guesthouse.",
+        "vi": "Cô ấy thậm chí còn vẽ nhanh ba khúc rẽ lên mặt sau tờ hóa đơn để tôi nhận ra hiệu sách góc phố gần nhà nghỉ của mình.",
+        "enUk": "She even drew three quick turns on the back of a receipt so I would recognise the corner bookshop near my guesthouse.",
+        "focusNote": "Đọc rõ 'on the back of a receipt'."
+      },
+      {
+        "id": "shadow-b1-3-s7",
+        "en": "During that slow ride back without notifications, I noticed quiet temples and gardens I had completely missed earlier.",
+        "vi": "Trên chặng đường đạp chậm về mà không có thông báo điện thoại, tôi nhận ra nhiều ngôi chùa và khu vườn yên bình mà trước đó mình đã bỏ lỡ.",
+        "focusNote": "Ngắt hơi nhẹ sau 'notifications,'."
+      },
+      {
+        "id": "shadow-b1-3-s8",
+        "en": "Oddly enough, reaching the lobby fifteen minutes later felt much more rewarding than following a blue dot on glass.",
+        "vi": "Lạ thay, khi về tới sảnh khách sạn mười lăm phút sau, cảm giác thú vị hơn nhiều so với việc chỉ đi theo chấm xanh trên màn hình.",
+        "focusNote": "Nhấn cụm 'blue dot on glass'."
+      },
+      {
+        "id": "shadow-b1-3-s9",
+        "en": "Since that day, I always carry a spare charger, yet I also make time to look up from my screen.",
+        "vi": "Từ hôm đó, tôi luôn mang theo cục sạc dự phòng, nhưng cũng luôn dành thời gian ngẩng đầu rời khỏi màn hình.",
+        "focusNote": "Kết câu trầm ấm, nhấn nhẹ cặp đối lập 'carry a spare charger' và 'look up'."
+      }
+    ],
+    "keyVocab": [
+      { "word": "constantly", "ipa": "/ˈkɒnstəntli/", "pos": "adv", "vi": "liên tục, thường xuyên" },
+      { "word": "memorize", "ipa": "/ˈmeməraɪz/", "pos": "v", "vi": "ghi nhớ thuộc lòng" },
+      { "word": "power bank", "ipa": "/ˈpaʊə bæŋk/", "pos": "n", "vi": "sạc dự phòng" },
+      { "word": "unfamiliar", "ipa": "/ˌʌnfəˈmɪliə/", "pos": "adj", "vi": "xa lạ, chưa quen" },
+      { "word": "spare", "ipa": "/speə/", "pos": "adj", "vi": "dự phòng" }
+    ]
+  },
+  {
+    "id": "shadow-b1-4",
+    "level": "B1",
+    "category": "Opinions & Speaking",
+    "topic": "So sánh thói quen đọc ngắn mỗi ngày với học dồn cuối tuần",
+    "title": "Why Short Daily Reading Beats Weekend Cramming",
+    "titleVi": "Vì sao đọc ngắn mỗi ngày hiệu quả hơn học dồn cuối tuần",
+    "summary": "Nêu quan điểm rõ ràng kèm hai luận điểm thực tế về trí nhớ ngôn ngữ, cảm giác nhẹ nhàng và động lực duy trì lâu dài.",
+    "purpose": "Luyện trình bày ý kiến có cấu trúc mở bài - luận điểm - kết luận ở mức B1.",
+    "durationSec": 77,
+    "durationLabel": "~1 phút 17 giây",
+    "audio": { "uk": null, "us": null },
+    "segments": [
+      {
+        "id": "shadow-b1-4-s1",
+        "en": "Whenever learners ask me how to build stronger reading speed, I always recommend fifteen minutes a day rather than three hours every Sunday.",
+        "vi": "Mỗi khi người học hỏi cách tăng tốc độ đọc, tôi luôn khuyên nên dành mười lăm phút mỗi ngày thay vì ba tiếng vào ngày Chủ Nhật.",
+        "focusNote": "Nhấn đối lập 'fifteen minutes a day' và 'three hours every Sunday'."
+      },
+      {
+        "id": "shadow-b1-4-s2",
+        "en": "Weekend cramming looks impressive on a schedule, yet our brains rarely absorb fifty new expressions in one exhausted sitting.",
+        "vi": "Học dồn cuối tuần trông có vẻ ấn tượng trên lịch biểu, nhưng não bộ ít khi tiếp thu nổi năm mươi cụm từ mới trong một buổi mệt nhoài.",
+        "focusNote": "Phát âm rõ từ 'cramming' và 'exhausted'."
+      },
+      {
+        "id": "shadow-b1-4-s3",
+        "en": "By contrast, reading two short paragraphs over morning tea keeps words connected to real context without feeling like heavy homework.",
+        "vi": "Ngược lại, đọc hai đoạn ngắn bên tách trà sáng giúp từ vựng gắn với ngữ cảnh thật mà không tạo cảm giác bài tập nặng nề.",
+        "focusNote": "Nhấn cụm chuyển tiếp 'By contrast,'."
+      },
+      {
+        "id": "shadow-b1-4-s4",
+        "en": "When you meet a useful phrase again on Tuesday and Thursday, your memory recognizes it faster without forcing endless review lists.",
+        "vi": "Khi gặp lại một cụm từ hữu ích vào thứ Ba rồi thứ Năm, trí nhớ của bạn nhận ra nó nhanh hơn mà không cần ép mình học thuộc danh sách dài dằng dặc.",
+        "enUk": "When you meet a useful phrase again on Tuesday and Thursday, your memory recognises it faster without forcing endless review lists.",
+        "focusNote": "Đọc mượt cụm 'without forcing endless review lists'."
+      },
+      {
+        "id": "shadow-b1-4-s5",
+        "en": "Another practical benefit is consistency: when a habit takes only fifteen minutes, you can still protect it on stressful workdays.",
+        "vi": "Một lợi ích thiết thực khác là tính đều đặn: khi thói quen chỉ tốn mười lăm phút, bạn vẫn giữ được nó ngay cả vào những ngày làm việc căng thẳng.",
+        "focusNote": "Dừng nhẹ sau dấu hai chấm ở 'consistency:'."
+      },
+      {
+        "id": "shadow-b1-4-s6",
+        "en": "Over a single month, those small sessions add up to more than seven hours of calm, focused exposure.",
+        "vi": "Sau một tháng, những buổi ngắn ấy cộng dồn thành hơn bảy tiếng tiếp xúc ngôn ngữ bình tĩnh và tập trung.",
+        "focusNote": "Nối mượt 'add_up to'."
+      },
+      {
+        "id": "shadow-b1-4-s7",
+        "en": "You also avoid the guilt of skipping a whole weekend session whenever family plans or travel interrupt your Sunday.",
+        "vi": "Bạn cũng tránh được cảm giác áy náy khi lỡ mất cả buổi học cuối tuần mỗi lúc có việc gia đình hay chuyến đi đột xuất.",
+        "focusNote": "Nhấn nhẹ 'avoid the guilt'."
+      },
+      {
+        "id": "shadow-b1-4-s8",
+        "en": "In language learning, steady rhythm almost always outperforms occasional bursts of enthusiasm.",
+        "vi": "Trong việc học ngôn ngữ, nhịp độ đều đặn gần như luôn vượt trội hơn những đợt hứng thú nhất thời.",
+        "focusNote": "Đọc dứt khoát từ 'outperforms'."
+      }
+    ],
+    "keyVocab": [
+      { "word": "cramming", "ipa": "/ˈkræmɪŋ/", "pos": "n", "vi": "sự học nhồi nhét" },
+      { "word": "absorb", "ipa": "/əbˈzɔːb/", "pos": "v", "vi": "tiếp thu, hấp thụ" },
+      { "word": "consistency", "ipa": "/kənˈsɪstənsi/", "pos": "n", "vi": "tính nhất quán, đều đặn" },
+      { "word": "exposure", "ipa": "/ɪkˈspəʊʒə/", "pos": "n", "vi": "sự tiếp xúc" },
+      { "word": "outperform", "ipa": "/ˌaʊtpəˈfɔːm/", "pos": "v", "vi": "vượt trội hơn" }
+    ]
+  },
+  {
+    "id": "shadow-b1-5",
+    "level": "B1",
+    "category": "Everyday English",
+    "topic": "Góp ý khéo léo với hàng xóm về tiếng ồn buổi tối",
+    "title": "Handling a Noise Issue Politely With a Neighbor",
+    "titleVi": "Trao đổi khéo léo với hàng xóm về tiếng ồn",
+    "summary": "Gõ cửa trao đổi nhẹ nhàng về tiếng nhạc muộn, nêu lý do ca làm sớm và cùng tìm khung giờ thoải mái cho hai bên.",
+    "purpose": "Rèn cách giữ thái độ tôn trọng khi giải quyết bất tiện trong sinh hoạt hàng ngày.",
+    "durationSec": 75,
+    "durationLabel": "~1 phút 15 giây",
+    "audio": { "uk": null, "us": null },
+    "segments": [
+      {
+        "id": "shadow-b1-5-s1",
+        "en": "Hi Tuan, sorry to bother you for a moment. Do you have two minutes to chat?",
+        "vi": "Chào Tuấn, xin lỗi làm phiền cậu một lát. Cậu có rảnh hai phút để nói chuyện không?",
+        "focusNote": "Giữ tông giọng điềm đạm, thân thiện."
+      },
+      {
+        "id": "shadow-b1-5-s2",
+        "en": "I really appreciate how quiet the hallway usually is, and I know you enjoy hosting friends on weekends.",
+        "vi": "Mình rất quý sự yên tĩnh thường ngày ở hành lang, và mình biết cuối tuần cậu hay mời bạn bè tới chơi.",
+        "focusNote": "Mở đầu bằng điểm tích cực trước khi nêu vấn đề."
+      },
+      {
+        "id": "shadow-b1-5-s3",
+        "en": "The only challenge for me is that the bass from the speaker carries straight through our shared bedroom wall after eleven.",
+        "vi": "Khó khăn duy nhất với mình là âm trầm từ loa truyền thẳng qua bức tường phòng ngủ chung sau mười một giờ đêm.",
+        "focusNote": "Nhấn nhẹ 'shared bedroom wall'."
+      },
+      {
+        "id": "shadow-b1-5-s4",
+        "en": "Even when the music does not sound loud in your living room, the low vibration travels right across to my pillow.",
+        "vi": "Ngay cả khi nhạc ở phòng khách nhà cậu nghe không to lắm, độ rung trầm vẫn truyền thẳng sang gối bên mình.",
+        "focusNote": "Đọc rõ danh từ 'vibration'."
+      },
+      {
+        "id": "shadow-b1-5-s5",
+        "en": "Because I start early shifts at six thirty, getting enough sleep on weeknights makes a huge difference.",
+        "vi": "Vì mình phải vào ca sớm lúc sáu rưỡi sáng nên ngủ đủ giấc các tối trong tuần rất quan trọng.",
+        "focusNote": "Ngắt hơi nhẹ sau 'six thirty,'."
+      },
+      {
+        "id": "shadow-b1-5-s6",
+        "en": "Would you mind lowering the volume or moving the speaker away from that wall after ten thirty?",
+        "vi": "Cậu có thể vặn nhỏ âm lượng hoặc dời loa ra xa bức tường đó sau mười rưỡi tối giúp mình được không?",
+        "focusNote": "Đọc mượt cụm 'Would you mind lowering...'."
+      },
+      {
+        "id": "shadow-b1-5-s7",
+        "en": "Putting a small folded mat under the speaker stand might also absorb a lot of that vibration right away.",
+        "vi": "Lót thêm một tấm thảm gấp nhỏ dưới chân loa cũng có thể giảm ngay khá nhiều độ rung đó.",
+        "focusNote": "Đưa gợi ý thực tế nhẹ nhàng, tránh ra lệnh."
+      },
+      {
+        "id": "shadow-b1-5-s8",
+        "en": "Of course, if our apartment ever gets too loud when family visits, please knock anytime and let us know.",
+        "vi": "Tất nhiên rồi, nếu căn hộ bên mình có lúc hơi ồn khi gia đình ghé thăm, cậu cứ gõ cửa báo bất cứ lúc nào nhé.",
+        "enUk": "Of course, if our flat ever gets too loud when family visits, please knock anytime and let us know.",
+        "focusNote": "Khép lại bằng tinh thần có đi có lại."
+      },
+      {
+        "id": "shadow-b1-5-s9",
+        "en": "Thanks for hearing me out—I really value having thoughtful neighbors on our floor.",
+        "vi": "Cảm ơn cậu đã lắng nghe mình chia sẻ — mình rất trân trọng việc tầng mình có những người hàng xóm biết nghĩ cho nhau.",
+        "enUk": "Thanks for hearing me out—I really value having thoughtful neighbours on our floor.",
+        "focusNote": "Giữ âm điệu ấm áp, thân thiện khi chào tạm biệt."
+      }
+    ],
+    "keyVocab": [
+      { "word": "bother", "ipa": "/ˈbɒðə/", "pos": "v", "vi": "làm phiền" },
+      { "word": "host", "ipa": "/həʊst/", "pos": "v", "vi": "tiếp đón, tổ chức" },
+      { "word": "vibration", "ipa": "/vaɪˈbreɪʃən/", "pos": "n", "vi": "độ rung" },
+      { "word": "volume", "ipa": "/ˈvɒljuːm/", "pos": "n", "vi": "âm lượng" },
+      { "word": "shift", "ipa": "/ʃɪft/", "pos": "n", "vi": "ca làm việc" }
+    ]
+  },
+  {
+    "id": "shadow-b1-6",
+    "level": "B1",
+    "category": "Work & Study",
+    "topic": "Xin góp ý thẳng thắn từ người hướng dẫn nghề nghiệp",
+    "title": "Asking a Mentor for Honest Career Feedback",
+    "titleVi": "Nhờ người hướng dẫn góp ý thẳng thắn về định hướng nghề nghiệp",
+    "summary": "Đặt câu hỏi cụ thể về điểm mạnh, kỹ năng còn thiếu, phản hồi trong cuộc họp và bước rèn luyện trong 6 tháng tới.",
+    "purpose": "Thực hành đặt câu hỏi mở sâu sắc thay vì chỉ hỏi 'em làm tốt chưa'.",
+    "durationSec": 75,
+    "durationLabel": "~1 phút 15 giây",
+    "audio": { "uk": null, "us": null },
+    "segments": [
+      {
+        "id": "shadow-b1-6-s1",
+        "en": "Thank you for making time for this coffee chat, Ms. Hanh. I always value your perspective.",
+        "vi": "Cảm ơn chị Hạnh đã dành thời gian cho buổi cà phê trao đổi này. Em luôn trân trọng góc nhìn của chị.",
+        "focusNote": "Nhấn nhẹ danh từ 'perspective'."
+      },
+      {
+        "id": "shadow-b1-6-s2",
+        "en": "Over the past year, I have grown comfortable handling daily operations and writing routine client summaries.",
+        "vi": "Trong một năm qua, em đã quen với việc xử lý vận hành hằng ngày và viết báo cáo tóm tắt định kỳ cho khách hàng.",
+        "focusNote": "Đọc liền mạch 'daily operations'."
+      },
+      {
+        "id": "shadow-b1-6-s3",
+        "en": "However, I hope to step into a team lead role next year, and I do not want blind spots to hold me back.",
+        "vi": "Tuy nhiên, năm tới em mong muốn thử sức ở vai trò trưởng nhóm nên em không muốn những điểm mù cản bước mình.",
+        "focusNote": "Ngắt hơi nhẹ sau 'However,' và nhấn 'blind spots'."
+      },
+      {
+        "id": "shadow-b1-6-s4",
+        "en": "From watching my work in meetings, which single habit should I improve first?",
+        "vi": "Qua quá trình quan sát em trong các cuộc họp, theo chị thói quen nào em nên cải thiện đầu tiên?",
+        "focusNote": "Lên giọng nhẹ tự nhiên ở câu hỏi Wh- cuối câu."
+      },
+      {
+        "id": "shadow-b1-6-s5",
+        "en": "Sometimes I worry I jump into solving details too fast before letting quieter teammates finish sharing their view.",
+        "vi": "Đôi khi em lo mình nhảy vào giải quyết chi tiết hơi nhanh trước khi để các đồng nghiệp ít nói chia sẻ hết góc nhìn.",
+        "focusNote": "Nhấn nhẹ 'quieter teammates'."
+      },
+      {
+        "id": "shadow-b1-6-s6",
+        "en": "Please feel free to be completely honest—direct advice helps me far more than polite praise.",
+        "vi": "Chị cứ góp ý hoàn toàn thẳng thắn nhé — lời khuyên trực diện giúp ích cho em nhiều hơn lời khen xã giao.",
+        "focusNote": "Nhấn cặp đối lập 'direct advice' và 'polite praise'."
+      },
+      {
+        "id": "shadow-b1-6-s7",
+        "en": "If you can also suggest one small stretch project for this quarter, I would love to take it on.",
+        "vi": "Nếu chị có thể gợi ý thêm một dự án thử thách nhỏ trong quý này, em rất sẵn lòng nhận làm.",
+        "focusNote": "Nhấn nhẹ 'stretch project' và 'take it on'."
+      },
+      {
+        "id": "shadow-b1-6-s8",
+        "en": "Afterwards, could we check back in eight weeks so I can show you how I applied your advice?",
+        "vi": "Sau đó, tám tuần nữa mình trao đổi lại một chút để em báo cáo kết quả áp dụng lời khuyên của chị được không ạ?",
+        "focusNote": "Chốt lại bằng mốc theo dõi cụ thể 'in eight weeks'."
+      }
+    ],
+    "keyVocab": [
+      { "word": "perspective", "ipa": "/pəˈspektɪv/", "pos": "n", "vi": "góc nhìn, quan điểm" },
+      { "word": "blind spot", "ipa": "/ˈblaɪnd spɒt/", "pos": "n", "vi": "điểm mù, thiếu sót khó tự thấy" },
+      { "word": "direct", "ipa": "/dəˈrekt/", "pos": "adj", "vi": "thẳng thắn, trực diện" },
+      { "word": "stretch project", "ipa": "/stretʃ ˈprɒdʒekt/", "pos": "n", "vi": "dự án thử thách vượt mức quen thuộc" },
+      { "word": "take on", "ipa": "/teɪk ɒn/", "pos": "phrasal v", "vi": "đảm nhận" }
+    ]
+  },
+  {
+    "id": "shadow-b1-7",
+    "level": "B1",
+    "category": "Travel & Situations",
+    "topic": "Đổi vé tàu khu vực khi chuyến cũ bị hủy do thời tiết",
+    "title": "Rebooking a Cancelled Regional Train Ticket",
+    "titleVi": "Đổi vé tàu vùng bị hủy tại ga",
+    "summary": "Hỏi quầy vé về chuyến tàu kế tiếp, đổi chỗ ngồi không phụ phí, kiểm tra sân ga mới và xác nhận giờ đến dự kiến.",
+    "purpose": "Luyện giao tiếp tại quầy vé khi lịch trình di chuyển thay đổi đột ngột.",
+    "durationSec": 75,
+    "durationLabel": "~1 phút 15 giây",
+    "audio": { "uk": null, "us": null },
+    "segments": [
+      {
+        "id": "shadow-b1-7-s1",
+        "en": "Hello, the departure board just announced that the two fifteen coastal train has been cancelled because of heavy rain.",
+        "vi": "Xin chào, bảng thông báo vừa báo chuyến tàu ven biển lúc hai giờ mười lăm đã bị hủy do mưa lớn.",
+        "enUk": "Hello, the departure board just announced that the two fifteen coastal train has been cancelled due to heavy rain.",
+        "focusNote": "Nhấn rõ 'cancelled' và 'heavy rain'."
+      },
+      {
+        "id": "shadow-b1-7-s2",
+        "en": "I have a non-refundable return ticket here, and I need to reach Green Harbor before six o'clock.",
+        "vi": "Tôi đang cầm vé khứ hồi loại không hoàn tiền và tôi cần tới Cảng Xanh trước sáu giờ tối.",
+        "enUk": "I have a non-refundable return ticket here, and I need to reach Green Harbour before six o'clock.",
+        "focusNote": "Đọc rõ âm ghép 'non-refundable'."
+      },
+      {
+        "id": "shadow-b1-7-s3",
+        "en": "Could you transfer my booking onto the next express train without charging a rebooking fee?",
+        "vi": "Chị có thể chuyển vé của tôi sang chuyến tàu nhanh tiếp theo mà không thu phí đổi vé được không ạ?",
+        "focusNote": "Nối nhẹ 'transfer my booking_onto'."
+      },
+      {
+        "id": "shadow-b1-7-s4",
+        "en": "If no direct train is running this afternoon, taking a shuttle bus for the first stop is fine with me.",
+        "vi": "Nếu chiều nay không có tàu thẳng, đi xe trung chuyển ở chặng đầu cũng hoàn toàn ổn với tôi.",
+        "focusNote": "Ngắt hơi nhẹ sau 'this afternoon,'."
+      },
+      {
+        "id": "shadow-b1-7-s5",
+        "en": "Also, I reserved a window seat with extra legroom earlier, though any regular seat near a luggage rack works fine now.",
+        "vi": "Trước đó tôi có đặt chỗ cạnh cửa sổ rộng chân, nhưng giờ ngồi ghế thường gần giá hành lý cũng ổn cả ạ.",
+        "focusNote": "Nhấn nhẹ 'luggage rack'."
+      },
+      {
+        "id": "shadow-b1-7-s6",
+        "en": "Which platform will the replacement service leave from, and do I need to print a new paper pass?",
+        "vi": "Chuyến thay thế sẽ khởi hành từ sân ga nào, và tôi có cần in thẻ giấy mới không ạ?",
+        "focusNote": "Nhấn từ 'platform' và 'replacement service'."
+      },
+      {
+        "id": "shadow-b1-7-s7",
+        "en": "If the replacement bus drops passengers outside the side entrance, will staff be there to point us toward the main hall?",
+        "vi": "Nếu xe trung chuyển trả khách ngoài cổng phụ, có nhân viên hướng dẫn lối vào sảnh chính ở đó không ạ?",
+        "focusNote": "Đọc mượt cụm 'side entrance' và 'main hall'."
+      },
+      {
+        "id": "shadow-b1-7-s8",
+        "en": "Thank you for sorting that out so calmly on such a busy afternoon.",
+        "vi": "Cảm ơn chị đã xử lý mọi việc bình tĩnh như vậy giữa buổi chiều đông khách.",
+        "focusNote": "Đọc cụm 'sorting that out' tự nhiên."
+      }
+    ],
+    "keyVocab": [
+      { "word": "departure", "ipa": "/dɪˈpɑːtʃə/", "pos": "n", "vi": "sự khởi hành" },
+      { "word": "non-refundable", "ipa": "/ˌnɒnrɪˈfʌndəbəl/", "pos": "adj", "vi": "không hoàn tiền" },
+      { "word": "platform", "ipa": "/ˈplætfɔːm/", "pos": "n", "vi": "sân ga, đường ray" },
+      { "word": "luggage rack", "ipa": "/ˈlʌɡɪdʒ ræk/", "pos": "n", "vi": "giá để hành lý" },
+      { "word": "sort out", "ipa": "/sɔːt aʊt/", "pos": "phrasal v", "vi": "giải quyết, thu xếp" }
+    ]
+  },
+  {
+    "id": "shadow-b1-8",
+    "level": "B1",
+    "category": "Stories & Narration",
+    "topic": "Tình nguyện phân loại sách cho thư viện thiếu nhi khu phố",
+    "title": "Volunteering at a Neighborhood Book Drive",
+    "titleVi": "Tham gia ngày hội quyên góp sách khu phố",
+    "summary": "Kể lại một ngày cuối tuần cùng hàng xóm phân loại hàng trăm cuốn sách cũ gửi về trường vùng cao và niềm vui bất ngờ.",
+    "purpose": "Luyện kể chuyện cộng đồng với từ vựng miêu tả công việc phối hợp và cảm nhận.",
+    "durationSec": 80,
+    "durationLabel": "~1 phút 20 giây",
+    "audio": { "uk": null, "us": null },
+    "segments": [
+      {
+        "id": "shadow-b1-8-s1",
+        "en": "Last Saturday morning, our community center hosted a book drive to stock a small reading corner for a highland school.",
+        "vi": "Sáng thứ Bảy vừa rồi, nhà văn hóa khu phố tổ chức ngày hội quyên góp sách để bổ sung cho góc đọc nhỏ của một trường vùng cao.",
+        "enUk": "Last Saturday morning, our community centre hosted a book drive to stock a small reading corner for a highland school.",
+        "focusNote": "Ngắt nhẹ sau 'Last Saturday morning,'."
+      },
+      {
+        "id": "shadow-b1-8-s2",
+        "en": "At eight o'clock, I arrived expecting just two or three cardboard boxes, yet families kept carrying in bags of stories until noon.",
+        "vi": "Lúc tám giờ, tôi đến và nghĩ chỉ có hai ba thùng các-tông, vậy mà các gia đình cứ mang từng túi truyện tới tận trưa.",
+        "focusNote": "Nhấn đối lập ở liên từ 'yet'."
+      },
+      {
+        "id": "shadow-b1-8-s3",
+        "en": "Twelve volunteers formed a quick assembly line across the courtyard to sort books by age group and condition.",
+        "vi": "Mười hai tình nguyện viên lập thành một dây chuyền nhanh khắp sân để phân loại sách theo độ tuổi và tình trạng.",
+        "focusNote": "Đọc rõ cụm 'assembly line' và 'condition'."
+      },
+      {
+        "id": "shadow-b1-8-s4",
+        "en": "We wiped dusty covers with dry cloths, taped loose spines carefully, and set aside any pages that were too torn to read.",
+        "vi": "Chúng tôi lau bìa bụi bằng khăn khô, dán gáy sách lỏng thật cẩn thận và để riêng những cuốn quá rách không đọc được.",
+        "focusNote": "Giữ nhịp liệt kê ba hành động đều đặn."
+      },
+      {
+        "id": "shadow-b1-8-s5",
+        "en": "One elderly retired teacher even slipped small handmade bookmarks inside each fairy tale before sealing the boxes.",
+        "vi": "Một cô giáo về hưu còn khéo léo kẹp những chiếc thẻ đánh dấu trang làm tay vào từng quyển cổ tích trước khi dán thùng.",
+        "focusNote": "Nhấn nhẹ 'handmade bookmarks'."
+      },
+      {
+        "id": "shadow-b1-8-s6",
+        "en": "During lunch break, neighbors shared cold watermelon and traded memories about the first adventure novels they had read as kids.",
+        "vi": "Giờ nghỉ trưa, hàng xóm chia nhau dưa hấu mát và kể cho nhau nghe kỷ niệm về cuốn tiểu thuyết phiêu lưu đầu tiên thời thơ ấu.",
+        "enUk": "During lunch break, neighbours shared cold watermelon and traded memories about the first adventure novels they had read as kids.",
+        "focusNote": "Đọc mượt cụm 'traded memories'."
+      },
+      {
+        "id": "shadow-b1-8-s7",
+        "en": "By four in the afternoon, we had packed nearly six hundred clean books into labeled crates ready for Monday's truck.",
+        "vi": "Đến bốn giờ chiều, chúng tôi đã đóng gói gần sáu trăm cuốn sách sạch đẹp vào các thùng dán nhãn sẵn sàng lên xe tải sáng thứ Hai.",
+        "enUk": "By four in the afternoon, we had packed nearly six hundred clean books into labelled crates ready for Monday's lorry.",
+        "focusNote": "Đọc dứt khoát 'nearly six hundred'."
+      },
+      {
+        "id": "shadow-b1-8-s8",
+        "en": "Everyone went home with dusty sleeves and tired arms, yet the whole street felt noticeably warmer that evening.",
+        "vi": "Ai cũng về nhà với tay áo bám bụi và cánh tay mỏi nhừ, nhưng cả con phố tối hôm ấy dường như ấm áp hẳn lên.",
+        "focusNote": "Kết chuyện nhẹ nhàng, nhấn tính từ 'noticeably warmer'."
+      }
+    ],
+    "keyVocab": [
+      { "word": "volunteer", "ipa": "/ˌvɒlənˈtɪə/", "pos": "n", "vi": "tình nguyện viên" },
+      { "word": "assembly line", "ipa": "/əˈsembli laɪn/", "pos": "n", "vi": "dây chuyền phối hợp" },
+      { "word": "spine", "ipa": "/spaɪn/", "pos": "n", "vi": "gáy sách" },
+      { "word": "crate", "ipa": "/kreɪt/", "pos": "n", "vi": "thùng hàng" },
+      { "word": "noticeably", "ipa": "/ˈnəʊtɪsəbli/", "pos": "adv", "vi": "rõ rệt, đáng kể" }
+    ]
+  },
+  {
+    "id": "shadow-b1-9",
+    "level": "B1",
+    "category": "Opinions & Speaking",
+    "topic": "Lợi ích của việc đi bộ ngắn 10 phút giúp tỉnh táo khi làm việc",
+    "title": "How Taking Walking Breaks Clears Mental Fog",
+    "titleVi": "Thói quen đi bộ giải lao giúp đầu óc minh mẫn trở lại",
+    "summary": "Chia sẻ trải nghiệm thay thói quen lướt mạng lúc nghỉ trưa bằng việc đi dạo ngắn ngoài trời để hồi phục sự tập trung.",
+    "purpose": "Luyện nói trôi chảy về sức khỏe tinh thần và năng suất làm việc hằng ngày.",
+    "durationSec": 77,
+    "durationLabel": "~1 phút 17 giây",
+    "audio": { "uk": null, "us": null },
+    "segments": [
+      {
+        "id": "shadow-b1-9-s1",
+        "en": "For a long time, whenever I hit a wall on a difficult report, I stayed glued to my chair and scrolled through my phone.",
+        "vi": "Suốt một thời gian dài, mỗi khi bế tắc trước bản báo cáo khó, tôi lại ngồi dán mắt vào ghế và lướt điện thoại.",
+        "focusNote": "Nhấn thành ngữ quen thuộc 'hit a wall'."
+      },
+      {
+        "id": "shadow-b1-9-s2",
+        "en": "Instead of feeling refreshed, I came back to my screen fifteen minutes later with tired eyes and the exact same confusion.",
+        "vi": "Thay vì thấy tỉnh táo hơn, mười lăm phút sau tôi quay lại màn hình với đôi mắt mỏi và y nguyên sự rối trí cũ.",
+        "focusNote": "Ngắt hơi nhẹ sau 'Instead of feeling refreshed,'."
+      },
+      {
+        "id": "shadow-b1-9-s3",
+        "en": "Then a colleague suggested leaving my phone on the desk and walking once around the block at a natural pace.",
+        "vi": "Rồi một đồng nghiệp gợi ý tôi để điện thoại lại trên bàn và đi bộ một vòng quanh khu nhà với nhịp bước tự nhiên.",
+        "focusNote": "Đọc mượt cụm 'around the block'."
+      },
+      {
+        "id": "shadow-b1-9-s4",
+        "en": "When you step into daylight and look at distant trees, your visual focus relaxes and your breathing slows down naturally.",
+        "vi": "Khi bước ra ánh sáng tự nhiên và nhìn những hàng cây phía xa, mắt bạn được thư giãn và nhịp thở chậm lại rất tự nhiên.",
+        "focusNote": "Nhấn nhẹ 'daylight' và 'visual focus'."
+      },
+      {
+        "id": "shadow-b1-9-s5",
+        "en": "Surprisingly, half of the writing solutions I struggled to force at my desk appear effortlessly during the return walk.",
+        "vi": "Thật bất ngờ là một nửa hướng giải quyết mà tôi cố nặn mãi ở bàn làm việc lại tự nhiên xuất hiện trên đường đi bộ quay về.",
+        "focusNote": "Nhấn trạng từ 'Surprisingly,' và 'effortlessly'."
+      },
+      {
+        "id": "shadow-b1-9-s6",
+        "en": "At first I worried coworkers would think I was slacking off, until I noticed how much sharper my afternoon emails became.",
+        "vi": "Ban đầu tôi lo đồng nghiệp tưởng mình trốn việc, cho tới khi tôi nhận ra email buổi chiều của mình sắc sảo hơn hẳn.",
+        "focusNote": "Đọc tự nhiên cụm động từ 'slacking off'."
+      },
+      {
+        "id": "shadow-b1-9-s7",
+        "en": "Even on rainy days, climbing two flights of stairs and stretching near an open stairwell window gives a similar mental reset.",
+        "vi": "Ngay cả những ngày mưa, đi lên hai tầng cầu thang rồi vươn vai gần cửa sổ giếng trời cũng mang lại hiệu quả làm mới đầu óc tương tự.",
+        "focusNote": "Nhấn nhẹ 'mental reset'."
+      },
+      {
+        "id": "shadow-b1-9-s8",
+        "en": "A ten-minute walk does not waste work time; it often saves an entire afternoon of unfocused staring.",
+        "vi": "Mười phút đi bộ không hề lãng phí giờ làm; nó thường cứu cả một buổi chiều nhìn màn hình vô định.",
+        "focusNote": "Dừng nhẹ ở dấu chấm phẩy để nhấn vế kết."
+      }
+    ],
+    "keyVocab": [
+      { "word": "mental fog", "ipa": "/ˈmentəl fɒɡ/", "pos": "n", "vi": "trạng thái đầu óc mụ mẫm" },
+      { "word": "refreshed", "ipa": "/rɪˈfreʃt/", "pos": "adj", "vi": "tỉnh táo, sảng khoái" },
+      { "word": "colleague", "ipa": "/ˈkɒliːɡ/", "pos": "n", "vi": "đồng nghiệp" },
+      { "word": "mental reset", "ipa": "/ˈmentəl ˈriːset/", "pos": "n", "vi": "sự làm mới tinh thần" },
+      { "word": "effortlessly", "ipa": "/ˈefətləsli/", "pos": "adv", "vi": "một cách nhẹ nhàng, không gắng gượng" }
+    ]
+  }
+]

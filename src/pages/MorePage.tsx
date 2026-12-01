@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import {
+  BookMarked,
   BookText,
   ChevronRight,
   Headphones,
@@ -15,6 +16,7 @@ import {
 } from 'lucide-react';
 
 const MORE_ITEMS = [
+  { to: '/phrases', label: 'Phrases & Collocations', desc: '300 phrasal verbs, collocations & cách diễn đạt thông dụng', icon: BookMarked },
   { to: '/stories', label: 'Truyện song ngữ', desc: '7 thể loại đọc song ngữ & tra từ trực tiếp', icon: BookText },
   { to: '/quotes', label: 'Danh ngôn', desc: 'Danh ngôn phân tích từ vựng & Châm ngôn hay', icon: Quote },
   { to: '/idioms', label: 'Thành ngữ & Tục ngữ', desc: 'Thành ngữ tiếng Anh và tục ngữ tiếng Việt', icon: ScrollText },

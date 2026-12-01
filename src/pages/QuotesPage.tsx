@@ -15,6 +15,7 @@ import { STATIC_PROVERBS, STATIC_QUOTES } from '../data/expressions';
 import { aiGenerateQuote, aiQuoteVocab } from '../services/api';
 import { speakText } from '../services/audio';
 import { db } from '../services/db';
+import { buildLocalTranslationMap } from '../services/storyPopoverUtils';
 import { useApp } from '../store/useApp';
 import type { QuoteItem, QuoteVocabEntry } from '../types';
 
@@ -286,6 +287,14 @@ export function QuotesPage() {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               {pagedQuotes.map((q) => {
                 const vocab = q.vocab?.length > 0 ? q.vocab : vocabCache[q.id] || [];
+                const localTranslations = buildLocalTranslationMap(
+                  vocab.map((v) => ({
+                    word: v.word,
+                    meaningVi: v.vi,
+                    ipa: v.ipa,
+                    pos: v.pos,
+                  }))
+                );
                 const showVi = openViIds.has(q.id);
                 const isFav = favQuoteIds.has(q.id);
 
@@ -298,6 +307,8 @@ export function QuotesPage() {
                         <ClickableEnglishText
                           text={q.en}
                           boldWords={vocab.map((v) => v.word)}
+                          localTranslations={localTranslations}
+                          sourceLabel="Danh ngôn"
                         />
                         &rdquo;
                       </p>
@@ -485,12 +496,14 @@ export function QuotesPage() {
                 </button>
               </div>
               <p className="text-lg font-bold font-display">
-                <ClickableEnglishText text={pv.en} />
+                <ClickableEnglishText text={pv.en} sourceLabel="Châm ngôn hay" />
               </p>
               <p className="text-sm font-semibold">{pv.vi}</p>
               <p className="text-sm text-[var(--text-muted)]">{pv.meaning}</p>
               <div className="p-3 rounded-[16px] app-surface-2 text-xs space-y-1">
-                <p className="font-semibold italic">{pv.example.en}</p>
+                <p className="font-semibold italic">
+                  <ClickableEnglishText text={pv.example.en} sourceLabel="Châm ngôn hay" />
+                </p>
                 <p className="text-[var(--text-muted)]">{pv.example.vi}</p>
               </div>
             </article>

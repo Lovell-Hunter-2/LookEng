@@ -1,0 +1,527 @@
+[
+  {
+    "id": "story-b1-friend-1",
+    "category": "Truyện ngắn",
+    "title": "The Half-Painted Mural on Alley Six",
+    "titleVi": "Bức tranh tường vẽ dở ở ngõ Sáu",
+    "level": "B1",
+    "sourceType": "original",
+    "genre": "Truyện ngắn · Tình bạn & Trưởng thành",
+    "topic": "Hợp tác nhóm, Bất đồng quan điểm & Lắng nghe",
+    "author": "Nguyên tác LookEng",
+    "sourceNote": "Truyện ngắn nguyên tác biên soạn riêng cho thư viện B1 của LookEng.",
+    "summary": "Hai người bạn thân cuối cấp bất đồng gay gắt khi cùng thực hiện bức tranh tường cho ngõ nhỏ — một người muốn tỉ mỉ từng chi tiết, người kia chỉ lo kịp hạn bàn giao — trước khi tìm ra cách dung hòa phong cách của cả hai.",
+    "keyVocab": [
+      { "word": "mural", "vi": "tranh vẽ trên tường" },
+      { "word": "deadline", "vi": "hạn chót hoàn thành" },
+      { "word": "frustrated", "vi": "bực bội, nản lòng" },
+      { "word": "outline", "vi": "đường phác thảo, nét viền" },
+      { "word": "blend", "vi": "hòa trộn, kết hợp hài hòa" },
+      { "word": "reliable", "vi": "đáng tin cậy" }
+    ],
+    "paragraphs": [
+      {
+        "en": "When the neighborhood committee offered free cans of exterior paint to cover the stained concrete wall near the entrance of Alley Six, seventeen-year-old Vy immediately volunteered herself and her best friend Kien for the weekend project. Both loved drawing, though in completely different ways. Vy always planned every poster on squared notebook paper first, mixing colors carefully in clean plastic cups until every shade looked exact. Kien preferred sketching straight onto cardboard with thick black markers, moving fast and changing ideas whenever a shape reminded him of something funnier.",
+        "vi": "Khi ban điều hành khu phố tặng miễn phí mấy thùng sơn ngoài trời để phủ lên bức tường xi măng loang lổ ngay đầu ngõ Sáu, cô bạn mười bảy tuổi tên Vy lập tức xung phong nhận dự án cuối tuần cho cả mình và cậu bạn thân Kiên. Cả hai đều thích vẽ, nhưng theo hai cách hoàn toàn trái ngược. Vy luôn lên kế hoạch từng tấm áp phích trên giấy kẻ ô trước, pha màu cẩn thận trong cốc nhựa sạch cho tới khi từng sắc độ thật chuẩn. Còn Kiên lại thích phác thẳng lên bìa cứng bằng bút dạ nét to, vẽ nhanh và đổi ý ngay mỗi khi một hình khối gợi cho cậu nghĩ ra chi tiết thú vị hơn."
+      },
+      {
+        "en": "On Saturday morning, the two friends met beside the damp wall before seven o'clock so they could finish the base coat while the alley stayed shaded. At first, everything felt cheerful and simple. Neighbors carried out iced green tea in a plastic pitcher, and the primary school gate across the street stood quiet for the weekend. Vy taped clean paper guides along the lower edge while Kien rolled pale cream primer across the rough bricks with broad, energetic strokes.",
+        "vi": "Sáng thứ Bảy, hai người bạn hẹn nhau bên bức tường ẩm từ trước bảy giờ để kịp lăn xong lớp sơn lót khi con ngõ còn râm mát. Ban đầu, mọi thứ diễn ra vui vẻ và nhẹ nhàng. Hàng xóm mang ra một bình trà xanh đá lạnh, còn cổng trường tiểu học bên kia đường thì yên ắng suốt ngày cuối tuần. Vy dán băng keo giấy ngay ngắn dọc chân tường trong lúc Kiên lăn lớp sơn nền màu kem nhạt qua những viên gạch thô bằng những đường lăn rộng đầy năng lượng."
+      },
+      {
+        "en": "Trouble arrived around ten-thirty, when half the morning shade disappeared and sunlight warmed the pavement. Vy had brought a detailed sketch showing a quiet river scene with narrow wooden boats, green bamboo clusters, and soft pastel clouds that needed three layers of blending. Kien took one look at the clock on his phone, then looked at twenty square meters of hot brick waiting to be painted before Sunday evening. 'If we shade every single bamboo leaf like a framed watercolor,' he muttered, 'we won't finish half the wall before Monday school.'",
+        "vi": "Rắc rối bắt đầu vào khoảng mười giờ rưỡi, khi một nửa bóng râm buổi sáng biến mất và nắng bắt đầu làm nóng mặt đường. Vy mang theo bản phác chi tiết vẽ cảnh dòng sông yên bình với những con thuyền gỗ nhỏ, khóm tre xanh và đám mây màu phấn dịu cần tới ba lớp tán màu. Kiên liếc đồng hồ trên điện thoại rồi nhìn hai mươi mét vuông tường gạch nóng rực đang chờ sơn xong trước tối Chủ nhật. 'Nếu tụi mình tỉa từng chiếc lá tre như vẽ tranh màu nước đóng khung thế này,' cậu lầm bầm, 'chắc chắn không sơn nổi nửa bức tường trước giờ đi học thứ Hai.'"
+      },
+      {
+        "en": "Vy pressed her lips together, feeling immediately annoyed by how quickly Kien wanted to rush something neighbors would walk past every day for years. She pointed out that ugly, sloppy paint would look worse than bare concrete, and reminded him that he had agreed to follow her color layout on Thursday night. Kien dropped his wide brush back into the tray with a splash, frustrated that she seemed to care more about tidy rules than finishing on time. Within ten minutes, both were painting separate ends of the wall in stiff silence.",
+        "vi": "Vy mím môi lại, thấy bực ngay lập tức trước kiểu làm nhanh cho xong của Kiên với một bức tranh mà cả xóm sẽ đi qua ngắm mỗi ngày trong nhiều năm tới. Cô nhắc rằng lớp sơn cẩu thả loang lổ còn tệ hơn cả tường xi măng trơn, và nhắc cậu nhớ tối thứ Năm chính cậu đã đồng ý làm theo bố cục màu của cô. Kiên thả cây cọ bản rộng trở lại khay làm sơn bắn tóe, bực bội vì thấy bạn chỉ mải giữ quy tắc gọn gàng hơn là lo kịp tiến độ. Chỉ trong vòng mười phút, hai đứa quay sang sơn ở hai đầu bức tường trong bầu không khí im lặng nặng nề."
+      },
+      {
+        "en": "By four in the afternoon, the wall looked like two unrelated paintings colliding awkwardly in the middle. On the left side, Vy had completed only two square meters of delicate mist and tiny river reeds, already exhausted from squinting in the afternoon glare. On the right side, Kien had blocked in bold orange rooftops and cheerful market stalls, yet without careful shading the flat shapes looked unfinished and slightly rushed. Both sat down separately on overturned paint buckets when an unexpected drizzle began tapping the corrugated awnings.",
+        "vi": "Đến bốn giờ chiều, bức tường trông hệt như hai bức tranh chẳng liên quan gì va vào nhau đầy gượng gạo ở chính giữa. Phía bên trái, Vy mới hoàn thiện vỏn vẹn hai mét vuông sương sớm thanh mảnh và bụi lau ven sông, hai mắt đã mỏi nhừ vì nheo dưới nắng gắt buổi chiều. Phía bên phải, Kiên đã phác mảng xong những mái ngói cam rực rỡ và sạp chợ vui mắt, nhưng thiếu độ chuyển màu tinh tế nên các mảng bệt trông hơi vội và chưa hoàn chỉnh. Cả hai ngồi tách riêng trên hai chiếc thùng sơn úp ngược đúng lúc cơn mưa bụi bất chợt lách tách gõ lên mái tôn."
+      },
+      {
+        "en": "Waiting under Mrs. Hoa's shop awning while rain cooled the alley, Vy realized her perfectionism had left three-quarters of the wall blank with only Sunday remaining. At the same time, Kien looked down at his own bright shapes and admitted quietly that bold blocks alone looked flat without small details to give them warmth. Breaking the silence first, Kien picked up a dry rag and offered Vy half his bottle of water. 'Okay,' he said honestly, 'I rushed the middle houses, and they look like cardboard boxes without your shadows.'",
+        "vi": "Ngồi trú dưới mái hiên tiệm tạp hóa của cô Hoa trong lúc mưa làm dịu cái nóng con ngõ, Vy nhận ra tính cầu toàn của mình đã khiến ba phần tư bức tường vẫn bỏ trống trong khi chỉ còn đúng ngày Chủ nhật. Cùng lúc đó, Kiên nhìn sang mảng hình rực rỡ của mình và khẽ thừa nhận những khối màu lớn trông hơi phẳng nếu thiếu các chi tiết nhỏ tạo chiều sâu. Phá vỡ sự im lặng trước, Kiên cầm chiếc giẻ khô và đưa cho Vy nửa chai nước. 'Ừ, tớ nhận,' cậu nói thật lòng, 'tớ vẽ dãy nhà ở giữa hơi ẩu, thiếu lớp bóng của cậu nên trông cứ như mấy cái hộp giấy.'"
+      },
+      {
+        "en": "Vy let out a quiet breath and smiled for the first time since morning. 'And if we paint every single reed blade like I planned, we'll still be standing here next Saturday,' she admitted. Together under the dry awning, they flipped over the damp paper sketch and redesigned the workflow instead of fighting over who was right. Kien would map the broad sky, cheerful houses, and bold outlines rapidly in the morning using wide rollers, while Vy followed right behind him adding crisp leaf shadows, sunlit reflections on the river, and clean window frames.",
+        "vi": "Vy thở phào nhẹ nhõm và mỉm cười lần đầu tiên kể từ sáng. 'Còn nếu vẽ tỉa từng ngọn lau một như kế hoạch ban đầu của tớ thì chắc thứ Bảy tuần sau vẫn chưa xong,' cô thừa nhận. Cùng ngồi dưới mái hiên khô ráo, hai đứa lật mặt sau tờ giấy phác bị ẩm và sắp xếp lại quy trình làm việc thay vì tranh cãi xem ai đúng ai sai. Kiên sẽ phụ trách mảng trời rộng, dãy nhà rực rỡ và các đường viền lớn thật nhanh vào buổi sáng bằng con lăn to, còn Vy đi ngay phía sau thêm bóng lá sắc nét, ánh nắng phản chiếu trên mặt sông và khung cửa sổ gọn gàng."
+      },
+      {
+        "en": "On Sunday, the divided roles turned exhausting work into an easy rhythm. Whenever Kien stepped back from a bright wall section, Vy stepped in immediately with two small round brushes to bring corners alive with quiet texture. By five o'clock, both the sweeping layout and the gentle details blended seamlessly across the whole concrete wall—framed neatly by Mrs. Hoa's potted bougainvillea at the corner.",
+        "vi": "Sang Chủ nhật, cách chia việc hợp lý biến công việc mệt nhọc thành một nhịp điệu nhịp nhàng. Cứ mỗi lần Kiên lùi lại sau một mảng tường rực màu, Vy lại bước vào ngay với hai cây cọ đầu tròn nhỏ để thổi sức sống vào từng góc tường bằng nét chi tiết dịu dàng. Đến năm giờ chiều, cả bố cục phóng khoáng lẫn những đường nét tinh tế đã hòa quyện mượt mà suốt toàn bộ bức tường xi măng — được tô điểm khéo léo bởi giàn hoa giấy của cô Hoa ở góc ngõ."
+      },
+      {
+        "en": "Even the younger children from the elementary school across the street stopped on Monday morning before class to point out small frogs perched on water lilies and bright paper boats drifting beneath the painted bridge. Vy noticed how Kien had adjusted the yellow roof angles so they mirrored the real tiled houses behind the alley, while Kien pointed out to neighbors how Vy's gentle morning mist made the narrow concrete entrance feel twice as wide and airy.",
+        "vi": "Ngay cả các em nhỏ trường tiểu học bên kia đường sáng thứ Hai cũng dừng lại trước giờ vào lớp để chỉ cho nhau những chú ếch nhỏ đậu trên lá súng và những chiếc thuyền giấy rực rỡ trôi dưới cây cầu vẽ. Vy nhận ra Kiên đã khéo léo chỉnh góc mấy mái ngói vàng sao cho soi bóng đúng dãy nhà ngói thật phía sau ngõ, còn Kiên thì chỉ cho hàng xóm xem làn sương sớm dịu dàng của Vy đã khiến đầu ngõ bê tông chật hẹp trông rộng rãi và thoáng đãng hơn gấp đôi."
+      },
+      {
+        "en": "As neighbors gathered to take photos beneath the finished mural, Vy realized being a reliable friend did not mean forcing everyone to paint with the same brush. Speed without care misses warmth, and care without pace misses the finish line—only by respecting how differently they saw the same wall had they actually completed it together.",
+        "vi": "Khi hàng xóm tụ tập chụp ảnh bên bức tranh tường vừa hoàn tất, Vy nhận ra làm một người bạn đáng tin cậy không có nghĩa là ép mọi người cầm cùng một cỡ cọ. Nhanh mà thiếu chăm chút sẽ mất đi sự ấm áp, còn tỉ mỉ mà thiếu nhịp độ sẽ lỡ mất vạch đích — chỉ khi biết tôn trọng cách nhìn khác nhau trước cùng một bức tường, hai đứa mới thật sự hoàn thành nó cùng nhau."
+      }
+    ]
+  },
+  {
+    "id": "story-b1-work-2",
+    "category": "Truyện ngắn",
+    "title": "First Night at the Night Market Bakery",
+    "titleVi": "Đêm đầu tiên ở tiệm bánh chợ đêm",
+    "level": "B1",
+    "sourceType": "original",
+    "genre": "Truyện ngắn · Học tập & Công việc đầu đời",
+    "topic": "Làm thêm buổi tối, Xử lý sự cố & Bình tĩnh dưới áp lực",
+    "author": "Nguyên tác LookEng",
+    "sourceNote": "Truyện ngắn nguyên tác biên soạn riêng cho thư viện B1 của LookEng.",
+    "summary": "Buổi làm thêm đầu tiên tại tiệm bánh mở đêm khiến cô sinh viên năm nhất Ngọc lúng túng khi làm rơi khay bánh vừng giữa giờ cao điểm, nhưng cách cô dọn dẹp và xoay xở lại giúp cô vượt qua nỗi sợ sai sót.",
+    "keyVocab": [
+      { "word": "shift", "vi": "ca làm việc" },
+      { "word": "rush hour", "vi": "giờ cao điểm đông khách" },
+      { "word": "tray", "vi": "khay đựng bánh" },
+      { "word": "flustered", "vi": "luống cuống, bối rối" },
+      { "word": "recover", "vi": "lấy lại bình tĩnh, khắc phục" },
+      { "word": "steady", "vi": "vững vàng, đều đặn" }
+    ],
+    "paragraphs": [
+      {
+        "en": "Ngoc had practiced counting change in front of her dormitory mirror three times before walking to her first evening shift at Sunbeam Bakery, a busy corner shop just outside the student night market. At nineteen, she wanted a part-time job that started after evening lectures so she could pay for her own textbooks without asking her parents for extra money. Still, standing behind a gleaming glass counter while hot trays steamed behind her felt completely different from solving accounting exercises in class.",
+        "vi": "Ngọc đã tập đếm tiền thối trước gương ký túc xá ba lần trước khi bước tới ca làm tối đầu tiên tại Tiệm Bánh Ánh Dương, một cửa hiệu góc phố đông đúc ngay ngoài chợ đêm sinh viên. Ở tuổi mười chín, cô muốn tìm một công việc bán thời gian bắt đầu sau giờ học tối để tự trang trải tiền giáo trình mà không phải xin thêm gia đình. Dẫu vậy, đứng sau tủ kính sáng loáng trong khi những khay bánh nóng bốc hơi nghi ngút phía sau vẫn mang lại cảm giác khác hẳn việc giải bài tập kế toán trên lớp."
+      },
+      {
+        "en": "For the first forty minutes, things went smoothly enough. Shop owner Ms. Hanh showed Ngoc how to pack warm coconut rolls into brown paper bags, write simple order numbers clearly, and keep tongs separated for sweet and savory pastries. Between customers, Ngoc repeated the prices silently to herself—twelve thousand for cinnamon twists, fifteen thousand for sesame buns—hoping she wouldn't mix up a single digit once the real crowd arrived.",
+        "vi": "Trong bốn mươi phút đầu tiên, mọi thứ diễn ra khá trôi chảy. Chị Hạnh chủ tiệm hướng dẫn Ngọc cách gói bánh cuộn dừa ấm vào túi giấy nâu, viết số thứ tự đơn hàng thật rõ và tách riêng kẹp gắp cho bánh ngọt với bánh mặn. Giữa những lượt khách thưa, Ngọc lẩm nhẩm giá từng loại bánh — mười hai nghìn cho bánh xoắn quế, mười lăm nghìn cho bánh vừng — mong mình không nhầm dù chỉ một con số khi đám đông thực sự kéo tới."
+      },
+      {
+        "en": "At eight-fifteen, a university music club finished rehearsal across the street, and twenty hungry students spilled through the glass door within three minutes. Voices overlapped instantly over the counter while three delivery drivers tapped on the side window holding bright orange phones. Trying to move faster than her hands were ready for, Ngoc grabbed a fresh aluminum tray of twenty golden sesame buns straight from the cooling rack—only to catch her apron string on the corner of the cash drawer.",
+        "vi": "Lúc tám giờ mười lăm, một câu lạc bộ âm nhạc đại học bên kia đường vừa tập xong, và hai mươi sinh viên đói bụng ùa qua cửa kính chỉ trong vòng ba phút. Tiếng gọi món chồng chéo lên nhau trước quầy trong khi ba tài xế giao hàng gõ vào ô cửa bên hông giơ điện thoại màu cam rực. Cố xoay người nhanh hơn mức đôi tay kịp theo, Ngọc nhấc một khay nhôm mới ra lò đựng hai mươi chiếc bánh vừng vàng ruộm khỏi giá làm nguội — nhưng vạt dây tạp dề lại vướng đúng vào góc ngăn kéo thu ngân."
+      },
+      {
+        "en": "The tray tilted sideways in half a second, sending twenty warm buns rolling across the clean tiled floor behind the counter. Two students near the front stopped talking mid-sentence, and Ngoc's face burned bright red from forehead to neck. Her chest tightened so sharply she half expected Ms. Hanh to take off her apron right there and tell her to go home without pay.",
+        "vi": "Chiếc khay nghiêng hẳn sang một bên chỉ trong nửa giây, làm hai mươi chiếc bánh ấm lăn lóc khắp nền gạch sạch sau quầy. Hai bạn sinh viên đứng hàng đầu khựng lại giữa câu nói, còn mặt Ngọc đỏ bừng từ trán xuống tận cổ. Lồng ngực cô thắt lại đến mức cô gần như nghĩ chị Hạnh sẽ lột ngay chiếc tạp dề và bảo cô về nhà không cần trả công."
+      },
+      {
+        "en": "Instead, Ms. Hanh glanced once at the floor, stepped calmly over the spilled tray without raising her voice, and slid two fresh batches out of the oven onto the rack. 'Sweep those into the waste bin first so nobody slips,' Ms. Hanh told her steadily while handing two waiting riders sealed bags. 'Everyone drops a tray during week one—what matters now is clearing your feet and taking one customer at a time.'",
+        "vi": "Trái lại, chị Hạnh chỉ liếc xuống sàn một cái, bình tĩnh bước tránh chiếc khay đổ mà không hề lớn tiếng, rồi kéo hai mẻ bánh mới từ lò lên giá. 'Quét chỗ bánh rơi vào thùng rác trước kẻo ai trượt chân,' chị Hạnh dặn bằng giọng vững vàng trong lúc đưa túi hàng đã dán kín cho hai tài xế đang chờ. 'Tuần đầu tiên ai cũng từng làm rơi khay cả — điều quan trọng lúc này là dọn gọn chỗ đứng và phục vụ từng khách một.'"
+      },
+      {
+        "en": "Hearing no anger in the owner's voice broke the frozen panic inside Ngoc's head. She picked up the short broom and dustpan, swept every fallen sesame bun cleanly into the bin in less than ninety seconds, wiped the tiles dry with a mop, and washed her hands properly at the stainless sink. Rather than trying to serve four voices simultaneously, she looked straight at the nearest student, smiled politely, and took one clear order from start to finish.",
+        "vi": "Không nghe thấy chút giận dữ nào trong giọng người chủ khiến cơn hoảng loạn đang đóng băng trong đầu Ngọc tan đi. Cô cầm chổi ngắn và xẻng hót rác, quét sạch từng chiếc bánh vừng rơi vào thùng chưa đầy chín mươi giây, lau khô nền gạch rồi rửa tay kỹ lưỡng ở bồn inox. Thay vì cố nghe bốn giọng nói cùng lúc, cô nhìn thẳng vào bạn sinh viên đứng gần nhất, mỉm cười lịch sự và nhận trọn vẹn từng đơn hàng từ đầu đến cuối."
+      },
+      {
+        "en": "Once she stopped rushing in panic, her rhythm settled quickly. Calling out clear totals, counting coins cleanly onto her palm before dropping them in the drawer, and marking finished tickets with a black pen kept the counter organized even while orders stayed busy past nine-thirty. A tall guitar player waiting at the end of the line even joked kindly that fresh-baked cinnamon twists smelled even better after surviving the rush.",
+        "vi": "Một khi ngừng vội vàng trong hoảng loạn, nhịp làm việc của cô ổn định lại rất nhanh. Đọc rõ tổng tiền, đếm tiền lẻ gọn trên lòng bàn tay trước khi bỏ vào ngăn kéo và gạch phiếu đã giao bằng bút đen giúp mặt quầy giữ được trật tự ngay cả khi lượng khách vẫn đông qua chín giờ rưỡi. Một anh bạn chơi guitar cao kều đứng cuối hàng còn nói đùa thân thiện rằng bánh quế mới nướng thơm ngon hơn hẳn sau khi vượt qua cơn cao điểm."
+      },
+      {
+        "en": "At first, Ngoc still felt slightly flustered whenever two riders asked for separate bag changes at the exact same moment, yet Ms. Hanh's quiet trick helped immediately: finish the bag in your left hand completely before turning your eyes toward the next ticket. Even better, tying her apron bow tightly behind her back instead of letting the long loops hang near the drawer handles kept her arms completely free to lift heavy aluminum trays safely.",
+        "vi": "Ban đầu, Ngọc vẫn hơi luống cuống mỗi khi hai tài xế cùng lúc hỏi đổi túi đựng, nhưng mẹo nhỏ nhẹ nhàng của chị Hạnh phát huy tác dụng ngay: hoàn thành trọn vẹn chiếc túi đang cầm trên tay trái trước khi quay mắt sang tờ phiếu tiếp theo. Tuyệt hơn nữa, thắt gọn dây tạp dề ra sau lưng thay vì để hai dải dây dài lủng lẳng gần tay nắm ngăn kéo giúp cánh tay cô hoàn toàn thoáng để nhấc những khay nhôm nặng an toàn."
+      },
+      {
+        "en": "By ten-thirty, the night market outside folded away its canvas umbrellas, and only three warm loaves remained under the shop lamps. Ms. Hanh brewed two glasses of lemon iced tea and counted the register tape beside Ngoc, finding the cash drawer balanced down to the last five hundred dong. Then the baker packed two leftover buns into a white bag and handed them over with a quiet nod, telling Ngoc she looked forward to seeing her back at five-thirty on Wednesday evening.",
+        "vi": "Đến mười giờ rưỡi, khu chợ đêm bên ngoài bắt đầu thu gọn những chiếc ô vải bạt, và dưới ánh đèn tiệm chỉ còn lại ba ổ bánh ấm. Chị Hạnh pha hai ly trà chanh đá rồi kiểm kê cuộn giấy máy tính tiền cùng Ngọc, thấy ngăn tiền khớp chuẩn đến từng năm trăm đồng cuối cùng. Sau đó chị thợ bánh gói hai chiếc bánh còn dư vào túi giấy trắng đưa cho cô kèm một cái gật đầu nhẹ, bảo rất mong gặp lại cô lúc năm giờ rưỡi chiều thứ Tư."
+      },
+      {
+        "en": "Before locking up the back pantry, Ngoc wiped down the glass display shelf one last time and refilled the stack of brown paper bags beneath the counter so the morning clerk would start smoothly at five. Even Ms. Hanh noticed the extra care and reminded Ngoc gently to take an empty water bottle next time instead of buying canned drinks from the street cart outside.",
+        "vi": "Trước khi khóa kho sau, Ngọc lau lại kệ trưng bày kính một lượt cuối và xếp đầy xấp túi giấy nâu dưới quầy để nhân viên ca sáng mở hàng suôn sẻ lúc năm giờ. Đến cả chị Hạnh cũng để ý sự chu đáo ấy và nhẹ nhàng dặn Ngọc lần sau nhớ mang theo bình nước rỗng thay vì phải mua nước lon ở xe đẩy ngoài đường."
+      },
+      {
+        "en": "Walking back toward the quiet dormitory gate beneath yellow streetlights, Ngoc noticed her apron string tied securely twice around her waist and felt the warm paper bag resting gently against her books. She hadn't survived her first shift by being flawless—she had learned that recovering calmly after a mistake is the real skill that turns nervous beginners into steady workers.",
+        "vi": "Bước về phía cổng ký túc xá yên ắng dưới ánh đèn đường vàng, Ngọc để ý sợi dây tạp dề đã được thắt gọn hai vòng chắc chắn quanh eo và cảm nhận túi bánh giấy ấm áp tựa nhẹ lên chồng sách. Cô không vượt qua ca làm đầu tiên bằng sự hoàn hảo không tì vết — cô đã hiểu ra rằng biết lấy lại bình tĩnh sau một sai sót mới chính là kỹ năng thật sự biến một người mới lóng ngóng thành người làm việc vững vàng."
+      }
+    ]
+  },
+  {
+    "id": "story-b1-family-2",
+    "category": "Truyện ngắn",
+    "title": "Two Recipes for Lunar New Year Soup",
+    "titleVi": "Hai công thức nấu canh ngày Tết",
+    "level": "B1",
+    "sourceType": "original",
+    "genre": "Truyện ngắn · Gia đình & Thế hệ",
+    "topic": "Truyền thống ẩm thực, Khoảng cách thế hệ & Phối hợp gia đình",
+    "author": "Nguyên tác LookEng",
+    "sourceNote": "Truyện ngắn nguyên tác biên soạn riêng cho thư viện B1 của LookEng.",
+    "summary": "Cậu cháu trai mê đồ bếp hiện đại muốn dùng nồi áp suất điện cho bữa cơm tất niên, còn bà nội nhất quyết giữ nồi đất ninh chậm trên bếp than, cho tới khi sự cố mất điện khiến cả hai phải kết hợp bí quyết của nhau.",
+    "keyVocab": [
+      { "word": "simmer", "vi": "ninh nhỏ lửa, đun liu riu" },
+      { "word": "broth", "vi": "nước dùng" },
+      { "word": "appliance", "vi": "thiết bị gia dụng" },
+      { "word": "tender", "vi": "mềm nhừ, dễ nhai" },
+      { "word": "shortcut", "vi": "cách làm tắt cho nhanh" },
+      { "word": "preserve", "vi": "giữ gìn, bảo tồn" }
+    ],
+    "paragraphs": [
+      {
+        "en": "Two mornings before Lunar New Year's Eve, twenty-two-year-old Nam arrived at his grandparents' tiled-roof house in Nam Dinh carrying a shiny stainless-steel electric pressure cooker still inside its cardboard box. Having recently graduated in mechanical engineering and moved into his own city studio, Nam loved appliances that saved hours of kitchen waiting. When he unpacked the digital pot onto the courtyard table, his seventy-six-year-old grandmother, Mrs. Tam, peered over her reading glasses as if he had just landed a small silver spaceship beside her clay charcoal stove.",
+        "vi": "Hai sáng trước giao thừa, chàng trai hai mươi hai tuổi tên Nam về tới ngôi nhà mái ngói của ông bà nội ở Nam Định, tay ôm theo chiếc nồi áp suất điện inox sáng bóng còn nguyên trong hộp giấy. Vừa tốt nghiệp ngành cơ khí và dọn ra căn hộ riêng trên thành phố, Nam rất thích các thiết bị giúp tiết kiệm hàng giờ chờ đợi trong bếp. Khi cậu mở hộp đặt chiếc nồi điện tử lên bàn sân gạch, bà nội Tám bảy mươi sáu tuổi nhìn qua cặp kính lão như thể cháu mình vừa hạ cánh một con tàu vũ trụ bạc nho nhỏ ngay cạnh bếp than nồi đất của bà."
+      },
+      {
+        "en": "Every year since Nam was small, Mrs. Tam prepared traditional dried bamboo shoot soup with pork ribs over slow glowing wood embers—a dish that usually demanded four quiet hours of skimming foam and watching the pot lid carefully. Nam proudly explained that his new multi-cooker could make the same bamboo shoots tender in thirty-five minutes without heating up the small kitchen or leaving smoky ash on anyone's sleeves. 'Why spend an entire afternoon beside hot charcoal,' he asked cheerfully, 'when sensors keep the temperature exact?'",
+        "vi": "Năm nào từ hồi Nam còn nhỏ, bà Tám cũng nấu món canh măng khô ninh sườn theo lối truyền thống trên bếp củi than hồng liu riu — món ăn thường đòi hỏi bốn tiếng đồng hồ lặng lẽ hớt bọt và canh vung nồi cẩn thận. Nam tự hào giải thích rằng chiếc nồi đa năng mới có thể hầm mềm măng chỉ trong ba mươi lăm phút mà không làm nóng căn bếp nhỏ hay dính tro khói lên tay áo ai. 'Sao mình phải ngồi suốt cả buổi chiều cạnh than nóng làm gì,' cậu hỏi vui vẻ, 'trong khi cảm biến giữ nhiệt độ chuẩn từng độ một?'"
+      },
+      {
+        "en": "Mrs. Tam shook her head gently while tying dry bamboo strips with fresh green kitchen string. To her, fast shortcuts stripped away the natural sweetness that only slow simmering draws cleanly from bones and dried forest shoots. Watching a sealed metal machine hiss silently in the corner felt lonely, she insisted, because nobody tasted the broth halfway through or remembered why the house smelled like winter reunion. Gently yet firmly, she told Nam to keep his modern gadget plugged safely in the pantry while she lit the clay stove outside.",
+        "vi": "Bà Tám khẽ lắc đầu trong lúc buộc những dải măng khô bằng lạt giang xanh tươi. Với bà, những lối tắt vội vã sẽ tước mất vị ngọt thanh tự nhiên mà chỉ việc ninh nhỏ lửa chậm rãi mới tiết ra hết từ xương và măng rừng phơi nắng. Nhìn một cỗ máy kim loại đóng kín kêu xì xì ngoài góc bếp tạo cảm giác trống vắng, bà bảo vậy, bởi chẳng ai nếm thử nước dùng giữa chừng hay nhớ mùi hương báo hiệu mùa đoàn viên. Nhẹ nhàng mà dứt khoát, bà bảo Nam cứ cất tạm món đồ hiện đại kia vào góc kho còn bà nhóm bếp đất ngoài sân."
+      },
+      {
+        "en": "Not wanting to disappoint his grandmother before the holiday even began, Nam agreed to help wash mushrooms and peel shallots by hand, though he secretly doubted a clay pot could match clean pressure science. By noon on the thirtieth day of the lunar calendar, five relatives were due for the evening feast, and the courtyard smelled warmly of charred ginger and boiling pork marrow. Then at two-fifteen, an overloaded transformer down the lane clicked sharply, plunging the entire neighborhood into sudden midday silence.",
+        "vi": "Không muốn làm bà buồn lòng khi Tết còn chưa bắt đầu, Nam vui vẻ ngồi phụ rửa nấm hương và bóc hành khô bằng tay, dù thầm nghĩ nồi đất khó mà sánh được với khoa học áp suất chính xác. Đến trưa ngày ba mươi Tết, năm người họ hàng sắp tề tựu ăn bữa cơm tất niên, và khoảng sân gạch tỏa hương thơm ấm của gừng nướng cùng tủy xương hầm. Rồi vào lúc hai giờ mười lăm, chiếc trạm biến áp quá tải đầu ngõ kêu tách một tiếng lớn, đẩy cả khu xóm vào sự im lặng đột ngột giữa ban trưa."
+      },
+      {
+        "en": "Refrigerators stopped humming, ceiling fans slowed to a stop, and the village loudspeaker announced repairs would take at least three hours while technicians replaced a damaged cable near the main canal. Mrs. Tam stayed completely calm, adjusting the clay stove's air vent to keep the broth simmering steadily on wood embers while neighbors hurried outdoors checking their rice cookers. Nam watched his grandmother ladle clear golden stock effortlessly without checking a single screen, quietly impressed by how little a power cut troubled her kitchen.",
+        "vi": "Tủ lạnh ngừng chạy, quạt trần quay chậm rồi đứng hẳn, và loa truyền thanh thôn báo việc sửa chữa sẽ mất ít nhất ba tiếng để thợ thay đoạn cáp hỏng gần kênh chính. Bà Tám vẫn giữ nguyên vẻ bình thản, chỉnh lại cửa gió bếp đất để nồi nước dùng tiếp tục sôi liu riu trên than gỗ trong lúc hàng xóm xung quanh vội vã chạy ra hỏi nhau chuyện nồi cơm điện. Nam lặng lẽ nhìn bà múc từng muôi nước dùng trong vắt óng vàng mà chẳng cần nhìn bất kỳ màn hình nào, thầm nể phục trước việc sự cố mất điện hầu như chẳng làm căn bếp của bà nao núng."
+      },
+      {
+        "en": "Yet an unexpected hitch remained: the dried bamboo bundle sent late by an uncle from Son La had thicker woody joints than usual, and after two hours of gentle heat the tough pieces still resisted the tip of Mrs. Tam's bamboo chopsticks. With relatives arriving at six o'clock and electricity finally returning at four-forty, even Mrs. Tam glanced anxiously at the wall clock above the cupboard. Seeing her quiet worry, Nam picked up his shiny pressure pot again—this time asking permission rather than lecturing.",
+        "vi": "Thế nhưng một trục trặc bất ngờ vẫn xảy ra: bó măng khô chú út từ Sơn La gửi về muộn có nhiều đốt xơ dày hơn mọi năm, nên sau hai tiếng lửa nhỏ những miếng măng già vẫn hơi cứng trước đầu đũa tre của bà Tám. Khách họ hàng sắp tới lúc sáu giờ mà điện mới có lại vào lúc bốn giờ bốn mươi, đến cả bà Tám cũng khẽ liếc chiếc đồng hồ treo tường trên chạn bát đầy lo âu. Thấy nét bồn chồn lặng lẽ của bà, Nam bưng lại chiếc nồi áp suất sáng bóng — nhưng lần này cậu cất tiếng hỏi xin phép chứ không giảng giải nữa."
+      },
+      {
+        "en": "'What if we soften just the thick bamboo pieces under pressure for twelve minutes,' Nam suggested gently, 'and then pour everything back into your clay pot to finish simmering together with the pork broth?' Mrs. Tam thought for three seconds, poked one stubborn bamboo knot, and nodded with a small crooked smile. Working side by side, Nam sealed the bamboo cleanly inside the electric cooker while his grandmother kept skimming crystal-clear marrow broth over warm embers outside.",
+        "vi": "'Hay mình chỉ hầm mềm riêng phần măng dày bằng nồi áp suất mười hai phút thôi,' Nam nhẹ nhàng gợi ý, 'rồi đổ hết sang nồi đất của bà để đun liu riu cho ngấm chung với nước xương nhé?' Bà Tám ngẫm nghĩ ba giây, thử ấn đầu đũa vào một đốt măng cứng đầu rồi gật đầu mỉm cười hóm hỉnh. Phối hợp nhịp nhàng cùng nhau, Nam khóa nắp nồi điện xử lý gọn phần măng trong lúc bà vẫn tiếp tục hớt bọt giữ nồi nước xương trong vắt trên than hồng ngoài sân."
+      },
+      {
+        "en": "Fifteen minutes later, when Nam unlocked the steam valve and tipped the tender, golden shoots gently back into the bubbling clay pot, the broth absorbed their earthy forest aroma immediately without turning cloudy. By six o'clock, when uncles and cousins gathered around the low round table, every bowl held clear sweet soup with soft bamboo shoots that still kept a gentle bite. Nobody could tell where modern engineering ended and old patience began.",
+        "vi": "Mười lăm phút sau, khi Nam xả van hơi rồi nhẹ nhàng trút phần măng vàng ruộm đã mềm vừa độ trở lại chiếc nồi đất đang sôi lăn tăn, nước dùng lập tức hòa quyện hương thơm đất rừng mà không hề bị đục. Đến sáu giờ tối, lúc các chú bác và anh chị em quây quần quanh chiếc mâm tròn thấp, bát canh nào cũng trong ngọt với những miếng măng mềm thấm vị nhưng vẫn giữ độ giòn sần sật nhẹ. Chẳng ai phân biệt nổi ranh giới giữa kỹ thuật hiện đại kết thúc ở đâu và sự kiên nhẫn xưa cũ bắt đầu từ chỗ nào."
+      },
+      {
+        "en": "His younger cousin Linh, who usually left half the vegetables behind in her bowl, asked for a second ladleful right away while Grandpa pointed out that the soup tasted exactly like the winters of his childhood—only finished right on time for dinner. Nam glanced quietly across the steam toward his grandmother, feeling prouder of preserving her flavor than of any machine setting he had read in the manual.",
+        "vi": "Cô em họ Linh, vốn thường bỏ thừa lại nửa bát rau, xin múc thêm ngay một muôi nữa trong lúc ông nội tấm tắc khen bát canh đậm đà y hệt những mùa đông thời thơ ấu của ông — chỉ khác là xong đúng giờ ăn cơm. Nam khẽ nhìn qua làn hơi nóng về phía bà nội, cảm thấy tự hào vì giữ được hương vị của bà hơn bất kỳ chế độ máy móc nào cậu từng đọc trong sách hướng dẫn."
+      },
+      {
+        "en": "Later that night, while washing bowls together beside the courtyard well, Mrs. Tam asked Nam to write down how the timer buttons worked on a square sheet of red note paper for next month's family gathering. Walking back to his room under cool winter stars, Nam smiled at how silly their morning debate seemed now: good tools don't replace family recipes—they simply lend an extra pair of hands when time grows short.",
+        "vi": "Đêm muộn hôm đó, khi hai bà cháu cùng rửa bát bên giếng sân, bà Tám bảo Nam viết lại cách bấm mấy nút hẹn giờ lên một tờ giấy đỏ vuông vức để dùng cho giỗ tháng sau. Bước về phòng dưới bầu trời sao mùa đông mát lành, Nam bật cười nhớ lại cuộc tranh luận buổi sáng sao mà ngây ngô: dụng cụ tốt đâu có thay thế công thức gia đình — chúng chỉ góp thêm một đôi tay khi thời gian trở nên gấp gáp."
+      }
+    ]
+  },
+  {
+    "id": "story-b1-kind-1",
+    "category": "Truyện ngắn",
+    "title": "The Lost Camera at the Bus Terminal",
+    "titleVi": "Chiếc máy ảnh bỏ quên ở bến xe",
+    "level": "B1",
+    "sourceType": "original",
+    "genre": "Truyện ngắn · Lòng tốt & Trách nhiệm",
+    "topic": "Trung thực, Hỗ trợ người lạ & Lựa chọn tử tế",
+    "author": "Nguyên tác LookEng",
+    "sourceNote": "Truyện ngắn nguyên tác biên soạn riêng cho thư viện B1 của LookEng.",
+    "summary": "Nhặt được chiếc máy ảnh cũ bỏ quên trên băng ghế bến xe chứa thẻ nhớ ảnh cưới quý giá, cậu sinh viên Minh quyết định bỏ lỡ suất chiếu phim cuối tuần để lần theo dấu vết trả lại cho chủ nhân trước giờ tàu chạy.",
+    "keyVocab": [
+      { "word": "terminal", "vi": "bến xe, nhà ga" },
+      { "word": "strap", "vi": "dây đeo" },
+      { "word": "memory card", "vi": "thẻ nhớ" },
+      { "word": "retrace", "vi": "lần ngược lại dấu vết" },
+      { "word": "relieved", "vi": "nhẹ nhõm" },
+      { "word": "honesty", "vi": "sự trung thực" }
+    ],
+    "paragraphs": [
+      {
+        "en": "On Saturday evening, twenty-year-old Minh sat on a metal bench inside the central bus terminal, waiting for his friend to arrive so they could walk over to the cinema across the street. Rain pattered softly against the tall shelter roof, and tired passengers hurried past rolling wet suitcases toward the night coaches. When Minh shifted his backpack to make space on the cold bench, his elbow bumped something firm tucked neatly behind the metal armrest—a weathered black canvas pouch with a leather camera strap sticking out.",
+        "vi": "Tối thứ Bảy, chàng trai hai mươi tuổi tên Minh ngồi trên băng ghế kim loại trong bến xe trung tâm chờ bạn tới để cùng đi bộ sang rạp chiếu phim bên kia đường. Mưa gõ nhẹ lên mái che cao, còn hành khách mệt mỏi vội vã kéo những chiếc vali ướt lướt qua hướng về phía các xe khách đêm. Khi Minh nhích ba lô sang bên để nhường chỗ trên băng ghế lạnh, khuỷu tay cậu chạm vào một vật cứng nằm gọn sau tay vịn sắt — một chiếc túi vải bạt đen sờn cũ có sợi dây đeo máy ảnh bằng da thò ra ngoài."
+      },
+      {
+        "en": "Assuming its owner was still standing near the ticket booth, Minh picked up the pouch and scanned the busy concrete concourse for anyone patting pockets or looking anxiously backward. Nobody turned around, and the ticket window clerk told him she had been busy with thirty passengers during the past twenty minutes. Checking the zippered front pocket for a phone number or name tag, Minh found only a spare battery, a small lens cloth, and a silver film-style digital camera powered half on.",
+        "vi": "Nghĩ chủ nhân vẫn đang đứng gần quầy vé, Minh nhấc chiếc túi lên rồi quét mắt khắp sảnh bê tông đông đúc tìm xem có ai đang vỗ túi áo hay ngoái nhìn đầy lo lắng không. Chẳng ai quay đầu lại, còn cô nhân viên bán vé bảo suốt hai mươi phút qua cô bận rộn tiếp hơn ba mươi lượt khách. Kiểm tra ngăn khóa kéo phía trước xem có số điện thoại hay thẻ tên nào không, Minh chỉ thấy một viên pin dự phòng, chiếc khăn lau ống kính nhỏ và một chiếc máy ảnh kỹ thuật số dáng cổ màu bạc vẫn đang bật dở."
+      },
+      {
+        "en": "When his friend arrived five minutes later waving two cinema tickets, Minh explained the problem while looking carefully at the last photo displayed on the camera's rear screen. It wasn't an ordinary tourist snapshot: it showed an elderly couple smiling beneath red paper lanterns in front of a small brick courtyard, followed by a crisp wedding portrait taken earlier that afternoon outside a riverside church. Dozens of irreplaceable family memories sat inside that tiny plastic memory card—far more valuable than the camera body itself.",
+        "vi": "Khi người bạn tới nơi năm phút sau, tay vẫy hai tấm vé xem phim, Minh giải thích tình huống trong lúc nhìn kỹ bức ảnh cuối cùng hiển thị trên màn hình phía sau máy. Đó không phải ảnh du lịch thông thường: bức hình chụp một cặp vợ chồng lớn tuổi mỉm cười dưới hàng đèn lồng đỏ trước khoảng sân gạch nhỏ, nối tiếp bằng tấm ảnh cưới sắc nét mới chụp hồi chiều ngoài một nhà thờ ven sông. Hàng chục kỷ niệm gia đình không gì thay thế được đang nằm trong chiếc thẻ nhớ nhựa bé xíu ấy — quý giá hơn thân máy ảnh gấp nhiều lần."
+      },
+      {
+        "en": "'Hand it in to the terminal security desk and let's go before the trailers start,' his friend suggested practically. Minh started walking toward the security booth, then paused halfway when he noticed the handwritten whiteboard hanging above the lost-and-found desk: 'Closed until Monday morning — leave items in drop box.' Whoever had dropped the camera might already be boarding an overnight coach or train out of town—meaning a locked weekend drop box wouldn't reach them before their ceremony ended.",
+        "vi": "'Mang nộp cho bàn bảo vệ bến xe rồi đi thôi kẻo hết đoạn giới thiệu phim bây giờ,' người bạn đề nghị gọn gàng. Minh bước được nửa đường về phía phòng bảo vệ thì khựng lại khi thấy tấm bảng trắng viết tay treo trên quầy đồ thất lạc: 'Nghỉ làm việc đến sáng thứ Hai — vui lòng bỏ đồ vào hòm tiếp nhận.' Người làm rơi chiếc máy ảnh có lẽ đang chuẩn bị lên xe khách đêm hoặc tàu hỏa rời thành phố — nghĩa là chiếc hòm khóa kín suốt cuối tuần sẽ chẳng kịp giúp họ trước khi buổi lễ kết thúc."
+      },
+      {
+        "en": "Thinking quickly, Minh clicked backward through the last five photographs on the bright LCD screen for any practical clue. Two frames earlier stood the wedding couple beside a wooden archway painted with a distinctive cafe chalkboard menu—'Roast & River, Alley 14'—just ten minutes down the riverside street by bicycle. Without hesitating longer, Minh apologized to his friend, asked him to pass the second movie ticket to his cousin instead, and jogged out into the light drizzle with the canvas pouch tucked tightly inside his jacket.",
+        "vi": "Suy nghĩ thật nhanh, Minh bấm lùi lại năm bức ảnh gần nhất trên màn hình LCD sáng rõ để tìm manh mối thực tế. Trước đó hai khung hình là cảnh cô dâu chú rể đứng cạnh cổng gỗ có tấm bảng phấn đặc trưng của một quán cà phê — 'Roast & River, Ngõ 14' — chỉ cách bến xe mười phút đạp xe dọc đường ven sông. Không chần chừ thêm, Minh xin lỗi bạn, nhờ bạn nhường tấm vé xem phim thứ hai cho em họ rồi chạy vội ra màn mưa bụi với chiếc túi vải giấu kỹ trong áo khoác."
+      },
+      {
+        "en": "At Roast & River Cafe, the barista recognized the wooden archway immediately and remembered the visiting photographer who had ordered two iced coffees around four o'clock before rushing toward the bus terminal to catch the seven-thirty night train station shuttle. Worse, the clock above the espresso counter already read seven-fifteen, leaving barely fifteen minutes before the shuttle pulled out of Bay Four. Borrowing a pen from the cafe counter, Minh confirmed the photographer's first name—'Mr. Tuan, gray linen vest'—from the cafe's printed receipt book.",
+        "vi": "Tại quán cà phê Roast & River, bạn pha chế nhận ra ngay cổng vòm gỗ và nhớ rõ vị nhiếp ảnh gia ghé mua hai ly cà phê đá khoảng bốn giờ chiều trước khi vội vã chạy ra bến xe đón xe trung chuyển ra ga tàu đêm chuyến bảy giờ rưỡi. Căng thẳng hơn, chiếc đồng hồ treo trên quầy pha máy đã chỉ bảy giờ mười lăm, chỉ còn vỏn vẹn mười lăm phút trước khi xe trung chuyển rời Cổng số Bốn. Mượn cây bút tại quầy, Minh đối chiếu được tên vị nhiếp ảnh gia — 'Anh Tuấn, mặc áo gile vải đũi xám' — qua cuống hóa đơn in của quán."
+      },
+      {
+        "en": "Running back up the wet pavement against evening scooters, Minh arrived at Bay Four breathing hard just as the blue shuttle bus clicked its hazard lights and prepared to reverse out of the lane. Tapping urgently on the front folding glass door, he asked the driver to wait thirty seconds and called out Mr. Tuan's name toward the crowded rear seats. From the third row, a tired man in a gray linen vest looked up—patting his empty shoulder furiously as sudden panic crossed his face.",
+        "vi": "Chạy ngược vỉa hè ướt sũng giữa dòng xe máy buổi tối, Minh lao tới Cổng số Bốn thở dốc đúng lúc chiếc xe buýt trung chuyển màu xanh bật đèn cảnh báo chuẩn bị lùi khỏi làn đỗ. Gõ vội lên cửa kính gập phía trước, cậu xin bác tài chờ ba mươi giây rồi gọi to tên anh Tuấn hướng về hàng ghế sau đông kín. Từ hàng ghế thứ ba, một người đàn ông mệt mỏi mặc áo gile vải đũi xám ngẩng lên — vội vã sờ lên bờ vai trống không với vẻ hoảng hốt bỗng ập tới trên gương mặt."
+      },
+      {
+        "en": "When Minh stepped halfway up the bus steps and held out the black canvas pouch with both hands, Tuan froze completely before gripping the camera strap as if catching his own heartbeat. Almost shaking with relief, the photographer explained he was the bride's uncle from Hanoi carrying the only backup raw wedding portraits for tomorrow's reception banner. He tried pulling crisp bills from his wallet to thank Minh properly, yet Minh politely closed the man's wallet and stepped back down into the rain.",
+        "vi": "Khi Minh bước nửa người lên bậc cửa xe và giơ chiếc túi vải đen bằng cả hai tay, anh Tuấn sững người hoàn toàn trước khi nắm chặt lấy dây máy ảnh như thể vừa bắt lại nhịp tim của chính mình. Gần như run lên vì nhẹ nhõm, người nhiếp ảnh giải thích anh là chú của cô dâu từ Hà Nội vào, đang giữ bản ảnh cưới gốc dự phòng duy nhất để in phông tiệc ngày mai. Anh vội rút mấy tờ tiền phẳng phiu trong ví để cảm ơn Minh tử tế, nhưng Minh khéo léo khép ví lại rồi lùi bước xuống màn mưa."
+      },
+      {
+        "en": "Two days later, when Minh checked his messages after morning class, an envelope containing two printed photographs and a short handwritten note from the bride waited for him at his dormitory reception desk. Seeing the elderly couple beaming under red lanterns on glossy paper made every soaked shoe step feel entirely worthwhile.",
+        "vi": "Hai ngày sau, khi Minh kiểm tra hòm thư sau giờ học sáng, một phong bì đựng hai tấm ảnh in giấy láng cùng mẩu thư viết tay ngắn của cô dâu đã chờ sẵn tại bàn bảo vệ ký túc xá. Nhìn đôi vợ chồng lớn tuổi rạng rỡ dưới ánh đèn lồng đỏ trên trang ảnh bóng bẩy khiến từng bước chạy ướt giày hôm ấy trở nên xứng đáng trọn vẹn."
+      },
+      {
+        "en": "Even the terminal security guard, who had been finishing his cup of noodles near the side door, walked over afterward to shake Minh's hand when he heard the blue shuttle had waited just in time. Checking the evening clock above the departure boards, Minh smiled and caught the late city bus back to campus before the last gate closed.",
+        "vi": "Ngay cả chú bảo vệ bến xe vừa ăn xong hộp mì gần cửa hông cũng bước lại bắt tay Minh khi nghe tin xe trung chuyển đã kịp chờ đúng lúc. Nhìn đồng hồ buổi tối phía trên bảng điện tử, Minh mỉm cười rồi bắt chuyến xe buýt cuối về ký túc xá trước giờ đóng cổng."
+      },
+      {
+        "en": "The blue bus pulled smoothly into the evening traffic with Tuan waving gratefully through the damp side window. Minh stood alone under the terminal roof with wet shoes and a missed movie, yet his shoulders felt surprisingly light. Sometimes honesty isn't just returning what doesn't belong to you—it is making sure what matters most to someone else gets home on time.",
+        "vi": "Chiếc xe buýt xanh lăn bánh êm ái hòa vào dòng xe buổi tối với bóng anh Tuấn vẫy tay đầy biết ơn qua khung cửa kính ẩm hơi nước. Minh đứng một mình dưới mái bến xe với đôi giày ướt sũng và một suất chiếu phim bị bỏ lỡ, nhưng bờ vai cậu lại nhẹ bẫng đến lạ. Đôi khi sự trung thực không chỉ dừng ở việc trả lại thứ không thuộc về mình — mà là giúp điều quý giá nhất của một người khác kịp trở về đúng giờ."
+      }
+    ]
+  },
+  {
+    "id": "story-b1-travel-1",
+    "category": "Truyện ngắn",
+    "title": "Cycling Around the Tea Hills of Bao Loc",
+    "titleVi": "Đạp xe qua những đồi chè Bảo Lộc",
+    "level": "B1",
+    "sourceType": "original",
+    "genre": "Truyện ngắn · Du lịch & Khám phá địa phương",
+    "topic": "Du lịch chậm, Đi lạc thú vị & Lòng hiếu khách vùng cao",
+    "author": "Nguyên tác LookEng",
+    "sourceNote": "Truyện ngắn nguyên tác biên soạn riêng cho thư viện B1 của LookEng.",
+    "summary": "Trong chuyến đạp xe cuối tuần lên vùng cao nguyên Bảo Lộc, một bạn trẻ rẽ nhầm con dốc đất khỏi đường chính và tình cờ khám phá xưởng sao chè gia đình cùng thung lũng sương mù yên bình.",
+    "keyVocab": [
+      { "word": "slope", "vi": "con dốc, triền đồi" },
+      { "word": "mist", "vi": "sương mù nhẹ" },
+      { "word": "fork", "vi": "ngã rẽ" },
+      { "word": "roast", "vi": "sao khô, rang" },
+      { "word": "hospitality", "vi": "lòng hiếu khách" },
+      { "word": "scenery", "vi": "phong cảnh thiên nhiên" }
+    ],
+    "paragraphs": [
+      {
+        "en": "Last October, twenty-four-year-old Hung packed a light rain jacket, two water bottles, and a spare bicycle inner tube into his handlebar bag for a solo weekend trip up to Bao Loc. After months of sitting under bright office lights in the city, he wanted cool highland air and quiet green hills rather than crowded tourist viewpoints. Following the paved provincial highway at six-thirty in the morning, he pedaled slowly past red-soil gardens where coffee berries hung heavy along dark green branches.",
+        "vi": "Tháng Mười năm ngoái, chàng trai hai mươi bốn tuổi tên Hưng gói một chiếc áo khoác đi mưa nhẹ, hai bình nước và một ruột xe đạp dự phòng vào túi ghi-đông cho chuyến đi cuối tuần một mình lên Bảo Lộc. Sau nhiều tháng ngồi dưới ánh đèn văn phòng sáng gắt ở thành phố, anh khao khát luồng khí cao nguyên mát lạnh và những ngọn đồi xanh yên tĩnh hơn là các điểm ngắm cảnh đông đúc khách du lịch. Men theo tỉnh lộ trải nhựa lúc sáu giờ rưỡi sáng, anh đạp chậm rãi qua những khu vườn đất đỏ nơi quả cà phê chín trĩu dọc cành lá xanh thẫm."
+      },
+      {
+        "en": "Around eight o'clock, thin white mist drifted out from the lower valley, softening distant pine ridges into gentle gray shapes. Hung checked his printed route note taped to the stem, saw a narrow concrete lane branching left behind a wooden fruit stall, and turned briskly upward thinking it led straight toward the main lake overlook. Only after climbing twenty steep minutes through quiet rows of bright tea bushes did he realize his tires had left concrete behind for damp red gravel.",
+        "vi": "Khoảng tám giờ, màn sương trắng mỏng trôi từ thung lũng thấp lên, làm dịu những dãy thông xa thành những đường nét xám mềm mại. Hưng liếc tờ ghi chú lộ trình dán trên cổ xe, thấy một con đường bê tông hẹp rẽ trái sau sạp trái cây bằng gỗ liền guồng chân rẽ vội lên dốc vì nghĩ đường ấy dẫn thẳng ra hồ ngắm cảnh chính. Chỉ sau hai mươi phút leo dốc gắt xuyên qua những luống chè xanh mướt yên ả, anh mới nhận ra bánh xe đã rời mặt bê tông sang nền sỏi đỏ ẩm ướt tự lúc nào."
+      },
+      {
+        "en": "Stopping beside a tall jackfruit tree to catch his breath, Hung pulled out his phone—only to find zero mobile signal inside the deep tea valley. Ahead, the narrow track divided again at a weathered fork marked by an old painted arrow pointing toward neither town nor highway. Rather than turning backward down a slippery hill right away, Hung pushed his bicycle steadily another two hundred meters up the crest where a low tin-roofed wooden shed stood steaming gently in the cool air.",
+        "vi": "Dừng lại bên gốc mít cao để lấy lại hơi thở, Hưng rút điện thoại ra xem — nhưng hoàn toàn mất sóng di động giữa thung lũng chè sâu. Phía trước, con đường mòn lại chia hai tại một ngã rẽ cũ có mũi tên sơn mờ không chỉ về thị trấn cũng chẳng hướng ra quốc lộ. Thay vì quay đầu đổ con dốc trơn trượt ngay lập tức, Hưng thong thả dắt xe đạp thêm hai trăm mét lên đỉnh đồi nơi một gian nhà gỗ mái tôn thấp đang tỏa làn khói mỏng ấm áp giữa không khí se lạnh."
+      },
+      {
+        "en": "From inside the open wooden doorway drifted the warm, toasted aroma of fresh oolong tea leaves drying in rotating bamboo baskets. Hearing gravel crunch under Hung's cycling shoes, an older man wearing a knitted wool cap stepped onto the porch holding a wide wooden scoop. Instead of looking surprised at an unexpected stranger on his hillside track, the tea grower greeted Hung warmly and invited him to lean his bicycle against the dry timber wall.",
+        "vi": "Từ bên trong khung cửa gỗ mở rộng tỏa ra hương thơm ấm áp dịu ngọt của lá chè ô long tươi đang hong trong những lồng tre xoay tròn. Nghe tiếng sỏi lạo xạo dưới đế giày đạp xe của Hưng, một bác lớn tuổi đội mũ len bước ra hiên tay cầm chiếc xẻng gỗ bản rộng. Thay vì ngạc nhiên khi thấy người lạ bất ngờ xuất hiện trên lối mòn triền đồi, bác nông dân trồng chè niềm nở chào hỏi và mời anh dựng xe dựa vào vách gỗ khô ráo."
+      },
+      {
+        "en": "'Looks like you took the tea-pickers' fork instead of the reservoir road,' Mr. Bay laughed gently while pouring two small ceramic cups of clear amber tea at a low wooden bench. Explaining that dozens of weekend cyclists missed the exact turn behind the fruit stall whenever morning fog rolled in low, he pointed cleanly across the mist toward a red-roofed chapel sitting along the real paved road two hills over.",
+        "vi": "'Chắc cậu rẽ nhầm ngã người hái chè thay vì đường ra hồ rồi,' bác Bảy cười hiền hậu trong lúc rót hai chén gốm nhỏ trà màu hổ phách trong veo tại chiếc bàn gỗ thấp. Giải thích rằng hàng chục người đạp xe cuối tuần vẫn hay lỡ đúng khúc rẽ sau sạp trái cây mỗi khi sương sáng sà xuống thấp, bác chỉ tay rõ ràng xuyên qua màn sương về phía ngôi nhà thờ nhỏ mái đỏ nằm dọc con đường nhựa thật cách đó hai quả đồi."
+      },
+      {
+        "en": "Resting his sore legs on the porch bench, Hung sipped the sweet, slightly floral tea and watched Mr. Bay's son turn fresh green leaves gently onto wide bamboo trays so they wouldn't bruise before roasting. Having never visited a small family tea workshop before, Hung asked curious questions about how rain changes harvest flavor and why hillside fog protects young leaves from harsh midday sun. Pleased by a visitor who actually slowed down to listen, Mr. Bay walked him through every step from shaded garden rows to the warm iron drying drum.",
+        "vi": "Thả lỏng đôi chân mỏi nhừ trên ghế gỗ ngoài hiên, Hưng nhấp ngụm trà ngọt thanh thoang thoảng hương hoa rồi ngắm con trai bác Bảy nhẹ nhàng trải lá chè xanh tươi lên mẹt tre rộng để lá không bị dập trước lúc sao. Chưa từng ghé thăm một xưởng trà gia đình nhỏ nào trước đây, Hưng tò mò hỏi đủ điều về cách cơn mưa làm đổi vị vụ thu hoạch và vì sao sương mù triền đồi giúp che chở búp non khỏi nắng trưa gay gắt. Vui vì gặp vị khách thực sự chịu chậm lại lắng nghe, bác Bảy dẫn anh xem từng công đoạn từ luống chè râm mát đến trống sấy gang ấm áp."
+      },
+      {
+        "en": "An hour later, when morning sun finally thinned the valley mist, the hillside scenery opened cleanly below the porch—endless waves of emerald tea terraces curving around a silver stream far below. Hung took no hurried selfies; instead, he sat quietly for ten minutes memorizing how cool wind smelled like damp earth and toasted leaves. Before Hung mounted his saddle, Mr. Bay drew a clear three-turn map on the back of a kraft paper tea bag and slipped fifty grams of dried leaves inside Hung's handlebar pouch.",
+        "vi": "Một tiếng sau, khi nắng sáng cuối cùng cũng xua bớt lớp sương thung lũng, khung cảnh triền đồi mở ra khoáng đạt bên dưới hiên nhà — những dải nương chè xanh ngọc uốn lượn bất tận quanh con suối bạc tít dưới sâu. Hưng không vội vã chụp ảnh tự sướng; thay vào đó, anh ngồi lặng mười phút ghi nhớ mùi gió mát quyện hương đất ẩm và lá trà mới sao. Trước lúc Hưng lên yên xe, bác Bảy vẽ sơ đồ ba khúc rẽ rõ ràng lên mặt sau một túi giấy kraft đựng trà rồi dúi gói trà khô năm mươi gam vào túi ghi-đông của anh."
+      },
+      {
+        "en": "While Hung checked his tire pressure once more before leaving the yard, Mrs. Bay stepped out from the back kitchen carrying two warm roasted sweet potatoes wrapped in banana leaves so he wouldn't run short of energy on the long climb back toward the main ridge. She reminded him cheerfully that highland weather changes quickly after midday and pointed toward a wooden shelter halfway down the track in case an afternoon rain shower caught him.",
+        "vi": "Trong lúc Hưng kiểm tra lại áp suất lốp xe trước khi rời sân, cô Bảy từ gian bếp sau bước ra mang theo hai củ khoai lang nướng ấm bọc lá chuối để anh không bị hụt sức trên quãng leo dốc dài quay lại sống núi chính. Cô vui vẻ dặn thời tiết cao nguyên thay đổi rất nhanh sau buổi trưa và chỉ sẵn cho anh mái chòi gỗ giữa dốc phòng khi gặp mưa rào buổi chiều."
+      },
+      {
+        "en": "Halfway down the sunlit gravel lane, Hung stopped briefly to share one sweet potato beside a clear roadside spring and wave back toward the faint blue tin roof rising above the bright green bushes. Even before reaching the highway, he knew that unexpected detour would remain his sharpest memory of the whole autumn trip.",
+        "vi": "Đi được nửa chừng con đường sỏi ngập nắng, Hưng dừng lại ăn một củ khoai bên con suối nhỏ trong vắt ven đường rồi vẫy tay nhìn về phía mái tôn xanh mờ nhô lên giữa những luống chè xanh mướt. Thậm chí trước cả khi chạm tới quốc lộ, anh đã biết ngã rẽ bất ngờ ấy sẽ là ký ức sắc nét nhất trong cả chuyến đi mùa thu này."
+      },
+      {
+        "en": "Back on smooth asphalt again, the morning breeze smelled cleanly of crushed eucalyptus leaves and damp highland soil while gentle sunlight warmed his shoulders along the wide descent. Instead of checking his phone timer every five minutes to track average speed, Hung coasted smoothly past wooden roadside tea stalls and waved at schoolchildren walking home along the narrow shoulder.",
+        "vi": "Trở lại mặt đường nhựa êm ái, làn gió sớm thoang thoảng mùi lá bạch đàn nghiền và đất cao nguyên ẩm mát trong lúc nắng nhẹ sưởi ấm đôi vai anh suốt quãng đổ dốc rộng. Thay vì cứ năm phút lại bấm xem đồng hồ điện thoại tính tốc độ trung bình, Hưng thả trôi xe nhẹ nhàng qua những quán trà gỗ ven đường và vẫy tay chào đám học sinh đang đi bộ về nhà dọc lề đường hẹp."
+      },
+      {
+        "en": "Following Mr. Bay's pencil sketch smoothly back down to the paved road, Hung reached the planned lake overlook just before noon, yet the crowded concrete viewpoint barely held his attention for five minutes. Riding slowly back toward town afterward, he felt glad he had missed that earlier turn behind the stall. Sometimes the best part of traveling isn't reaching the famous spot printed on your map—it's what generous hospitality shows you when you take the wrong fork and stay calm enough to notice.",
+        "vi": "Men theo bản đồ bút chì của bác Bảy trở lại con đường nhựa êm ru, Hưng tới được điểm ngắm hồ theo kế hoạch ngay trước buổi trưa, thế nhưng bãi đỗ xi măng đông đúc hầu như chẳng giữ chân anh nổi năm phút. Chậm rãi đạp xe quay về thị trấn sau đó, anh lại thấy mừng vì buổi sáng đã rẽ nhầm sau sạp trái cây. Đôi khi phần tuyệt vời nhất của một chuyến đi không nằm ở địa danh nổi tiếng in trên bản đồ — mà ở điều lòng hiếu khách rộng mở cho ta thấy khi ta đi nhầm ngã rẽ và đủ bình tĩnh để lắng lại cảm nhận."
+      }
+    ]
+  },
+  {
+    "id": "story-b1-problem-1",
+    "category": "Truyện ngắn",
+    "title": "The Flooded Basement Bookshop",
+    "titleVi": "Tiệm sách tầng hầm sau cơn ngập",
+    "level": "B1",
+    "sourceType": "original",
+    "genre": "Truyện ngắn · Giải quyết vấn đề đời sống",
+    "topic": "Ứng phó sự cố, Tinh thần cộng đồng & Sáng tạo thực tế",
+    "author": "Nguyên tác LookEng",
+    "sourceNote": "Truyện ngắn nguyên tác biên soạn riêng cho thư viện B1 của LookEng.",
+    "summary": "Sau trận mưa giông bất ngờ làm nước tràn xuống bậc cửa một tiệm sách cũ dưới tầng trệt thấp, chủ tiệm và vài bạn đọc trẻ nhanh chóng tổ chức dây chuyền hong khô bằng quạt, giấy thấm và thùng nhựa trước khi mực giấy bị hỏng.",
+    "keyVocab": [
+      { "word": "flooded", "vi": "bị ngập nước" },
+      { "word": "salvage", "vi": "cứu vớt, giữ lại đồ hư hại" },
+      { "word": "moisture", "vi": "hơi ẩm" },
+      { "word": "stack", "vi": "chồng, xếp chồng" },
+      { "word": "improvise", "vi": "xoay xở ứng biến tại chỗ" },
+      { "word": "warp", "vi": "cong vênh, biến dạng" }
+    ],
+    "paragraphs": [
+      {
+        "en": "Every afternoon after school, university student Lan liked visiting Paper Lantern Books—a cozy secondhand shop tucked three concrete steps below street level beside the old post office. Its elderly owner, Mr. Phong, kept wooden shelves packed neatly with history paperbacks, bilingual dictionaries, and vintage architecture magazines rescued from family attics across town. Because the narrow street had decent storm drains, nobody worried much when dark August clouds rolled overhead at four o'clock on Thursday afternoon.",
+        "vi": "Chiều nào tan học, cô sinh viên đại học tên Lan cũng thích ghé Tiệm Sách Đèn Lồng Giấy — một cửa hiệu sách cũ ấm cúng nằm thấp hơn mặt đường ba bậc xi măng ngay cạnh bưu điện cũ. Chủ tiệm lớn tuổi, chú Phong, giữ những kệ gỗ xếp ngăn nắp đủ sách lịch sử bìa mềm, từ điển song ngữ và tạp chí kiến trúc xưa thu gom từ gác xép các gia đình khắp thành phố. Vì con phố nhỏ vốn có hệ thống cống thoát nước khá ổn, chẳng ai quá bận tâm khi mây đen tháng Tám kéo tới kín trời lúc bốn giờ chiều thứ Năm."
+      },
+      {
+        "en": "Within twenty minutes, however, a sudden summer downpour dumped far more rain than the narrow corner drain could swallow, and falling leaves blocked the street grate almost immediately. Sitting beside the front reading table, Lan looked up just as muddy rainwater spilled cleanly over the threshold and began pooling around the lowest wooden shelf boards. Before Mr. Phong could even grab a bucket from the back washroom, water rose five centimeters deep across the tiled floor.",
+        "vi": "Thế nhưng chỉ trong vòng hai mươi phút, trận mưa rào mùa hè trút lượng nước lớn vượt xa sức chứa của miệng cống góc phố, còn lá rụng lập tức bịt kín song chắn rác ngoài đường. Ngồi ngay cạnh bàn đọc phía trước, Lan vừa ngẩng lên đúng lúc nước mưa đục ngầu tràn qua ngưỡng cửa và bắt đầu dâng quanh tầng kệ gỗ thấp nhất. Thậm chí trước khi chú Phong kịp chạy vào nhà kho lấy xô, mực nước đã ngập sâu năm centimét khắp nền gạch."
+      },
+      {
+        "en": "Panic wouldn't dry a single page, so Lan shouted quickly to three regular high-school students browsing near the back corner while Mr. Phong rushed outside with a broom handle to clear leaves off the clogged street grate. Together inside, the four young readers formed a human relay line along the flooded aisle, lifting nearly two hundred heavy bottom-shelf volumes onto dry upper tables before muddy water climbed any higher. By the time the street drain cleared ten minutes later, thirty-five soaked books already lay damp along the counter edge.",
+        "vi": "Hoảng loạn chẳng thể làm khô nổi một trang giấy nào, nên Lan vội gọi ba bạn học sinh cấp ba quen mặt đang tìm sách ở góc trong trong lúc chú Phong lao ra ngoài cầm cán chổi khơi lá khỏi miệng cống nghẹt. Bên trong tiệm, bốn bạn trẻ lập thành hàng chuyền tay xuyên qua lối đi ngập nước, nhấc gần hai trăm cuốn sách nặng ở dãy kệ dưới cùng lên mặt bàn khô phía trên trước khi nước đục dâng cao thêm. Đến khi cống ngoài đường rút thoát mười phút sau, ba mươi lăm cuốn sách bị ướt sũng đã nằm dọc mép quầy."
+      },
+      {
+        "en": "Staring at the dripping row of dictionaries and old novels, Mr. Phong looked quietly defeated; wet glued bindings usually swell permanently and mold within forty-eight hours in summer humidity. Then Lan remembered an emergency tip she had once read in a library conservation article—never leave wet books shut flat, and never dry them under direct hot hairdryers that crack glue and warp covers. If they removed surface moisture quickly while keeping airflow steady, at least three-quarters of those volumes could still be salvaged cleanly.",
+        "vi": "Nhìn hàng từ điển và tiểu thuyết cũ đang nhỏ nước tông tỏng, chú Phong lộ rõ vẻ chán nản; gáy sách dán keo bị ngấm nước thường phồng rộp vĩnh viễn và mốc xanh chỉ sau bốn mươi tám giờ trong tiết trời nồm ẩm mùa hè. Chợt Lan nhớ tới một mẹo cấp cứu sách cô từng đọc trong bài viết bảo quản thư viện — tuyệt đối không để sách ướt nằm gập phẳng, và cũng không hong trực tiếp bằng máy sấy tóc nóng dễ làm giòn keo và cong vênh bìa. Nếu hút ẩm bề mặt nhanh chóng đồng thời giữ luồng gió thổi đều, ít nhất ba phần tư số sách này vẫn có thể cứu vãn gọn gàng."
+      },
+      {
+        "en": "With Mr. Phong's eager help, they improvised a practical drying station across the dry upstairs hallway using everyday items from the neighborhood corner store. One student biked next door to buy four thick rolls of plain white kitchen paper towels, while Lan unplugged both pedestal fans from behind the counter and pointed them steadily across plastic vegetable crates borrowed from the fruit vendor outside. Carefully blotting wet covers first, they slipped single dry paper-towel sheets between every twenty damp pages so ink wouldn't stick.",
+        "vi": "Với sự hưởng ứng nhanh chóng của chú Phong, cả nhóm tự xoay xở dựng một trạm hong sách thực tế dọc hành lang khô ráo trên lầu bằng những vật dụng bình thường ở tiệm tạp hóa góc phố. Một bạn đạp xe sang bên cạnh mua bốn cuộn khăn giấy bếp trắng dày, còn Lan rút dây cả hai chiếc quạt cây sau quầy hướng luồng gió thổi đều qua mấy sọt nhựa đựng rau mượn của cô bán trái cây ngoài cửa. Thấm nhẹ mặt bìa ướt trước tiên, họ khéo léo kẹp từng tờ giấy thấm khô xen giữa mỗi hai mươi trang ẩm để mực in không dính bết vào nhau."
+      },
+      {
+        "en": "Next came the most clever step: standing each damp book upright with its pages fanned open like a semi-circle above the slotted plastic crates so cool air circulated underneath as well as sideways. Whenever a paper towel turned heavy with absorbed moisture, they swapped in a fresh dry sheet and shifted the heaviest encyclopedias onto flat marble tiles weighted cleanly under bricks once dry enough not to stick. Working calmly like a tiny emergency hospital, nobody complained about damp cuffs or muddy ankles.",
+        "vi": "Tiếp theo là bước khéo léo nhất: dựng đứng từng cuốn sách ẩm với các trang mở xòe như hình bán nguyệt đặt phía trên mặt sọt nhựa thưa để gió mát lưu thông từ cả bên dưới lẫn hai bên hông. Cứ mỗi khi tờ giấy thấm hút no hơi ẩm, họ lại thay tờ khô mới và chuyển những cuốn bách khoa toàn thư dày nhất sang nền gạch đá phẳng ép nhẹ bằng gạch sạch khi giấy đã ráo đủ để không dính. Làm việc điềm tĩnh như một bệnh viện dã chiến thu nhỏ, chẳng ai phàn nàn lấy một lời vì ống tay áo ướt hay cổ chân dính bùn."
+      },
+      {
+        "en": "By eight o'clock that evening, storm clouds had cleared completely, leaving cool night air drifting down the street while both fans hummed softly across thirty fanned volumes. Mr. Phong brought upstairs a steaming pot of ginger tea and a box of hot steamed pork buns from across the lane, insisting every helper eat before heading home. Watching the swollen pages slowly relax back toward normal shape under steady air gave everyone in the hallway a quiet burst of relief.",
+        "vi": "Đến tám giờ tối hôm ấy, mây giông đã tan hoàn toàn, trả lại làn gió đêm mát mẻ thổi dọc con phố trong lúc hai chiếc quạt kêu ro ro đều đặn qua ba mươi cuốn sách đang xòe trang. Chú Phong bưng lên lầu một ấm trà gừng bốc khói cùng hộp bánh bao nóng hổi mua bên kia đường, nhất quyết bảo từng người phụ giúp ăn lót dạ trước khi về. Nhìn những trang giấy phồng nước dần duỗi phẳng trở lại dáng vẻ bình thường dưới luồng gió đều mang lại cho mọi người ở hành lang một cảm giác nhẹ nhõm lặng lẽ."
+      },
+      {
+        "en": "Around ten the next morning, Lan stopped by before her second lecture to help turn every fanned volume upside down for even airflow and wipe clean dust off the wooden table legs. Mr. Phong showed her how the oldest cloth-bound dictionary from 1968 had dried completely flat beneath its brick weight without losing a single readable line across its faded map pages.",
+        "vi": "Khoảng mười giờ sáng hôm sau, Lan ghé qua trước tiết học thứ hai để phụ lật ngược từng cuốn sách đang xòe trang cho thoáng đều khí và lau sạch bụi trên chân bàn gỗ. Chú Phong khoe cho cô xem cuốn từ điển bìa vải cũ nhất in năm 1968 đã khô phẳng hoàn toàn dưới lớp gạch đè mà không mất lấy một dòng chữ dễ đọc nào trên các trang bản đồ phai màu."
+      },
+      {
+        "en": "Even better, the fruit vendor next door promised to check the corner storm drain together with Mr. Phong whenever heavy clouds gathered in late afternoon, preventing leaves from choking the grate again. Small neighbors watching out for one another turned out to be far more reliable than waiting nervously for city maintenance trucks after every storm.",
+        "vi": "Tuyệt hơn nữa, cô bán trái cây bên cạnh hứa sẽ cùng chú Phong kiểm tra miệng cống góc phố mỗi khi mây đen kéo tới vào cuối chiều, tránh để lá cây lại bịt kín song chắn rác. Việc những người hàng xóm nhỏ lẻ để mắt giúp đỡ lẫn nhau hóa ra đáng tin cậy hơn hẳn việc thấp thỏm chờ xe bảo trì thành phố sau mỗi trận giông."
+      },
+      {
+        "en": "When the three high-school helpers stopped by again on Saturday morning to help carry the heavy dictionaries back downstairs, Mr. Phong insisted on gifting each student one classic paperback from the dry upper shelves as a quiet thank-you. Even Lan picked out an old pocket field guide to native trees that she had admired for weeks without buying.",
+        "vi": "Khi ba bạn học sinh cấp ba ghé lại vào sáng thứ Bảy để phụ khiêng những cuốn từ điển nặng xuống tầng dưới, chú Phong nhất quyết tặng mỗi bạn một cuốn sách bìa mềm kinh điển trên kệ khô phía trên như một lời cảm ơn lặng lẽ. Ngay cả Lan cũng chọn được một cuốn cẩm nang bỏ túi cũ về các loài cây bản địa mà cô đã ngắm suốt nhiều tuần qua nhưng chưa kịp mua."
+      },
+      {
+        "en": "Two afternoons later, Lan returned after class to find the basement floor freshly scrubbed, two-inch wooden risers nailed neatly beneath every bottom bookshelf, and thirty-three out of thirty-five rescued books standing clean and readable along the dry display rack. Only two thin paperbacks kept wavy lower corners—which Mr. Phong labeled cheerfully as 'Rain-Storm Survivors' at half price. Looking at the dry shelves, Lan realized most everyday crises feel overwhelming for only the first five minutes—until people stop staring at the puddle and start passing dry towels.",
+        "vi": "Hai buổi chiều sau, Lan quay lại sau giờ học và thấy sàn tầng hầm đã được cọ rửa sạch tinh tươm, những thanh kê gỗ cao năm phân được đóng gọn gàng bên dưới tất cả chân kệ thấp nhất, còn ba mươi ba trên ba mươi lăm cuốn sách được giải cứu đang đứng thẳng thớm dễ đọc trên giá trưng bày khô ráo. Chỉ có hai cuốn bìa mỏng giữ lại mép dưới hơi lượn sóng — được chú Phong dán nhãn vui vẻ là 'Nhân chứng sau cơn bão' với giá giảm một nửa. Nhìn những kệ sách khô sạch, Lan nhận ra hầu hết các sự cố đời thường chỉ trông choáng ngợp trong năm phút đầu — cho tới khi mọi người ngừng nhìn vũng nước và bắt đầu chuyền tay nhau những tờ giấy thấm khô."
+      }
+    ]
+  },
+  {
+    "id": "story-b1-growth-1",
+    "category": "Truyện ngắn",
+    "title": "Speaking Without Reading From the Card",
+    "titleVi": "Nói trước lớp không cần nhìn thẻ giấy",
+    "level": "B1",
+    "sourceType": "original",
+    "genre": "Truyện ngắn · Tự tin, Kiên trì & Thay đổi bản thân",
+    "topic": "Vượt qua nỗi sợ nói trước đám đông, Luyện tập từng bước",
+    "author": "Nguyên tác LookEng",
+    "sourceNote": "Truyện ngắn nguyên tác biên soạn riêng cho thư viện B1 của LookEng.",
+    "summary": "Thường xuyên run giọng và đọc nguyên văn từng dòng trên thẻ giấy trong các buổi thuyết trình nhóm, cậu thực tập sinh kế toán tên Khoa tự thiết kế ba bước luyện tập nhỏ suốt bốn tuần để nói chuyện mạch lạc và tự nhiên hơn.",
+    "keyVocab": [
+      { "word": "rehearse", "vi": "tập dượt trước" },
+      { "word": "cue card", "vi": "thẻ gợi ý khi thuyết trình" },
+      { "word": "freeze", "vi": "khựng lại, cứng đờ vì hồi hộp" },
+      { "word": "eye contact", "vi": "giao tiếp bằng ánh mắt" },
+      { "word": "bullet point", "vi": "gạch đầu dòng ý chính" },
+      { "word": "assurance", "vi": "sự tự tin vững vàng" }
+    ],
+    "paragraphs": [
+      {
+        "en": "Every Friday at four o'clock, the six interns in Khoa's finance training program gathered around a long glass conference table to present one weekly cost summary in three minutes. On paper, twenty-two-year-old Khoa handled spreadsheets cleanly and rarely missed a calculation error. Yet the instant his supervisor nodded for him to stand up, his palms turned icy cold, his throat tightened, and his eyes locked blindly onto the full paragraphs typed across two white index cards in his shaking hand.",
+        "vi": "Cứ bốn giờ chiều thứ Sáu hàng tuần, sáu thực tập sinh trong chương trình đào tạo tài chính của Khoa lại quây quần quanh chiếc bàn họp kính dài để trình bày tóm tắt chi phí tuần trong vòng ba phút. Trên giấy tờ, chàng trai hai mươi hai tuổi tên Khoa xử lý bảng tính rất gọn và hiếm khi để lọt lỗi số liệu. Thế nhưng ngay khoảnh khắc anh trưởng nhóm gật đầu mời cậu đứng lên, hai lòng bàn tay cậu lạnh ngắt, cổ họng thắt lại, còn ánh mắt dán chặt mù quáng vào những đoạn văn viết kín đặc trên hai tấm thẻ giấy trắng trên bàn tay đang run."
+      },
+      {
+        "en": "Because he wrote down every single connecting word in advance, Khoa spoke rapidly in a flat, rushed tone without pausing to breathe or look up at his teammates. Worse, whenever he accidentally skipped one line on the cue card, his mind went completely blank for four painful seconds until he flipped backward to find his place. After three consecutive Fridays ended with polite silence and hasty glances at watches, Khoa rode his motorbike home feeling convinced he was simply built for silent desk work rather than speaking out loud.",
+        "vi": "Vì viết sẵn trước từng từ nối một, Khoa nói liến thoắng bằng giọng đều đều vội vã mà không hề ngừng lại lấy hơi hay ngước nhìn các đồng đội. Tệ hơn, hễ vô tình nhảy cách một dòng trên thẻ giấy gợi ý, đầu óc cậu lập tức trống rỗng suốt bốn giây dài dằng dặc cho tới lúc lật ngược thẻ tìm lại chỗ cũ. Sau ba buổi chiều thứ Sáu liên tiếp khép lại bằng sự im lặng lịch sự và những cái liếc đồng hồ vội vàng, Khoa chạy xe về nhà với niềm tin chắc nịch rằng mình chỉ sinh ra để làm việc bàn giấy im lặng chứ chẳng hợp nói trước mọi người."
+      },
+      {
+        "en": "That evening, instead of hiding inside excuses, Khoa asked his older sister Mai—a middle-school history teacher—why she never seemed to freeze when standing before forty noisy teenagers. Mai laughed gently, took one look at his cramped index cards covered in tiny blue ink, and immediately spotted the problem. 'You aren't giving a talk,' she told him kindly, tapping the dense lines. 'You're trying to read a short essay out loud without letting anyone see your eyes, and the moment one word slips, the whole memory wall collapses.'",
+        "vi": "Tối hôm đó, thay vì trốn sau những lời biện minh, Khoa hỏi chị gái Mai — một giáo viên lịch sử cấp hai — vì sao chị chẳng bao giờ khựng lại khi đứng trước bốn mươi học sinh ồn ào. Chị Mai bật cười hiền hậu, liếc nhìn qua hai tấm thẻ chi chít mực xanh nhỏ li ti của cậu rồi chỉ ra vấn đề ngay lập tức. 'Em đâu có đang thuyết trình,' chị nhẹ nhàng bảo cậu, gõ nhẹ lên những dòng chữ dày đặc. 'Em đang cố đọc thành tiếng một bài văn ngắn mà không cho ai nhìn thấy mắt mình, nên hễ trượt một chữ là cả bức tường trí nhớ sụp theo.'"
+      },
+      {
+        "en": "Over a cup of warm soy milk, Mai proposed a realistic four-week habit experiment instead of trying to become a charismatic speaker overnight. Rule one: shrink every slide note down to three short bullet points containing numbers and key verbs only—never full sentences that tempt panicked reading. Rule two: rehearse out loud just once standing beside the bedroom wall while looking alternately at three imaginary listeners—left wall lamp, center mirror, right bookshelf—until eye contact felt ordinary rather than dramatic.",
+        "vi": "Bên cốc sữa đậu nành ấm, chị Mai gợi ý một thử nghiệm thói quen thực tế trong bốn tuần thay vì cố trở thành người diễn thuyết lôi cuốn chỉ sau một đêm. Quy tắc thứ nhất: thu gọn toàn bộ ghi chú xuống tối đa ba gạch đầu dòng ngắn chỉ chứa con số và động từ chính — tuyệt đối không viết cả câu dài khiến bản thân thèm đọc vẹt lúc hoảng. Quy tắc thứ hai: tập nói thành tiếng đúng một lượt khi đứng cạnh tường phòng ngủ, lần lượt nhìn ba 'khán giả' tưởng tượng — chiếc đèn tường bên trái, gương giữa phòng và kệ sách bên phải — cho tới khi việc giao tiếp ánh mắt trở nên bình thường chứ không gượng gạo."
+      },
+      {
+        "en": "On the first Friday after changing his card, Khoa still felt nervous butterflies when his name came up, yet holding one tiny half-blank square forced him to look upward toward his teammates' faces. His phrasing came out slightly simpler than his written drafts—missing two fancy formal phrases he had planned—yet nobody cared about missing vocabulary when the core shipping cost comparison sounded clear and conversational. For the first time, teammate Minh actually raised his hand afterward to ask a practical follow-up question.",
+        "vi": "Vào chiều thứ Sáu đầu tiên sau khi đổi cách viết thẻ, Khoa vẫn thấy tim đập rộn khi tới lượt mình, nhưng cầm tấm thẻ vuông nhỏ gần như bỏ trống buộc cậu phải ngẩng lên nhìn gương mặt các đồng nghiệp. Cách diễn đạt của cậu mộc mạc hơn bản nháp viết sẵn một chút — rơi mất hai cụm từ trang trọng cầu kỳ cậu định nói — nhưng chẳng ai bận tâm chuyện thiếu từ hoa mỹ khi phần so sánh chi phí vận chuyển nghe rõ ràng và tự nhiên như đang trò chuyện. Lần đầu tiên, đồng nghiệp tên Minh thực sự giơ tay hỏi tiếp một câu hỏi thực tế ngay sau đó."
+      },
+      {
+        "en": "By week three, Khoa added Mai's final trick: pausing cleanly for one silent second after stating each key number instead of rushing straight into the next sentence with nervous 'ums.' To his surprise, that brief pause felt awkward inside his own head for barely a heartbeat, while across the glass table it gave his supervisor enough time to nod and jot figures into her notebook. Speaking slower didn't make him look unsure; it made him sound deliberate and prepared.",
+        "vi": "Sang tuần thứ ba, Khoa áp dụng thêm mẹo cuối cùng của chị Mai: ngưng lại một giây im lặng gọn ghẽ sau khi nêu mỗi con số quan trọng thay vì vội vàng lao sang câu tiếp theo kèm tiếng 'ờm' hồi hộp. Điều khiến cậu ngạc nhiên là khoảng dừng ngắn ấy chỉ hơi ngượng trong đầu cậu thoáng chốc, còn phía bên kia bàn kính nó cho chị trưởng nhóm đủ thời gian gật đầu ghi chép số liệu vào sổ. Nói chậm hơn không hề làm cậu trông thiếu tự tin; nó khiến lời nói có chủ đích và có sự chuẩn bị rõ ràng hơn."
+      },
+      {
+        "en": "Rule three sounded the simplest yet felt the strangest at first: record a two-minute voice memo on his phone every Wednesday night and listen back once while sitting calmly at the kitchen table. Hearing his own voice helped Khoa notice when he rushed past commas or swallowed final consonants whenever he felt self-conscious.",
+        "vi": "Quy tắc thứ ba nghe đơn giản nhất nhưng lúc đầu lại thấy kỳ lạ nhất: tự thu âm một đoạn giọng nói dài hai phút trên điện thoại vào mỗi tối thứ Tư rồi bình tĩnh ngồi nghe lại một lượt bên bàn bếp. Nghe chính giọng nói của mình giúp Khoa nhận ra những lúc cậu lướt vội qua dấu phẩy hoặc nuốt mất phụ âm cuối mỗi khi thấy ngượng."
+      },
+      {
+        "en": "When the final month-end review arrived on the fourth Friday, Khoa walked to the front of the room with his single small bullet card resting quietly in his jacket pocket rather than clutched in front of his chest. Standing straight with both hands relaxed beside the whiteboard marker, he walked through three warehouse savings ideas clearly, checked his supervisor's expression midway, and answered two budget questions smoothly without once glancing down at paper.",
+        "vi": "Khi buổi tổng kết cuối tháng diễn ra vào thứ Sáu tuần thứ tư, Khoa bước lên phía trước phòng họp với tấm thẻ gạch đầu dòng nhỏ duy nhất nằm yên trong túi áo khoác thay vì nắm chặt trước ngực. Đứng thẳng với hai tay thả lỏng cạnh cây bút bảng, cậu trình bày rành mạch ba phương án tiết kiệm chi phí kho bãi, quan sát nét mặt trưởng nhóm giữa chừng và trả lời trôi chảy hai câu hỏi ngân sách mà không cần liếc xuống giấy lấy một lần."
+      },
+      {
+        "en": "After the meeting ended, his supervisor paused beside the door to offer Khoa an invitation to co-present the quarterly supply budget to the regional manager next month—something Khoa would have quietly avoided only four weeks earlier. For the first time, he felt calm assurance rather than dread when writing the date into his planner.",
+        "vi": "Sau khi buổi họp khép lại, anh trưởng nhóm nán lại bên cửa mời Khoa cùng đồng trình bày ngân sách cung ứng quý trước giám đốc khu vực vào tháng tới — điều mà chỉ bốn tuần trước Khoa chắc chắn sẽ lặng lẽ né tránh. Lần đầu tiên, cậu cảm thấy sự tự tin vững vàng thay vì nỗi sợ hãi khi ghi ngày hẹn vào sổ kế hoạch."
+      },
+      {
+        "en": "That evening, Khoa brought home two small cups of red bean sweet soup to share with his sister at the kitchen table and showed her the three tiny lines written on his single surviving bullet card. Seeing how clean and uncluttered his notes looked now, Mai laughed proudly and told him he could finally retire the messy stack of essay cards sitting inside his desk drawer.",
+        "vi": "Tối hôm ấy, Khoa mua về hai ly chè đậu đỏ nhỏ chia cho chị gái ngồi ăn bên bàn bếp rồi khoe với chị đúng ba dòng ngắn gọn viết trên tấm thẻ gạch đầu dòng duy nhất còn lại. Thấy phần ghi chú của cậu giờ thoáng sạch và gọn ghẽ đến thế, chị Mai bật cười tự hào và bảo cuối cùng cậu có thể cho xấp thẻ chép văn lộn xộn trong ngăn kéo bàn nghỉ hưu được rồi."
+      },
+      {
+        "en": "Walking back down the office stairs afterward, Khoa realized confidence had never been a magical personality gift reserved for loud extroverts. It grew quietly out of small, repeatable preparation—letting go of memorized scripts enough to actually talk with the people sitting across the table.",
+        "vi": "Bước xuống cầu thang văn phòng sau buổi họp, Khoa nhận ra sự tự tin chưa bao giờ là món quà tính cách kỳ diệu chỉ dành riêng cho những người hướng ngoại ồn ào. Nó lớn lên lặng lẽ từ sự chuẩn bị nhỏ gọn có thể lặp lại — đủ dũng cảm buông bỏ kịch bản học thuộc lòng để thực sự trò chuyện cùng những người đang ngồi đối diện."
+      }
+    ]
+  },
+  {
+    "id": "story-b1-mys-3",
+    "category": "Truyện ngắn",
+    "title": "The Extra Postcard From Dalat",
+    "titleVi": "Tấm bưu thiếp dư ra từ Đà Lạt",
+    "level": "B1",
+    "sourceType": "original",
+    "genre": "Truyện ngắn · Bí ẩn nhẹ & Ký ức",
+    "topic": "Thư tín xưa, Kiên trì tìm kiếm & Kết nối lại tình bạn",
+    "author": "Nguyên tác LookEng",
+    "sourceNote": "Truyện ngắn nguyên tác biên soạn riêng cho thư viện B1 của LookEng.",
+    "summary": "Khi dọn tủ phân loại thư gỗ cũ chuẩn bị đóng cửa bưu cục phường, bác nhân viên bưu điện sắp nghỉ hưu phát hiện một tấm bưu thiếp gửi từ Đà Lạt năm 1998 bị kẹt sau khe hộc bàn và quyết tâm tìm người nhận trước ngày bàn giao chìa khóa.",
+    "keyVocab": [
+      { "word": "postcard", "vi": "bưu thiếp" },
+      { "word": "postmark", "vi": "dấu bưu điện đóng ngày tháng" },
+      { "word": "wedged", "vi": "kẹt chặt vào khe" },
+      { "word": "demolish", "vi": "phá dỡ, giải tỏa" },
+      { "word": "trace", "vi": "lần tìm dấu vết" },
+      { "word": "reunion", "vi": "cuộc hội ngộ, gặp lại" }
+    ],
+    "paragraphs": [
+      {
+        "en": "Two weeks before old Ward Four Post Office closed permanently for renovation into a modern digital parcel counter, sixty-year-old postman Mr. Hai spent his quiet Saturday afternoon emptying the tall mahogany sorting rack near the back wall. Having carried letters across those dusty brick streets for thirty-two years, he wiped every empty pigeonhole gently with a damp cloth before movers arrived on Monday morning. When he slid out the bottom wooden drawer completely to sweep behind it, something stiff and yellowed fluttered quietly onto the tiled floor.",
+        "vi": "Hai tuần trước khi Bưu cục Phường Bốn cũ đóng cửa vĩnh viễn để cải tạo thành quầy giao nhận bưu kiện số hiện đại, bác nhân viên bưu điện sáu mươi tuổi tên Hải dành buổi chiều thứ Bảy yên tĩnh dọn sạch dãy kệ gỗ gụ cao sát tường sau. Từng đi phát thư khắp những con phố gạch bụi bặm ấy suốt ba mươi hai năm, bác dùng khăn ẩm lau nhẹ từng ô phân loại trống trước khi thợ chuyển đồ tới vào sáng thứ Hai. Khi bác rút hẳn ngăn kéo gỗ dưới cùng ra để quét phía sau, một tấm giấy cứng ngả vàng lặng lẽ rơi xuống nền gạch."
+      },
+      {
+        "en": "Picking it up carefully by the corners, Mr. Hai turned over a glossy vintage postcard showing purple pine hills above Xuan Huong Lake in Dalat. On the back sat a neat green postage stamp canceled with a faded round postmark dated '18 NOV 1998'—nearly thirty years earlier—along with clean fountain-pen handwriting addressed to 'Miss Thu Ha, 14 Magnolia Lane, Ward Four.' Obviously, the thin card must have slipped behind the loose back rail of the sorting box back in the nineties and stayed hidden in the dark gap ever since.",
+        "vi": "Nhấc nhẹ lên từ hai góc giấy, bác Hải lật xem một tấm bưu thiếp xưa in bóng bẩy chụp những đồi thông tím biếc bên hồ Xuân Hương ở Đà Lạt. Mặt sau dán con tem xanh gọn ghẽ đóng dấu bưu điện tròn đã phai màu đề ngày '18 NOV 1998' — gần ba mươi năm về trước — cùng nét bút máy ngay ngắn gửi tới 'Cô Thu Hà, 14 Ngõ Hoa Mộc Lan, Phường Bốn'. Rõ ràng tấm thiếp mỏng hẳn đã trượt qua thanh gỗ hở phía sau hộc chia thư từ cuối thập niên chín mươi và nằm khuất trong khe tối suốt từ dạo đó."
+      },
+      {
+        "en": "Curious yet respectful, Mr. Hai read only the short open message allowed on postcards: 'Ha—My train leaves south tonight, and I never got to say thank you properly before you shifted schools. Wait for my letter from Quy Nhon if you still walk past the red gate! — Loan.' Below the signature sat no return street address—only a small hand-drawn pine cone beside the stamp. Most clerks would have dropped an undeliverable relic into the archival discard box, yet Mr. Hai felt uneasy leaving thirty-year-old words stuck forever in a dusty drawer.",
+        "vi": "Tò mò nhưng vẫn giữ ý tứ, bác Hải chỉ đọc nhanh dòng nhắn ngắn công khai trên bưu thiếp: 'Hà ơi — Tối nay tàu mình chạy vào Nam rồi, mình chưa kịp nói lời cảm ơn tử tế trước lúc cậu chuyển trường. Chờ thư mình từ Quy Nhơn nếu cậu vẫn hay đi ngang cổng đỏ nhé! — Loan.' Bên dưới chữ ký chẳng có địa chỉ người gửi — chỉ có hình quả thông nhỏ vẽ tay cạnh con tem. Phần lớn nhân viên hẳn sẽ bỏ món kỷ vật không rõ người nhận vào thùng hủy lưu trữ, nhưng bác Hải cứ thấy bứt rứt nếu để những dòng chữ gần ba mươi năm tuổi nằm kẹt mãi trong ngăn kéo bụi."
+      },
+      {
+        "en": "On Sunday morning after watering his porch orchids, Mr. Hai walked quietly over to Magnolia Lane—a narrow street where two-story apartment buildings had replaced half the old tile-roofed cottages years ago. Number 14 was now a small bicycle-and-scooter wash shop run by a cheerful young mechanic named Dung who had rented the ground floor for only four years. Still, Dung pointed across the alley toward retired neighborhood head Mrs. Quyen, who remembered nearly every family on the lane since the eighties.",
+        "vi": "Sáng Chủ nhật sau khi tưới xong giàn phong lan ngoài hiên, bác Hải thong thả đi bộ sang Ngõ Hoa Mộc Lan — con phố hẹp nơi những tòa nhà hai tầng đã thay thế một nửa dãy nhà ngói cũ từ nhiều năm trước. Số nhà 14 giờ là một tiệm rửa xe máy nhỏ của anh thợ trẻ vui tính tên Dũng mới thuê tầng trệt được bốn năm. Dẫu vậy, anh Dũng chỉ sang bên kia hẻm hỏi cô Quyên nguyên tổ trưởng dân phố đã nghỉ hưu, người nhớ rõ gần như từng hộ gia đình trong ngõ từ thập niên tám mươi."
+      },
+      {
+        "en": "Seated on low stools beneath a starfruit tree, Mrs. Quyen adjusted her reading glasses and smiled immediately at the name 'Thu Ha.' Yes, she remembered the quiet schoolgirl with long braided hair who moved away around 1999 when her father transferred to a northern textile factory—though nobody had stayed in touch after the old courtyard cottage was sold and rebuilt. Just as Mr. Hai prepared to thank her and head home, Mrs. Quyen remembered one tiny helpful detail: Thu Ha's younger cousin still worked at the district library three blocks south.",
+        "vi": "Ngồi trên ghế đẩu thấp dưới tán cây khế, cô Quyên chỉnh cặp kính lão và mỉm cười ngay khi nghe cái tên 'Thu Hà'. Đúng rồi, cô vẫn nhớ cô nữ sinh trầm tính thắt bím tóc dài đã chuyển đi khoảng năm 1999 khi bố em điều chuyển ra nhà máy dệt phía Bắc — dù chẳng còn ai giữ liên lạc sau khi căn nhà sân gạch cũ bán đi và xây mới. Đúng lúc bác Hải định cảm ơn ra về, cô Quyên chợt nhớ ra một chi tiết nhỏ quý giá: em họ của Thu Hà hiện vẫn làm việc ở thư viện quận cách đó ba dãy phố về phía nam."
+      },
+      {
+        "en": "On Monday lunch break, Mr. Hai bicycled down to the sunlit brick library and showed the postcard politely to the librarian behind the main desk, explaining how the 1998 card had stayed wedged behind the old post office sorting rack. Recognizing her cousin's maiden name and the Dalat handwriting immediately, librarian Thao gasped softly and pulled out her phone to call Thu Ha—who now taught literature in a coastal town four hours away and happened to be visiting relatives in the city that very weekend.",
+        "vi": "Giờ nghỉ trưa thứ Hai, bác Hải đạp xe xuống thư viện gạch ngập nắng và lịch sự đưa tấm bưu thiếp cho chị thủ thư sau quầy chính, kể lại chuyện tấm thiếp năm 1998 bị kẹt sau khe tủ chia thư bưu cục cũ. Nhận ra ngay họ tên thời con gái của chị họ cùng nét chữ từ Đà Lạt, chị thủ thư tên Thảo khẽ kêu lên kinh ngạc rồi rút ngay điện thoại gọi cho Thu Hà — người hiện là giáo viên văn ở một thị trấn biển cách đó bốn tiếng đi xe và tình cờ lại đang về thăm họ hàng trong thành phố đúng dịp cuối tuần đó."
+      },
+      {
+        "en": "Two days before Mr. Hai handed over the post office keys to the renovation crew, a middle-aged woman wearing a pale blue linen blouse stepped softly into the quiet lobby holding a warm paper bag of local sticky rice cakes. When Mr. Hai placed the slightly yellowed Dalat postcard gently onto the glass counter before her, Thu Ha ran her fingers lightly across the faded 1998 postmark with bright, misty eyes. 'Loan and I lost contact completely when our families moved twice that winter,' she whispered, smiling in disbelief. 'I wondered for years why she never wrote back.'",
+        "vi": "Hai ngày trước lúc bác Hải bàn giao chìa khóa bưu cục cho đội thi công sửa chữa, một người phụ nữ trung niên mặc áo sơ mi vải lanh xanh nhạt bước khẽ vào sảnh vắng, tay cầm túi giấy ấm đựng bánh giò quê. Khi bác Hải đặt nhẹ tấm bưu thiếp Đà Lạt hơi ngả vàng lên mặt quầy kính trước mặt chị, Thu Hà khẽ miết ngón tay qua con dấu bưu điện phai màu năm 1998 với đôi mắt sáng rưng rưng. 'Mình và Loan mất liên lạc hẳn khi cả hai nhà đều chuyển chỗ ở hai lần ngay mùa đông năm ấy,' chị thì thầm, bật cười như không tin nổi. 'Mình từng thắc mắc suốt bao năm vì sao bạn ấy chẳng bao giờ viết thư lại.'"
+      },
+      {
+        "en": "A month after Mr. Hai retired from postal routes, Thu Ha sent him a bright photo taken on a coastal train platform—showing two graying friends standing arm in arm beside a red station bench, holding the faded 1998 Dalat postcard carefully between them. He pinned the photograph right above his desk calendar beside his old brass post office key.",
+        "vi": "Một tháng sau ngày bác Hải nghỉ hưu rời những tuyến đường phát thư, Thu Hà gửi cho bác một bức ảnh rạng rỡ chụp trên sân ga ven biển — ghi lại cảnh hai người bạn tóc đã điểm bạc khoác tay nhau bên chiếc ghế băng đỏ, nâng niu tấm bưu thiếp Đà Lạt phai màu năm 1998 giữa hai bàn tay. Bác ghim tấm ảnh ngay phía trên cuốn lịch bàn cạnh chiếc chìa khóa đồng của bưu cục cũ."
+      },
+      {
+        "en": "Even Mrs. Quyen back on Magnolia Lane received a small bag of coastal sesame candies from Thu Ha the following Sunday morning, turning an old alley conversation into a warm bridge between neighbors who had almost forgotten the cottage's original brick porch. Hearing how quickly one postcard had stitched broken threads back together made the retired postman smile all week long.",
+        "vi": "Ngay cả cô Quyên ở Ngõ Hoa Mộc Lan cũng nhận được một túi kẹo mè xửng từ miền biển do Thu Hà gửi biếu vào sáng Chủ nhật tuần sau, biến câu chuyện đầu ngõ thành nhịp cầu ấm áp giữa những người hàng xóm suýt chút nữa đã quên mất khoảng hiên gạch cũ của ngôi nhà xưa. Nghe kể một tấm bưu thiếp nhỏ đã nối lại những sợi dây đứt đoạn nhanh đến thế nào khiến bác bưu tá về hưu mỉm cười suốt cả tuần."
+      },
+      {
+        "en": "Even better, Thu Ha told Mr. Hai afterward that Loan's brother still ran a small bookstore in Quy Nhon, giving them an easy path toward a long-overdue reunion nearly three decades in the making. Locking the empty mahogany sorting rack one final time on Friday evening, Mr. Hai smiled calmly as the brass latch clicked shut. Digital tracking numbers move modern parcels faster across the map, he thought—yet some messages wait patiently in wooden corners until someone takes the time to carry them across the final block home.",
+        "vi": "Tuyệt vời hơn nữa, Thu Hà kể lại cho bác Hải nghe sau đó rằng anh trai của Loan hiện vẫn mở một hiệu sách nhỏ ở Quy Nhơn, mở ra manh mối dễ dàng cho cuộc hội ngộ muộn màng gần ba thập niên chờ đợi. Khóa chiếc tủ chia thư gỗ gụ trống rỗng lần cuối vào chiều thứ Sáu, bác Hải mỉm cười bình yên khi tiếng chốt đồng khép lại. Mã vận đơn điện tử giúp bưu kiện thời nay đi nhanh hơn khắp bản đồ, bác thầm nghĩ — nhưng có những lời nhắn kiên nhẫn nằm chờ trong góc gỗ cũ cho tới khi có người chịu bỏ công đưa chúng đi nốt dãy phố cuối cùng về tới nhà."
+      }
+    ]
+  }
+]
+

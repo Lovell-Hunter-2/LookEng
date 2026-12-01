@@ -1,3 +1,5 @@
+import type { LocalWordTranslation } from '../types';
+
 export interface AnchorRectLike {
   top: number;
   left: number;
@@ -29,7 +31,7 @@ export interface PopoverPositionResult {
 }
 
 /**
- * Computes a viewport-safe floating position for the Story Reader dictionary popover.
+ * Computes a viewport-safe floating position for the word translation popover.
  * - Prefers placing above the tapped word (`placement: 'top'`).
  * - Flips below (`placement: 'bottom'`) when space above is insufficient.
  * - Clamps horizontally within viewport bounds and reserves mobile bottom nav clearance.
@@ -92,3 +94,76 @@ export function computePopoverPosition({
     arrowLeft: Math.round(arrowLeft),
   };
 }
+
+function normalizeLookupToken(raw: string): string {
+  return raw
+    .replace(/’/g, "'")
+    .toLowerCase()
+    .replace(/^[^a-z'-]+|[^a-z'-]+$/gi, '')
+    .trim();
+}
+
+/**
+ * Builds a fast lookup table of normalized English words/phrases to pre-existing local Vietnamese translations
+ * (e.g. quote vocab entries or story keyVocab) so popovers display instant contextual meanings offline.
+ */
+export function buildLocalTranslationMap(
+  entries: LocalWordTranslation[] | null | undefined
+): Record<string, LocalWordTranslation> {
+  const map: Record<string, LocalWordTranslation> = {};
+  if (!entries || entries.length === 0) return map;
+
+  for (const entry of entries) {
+    if (!entry.word || !entry.meaningVi) continue;
+    const fullKey = normalizeLookupToken(entry.word);
+    if (fullKey && !map[fullKey]) {
+      map[fullKey] = entry;
+    }
+
+    const parts = entry.word.split(/\s+/);
+    if (parts.length > 1) {
+      for (const part of parts) {
+        const token = normalizeLookupToken(part);
+        if (token.length >= 4 && !map[token]) {
+          map[token] = {
+            ...entry,
+            note: entry.note || entry.word,
+          };
+        }
+      }
+    }
+  }
+  return map;
+}
+
+/**
+ * Resolves a clicked English word against a local translation map, trying exact match
+ * and simple plural/past inflection fallbacks (e.g. "dreams" -> "dream", "walked" -> "walk").
+ */
+export function lookupLocalWordTranslation(
+  map: Record<string, LocalWordTranslation> | null | undefined,
+  word: string
+): LocalWordTranslation | null {
+  if (!map) return null;
+  const clean = normalizeLookupToken(word);
+  if (!clean) return null;
+  if (map[clean]) return map[clean];
+
+  const candidates: string[] = [];
+  if (clean.endsWith('ies') && clean.length > 4) candidates.push(`${clean.slice(0, -3)}y`);
+  if (clean.endsWith('es') && clean.length > 3) candidates.push(clean.slice(0, -2));
+  if (clean.endsWith('s') && clean.length > 3) candidates.push(clean.slice(0, -1));
+  if (clean.endsWith('ied') && clean.length > 4) candidates.push(`${clean.slice(0, -3)}y`);
+  if (clean.endsWith('ed') && clean.length > 4) {
+    candidates.push(clean.slice(0, -2), clean.slice(0, -1));
+  }
+  if (clean.endsWith('ing') && clean.length > 5) {
+    candidates.push(clean.slice(0, -3), `${clean.slice(0, -3)}e`);
+  }
+
+  for (const cand of candidates) {
+    if (map[cand]) return map[cand];
+  }
+  return null;
+}
+

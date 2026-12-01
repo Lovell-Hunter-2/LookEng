@@ -49,6 +49,9 @@ export interface ViExample {
 export interface ViSense {
   partOfSpeech: string;
   meaningVi: string;
+  definitionEn?: string;
+  definitionVi?: string;
+  isPendingTranslation?: boolean;
   examples: ViExample[];
 }
 
@@ -296,7 +299,9 @@ export type KnowledgeModuleId =
   | 'idioms'
   | 'proverbs'
   | 'quotes'
-  | 'stories';
+  | 'stories'
+  | 'shadowing'
+  | 'phrases';
 
 export interface KnowledgeModuleSummary {
   id: KnowledgeModuleId;
@@ -334,3 +339,99 @@ export interface ToastMessage {
   text: string;
   tone?: 'info' | 'success' | 'danger';
 }
+
+export interface LocalWordTranslation {
+  word: string;
+  meaningVi: string;
+  ipa?: string;
+  pos?: string;
+  note?: string;
+  fallbackWord?: string;
+}
+
+export interface PhrasalVerbItem {
+  id: string;
+  text: string;
+  ipa?: string;
+  meaningVi: string;
+  meaningEn: string;
+  separable?: boolean;
+  synonyms?: string[];
+  verbForms?: string[];
+  example: {
+    en: string;
+    vi: string;
+  };
+}
+
+export type PhraseType = 'phrasal verb' | 'collocation' | 'expression';
+
+export interface PhraseEntry {
+  id: string;
+  phrase: string;
+  type: PhraseType;
+  level: StoryLevel;
+  meaningVi: string;
+  definitionEn: string;
+  exampleEn: string;
+  exampleVi: string;
+  topic: string;
+  source: string;
+  partOfSpeech?: string;
+  ipa?: string;
+  separable?: boolean;
+  transitivity?: 'transitive' | 'intransitive' | 'both';
+  synonyms?: string[];
+  patterns?: string[];
+  verbForms?: string[];
+}
+
+export interface PhrasesLibraryStats {
+  totalPhrases: number;
+  byType: Record<PhraseType, number>;
+  byLevel: Record<StoryLevel, number>;
+  topics: string[];
+}
+
+export type SmartInputType =
+  | 'word'
+  | 'phrase'
+  | 'idiom'
+  | 'phrasalVerb'
+  | 'collocation'
+  | 'expression'
+  | 'sentence'
+  | 'paragraph';
+
+export interface DetectedExpressionMatch {
+  id: string;
+  kind: 'idiom' | 'phrasalVerb' | 'collocation' | 'expression';
+  term: string;
+  matchedText: string;
+  meaningVi: string;
+  meaningEn?: string;
+  literal?: string;
+  ipa?: string;
+  synonyms?: string[];
+  level?: StoryLevel;
+  topic?: string;
+  partOfSpeech?: string;
+  separable?: boolean;
+  transitivity?: 'transitive' | 'intransitive' | 'both';
+  patterns?: string[];
+  example?: {
+    en: string;
+    vi: string;
+  };
+}
+
+export interface InputDetectionResult {
+  inputType: SmartInputType;
+  rawText: string;
+  trimmedText: string;
+  normalizedTerm: string;
+  matchedExpression: DetectedExpressionMatch | null;
+  detectedExpressions: DetectedExpressionMatch[];
+}
+
+
