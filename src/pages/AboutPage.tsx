@@ -1,4 +1,5 @@
 import { BookOpen, Globe, Info, Smartphone, Sparkles } from 'lucide-react';
+import { BrandLogo } from '../components/BrandLogo';
 import { usePWAInstall } from '../hooks/usePWAInstall';
 import { useApp } from '../store/useApp';
 
@@ -24,7 +25,10 @@ export function AboutPage() {
               className="w-12 h-12 rounded-[16px] object-contain shrink-0"
             />
             <div>
-              <h1 className="font-display text-2xl font-extrabold">LookEng</h1>
+              <h1 className="flex items-center">
+                <BrandLogo className="h-7 w-auto" />
+                <span className="sr-only">LookEng Up</span>
+              </h1>
               <p className="text-xs text-[var(--text-muted)]">Phiên bản 1.0.0 — Từ điển &amp; Học tiếng Anh offline-first</p>
             </div>
           </div>

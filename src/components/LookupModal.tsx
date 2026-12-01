@@ -65,17 +65,15 @@ export function LookupModal() {
       role="dialog"
       aria-modal="true"
       aria-label={`Tra từ ${lookupModalWord}`}
-      className="fixed inset-0 z-50 flex items-end lg:items-stretch lg:justify-end bg-[#2F3A2C]/35 backdrop-blur-xs"
+      className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#2F3A2C]/35 backdrop-blur-xs"
       onClick={(e) => {
         if (e.target === e.currentTarget) openLookupModal(null);
       }}
     >
       <div
         ref={scrollContainerRef}
-        className="w-full lg:max-w-lg bg-[var(--bg)] border-t lg:border-t-0 lg:border-l border-[var(--border)] rounded-t-[16px] lg:rounded-none max-h-[85vh] lg:max-h-screen overflow-y-auto p-4 sm:p-6 shadow-[0_12px_32px_rgba(60,70,50,0.14)]"
+        className="w-full max-w-lg bg-[var(--bg)] border border-[var(--border)] rounded-[20px] max-h-[85vh] overflow-y-auto p-4 sm:p-6 shadow-[0_18px_42px_rgba(59,50,41,0.18)]"
       >
-        <div className="w-10 h-1.5 bg-[var(--border)] rounded-full mx-auto mb-3 lg:hidden" />
-
         <div className="flex items-center justify-between gap-3 mb-4">
           <div className="inline-flex items-center p-1 rounded-full app-surface-2">
             <button

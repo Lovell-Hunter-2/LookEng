@@ -114,7 +114,7 @@ export function AiChatPage() {
   }, [searchParams]);
 
   return (
-    <div className="mx-auto w-full max-w-[780px] flex flex-col gap-4 h-[calc(100vh-11rem)] lg:h-[calc(100vh-5rem)]">
+    <div className="mx-auto w-full max-w-[780px] flex flex-col gap-4 h-[calc(100vh-11rem)] lg:h-[calc(100vh-7.5rem)]">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
           <h1 className="font-display text-2xl sm:text-3xl font-extrabold">Hỏi AI</h1>

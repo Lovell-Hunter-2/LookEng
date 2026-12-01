@@ -1,6 +1,7 @@
 import React from 'react';
 import { NavLink, useLocation, useNavigate } from 'react-router-dom';
 import {
+  ArrowLeft,
   BookA,
   BookMarked,
   BookOpen,
@@ -21,6 +22,7 @@ import {
   ScrollText,
 } from 'lucide-react';
 import { useApp } from '../store/useApp';
+import { BrandLogo } from './BrandLogo';
 import { LookupModal } from './LookupModal';
 import { PWAInstallButton } from './PWAInstallButton';
 import { ToastContainer } from './ToastContainer';
@@ -52,11 +54,34 @@ export function Layout({ children }: { children: React.ReactNode }) {
   const navigate = useNavigate();
   const isOfflineMode = !isOnline || !healthOk;
 
-  const isMoreActive =
-    location.pathname === '/more' ||
+  const isSecondaryRoute =
     SECONDARY_NAV.some((item) => location.pathname.startsWith(item.to)) ||
     location.pathname.startsWith('/settings') ||
     location.pathname.startsWith('/about');
+
+  const isMoreActive = location.pathname === '/more' || isSecondaryRoute;
+
+  const showBackButton =
+    location.pathname !== '/' || Boolean(location.search);
+
+  const handleBack = () => {
+    const hasHistory =
+      typeof window !== 'undefined' &&
+      typeof window.history.state?.idx === 'number' &&
+      window.history.state.idx > 0;
+
+    if (hasHistory) {
+      navigate(-1);
+      return;
+    }
+
+    if (isSecondaryRoute) {
+      navigate('/more');
+      return;
+    }
+
+    navigate('/');
+  };
 
   React.useEffect(() => {
     window.scrollTo({ top: 0, left: 0, behavior: 'auto' });
@@ -64,30 +89,31 @@ export function Layout({ children }: { children: React.ReactNode }) {
 
   return (
     <div className="min-h-screen flex flex-col lg:flex-row bg-[var(--bg)] text-[var(--text)]">
-      {/* Desktop Sidebar (248px) */}
-      <aside className="hidden lg:flex lg:flex-col lg:w-[248px] lg:fixed lg:inset-y-0 lg:left-0 bg-[var(--sidebar-bg)] border-r border-[var(--border)] z-30">
-        <div className="px-4 py-4 flex items-center justify-between gap-2 border-b border-[var(--border)]">
-          <div className="flex items-center gap-2 min-w-0">
-            <NavLink
-              to="/"
-              className="inline-flex items-center gap-2 font-display text-xl font-extrabold tracking-tight text-[var(--text)] shrink-0"
-            >
-              <img
-                src="/icons/LookEng-192x192.png"
-                alt=""
-                className="w-7 h-7 rounded-lg object-contain shrink-0"
-              />
-              <span>LookEng</span>
-            </NavLink>
+      {/* Desktop Sidebar (272px) */}
+      <aside className="hidden lg:flex lg:flex-col lg:w-[272px] lg:fixed lg:inset-y-0 lg:left-0 bg-[var(--sidebar-bg)] border-r border-[var(--border)] z-30">
+        <div className="px-3.5 py-3.5 flex items-center justify-between gap-2 border-b border-[var(--border)]">
+          <NavLink
+            to="/"
+            aria-label="LookEng Up - Trang chủ"
+            className="inline-flex items-center gap-1.5 min-w-0 shrink-0"
+          >
+            <img
+              src="/icons/LookEng-192x192.png"
+              alt=""
+              className="w-7 h-7 rounded-lg object-contain shrink-0"
+            />
+            <BrandLogo className="h-[25px] w-auto shrink-0" />
+          </NavLink>
+          <div className="flex items-center gap-1.5 shrink-0">
             <PWAInstallButton compact />
+            <span
+              title={isOfflineMode ? 'Chế độ offline' : 'Đang trực tuyến'}
+              aria-label={isOfflineMode ? 'Offline' : 'Online'}
+              className={`w-2.5 h-2.5 rounded-full shrink-0 ${
+                isOfflineMode ? 'bg-[var(--secondary)]' : 'bg-[var(--primary)]'
+              }`}
+            />
           </div>
-          <span
-            title={isOfflineMode ? 'Chế độ offline' : 'Đang trực tuyến'}
-            aria-label={isOfflineMode ? 'Offline' : 'Online'}
-            className={`w-2.5 h-2.5 rounded-full shrink-0 ${
-              isOfflineMode ? 'bg-[var(--secondary)]' : 'bg-[var(--primary)]'
-            }`}
-          />
         </div>
 
         <nav className="flex-1 overflow-y-auto px-3 py-4 space-y-6" aria-label="Điều hướng chính">
@@ -171,26 +197,38 @@ export function Layout({ children }: { children: React.ReactNode }) {
       </aside>
 
       {/* Mobile Top Bar */}
-      <header className="lg:hidden sticky top-0 z-30 h-13 px-4 flex items-center justify-between gap-2 bg-[var(--sidebar-bg)]/95 backdrop-blur-md border-b border-[var(--border)]">
-        <div className="flex items-center gap-2 min-w-0">
+      <header className="lg:hidden sticky top-0 z-30 h-13 px-3 sm:px-4 flex items-center justify-between gap-2 bg-[var(--sidebar-bg)]/95 backdrop-blur-md border-b border-[var(--border)]">
+        <div className="flex items-center gap-1.5 sm:gap-2 min-w-0">
+          {showBackButton && (
+            <button
+              type="button"
+              onClick={handleBack}
+              aria-label="Quay lại chức năng trước"
+              title="Quay lại"
+              className="w-9 h-9 -ml-1 flex items-center justify-center rounded-full hover:bg-[var(--sidebar-active)]/60 active:bg-[var(--sidebar-active)] text-[var(--text)] shrink-0 transition-colors"
+            >
+              <ArrowLeft className="w-5 h-5" strokeWidth={2} />
+            </button>
+          )}
           <NavLink
             to="/"
-            className="inline-flex items-center gap-2 font-display text-xl font-extrabold tracking-tight text-[var(--text)] shrink-0"
+            aria-label="LookEng Up - Trang chủ"
+            className="inline-flex items-center gap-1.5 min-w-0 shrink-0"
           >
             <img
               src="/icons/LookEng-192x192.png"
               alt=""
-              className="w-7 h-7 rounded-lg object-contain shrink-0"
+              className="w-6 h-6 min-[380px]:w-7 min-[380px]:h-7 rounded-lg object-contain shrink-0"
             />
-            <span>LookEng</span>
+            <BrandLogo className="h-[21px] min-[380px]:h-[24px] w-auto shrink-0" />
           </NavLink>
           <PWAInstallButton compact />
         </div>
-        <div className="flex items-center gap-2">
+        <div className="flex items-center gap-1 sm:gap-2 shrink-0">
           <span
             title={isOfflineMode ? 'Đang offline' : 'Đang trực tuyến'}
             aria-label={isOfflineMode ? 'Offline' : 'Online'}
-            className={`w-2.5 h-2.5 rounded-full ${
+            className={`w-2.5 h-2.5 rounded-full shrink-0 ${
               isOfflineMode ? 'bg-[var(--secondary)]' : 'bg-[var(--primary)]'
             }`}
           />
@@ -198,7 +236,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
             type="button"
             onClick={() => navigate('/settings')}
             aria-label="Cài đặt"
-            className="min-w-[40px] min-h-[40px] flex items-center justify-center rounded-full hover:bg-[var(--sidebar-active)]"
+            className="min-w-[36px] min-h-[36px] sm:min-w-[40px] sm:min-h-[40px] flex items-center justify-center rounded-full hover:bg-[var(--sidebar-active)] shrink-0"
           >
             <Settings className="w-5 h-5" strokeWidth={1.75} />
           </button>
@@ -206,7 +244,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
       </header>
 
       {/* Main Content Area */}
-      <div className="flex-1 lg:pl-[248px] flex flex-col min-h-screen">
+      <div className="flex-1 lg:pl-[272px] flex flex-col min-h-screen">
         {isOfflineMode && (
           <div
             role="status"
@@ -219,7 +257,20 @@ export function Layout({ children }: { children: React.ReactNode }) {
           </div>
         )}
 
-        <main className="flex-1 px-4 py-4 sm:px-6 lg:px-8 lg:py-8 pb-24 lg:pb-10">
+        <main className="flex-1 px-4 py-4 sm:px-6 lg:px-8 lg:py-6 pb-24 lg:pb-10">
+          {showBackButton && (
+            <div className="hidden lg:flex items-center mb-4">
+              <button
+                type="button"
+                onClick={handleBack}
+                aria-label="Quay lại chức năng trước"
+                className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full app-surface-2 hover:bg-[var(--matcha)]/60 text-xs font-bold text-[var(--text)] transition-colors"
+              >
+                <ArrowLeft className="w-4 h-4" strokeWidth={2} />
+                <span>Quay lại</span>
+              </button>
+            </div>
+          )}
           {children}
         </main>
       </div>

@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Check, Flame, Layers, RotateCcw, Sparkles, Trophy, Volume2 } from 'lucide-react';
+import { ArrowLeft, Check, Flame, Layers, RotateCcw, Sparkles, Trophy, Volume2 } from 'lucide-react';
 import { speakText } from '../services/audio';
 import { db, type CardRecord } from '../services/db';
 import { computeStreak, getTodayDayKey, reviewSm2, type Sm2Grade } from '../services/sm2';
@@ -203,9 +203,10 @@ export function ReviewPage() {
               setMode('dashboard');
               void loadData();
             }}
-            className="px-4 py-2 rounded-full app-surface-2 text-xs font-semibold"
+            className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full app-surface-2 hover:bg-[var(--primary)]/30 text-xs font-semibold transition-colors"
           >
-            Thoát phiên ôn
+            <ArrowLeft className="w-4 h-4" strokeWidth={1.75} />
+            <span>Thoát phiên ôn</span>
           </button>
           <span className="text-sm font-bold tabular-nums text-[var(--text-muted)]">
             Còn {sessionQueue.length} thẻ
@@ -348,9 +349,10 @@ export function ReviewPage() {
           <button
             type="button"
             onClick={() => setMode('dashboard')}
-            className="px-4 py-2 rounded-full app-surface-2 text-xs font-semibold"
+            className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full app-surface-2 hover:bg-[var(--primary)]/30 text-xs font-semibold transition-colors"
           >
-            Thoát quiz
+            <ArrowLeft className="w-4 h-4" strokeWidth={1.75} />
+            <span>Thoát quiz</span>
           </button>
           <span className="text-sm font-bold tabular-nums text-[var(--text-muted)]">
             Câu {quizIdx + 1} / {quizQuestions.length}

@@ -30,6 +30,7 @@ import {
   selectVoiceForAccent,
   type ShadowingSpeed,
 } from '../services/shadowingUtils';
+import { useApp } from '../store/useApp';
 
 interface ShadowingScriptPlayerProps {
   script: ShadowingScript;
@@ -44,6 +45,7 @@ export function ShadowingScriptPlayer({
   onToggleCompleted,
   onBack,
 }: ShadowingScriptPlayerProps) {
+  const openLookupModal = useApp((s) => s.openLookupModal);
   const [accent, setAccent] = useState<ShadowingAccent>('us');
   const [speed, setSpeed] = useState<ShadowingSpeed>(1);
   const [showTranslation, setShowTranslation] = useState(true);
@@ -714,9 +716,24 @@ export function ShadowingScriptPlayer({
               >
                 <div className="space-y-0.5 min-w-0">
                   <div className="flex flex-wrap items-baseline gap-x-2">
-                    <span className="font-display font-bold text-sm text-[var(--text)]">
+                    <button
+                      type="button"
+                      data-word-popover-btn="true"
+                      onClick={(e) =>
+                        openLookupModal(item.word, e.currentTarget, {
+                          localTranslation: {
+                            word: item.word,
+                            meaningVi: item.vi,
+                            ipa: item.ipa,
+                            pos: item.pos,
+                          },
+                          sourceLabel: 'Shadowing',
+                        })
+                      }
+                      className="font-display font-bold text-sm text-[var(--text)] hover:underline cursor-pointer text-left"
+                    >
                       {item.word}
-                    </span>
+                    </button>
                     <span className="text-xs text-[var(--text-subtle)] font-mono">
                       {item.ipa}
                     </span>

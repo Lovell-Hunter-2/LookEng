@@ -26,6 +26,7 @@ export function QuotesPage() {
   const isOnline = useApp((s) => s.isOnline);
   const aiOrder = useApp((s) => s.aiOrder);
   const pushToast = useApp((s) => s.pushToast);
+  const openLookupModal = useApp((s) => s.openLookupModal);
 
   const initialTab = searchParams.get('tab') === 'proverbs' ? 'proverbs' : 'quotes';
   const [tab, setTab] = useState<'quotes' | 'proverbs'>(initialTab);
@@ -332,7 +333,24 @@ export function QuotesPage() {
                             {vocab.slice(0, 8).map((v, i) => (
                               <li key={`${v.word}-${i}`} className="flex items-center justify-between gap-2 text-xs">
                                 <div className="min-w-0">
-                                  <span className="font-bold">{v.word}</span>{' '}
+                                  <button
+                                    type="button"
+                                    data-word-popover-btn="true"
+                                    onClick={(e) =>
+                                      openLookupModal(v.word, e.currentTarget, {
+                                        localTranslation: {
+                                          word: v.word,
+                                          meaningVi: v.vi,
+                                          ipa: v.ipa,
+                                          pos: v.pos,
+                                        },
+                                        sourceLabel: 'Danh ngôn',
+                                      })
+                                    }
+                                    className="font-bold hover:underline cursor-pointer text-left"
+                                  >
+                                    {v.word}
+                                  </button>{' '}
                                   <span className="font-mono text-[var(--text-muted)]">{v.ipa}</span>{' '}
                                   <span className="italic text-[var(--text-muted)]">({v.pos})</span>
                                   <span>: {v.vi}</span>

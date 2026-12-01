@@ -374,7 +374,19 @@ export function PhrasesPage() {
                       <div className="min-w-0 space-y-0.5">
                         <button
                           type="button"
-                          onClick={() => openLookupModal(entry.phrase)}
+                          data-word-popover-btn="true"
+                          onClick={(e) =>
+                            openLookupModal(entry.phrase, e.currentTarget, {
+                              localTranslation: {
+                                word: entry.phrase,
+                                meaningVi: entry.meaningVi,
+                                ipa: entry.ipa,
+                                pos: formatPhraseTypeLabel(entry.type),
+                                note: entry.definitionEn,
+                              },
+                              sourceLabel: 'Phrases & Collocations',
+                            })
+                          }
                           className="text-left font-display text-lg font-extrabold text-[var(--text)] hover:underline focus-visible:outline-2 focus-visible:outline-[var(--primary-hover)] rounded"
                         >
                           {entry.phrase}
@@ -412,7 +424,10 @@ export function PhrasesPage() {
                         {entry.meaningVi}
                       </p>
                       <p className="text-xs text-[var(--text-muted)] leading-relaxed">
-                        {entry.definitionEn}
+                        <ClickableEnglishText
+                          text={entry.definitionEn}
+                          sourceLabel="Phrases & Collocations"
+                        />
                       </p>
                     </div>
 
@@ -443,7 +458,12 @@ export function PhrasesPage() {
                               <button
                                 key={syn}
                                 type="button"
-                                onClick={() => openLookupModal(syn)}
+                                data-word-popover-btn="true"
+                                onClick={(e) =>
+                                  openLookupModal(syn, e.currentTarget, {
+                                    sourceLabel: 'Phrases & Collocations',
+                                  })
+                                }
                                 className="underline hover:text-[var(--text)] font-medium"
                               >
                                 {syn}
@@ -459,7 +479,19 @@ export function PhrasesPage() {
                   <div className="flex flex-wrap items-center gap-2 pt-2.5 border-t border-[var(--border)]">
                     <button
                       type="button"
-                      onClick={() => openLookupModal(entry.phrase)}
+                      data-word-popover-btn="true"
+                      onClick={(e) =>
+                        openLookupModal(entry.phrase, e.currentTarget, {
+                          localTranslation: {
+                            word: entry.phrase,
+                            meaningVi: entry.meaningVi,
+                            ipa: entry.ipa,
+                            pos: formatPhraseTypeLabel(entry.type),
+                            note: entry.definitionEn,
+                          },
+                          sourceLabel: 'Phrases & Collocations',
+                        })
+                      }
                       className="px-3 py-1.5 rounded-full app-surface-2 hover:bg-[var(--sky)] text-[var(--text)] text-xs font-semibold inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 transition-colors"
                     >
                       <BookOpen className="w-3.5 h-3.5" strokeWidth={1.75} />

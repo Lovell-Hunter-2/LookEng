@@ -126,7 +126,13 @@ export function IdiomsPage() {
             <article key={item.id} className="app-card p-5 flex flex-col justify-between gap-3">
               <div className="space-y-2.5">
                 <div className="flex items-start justify-between gap-2">
-                  <h2 className="font-display text-lg font-extrabold">{item.text}</h2>
+                  <h2 className="font-display text-lg font-extrabold">
+                    {item.type === 'en' ? (
+                      <ClickableEnglishText text={item.text} sourceLabel="Thành ngữ" />
+                    ) : (
+                      item.text
+                    )}
+                  </h2>
                   {item.type === 'en' && (
                     <button
                       type="button"
