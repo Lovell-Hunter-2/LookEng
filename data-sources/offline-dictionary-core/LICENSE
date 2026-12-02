@@ -1,0 +1,26 @@
+LookEng Offline English–Vietnamese Clean Core Dataset License
+================================================================
+
+This adapted/merged dictionary dataset is licensed under:
+Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+https://creativecommons.org/licenses/by-sa/4.0/
+
+This dataset combines and adapts ONLY the following compatible CC BY-SA 4.0 sources:
+1. thichhoc-org/thichhoc-dict (commit 4d6e92e8bcf8e3e762410c2b0a9f98fea8e62e5b, tag v0.9.0)
+   - Upstream LICENSE preserved in: LICENSE-THICHHOC.txt
+   - Upstream ATTRIBUTION preserved in: ATTRIBUTION-THICHHOC.md
+2. DanielGregorini/koreader-dicts (commit 9548d7e8e49414592e408b8575e3226f81d7cf77, pair en-vi)
+   - Upstream LICENSE preserved in: LICENSE-KOREADER.txt
+   - Upstream ATTRIBUTION preserved in: ATTRIBUTION-KOREADER.md
+
+Excluded Dataset Notice:
+- skypediacode/english-vietnamese-dictionary (skypediacode-en-vi) is STRICTLY EXCLUDED
+  from this clean-core dataset pending unresolved OVDP (GPLv2) and Hồ Ngọc Đức
+  provenance review.
+
+Statement of Adaptation:
+- This dataset has been modified and merged for LookEng offline lookup (normalized
+  headwords, rejoined raw thichhoc metadata, corrected definitionEn alignment,
+  filtered invalid adverb comparative leaks and Braille symbols, deduplicated
+  phonemic IPA, and merged equivalent Vietnamese senses while preserving original
+  provenance and en:thichhoc:meta).

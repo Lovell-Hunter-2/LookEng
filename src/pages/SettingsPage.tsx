@@ -17,6 +17,9 @@ import {
   exportAllDataJson,
   importAllDataJson,
 } from '../services/db';
+import { migrateLegacyVocabularyToUnified } from '../services/vocabFlow';
+import { backfillLegacyLearningActivities } from '../services/learningActivity';
+import { OfflineDictionarySettingsSection } from '../components/OfflineDictionarySettingsSection';
 import { useApp } from '../store/useApp';
 import type { AiProvider, DictTab, FontSizeMode } from '../types';
 
@@ -86,6 +89,9 @@ export function SettingsPage() {
     try {
       const raw = await file.text();
       await importAllDataJson(raw);
+      await migrateLegacyVocabularyToUnified(true);
+      await backfillLegacyLearningActivities(true);
+      useApp.getState().bumpActivityVersion();
       await useApp.getState().init();
       pushToast('Đã nhập dữ liệu thành công', 'success');
     } catch {
@@ -116,6 +122,7 @@ export function SettingsPage() {
       await db.settings.put(DEFAULT_SETTINGS);
     });
     setDeleteAllStep(0);
+    useApp.getState().bumpActivityVersion();
     await useApp.getState().init();
     pushToast('Đã xóa toàn bộ dữ liệu trên thiết bị', 'info');
   };
@@ -364,6 +371,9 @@ export function SettingsPage() {
           </div>
         )}
       </section>
+
+      {/* Offline Dictionary Management */}
+      <OfflineDictionarySettingsSection />
 
       {/* Backup & Data Management */}
       <section className="app-card p-5 space-y-4">

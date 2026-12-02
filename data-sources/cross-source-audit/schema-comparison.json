@@ -1,0 +1,387 @@
+{
+  "auditTimestamp": "2026-12-02T09:50:00Z",
+  "sources": {
+    "skypediacode": {
+      "totalRecords": 171357,
+      "lexicalRecords": 171357,
+      "creditRecords": 0,
+      "fields": {
+        "definitionEn": {
+          "presentInRecords": 171357,
+          "nonNullRecords": 2927,
+          "coveragePct": 1.71,
+          "observedTypes": [
+            "NoneType",
+            "str"
+          ]
+        },
+        "exampleEn": {
+          "presentInRecords": 171357,
+          "nonNullRecords": 171357,
+          "coveragePct": 100.0,
+          "observedTypes": [
+            "str"
+          ]
+        },
+        "exampleVi": {
+          "presentInRecords": 171357,
+          "nonNullRecords": 0,
+          "coveragePct": 0.0,
+          "observedTypes": [
+            "NoneType"
+          ]
+        },
+        "headword": {
+          "presentInRecords": 171357,
+          "nonNullRecords": 171357,
+          "coveragePct": 100.0,
+          "observedTypes": [
+            "str"
+          ]
+        },
+        "id": {
+          "presentInRecords": 171357,
+          "nonNullRecords": 171357,
+          "coveragePct": 100.0,
+          "observedTypes": [
+            "str"
+          ]
+        },
+        "ipa": {
+          "presentInRecords": 171357,
+          "nonNullRecords": 171356,
+          "coveragePct": 100.0,
+          "observedTypes": [
+            "NoneType",
+            "str"
+          ]
+        },
+        "level": {
+          "presentInRecords": 171357,
+          "nonNullRecords": 0,
+          "coveragePct": 0.0,
+          "observedTypes": [
+            "NoneType"
+          ]
+        },
+        "meaningVi": {
+          "presentInRecords": 171357,
+          "nonNullRecords": 171357,
+          "coveragePct": 100.0,
+          "observedTypes": [
+            "str"
+          ]
+        },
+        "normalizedHeadword": {
+          "presentInRecords": 171357,
+          "nonNullRecords": 171357,
+          "coveragePct": 100.0,
+          "observedTypes": [
+            "str"
+          ]
+        },
+        "partOfSpeech": {
+          "presentInRecords": 171357,
+          "nonNullRecords": 171357,
+          "coveragePct": 100.0,
+          "observedTypes": [
+            "str"
+          ]
+        },
+        "source": {
+          "presentInRecords": 171357,
+          "nonNullRecords": 171357,
+          "coveragePct": 100.0,
+          "observedTypes": [
+            "dict"
+          ]
+        },
+        "variants": {
+          "presentInRecords": 171357,
+          "nonNullRecords": 171357,
+          "coveragePct": 100.0,
+          "observedTypes": [
+            "list"
+          ]
+        }
+      },
+      "idPattern": "skypedia-en-vi:<slug>:<pos>:<ordinal>",
+      "posValueCount": 16,
+      "posDistribution": {
+        "noun": 91780,
+        "verb": 38415,
+        "adjective": 33084,
+        "adverb": 5030,
+        "idiom": 1515,
+        "other": 538,
+        "interjection": 268,
+        "preposition": 241,
+        "affix": 163,
+        "phrase": 94,
+        "conjunction": 89,
+        "pronoun": 86,
+        "proper_noun": 22,
+        "abbreviation": 14,
+        "numeral": 10,
+        "prefix": 8
+      }
+    },
+    "thichhoc": {
+      "totalRecords": 182139,
+      "lexicalRecords": 182138,
+      "creditRecords": 1,
+      "fields": {
+        "definitionEn": {
+          "presentInRecords": 182139,
+          "nonNullRecords": 174499,
+          "coveragePct": 95.81,
+          "observedTypes": [
+            "NoneType",
+            "str"
+          ]
+        },
+        "exampleEn": {
+          "presentInRecords": 182139,
+          "nonNullRecords": 0,
+          "coveragePct": 0.0,
+          "observedTypes": [
+            "NoneType"
+          ]
+        },
+        "exampleVi": {
+          "presentInRecords": 182139,
+          "nonNullRecords": 0,
+          "coveragePct": 0.0,
+          "observedTypes": [
+            "NoneType"
+          ]
+        },
+        "headword": {
+          "presentInRecords": 182139,
+          "nonNullRecords": 182139,
+          "coveragePct": 100.0,
+          "observedTypes": [
+            "str"
+          ]
+        },
+        "id": {
+          "presentInRecords": 182139,
+          "nonNullRecords": 182139,
+          "coveragePct": 100.0,
+          "observedTypes": [
+            "str"
+          ]
+        },
+        "ipa": {
+          "presentInRecords": 182139,
+          "nonNullRecords": 112697,
+          "coveragePct": 61.87,
+          "observedTypes": [
+            "NoneType",
+            "str"
+          ]
+        },
+        "level": {
+          "presentInRecords": 0,
+          "nonNullRecords": 0,
+          "coveragePct": 0.0,
+          "observedTypes": []
+        },
+        "meaningVi": {
+          "presentInRecords": 182139,
+          "nonNullRecords": 182139,
+          "coveragePct": 100.0,
+          "observedTypes": [
+            "str"
+          ]
+        },
+        "normalizedHeadword": {
+          "presentInRecords": 182139,
+          "nonNullRecords": 182139,
+          "coveragePct": 100.0,
+          "observedTypes": [
+            "str"
+          ]
+        },
+        "partOfSpeech": {
+          "presentInRecords": 182139,
+          "nonNullRecords": 182138,
+          "coveragePct": 100.0,
+          "observedTypes": [
+            "NoneType",
+            "str"
+          ]
+        },
+        "source": {
+          "presentInRecords": 182139,
+          "nonNullRecords": 182139,
+          "coveragePct": 100.0,
+          "observedTypes": [
+            "dict"
+          ]
+        },
+        "variants": {
+          "presentInRecords": 182139,
+          "nonNullRecords": 182139,
+          "coveragePct": 100.0,
+          "observedTypes": [
+            "list"
+          ]
+        }
+      },
+      "idPattern": "en:<headword>:<pos>[:<ordinal>] (+ en:thichhoc:meta)",
+      "posValueCount": 4,
+      "posDistribution": {
+        "noun": 133265,
+        "adjective": 26327,
+        "verb": 17330,
+        "adverb": 5216
+      }
+    },
+    "koreader": {
+      "totalRecords": 19538,
+      "lexicalRecords": 19538,
+      "creditRecords": 0,
+      "fields": {
+        "definitionEn": {
+          "presentInRecords": 19538,
+          "nonNullRecords": 19492,
+          "coveragePct": 99.76,
+          "observedTypes": [
+            "NoneType",
+            "str"
+          ]
+        },
+        "exampleEn": {
+          "presentInRecords": 19538,
+          "nonNullRecords": 0,
+          "coveragePct": 0.0,
+          "observedTypes": [
+            "NoneType"
+          ]
+        },
+        "exampleVi": {
+          "presentInRecords": 19538,
+          "nonNullRecords": 0,
+          "coveragePct": 0.0,
+          "observedTypes": [
+            "NoneType"
+          ]
+        },
+        "headword": {
+          "presentInRecords": 19538,
+          "nonNullRecords": 19538,
+          "coveragePct": 100.0,
+          "observedTypes": [
+            "str"
+          ]
+        },
+        "id": {
+          "presentInRecords": 19538,
+          "nonNullRecords": 19538,
+          "coveragePct": 100.0,
+          "observedTypes": [
+            "str"
+          ]
+        },
+        "ipa": {
+          "presentInRecords": 19538,
+          "nonNullRecords": 14243,
+          "coveragePct": 72.9,
+          "observedTypes": [
+            "NoneType",
+            "str"
+          ]
+        },
+        "level": {
+          "presentInRecords": 0,
+          "nonNullRecords": 0,
+          "coveragePct": 0.0,
+          "observedTypes": []
+        },
+        "meaningVi": {
+          "presentInRecords": 19538,
+          "nonNullRecords": 19538,
+          "coveragePct": 100.0,
+          "observedTypes": [
+            "str"
+          ]
+        },
+        "normalizedHeadword": {
+          "presentInRecords": 19538,
+          "nonNullRecords": 19538,
+          "coveragePct": 100.0,
+          "observedTypes": [
+            "str"
+          ]
+        },
+        "partOfSpeech": {
+          "presentInRecords": 19538,
+          "nonNullRecords": 19537,
+          "coveragePct": 99.99,
+          "observedTypes": [
+            "NoneType",
+            "str"
+          ]
+        },
+        "source": {
+          "presentInRecords": 19538,
+          "nonNullRecords": 19538,
+          "coveragePct": 100.0,
+          "observedTypes": [
+            "dict"
+          ]
+        },
+        "variants": {
+          "presentInRecords": 19538,
+          "nonNullRecords": 19538,
+          "coveragePct": 100.0,
+          "observedTypes": [
+            "list"
+          ]
+        }
+      },
+      "idPattern": "koreader-en-vi:<slug>:<pos>:<ordinal>",
+      "posValueCount": 16,
+      "posDistribution": {
+        "noun": 12267,
+        "proper_noun": 2382,
+        "verb": 2189,
+        "adjective": 1605,
+        "phrase": 324,
+        "adverb": 291,
+        "interjection": 143,
+        "preposition": 92,
+        "numeral": 60,
+        "prefix": 44,
+        "conjunction": 40,
+        "pronoun": 40,
+        "determiner": 31,
+        "suffix": 24,
+        "particle": 5,
+        "null": 1
+      }
+    }
+  },
+  "canonicalSchemaProposal": {
+    "lexicalEntryFile": "canonical-entries.jsonl",
+    "inflectionIndexFile": "canonical-inflections.jsonl",
+    "attributionFile": "ATTRIBUTION.json / ATTRIBUTION.md",
+    "lexicalEntryFields": {
+      "id": "string (deterministic LookEng sense ID)",
+      "headword": "string (display headword, NFC)",
+      "normalizedHeadword": "string (lowercase ASCII-apostrophe whitespace-collapsed key)",
+      "partOfSpeech": "string | null (normalized canonical POS)",
+      "originalPartOfSpeech": "string[] (source POS labels preserved)",
+      "senses": "CanonicalSense[] (meaningVi, definitionEn, examples[], sourceProvenance[], confidence?)",
+      "pronunciations": "CanonicalPronunciation[] (ipa, region?, sourceRepo, isSyntheticG2P?)",
+      "sourceRefs": "Array<{ repository, sourceId, license, confidence? }>",
+      "license": "CC BY-SA 4.0"
+    },
+    "inflectionEntryFields": {
+      "form": "string",
+      "normalizedForm": "string (lowercase lookup key)",
+      "targetHeadwords": "Array<{ normalizedHeadword, partOfSpeech?, sourceRepo, qualityTier }>"
+    }
+  }
+}

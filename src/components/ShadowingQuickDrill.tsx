@@ -13,6 +13,8 @@ import {
   SHADOWING_SENTENCES,
   SHADOWING_TOPICS,
 } from '../data/shadowing';
+import { db, markModuleItemLearned } from '../services/db';
+import { recordLearningActivity } from '../services/learningActivity';
 import {
   SHADOWING_SPEEDS,
   computeShadowingProgress,
@@ -82,11 +84,35 @@ export function ShadowingQuickDrill() {
   }, []);
 
   useEffect(() => {
+    let active = true;
+    void db.moduleProgress
+      .where('module')
+      .equals('shadowing')
+      .toArray()
+      .then((rows) => {
+        if (!active) return;
+        const next = new Set<string>();
+        for (const r of rows) {
+          if (r.completed && r.itemId.startsWith('drill:')) {
+            next.add(r.itemId.slice('drill:'.length));
+          }
+        }
+        setPracticedIds(next);
+      })
+      .catch(() => {
+        // Ignore storage unavailable errors
+      });
+    return () => {
+      active = false;
+    };
+  }, []);
+
+  useEffect(() => {
     const supported = isSpeechSynthesisSupported();
     setSpeechSupported(supported);
     if (!supported) {
       setSpeechNotice(
-        'Trình duyệt hiện tại không hỗ trợ phát giọng nói (Web Speech Synthesis). Bạn vẫn có thể đọc câu tiếng Anh, xem bản dịch và chuyển câu bình thường.'
+        'Trình duyệt hiện tại không hỗ trợ phát giọng nói (Web Speech Synthesis). Bạn vẫn có thể đọc câu tiếng Anh, xem bản dịch và tự đánh dấu "Đã luyện xong".'
       );
     }
     return () => {
@@ -100,6 +126,13 @@ export function ShadowingQuickDrill() {
       const next = new Set(prev);
       next.add(id);
       return next;
+    });
+    void markModuleItemLearned('shadowing', `drill:${id}`, true).catch(() => {});
+    const sentence = SHADOWING_SENTENCES.find((s) => s.id === id);
+    void recordLearningActivity({
+      activityType: 'shadowing_sentence',
+      dedupKey: `drill:${id}`,
+      label: sentence?.en.slice(0, 60) || id,
     });
   }, []);
 
@@ -117,7 +150,6 @@ export function ShadowingQuickDrill() {
 
       setSpeechSupported(true);
       setSpeechNotice(null);
-      markPracticed(currentSentence.id);
 
       try {
         window.speechSynthesis.cancel();
@@ -138,6 +170,7 @@ export function ShadowingQuickDrill() {
           if (activeUtteranceRef.current === utterance) {
             activeUtteranceRef.current = null;
             setIsSpeaking(false);
+            markPracticed(currentSentence.id);
           }
         };
         utterance.onerror = (event) => {
@@ -147,7 +180,7 @@ export function ShadowingQuickDrill() {
           const errCode = (event as SpeechSynthesisErrorEvent | undefined)?.error;
           if (errCode !== 'interrupted' && errCode !== 'canceled') {
             setSpeechNotice(
-              'Không thể phát âm thanh trên trình duyệt lúc này. Bạn có thể bấm Nghe lại hoặc tiếp tục tự đọc nhại theo câu.'
+              'Không thể phát âm thanh trên trình duyệt lúc này. Bạn có thể bấm Nghe lại hoặc tự đọc nhại theo câu.'
             );
           }
         };
@@ -180,7 +213,6 @@ export function ShadowingQuickDrill() {
   const handleNextSentence = () => {
     if (!currentSentence || filteredSentences.length === 0) return;
     stopSpeech();
-    markPracticed(currentSentence.id);
     setCurrentIndex((prev) => (prev + 1) % filteredSentences.length);
   };
 
@@ -318,6 +350,20 @@ export function ShadowingQuickDrill() {
             >
               <RotateCcw className="w-4 h-4 shrink-0" strokeWidth={1.75} />
               <span>Nghe lại</span>
+            </button>
+
+            <button
+              type="button"
+              onClick={() => markPracticed(currentSentence.id)}
+              aria-pressed={isCurrentPracticed}
+              className={`min-h-[46px] px-4 py-2.5 rounded-full text-sm font-bold inline-flex items-center justify-center gap-2 transition-colors whitespace-nowrap shrink-0 ${
+                isCurrentPracticed
+                  ? 'bg-[var(--matcha)] text-[var(--text)]'
+                  : 'app-surface-2 hover:bg-[var(--matcha)]/60 text-[var(--text)]'
+              }`}
+            >
+              <CheckCircle2 className="w-4 h-4 shrink-0" strokeWidth={1.75} />
+              <span>{isCurrentPracticed ? 'Đã luyện xong' : 'Xác nhận đã luyện'}</span>
             </button>
 
             <button

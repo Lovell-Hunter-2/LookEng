@@ -1,0 +1,407 @@
+[
+  {
+    "id": "en:example:n:01",
+    "headword": "example",
+    "normalizedHeadword": "example",
+    "partOfSpeech": "noun",
+    "meaningVi": "ví dụ; trường hợp điển hình",
+    "definitionEn": "an item of information that is typical of a class or group",
+    "exampleEn": null,
+    "exampleVi": null,
+    "ipa": "/ɪɡˈzæmpəl/",
+    "variants": [
+      "examples"
+    ],
+    "source": {
+      "repository": "thichhoc-dict",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "en:example:n:02",
+    "headword": "example",
+    "normalizedHeadword": "example",
+    "partOfSpeech": "noun",
+    "meaningVi": "tấm gương; hình mẫu",
+    "definitionEn": "a representative form or pattern",
+    "exampleEn": null,
+    "exampleVi": null,
+    "ipa": "/ɪɡˈzæmpəl/",
+    "variants": [
+      "examples"
+    ],
+    "source": {
+      "repository": "thichhoc-dict",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "en:example:n:03",
+    "headword": "example",
+    "normalizedHeadword": "example",
+    "partOfSpeech": "noun",
+    "meaningVi": "mẫu; kiểu mẫu",
+    "definitionEn": "something to be imitated",
+    "exampleEn": null,
+    "exampleVi": null,
+    "ipa": "/ɪɡˈzæmpəl/",
+    "variants": [
+      "examples"
+    ],
+    "source": {
+      "repository": "thichhoc-dict",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "en:run:n:01",
+    "headword": "run",
+    "normalizedHeadword": "run",
+    "partOfSpeech": "noun",
+    "meaningVi": "chạy (hành động)",
+    "definitionEn": "a score in baseball made by a runner touching all four bases safely",
+    "exampleEn": null,
+    "exampleVi": null,
+    "ipa": "/ɹʌn/",
+    "variants": [
+      "runs"
+    ],
+    "source": {
+      "repository": "thichhoc-dict",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "en:run:n:02",
+    "headword": "run",
+    "normalizedHeadword": "run",
+    "partOfSpeech": "noun",
+    "meaningVi": "lần thử, lần chạy thử",
+    "definitionEn": "the act of testing something",
+    "exampleEn": null,
+    "exampleVi": null,
+    "ipa": "/ɹʌn/",
+    "variants": [
+      "runs"
+    ],
+    "source": {
+      "repository": "thichhoc-dict",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "en:run:n:03",
+    "headword": "run",
+    "normalizedHeadword": "run",
+    "partOfSpeech": "noun",
+    "meaningVi": "điểm chạy (bóng chày)",
+    "definitionEn": "a race run on foot",
+    "exampleEn": null,
+    "exampleVi": null,
+    "ipa": "/ɹʌn/",
+    "variants": [
+      "runs"
+    ],
+    "source": {
+      "repository": "thichhoc-dict",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "en:run:v:01",
+    "headword": "run",
+    "normalizedHeadword": "run",
+    "partOfSpeech": "verb",
+    "meaningVi": "chạy; chạy bộ",
+    "definitionEn": "move fast by using one's feet, with one foot off the ground at any given time",
+    "exampleEn": null,
+    "exampleVi": null,
+    "ipa": "/ɹʌn/",
+    "variants": [
+      "ran",
+      "running",
+      "runs"
+    ],
+    "source": {
+      "repository": "thichhoc-dict",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "en:stop:n:01",
+    "headword": "stop",
+    "normalizedHeadword": "stop",
+    "partOfSpeech": "noun",
+    "meaningVi": "chặng dừng; điểm dừng chân",
+    "definitionEn": "the event of something ending",
+    "exampleEn": null,
+    "exampleVi": null,
+    "ipa": "/stɑp/",
+    "variants": [
+      "stops"
+    ],
+    "source": {
+      "repository": "thichhoc-dict",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "en:stop:n:02",
+    "headword": "stop",
+    "normalizedHeadword": "stop",
+    "partOfSpeech": "noun",
+    "meaningVi": "sự kết thúc; sự dừng lại",
+    "definitionEn": "the act of stopping something",
+    "exampleEn": null,
+    "exampleVi": null,
+    "ipa": "/stɑp/",
+    "variants": [
+      "stops"
+    ],
+    "source": {
+      "repository": "thichhoc-dict",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "en:stop:n:03",
+    "headword": "stop",
+    "normalizedHeadword": "stop",
+    "partOfSpeech": "noun",
+    "meaningVi": "sự ngăn chặn; sự chấm dứt",
+    "definitionEn": "a brief stay in the course of a journey",
+    "exampleEn": null,
+    "exampleVi": null,
+    "ipa": "/stɑp/",
+    "variants": [
+      "stops"
+    ],
+    "source": {
+      "repository": "thichhoc-dict",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "en:stop:v:01",
+    "headword": "stop",
+    "normalizedHeadword": "stop",
+    "partOfSpeech": "verb",
+    "meaningVi": "dừng lại; đỗ lại",
+    "definitionEn": "come to a halt, stop moving",
+    "exampleEn": null,
+    "exampleVi": null,
+    "ipa": "/stɑp/",
+    "variants": [
+      "stopped",
+      "stopping",
+      "stops"
+    ],
+    "source": {
+      "repository": "thichhoc-dict",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "en:goose:n",
+    "headword": "goose",
+    "normalizedHeadword": "goose",
+    "partOfSpeech": "noun",
+    "meaningVi": "ngỗng",
+    "definitionEn": null,
+    "exampleEn": null,
+    "exampleVi": null,
+    "ipa": "/ɡus/",
+    "variants": [
+      "geese"
+    ],
+    "source": {
+      "repository": "thichhoc-dict",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "en:goose:v:01",
+    "headword": "goose",
+    "normalizedHeadword": "goose",
+    "partOfSpeech": "verb",
+    "meaningVi": "véo mông",
+    "definitionEn": "pinch in the buttocks",
+    "exampleEn": null,
+    "exampleVi": null,
+    "ipa": "/ɡus/",
+    "variants": [
+      "goosed",
+      "gooses",
+      "goosing"
+    ],
+    "source": {
+      "repository": "thichhoc-dict",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "en:goose:v:02",
+    "headword": "goose",
+    "normalizedHeadword": "goose",
+    "partOfSpeech": "verb",
+    "meaningVi": "thúc giục, kích thích",
+    "definitionEn": "prod into action",
+    "exampleEn": null,
+    "exampleVi": null,
+    "ipa": "/ɡus/",
+    "variants": [
+      "goosed",
+      "gooses",
+      "goosing"
+    ],
+    "source": {
+      "repository": "thichhoc-dict",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "en:goose:v:03",
+    "headword": "goose",
+    "normalizedHeadword": "goose",
+    "partOfSpeech": "verb",
+    "meaningVi": "tăng ga (xe)",
+    "definitionEn": "give a spurt of fuel to",
+    "exampleEn": null,
+    "exampleVi": null,
+    "ipa": "/ɡus/",
+    "variants": [
+      "goosed",
+      "gooses",
+      "goosing"
+    ],
+    "source": {
+      "repository": "thichhoc-dict",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "en:criterion:n",
+    "headword": "criterion",
+    "normalizedHeadword": "criterion",
+    "partOfSpeech": "noun",
+    "meaningVi": "tiêu chuẩn",
+    "definitionEn": null,
+    "exampleEn": null,
+    "exampleVi": null,
+    "ipa": "/kɹaɪˈtɪɹiən/",
+    "variants": [
+      "criteria"
+    ],
+    "source": {
+      "repository": "thichhoc-dict",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "en:kb:n:01",
+    "headword": "kb",
+    "normalizedHeadword": "kb",
+    "partOfSpeech": "noun",
+    "meaningVi": "kilobyte (KB)",
+    "definitionEn": "a unit of information equal to 1000 bits",
+    "exampleEn": null,
+    "exampleVi": null,
+    "ipa": null,
+    "variants": [
+      "kbs"
+    ],
+    "source": {
+      "repository": "thichhoc-dict",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "en:kb:n:02",
+    "headword": "kb",
+    "normalizedHeadword": "kb",
+    "partOfSpeech": "noun",
+    "meaningVi": "kilobit (Kb)",
+    "definitionEn": "a unit of information equal to 1000 bytes",
+    "exampleEn": null,
+    "exampleVi": null,
+    "ipa": null,
+    "variants": [
+      "kbs"
+    ],
+    "source": {
+      "repository": "thichhoc-dict",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "en:kb:n:03",
+    "headword": "kb",
+    "normalizedHeadword": "kb",
+    "partOfSpeech": "noun",
+    "meaningVi": "kilobyte (kB)",
+    "definitionEn": "a unit of information equal to 1024 bytes",
+    "exampleEn": null,
+    "exampleVi": null,
+    "ipa": null,
+    "variants": [
+      "kbs"
+    ],
+    "source": {
+      "repository": "thichhoc-dict",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "en:kleptomania:n",
+    "headword": "kleptomania",
+    "normalizedHeadword": "kleptomania",
+    "partOfSpeech": "noun",
+    "meaningVi": "trộm cắp cưỡng bức",
+    "definitionEn": "an irresistible impulse to steal in the absence of any economic motive",
+    "exampleEn": null,
+    "exampleVi": null,
+    "ipa": null,
+    "variants": [],
+    "source": {
+      "repository": "thichhoc-dict",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "en:a_battery:n",
+    "headword": "a battery",
+    "normalizedHeadword": "a battery",
+    "partOfSpeech": "noun",
+    "meaningVi": "pin A, pin đốt nóng catốt",
+    "definitionEn": "the battery used to heat the filaments of a vacuum tube",
+    "exampleEn": null,
+    "exampleVi": null,
+    "ipa": "/ə ˈbætɚi/",
+    "variants": [
+      "a batteries"
+    ],
+    "source": {
+      "repository": "thichhoc-dict",
+      "license": "CC BY-SA 4.0"
+    }
+  },
+  {
+    "id": "en:thichhoc:meta",
+    "headword": "thichhoc",
+    "normalizedHeadword": "thichhoc",
+    "partOfSpeech": null,
+    "meaningVi": "Từ điển Anh–Việt thichhoc.com — từ điển mã nguồn mở, bản commit-4d6e92e (2026-12-02). Dữ liệu theo giấy phép CC BY-SA 4.0; nguồn gốc: WordNet 3.1 (Princeton), CMUdict (CMU), Wiktionary. Bản mới nhất, mã nguồn và nơi báo lỗi: https://github.com/thichhoc-org/thichhoc-dict",
+    "definitionEn": null,
+    "exampleEn": null,
+    "exampleVi": null,
+    "ipa": null,
+    "variants": [
+      "thichhoc-dict",
+      "thichhoc.com"
+    ],
+    "source": {
+      "repository": "thichhoc-dict",
+      "license": "CC BY-SA 4.0"
+    }
+  }
+]

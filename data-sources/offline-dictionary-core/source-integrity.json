@@ -1,0 +1,58 @@
+{
+  "verifiedPreBuild": true,
+  "verifiedPostBuild": true,
+  "includedSources": {
+    "thichhoc-dict": {
+      "entriesPath": "data-sources/thichhoc-dict/entries.jsonl",
+      "manifestPath": "data-sources/thichhoc-dict/manifest.json",
+      "sha256": "3868b9521a5d76a13b557400bcbb88957868db0ae7ac5be286c95ae1e15ee1c0",
+      "sha256Verified": true,
+      "recordCount": 182139,
+      "recordCountVerified": true,
+      "upstreamCommit": "4d6e92e8bcf8e3e762410c2b0a9f98fea8e62e5b",
+      "manifestLicense": "CC BY-SA 4.0"
+    },
+    "koreader-en-vi": {
+      "entriesPath": "data-sources/koreader-en-vi/entries.jsonl",
+      "manifestPath": "data-sources/koreader-en-vi/manifest.json",
+      "sha256": "d61e366793518e917e0b4e99f4fbc98dda8a2c9eba0ec39cd482141c80a76c2f",
+      "sha256Verified": true,
+      "recordCount": 19538,
+      "recordCountVerified": true,
+      "upstreamCommit": "9548d7e8e49414592e408b8575e3226f81d7cf77",
+      "manifestLicense": "CC BY-SA 4.0"
+    }
+  },
+  "excludedSourceVerifiedUntouched": {
+    "skypediacode-en-vi": {
+      "entriesPath": "data-sources/skypediacode-en-vi/entries.jsonl",
+      "manifestPath": "data-sources/skypediacode-en-vi/manifest.json",
+      "sha256": "2e55e57c8879465b2d0fa367e451a618a4be10a8aad91c354a5b215e2914852e",
+      "sha256Verified": true,
+      "recordCount": 171357,
+      "recordCountVerified": true,
+      "upstreamCommit": "1b702312fa422f0bf85a805c0e0cbc7dc2122237",
+      "manifestLicense": "CC-BY-SA-4.0"
+    }
+  },
+  "phase4aArtifactsVerifiedUntouched": {
+    "canonical-entries.jsonl": "c054ca19645b239ea262a2515d99b99afea58fdb6df3830dfbb3696107e617a1",
+    "canonical-inflections.jsonl": "ef14358dd9c9b85f280fc2290bc67c01ecc0e60fc5b2c38267ea91a3340d8d7b",
+    "quarantined-records.jsonl": "b6d2965e57ffb827c14c382d81e9acb920dadc464c3ccaee267c165941e074f3"
+  },
+  "thichhocUpstreamRejoin": {
+    "thichhocRawDir": "/tmp/thichhoc-dict/dict-en-vi/data/entries",
+    "thichhocRawStats": {
+      "shardFilesRead": 93,
+      "rawEntriesLoaded": 155139,
+      "duplicateRawIds": 0
+    },
+    "rejoinStats": {
+      "align:exact_senses_en": 67222,
+      "align:single_vi_single_gloss": 93544,
+      "align:unaligned_multi_gloss_or_multi_vi": 21372,
+      "matched": 182138,
+      "meta_unmatched": 1
+    }
+  }
+}

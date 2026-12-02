@@ -1,5 +1,5 @@
-import { useEffect, useMemo, useState } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useNavigate, useSearchParams } from 'react-router-dom';
 import {
   CheckCircle2,
   Layers,
@@ -21,18 +21,20 @@ import {
 } from '../data/grammar';
 import { aiGrammarTopic } from '../services/api';
 import {
-  addCardIfNotExists,
   clearWrongExercise,
   db,
   markModuleItemLearned,
   saveWrongExercise,
 } from '../services/db';
 import { checkGrammarExerciseAnswer } from '../services/grammarExercise';
+import { recordLearningActivity } from '../services/learningActivity';
+import { saveVocabularyEntry, type VocabSourceRefInput } from '../services/vocabFlow';
 import { useApp } from '../store/useApp';
-import type { GrammarContent, GrammarExercise } from '../types';
+import type { GrammarContent, GrammarExercise, StoryLevel } from '../types';
 
 export function GrammarPage() {
   const navigate = useNavigate();
+  const [searchParams, setSearchParams] = useSearchParams();
   const isOnline = useApp((s) => s.isOnline);
   const aiOrder = useApp((s) => s.aiOrder);
   const pushToast = useApp((s) => s.pushToast);
@@ -78,90 +80,118 @@ export function GrammarPage() {
     });
   }, [query, selectedCategory]);
 
-  const loadGrammarKey = async (
-    key: string,
-    title: string
-  ): Promise<{ content: GrammarContent | null; reason?: string }> => {
-    const staticLesson = getStaticGrammarLesson(key);
-    if (staticLesson) {
-      return { content: staticLesson };
-    }
-    const cached = await db.grammarCache.get(key);
-    if (cached) {
-      return { content: cached.content };
-    }
-    if (!navigator.onLine) {
-      return { content: null, reason: 'offline' };
-    }
-    const res = await aiGrammarTopic(title, aiOrder);
-    if (res.ok) {
-      const result: GrammarContent = { ...res.data, isAi: true };
-      await db.grammarCache.put({
-        topicId: key,
-        content: result,
-        cachedAt: Date.now(),
-      });
-      return { content: result };
-    }
-    return { content: null, reason: res.reason };
-  };
+  const loadGrammarKey = useCallback(
+    async (
+      key: string,
+      title: string
+    ): Promise<{ content: GrammarContent | null; reason?: string }> => {
+      const staticLesson = getStaticGrammarLesson(key);
+      if (staticLesson) {
+        return { content: staticLesson };
+      }
+      const cached = await db.grammarCache.get(key);
+      if (cached) {
+        return { content: cached.content };
+      }
+      if (!navigator.onLine) {
+        return { content: null, reason: 'offline' };
+      }
+      const res = await aiGrammarTopic(title, aiOrder);
+      if (res.ok) {
+        const result: GrammarContent = { ...res.data, isAi: true };
+        await db.grammarCache.put({
+          topicId: key,
+          content: result,
+          cachedAt: Date.now(),
+        });
+        return { content: result };
+      }
+      return { content: null, reason: res.reason };
+    },
+    [aiOrder]
+  );
 
-  const openTopic = async (id: number, title: string, extraId?: number) => {
-    const key = String(id);
-    setActiveKey(key);
-    setActiveTitle(title);
-    setSecondaryTopicId(extraId ?? null);
-    setSecondaryContent(null);
-    setContent(null);
-    setErrorMsg(null);
-    setExerciseInputs({});
-    setOrderIndices({});
-    setCheckedExercises({});
-    setLoading(true);
-    window.scrollTo({ top: 0, left: 0, behavior: 'auto' });
+  const openTopic = useCallback(
+    async (id: number, title: string, extraId?: number) => {
+      const key = String(id);
+      setActiveKey(key);
+      setActiveTitle(title);
+      setSecondaryTopicId(extraId ?? null);
+      setSecondaryContent(null);
+      setContent(null);
+      setErrorMsg(null);
+      setExerciseInputs({});
+      setOrderIndices({});
+      setCheckedExercises({});
+      setLoading(true);
+      setSearchParams({ topic: key }, { replace: true });
+      window.scrollTo({ top: 0, left: 0, behavior: 'auto' });
 
-    const main = await loadGrammarKey(key, title);
-    if (!main.content) {
-      if (!isOnline || main.reason === 'offline') {
-        setErrorMsg('Bạn đang offline và bài ngữ pháp này chưa được lưu trên máy.');
-      } else if (main.reason === 'not_configured') {
-        setErrorMsg(
-          'Chủ đề này chưa có dữ liệu offline và máy chủ chưa cấu hình AI API key (Gemini/Groq/OpenRouter) để tự động biên soạn.'
-        );
-      } else {
-        setErrorMsg('Không thể tải bài ngữ pháp lúc này. Vui lòng thử lại.');
+      const main = await loadGrammarKey(key, title);
+      if (!main.content) {
+        if (!isOnline || main.reason === 'offline') {
+          setErrorMsg('Bạn đang offline và bài ngữ pháp này chưa được lưu trên máy.');
+        } else if (main.reason === 'not_configured') {
+          setErrorMsg(
+            'Chủ đề này chưa có dữ liệu offline và máy chủ chưa cấu hình AI API key (Gemini/Groq/OpenRouter) để tự động biên soạn.'
+          );
+        } else {
+          setErrorMsg('Không thể tải bài ngữ pháp lúc này. Vui lòng thử lại.');
+        }
+        setLoading(false);
+        return;
+      }
+      setContent(main.content);
+
+      if (extraId !== undefined) {
+        const extraMeta = TOPICS.find((t) => t.id === extraId);
+        const extra = await loadGrammarKey(String(extraId), extraMeta?.title || title);
+        if (extra.content) setSecondaryContent(extra.content);
       }
       setLoading(false);
+    },
+    [isOnline, loadGrammarKey, setSearchParams]
+  );
+
+  const openCorePattern = useCallback(
+    async (coreId: string, title: string) => {
+      setActiveKey(coreId);
+      setActiveTitle(title);
+      setSecondaryTopicId(null);
+      setSecondaryContent(null);
+      setErrorMsg(null);
+      setExerciseInputs({});
+      setOrderIndices({});
+      setCheckedExercises({});
+      setLoading(true);
+      setSearchParams({ topic: coreId }, { replace: true });
+      const data = getStaticGrammarLesson(coreId);
+      if (data) {
+        setContent(data);
+      } else {
+        setErrorMsg('Không tìm thấy nội dung mẫu câu.');
+      }
+      setLoading(false);
+    },
+    [setSearchParams]
+  );
+
+  useEffect(() => {
+    const topicParam = searchParams.get('topic');
+    if (!topicParam || topicParam === activeKey) return;
+    if (topicParam.startsWith('core-')) {
+      const pattern = SENTENCE_PATTERNS.find((p) => p.coreId === topicParam);
+      void openCorePattern(topicParam, pattern?.title || topicParam);
       return;
     }
-    setContent(main.content);
-
-    if (extraId !== undefined) {
-      const extraMeta = TOPICS.find((t) => t.id === extraId);
-      const extra = await loadGrammarKey(String(extraId), extraMeta?.title || title);
-      if (extra.content) setSecondaryContent(extra.content);
+    const num = Number(topicParam);
+    if (!Number.isNaN(num)) {
+      const meta = TOPICS.find((t) => t.id === num);
+      if (meta) {
+        void openTopic(meta.id, meta.title);
+      }
     }
-    setLoading(false);
-  };
-
-  const openCorePattern = async (coreId: string, title: string) => {
-    setActiveKey(coreId);
-    setActiveTitle(title);
-    setSecondaryTopicId(null);
-    setSecondaryContent(null);
-    setErrorMsg(null);
-    setExerciseInputs({});
-    setOrderIndices({});
-    setCheckedExercises({});
-    setLoading(true);
-    const data = getStaticGrammarLesson(coreId);
-    if (data) {
-      setContent(data);
-    } else {
-      setErrorMsg('Không tìm thấy nội dung mẫu câu.');
-    }
-    setLoading(false);
-  };
+  }, [searchParams, activeKey, openCorePattern, openTopic]);
 
   const handleOpenPattern = (p: SentencePatternMeta) => {
     if (p.route) {
@@ -184,6 +214,11 @@ export function GrammarPage() {
     if (!activeKey) return;
     await db.grammarRead.put({ topicId: activeKey, readAt: Date.now() });
     await markModuleItemLearned('grammar', activeKey, true);
+    void recordLearningActivity({
+      activityType: 'grammar_learn',
+      dedupKey: `read:${activeKey}`,
+      label: activeTitle || activeKey,
+    });
     await loadReadFlags();
     pushToast('Đã đánh dấu đã đọc', 'success');
   };
@@ -202,6 +237,11 @@ export function GrammarPage() {
     const isCorrect = checkGrammarExerciseAnswer(ex, userValue);
     if (isCorrect) {
       await clearWrongExercise(ex.id);
+      void recordLearningActivity({
+        activityType: 'grammar_learn',
+        dedupKey: `ex:${ex.id}`,
+        label: activeTitle || ex.question.slice(0, 60),
+      });
     } else if (activeKey) {
       await saveWrongExercise({
         module: 'grammar',
@@ -233,23 +273,44 @@ export function GrammarPage() {
     });
   };
 
+  const grammarSourceRef: VocabSourceRefInput | undefined = activeKey
+    ? {
+        kind: 'grammar',
+        sourceId: activeKey,
+        label: `Ngữ pháp: ${activeTitle || activeKey}`,
+        route: `/grammar?topic=${encodeURIComponent(activeKey)}`,
+      }
+    : undefined;
+
   const handleAddExamplesToReview = async () => {
     if (!content) return;
     let added = 0;
     const allSections = [...content.sections, ...(secondaryContent?.sections || [])];
+    const validLevels = new Set<StoryLevel>(['A2', 'A2+', 'B1', 'B2', 'C1']);
+    const levelHint = content.level && validLevels.has(content.level as StoryLevel)
+      ? (content.level as StoryLevel)
+      : undefined;
+
     for (const sec of allSections) {
       for (const ex of sec.examples) {
-        const res = await addCardIfNotExists({
-          cardKey: `grammar:${activeKey}:${ex.en.slice(0, 60)}`,
-          front: ex.en,
-          back: ex.vi,
-          source: `Ngữ pháp: ${activeTitle}`,
+        const { action } = await saveVocabularyEntry({
+          term: ex.en,
+          type: 'expression',
+          meaningVi: ex.vi,
+          exampleEn: ex.en,
+          exampleVi: ex.vi,
+          level: levelHint,
+          topic: activeTitle || 'Ngữ pháp',
+          sourceRef: grammarSourceRef,
+          legacyCardKey: `grammar:${activeKey}:${ex.en.slice(0, 60)}`,
         });
-        if (res === 'added') added += 1;
+        if (action === 'created') added += 1;
       }
     }
     pushToast(
-      added > 0 ? `Đã thêm ${added} ví dụ vào Ôn tập` : 'Các ví dụ này đã có trong Ôn tập',
+      added > 0
+        ? `Đã lưu ${added} ví dụ vào Kho từ & Ôn tập`
+        : 'Các ví dụ này đã có trong Kho từ & Ôn tập',
       'success'
     );
   };
@@ -314,7 +375,11 @@ export function GrammarPage() {
                 {sec.examples.map((ex, ei) => (
                   <div key={ei} className="p-3 rounded-[16px] app-surface-2 text-sm">
                     <p className="font-semibold">
-                      <ClickableEnglishText text={ex.en} sourceLabel="Ngữ pháp" />
+                      <ClickableEnglishText
+                        text={ex.en}
+                        sourceLabel="Ngữ pháp"
+                        sourceRef={grammarSourceRef}
+                      />
                     </p>
                     <p className="text-[var(--text-muted)]">{ex.vi}</p>
                   </div>
@@ -559,7 +624,10 @@ export function GrammarPage() {
       <div className="mx-auto w-full max-w-[780px] space-y-5">
         <button
           type="button"
-          onClick={() => setActiveKey(null)}
+          onClick={() => {
+            setActiveKey(null);
+            setSearchParams({});
+          }}
           className="inline-flex items-center gap-2 px-4 py-2 rounded-full app-surface-2 hover:bg-[var(--primary)]/30 text-sm font-semibold"
         >
           <ArrowLeft className="w-4 h-4" strokeWidth={1.75} />

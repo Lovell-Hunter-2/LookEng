@@ -1,0 +1,456 @@
+[
+  {
+    "id": "skypedia-en-vi:hello:interjection:01",
+    "headword": "hello",
+    "normalizedHeadword": "hello",
+    "partOfSpeech": "interjection",
+    "level": null,
+    "meaningVi": "Chào anh!, chào chị!",
+    "definitionEn": null,
+    "exampleEn": "Hello, can you help me find this book?",
+    "exampleVi": null,
+    "ipa": "/həˈləʊ/",
+    "variants": [],
+    "source": {
+      "repository": "skypediacode/english-vietnamese-dictionary",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "skypedia-en-vi:hello:interjection:02",
+    "headword": "hello",
+    "normalizedHeadword": "hello",
+    "partOfSpeech": "interjection",
+    "level": null,
+    "meaningVi": "A lô (trên điện thoại).",
+    "definitionEn": null,
+    "exampleEn": "Hello, I can hear you clearly now.",
+    "exampleVi": null,
+    "ipa": "/həˈləʊ/",
+    "variants": [],
+    "source": {
+      "repository": "skypediacode/english-vietnamese-dictionary",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "skypedia-en-vi:hello:interjection:03",
+    "headword": "hello",
+    "normalizedHeadword": "hello",
+    "partOfSpeech": "interjection",
+    "level": null,
+    "meaningVi": "Này, này.",
+    "definitionEn": null,
+    "exampleEn": "Hello, wait for me by the gate.",
+    "exampleVi": null,
+    "ipa": "/həˈləʊ/",
+    "variants": [],
+    "source": {
+      "repository": "skypediacode/english-vietnamese-dictionary",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "skypedia-en-vi:example:noun:01",
+    "headword": "example",
+    "normalizedHeadword": "example",
+    "partOfSpeech": "noun",
+    "level": null,
+    "meaningVi": "Thí dụ, ví dụ.",
+    "definitionEn": null,
+    "exampleEn": "This picture is a good example.",
+    "exampleVi": null,
+    "ipa": "/ɪɡˈzɑːmpl/",
+    "variants": [],
+    "source": {
+      "repository": "skypediacode/english-vietnamese-dictionary",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "skypedia-en-vi:example:noun:02",
+    "headword": "example",
+    "normalizedHeadword": "example",
+    "partOfSpeech": "noun",
+    "level": null,
+    "meaningVi": "Mẫu, gương mẫu, gương.",
+    "definitionEn": null,
+    "exampleEn": "You should set a good example for children.",
+    "exampleVi": null,
+    "ipa": "/ɪɡˈzɑːmpl/",
+    "variants": [],
+    "source": {
+      "repository": "skypediacode/english-vietnamese-dictionary",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "skypedia-en-vi:example:noun:03",
+    "headword": "example",
+    "normalizedHeadword": "example",
+    "partOfSpeech": "noun",
+    "level": null,
+    "meaningVi": "Cái để làm gương.",
+    "definitionEn": null,
+    "exampleEn": "The teacher gave him a stern example.",
+    "exampleVi": null,
+    "ipa": "/ɪɡˈzɑːmpl/",
+    "variants": [],
+    "source": {
+      "repository": "skypediacode/english-vietnamese-dictionary",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "skypedia-en-vi:run:noun:01",
+    "headword": "run",
+    "normalizedHeadword": "run",
+    "partOfSpeech": "noun",
+    "level": null,
+    "meaningVi": "Sự chạy.",
+    "definitionEn": null,
+    "exampleEn": "They finished the race at a run.",
+    "exampleVi": null,
+    "ipa": "/rʌn/",
+    "variants": [],
+    "source": {
+      "repository": "skypediacode/english-vietnamese-dictionary",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "skypedia-en-vi:run:noun:02",
+    "headword": "run",
+    "normalizedHeadword": "run",
+    "partOfSpeech": "noun",
+    "level": null,
+    "meaningVi": "Cuộc hành trình ngắn, cuộc đi tham quan ngắn; cuộc đi dạo, cuộc đi chơi.",
+    "definitionEn": null,
+    "exampleEn": "We took a quick run to town.",
+    "exampleVi": null,
+    "ipa": "/rʌn/",
+    "variants": [],
+    "source": {
+      "repository": "skypediacode/english-vietnamese-dictionary",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "skypedia-en-vi:run:noun:03",
+    "headword": "run",
+    "normalizedHeadword": "run",
+    "partOfSpeech": "noun",
+    "level": null,
+    "meaningVi": "Chuyến đi; quãng đường đi (xe lửa, tàu thuỷ...).",
+    "definitionEn": null,
+    "exampleEn": "It is a short run to our house.",
+    "exampleVi": null,
+    "ipa": "/rʌn/",
+    "variants": [],
+    "source": {
+      "repository": "skypediacode/english-vietnamese-dictionary",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "skypedia-en-vi:make-up:verb:01",
+    "headword": "make up",
+    "normalizedHeadword": "make up",
+    "partOfSpeech": "verb",
+    "level": null,
+    "meaningVi": "Làm hòa.",
+    "definitionEn": null,
+    "exampleEn": "They are always arguing, but they make up again very quickly.",
+    "exampleVi": null,
+    "ipa": "/mˌeɪk ˈʌp/",
+    "variants": [],
+    "source": {
+      "repository": "skypediacode/english-vietnamese-dictionary",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "skypedia-en-vi:make-up:verb:02",
+    "headword": "make up",
+    "normalizedHeadword": "make up",
+    "partOfSpeech": "verb",
+    "level": null,
+    "meaningVi": "Trang điểm.",
+    "definitionEn": null,
+    "exampleEn": "She went to the bathroom to make her face up.",
+    "exampleVi": null,
+    "ipa": "/mˌeɪk ˈʌp/",
+    "variants": [],
+    "source": {
+      "repository": "skypediacode/english-vietnamese-dictionary",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "skypedia-en-vi:make-up:verb:03",
+    "headword": "make up",
+    "normalizedHeadword": "make up",
+    "partOfSpeech": "verb",
+    "level": null,
+    "meaningVi": "Bịa ra một câu chuyện.",
+    "definitionEn": null,
+    "exampleEn": "They made up an excuse for being late.",
+    "exampleVi": null,
+    "ipa": "/mˌeɪk ˈʌp/",
+    "variants": [],
+    "source": {
+      "repository": "skypediacode/english-vietnamese-dictionary",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "skypedia-en-vi:kick-the-bucket:verb:01",
+    "headword": "kick the bucket",
+    "normalizedHeadword": "kick the bucket",
+    "partOfSpeech": "verb",
+    "level": null,
+    "meaningVi": "(thành ngữ, uyển ngữ, thông tục, hài hước) bán muối, ngắm gà khỏa thân, chết, từ trần, tạ thế, qua đời.",
+    "definitionEn": null,
+    "exampleEn": "They kick the bucket the data carefully.",
+    "exampleVi": null,
+    "ipa": "/ˈkɪk ðə ˈbʌkɪt/",
+    "variants": [],
+    "source": {
+      "repository": "skypediacode/english-vietnamese-dictionary",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "skypedia-en-vi:kick-the-bucket:verb:02",
+    "headword": "kick the bucket",
+    "normalizedHeadword": "kick the bucket",
+    "partOfSpeech": "verb",
+    "level": null,
+    "meaningVi": "(thành ngữ, thông tục, máy móc) Hư hỏng/hỏng hóc đến mức không thể sửa chữa được.",
+    "definitionEn": null,
+    "exampleEn": "He learned to kick the bucket the tool.",
+    "exampleVi": null,
+    "ipa": "/ˈkɪk ðə ˈbʌkɪt/",
+    "variants": [],
+    "source": {
+      "repository": "skypediacode/english-vietnamese-dictionary",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "skypedia-en-vi:quantum:noun:01",
+    "headword": "quantum",
+    "normalizedHeadword": "quantum",
+    "partOfSpeech": "noun",
+    "level": null,
+    "meaningVi": "Phần, mức, ngạch; lượng, định lượng.",
+    "definitionEn": null,
+    "exampleEn": "They need to fix the quantum of damages now.",
+    "exampleVi": null,
+    "ipa": "/ˈkwɒntəm/",
+    "variants": [],
+    "source": {
+      "repository": "skypediacode/english-vietnamese-dictionary",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "skypedia-en-vi:quantum:noun:02",
+    "headword": "quantum",
+    "normalizedHeadword": "quantum",
+    "partOfSpeech": "noun",
+    "level": null,
+    "meaningVi": "Lượng tử.",
+    "definitionEn": "A discrete amount of a physical quantity, such as the energy carried by one photon of a given frequency.",
+    "exampleEn": "The quantum of light is a photon, a central idea in quantum physics.",
+    "exampleVi": null,
+    "ipa": "/ˈkwɒntəm/",
+    "variants": [],
+    "source": {
+      "repository": "skypediacode/english-vietnamese-dictionary",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "skypedia-en-vi:quantum:noun:03",
+    "headword": "quantum",
+    "normalizedHeadword": "quantum",
+    "partOfSpeech": "noun",
+    "level": null,
+    "meaningVi": "(vật lý) (thuộc) lượng tử.",
+    "definitionEn": null,
+    "exampleEn": "Quantum theory explains many complex behaviors of matter.",
+    "exampleVi": null,
+    "ipa": "/ˈkwɒntəm/",
+    "variants": [],
+    "source": {
+      "repository": "skypediacode/english-vietnamese-dictionary",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "skypedia-en-vi:proton:noun:01",
+    "headword": "proton",
+    "normalizedHeadword": "proton",
+    "partOfSpeech": "noun",
+    "level": null,
+    "meaningVi": "Một loại hạt tổ hợp, một thành phần cấu tạo hạt nhân nguyên tử. Bản thân hạt này được tạo thành từ 3 hạt quark (2 quark lên và 1 quark xuống), vì vậy mang điện tích +1e hay +1.602×10⁻¹⁹ C. Khối lượng 1,6726×10⁻²⁷ kg.",
+    "definitionEn": null,
+    "exampleEn": "A hydrogen atom has one proton and one electron.",
+    "exampleVi": null,
+    "ipa": "/ˈprəʊtɒn/",
+    "variants": [],
+    "source": {
+      "repository": "skypediacode/english-vietnamese-dictionary",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "skypedia-en-vi:april:noun:01",
+    "headword": "april",
+    "normalizedHeadword": "april",
+    "partOfSpeech": "noun",
+    "level": null,
+    "meaningVi": "Tháng tư.",
+    "definitionEn": null,
+    "exampleEn": "We will travel in April.",
+    "exampleVi": null,
+    "ipa": "/ˈeɪprɪl/",
+    "variants": [
+      "April"
+    ],
+    "source": {
+      "repository": "skypediacode/english-vietnamese-dictionary",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "skypedia-en-vi:april:noun:02",
+    "headword": "april",
+    "normalizedHeadword": "april",
+    "partOfSpeech": "noun",
+    "level": null,
+    "meaningVi": "Một tên dành cho nữ từ tên tháng [in turn từ tiếng Anh]; được sử dụng từ đầu thế kỷ 20.",
+    "definitionEn": null,
+    "exampleEn": "April is a bright name for her.",
+    "exampleVi": null,
+    "ipa": "/ˈeɪprɪl/",
+    "variants": [
+      "April"
+    ],
+    "source": {
+      "repository": "skypediacode/english-vietnamese-dictionary",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "skypedia-en-vi:april:noun:03",
+    "headword": "april",
+    "normalizedHeadword": "april",
+    "partOfSpeech": "noun",
+    "level": null,
+    "meaningVi": "Tên một họ.",
+    "definitionEn": null,
+    "exampleEn": "The april family bought a farm.",
+    "exampleVi": null,
+    "ipa": "/ˈeɪprɪl/",
+    "variants": [
+      "April"
+    ],
+    "source": {
+      "repository": "skypediacode/english-vietnamese-dictionary",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "skypedia-en-vi:sunday:noun:01",
+    "headword": "sunday",
+    "normalizedHeadword": "sunday",
+    "partOfSpeech": "noun",
+    "level": null,
+    "meaningVi": "Ngày chủ nhật.",
+    "definitionEn": null,
+    "exampleEn": "We visit our grandparents every Sunday.",
+    "exampleVi": null,
+    "ipa": "/ˈsʌndeɪ/",
+    "variants": [
+      "Sunday"
+    ],
+    "source": {
+      "repository": "skypediacode/english-vietnamese-dictionary",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "skypedia-en-vi:sunday:noun:02",
+    "headword": "sunday",
+    "normalizedHeadword": "sunday",
+    "partOfSpeech": "noun",
+    "level": null,
+    "meaningVi": "(thuộc) chủ nhật.",
+    "definitionEn": null,
+    "exampleEn": "Wear your sunday best to the party.",
+    "exampleVi": null,
+    "ipa": "/ˈsʌndeɪ/",
+    "variants": [
+      "Sunday"
+    ],
+    "source": {
+      "repository": "skypediacode/english-vietnamese-dictionary",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "skypedia-en-vi:sunday:proper_noun:01",
+    "headword": "sunday",
+    "normalizedHeadword": "sunday",
+    "partOfSpeech": "proper_noun",
+    "level": null,
+    "meaningVi": "Chủ Nhật",
+    "definitionEn": null,
+    "exampleEn": "We usually eat dinner together on Sunday.",
+    "exampleVi": null,
+    "ipa": "/ˈsʌndeɪ/",
+    "variants": [
+      "Sunday"
+    ],
+    "source": {
+      "repository": "skypediacode/english-vietnamese-dictionary",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "skypedia-en-vi:64-bit:adjective:01",
+    "headword": "64-bit",
+    "normalizedHeadword": "64-bit",
+    "partOfSpeech": "adjective",
+    "level": null,
+    "meaningVi": "Dùng để mô tả cấp độ thiết kế của CPU như là trong các kiểu thiết kế mói của hãng Intel kiểu thiết kế Itanium có thể dùng 64-bit cho bus dữ liệu, với 64-bit hay 32-bit các đường dữ liệu. Các chíp hỗ trợ 64-bit thường có thêm kiến trúc song lõi (dual core).",
+    "definitionEn": null,
+    "exampleEn": "The 64-bit option was chosen.",
+    "exampleVi": null,
+    "ipa": "/ˈsɪkstiˌfɔr ˌbɪt/",
+    "variants": [],
+    "source": {
+      "repository": "skypediacode/english-vietnamese-dictionary",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
+  {
+    "id": "skypedia-en-vi:64-bit:adjective:02",
+    "headword": "64-bit",
+    "normalizedHeadword": "64-bit",
+    "partOfSpeech": "adjective",
+    "level": null,
+    "meaningVi": "Đối với các bộ điều hợp hình, độ rộng của đường dữ liệu cũng thường xác định số lượng tối đa các màu mà bộ điều hợp này có thể hiển thị. Một số bộ điều hợp hình (video adapter) mới có khả năng hỗ trợ 64-bit được chia thành hai nhóm mỗi nhóm hiển thị được 2³² màu.",
+    "definitionEn": null,
+    "exampleEn": "The 64-bit option was chosen.",
+    "exampleVi": null,
+    "ipa": "/ˈsɪkstiˌfɔr ˌbɪt/",
+    "variants": [],
+    "source": {
+      "repository": "skypediacode/english-vietnamese-dictionary",
+      "license": "CC-BY-SA-4.0"
+    }
+  }
+]

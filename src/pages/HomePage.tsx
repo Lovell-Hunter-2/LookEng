@@ -2,6 +2,7 @@ import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useNavigate, useSearchParams } from 'react-router-dom';
 import {
   ArrowRight,
+  Check,
   Clock,
   Languages,
   Layers,
@@ -12,11 +13,14 @@ import {
 } from 'lucide-react';
 import { ClickableEnglishText } from '../components/ClickableEnglishText';
 import { DictionaryResult } from '../components/DictionaryResult';
+import { LearningHeatmapCard } from '../components/LearningHeatmapCard';
 import { STATIC_QUOTES } from '../data/expressions';
-import { db } from '../services/db';
-import { getDailyQuote } from '../services/quotes';
+import { db, markModuleItemLearned } from '../services/db';
+import { recordLearningActivity } from '../services/learningActivity';
+import { QUOTE_CATEGORY_VI_MAP, getDailyQuote } from '../services/quotes';
 import { detectInputType } from '../services/smartDictionary';
 import { buildLocalTranslationMap } from '../services/storyPopoverUtils';
+import { computeVocabDashboardStats, getAllVocabEntries } from '../services/vocabFlow';
 import { getSuggestions, loadWordIndex } from '../services/wordIndex';
 import { useApp } from '../store/useApp';
 
@@ -56,6 +60,8 @@ export function HomePage() {
   const [recentWords, setRecentWords] = useState<string[]>([]);
   const [dueCount, setDueCount] = useState(0);
   const [favCount, setFavCount] = useState(0);
+  const [dailyQuoteLearned, setDailyQuoteLearned] = useState(false);
+  const pushToast = useApp((s) => s.pushToast);
 
   const inputRef = useRef<HTMLInputElement>(null);
   const dropdownRef = useRef<HTMLDivElement>(null);
@@ -90,7 +96,14 @@ export function HomePage() {
   }, [searchParams, setDictInputDraft]);
 
   const loadDashboardStats = async () => {
-    const hist = await db.history.orderBy('searchedAt').reverse().limit(30).toArray();
+    const [hist, vocabEntries, statsRows, favs, quoteDone] = await Promise.all([
+      db.history.orderBy('searchedAt').reverse().limit(30).toArray(),
+      getAllVocabEntries(),
+      db.stats.toArray(),
+      db.favorites.where('type').equals('word').count(),
+      dailyQuote ? db.moduleProgress.get(`quote:${dailyQuote.id}`) : Promise.resolve(undefined),
+    ]);
+
     const seen = new Set<string>();
     const words: string[] = [];
     for (const h of hist) {
@@ -103,17 +116,34 @@ export function HomePage() {
     }
     setRecentWords(words);
 
-    const now = Date.now();
-    const due = await db.cards.where('dueAt').belowOrEqual(now).count();
-    setDueCount(due);
-
-    const favs = await db.favorites.where('type').equals('word').count();
-    setFavCount(favs);
+    const activeDays = statsRows.filter((s) => s.reviewed > 0).map((s) => s.day);
+    const vocabStats = computeVocabDashboardStats(vocabEntries, activeDays);
+    setDueCount(vocabStats.dueCount);
+    setFavCount(Math.max(vocabStats.favoriteCount, favs));
+    setDailyQuoteLearned(Boolean(quoteDone?.completed));
   };
 
   useEffect(() => {
     void loadDashboardStats();
-  }, [activeWord]);
+  }, [activeWord, dailyQuote?.id]);
+
+  const handleToggleDailyQuoteLearned = async () => {
+    if (!dailyQuote) return;
+    const nextCompleted = !dailyQuoteLearned;
+    await markModuleItemLearned('quote', dailyQuote.id, nextCompleted);
+    if (nextCompleted) {
+      await recordLearningActivity({
+        activityType: 'quote_learn',
+        dedupKey: dailyQuote.id,
+        label: dailyQuote.en.slice(0, 60),
+      });
+    }
+    setDailyQuoteLearned(nextCompleted);
+    pushToast(
+      nextCompleted ? 'Đã ghi nhận học Câu nói hôm nay' : 'Đã bỏ đánh dấu câu nói hôm nay',
+      nextCompleted ? 'success' : 'info'
+    );
+  };
 
   // Global "/" shortcut focuses search on desktop, Esc clears
   useEffect(() => {
@@ -223,6 +253,9 @@ export function HomePage() {
             </div>
           </div>
         </div>
+
+        {/* Learning Activity Heatmap directly below the greeting banner */}
+        <LearningHeatmapCard />
 
         {/* Search Field + Autocomplete */}
         <div className="relative" ref={dropdownRef}>
@@ -413,19 +446,46 @@ export function HomePage() {
                       text={dailyQuote.en}
                       localTranslations={dailyQuoteVocabMap}
                       sourceLabel="Câu nói hôm nay"
+                      sourceRef={{
+                        kind: 'quote',
+                        sourceId: dailyQuote.id,
+                        label: `Danh ngôn: ${dailyQuote.author}`,
+                        contextSnippet: dailyQuote.en.slice(0, 180),
+                        route: `/quotes?tab=quotes&q=${encodeURIComponent(dailyQuote.en.slice(0, 60))}`,
+                      }}
                     />
                     &rdquo;
                   </p>
-                  <p className="text-xs font-medium">— {dailyQuote.author}</p>
+                  <p className="text-xs font-medium">
+                    — {dailyQuote.author}
+                    {dailyQuote.category ? ` · ${QUOTE_CATEGORY_VI_MAP[dailyQuote.category]}` : ''}
+                  </p>
                 </div>
               ) : null}
             </div>
-            <Link
-              to="/quotes"
-              className="relative z-10 self-start text-xs font-bold text-[var(--text)] hover:underline inline-flex items-center gap-1"
-            >
-              Mở Danh ngôn <ArrowRight className="w-3.5 h-3.5" strokeWidth={1.75} />
-            </Link>
+            <div className="relative z-10 flex flex-wrap items-center justify-between gap-2">
+              {dailyQuote && (
+                <button
+                  type="button"
+                  onClick={() => void handleToggleDailyQuoteLearned()}
+                  aria-pressed={dailyQuoteLearned}
+                  className={`px-3 py-1.5 rounded-full border border-[var(--border)] text-xs font-bold inline-flex items-center gap-1 transition-colors ${
+                    dailyQuoteLearned
+                      ? 'bg-[var(--matcha)] text-[var(--text)]'
+                      : 'bg-[var(--surface)]/90 hover:bg-[var(--matcha)] text-[var(--text)]'
+                  }`}
+                >
+                  <Check className="w-3.5 h-3.5" strokeWidth={2} />
+                  <span>{dailyQuoteLearned ? 'Đã học câu này' : 'Đã học'}</span>
+                </button>
+              )}
+              <Link
+                to="/quotes"
+                className="text-xs font-bold text-[var(--text)] hover:underline inline-flex items-center gap-1"
+              >
+                Mở Danh ngôn <ArrowRight className="w-3.5 h-3.5" strokeWidth={1.75} />
+              </Link>
+            </div>
           </div>
 
           {/* 3. Ôn tập hôm nay (--lavender) */}

@@ -9,16 +9,18 @@ import type {
   ShadowingSentence,
   ShadowingTopic,
 } from '../data/shadowing';
-import type { LocalWordTranslation } from '../types';
+import type { LocalWordTranslation, PhraseEntry } from '../types';
 
-export type ShadowingSpeed = 0.7 | 0.85 | 1;
+export type ShadowingSpeed = 0.7 | 0.85 | 1 | 1.15;
 export type ShadowingTopicFilter = 'Tất cả' | ShadowingTopic;
 export type ShadowingLevelFilter = 'all' | ShadowingLevel;
 
 export type ShadowingScriptLevelFilter = 'all' | ShadowingScriptLevel;
 export type ShadowingScriptCategoryFilter = 'all' | ShadowingCategory;
+export type ShadowingScriptStatusFilter = 'all' | 'todo' | 'completed';
+export type ShadowingLearningMode = 'listen' | 'read' | 'shadow' | 'review';
 
-export const SHADOWING_SPEEDS: ShadowingSpeed[] = [0.7, 0.85, 1];
+export const SHADOWING_SPEEDS: ShadowingSpeed[] = [0.7, 0.85, 1, 1.15];
 
 export function countEnglishWords(text: string): number {
   const trimmed = text.trim();
@@ -95,16 +97,32 @@ export function formatDurationLabel(durationSec: number): string {
   return `~${mins} phút ${String(secs).padStart(2, '0')} giây`;
 }
 
+export interface FilterShadowingScriptsOptions {
+  completedIds?: ReadonlySet<string>;
+  statusFilter?: ShadowingScriptStatusFilter;
+}
+
 export function filterShadowingScripts(
   scripts: ShadowingScript[],
   levelFilter: ShadowingScriptLevelFilter,
   categoryFilter: ShadowingScriptCategoryFilter,
-  query: string
+  query: string,
+  options?: FilterShadowingScriptsOptions
 ): ShadowingScript[] {
   const normalizedQuery = query.trim().toLowerCase();
+  const statusFilter = options?.statusFilter ?? 'all';
+  const completedIds = options?.completedIds;
+
   return scripts.filter((item) => {
     if (levelFilter !== 'all' && item.level !== levelFilter) return false;
     if (categoryFilter !== 'all' && item.category !== categoryFilter) return false;
+
+    if (statusFilter !== 'all' && completedIds) {
+      const done = completedIds.has(item.id);
+      if (statusFilter === 'completed' && !done) return false;
+      if (statusFilter === 'todo' && done) return false;
+    }
+
     if (!normalizedQuery) return true;
     const haystack = [
       item.title,
@@ -160,41 +178,166 @@ export interface MinimalSpeechVoice {
   localService?: boolean;
 }
 
-export function selectVoiceForAccent<T extends MinimalSpeechVoice>(
+export type VoiceMatchQuality = 'exact' | 'generic-english' | 'none';
+
+export interface VoiceAccentInspection<T extends MinimalSpeechVoice> {
+  voice: T | null;
+  quality: VoiceMatchQuality;
+  targetLang: 'en-GB' | 'en-US';
+  requestedLabel: string;
+}
+
+function getPreferredHintsForAccent(accent: ShadowingAccent): string[] {
+  return accent === 'uk'
+    ? ['daniel', 'kate', 'serena', 'martha', 'arthur', 'oliver', 'libby', 'sonia', 'ryan', 'british', 'uk']
+    : ['samantha', 'alex', 'allison', 'ava', 'jenny', 'aria', 'guy', 'matthew', 'american', 'us'];
+}
+
+export function inspectVoiceForAccent<T extends MinimalSpeechVoice>(
   voices: T[],
   accent: ShadowingAccent
-): T | null {
-  if (!Array.isArray(voices) || voices.length === 0) return null;
-  const targetLang = accent === 'uk' ? 'en-gb' : 'en-us';
-  const altLang = accent === 'uk' ? 'en_gb' : 'en_us';
-  const preferredHints =
-    accent === 'uk'
-      ? ['daniel', 'kate', 'serena', 'martha', 'arthur', 'oliver', 'libby', 'sonia', 'ryan', 'british', 'uk']
-      : ['samantha', 'alex', 'allison', 'ava', 'jenny', 'aria', 'guy', 'matthew', 'american', 'us'];
+): VoiceAccentInspection<T> {
+  const targetLang = accent === 'uk' ? 'en-GB' : 'en-US';
+  const requestedLabel = accent === 'uk' ? 'Anh - Anh (UK)' : 'Anh - Mỹ (US)';
+
+  if (!Array.isArray(voices) || voices.length === 0) {
+    return {
+      voice: null,
+      quality: 'none',
+      targetLang,
+      requestedLabel,
+    };
+  }
+
+  const normalizedTarget = targetLang.toLowerCase();
+  const altLang = normalizedTarget.replace('-', '_');
+  const preferredHints = getPreferredHintsForAccent(accent);
 
   const exactMatches = voices.filter((v) => {
     const lang = v.lang.toLowerCase();
-    return lang === targetLang || lang === altLang || lang.startsWith(`${targetLang}-`);
+    return lang === normalizedTarget || lang === altLang || lang.startsWith(`${normalizedTarget}-`);
   });
 
   if (exactMatches.length > 0) {
     for (const hint of preferredHints) {
       const hinted = exactMatches.find((v) => v.name.toLowerCase().includes(hint));
-      if (hinted) return hinted;
+      if (hinted) {
+        return {
+          voice: hinted,
+          quality: 'exact',
+          targetLang,
+          requestedLabel,
+        };
+      }
     }
-    return exactMatches[0];
+    return {
+      voice: exactMatches[0],
+      quality: 'exact',
+      targetLang,
+      requestedLabel,
+    };
   }
 
   const englishFallback = voices.filter((v) => v.lang.toLowerCase().startsWith('en'));
   if (englishFallback.length > 0) {
     for (const hint of preferredHints) {
       const hinted = englishFallback.find((v) => v.name.toLowerCase().includes(hint));
-      if (hinted) return hinted;
+      if (hinted) {
+        return {
+          voice: hinted,
+          quality: 'generic-english',
+          targetLang,
+          requestedLabel,
+        };
+      }
     }
-    return englishFallback[0];
+    return {
+      voice: englishFallback[0],
+      quality: 'generic-english',
+      targetLang,
+      requestedLabel,
+    };
   }
 
-  return null;
+  return {
+    voice: null,
+    quality: 'none',
+    targetLang,
+    requestedLabel,
+  };
+}
+
+export function selectVoiceForAccent<T extends MinimalSpeechVoice>(
+  voices: T[],
+  accent: ShadowingAccent
+): T | null {
+  return inspectVoiceForAccent(voices, accent).voice;
+}
+
+export interface ShadowingMatchedPhrase {
+  entry: PhraseEntry;
+  segmentIndex: number;
+  matchedText: string;
+}
+
+function escapeRegex(value: string): string {
+  return value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+}
+
+export function findPhrasesInScript(
+  script: ShadowingScript,
+  phrases: PhraseEntry[],
+  accent: ShadowingAccent = 'us'
+): ShadowingMatchedPhrase[] {
+  if (!phrases || phrases.length === 0 || script.segments.length === 0) return [];
+
+  const segmentTexts = script.segments.map((seg) => getSegmentTextForAccent(seg, accent));
+  const combinedLower = segmentTexts.join('\n').toLowerCase();
+  const matches: ShadowingMatchedPhrase[] = [];
+  const seenIds = new Set<string>();
+
+  for (const entry of phrases) {
+    if (!entry.phrase || seenIds.has(entry.id)) continue;
+    const candidates = [entry.phrase, ...(entry.verbForms ?? [])]
+      .map((c) => c.trim())
+      .filter((c) => c.length >= 4 && /\s/.test(c));
+
+    let found: { segmentIndex: number; matchedText: string } | null = null;
+    for (const candidate of candidates) {
+      if (!combinedLower.includes(candidate.toLowerCase())) continue;
+      const pattern = new RegExp(`\\b${escapeRegex(candidate)}\\b`, 'i');
+      for (let i = 0; i < segmentTexts.length; i += 1) {
+        const hit = segmentTexts[i].match(pattern);
+        if (hit) {
+          found = { segmentIndex: i, matchedText: hit[0] };
+          break;
+        }
+      }
+      if (found) break;
+    }
+
+    if (found) {
+      seenIds.add(entry.id);
+      matches.push({
+        entry,
+        segmentIndex: found.segmentIndex,
+        matchedText: found.matchedText,
+      });
+    }
+  }
+
+  return matches.sort((a, b) => a.segmentIndex - b.segmentIndex);
+}
+
+export function resolveResumeSegmentIndex(currentIndex: number, totalSegments: number): number {
+  if (totalSegments <= 0) return 0;
+  if (currentIndex < 0) return 0;
+  if (currentIndex >= totalSegments) return totalSegments - 1;
+  return currentIndex;
+}
+
+export function getReviewStorageKey(scriptId: string): string {
+  return `lookeng:shadowing-review:${scriptId}`;
 }
 
 export function isSpeechSynthesisSupported(): boolean {

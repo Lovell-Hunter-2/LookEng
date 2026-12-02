@@ -18,7 +18,14 @@ import {
   filterIrregularVerbs,
   getVerbStartingLetters,
 } from './irregularVerbUtils.ts';
-import { getDailyQuote } from './quotes.ts';
+import {
+  QUOTE_CATEGORIES,
+  QUOTE_LEVELS,
+  filterProverbs,
+  filterQuotes,
+  getDailyQuote,
+  getQuoteLibraryStats,
+} from './quotes.ts';
 import { computeStreak, reviewSm2, type Sm2State } from './sm2.ts';
 import { buildWordIndex, getSuggestions } from './wordIndex.ts';
 import {
@@ -29,6 +36,7 @@ import {
   GRAMMAR_TOPICS,
   IRREGULAR_VERBS,
   PARTS_OF_SPEECH,
+  PHRASES_LIBRARY,
   PRONUNCIATION_DATA,
   SENTENCE_PATTERNS,
   SHADOWING_CATEGORIES,
@@ -50,6 +58,7 @@ import {
   getStoriesCoverageReport,
 } from '../data/index.ts';
 import {
+  SHADOWING_SPEEDS,
   buildShadowingVocabMap,
   classifySentenceLevel,
   computeScriptCompletion,
@@ -58,9 +67,13 @@ import {
   countScriptWords,
   filterShadowingScripts,
   filterShadowingSentences,
+  findPhrasesInScript,
   formatDurationLabel,
+  getReviewStorageKey,
   getSegmentTextForAccent,
+  inspectVoiceForAccent,
   isSpeechSynthesisSupported,
+  resolveResumeSegmentIndex,
   selectVoiceForAccent,
 } from './shadowingUtils.ts';
 import {
@@ -1386,7 +1399,7 @@ test('unified knowledge library exports normalized schemas for all modules offli
   assert.equal(EN_IDIOMS.length, 50);
   assert.equal(VI_IDIOMS.length, 50);
   assert.equal(STATIC_PROVERBS.length, 30);
-  assert.equal(STATIC_QUOTES.length, 60);
+  assert.equal(STATIC_QUOTES.length, 120);
   assert.ok(STATIC_QUOTES.every((q) => Array.isArray(q.vocab) && q.vocab.length > 0));
   assert.equal(STORY_CATEGORIES.length, 7);
   assert.equal(STATIC_STORIES.length, 134);
@@ -2319,8 +2332,8 @@ test('buildLocalTranslationMap and lookupLocalWordTranslation resolve exact, inf
   assert.equal(lookupLocalWordTranslation(map, 'unknownword'), null);
 });
 
-test('expanded Shadowing library validates 45 scripts (9 per CEFR level A2-C1), 5 categories, unique IDs/titles, and realistic word counts', () => {
-  assert.equal(SHADOWING_SCRIPTS.length, 45);
+test('expanded Shadowing library validates 90 scripts (A2 17, A2+ 18, B1 21, B2 19, C1 15), preserves all 45 originals, 5 categories, unique IDs/titles, and realistic word counts', () => {
+  assert.equal(SHADOWING_SCRIPTS.length, 90);
   assert.equal(SHADOWING_SENTENCES.length, 24);
   assert.deepEqual(SHADOWING_SCRIPT_LEVELS, ['A2', 'A2+', 'B1', 'B2', 'C1']);
   assert.deepEqual(SHADOWING_CATEGORIES, [
@@ -2332,20 +2345,29 @@ test('expanded Shadowing library validates 45 scripts (9 per CEFR level A2-C1), 
   ]);
 
   const stats = getShadowingLibraryStats();
-  assert.equal(stats.totalScripts, 45);
-  assert.equal(stats.byLevel.A2, 9);
-  assert.equal(stats.byLevel['A2+'], 9);
-  assert.equal(stats.byLevel.B1, 9);
-  assert.equal(stats.byLevel.B2, 9);
-  assert.equal(stats.byLevel.C1, 9);
+  assert.equal(stats.totalScripts, 90);
+  assert.equal(stats.byLevel.A2, 17);
+  assert.equal(stats.byLevel['A2+'], 18);
+  assert.equal(stats.byLevel.B1, 21);
+  assert.equal(stats.byLevel.B2, 19);
+  assert.equal(stats.byLevel.C1, 15);
   assert.equal(stats.staticAudioCount.uk, 0);
   assert.equal(stats.staticAudioCount.us, 0);
 
+  // Confirm all 45 original IDs are preserved untouched
+  const scriptIdSet = new Set(SHADOWING_SCRIPTS.map((s) => s.id));
+  for (const prefix of ['a2', 'a2p', 'b1', 'b2', 'c1']) {
+    for (let i = 1; i <= 9; i += 1) {
+      assert.ok(scriptIdSet.has(`shadow-${prefix}-${i}`), `Missing preserved script shadow-${prefix}-${i}`);
+    }
+  }
+
   for (const cat of SHADOWING_CATEGORIES) {
-    assert.ok(stats.byCategory[cat] >= 7, `Expected >=7 scripts in category ${cat}`);
+    assert.ok(stats.byCategory[cat] >= 15, `Expected >=15 scripts in category ${cat}, got ${stats.byCategory[cat]}`);
   }
 
   const seenIds = new Set<string>(SHADOWING_SENTENCES.map((s) => s.id));
+  const seenSegIds = new Set<string>();
   const seenTitles = new Set<string>();
   const minWordsByLevel: Record<string, number> = {
     A2: 65,
@@ -2375,6 +2397,8 @@ test('expanded Shadowing library validates 45 scripts (9 per CEFR level A2-C1), 
 
     for (const seg of script.segments) {
       assert.ok(seg.id.trim().length > 0);
+      assert.ok(!seenSegIds.has(seg.id), `Duplicate segment id: ${seg.id}`);
+      seenSegIds.add(seg.id);
       assert.ok(seg.en.trim().length > 0, `Empty EN segment in ${script.id}`);
       assert.ok(seg.vi.trim().length > 0, `Empty VI segment in ${script.id}`);
     }
@@ -2387,7 +2411,7 @@ test('expanded Shadowing library validates 45 scripts (9 per CEFR level A2-C1), 
   }
 });
 
-test('shadowing script helpers resolve UK/US variants, voice selection, filtering, vocab map, and completion progress', () => {
+test('shadowing script helpers resolve UK/US variants, voice inspection/fallback, filtering, phrase matching, speed, and completion progress', () => {
   const sample = SHADOWING_SCRIPTS.find((s) => s.id === 'shadow-a2-1')!;
   const ukSeg = sample.segments.find((s) => Boolean(s.enUk))!;
   assert.notEqual(ukSeg.enUk, ukSeg.en);
@@ -2402,18 +2426,53 @@ test('shadowing script helpers resolve UK/US variants, voice selection, filterin
   assert.equal(selectVoiceForAccent(voices, 'uk')?.name, 'Daniel');
   assert.equal(selectVoiceForAccent(voices, 'us')?.name, 'Google US English');
 
+  const exactUk = inspectVoiceForAccent(voices, 'uk');
+  assert.equal(exactUk.quality, 'exact');
+  assert.equal(exactUk.targetLang, 'en-GB');
+  assert.equal(exactUk.voice?.name, 'Daniel');
+
+  const fallbackUk = inspectVoiceForAccent([{ name: 'Google US English', lang: 'en-US' }], 'uk');
+  assert.equal(fallbackUk.quality, 'generic-english');
+  assert.equal(fallbackUk.voice?.name, 'Google US English');
+
+  const noEnVoice = inspectVoiceForAccent([{ name: 'French Voice', lang: 'fr-FR' }], 'us');
+  assert.equal(noEnVoice.quality, 'none');
+  assert.equal(noEnVoice.voice, null);
+
   const b2Work = filterShadowingScripts(SHADOWING_SCRIPTS, 'B2', 'Work & Study', '');
-  assert.ok(b2Work.length >= 2);
+  assert.ok(b2Work.length >= 4);
   assert.ok(b2Work.every((s) => s.level === 'B2' && s.category === 'Work & Study'));
+
+  const completedSet = new Set(['shadow-a2-1', 'shadow-b2-1']);
+  const completedFiltered = filterShadowingScripts(SHADOWING_SCRIPTS, 'all', 'all', '', {
+    completedIds: completedSet,
+    statusFilter: 'completed',
+  });
+  assert.deepEqual(
+    completedFiltered.map((s) => s.id).sort(),
+    ['shadow-a2-1', 'shadow-b2-1']
+  );
+
+  const todoFiltered = filterShadowingScripts(SHADOWING_SCRIPTS, 'all', 'all', '', {
+    completedIds: completedSet,
+    statusFilter: 'todo',
+  });
+  assert.equal(todoFiltered.length, 88);
 
   const searchRes = filterShadowingScripts(SHADOWING_SCRIPTS, 'all', 'all', 'Architectural Memory');
   assert.equal(searchRes.length, 1);
   assert.equal(searchRes[0].id, 'shadow-c1-9');
 
-  const completion = computeScriptCompletion(SHADOWING_SCRIPTS, new Set(['shadow-a2-1', 'shadow-b2-1']));
+  const completion = computeScriptCompletion(SHADOWING_SCRIPTS, completedSet);
   assert.equal(completion.completedCount, 2);
-  assert.equal(completion.totalCount, 45);
-  assert.equal(completion.percent, 4);
+  assert.equal(completion.totalCount, 90);
+  assert.equal(completion.percent, 2);
+
+  assert.deepEqual(SHADOWING_SPEEDS, [0.7, 0.85, 1, 1.15]);
+  assert.equal(resolveResumeSegmentIndex(-2, 8), 0);
+  assert.equal(resolveResumeSegmentIndex(3, 8), 3);
+  assert.equal(resolveResumeSegmentIndex(15, 8), 7);
+  assert.equal(getReviewStorageKey('shadow-b1-10'), 'lookeng:shadowing-review:shadow-b1-10');
 
   assert.equal(formatDurationLabel(42), '~42 giây');
   assert.equal(formatDurationLabel(60), '~1 phút');
@@ -2421,11 +2480,157 @@ test('shadowing script helpers resolve UK/US variants, voice selection, filterin
 
   const vocabMap = buildShadowingVocabMap(sample.keyVocab);
   assert.equal(vocabMap['medium']?.meaningVi, 'cỡ vừa');
+
+  // PHRASES_LIBRARY matching inside scripts works offline with deduplicated entries
+  const matchedPhrasesAcrossSample = SHADOWING_SCRIPTS.slice(0, 20).flatMap((script) =>
+    findPhrasesInScript(script, PHRASES_LIBRARY, 'us')
+  );
+  assert.ok(matchedPhrasesAcrossSample.length > 0, 'Expected curated PHRASES_LIBRARY expressions in shadowing scripts');
+  const scriptWithPhrases = SHADOWING_SCRIPTS.find((s) => s.id === 'shadow-a2p-11')!;
+  const matchedA2p11 = findPhrasesInScript(scriptWithPhrases, PHRASES_LIBRARY, 'us');
+  assert.ok(new Set(matchedA2p11.map((m) => m.entry.id)).size === matchedA2p11.length);
 });
 
+test('quote and proverb libraries pass audit: 120 unique quotes, 30 proverbs, 10 standardized categories, verified attributions, and zero stopword vocab', () => {
+  assert.equal(STATIC_QUOTES.length, 120);
+  assert.equal(STATIC_PROVERBS.length, 30);
+  assert.equal(QUOTE_CATEGORIES.length, 10);
 
+  const normalizeText = (text: string) =>
+    text
+      .toLowerCase()
+      .replace(/['’"“”—–.,:;!?]/g, '')
+      .replace(/\s+/g, ' ')
+      .trim();
 
+  const bannedStopwords = new Set([
+    'the',
+    'is',
+    'of',
+    'to',
+    'for',
+    'all',
+    'what',
+    'but',
+    'there',
+    'its',
+    'no',
+  ]);
+  const validQuoteTypes = new Set(['direct', 'proverb', 'paraphrase', 'adapted', 'original']);
+  const validAttributionStatuses = new Set([
+    'verified',
+    'adapted',
+    'paraphrase',
+    'proverb',
+    'unverified',
+    'original',
+  ]);
 
+  const seenIds = new Set<string>();
+  const seenEn = new Set<string>();
+  const seenVi = new Set<string>();
 
+  for (let i = 1; i <= 120; i += 1) {
+    assert.ok(
+      STATIC_QUOTES.some((q) => q.id === `q-${i}`),
+      `Missing expected quote ID q-${i}`
+    );
+  }
+  for (let i = 1; i <= 30; i += 1) {
+    assert.ok(
+      STATIC_PROVERBS.some((p) => p.id === `pv-${i}`),
+      `Missing expected proverb ID pv-${i}`
+    );
+  }
 
+  for (const q of STATIC_QUOTES) {
+    assert.ok(!seenIds.has(q.id), `Duplicate quote id: ${q.id}`);
+    seenIds.add(q.id);
 
+    const enKey = normalizeText(q.en);
+    const viKey = normalizeText(q.vi);
+    assert.ok(enKey.length > 0 && viKey.length > 0, `Empty EN/VI on ${q.id}`);
+    assert.ok(!seenEn.has(enKey), `Duplicate EN quote text on ${q.id}: ${q.en}`);
+    assert.ok(!seenVi.has(viKey), `Duplicate VI quote text on ${q.id}: ${q.vi}`);
+    seenEn.add(enKey);
+    seenVi.add(viKey);
+
+    assert.ok(q.author.trim().length > 0, `Missing author on ${q.id}`);
+    assert.ok(q.category && QUOTE_CATEGORIES.includes(q.category), `Invalid category on ${q.id}`);
+    assert.ok(q.level && QUOTE_LEVELS.includes(q.level), `Invalid level on ${q.id}`);
+    assert.ok((q.source || '').trim().length > 0, `Missing source on ${q.id}`);
+    assert.ok(q.quoteType && validQuoteTypes.has(q.quoteType), `Invalid quoteType on ${q.id}`);
+    assert.ok(
+      q.attributionStatus && validAttributionStatuses.has(q.attributionStatus),
+      `Invalid attributionStatus on ${q.id}`
+    );
+    assert.ok((q.explanationVi || '').trim().length > 0, `Missing explanationVi on ${q.id}`);
+    assert.ok(Array.isArray(q.vocab) && q.vocab.length >= 2, `Insufficient vocab on ${q.id}`);
+
+    for (const v of q.vocab) {
+      assert.ok(v.word.trim().length > 0 && v.vi.trim().length > 0 && v.ipa.trim().length > 0);
+      assert.ok(
+        !bannedStopwords.has(v.word.trim().toLowerCase()),
+        `Low-value stopword '${v.word}' found in vocab of ${q.id}`
+      );
+    }
+  }
+
+  for (const pv of STATIC_PROVERBS) {
+    assert.ok(!seenIds.has(pv.id), `Duplicate proverb id: ${pv.id}`);
+    seenIds.add(pv.id);
+
+    const enKey = normalizeText(pv.en);
+    assert.ok(!seenEn.has(enKey), `Proverb overlaps with quote: ${pv.en}`);
+    seenEn.add(enKey);
+
+    assert.ok(pv.category && QUOTE_CATEGORIES.includes(pv.category), `Invalid category on ${pv.id}`);
+    assert.ok(pv.level && QUOTE_LEVELS.includes(pv.level), `Invalid level on ${pv.id}`);
+  }
+
+  // Spot-check attribution fixes from audit
+  assert.equal(STATIC_QUOTES.find((q) => q.id === 'q-17')?.author, 'Muriel Strode');
+  assert.match(STATIC_QUOTES.find((q) => q.id === 'q-32')?.author || '', /Ian Maclaren/);
+  assert.equal(STATIC_QUOTES.find((q) => q.id === 'q-35')?.author, 'Richard Steele');
+  assert.equal(STATIC_QUOTES.find((q) => q.id === 'q-5')?.attributionStatus, 'unverified');
+
+  const stats = getQuoteLibraryStats(STATIC_QUOTES, STATIC_PROVERBS);
+  assert.equal(stats.totalQuotes, 120);
+  assert.equal(stats.totalProverbs, 30);
+  assert.equal(stats.totalCombined, 150);
+  for (const cat of QUOTE_CATEGORIES) {
+    assert.ok(stats.byCategory[cat] >= 10, `Expected >=10 quotes in category ${cat}, got ${stats.byCategory[cat]}`);
+  }
+});
+
+test('quote filters and hardened getDailyQuote ignore malformed items and support category/level/favorites filtering', () => {
+  const mixed = [
+    { id: 'bad-1', en: '   ', author: 'A', vi: 'B', vocab: [] },
+    { id: 'bad-ai', en: 'AI Quote', author: 'AI', vi: 'AI', vocab: [], isAi: true },
+    ...STATIC_QUOTES.slice(0, 5),
+  ];
+  const daily = getDailyQuote(mixed, new Date(2026, 11, 2));
+  assert.ok(daily);
+  assert.ok(daily?.id.startsWith('q-'));
+
+  const loveQuotes = filterQuotes(STATIC_QUOTES, { category: 'Love & Relationships' });
+  assert.ok(loveQuotes.length >= 10);
+  assert.ok(loveQuotes.every((q) => q.category === 'Love & Relationships'));
+
+  const murielHits = filterQuotes(STATIC_QUOTES, { query: 'Muriel Strode' });
+  assert.equal(murielHits.length, 1);
+  assert.equal(murielHits[0]?.id, 'q-17');
+
+  const favFiltered = filterQuotes(STATIC_QUOTES, {
+    favoritesOnly: true,
+    favoriteIds: new Set(['q-61', 'q-116']),
+  });
+  assert.deepEqual(
+    favFiltered.map((q) => q.id),
+    ['q-61', 'q-116']
+  );
+
+  const timeProverbs = filterProverbs(STATIC_PROVERBS, { category: 'Time & Patience' });
+  assert.ok(timeProverbs.length >= 4);
+  assert.ok(timeProverbs.every((p) => p.category === 'Time & Patience'));
+});

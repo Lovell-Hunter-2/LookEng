@@ -1,6 +1,7 @@
 import React from 'react';
 import { findLocalExpressionSpanAtOffset } from '../services/smartDictionary';
 import { lookupLocalWordTranslation } from '../services/storyPopoverUtils';
+import type { VocabSourceRefInput } from '../services/vocabFlow';
 import { useApp } from '../store/useApp';
 import type { DetectedExpressionMatch, LocalWordTranslation } from '../types';
 
@@ -10,6 +11,7 @@ interface ClickableEnglishTextProps {
   boldWords?: string[];
   localTranslations?: Record<string, LocalWordTranslation>;
   sourceLabel?: string;
+  sourceRef?: VocabSourceRefInput;
   stopPropagation?: boolean;
   onWordClick?: (
     word: string,
@@ -37,6 +39,7 @@ export function ClickableEnglishText({
   boldWords,
   localTranslations,
   sourceLabel,
+  sourceRef,
   stopPropagation = false,
   onWordClick,
 }: ClickableEnglishTextProps) {
@@ -113,9 +116,23 @@ export function ClickableEnglishText({
                   if (onWordClick) {
                     onWordClick(targetTerm, e.currentTarget, resolvedLocal);
                   } else {
+                    const contextSnippet = text.trim().slice(0, 180);
+                    const enrichedRef: VocabSourceRefInput | null = sourceRef
+                      ? {
+                          ...sourceRef,
+                          contextSnippet: sourceRef.contextSnippet || contextSnippet,
+                        }
+                      : sourceLabel
+                        ? {
+                            kind: 'dictionary',
+                            label: sourceLabel,
+                            contextSnippet,
+                          }
+                        : null;
                     openLookupModal(targetTerm, e.currentTarget, {
                       localTranslation: resolvedLocal,
-                      sourceLabel: sourceLabel ?? null,
+                      sourceLabel: sourceLabel ?? sourceRef?.label ?? null,
+                      sourceRef: enrichedRef,
                     });
                   }
                 }}

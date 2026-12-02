@@ -21,12 +21,12 @@ import { ClickableEnglishText } from './ClickableEnglishText';
 import { IRREGULAR_VERBS } from '../data/vocab';
 import { speakText } from '../services/audio';
 import {
-  addCardIfNotExists,
   clearWrongExercise,
   db,
   markModuleItemLearned,
   saveWrongExercise,
 } from '../services/db';
+import { recordLearningActivity } from '../services/learningActivity';
 import {
   buildVerbMcQuiz,
   checkVerbFormAnswer,
@@ -35,6 +35,13 @@ import {
   IRREGULAR_PATTERN_LABELS,
   type VerbMcQuestion,
 } from '../services/irregularVerbUtils';
+import {
+  buildVocabEntryId,
+  getAllVocabEntries,
+  saveVocabularyEntry,
+  toggleVocabFavorite,
+  type VocabSourceRefInput,
+} from '../services/vocabFlow';
 import { useApp } from '../store/useApp';
 import type { IrregularVerb, IrregularVerbPattern } from '../types';
 
@@ -69,13 +76,13 @@ const PATTERN_BADGE_MAP: Record<
   },
 };
 
-export function IrregularVerbsSection() {
+export function IrregularVerbsSection({ initialQuery = '' }: { initialQuery?: string } = {}) {
   const pushToast = useApp((s) => s.pushToast);
 
   const [verbMode, setVerbMode] = useState<VerbMode>('table');
 
   // Filter & table state
-  const [verbQuery, setVerbQuery] = useState('');
+  const [verbQuery, setVerbQuery] = useState(initialQuery);
   const [verbPattern, setVerbPattern] = useState<'all' | IrregularVerbPattern>('all');
   const [verbLetter, setVerbLetter] = useState<string>('ALL');
   const [onlyFavorites, setOnlyFavorites] = useState(false);
@@ -87,6 +94,13 @@ export function IrregularVerbsSection() {
   const [favoriteSet, setFavoriteSet] = useState<Set<string>>(() => new Set());
   const [learnedSet, setLearnedSet] = useState<Set<string>>(() => new Set());
   const [wrongVerbKeys, setWrongVerbKeys] = useState<Set<string>>(() => new Set());
+  const [savedVocabIds, setSavedVocabIds] = useState<Set<string>>(() => new Set());
+
+  useEffect(() => {
+    if (initialQuery) {
+      setVerbQuery(initialQuery);
+    }
+  }, [initialQuery]);
 
   // Flashcard state
   const [fcDeck, setFcDeck] = useState<IrregularVerb[]>(() => IRREGULAR_VERBS);
@@ -111,21 +125,27 @@ export function IrregularVerbsSection() {
   const [quizSourceLabel, setQuizSourceLabel] = useState<string>('');
 
   const loadVerbProgress = useCallback(async () => {
-    const [favs, progress, wrongs] = await Promise.all([
+    const [favs, progress, wrongs, vocabEntries] = await Promise.all([
       db.favorites.where('type').equals('word').toArray(),
       db.moduleProgress.where('module').equals('verb').toArray(),
       db.wrongExercises.where('module').equals('verb').toArray(),
+      getAllVocabEntries(),
     ]);
 
-    setFavoriteSet(
-      new Set(
-        favs
-          .map((f) => (f.payload.word || f.id.replace(/^word:/, '')).toLowerCase())
-          .filter(Boolean)
-      )
+    const favKeys = new Set(
+      favs
+        .map((f) => (f.payload.word || f.id.replace(/^word:/, '')).toLowerCase())
+        .filter(Boolean)
     );
+    for (const entry of vocabEntries) {
+      if (entry.isFavorite) {
+        favKeys.add(entry.normalizedTerm);
+      }
+    }
+    setFavoriteSet(favKeys);
     setLearnedSet(new Set(progress.filter((p) => p.completed).map((p) => p.itemId)));
     setWrongVerbKeys(new Set(wrongs.map((w) => w.exerciseId.replace(/^verb:/, ''))));
+    setSavedVocabIds(new Set(vocabEntries.map((e) => e.id)));
   }, []);
 
   useEffect(() => {
@@ -203,39 +223,56 @@ export function IrregularVerbsSection() {
     }
   }, [verbMode, quizDone]);
 
+  const getVerbSourceRef = (v: IrregularVerb): VocabSourceRefInput => ({
+    kind: 'irregular-verb',
+    sourceId: v.v1,
+    label: `Động từ bất quy tắc: ${v.v1}`,
+    contextSnippet: `${v.v1} – ${v.v2} – ${v.v3}: ${v.meaningVi}`,
+    route: `/vocab?tab=irregular&q=${encodeURIComponent(v.v1)}`,
+  });
+
   const handleToggleFavorite = async (v: IrregularVerb) => {
     const key = v.v1.toLowerCase();
-    const id = `word:${key}`;
-    if (favoriteSet.has(key)) {
-      await db.favorites.delete(id);
-      setFavoriteSet((prev) => {
-        const next = new Set(prev);
-        next.delete(key);
-        return next;
-      });
-      pushToast(`Đã bỏ "${v.v1}" khỏi Yêu thích`, 'info');
-    } else {
-      await db.favorites.put({
-        id,
-        type: 'word',
-        payload: {
-          word: v.v1,
-          meaning: `${v.v2} / ${v.v3} — ${v.meaningVi}`,
-        },
-        addedAt: Date.now(),
-      });
-      setFavoriteSet((prev) => {
-        const next = new Set(prev);
-        next.add(key);
-        return next;
-      });
-      pushToast(`Đã lưu "${v.v1}" vào Yêu thích`, 'success');
+    const nextFav = !favoriteSet.has(key);
+    const { isFavorite, entry } = await toggleVocabFavorite(v.v1, nextFav, {
+      type: 'word',
+      meaningVi: v.meaningVi,
+      pronunciation: v.ipa,
+      partOfSpeech: `động từ (${v.v1} – ${v.v2} – ${v.v3})`,
+      exampleEn: v.example?.en,
+      exampleVi: v.example?.vi,
+      topic: 'Động từ bất quy tắc',
+      sourceRef: getVerbSourceRef(v),
+      legacyCardKey: `irreg:${v.v1}`,
+    });
+
+    setFavoriteSet((prev) => {
+      const next = new Set(prev);
+      if (isFavorite) next.add(key);
+      else next.delete(key);
+      return next;
+    });
+    if (entry) {
+      setSavedVocabIds((prev) => new Set(prev).add(entry.id));
     }
+    pushToast(
+      isFavorite
+        ? `Đã lưu "${v.v1}" vào Yêu thích & Kho từ vựng`
+        : `Đã bỏ "${v.v1}" khỏi Yêu thích`,
+      isFavorite ? 'success' : 'info'
+    );
   };
 
   const handleToggleLearned = async (v: IrregularVerb, nextValue?: boolean) => {
     const target = nextValue ?? !learnedSet.has(v.v1);
     await markModuleItemLearned('verb', v.v1, target);
+    if (target) {
+      void recordLearningActivity({
+        activityType: 'verb_learn',
+        dedupKey: v.v1,
+        label: v.v1,
+      });
+    }
     setLearnedSet((prev) => {
       const next = new Set(prev);
       if (target) next.add(v.v1);
@@ -245,15 +282,23 @@ export function IrregularVerbsSection() {
   };
 
   const handleAddVerbCard = async (v: IrregularVerb) => {
-    const res = await addCardIfNotExists({
-      cardKey: `irreg:${v.v1}`,
-      front: `${v.v1} – ${v.v2} – ${v.v3}`,
-      back: v.meaningVi,
-      example: v.example ? `${v.example.en} (${v.example.vi})` : undefined,
-      source: 'Động từ bất quy tắc',
+    const { entry, action } = await saveVocabularyEntry({
+      term: v.v1,
+      type: 'word',
+      meaningVi: v.meaningVi,
+      pronunciation: v.ipa,
+      partOfSpeech: `động từ (${v.v1} – ${v.v2} – ${v.v3})`,
+      exampleEn: v.example?.en,
+      exampleVi: v.example?.vi,
+      topic: 'Động từ bất quy tắc',
+      sourceRef: getVerbSourceRef(v),
+      legacyCardKey: `irreg:${v.v1}`,
     });
+    setSavedVocabIds((prev) => new Set(prev).add(entry.id));
     pushToast(
-      res === 'added' ? `Đã thêm "${v.v1}" vào Ôn tập` : `"${v.v1}" đã có trong Ôn tập`,
+      action === 'created'
+        ? `Đã lưu "${v.v1}" vào Kho từ & Ôn tập`
+        : `"${v.v1}" đã được cập nhật trong Kho từ & Ôn tập`,
       'success'
     );
   };
@@ -265,20 +310,32 @@ export function IrregularVerbsSection() {
       return;
     }
     let added = 0;
+    const newlySavedIds: string[] = [];
     for (const v of slice) {
-      const status = await addCardIfNotExists({
-        cardKey: `irreg:${v.v1}`,
-        front: `${v.v1} – ${v.v2} – ${v.v3}`,
-        back: v.meaningVi,
-        example: v.example ? `${v.example.en} (${v.example.vi})` : undefined,
-        source: 'Động từ bất quy tắc',
+      const { entry, action } = await saveVocabularyEntry({
+        term: v.v1,
+        type: 'word',
+        meaningVi: v.meaningVi,
+        pronunciation: v.ipa,
+        partOfSpeech: `động từ (${v.v1} – ${v.v2} – ${v.v3})`,
+        exampleEn: v.example?.en,
+        exampleVi: v.example?.vi,
+        topic: 'Động từ bất quy tắc',
+        sourceRef: getVerbSourceRef(v),
+        legacyCardKey: `irreg:${v.v1}`,
       });
-      if (status === 'added') added += 1;
+      newlySavedIds.push(entry.id);
+      if (action === 'created') added += 1;
     }
+    setSavedVocabIds((prev) => {
+      const next = new Set(prev);
+      for (const id of newlySavedIds) next.add(id);
+      return next;
+    });
     pushToast(
       added > 0
-        ? `Đã thêm ${added} động từ mới vào Ôn tập (SM-2)`
-        : `${slice.length} động từ đang chọn đã có trong Ôn tập`,
+        ? `Đã lưu ${added} động từ mới vào Kho từ & Ôn tập (SM-2)`
+        : `${slice.length} động từ đang chọn đã có trong Kho từ & Ôn tập`,
       'success'
     );
   };
@@ -660,8 +717,10 @@ export function IrregularVerbsSection() {
                   {filteredVerbs.map((v) => {
                     const isFav = favoriteSet.has(v.v1.toLowerCase());
                     const isLearned = learnedSet.has(v.v1);
+                    const isSavedInVocab = savedVocabIds.has(buildVocabEntryId(v.v1));
                     const isHidden = hideForms && !revealedVerbs.has(v.v1);
                     const badge = v.patternGroup ? PATTERN_BADGE_MAP[v.patternGroup] : null;
+                    const verbSourceRef = getVerbSourceRef(v);
 
                     return (
                       <tr
@@ -741,6 +800,7 @@ export function IrregularVerbsSection() {
                                   <ClickableEnglishText
                                     text={v.example.en}
                                     sourceLabel="Động từ bất quy tắc"
+                                    sourceRef={verbSourceRef}
                                   />
                                 </p>
                                 <p>{v.example.vi}</p>
@@ -786,10 +846,18 @@ export function IrregularVerbsSection() {
                             <button
                               type="button"
                               onClick={() => void handleAddVerbCard(v)}
-                              className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-full app-surface-2 hover:bg-[var(--mint)] text-xs font-semibold"
+                              className={`inline-flex items-center gap-1 px-2.5 py-1.5 rounded-full text-xs font-semibold ${
+                                isSavedInVocab
+                                  ? 'bg-[var(--matcha)] text-[var(--text)]'
+                                  : 'app-surface-2 hover:bg-[var(--mint)]'
+                              }`}
                             >
-                              <Layers className="w-3.5 h-3.5" strokeWidth={1.75} />
-                              SM-2
+                              {isSavedInVocab ? (
+                                <Check className="w-3.5 h-3.5" strokeWidth={2} />
+                              ) : (
+                                <Layers className="w-3.5 h-3.5" strokeWidth={1.75} />
+                              )}
+                              {isSavedInVocab ? 'Đã lưu' : 'SM-2'}
                             </button>
                           </div>
                         </td>
@@ -805,8 +873,10 @@ export function IrregularVerbsSection() {
               {filteredVerbs.map((v) => {
                 const isFav = favoriteSet.has(v.v1.toLowerCase());
                 const isLearned = learnedSet.has(v.v1);
+                const isSavedInVocab = savedVocabIds.has(buildVocabEntryId(v.v1));
                 const isHidden = hideForms && !revealedVerbs.has(v.v1);
                 const badge = v.patternGroup ? PATTERN_BADGE_MAP[v.patternGroup] : null;
+                const verbSourceRef = getVerbSourceRef(v);
 
                 return (
                   <div key={v.v1} className="app-card p-4 space-y-2.5">
@@ -869,10 +939,18 @@ export function IrregularVerbsSection() {
                         <button
                           type="button"
                           onClick={() => void handleAddVerbCard(v)}
-                          className="px-2.5 py-1.5 rounded-full app-surface-2 text-xs font-semibold inline-flex items-center gap-1"
+                          className={`px-2.5 py-1.5 rounded-full text-xs font-semibold inline-flex items-center gap-1 ${
+                            isSavedInVocab
+                              ? 'bg-[var(--matcha)] text-[var(--text)]'
+                              : 'app-surface-2'
+                          }`}
                         >
-                          <Layers className="w-3.5 h-3.5" strokeWidth={1.75} />
-                          SM-2
+                          {isSavedInVocab ? (
+                            <Check className="w-3.5 h-3.5" strokeWidth={2} />
+                          ) : (
+                            <Layers className="w-3.5 h-3.5" strokeWidth={1.75} />
+                          )}
+                          {isSavedInVocab ? 'Đã lưu' : 'SM-2'}
                         </button>
                       </div>
                     </div>
@@ -909,6 +987,7 @@ export function IrregularVerbsSection() {
                             <ClickableEnglishText
                               text={v.example.en}
                               sourceLabel="Động từ bất quy tắc"
+                              sourceRef={verbSourceRef}
                             />
                           </p>
                           <p className="mt-0.5">{v.example.vi}</p>
@@ -1055,6 +1134,7 @@ export function IrregularVerbsSection() {
                           text={activeCard.example.en}
                           stopPropagation
                           sourceLabel="Động từ bất quy tắc"
+                          sourceRef={getVerbSourceRef(activeCard)}
                         />
                       </p>
                       <p className="text-xs text-[var(--text-muted)]">{activeCard.example.vi}</p>

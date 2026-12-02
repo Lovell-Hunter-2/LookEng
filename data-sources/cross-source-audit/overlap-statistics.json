@@ -1,0 +1,856 @@
+{
+  "auditTimestamp": "2026-12-02T09:50:00Z",
+  "perSourceSummary": {
+    "skypediacode": {
+      "totalRecords": 171357,
+      "lexicalRecords": 171357,
+      "creditRecords": 0,
+      "uniqueNormalizedHeadwords": 100704,
+      "uniqueRawHeadwords": 100704,
+      "multiwordHeadwords": 10241,
+      "withinSourceCaseCollisions": 0,
+      "withinSourceCaseCollisionSamples": {},
+      "recordsWithVariants": 265,
+      "totalVariantRefs": 269,
+      "uniqueLowercaseVariants": 91,
+      "nonAsciiVariantRefs": 2,
+      "brailleVariantRefs": 0,
+      "templatedExampleRecords": 541,
+      "selfEchoRecords": 0
+    },
+    "thichhoc": {
+      "totalRecords": 182139,
+      "lexicalRecords": 182138,
+      "creditRecords": 1,
+      "uniqueNormalizedHeadwords": 147192,
+      "uniqueRawHeadwords": 147192,
+      "multiwordHeadwords": 64177,
+      "withinSourceCaseCollisions": 0,
+      "withinSourceCaseCollisionSamples": {},
+      "recordsWithVariants": 141071,
+      "totalVariantRefs": 181176,
+      "uniqueLowercaseVariants": 143686,
+      "nonAsciiVariantRefs": 6,
+      "brailleVariantRefs": 0,
+      "templatedExampleRecords": 0,
+      "selfEchoRecords": 406
+    },
+    "koreader": {
+      "totalRecords": 19538,
+      "lexicalRecords": 19538,
+      "creditRecords": 0,
+      "uniqueNormalizedHeadwords": 16725,
+      "uniqueRawHeadwords": 16800,
+      "multiwordHeadwords": 4773,
+      "withinSourceCaseCollisions": 75,
+      "withinSourceCaseCollisionSamples": {
+        "analects": [
+          "Analects",
+          "analects"
+        ],
+        "android": [
+          "Android",
+          "android"
+        ],
+        "apostle": [
+          "Apostle",
+          "apostle"
+        ],
+        "bush": [
+          "Bush",
+          "bush"
+        ],
+        "cancer": [
+          "Cancer",
+          "cancer"
+        ],
+        "capitol": [
+          "Capitol",
+          "capitol"
+        ],
+        "cold war": [
+          "Cold War",
+          "cold war"
+        ],
+        "cologne": [
+          "Cologne",
+          "cologne"
+        ],
+        "creator": [
+          "Creator",
+          "creator"
+        ],
+        "curaçao": [
+          "Curaçao",
+          "curaçao"
+        ],
+        "death": [
+          "Death",
+          "death"
+        ],
+        "delete": [
+          "Delete",
+          "delete"
+        ],
+        "doctor": [
+          "Doctor",
+          "doctor"
+        ],
+        "don": [
+          "Don",
+          "don"
+        ],
+        "e": [
+          "E",
+          "e"
+        ]
+      },
+      "recordsWithVariants": 18506,
+      "totalVariantRefs": 76405,
+      "uniqueLowercaseVariants": 55652,
+      "nonAsciiVariantRefs": 889,
+      "brailleVariantRefs": 2,
+      "templatedExampleRecords": 0,
+      "selfEchoRecords": 438
+    }
+  },
+  "headwordOverlap": {
+    "unionAllThree": 201517,
+    "intersectionAllThree": 9453,
+    "skypediacodeAndThichhoc": 49889,
+    "skypediacodeAndKoreader": 10013,
+    "thichhocAndKoreader": 12655,
+    "skypediacodeOnly": 50255,
+    "thichhocOnly": 94101,
+    "koreaderOnly": 3510,
+    "skypediacodeAndThichhocOnly": 40436,
+    "skypediacodeAndKoreaderOnly": 560,
+    "thichhocAndKoreaderOnly": 3202
+  },
+  "multiwordOverlap": {
+    "unionMultiword": 74233,
+    "intersectionAllThreeMultiword": 356,
+    "skypediacodeAndThichhocMultiword": 2395,
+    "skypediacodeAndKoreaderMultiword": 492,
+    "thichhocAndKoreaderMultiword": 2427,
+    "skypediacodeOnlyMultiword": 7710,
+    "thichhocOnlyMultiword": 59711,
+    "koreaderOnlyMultiword": 2210
+  },
+  "crossSourceCaseVariants": {
+    "totalHeadwordsWithDifferingRawCaseAcrossOrWithinSources": 2008,
+    "samples": [
+      {
+        "normalizedHeadword": "a bird in the hand is worth two in the bush",
+        "skypediacode": [
+          "A bird in the hand is worth two in the bush"
+        ],
+        "koreader": [
+          "a bird in the hand is worth two in the bush"
+        ]
+      },
+      {
+        "normalizedHeadword": "a picture is worth a thousand words",
+        "skypediacode": [
+          "A picture is worth a thousand words"
+        ],
+        "koreader": [
+          "a picture is worth a thousand words"
+        ]
+      },
+      {
+        "normalizedHeadword": "a-bomb",
+        "skypediacode": [
+          "a-bomb"
+        ],
+        "thichhoc": [
+          "a-bomb"
+        ],
+        "koreader": [
+          "A-bomb"
+        ]
+      },
+      {
+        "normalizedHeadword": "abaddon",
+        "skypediacode": [
+          "abaddon"
+        ],
+        "koreader": [
+          "Abaddon"
+        ]
+      },
+      {
+        "normalizedHeadword": "abel",
+        "skypediacode": [
+          "abel"
+        ],
+        "thichhoc": [
+          "abel"
+        ],
+        "koreader": [
+          "Abel"
+        ]
+      },
+      {
+        "normalizedHeadword": "abkhazia",
+        "thichhoc": [
+          "abkhazia"
+        ],
+        "koreader": [
+          "Abkhazia"
+        ]
+      },
+      {
+        "normalizedHeadword": "absentminded",
+        "skypediacode": [
+          "Absentminded"
+        ],
+        "thichhoc": [
+          "absentminded"
+        ]
+      },
+      {
+        "normalizedHeadword": "abu dhabi",
+        "thichhoc": [
+          "abu dhabi"
+        ],
+        "koreader": [
+          "Abu Dhabi"
+        ]
+      },
+      {
+        "normalizedHeadword": "abuja",
+        "thichhoc": [
+          "abuja"
+        ],
+        "koreader": [
+          "Abuja"
+        ]
+      },
+      {
+        "normalizedHeadword": "accra",
+        "thichhoc": [
+          "accra"
+        ],
+        "koreader": [
+          "Accra"
+        ]
+      },
+      {
+        "normalizedHeadword": "achilles",
+        "skypediacode": [
+          "achilles"
+        ],
+        "thichhoc": [
+          "achilles"
+        ],
+        "koreader": [
+          "Achilles"
+        ]
+      },
+      {
+        "normalizedHeadword": "achilles tendon",
+        "thichhoc": [
+          "achilles tendon"
+        ],
+        "koreader": [
+          "Achilles tendon"
+        ]
+      },
+      {
+        "normalizedHeadword": "achilles' heel",
+        "skypediacode": [
+          "Achilles’ heel"
+        ],
+        "thichhoc": [
+          "achilles' heel"
+        ]
+      },
+      {
+        "normalizedHeadword": "acid test",
+        "skypediacode": [
+          "Acid test"
+        ],
+        "thichhoc": [
+          "acid test"
+        ]
+      },
+      {
+        "normalizedHeadword": "across the board",
+        "skypediacode": [
+          "Across the board"
+        ],
+        "thichhoc": [
+          "across the board"
+        ]
+      },
+      {
+        "normalizedHeadword": "actions speak louder than words",
+        "skypediacode": [
+          "Actions Speak Louder Than Words"
+        ],
+        "koreader": [
+          "actions speak louder than words"
+        ]
+      },
+      {
+        "normalizedHeadword": "acts of the apostles",
+        "thichhoc": [
+          "acts of the apostles"
+        ],
+        "koreader": [
+          "Acts of the Apostles"
+        ]
+      },
+      {
+        "normalizedHeadword": "ad",
+        "skypediacode": [
+          "ad"
+        ],
+        "thichhoc": [
+          "ad"
+        ],
+        "koreader": [
+          "AD"
+        ]
+      },
+      {
+        "normalizedHeadword": "adam",
+        "skypediacode": [
+          "adam"
+        ],
+        "thichhoc": [
+          "adam"
+        ],
+        "koreader": [
+          "Adam"
+        ]
+      },
+      {
+        "normalizedHeadword": "adam's apple",
+        "thichhoc": [
+          "adam's apple"
+        ],
+        "koreader": [
+          "Adam's apple"
+        ]
+      }
+    ]
+  },
+  "threeWayQualityAndConflictAnalysis": {
+    "sharedHeadwordsAnalyzed": 9453,
+    "ipaComparison": {
+      "allThreeHaveIpaExactMatch": 818,
+      "allThreeHaveIpaConflict": 7935,
+      "partialIpaCoverageAcrossThree": 700,
+      "conflictSamples": [
+        {
+          "headword": "a",
+          "skypediacode": "/eɪ/",
+          "thichhoc": "/ə/",
+          "koreader": "/eɪ/"
+        },
+        {
+          "headword": "a priori",
+          "skypediacode": "/ˌeɪ praɪˈɔːraɪ/",
+          "thichhoc": "/ə pɹˈaɪɔˌɹaɪ/",
+          "koreader": "/ˌɑː pɹiˈɔːɹi/"
+        },
+        {
+          "headword": "aardvark",
+          "skypediacode": "/ˈɑːdvɑːk/",
+          "thichhoc": "/ˈɑɹdˌvɑɹk/",
+          "koreader": "/ˈɑːd.vɑːk/"
+        },
+        {
+          "headword": "aardwolf",
+          "skypediacode": "/ˈɑːdˌwʊlf/",
+          "thichhoc": "/ˈɑɹdˌwʊlf/",
+          "koreader": "/ˈɑːdwʊlf/"
+        },
+        {
+          "headword": "abacus",
+          "skypediacode": "/ˈæbəkəs/",
+          "thichhoc": "/ˈæbəkəs/",
+          "koreader": "/ˈæb.ə.kəs/"
+        },
+        {
+          "headword": "abalone",
+          "skypediacode": "/ˌæbəˈləʊni/",
+          "thichhoc": "/ˌæbəˈloʊni/",
+          "koreader": "/æb.əˈləʊ.ni/"
+        },
+        {
+          "headword": "abandon",
+          "skypediacode": "/əˈbændən/",
+          "thichhoc": "/əˈbændən/",
+          "koreader": "/əˈbæn.dən/"
+        },
+        {
+          "headword": "abandoned",
+          "skypediacode": "/əˈbændənd/",
+          "thichhoc": "/əˈbændənd/",
+          "koreader": "/əˈbæn.dənd/"
+        },
+        {
+          "headword": "abattoir",
+          "skypediacode": "/ˈæbətwɑː(r)/",
+          "thichhoc": "/ˌæbəˈtwɑɹ/",
+          "koreader": "/ˈæb.əˌtwɑː(ɹ)/"
+        },
+        {
+          "headword": "abbacy",
+          "skypediacode": "/ˈæbəsi/",
+          "thichhoc": "/ˈæb.ə.si/",
+          "koreader": "/ˈæb.ə.si/"
+        },
+        {
+          "headword": "abbatial",
+          "skypediacode": "/əˈbeɪʃəl/",
+          "thichhoc": "/əˈbeɪ.ʃəl/",
+          "koreader": "/əˈbeɪ.ʃəl/"
+        },
+        {
+          "headword": "abbess",
+          "skypediacode": "/ˈæbes/",
+          "thichhoc": "/ˈæb.ɪs/",
+          "koreader": "/ˈæb.ɪs/"
+        }
+      ]
+    },
+    "posComparison": {
+      "exactPosSetMatch": 6019,
+      "partialPosIntersection": 2799,
+      "disjointPosSets": 635,
+      "conflictSamples": [
+        {
+          "headword": "a",
+          "skypediacode": [
+            "adjective",
+            "noun",
+            "other",
+            "preposition",
+            "pronoun",
+            "verb"
+          ],
+          "thichhoc": [
+            "noun"
+          ],
+          "koreader": [
+            "interjection",
+            "noun",
+            "numeral",
+            "preposition"
+          ]
+        },
+        {
+          "headword": "a posteriori",
+          "skypediacode": [
+            "adjective",
+            "adverb"
+          ],
+          "thichhoc": [
+            "adjective",
+            "adverb"
+          ],
+          "koreader": [
+            "adjective"
+          ]
+        },
+        {
+          "headword": "a priori",
+          "skypediacode": [
+            "adverb"
+          ],
+          "thichhoc": [
+            "adjective",
+            "adverb"
+          ],
+          "koreader": [
+            "adjective"
+          ],
+          "disjoint": true
+        },
+        {
+          "headword": "abandon",
+          "skypediacode": [
+            "noun",
+            "verb"
+          ],
+          "thichhoc": [
+            "noun",
+            "verb"
+          ],
+          "koreader": [
+            "verb"
+          ]
+        },
+        {
+          "headword": "abandoned",
+          "skypediacode": [
+            "adjective",
+            "verb"
+          ],
+          "thichhoc": [
+            "adjective"
+          ],
+          "koreader": [
+            "adjective"
+          ]
+        },
+        {
+          "headword": "abel",
+          "skypediacode": [
+            "noun"
+          ],
+          "thichhoc": [
+            "noun"
+          ],
+          "koreader": [
+            "proper_noun"
+          ],
+          "disjoint": true
+        },
+        {
+          "headword": "abominate",
+          "skypediacode": [
+            "adjective",
+            "verb"
+          ],
+          "thichhoc": [
+            "verb"
+          ],
+          "koreader": [
+            "verb"
+          ]
+        },
+        {
+          "headword": "aboriginal",
+          "skypediacode": [
+            "adjective",
+            "noun"
+          ],
+          "thichhoc": [
+            "adjective",
+            "noun"
+          ],
+          "koreader": [
+            "adjective"
+          ]
+        },
+        {
+          "headword": "about",
+          "skypediacode": [
+            "adverb",
+            "preposition",
+            "verb"
+          ],
+          "thichhoc": [
+            "adjective",
+            "adverb"
+          ],
+          "koreader": [
+            "adverb",
+            "preposition"
+          ]
+        },
+        {
+          "headword": "above",
+          "skypediacode": [
+            "adjective",
+            "adverb",
+            "noun",
+            "preposition"
+          ],
+          "thichhoc": [
+            "adjective",
+            "adverb",
+            "noun"
+          ],
+          "koreader": [
+            "preposition"
+          ],
+          "disjoint": true
+        },
+        {
+          "headword": "abracadabra",
+          "skypediacode": [
+            "noun"
+          ],
+          "thichhoc": [
+            "noun"
+          ],
+          "koreader": [
+            "interjection"
+          ],
+          "disjoint": true
+        },
+        {
+          "headword": "achilles",
+          "skypediacode": [
+            "noun"
+          ],
+          "thichhoc": [
+            "noun"
+          ],
+          "koreader": [
+            "proper_noun"
+          ],
+          "disjoint": true
+        },
+        {
+          "headword": "ad",
+          "skypediacode": [
+            "noun"
+          ],
+          "thichhoc": [
+            "adverb",
+            "noun"
+          ],
+          "koreader": [
+            "adverb"
+          ],
+          "disjoint": true
+        },
+        {
+          "headword": "adam",
+          "skypediacode": [
+            "noun"
+          ],
+          "thichhoc": [
+            "noun"
+          ],
+          "koreader": [
+            "proper_noun"
+          ],
+          "disjoint": true
+        },
+        {
+          "headword": "advent",
+          "skypediacode": [
+            "noun"
+          ],
+          "thichhoc": [
+            "noun"
+          ],
+          "koreader": [
+            "proper_noun"
+          ],
+          "disjoint": true
+        }
+      ]
+    },
+    "vietnameseMeaningComparison": {
+      "sharedHeadwordsWithTokenOverlap": 8383,
+      "sharedHeadwordsWithZeroPairwiseTokenOverlap": 1070,
+      "divergenceSamples": [
+        {
+          "headword": "a",
+          "skypediacode": [
+            "Thuộc nguyên tử.",
+            "Át. (kể cả trong các trò chơi bài)."
+          ],
+          "thichhoc": [
+            "ăng-strôm (đơn vị đo chiều dài)",
+            "vitamin A"
+          ],
+          "koreader": [
+            "ờ",
+            "a"
+          ]
+        },
+        {
+          "headword": "abel",
+          "skypediacode": [
+            "Aben: con trai của Ađam và Eva mà bị giết bởi anh ruột Cain."
+          ],
+          "thichhoc": [
+            "Abel (nhà toán học Na Uy)",
+            "A-bên (con trai A-đam và Ê-va)"
+          ],
+          "koreader": [
+            "A-bên"
+          ]
+        },
+        {
+          "headword": "abracadabra",
+          "skypediacode": [
+            "Câu thần chú.",
+            "Lời nói khó hiểu."
+          ],
+          "thichhoc": [
+            "lời nói vô nghĩa; ba hoa"
+          ],
+          "koreader": [
+            "úm ba la xì bùa"
+          ]
+        },
+        {
+          "headword": "abstruse",
+          "skypediacode": [
+            "Khó hiểu.",
+            "Thâm thuý, sâu sắc."
+          ],
+          "thichhoc": [
+            "huyền diệu"
+          ],
+          "koreader": [
+            "huyền diệu"
+          ]
+        },
+        {
+          "headword": "absurd",
+          "skypediacode": [
+            "Vô lý.",
+            "Ngu xuẩn, ngớ ngẩn; buồn cười, lố bịch."
+          ],
+          "thichhoc": [
+            "hoang đường",
+            "phi lý; hoàn cảnh vô lý"
+          ],
+          "koreader": [
+            "hoang đường"
+          ]
+        },
+        {
+          "headword": "abundant",
+          "skypediacode": [
+            "Phong phú, nhiều, chan chứa; thừa thãi, dư dật."
+          ],
+          "thichhoc": [
+            "dồi dào"
+          ],
+          "koreader": [
+            "dồi dào"
+          ]
+        },
+        {
+          "headword": "accumulator",
+          "skypediacode": [
+            "Người tích luỹ.",
+            "Người thích làm giàu, người trữ của."
+          ],
+          "thichhoc": [
+            "bình điện"
+          ],
+          "koreader": [
+            "bình điện"
+          ]
+        },
+        {
+          "headword": "achilles",
+          "skypediacode": [
+            "Một anh hùng thần thoại, con trai của vua Peleus, sinh ra bởi nữ thần Thetis, trong Iliad là nhân vật trung tâm và là chiến binh hàng đầu.",
+            "Một tên nam được đặt từ tiếng Hy Lạp cổ đại."
+          ],
+          "thichhoc": [
+            "Achilles (anh hùng Hy Lạp trong Iliad)"
+          ],
+          "koreader": [
+            "A-sin"
+          ]
+        },
+        {
+          "headword": "acolyte",
+          "skypediacode": [
+            "Thầy tu cấp dưới, thầy dòng, thầy tăng.",
+            "Người theo hầu."
+          ],
+          "thichhoc": [
+            "chú giúp lễ"
+          ],
+          "koreader": [
+            "chú giúp lễ"
+          ]
+        },
+        {
+          "headword": "acorn",
+          "skypediacode": [
+            "Quả đầu."
+          ],
+          "thichhoc": [
+            "hạt sồi"
+          ],
+          "koreader": [
+            "hạt sồi"
+          ]
+        },
+        {
+          "headword": "acrid",
+          "skypediacode": [
+            "Hăng, cay sè.",
+            "Chua cay, gay gắt (lời nói, thái độ... )."
+          ],
+          "thichhoc": [
+            "chát"
+          ],
+          "koreader": [
+            "chát"
+          ]
+        },
+        {
+          "headword": "activist",
+          "skypediacode": [
+            "Nhà hoạt động xã hội, nhà hoạt động chính trị."
+          ],
+          "thichhoc": [
+            "hoạt động; đấu tranh (chính trị, xã hội)",
+            "phần tử tích cực"
+          ],
+          "koreader": [
+            "phần tử tích cực"
+          ]
+        },
+        {
+          "headword": "ad",
+          "skypediacode": [
+            "(viết tắt của advertisement)."
+          ],
+          "thichhoc": [
+            "sau Công nguyên",
+            "quảng cáo"
+          ],
+          "koreader": [
+            "CN, SCN"
+          ]
+        },
+        {
+          "headword": "adam",
+          "skypediacode": [
+            "A-dam (con người đầu tiên, thuỷ tổ loài người)."
+          ],
+          "thichhoc": [
+            "A-đam",
+            "Adam (kiến trúc sư người Scotland)"
+          ],
+          "koreader": [
+            "A-đam"
+          ]
+        },
+        {
+          "headword": "adamant",
+          "skypediacode": [
+            "Cứng rắn, rắn như kim cương.",
+            "Sắt đá, gang thép."
+          ],
+          "thichhoc": [
+            "kiên quyết",
+            "kim cương; ngọc cứng"
+          ],
+          "koreader": [
+            "kiên quyết"
+          ]
+        }
+      ]
+    },
+    "definitionEnComparisonThichhocVsKoreaderOnThreeWay": {
+      "bothHaveDefinitionEn": 6756,
+      "exactLowercaseDefinitionMatch": 0
+    }
+  },
+  "variantOverlap": {
+    "thichhocUniqueVariants": 143686,
+    "koreaderUniqueVariants": 55652,
+    "sharedLowercaseVariants": 15834
+  }
+}

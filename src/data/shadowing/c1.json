@@ -985,5 +985,685 @@
       { "word": "idiosyncratic", "ipa": "/ˌɪdiəsɪŋˈkrætɪk/", "pos": "adj", "vi": "đặc thù, mang dấu ấn riêng" },
       { "word": "adaptive reuse", "ipa": "/əˈdæptɪv riːˈjuːz/", "pos": "n", "vi": "tái sử dụng thích ứng công trình cũ" }
     ]
+  },
+  {
+    "id": "shadow-c1-10",
+    "level": "C1",
+    "category": "Opinions & Speaking",
+    "topic": "Sự trôi chảy do công cụ soạn thảo tạo ra và giọng văn học thuật đích thực",
+    "title": "Algorithmic Fluency vs. Genuine Voice in Academic Writing",
+    "titleVi": "Sự trôi chảy do thuật toán tạo ra và giọng văn học thuật đích thực",
+    "summary": "Bài phân tích sâu về ranh giới giữa việc dùng công cụ gợi ý câu chữ và giữ quyền làm chủ lập luận, sắc thái tư duy cá nhân trong viết học thuật.",
+    "purpose": "Luyện nhịp diễn thuyết học thuật C1 với từ vựng chính xác, câu phức nhiều tầng và ngắt nhịp sắc sảo.",
+    "durationSec": 148,
+    "durationLabel": "~2 phút 28 giây",
+    "audio": { "uk": null, "us": null },
+    "segments": [
+      {
+        "id": "shadow-c1-10-s1",
+        "en": "Read ten university application essays drafted with heavy automated polishing, and an unsettling sensation quickly sets in: every paragraph gleams on the surface, yet none sounds unmistakably lived-in.",
+        "vi": "Hãy đọc mười bài luận ứng tuyển đại học được đánh bóng dày đặc bằng công cụ tự động, một cảm giác băn khoăn sẽ nhanh chóng xuất hiện: đoạn nào bề mặt cũng bóng bẩy, nhưng chẳng bài nào nghe ra dấu ấn trải nghiệm thật.",
+        "focusNote": "Dừng nhẹ ở dấu hai chấm để làm nổi bật 'gleams on the surface'."
+      },
+      {
+        "id": "shadow-c1-10-s2",
+        "en": "Sentences glide from balanced openings to symmetrical conclusions with zero grammatical friction, precisely because statistical models average away the jagged edges that mark real human reasoning.",
+        "vi": "Các câu văn trôi từ mở bài cân đối tới kết luận đối xứng mà không chút vấp ngữ pháp, chính vì mô hình thống kê đã làm phẳng những góc cạnh lởm chởm vốn làm nên dấu hiệu tư duy thật của con người.",
+        "focusNote": "Nhấn cụm hình ảnh 'jagged edges'."
+      },
+      {
+        "id": "shadow-c1-10-s3",
+        "en": "For second-language scholars, of course, grammar checkers and phrasing suggestions have legitimately lowered long-standing barriers to participating in international journals.",
+        "vi": "Tất nhiên, với các học giả viết bằng ngôn ngữ thứ hai, công cụ rà soát ngữ pháp và gợi ý diễn đạt đã thực sự hạ thấp những rào cản lâu năm khi tham gia các tạp chí quốc tế.",
+        "focusNote": "Mở nhượng bộ cân bằng với 'of course,'."
+      },
+      {
+        "id": "shadow-c1-10-s4",
+        "en": "Clearing away distracting preposition slips or awkward collocations allows an original argument from Hanoi or Nairobi to be judged on intellectual substance rather than surface polish.",
+        "vi": "Loại bỏ những lỗi giới từ dễ gây xao nhãng hay cách kết hợp từ gượng gạo giúp một lập luận độc đáo từ Hà Nội hay Nairobi được đánh giá dựa trên chiều sâu tri thức thay vì lớp vỏ câu chữ.",
+        "focusNote": "Nhấn đối lập giữa 'intellectual substance' và 'surface polish'."
+      },
+      {
+        "id": "shadow-c1-10-s5",
+        "en": "The trouble begins only when writers mistake fluent syntax for genuine comprehension, handing over the messy middle stage where half-formed intuitions turn into defensible claims.",
+        "vi": "Vấn đề chỉ nảy sinh khi người viết nhầm lẫn cú pháp trôi chảy với sự thấu hiểu thực sự, giao phó mất chặng giữa ngổn ngang nơi những trực giác còn dang dở được rèn thành luận điểm vững chắc.",
+        "focusNote": "Đọc rõ 'fluent syntax' và 'defensible claims'."
+      },
+      {
+        "id": "shadow-c1-10-s6",
+        "en": "Anyone who has wrestled with a stubborn paragraph at midnight knows that awkward first drafts are not defects to hide; they are diagnostic tools exposing where logic still wobbles.",
+        "vi": "Bất kỳ ai từng vật lộn với một đoạn văn cứng đầu lúc nửa đêm đều hiểu bản nháp thô vụng về không phải khuyết tật cần giấu; chúng là công cụ chẩn đoán chỉ ra chỗ mạch logic còn chông chênh.",
+        "focusNote": "Dừng nhẹ ở dấu chấm phẩy sau 'to hide;'."
+      },
+      {
+        "id": "shadow-c1-10-s7",
+        "en": "When software leaps straight from three bullet points to a poised academic paragraph, it spares the author the very friction that exposes hidden contradictions.",
+        "vi": "Khi phần mềm nhảy thẳng từ ba gạch đầu dòng sang một đoạn văn học thuật chững chạc, nó vô tình tước đi của tác giả chính độ ma sát giúp bộc lộ những mâu thuẫn ẩn giấu.",
+        "focusNote": "Nhấn cụm 'spares the author the very friction'."
+      },
+      {
+        "id": "shadow-c1-10-s8",
+        "en": "Equally concerning is stylistic homogenization: diverse regional metaphors and quiet understatement get replaced by a uniform, overconfident house tone.",
+        "vi": "Đáng lo ngại không kém là sự đồng hóa phong cách: những ẩn dụ mang sắc thái vùng miền đa dạng và lối nói tiết chế chừng mực bị thay thế bằng một giọng điệu đồng phục tự tin thái quá.",
+        "enUk": "Equally concerning is stylistic homogenisation: diverse regional metaphors and quiet understatement get replaced by a uniform, overconfident house tone.",
+        "focusNote": "Phát âm rõ 'stylistic homogenization'."
+      },
+      {
+        "id": "shadow-c1-10-s9",
+        "en": "Over time, readers learn to skim past that glossy cadence instinctively, sensing a suspicious absence of intellectual risk beneath the polished vocabulary.",
+        "vi": "Theo thời gian, người đọc dần hình thành bản năng lướt qua nhịp văn bóng bẩy ấy, cảm nhận được sự vắng mặt đáng ngờ của tinh thần dám đặt cược trí tuệ phía dưới lớp từ vựng mượt mà.",
+        "focusNote": "Nhấn cụm 'suspicious absence of intellectual risk'."
+      },
+      {
+        "id": "shadow-c1-10-s10",
+        "en": "Preserving genuine voice does not require rejecting digital tools altogether, nor romanticizing clumsy phrasing for its own sake.",
+        "vi": "Giữ gìn giọng văn đích thực không đòi hỏi phải chối bỏ hoàn toàn công cụ số, cũng không phải lãng mạn hóa sự vụng về câu chữ chỉ để tỏ ra nguyên bản.",
+        "focusNote": "Cấu trúc song song phủ định rõ ràng."
+      },
+      {
+        "id": "shadow-c1-10-s11",
+        "en": "Rather, it calls for writing the messy structural skeleton by hand first, deciding which evidence earns weight, and treating automated edits strictly as a skeptical copy editor.",
+        "vi": "Thay vào đó, nó đòi hỏi tự tay dựng bộ khung cấu trúc còn ngổn ngang trước, tự quyết định dẫn chứng nào đáng mang sức nặng, và chỉ coi chỉnh sửa tự động như một biên tập viên khó tính.",
+        "enUk": "Rather, it calls for writing the messy structural skeleton by hand first, deciding which evidence earns weight, and treating automated edits strictly as a sceptical copy editor.",
+        "focusNote": "Nhấn cụm 'skeptical copy editor'."
+      },
+      {
+        "id": "shadow-c1-10-s12",
+        "en": "In seminars as in published monographs, what endures is rarely the smoothest sentence—it is a mind visibly wrestling with complexity in public.",
+        "vi": "Trong phòng thảo luận cũng như trong chuyên khảo đã xuất bản, điều đọng lại lâu bền hiếm khi là câu văn mượt nhất — mà là một trí tuệ hiện lên rõ ràng khi đang đối thoại với sự phức tạp.",
+        "focusNote": "Dừng nhẹ ở dấu gạch ngang, hạ giọng sâu."
+      },
+      {
+        "id": "shadow-c1-10-s13",
+        "en": "Universities also share responsibility here: when grading rubrics reward predictable five-paragraph symmetry over tentative, closely argued inquiry, students understandably reach for automated polish.",
+        "vi": "Các trường đại học cũng có phần trách nhiệm ở đây: khi thang chấm điểm ưu ái bố cục năm đoạn khuôn mẫu hơn là những khám phá dè dặt nhưng lập luận chặt chẽ, sinh viên dễ tìm tới lớp đánh bóng tự động là điều dễ hiểu.",
+        "focusNote": "Nhấn cụm 'tentative, closely argued inquiry'."
+      },
+      {
+        "id": "shadow-c1-10-s14",
+        "en": "Making room for oral defense and rough-draft workshops shifts incentives back toward genuine synthesis rather than spotless decorative prose.",
+        "vi": "Mở thêm không gian cho bảo vệ vấn đáp và buổi góp ý bản nháp thô kéo động lực quay lại với khả năng tổng hợp thật sự thay vì thứ văn xuôi trang trí không tì vết.",
+        "enUk": "Making room for oral defence and rough-draft workshops shifts incentives back toward genuine synthesis rather than spotless decorative prose.",
+        "focusNote": "Đọc rõ 'genuine synthesis'."
+      },
+      {
+        "id": "shadow-c1-10-s15",
+        "en": "Fluency earned through revision leaves fingerprints on every page; fluency borrowed wholesale leaves only an echo.",
+        "vi": "Sự trôi chảy có được qua quá trình tự sửa bài để lại dấu vân tay trên từng trang viết; sự trôi chảy vay mượn trọn gói chỉ để lại một tiếng vọng rỗng.",
+        "focusNote": "Kết bài bằng cặp tương phản gọn, sắc."
+      }
+    ],
+    "keyVocab": [
+      { "word": "unsettling", "ipa": "/ʌnˈsetlɪŋ/", "pos": "adj", "vi": "gây bất an, băn khoăn" },
+      { "word": "homogenization", "ipa": "/həˌmɒdʒənaɪˈzeɪʃn/", "pos": "n", "vi": "sự đồng nhất hóa" },
+      { "word": "understatement", "ipa": "/ˈʌndəsteɪtmənt/", "pos": "n", "vi": "cách nói tiết chế, nhẹ đi" },
+      { "word": "cadence", "ipa": "/ˈkeɪdns/", "pos": "n", "vi": "nhịp điệu câu văn/giọng nói" },
+      { "word": "defensible", "ipa": "/dɪˈfensəbl/", "pos": "adj", "vi": "có thể bảo vệ được bằng lý lẽ" },
+      { "word": "wholesale", "ipa": "/ˈhəʊlseɪl/", "pos": "adv/adj", "vi": "trọn gói, nguyên khối" }
+    ]
+  },
+  {
+    "id": "shadow-c1-11",
+    "level": "C1",
+    "category": "Work & Study",
+    "topic": "Điều phối hội thảo song ngữ khi thuật ngữ chuyên môn không tương đương hoàn toàn",
+    "title": "Leading a Bilingual Workshop When Technical Terms Don't Map Cleanly",
+    "titleVi": "Điều phối hội thảo song ngữ khi thuật ngữ chuyên môn không tương đương hoàn toàn",
+    "summary": "Kinh nghiệm dẫn dắt phiên thảo luận chuyên ngành có cả khách mời quốc tế và chuyên gia địa phương bằng cách giải thích khái niệm thay vì dịch máy móc từng chữ.",
+    "purpose": "Luyện điều phối đối thoại chuyên môn đa ngôn ngữ tinh tế, giữ sự tôn trọng cho cả hai phía người tham dự.",
+    "durationSec": 148,
+    "durationLabel": "~2 phút 28 giây",
+    "audio": { "uk": null, "us": null },
+    "segments": [
+      {
+        "id": "shadow-c1-11-s1",
+        "en": "Anyone who has moderated a bilingual workshop knows that the hardest moments rarely involve everyday grammar; they erupt around seemingly modest technical nouns that carry incompatible legal histories.",
+        "vi": "Bất kỳ ai từng điều phối một buổi hội thảo song ngữ đều biết những khoảnh khắc khó nhất hiếm khi nằm ở ngữ pháp thông thường; chúng bùng lên quanh những danh từ chuyên môn tưởng chừng đơn giản nhưng mang lịch sử pháp lý không tương thích.",
+        "focusNote": "Nhấn động từ 'erupt' và cụm 'incompatible legal histories'."
+      },
+      {
+        "id": "shadow-c1-11-s2",
+        "en": "Last autumn, I facilitated a two-day urban watershed seminar linking local municipal engineers in Hue with visiting hydrologists from Melbourne and Delft.",
+        "vi": "Mùa thu năm ngoái, tôi điều phối một hội thảo hai ngày về lưu vực đô thị kết nối các kỹ sư đô thị địa phương tại Huế với các nhà thủy văn học từ Melbourne và Delft.",
+        "focusNote": "Phát âm rõ 'watershed', 'municipal', 'hydrologists'."
+      },
+      {
+        "id": "shadow-c1-11-s3",
+        "en": "Within the first hour, both sides kept repeating phrases translated roughly as 'community stewardship,' yet nodding politely while picturing completely different funding responsibilities.",
+        "vi": "Chỉ trong giờ đầu tiên, cả hai phía liên tục lặp lại cụm từ tạm dịch là 'quản lý cộng đồng', gật đầu lịch sự với nhau trong khi trong đầu hình dung hai cơ chế trách nhiệm tài chính hoàn toàn khác biệt.",
+        "focusNote": "Nhấn đối lập giữa 'nodding politely' và 'completely different funding responsibilities'."
+      },
+      {
+        "id": "shadow-c1-11-s4",
+        "en": "For the visiting consultants, the term implied voluntary neighborhood associations raising private grants; for local ward officials, it meant formal co-management alongside district budgets.",
+        "vi": "Với nhóm chuyên gia quốc tế, thuật ngữ đó hàm ý các hội cư dân tự nguyện tự gây quỹ tư nhân; còn với cán bộ phường địa phương, nó có nghĩa là đồng quản lý chính thức gắn với ngân sách quận.",
+        "enUk": "For the visiting consultants, the term implied voluntary neighbourhood associations raising private grants; for local ward officials, it meant formal co-management alongside district budgets.",
+        "focusNote": "Ngắt nhịp rõ ở dấu chấm phẩy để đối chiếu hai cách hiểu."
+      },
+      {
+        "id": "shadow-c1-11-s5",
+        "en": "Had we kept moving rapidly through the slide deck, that silent mismatch would have produced a sleek final report nobody could actually implement.",
+        "vi": "Nếu lúc đó cứ lướt nhanh qua bộ trang chiếu, sự lệch pha thầm lặng ấy hẳn đã đẻ ra một bản báo cáo cuối cùng bóng bẩy nhưng chẳng ai triển khai nổi.",
+        "focusNote": "Nhấn cấu trúc điều kiện đảo ngữ 'Had we kept moving'."
+      },
+      {
+        "id": "shadow-c1-11-s6",
+        "en": "So I paused the Q&A, wrote both terms side by side on the whiteboard, and asked each speaker to describe concrete actors rather than abstract labels.",
+        "vi": "Vì vậy tôi tạm dừng phần hỏi đáp, viết cả hai thuật ngữ song song lên bảng trắng và đề nghị từng diễn giả mô tả các chủ thể cụ thể thay vì nhãn gọi trừu tượng.",
+        "focusNote": "Nhấn cặp đối lập 'concrete actors' và 'abstract labels'."
+      },
+      {
+        "id": "shadow-c1-11-s7",
+        "en": "Slowing the room down felt mildly awkward for ten minutes, especially under a tight conference schedule.",
+        "vi": "Việc làm chậm nhịp cả phòng họp tạo cảm giác hơi gượng gạo suốt mười phút, đặc biệt dưới lịch hội nghị khá sít sao.",
+        "focusNote": "Đọc mượt 'mildly awkward'."
+      },
+      {
+        "id": "shadow-c1-11-s8",
+        "en": "Yet once we unpacked who signs maintenance checks, who owns pump keys, and who calls emergency crews during floods, tension visibly melted.",
+        "vi": "Thế nhưng một khi cùng bóc tách rõ ai ký chi trả bảo trì, ai giữ chìa khóa trạm bơm và ai điều đội ứng cứu khi lũ lên, bầu không khí căng thẳng dịu hẳn xuống.",
+        "focusNote": "Đọc dứt khoát chuỗi ba câu hỏi thực tế."
+      },
+      {
+        "id": "shadow-c1-11-s9",
+        "en": "Just as importantly, keeping a bilingual glossary on a shared screen prevented the quieter local practitioners from receding behind faster English speakers.",
+        "vi": "Quan trọng không kém, việc giữ một bảng chú giải song ngữ trên màn hình chung giúp các chuyên viên địa phương vốn điềm tĩnh hơn không bị lép vế trước những người nói tiếng Anh nhanh.",
+        "focusNote": "Phát âm rõ 'bilingual glossary' và 'receding'."
+      },
+      {
+        "id": "shadow-c1-11-s10",
+        "en": "In cross-border collaboration, precision is rarely achieved by finding a prettier synonym; it depends on building brief conceptual bridges in plain words.",
+        "vi": "Trong hợp tác xuyên biên giới, sự chính xác hiếm khi đạt được nhờ tìm một từ đồng nghĩa hay hơn; nó phụ thuộc vào việc bắc những nhịp cầu khái niệm ngắn bằng ngôn từ giản dị.",
+        "focusNote": "Nhấn cụm 'conceptual bridges'."
+      },
+      {
+        "id": "shadow-c1-11-s11",
+        "en": "When moderators give participants permission to ask, 'What does that look like on a Tuesday afternoon?' jargon suddenly stops acting as a wall.",
+        "vi": "Khi người điều phối cho phép người tham dự hỏi 'Điều đó diễn ra cụ thể thế nào vào một buổi chiều thứ Ba?' thì biệt ngữ lập tức ngừng đóng vai bức tường ngăn cách.",
+        "focusNote": "Đọc câu hỏi minh họa với giọng tự nhiên, sinh động."
+      },
+      {
+        "id": "shadow-c1-11-s12",
+        "en": "By the second afternoon, the group stopped translating single words mechanically and began co-designing schedules grounded in real institutional constraints.",
+        "vi": "Đến chiều ngày thứ hai, cả nhóm ngừng dịch từng từ một cách máy móc và bắt đầu cùng thiết kế lịch trình bám sát những ràng buộc thực tế của bộ máy.",
+        "focusNote": "Phát âm rõ 'institutional constraints'."
+      },
+      {
+        "id": "shadow-c1-11-s13",
+        "en": "Equally valuable was distributing a one-page plain-language summary of disputed phrases each evening so participants could double-check nuances with colleagues overnight before voting the next morning.",
+        "vi": "Giá trị không kém là việc phát bản tóm tắt một trang bằng ngôn ngữ dễ hiểu về các cụm từ dễ gây tranh cãi vào mỗi buổi tối để người tham dự rà kỹ sắc thái cùng đồng nghiệp qua đêm trước khi biểu quyết sáng hôm sau.",
+        "focusNote": "Phát âm rõ 'plain-language summary' và 'nuances'."
+      },
+      {
+        "id": "shadow-c1-11-s14",
+        "en": "That extra breath overnight quietly prevented at least three costly misunderstandings over procurement timelines and flood-gate maintenance thresholds that had stalled earlier joint initiatives.",
+        "vi": "Khoảng nghỉ thêm qua đêm ấy đã âm thầm ngăn được ít nhất ba hiểu lầm tốn kém về tiến độ đấu thầu và ngưỡng bảo trì cửa xả lũ từng làm đình trệ các sáng kiến chung trước kia.",
+        "focusNote": "Nhấn 'costly misunderstandings' và 'stalled earlier joint initiatives'."
+      },
+      {
+        "id": "shadow-c1-11-s15",
+        "en": "Good facilitation across languages means valuing shared clarity slightly more than staying five minutes ahead of the agenda.",
+        "vi": "Điều phối tốt giữa các ngôn ngữ nghĩa là coi trọng sự thấu hiểu chung nhỉnh hơn một chút so với việc chạy trước chương trình năm phút.",
+        "focusNote": "Kết bài điềm đạm, chắc chắn."
+      }
+    ],
+    "keyVocab": [
+      { "word": "incompatible", "ipa": "/ˌɪnkəmˈpætəbl/", "pos": "adj", "vi": "không tương thích" },
+      { "word": "stewardship", "ipa": "/ˈstjuːədʃɪp/", "pos": "n", "vi": "trách nhiệm trông nom, quản trị" },
+      { "word": "mismatch", "ipa": "/ˈmɪsmætʃ/", "pos": "n", "vi": "sự lệch pha, không khớp" },
+      { "word": "unpack", "ipa": "/ʌnˈpæk/", "pos": "v", "vi": "bóc tách, phân tích kỹ" },
+      { "word": "practitioner", "ipa": "/prækˈtɪʃənə/", "pos": "n", "vi": "người làm chuyên môn thực tế" },
+      { "word": "jargon", "ipa": "/ˈdʒɑːɡən/", "pos": "n", "vi": "biệt ngữ chuyên ngành" }
+    ]
+  },
+  {
+    "id": "shadow-c1-12",
+    "level": "C1",
+    "category": "Travel & Situations",
+    "topic": "Ứng xử tinh tế với sự đồng thuận và ranh giới chụp ảnh tại cộng đồng nông thôn",
+    "title": "Navigating Local Customs Around Photography in Rural Communities",
+    "titleVi": "Ứng xử tinh tế với quy tắc chụp ảnh tại cộng đồng nông thôn",
+    "summary": "Suy ngẫm và hướng dẫn thực hành khi du lịch hoặc điền dã tại vùng quê: đặt máy ảnh xuống trước, xin phép rõ ràng và tôn trọng quyền từ chối.",
+    "purpose": "Luyện diễn đạt các vấn đề đạo đức du lịch, tương tác văn hóa và sự tế nhị ở trình độ C1.",
+    "durationSec": 148,
+    "durationLabel": "~2 phút 28 giây",
+    "audio": { "uk": null, "us": null },
+    "segments": [
+      {
+        "id": "shadow-c1-12-s1",
+        "en": "Nothing alters the emotional temperature of a quiet village lane faster than a visitor raising a telephoto lens before saying hello.",
+        "vi": "Không gì làm thay đổi bầu không khí cảm xúc của một con ngõ làng yên tĩnh nhanh hơn cảnh một vị khách giơ ống kính tele lên trước cả lời chào.",
+        "focusNote": "Nhấn cụm 'emotional temperature' và 'telephoto lens'."
+      },
+      {
+        "id": "shadow-c1-12-s2",
+        "en": "In an era where travel photos circulate instantaneously across social feeds, tourists often treat rural work—winnowing rice, mending nets, weaving bamboo—as effortless public scenery.",
+        "vi": "Trong thời đại ảnh du lịch lan truyền tức thì trên các trang mạng, du khách thường coi lao động nông thôn — sàng gạo, vá lưới, đan tre — như phông nền công cộng mặc nhiên.",
+        "focusNote": "Đọc mượt chuỗi hành động giữa hai dấu gạch ngang."
+      },
+      {
+        "id": "shadow-c1-12-s3",
+        "en": "Yet stepping onto someone's porch with a camera already aimed blurs the boundary between genuine curiosity and quiet intrusion.",
+        "vi": "Thế nhưng bước tới hiên nhà ai đó với chiếc máy ảnh đã chĩa sẵn làm mờ ranh giới giữa sự tò mò chân thành và hành vi xâm lấn tế nhị.",
+        "focusNote": "Nhấn cặp đối lập 'genuine curiosity' và 'quiet intrusion'."
+      },
+      {
+        "id": "shadow-c1-12-s4",
+        "en": "True consent also requires noticing power asymmetries: an elder weaving baskets at noon may smile out of hospitality while actually feeling uncomfortable refusing a stranger.",
+        "vi": "Sự đồng thuận thật sự cũng đòi hỏi nhận ra bất cân xứng vị thế: một cụ già đang đan rổ buổi trưa có thể mỉm cười vì hiếu khách dù thực lòng thấy ngại khi từ chối người lạ.",
+        "focusNote": "Phát âm rõ 'power asymmetries' và 'hospitality'."
+      },
+      {
+        "id": "shadow-c1-12-s5",
+        "en": "Whenever I travel with friends, we follow a simple discipline: keep cameras inside bags for the first fifteen minutes in any new hamlet.",
+        "vi": "Mỗi khi đi cùng bạn bè, chúng tôi giữ một kỷ luật đơn giản: cất máy ảnh trong túi suốt mười lăm phút đầu tiên ở bất kỳ xóm làng mới nào.",
+        "focusNote": "Dừng nhẹ sau dấu hai chấm để nhấn quy tắc."
+      },
+      {
+        "id": "shadow-c1-12-s6",
+        "en": "Instead, we sit, buy fruit or tea where appropriate, learn basic greetings, and let conversation determine whether taking a portrait even feels welcome.",
+        "vi": "Thay vào đó, chúng tôi ngồi xuống, mua trái cây hay chén trà đúng chỗ, học vài câu chào cơ bản và để cuộc trò chuyện quyết định xem việc xin chụp ảnh có thật sự tự nhiên không.",
+        "focusNote": "Nhịp điệu khoan thai, tôn trọng."
+      },
+      {
+        "id": "shadow-c1-12-s7",
+        "en": "Even when someone agrees warmly, I explain plainly where the photo might end up—whether solely in a family album or on a public website.",
+        "vi": "Ngay cả khi ai đó vui vẻ đồng ý, tôi vẫn giải thích rõ bức ảnh có thể xuất hiện ở đâu — chỉ trong cuốn album gia đình hay trên một trang web công khai.",
+        "focusNote": "Nhấn 'explain plainly'."
+      },
+      {
+        "id": "shadow-c1-12-s8",
+        "en": "Children deserve particular restraint; photographing schoolyards without a teacher's and parent's explicit permission is something responsible travelers simply leave out.",
+        "vi": "Trẻ em cần được giữ chừng mực đặc biệt; chụp ảnh sân trường khi chưa có sự cho phép rõ ràng của thầy cô và phụ huynh là điều người đi du lịch có trách nhiệm dứt khoát bỏ qua.",
+        "enUk": "Children deserve particular restraint; photographing schoolyards without a teacher's and parent's explicit permission is something responsible travellers simply leave out.",
+        "focusNote": "Nhấn từ 'restraint' và 'explicit permission'."
+      },
+      {
+        "id": "shadow-c1-12-s9",
+        "en": "Curiously, showing people the image immediately on the screen—or mailing a printed copy weeks later—often transforms an awkward transaction into a warm exchange.",
+        "vi": "Thật thú vị, việc cho mọi người xem ngay bức ảnh trên màn hình — hoặc gửi bưu điện một tấm ảnh in vài tuần sau — thường biến một giao dịch gượng gạo thành cuộc trao đổi ấm áp.",
+        "focusNote": "Nhấn đối lập 'awkward transaction' và 'warm exchange'."
+      },
+      {
+        "id": "shadow-c1-12-s10",
+        "en": "And on mornings when a weaver shakes her head gently, putting the lens down without persuasion respects dignity far better than any caption ever could.",
+        "vi": "Và vào những buổi sáng một người thợ dệt khẽ lắc đầu, hạ ống kính xuống mà không nài nỉ thể hiện sự tôn trọng phẩm giá tốt hơn bất kỳ dòng chú thích ảnh nào.",
+        "focusNote": "Đọc dịu nhẹ cụm 'without persuasion'."
+      },
+      {
+        "id": "shadow-c1-12-s11",
+        "en": "After all, a memory does not vanish simply because it stays unphotographed.",
+        "vi": "Suy cho cùng, một ký ức đâu có tan biến chỉ vì nó không được chụp lại.",
+        "focusNote": "Câu ngắn nổi bật giữa bài, đọc chậm rãi."
+      },
+      {
+        "id": "shadow-c1-12-s12",
+        "en": "Walking away with empty camera cards and lighter conversations frequently teaches far more about a place than capturing fifty hurried silhouettes.",
+        "vi": "Ra về với thẻ nhớ trống nhưng mang theo những cuộc trò chuyện nhẹ nhõm thường dạy ta nhiều hơn về một vùng đất so với việc chớp năm mươi bóng dáng vội vã.",
+        "focusNote": "Nhấn 'silhouettes' (/ˌsɪluˈets/)."
+      },
+      {
+        "id": "shadow-c1-12-s13",
+        "en": "When tour guides and field researchers model that quiet restraint openly, newcomers quickly absorb the unwritten etiquette too: presence always precedes documentation, uninvited lenses intrude on private labor, and human comfort outranks framing or composition.",
+        "vi": "Khi hướng dẫn viên và người đi nghiên cứu thực địa công khai làm gương cho sự tiết chế nhẹ nhàng ấy, người mới cũng nhanh chóng thấm nhuần phép lịch sự bất thành văn: sự hiện diện luôn đến trước việc ghi hình, ống kính không mời xâm phạm lao động riêng tư, và sự thoải mái của con người luôn xếp trên bố cục ảnh.",
+        "enUk": "When tour guides and field researchers model that quiet restraint openly, newcomers quickly absorb the unwritten etiquette too: presence always precedes documentation, uninvited lenses intrude on private labour, and human comfort outranks framing or composition.",
+        "focusNote": "Nhấn cặp đối lập 'presence always precedes documentation'."
+      },
+      {
+        "id": "shadow-c1-12-s14",
+        "en": "Conversely, the most generous hosts frequently invite you closer once they sense your primary aim is genuinely understanding their daily craft rather than harvesting an exotic backdrop for strangers online.",
+        "vi": "Ngược lại, những chủ nhà hào phóng nhất thường chủ động mời bạn lại gần hơn một khi họ cảm nhận mục đích chính của bạn là hiểu nghề của họ chứ không phải săn phông nền lạ mắt cho người lạ trên mạng.",
+        "focusNote": "Phát âm rõ 'harvesting an exotic backdrop'."
+      },
+      {
+        "id": "shadow-c1-12-s15",
+        "en": "Respectful travel begins the moment our curiosity slows down enough to ask permission first.",
+        "vi": "Du lịch văn minh bắt đầu ngay khoảnh khắc sự tò mò của ta chậm lại đủ để cất lời xin phép trước.",
+        "focusNote": "Kết bài tròn trịa, sâu lắng."
+      }
+    ],
+    "keyVocab": [
+      { "word": "intrusion", "ipa": "/ɪnˈtruːʒn/", "pos": "n", "vi": "sự xâm phạm riêng tư" },
+      { "word": "asymmetry", "ipa": "/ˌeɪˈsɪmətri/", "pos": "n", "vi": "sự bất cân xứng" },
+      { "word": "restraint", "ipa": "/rɪˈstreɪnt/", "pos": "n", "vi": "sự tiết chế, chừng mực" },
+      { "word": "explicit", "ipa": "/ɪkˈsplɪsɪt/", "pos": "adj", "vi": "rõ ràng, minh bạch" },
+      { "word": "persuasion", "ipa": "/pəˈsweɪʒn/", "pos": "n", "vi": "sự thuyết phục, nài ép" },
+      { "word": "silhouette", "ipa": "/ˌsɪluˈet/", "pos": "n", "vi": "bóng dáng, hình bóng" }
+    ]
+  },
+  {
+    "id": "shadow-c1-13",
+    "level": "C1",
+    "category": "Stories & Narration",
+    "topic": "Dịch lại những trang thư tay trong cuốn sổ cũ của ông nội",
+    "title": "Translating My Grandfather's Letters From Wartime Notebooks",
+    "titleVi": "Dịch lại những trang thư tay trong sổ cũ của ông nội",
+    "summary": "Hành trình chuyển ngữ những bức thư cũ viết bằng mực tím phai màu sang tiếng Anh để thế hệ em cháu sinh ra ở nước ngoài hiểu được sự chừng mực và tình thân.",
+    "purpose": "Luyện kể chuyện nội tâm tinh tế ở trình độ C1 với sắc thái văn chương và ngôn ngữ học.",
+    "durationSec": 148,
+    "durationLabel": "~2 phút 28 giây",
+    "audio": { "uk": null, "us": null },
+    "segments": [
+      {
+        "id": "shadow-c1-13-s1",
+        "en": "When my younger cousins who grew up in Sydney asked what our grandfather sounded like, I unlocked a tin biscuit box holding three pocket notebooks from the late nineteen-sixties.",
+        "vi": "Khi mấy đứa em họ lớn lên ở Sydney hỏi giọng điệu của ông nội ngày xưa nghe như thế nào, tôi mở chiếc hộp thiếc đựng bánh quy cất ba cuốn sổ tay bỏ túi từ cuối thập niên sáu mươi.",
+        "focusNote": "Giọng kể hồi ức chậm, nhấn nhẹ chi tiết 'tin biscuit box'."
+      },
+      {
+        "id": "shadow-c1-13-s2",
+        "en": "Inside, faded violet ink traced cramped lines across coarse wartime paper, recording train transfers, mosquito nets, and hurried letters drafted to my grandmother.",
+        "vi": "Bên trong, nét mực tím nhạt phai màu viết dày khít trên nền giấy thời chiến thô ráp, ghi lại những chặng chuyển tàu, màn chống muỗi và những lá thư viết vội gửi bà nội.",
+        "focusNote": "Nhấn tính từ gợi tả 'faded violet ink' và 'coarse wartime paper'."
+      },
+      {
+        "id": "shadow-c1-13-s3",
+        "en": "At first I assumed translating forty short pages into English would simply be a weekend exercise in careful vocabulary.",
+        "vi": "Ban đầu tôi cứ ngỡ việc dịch bốn mươi trang ngắn sang tiếng Anh chỉ đơn giản là một bài tập cuối tuần chọn từ ngữ cẩn thận.",
+        "focusNote": "Đọc nhẹ 'At first I assumed'."
+      },
+      {
+        "id": "shadow-c1-13-s4",
+        "en": "Within two paragraphs, however, I stalled—not over rare historical nouns, but over kinship pronouns and quiet emotional restraint.",
+        "vi": "Thế nhưng chỉ sau hai đoạn, tôi khựng lại — không phải vì những danh từ lịch sử hiếm gặp, mà vì đại từ xưng hô họ hàng và sự dè dặt cảm xúc lặng lẽ.",
+        "focusNote": "Dừng nhẹ ở dấu gạch ngang, nhấn 'kinship pronouns'."
+      },
+      {
+        "id": "shadow-c1-13-s5",
+        "en": "In Vietnamese, the single pair of pronouns my grandfather chose already carried lifelong tenderness, modesty, and generational distance without adding dramatic adjectives.",
+        "vi": "Trong tiếng Việt, chỉ một cặp đại từ ông chọn đã mang sẵn sự trìu mến trọn đời, nét khiêm nhường và khoảng cách thế hệ mà chẳng cần thêm tính từ hoa mỹ.",
+        "focusNote": "Phát âm rõ 'lifelong tenderness, modesty, and generational distance'."
+      },
+      {
+        "id": "shadow-c1-13-s6",
+        "en": "Rendered bluntly as 'I' and 'you,' his sentences suddenly sounded cold and clipped, erasing the warmth humming underneath every line.",
+        "vi": "Khi chuyển cộc lốc thành 'I' và 'you', câu văn của ông bỗng trở nên lạnh lẽo và cụt lủn, xóa mất hơi ấm ngân lên dưới từng dòng chữ.",
+        "focusNote": "Nhấn cặp tính từ 'cold and clipped'."
+      },
+      {
+        "id": "shadow-c1-13-s7",
+        "en": "Even tougher were his wry jokes about rain leaking through thatch roofs—brief remarks meant to reassure family back home while hiding genuine hardship.",
+        "vi": "Khó hơn nữa là những câu đùa hóm hỉnh nhẹ tênh của ông về mái tranh dột nước — những dòng ngắn nhằm trấn an gia đình ở quê mà giấu đi gian khổ thật sự.",
+        "focusNote": "Nhấn tính từ 'wry' (/raɪ/)."
+      },
+      {
+        "id": "shadow-c1-13-s8",
+        "en": "Whenever I added explanatory English phrases to make the emotion obvious, the translation felt intrusive, like someone whispering loudly behind a quiet photograph.",
+        "vi": "Hễ tôi thêm thắt cụm từ giải thích bằng tiếng Anh cho cảm xúc lộ rõ hơn, bản dịch lại có cảm giác thô bạo, như ai đó thì thầm thật to phía sau một bức ảnh tĩnh lặng.",
+        "focusNote": "Đọc mượt phép so sánh 'like someone whispering loudly'."
+      },
+      {
+        "id": "shadow-c1-13-s9",
+        "en": "Eventually I learned to leave his understatement intact on the main page and place brief historical footnotes in pencil margins beside the dates.",
+        "vi": "Cuối cùng tôi học cách giữ nguyên lối nói tiết chế của ông ở trang chính và đặt những chú thích lịch sử ngắn bằng bút chì bên lề cạnh các mốc ngày.",
+        "focusNote": "Nhấn cụm 'leave his understatement intact'."
+      },
+      {
+        "id": "shadow-c1-13-s10",
+        "en": "Reading those pages aloud over a video call with my aunt helped fill in regional idioms from central coastal villages that dictionaries rarely capture.",
+        "vi": "Đọc thành tiếng những trang ấy qua cuộc gọi video với cô tôi giúp giải mã thêm những cách nói địa phương vùng ven biển miền Trung mà từ điển hiếm khi ghi đủ.",
+        "focusNote": "Nhấn nhẹ 'regional idioms'."
+      },
+      {
+        "id": "shadow-c1-13-s11",
+        "en": "More than once, she stopped me mid-sentence because a single colloquial verb reminded her of how he used to laugh in the kitchen.",
+        "vi": "Hơn một lần, cô ngắt lời tôi giữa câu chỉ vì một động từ khẩu ngữ mộc mạc gợi lại dáng vẻ ông từng cười trong bếp ngày xưa.",
+        "focusNote": "Phát âm rõ 'colloquial verb'."
+      },
+      {
+        "id": "shadow-c1-13-s12",
+        "en": "When I finally sent the bilingual booklet to Sydney, my cousins told me they felt they had met a real person rather than a distant sepia statue.",
+        "vi": "Khi cuối cùng tôi gửi cuốn tập san song ngữ sang Sydney, các em tôi nói chúng có cảm giác được gặp một con người bằng xương bằng thịt chứ không phải bức tượng màu nâu cũ xa xôi.",
+        "focusNote": "Nhấn cụm 'distant sepia statue'."
+      },
+      {
+        "id": "shadow-c1-13-s13",
+        "en": "On the final page, I even printed tiny scans of his looping handwriting alongside the English text so my cousins could trace every crossed-out word and hurried margin date themselves.",
+        "vi": "Ở trang cuối, tôi thậm chí in thêm những bản quét nhỏ nét chữ viết tay uốn lượn của ông bên cạnh bản tiếng Anh để các em tự lần theo từng chữ gạch xóa và dòng ghi ngày vội bên lề.",
+        "focusNote": "Nhấn 'looping handwriting'."
+      },
+      {
+        "id": "shadow-c1-13-s14",
+        "en": "Surprisingly, several older relatives who rarely read English asked for copies too, curious to see how family phrases held up across an unfamiliar alphabet.",
+        "vi": "Thật bất ngờ, vài người lớn tuổi trong họ vốn ít đọc tiếng Anh cũng xin một bản, tò mò muốn xem những câu chữ gia đình đứng vững ra sao trong một bảng chữ cái xa lạ.",
+        "focusNote": "Nhấn 'unfamiliar alphabet'."
+      },
+      {
+        "id": "shadow-c1-13-s15",
+        "en": "Translation, I discovered, is never lossless arithmetic; at its best, it is an act of patient listening across generations.",
+        "vi": "Tôi nhận ra dịch thuật không bao giờ là phép tính không hao hụt; ở trạng thái đẹp nhất, đó là hành động kiên nhẫn lắng nghe xuyên qua nhiều thế hệ.",
+        "focusNote": "Kết bài trầm lắng, nhấn 'patient listening across generations'."
+      }
+    ],
+    "keyVocab": [
+      { "word": "coarse", "ipa": "/kɔːs/", "pos": "adj", "vi": "thô ráp" },
+      { "word": "kinship", "ipa": "/ˈkɪnʃɪp/", "pos": "n", "vi": "quan hệ họ hàng, thân tộc" },
+      { "word": "wry", "ipa": "/raɪ/", "pos": "adj", "vi": "hóm hỉnh pha chút ngậm ngùi" },
+      { "word": "colloquial", "ipa": "/kəˈləʊkwiəl/", "pos": "adj", "vi": "mang tính khẩu ngữ đời thường" },
+      { "word": "sepia", "ipa": "/ˈsiːpiə/", "pos": "n/adj", "vi": "màu nâu vàng ảnh cũ" },
+      { "word": "lossless", "ipa": "/ˈlɒsləs/", "pos": "adj", "vi": "không hao hụt, nguyên vẹn" }
+    ]
+  },
+  {
+    "id": "shadow-c1-14",
+    "level": "C1",
+    "category": "Opinions & Speaking",
+    "topic": "Vì sao công tác bảo trì phòng ngừa ít được chú ý cho đến khi sự cố xảy ra",
+    "title": "Why Preventive Maintenance Never Makes Headlines—Until It Fails",
+    "titleVi": "Vì sao công tác bảo trì phòng ngừa ít được chú ý cho đến khi sự cố xảy ra",
+    "summary": "Bài bình luận về nghịch lý trong quản trị đô thị và tổ chức: những lễ cắt băng khánh thành dễ ghi điểm, còn việc bảo dưỡng âm thầm mới giữ hệ thống đứng vững.",
+    "purpose": "Luyện lập luận chính sách công và quản trị tổ chức sâu sắc, giàu tính thuyết phục ở cấp độ C1.",
+    "durationSec": 148,
+    "durationLabel": "~2 phút 28 giây",
+    "audio": { "uk": null, "us": null },
+    "segments": [
+      {
+        "id": "shadow-c1-14-s1",
+        "en": "Ribbon-cutting ceremonies attract cameras, speeches, and commemorative plaques, whereas nobody holds a press briefing to celebrate a bridge joint quietly greased six months ahead of wear.",
+        "vi": "Những lễ cắt băng khánh thành thu hút ống kính, diễn văn và bia kỷ niệm, trong khi chẳng ai mở họp báo để ăn mừng một khớp cầu được tra dầu âm thầm trước khi mòn sáu tháng.",
+        "focusNote": "Nhấn đối lập sắc nét giữa 'Ribbon-cutting ceremonies' và 'quietly greased'."
+      },
+      {
+        "id": "shadow-c1-14-s2",
+        "en": "That asymmetry sits at the heart of modern infrastructure neglect: preventive maintenance succeeds only by producing non-events.",
+        "vi": "Sự bất đối xứng ấy nằm ngay tại tâm điểm của tình trạng bỏ bê hạ tầng hiện đại: bảo trì phòng ngừa chỉ thành công bằng cách tạo ra những ngày không có sự cố.",
+        "focusNote": "Dừng nhẹ sau dấu hai chấm để nhấn khái niệm 'non-events'."
+      },
+      {
+        "id": "shadow-c1-14-s3",
+        "en": "When drainage pumps clear storm surges cleanly and hospital generators kick in during lightning strikes, citizens rightly enjoy an ordinary evening without noticing the engineering beneath it.",
+        "vi": "Khi trạm bơm thoát nước xử lý trơn tru triều cường và máy phát bệnh viện tự khởi động lúc sét đánh, người dân tận hưởng một buổi tối bình thường mà chẳng cần để tâm tới kỹ thuật bên dưới.",
+        "focusNote": "Đọc mượt cụm động từ 'kick in' (bắt đầu hoạt động)."
+      },
+      {
+        "id": "shadow-c1-14-s4",
+        "en": "Yet precisely because smooth continuity looks effortless, short-term budgets repeatedly treat upkeep lines as painless reserves to raid whenever shiny new projects overrun.",
+        "vi": "Thế nhưng chính vì sự liền mạch êm ái trông như chẳng tốn công sức, ngân sách ngắn hạn liên tục coi khoản bảo dưỡng là quỹ dự phòng dễ cắt xén mỗi khi dự án mới hào nhoáng bị đội vốn.",
+        "focusNote": "Nhấn động từ 'raid' và 'overrun'."
+      },
+      {
+        "id": "shadow-c1-14-s5",
+        "en": "Engineers call this silent accumulation of deferred upkeep 'technical debt,' whether it sits inside city water mains or aging software modules.",
+        "vi": "Các kỹ sư gọi sự tích tụ âm thầm của phần bảo dưỡng bị trì hoãn này là 'nợ kỹ thuật', bất kể nó nằm trong đường ống nước đô thị hay những mô-đun phần mềm cũ.",
+        "focusNote": "Đọc rõ 'deferred upkeep' và 'technical debt'."
+      },
+      {
+        "id": "shadow-c1-14-s6",
+        "en": "For months or years, postponing inspections saves visible cash while compounding unseen corrosion behind bolted panels.",
+        "vi": "Suốt nhiều tháng thậm chí nhiều năm, việc trì hoãn kiểm định giúp tiết kiệm tiền mặt nhìn thấy được trong khi âm thầm cộng dồn sự ăn mòn khuất sau các tấm che bắt vít.",
+        "focusNote": "Nhấn cặp tương phản 'visible cash' và 'unseen corrosion'."
+      },
+      {
+        "id": "shadow-c1-14-s7",
+        "en": "When a neglected valve finally bursts during rush hour, the emergency repair routinely costs five times the modest servicing fee deferred three winters earlier.",
+        "vi": "Đến lúc một chiếc van bị lãng quên vỡ tung vào giờ cao điểm, chi phí sửa khẩn cấp thường gấp năm lần khoản phí bảo dưỡng nhỏ bị hoãn từ ba mùa đông trước.",
+        "focusNote": "Nhấn con số đối chiếu 'five times'."
+      },
+      {
+        "id": "shadow-c1-14-s8",
+        "en": "Worse still, emergency rescues immediately look heroic on television, accidentally rewarding crisis management over unglamorous stewardship.",
+        "vi": "Tệ hơn nữa, các chiến dịch cứu hộ khẩn cấp lập tức trông đầy tính anh hùng trên truyền hình, vô tình tưởng thưởng cho kiểu xử lý khủng hoảng thay vì công việc trông nom thầm lặng kém hào nhoáng.",
+        "focusNote": "Phát âm rõ 'unglamorous stewardship'."
+      },
+      {
+        "id": "shadow-c1-14-s9",
+        "en": "Correcting that incentive distortion starts with honest accounting: every capital announcement should disclose projected twenty-year maintenance costs alongside construction price tags.",
+        "vi": "Sửa chữa sự méo mó động cơ đó bắt đầu từ hạch toán trung thực: mọi công bố đầu tư xây dựng nên công khai luôn chi phí bảo trì dự kiến hai mươi năm bên cạnh giá xây lắp.",
+        "focusNote": "Nhấn cụm 'incentive distortion' và 'honest accounting'."
+      },
+      {
+        "id": "shadow-c1-14-s10",
+        "en": "Institutions can also elevate maintenance craft culturally by rotating senior staff through inspection teams rather than treating upkeep as entry-level drudgery.",
+        "vi": "Các tổ chức cũng có thể nâng tầm văn hóa nghề bảo trì bằng cách luân chuyển nhân sự kỳ cựu vào đội kiểm định thay vì xem bảo dưỡng là việc vặt cho người mới.",
+        "focusNote": "Phát âm rõ 'drudgery' (/ˈdrʌdʒəri/)."
+      },
+      {
+        "id": "shadow-c1-14-s11",
+        "en": "In households, clinics, and municipalities alike, reliability rarely springs from grand speeches; it rests on people who show up before warning lights blink.",
+        "vi": "Trong hộ gia đình, phòng khám hay chính quyền đô thị cũng vậy, độ tin cậy hiếm khi sinh ra từ những bài diễn văn lớn; nó đặt trên vai những người có mặt trước khi đèn cảnh báo nhấp nháy.",
+        "focusNote": "Ngắt nhịp ở dấu chấm phẩy."
+      },
+      {
+        "id": "shadow-c1-14-s12",
+        "en": "Respecting quiet upkeep requires shifting what we praise—learning to admire a roof that simply never leaked during a storm.",
+        "vi": "Trân trọng công việc giữ gìn âm thầm đòi hỏi thay đổi điều ta ca ngợi — học cách ngưỡng mộ một mái nhà đơn giản là chưa từng dột suốt cơn bão.",
+        "focusNote": "Đọc mượt câu kết giàu sức nặng."
+      },
+      {
+        "id": "shadow-c1-14-s13",
+        "en": "Even publishing simple quarterly logs showing roofs repainted, filters replaced, and bridges inspected can help voters recognize routine stewardship as tangible public progress worth funding consistently.",
+        "vi": "Ngay cả việc công bố nhật ký hằng quý đơn giản cho thấy mái đã được sơn lại, bộ lọc đã thay và cầu đã kiểm định cũng giúp cử tri nhận ra công việc giữ gìn thường nhật là tiến bộ công cộng hữu hình xứng đáng được cấp ngân sách đều đặn.",
+        "enUk": "Even publishing simple quarterly logs showing roofs repainted, filters replaced, and bridges inspected can help voters recognise routine stewardship as tangible public progress worth funding consistently.",
+        "focusNote": "Phát âm rõ 'quarterly logs' và 'funded consistently'."
+      },
+      {
+        "id": "shadow-c1-14-s14",
+        "en": "Without that visible scoreboard for steady prevention, every generation remains tempted to cut silent, unglamorous upkeep today and quietly hand tomorrow's residents an avoidable, vastly steeper structural repair bill years down the line.",
+        "vi": "Thiếu đi bảng ghi nhận hữu hình cho công tác phòng ngừa đều đặn ấy, thế hệ nào cũng dễ bị cám dỗ cắt bớt khoản bảo trì âm thầm kém hào nhoáng hôm nay rồi lặng lẽ trao lại cho cư dân ngày mai hóa đơn sửa chữa kết cấu tốn kém gấp bội về sau vốn hoàn toàn tránh được.",
+        "focusNote": "Nhấn 'vastly steeper structural repair bill'."
+      },
+      {
+        "id": "shadow-c1-14-s15",
+        "en": "The healthiest cities are built twice: once by ambitious designers sketching bold skylines, and every quiet Tuesday morning thereafter by disciplined, observant local caretakers.",
+        "vi": "Những thành phố khỏe mạnh nhất được xây dựng hai lần: một lần bởi các nhà thiết kế đầy hoài bão phác thảo đường chân trời táo bạo, và mỗi sáng thứ Ba tĩnh lặng sau đó bởi những người giữ gìn địa phương kỷ luật và tinh tường.",
+        "focusNote": "Kết bài cân xứng, vang rõ."
+      }
+    ],
+    "keyVocab": [
+      { "word": "commemorative", "ipa": "/kəˈmemərətɪv/", "pos": "adj", "vi": "mang tính kỷ niệm" },
+      { "word": "deferred", "ipa": "/dɪˈfɜːd/", "pos": "adj", "vi": "bị trì hoãn sang sau" },
+      { "word": "corrosion", "ipa": "/kəˈrəʊʒn/", "pos": "n", "vi": "sự ăn mòn, rỉ sét" },
+      { "word": "drudgery", "ipa": "/ˈdrʌdʒəri/", "pos": "n", "vi": "công việc vất vả nhàm chán" },
+      { "word": "distortion", "ipa": "/dɪˈstɔːʃn/", "pos": "n", "vi": "sự bóp méo, sai lệch" },
+      { "word": "kick in", "ipa": "/kɪk ɪn/", "pos": "phrasal v", "vi": "bắt đầu phát huy tác dụng" }
+    ]
+  },
+  {
+    "id": "shadow-c1-15",
+    "level": "C1",
+    "category": "Everyday English",
+    "topic": "Thỏa thuận lại nhịp sinh hoạt gia đình khi một người chuyển sang làm việc từ xa",
+    "title": "Renegotiating Household Expectations When Someone Starts Remote Work",
+    "titleVi": "Thỏa thuận lại nhịp sinh hoạt gia đình khi một người chuyển sang làm việc từ xa",
+    "summary": "Cuộc trò chuyện thẳng thắn và thấu cảm giữa hai vợ chồng về ranh giới âm thanh, giờ nghỉ trưa và việc nhà vô hình khi biến góc phòng khách thành văn phòng.",
+    "purpose": "Luyện giao tiếp đời sống tinh tế khi đàm phán ranh giới không gian chung mà vẫn giữ sự gần gũi.",
+    "durationSec": 148,
+    "durationLabel": "~2 phút 28 giây",
+    "audio": { "uk": null, "us": null },
+    "segments": [
+      {
+        "id": "shadow-c1-15-s1",
+        "en": "When one partner switches from an office commute to full-time remote work, everyone assumes daily life instantly grows easier—until invisible expectations quietly collide around ten in the morning.",
+        "vi": "Khi một người chuyển từ đi làm văn phòng sang làm việc từ xa toàn thời gian, ai cũng tưởng sinh hoạt hằng ngày lập tức nhẹ nhàng hơn — cho tới khi những kỳ vọng vô hình âm thầm va chạm lúc mười giờ sáng.",
+        "focusNote": "Dừng nhẹ ở dấu gạch ngang để làm nổi bật 'invisible expectations'."
+      },
+      {
+        "id": "shadow-c1-15-s2",
+        "en": "Because my laptop now sits beside our dining table, I noticed myself drifting into every doorbell delivery, laundry cycle, and midday family phone call simply because I was physically present.",
+        "vi": "Vì laptop của tôi giờ đặt cạnh bàn ăn, tôi nhận ra mình cứ trôi theo từng lần nhận hàng trước cửa, mẻ giặt và cuộc gọi gia đình giữa trưa chỉ vì mình đang có mặt về mặt vật lý.",
+        "focusNote": "Nhấn cụm 'physically present'."
+      },
+      {
+        "id": "shadow-c1-15-s3",
+        "en": "Meanwhile, my wife felt slightly uncomfortable making morning smoothies or playing music whenever my headset microphone happened to sit open on a client meeting.",
+        "vi": "Trong lúc đó, vợ tôi lại cảm thấy hơi gượng gạo mỗi khi xay sinh tố buổi sáng hay bật nhạc lúc micro tai nghe của tôi đang mở trong cuộc họp với khách hàng.",
+        "focusNote": "Đọc mượt hai góc nhìn song song trong gia đình."
+      },
+      {
+        "id": "shadow-c1-15-s4",
+        "en": "If left unspoken, those minor frictions slowly curdle into resentment: one person feels perpetually interrupted while the other feels policed inside their own apartment.",
+        "vi": "Nếu cứ để không nói ra, những va chạm nhỏ ấy dần đóng cặn thành ấm ức: một người thấy mình bị ngắt quãng liên tục còn người kia thấy như bị kiểm soát ngay trong chính căn hộ của mình.",
+        "enUk": "If left unspoken, those minor frictions slowly curdle into resentment: one person feels perpetually interrupted while the other feels policed inside their own flat.",
+        "focusNote": "Nhấn động từ 'curdle into resentment'."
+      },
+      {
+        "id": "shadow-c1-15-s5",
+        "en": "Last Sunday we poured two coffees and renegotiated household norms explicitly, treating our shared living room like a thoughtful co-working space rather than an improvised compromise.",
+        "vi": "Chủ Nhật tuần trước hai vợ chồng pha hai ly cà phê rồi thỏa thuận lại quy ước sinh hoạt một cách rõ ràng, coi phòng khách chung như một không gian làm việc tinh tế thay vì sự chắp vá tạm bợ.",
+        "focusNote": "Phát âm rõ 'renegotiated' và 'improvised compromise'."
+      },
+      {
+        "id": "shadow-c1-15-s6",
+        "en": "First, we created a simple visual cue: when a small wooden coaster stands upright beside my monitor, I am on a live call; when it lies flat, normal household noise is totally fine.",
+        "vi": "Đầu tiên, tụi mình tạo một tín hiệu trực quan đơn giản: khi chiếc lót ly gỗ nhỏ dựng đứng cạnh màn hình là tôi đang họp trực tiếp; khi nó đặt nằm ngang thì tiếng sinh hoạt bình thường hoàn toàn thoải mái.",
+        "focusNote": "Nhấn 'visual cue' và hai trạng thái đối lập."
+      },
+      {
+        "id": "shadow-c1-15-s7",
+        "en": "Second, I agreed to stop volunteering for afternoon errands just because my schedule looks flexible from the outside, reserving household chores for pre-agreed evening windows.",
+        "vi": "Thứ hai, tôi đồng ý ngừng tự nhận chạy việc vặt buổi chiều chỉ vì nhìn từ ngoài lịch của tôi có vẻ linh hoạt, dành việc nhà sang khung giờ buổi tối đã thống nhất trước.",
+        "focusNote": "Nhấn cụm 'looks flexible from the outside'."
+      },
+      {
+        "id": "shadow-c1-15-s8",
+        "en": "Equally vital was fixing my own blurred ending times: without a physical train ride home, work easily bleeds past seven while dinner waits untouched.",
+        "vi": "Quan trọng ngang bằng là chỉnh lại ranh giới tan làm đang nhòe đi của chính tôi: không còn chuyến tàu đi làm về, công việc dễ tràn qua bảy giờ tối trong khi bữa cơm cứ chờ nguội.",
+        "focusNote": "Nhấn hình ảnh 'bleeds past seven'."
+      },
+      {
+        "id": "shadow-c1-15-s9",
+        "en": "Closing the laptop lid at five-thirty and taking a brisk fifteen-minute walk around the block now marks the psychological shift from colleague back to partner.",
+        "vi": "Gập nắp laptop lúc năm giờ rưỡi rồi đi bộ nhanh mười lăm phút quanh khu phố giờ đóng vai cột mốc tâm lý chuyển từ đồng nghiệp trở lại thành bạn đời.",
+        "focusNote": "Nhấn đối lập 'from colleague back to partner'."
+      },
+      {
+        "id": "shadow-c1-15-s10",
+        "en": "We also carved out one mid-morning coffee break together on the balcony, turning proximity from an acoustic nuisance into a small daily perk.",
+        "vi": "Hai vợ chồng cũng dành riêng một quãng nghỉ cà phê giữa buổi sáng ngoài ban công, biến sự gần gũi từ phiền toái âm thanh thành một đặc quyền nhỏ mỗi ngày.",
+        "focusNote": "Phát âm rõ 'acoustic nuisance' và 'daily perk'."
+      },
+      {
+        "id": "shadow-c1-15-s11",
+        "en": "Remote work rarely breaks down because of Wi-Fi bandwidth; more often it strains relationships when unspoken habits carry old office assumptions home.",
+        "vi": "Làm việc từ xa hiếm khi trục trặc vì băng thông Wi-Fi; phần nhiều nó làm căng thẳng quan hệ khi những thói quen không nói thành lời mang nguyên giả định văn phòng cũ về nhà.",
+        "focusNote": "Đọc rõ 'bandwidth' và 'unspoken habits'."
+      },
+      {
+        "id": "shadow-c1-15-s12",
+        "en": "Naming those small boundaries openly early on protects both focused work and the warmth that makes sharing a home worthwhile.",
+        "vi": "Gọi tên rõ ràng những ranh giới nhỏ ngay từ sớm bảo vệ cả sự tập trung công việc lẫn hơi ấm khiến việc chung sống một mái nhà trở nên đáng giá.",
+        "focusNote": "Nhịp điệu ấm áp, cân bằng."
+      },
+      {
+        "id": "shadow-c1-15-s13",
+        "en": "We also revisit that tiny arrangement every three months over breakfast so changing project loads or family visits never catch either of us quietly burning out.",
+        "vi": "Hai vợ chồng cũng rà lại thỏa thuận nhỏ ấy mỗi ba tháng bên bữa sáng để khối lượng dự án thay đổi hay những đợt người thân ghé chơi không bao giờ khiến ai âm thầm quá tải.",
+        "focusNote": "Nhấn cụm 'quietly burning out'."
+      },
+      {
+        "id": "shadow-c1-15-s14",
+        "en": "With a bit of candor and one upright coaster, a cramped table easily holds two distinct lives without crowding either.",
+        "vi": "Chỉ cần một chút thẳng thắn và một chiếc lót ly dựng đứng, chiếc bàn ăn nhỏ cũng dễ dàng chứa trọn hai nhịp sống riêng mà chẳng bên nào thấy chật chội.",
+        "focusNote": "Kết bài tinh tế, nhấn 'candor' (/ˈkændə/)."
+      }
+    ],
+    "keyVocab": [
+      { "word": "renegotiate", "ipa": "/ˌriːnɪˈɡəʊʃieɪt/", "pos": "v", "vi": "đàm phán, thỏa thuận lại" },
+      { "word": "resentment", "ipa": "/rɪˈzentmənt/", "pos": "n", "vi": "sự ấm ức, oán giận ngầm" },
+      { "word": "perpetually", "ipa": "/pəˈpetʃuəli/", "pos": "adv", "vi": "liên tục không dứt" },
+      { "word": "acoustic", "ipa": "/əˈkuːstɪk/", "pos": "adj", "vi": "thuộc về âm thanh, tiếng ồn" },
+      { "word": "proximity", "ipa": "/prɒkˈsɪməti/", "pos": "n", "vi": "sự gần kề" },
+      { "word": "candor", "ipa": "/ˈkændə/", "pos": "n", "vi": "sự thẳng thắn chân thành" }
+    ]
   }
 ]

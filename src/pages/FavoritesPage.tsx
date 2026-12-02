@@ -1,8 +1,9 @@
 import { useEffect, useMemo, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { Copy, Search, Star, Trash2, Volume2 } from 'lucide-react';
+import { BookOpen, Copy, Search, Star, Trash2, Volume2 } from 'lucide-react';
 import { speakText } from '../services/audio';
 import { db, type FavoriteRecord } from '../services/db';
+import { buildVocabEntryId, toggleVocabFavorite } from '../services/vocabFlow';
 import { useApp } from '../store/useApp';
 
 export function FavoritesPage() {
@@ -46,7 +47,11 @@ export function FavoritesPage() {
   }, [items, query]);
 
   const handleRemove = async (id: string) => {
-    await db.favorites.delete(id);
+    if (id.startsWith('word:')) {
+      await toggleVocabFavorite(id, false);
+    } else {
+      await db.favorites.delete(id);
+    }
     setItems((prev) => prev.filter((item) => item.id !== id));
     pushToast('Đã xóa khỏi Yêu thích', 'info');
   };
@@ -143,6 +148,19 @@ export function FavoritesPage() {
                     )}
                   </button>
                   <div className="flex items-center gap-1.5 shrink-0">
+                    <button
+                      type="button"
+                      onClick={() =>
+                        navigate(
+                          `/vocab?tab=saved&entry=${encodeURIComponent(buildVocabEntryId(word))}`
+                        )
+                      }
+                      aria-label={`Mở ${word} trong Kho từ`}
+                      title="Mở chi tiết trong Kho từ"
+                      className="min-w-[38px] min-h-[38px] rounded-full app-surface-2 hover:bg-[var(--matcha)] flex items-center justify-center"
+                    >
+                      <BookOpen className="w-4 h-4" strokeWidth={1.75} />
+                    </button>
                     <button
                       type="button"
                       onClick={() => speakText(word)}

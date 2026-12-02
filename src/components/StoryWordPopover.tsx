@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import {
+  AlertTriangle,
   Check,
   ChevronDown,
   ChevronUp,
@@ -13,16 +14,23 @@ import {
 } from 'lucide-react';
 import { lookupEnglish, lookupVietnamese, standardTranslateText } from '../services/api';
 import { playPronunciation } from '../services/audio';
-import { addCardIfNotExists, db } from '../services/db';
+import { db } from '../services/db';
 import {
-  enhanceVietnameseLookupWithEnglishDefinitions,
-  lookupLocalExpressionByTerm,
-  lookupSmartTerm,
-} from '../services/smartDictionary';
+  lookupDictionaryWithOfflineFallback,
+  type OfflineFallbackLookupStatus,
+} from '../services/offlineDictionary';
+import { enhanceVietnameseLookupWithEnglishDefinitions } from '../services/smartDictionary';
 import {
   computePopoverPosition,
   type PopoverPositionResult,
 } from '../services/storyPopoverUtils';
+import {
+  buildVocabEntryId,
+  extractSaveInputFromDictionary,
+  saveVocabularyEntry,
+  toggleVocabFavorite,
+  type VocabSourceRefInput,
+} from '../services/vocabFlow';
 import { getSuggestions } from '../services/wordIndex';
 import { useApp } from '../store/useApp';
 import type { EnLookupResponse, LocalWordTranslation, ViLookupResponse } from '../types';
@@ -32,6 +40,7 @@ interface StoryWordPopoverProps {
   anchorEl: HTMLElement;
   localTranslation?: LocalWordTranslation | null;
   sourceLabel?: string;
+  sourceRef?: VocabSourceRefInput | null;
   onSelectWord: (word: string) => void;
   onClose: () => void;
 }
@@ -43,6 +52,7 @@ export function StoryWordPopover({
   anchorEl,
   localTranslation = null,
   sourceLabel,
+  sourceRef = null,
   onSelectWord,
   onClose,
 }: StoryWordPopoverProps) {
@@ -57,13 +67,20 @@ export function StoryWordPopover({
 
   const [loading, setLoading] = useState(true);
   const [fromCache, setFromCache] = useState(false);
+  const [fromOfflineDictionary, setFromOfflineDictionary] = useState(false);
+  const [matchedInflection, setMatchedInflection] = useState<{ variant: string; lemma: string } | null>(null);
   const [enData, setEnData] = useState<EnLookupResponse | null>(null);
   const [viData, setViData] = useState<ViLookupResponse | null>(null);
   const [errorState, setErrorState] = useState<
-    null | { reason: 'not_found' | 'offline' | 'unavailable'; suggestions: string[] }
+    null | {
+      status: OfflineFallbackLookupStatus;
+      reason: 'not_found' | 'offline' | 'unavailable';
+      suggestions: string[];
+    }
   >(null);
 
   const [isFavorite, setIsFavorite] = useState(false);
+  const [savedInVocab, setSavedInVocab] = useState(false);
   const [copied, setCopied] = useState(false);
   const [expanded, setExpanded] = useState(false);
 
@@ -89,244 +106,76 @@ export function StoryWordPopover({
     setExpanded(false);
   }, [normalized, lastDictTab]);
 
-  // Real lookup pipeline (IndexedDB cache -> API -> suggestions fallback)
+  // Integrated lookup pipeline (online API -> offline dictionary engine -> TraTuDB personal cache)
   useEffect(() => {
     let cancelled = false;
     if (!normalized) return;
 
     setLoading(true);
     setFromCache(false);
+    setFromOfflineDictionary(false);
+    setMatchedInflection(null);
     setEnData(null);
     setViData(null);
     setErrorState(null);
 
     void (async () => {
-      const [fav, cachedActive, cachedEn] = await Promise.all([
+      const [fav, vocabRec] = await Promise.all([
         db.favorites.get(`word:${normalized}`),
-        db.lookups.get(`${lastDictTab}:${normalized}`),
-        lastDictTab === 'vi' ? db.lookups.get(`en:${normalized}`) : Promise.resolve(undefined),
+        db.vocabEntries.get(buildVocabEntryId(normalized)),
       ]);
 
       if (cancelled) return;
-      setIsFavorite(Boolean(fav));
+      setIsFavorite(Boolean(fav || vocabRec?.isFavorite));
+      setSavedInVocab(Boolean(vocabRec));
 
-      const localExpr = lookupLocalExpressionByTerm(normalized);
-      if (localExpr) {
-        const localRes = await lookupSmartTerm(normalized, lastDictTab, {
-          cache: {
-            get: (key) => db.lookups.get(key),
-            put: (rec) => db.lookups.put(rec),
-          },
-          definitionCache: {
-            get: (key) => db.definitionTranslations.get(key),
-            put: (rec) => db.definitionTranslations.put(rec),
-          },
-          translateTextsFn: standardTranslateText,
-          lookupEnFn: lookupEnglish,
-          isOnlineFn: () => typeof navigator === 'undefined' || navigator.onLine !== false,
-        });
-        if (cancelled) return;
-        if (localRes.ok) {
-          setFromCache(true);
-          setEnData(localRes.enData);
-          setViData(localRes.viData);
-          setLoading(false);
+      const res = await lookupDictionaryWithOfflineFallback(normalized, lastDictTab, {
+        cache: {
+          get: (key) => db.lookups.get(key),
+          put: (rec) => db.lookups.put(rec),
+        },
+        definitionCache: {
+          get: (key) => db.definitionTranslations.get(key),
+          put: (rec) => db.definitionTranslations.put(rec),
+        },
+        translateTextsFn: standardTranslateText,
+        lookupEnFn: lookupEnglish,
+        lookupViFn: lookupVietnamese,
+        isOnlineFn: () => typeof navigator === 'undefined' || navigator.onLine !== false,
+        localSuggestions: getSuggestions(normalized, 5),
+      });
 
-          const lastHist = await db.history.orderBy('searchedAt').last();
-          if (!lastHist || lastHist.word !== normalized || lastHist.lang !== lastDictTab) {
-            await db.history.add({
-              word: normalized,
-              lang: lastDictTab,
-              type: 'lookup',
-              searchedAt: Date.now(),
-            });
-          }
-          return;
-        }
-      }
+      if (cancelled) return;
 
-      if (cachedEn?.data) {
-        setEnData(cachedEn.data as EnLookupResponse);
-      }
+      setFromCache(res.fromCache || res.fromLocalDataset);
+      setFromOfflineDictionary(res.fromOfflineDictionary);
+      setMatchedInflection(res.matchedInflection);
 
-      if (cachedActive) {
-        setFromCache(true);
-        if (lastDictTab === 'en') {
-          setEnData(cachedActive.data as EnLookupResponse);
-        } else {
-          let resolvedVi = cachedActive.data as ViLookupResponse;
-          const hasPending = resolvedVi.senses.some((s) => s.isPendingTranslation);
-          if (hasPending && navigator.onLine) {
-            const enSource = (cachedEn?.data as EnLookupResponse | undefined) ?? null;
-            const hydrated = await enhanceVietnameseLookupWithEnglishDefinitions({
-              word: normalized,
-              viData: resolvedVi,
-              enData: enSource,
-              definitionCache: db.definitionTranslations,
-              translateTextsFn: standardTranslateText,
-              isOnline: true,
-            });
-            if (cancelled) return;
-            if (hydrated) {
-              resolvedVi = hydrated;
-              await db.lookups.put({
-                key: `vi:${normalized}`,
-                word: normalized,
-                lang: 'vi',
-                data: resolvedVi,
-                cachedAt: Date.now(),
-              });
-            }
-          }
-          setViData(resolvedVi);
-        }
-        setLoading(false);
+      if (res.ok) {
+        setEnData(res.enData);
+        setViData(res.viData);
 
         const lastHist = await db.history.orderBy('searchedAt').last();
-        if (!lastHist || lastHist.word !== normalized || lastHist.lang !== lastDictTab) {
+        const histTerm = res.term || normalized;
+        if (!lastHist || lastHist.word !== histTerm || lastHist.lang !== lastDictTab) {
           await db.history.add({
-            word: normalized,
+            word: histTerm,
             lang: lastDictTab,
             type: 'lookup',
             searchedAt: Date.now(),
           });
         }
-        return;
-      }
-
-      if (!navigator.onLine) {
-        if (lastDictTab === 'vi' && cachedEn?.data) {
-          const offlineBuilt = await enhanceVietnameseLookupWithEnglishDefinitions({
-            word: normalized,
-            viData: null,
-            enData: cachedEn.data as EnLookupResponse,
-            definitionCache: db.definitionTranslations,
-            translateTextsFn: standardTranslateText,
-            isOnline: false,
-          });
-          if (cancelled) return;
-          if (offlineBuilt && offlineBuilt.senses.length > 0) {
-            setFromCache(true);
-            setViData(offlineBuilt);
-            setLoading(false);
-            return;
-          }
-        }
-        if (!cancelled) {
-          setErrorState({
-            reason: 'offline',
-            suggestions: getSuggestions(normalized, 5),
-          });
-          setLoading(false);
-        }
-        return;
-      }
-
-      if (lastDictTab === 'en') {
-        const res = await lookupEnglish(normalized);
-        if (cancelled) return;
-        if (res.ok) {
-          setEnData(res.data);
-          await db.lookups.put({
-            key: `en:${normalized}`,
-            word: normalized,
-            lang: 'en',
-            data: res.data,
-            cachedAt: Date.now(),
-          });
-          const lastHist = await db.history.orderBy('searchedAt').last();
-          if (!lastHist || lastHist.word !== normalized || lastHist.lang !== 'en') {
-            await db.history.add({
-              word: normalized,
-              lang: 'en',
-              type: 'lookup',
-              searchedAt: Date.now(),
-            });
-          }
-        } else {
-          const localSug = getSuggestions(normalized, 5);
-          const serverSug = res.suggestions && res.suggestions.length > 0 ? res.suggestions : localSug;
-          setErrorState({
-            reason:
-              res.reason === 'not_found'
-                ? 'not_found'
-                : res.reason === 'offline'
-                  ? 'offline'
-                  : 'unavailable',
-            suggestions: serverSug,
-          });
-        }
-        setLoading(false);
       } else {
-        // Primary VI lookup + EN lookup for IPA, UK/US audio, and English definitions
-        const [viRes, enRes] = await Promise.all([
-          lookupVietnamese(normalized),
-          cachedEn?.data ? Promise.resolve(null) : lookupEnglish(normalized),
-        ]);
-        if (cancelled) return;
-
-        const resolvedEnData =
-          enRes && enRes.ok
-            ? enRes.data
-            : (cachedEn?.data as EnLookupResponse | undefined) ?? null;
-
-        if (enRes && enRes.ok) {
-          setEnData(enRes.data);
-          void db.lookups.put({
-            key: `en:${normalized}`,
-            word: normalized,
-            lang: 'en',
-            data: enRes.data,
-            cachedAt: Date.now(),
-          });
-        }
-
-        const enhancedVi = await enhanceVietnameseLookupWithEnglishDefinitions({
-          word: normalized,
-          viData: viRes.ok ? viRes.data : null,
-          enData: resolvedEnData,
-          definitionCache: db.definitionTranslations,
-          translateTextsFn: standardTranslateText,
-          isOnline: true,
+        setErrorState({
+          status: res.lookupStatus,
+          reason: res.reason || 'not_found',
+          suggestions:
+            res.suggestions && res.suggestions.length > 0
+              ? res.suggestions
+              : getSuggestions(normalized, 5),
         });
-        if (cancelled) return;
-
-        if (enhancedVi && enhancedVi.senses.length > 0) {
-          setViData(enhancedVi);
-          await db.lookups.put({
-            key: `vi:${normalized}`,
-            word: normalized,
-            lang: 'vi',
-            data: enhancedVi,
-            cachedAt: Date.now(),
-          });
-          const lastHist = await db.history.orderBy('searchedAt').last();
-          if (!lastHist || lastHist.word !== normalized || lastHist.lang !== 'vi') {
-            await db.history.add({
-              word: normalized,
-              lang: 'vi',
-              type: 'lookup',
-              searchedAt: Date.now(),
-            });
-          }
-        } else {
-          const localSug = getSuggestions(normalized, 5);
-          const serverSug =
-            !viRes.ok && viRes.suggestions && viRes.suggestions.length > 0
-              ? viRes.suggestions
-              : localSug;
-          setErrorState({
-            reason:
-              !viRes.ok && viRes.reason === 'not_found'
-                ? 'not_found'
-                : !viRes.ok && viRes.reason === 'offline'
-                  ? 'offline'
-                  : 'unavailable',
-            suggestions: serverSug,
-          });
-        }
-        setLoading(false);
       }
+      setLoading(false);
     })();
 
     return () => {
@@ -473,60 +322,48 @@ export function StoryWordPopover({
     return list;
   }, [enData]);
 
+  const buildResolvedSourceRef = (): VocabSourceRefInput => {
+    if (sourceRef) return sourceRef;
+    return {
+      kind: 'dictionary',
+      label: sourceLabel || 'Tra nhanh',
+      route: `/?q=${encodeURIComponent(headword)}`,
+    };
+  };
+
+  const buildSavePayload = () =>
+    extractSaveInputFromDictionary({
+      word: headword,
+      enData,
+      viData,
+      localMeaning: localTranslation?.meaningVi,
+      localIpa: localTranslation?.ipa,
+      localPos: localTranslation?.pos,
+      sourceRef: buildResolvedSourceRef(),
+    });
+
   const handleToggleFavorite = async () => {
-    const id = `word:${normalized}`;
-    if (isFavorite) {
-      await db.favorites.delete(id);
-      setIsFavorite(false);
-      pushToast(`Đã bỏ "${normalized}" khỏi Yêu thích`);
+    const payload = buildSavePayload();
+    const res = await toggleVocabFavorite(headword, !isFavorite, payload);
+    setIsFavorite(res.isFavorite);
+    if (res.isFavorite) {
+      setSavedInVocab(true);
+      pushToast(`Đã lưu "${headword}" vào Yêu thích & Kho từ vựng`, 'success');
     } else {
-      const meaningSummary =
-        localTranslation?.meaningVi ||
-        viData?.senses?.[0]?.meaningVi ||
-        viData?.senses?.[0]?.definitionVi ||
-        viData?.senses?.[0]?.definitionEn ||
-        enData?.entries?.[0]?.senses?.[0]?.definition ||
-        '';
-      await db.favorites.put({
-        id,
-        type: 'word',
-        payload: { word: normalized, meaning: meaningSummary },
-        addedAt: Date.now(),
-      });
-      await addCardIfNotExists({
-        cardKey: `word:${normalized}`,
-        front: normalized,
-        back: meaningSummary || `Từ vựng: ${normalized}`,
-        source: 'Yêu thích',
-      });
-      setIsFavorite(true);
-      pushToast(`Đã lưu "${normalized}" vào Yêu thích & Ôn tập`, 'success');
+      pushToast(`Đã bỏ "${headword}" khỏi Yêu thích`);
     }
   };
 
   const handleAddToReview = async () => {
-    const back =
-      localTranslation?.meaningVi ||
-      viData?.senses?.[0]?.meaningVi ||
-      viData?.senses?.[0]?.definitionVi ||
-      viData?.senses?.[0]?.definitionEn ||
-      enData?.entries?.[0]?.senses?.[0]?.definition ||
-      `Từ tiếng Anh: ${normalized}`;
-    const ex =
-      viData?.senses?.[0]?.examples?.[0]?.en ||
-      enData?.entries?.[0]?.senses?.[0]?.examples?.[0]?.en ||
-      '';
-    const status = await addCardIfNotExists({
-      cardKey: `word:${normalized}`,
-      front: normalized,
-      back,
-      example: ex,
-      source: sourceLabel || 'Truyện song ngữ',
-    });
+    const payload = buildSavePayload();
+    const { action } = await saveVocabularyEntry(payload);
+    setSavedInVocab(true);
     pushToast(
-      status === 'added'
-        ? `Đã thêm "${normalized}" vào Ôn tập`
-        : `"${normalized}" đã có trong Ôn tập`,
+      action === 'created'
+        ? `Đã lưu "${headword}" vào Kho từ vựng & Ôn tập`
+        : action === 'updated'
+          ? `Đã cập nhật nguồn học cho "${headword}" trong Kho từ vựng`
+          : `"${headword}" đã có trong Kho từ vựng`,
       'success'
     );
   };
@@ -584,11 +421,17 @@ export function StoryWordPopover({
             <h3 className="font-display text-lg font-extrabold leading-tight truncate text-[var(--text)]">
               {headword}
             </h3>
-            {(fromCache || localTranslation) && (
+            {(fromCache || fromOfflineDictionary || localTranslation) && (
               <span className="px-2 py-0.5 rounded-full bg-[var(--sky)] text-[var(--text)] text-[10px] font-bold">
                 Offline
               </span>
             )}
+            {matchedInflection &&
+              matchedInflection.lemma.toLowerCase() !== matchedInflection.variant.toLowerCase() && (
+                <span className="text-[11px] text-[var(--text-muted)]">
+                  Biến thể của &ldquo;{matchedInflection.lemma}&rdquo;
+                </span>
+              )}
           </div>
 
           <div className="flex items-center gap-1 shrink-0">
@@ -608,11 +451,23 @@ export function StoryWordPopover({
             <button
               type="button"
               onClick={() => void handleAddToReview()}
-              aria-label="Thêm vào ôn tập"
-              title="Thêm vào ôn tập"
-              className="w-8 h-8 rounded-full border border-[var(--border)] bg-[var(--surface)] hover:bg-[var(--surface-alt)] text-[var(--text-muted)] inline-flex items-center justify-center transition-colors"
+              aria-label={
+                savedInVocab ? 'Đã lưu trong Kho từ vựng (nhấn để cập nhật nguồn)' : 'Lưu vào Kho từ vựng & Ôn tập'
+              }
+              title={
+                savedInVocab ? 'Đã lưu trong Kho từ vựng' : 'Lưu vào Kho từ vựng & Ôn tập'
+              }
+              className={`w-8 h-8 rounded-full border border-[var(--border)] inline-flex items-center justify-center transition-colors ${
+                savedInVocab
+                  ? 'bg-[var(--matcha)] text-[var(--text)]'
+                  : 'bg-[var(--surface)] hover:bg-[var(--surface-alt)] text-[var(--text-muted)]'
+              }`}
             >
-              <Layers className="w-3.5 h-3.5" strokeWidth={1.75} />
+              {savedInVocab ? (
+                <Check className="w-3.5 h-3.5" strokeWidth={2} />
+              ) : (
+                <Layers className="w-3.5 h-3.5" strokeWidth={1.75} />
+              )}
             </button>
             <button
               type="button"
@@ -746,19 +601,24 @@ export function StoryWordPopover({
         )}
 
         {showErrorBlock && errorState && (
-          <div className="space-y-2.5 py-0.5">
+          <div className="space-y-2.5 py-0.5" data-lookup-status={errorState.status}>
             <div className="flex items-start gap-2 text-xs text-[var(--text-muted)] leading-relaxed">
-              {errorState.reason === 'offline' && (
+              {(errorState.status === 'unavailable_offline' || errorState.reason === 'offline') && (
                 <WifiOff className="w-4 h-4 shrink-0 mt-0.5 text-[var(--accent-text)]" strokeWidth={1.75} />
               )}
+              {errorState.status === 'storage_error' && (
+                <AlertTriangle className="w-4 h-4 shrink-0 mt-0.5 text-[var(--danger-text)]" strokeWidth={1.75} />
+              )}
               <p>
-                {errorState.reason === 'offline'
-                  ? 'Đang offline và từ này chưa được lưu sẵn.'
-                  : errorState.reason === 'unavailable'
-                    ? 'Máy chủ từ điển tạm thời bận. Thử lại sau hoặc chuyển tab Anh – Anh.'
-                    : lastDictTab === 'vi'
-                      ? 'Chưa có nghĩa tiếng Việt cho từ này. Bạn có thể chuyển sang tab Anh – Anh.'
-                      : 'Không tìm thấy từ này trong từ điển.'}
+                {errorState.status === 'unavailable_offline' || errorState.reason === 'offline'
+                  ? 'Đang offline và dữ liệu từ điển offline cho từ này chưa được tải về máy.'
+                  : errorState.status === 'storage_error'
+                    ? 'Không thể truy cập dữ liệu từ điển offline trên trình duyệt (lỗi bộ nhớ cục bộ).'
+                    : errorState.status === 'network_error' || errorState.reason === 'unavailable'
+                      ? 'Máy chủ từ điển tạm thời bận và từ này chưa có bản offline. Thử lại sau hoặc chuyển tab Anh – Anh.'
+                      : lastDictTab === 'vi'
+                        ? 'Chưa có nghĩa tiếng Việt cho từ này. Bạn có thể chuyển sang tab Anh – Anh.'
+                        : 'Không tìm thấy từ này trong từ điển.'}
               </p>
             </div>
 

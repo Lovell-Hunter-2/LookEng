@@ -1,31 +1,112 @@
-import React, { useEffect, useState } from 'react';
-import { useNavigate } from 'react-router-dom';
+import React, { useCallback, useEffect, useMemo, useState } from 'react';
+import { useNavigate, useSearchParams } from 'react-router-dom';
 import {
   ArrowRight,
+  BookmarkPlus,
+  ChevronDown,
   Edit3,
+  Eye,
+  Flame,
   FolderPlus,
   Layers,
   Plus,
+  Search,
+  Star,
   Trash2,
   Volume2,
+  X,
 } from 'lucide-react';
 import { ClickableEnglishText } from '../components/ClickableEnglishText';
 import { IrregularVerbsSection } from '../components/IrregularVerbsSection';
+import {
+  VOCAB_STATUS_LABELS,
+  VOCAB_TYPE_LABELS,
+  VocabDetailModal,
+  formatNextReviewLabel,
+} from '../components/VocabDetailModal';
 import { PARTS_OF_SPEECH, PRONUNCIATION_DATA } from '../data/vocab';
-import { speakText } from '../services/audio';
-import { addCardIfNotExists, db, type ListRecord, type ListWordRecord } from '../services/db';
+import { playPronunciation, speakText } from '../services/audio';
+import { db, type ListRecord, type ListWordRecord } from '../services/db';
+import {
+  computeVocabDashboardStats,
+  filterAndSortVocabEntries,
+  getAllVocabEntries,
+  saveVocabularyEntry,
+  toggleVocabFavorite,
+  type VocabFilterOptions,
+} from '../services/vocabFlow';
 import { useApp } from '../store/useApp';
-import type { ReferenceItem } from '../types';
+import type {
+  ReferenceItem,
+  StoryLevel,
+  VocabEntry,
+  VocabEntryType,
+  VocabSourceKind,
+} from '../types';
 
-type VocabTab = 'irregular' | 'pos' | 'pronunciation' | 'lists';
+type VocabTab = 'saved' | 'irregular' | 'pos' | 'pronunciation' | 'lists';
 
 const POS_ITEMS: ReferenceItem[] = PARTS_OF_SPEECH;
+const PAGE_SIZE = 30;
+
+const SOURCE_KIND_LABELS: Record<VocabSourceKind, string> = {
+  dictionary: 'Từ điển',
+  reading: 'Truyện song ngữ',
+  shadowing: 'Shadowing',
+  quote: 'Danh ngôn',
+  phrase: 'Phrases & Collocations',
+  idiom: 'Thành ngữ',
+  proverb: 'Châm ngôn',
+  grammar: 'Ngữ pháp',
+  'irregular-verb': 'Động từ bất quy tắc',
+  list: 'Danh sách của tôi',
+  favorite: 'Yêu thích',
+  manual: 'Thêm thủ công',
+};
 
 export function VocabPage() {
   const navigate = useNavigate();
+  const [searchParams, setSearchParams] = useSearchParams();
   const pushToast = useApp((s) => s.pushToast);
 
-  const [tab, setTab] = useState<VocabTab>('irregular');
+  const rawTabParam = searchParams.get('tab');
+  const initialTab: VocabTab =
+    rawTabParam === 'irregular' ||
+    rawTabParam === 'pos' ||
+    rawTabParam === 'pronunciation' ||
+    rawTabParam === 'lists'
+      ? rawTabParam
+      : 'saved';
+  const urlQuery = searchParams.get('q') || '';
+  const urlEntryId = searchParams.get('entry') || '';
+
+  const [tab, setTab] = useState<VocabTab>(initialTab);
+
+  // Unified Saved Vocabulary state
+  const [vocabEntries, setVocabEntries] = useState<VocabEntry[]>([]);
+  const [activeDays, setActiveDays] = useState<string[]>([]);
+  const [dynamicStoryIds, setDynamicStoryIds] = useState<Set<string>>(() => new Set());
+  const [dynamicQuoteIds, setDynamicQuoteIds] = useState<Set<string>>(() => new Set());
+  const [loadingVocab, setLoadingVocab] = useState(true);
+
+  const [savedQuery, setSavedQuery] = useState(() =>
+    initialTab === 'saved' ? urlQuery : ''
+  );
+  const [filterType, setFilterType] = useState<'all' | VocabEntryType>('all');
+  const [filterLevel, setFilterLevel] = useState<'all' | StoryLevel>('all');
+  const [filterStatus, setFilterStatus] = useState<NonNullable<VocabFilterOptions['status']>>('all');
+  const [filterSource, setFilterSource] = useState<'all' | VocabSourceKind>('all');
+  const [favoritesOnly, setFavoritesOnly] = useState(false);
+  const [sortBy, setSortBy] = useState<NonNullable<VocabFilterOptions['sort']>>('createdAt-desc');
+  const [visibleSavedCount, setVisibleSavedCount] = useState(PAGE_SIZE);
+  const [selectedEntry, setSelectedEntry] = useState<VocabEntry | null>(null);
+
+  // Quick manual add inside Saved tab
+  const [showManualAdd, setShowManualAdd] = useState(false);
+  const [manualTerm, setManualTerm] = useState('');
+  const [manualMeaning, setManualMeaning] = useState('');
+  const [manualExample, setManualExample] = useState('');
+  const [manualType, setManualType] = useState<VocabEntryType>('word');
 
   // My Lists state
   const [lists, setLists] = useState<ListRecord[]>([]);
@@ -35,10 +116,82 @@ export function VocabPage() {
   const [renamingId, setRenamingId] = useState<number | null>(null);
   const [renameText, setRenameText] = useState('');
 
-  // Manual word form
+  // Manual word form inside Lists tab
   const [newWord, setNewWord] = useState('');
   const [newMeaning, setNewMeaning] = useState('');
   const [newNotes, setNewNotes] = useState('');
+
+  useEffect(() => {
+    const t = searchParams.get('tab');
+    if (
+      t === 'saved' ||
+      t === 'irregular' ||
+      t === 'pos' ||
+      t === 'pronunciation' ||
+      t === 'lists'
+    ) {
+      setTab(t);
+    }
+    const q = searchParams.get('q');
+    if (q !== null && (t === 'saved' || !t)) {
+      setSavedQuery(q);
+    }
+  }, [searchParams]);
+
+  const loadUnifiedVocab = useCallback(async () => {
+    setLoadingVocab(true);
+    const [entries, statsRows, cachedStories, aiQuotes] = await Promise.all([
+      getAllVocabEntries(),
+      db.stats.toArray(),
+      db.storyCache.toArray(),
+      db.aiQuotes.toArray(),
+    ]);
+    setVocabEntries(entries);
+    setActiveDays(statsRows.filter((s) => s.reviewed > 0).map((s) => s.day));
+    setDynamicStoryIds(new Set(cachedStories.map((s) => s.id)));
+    setDynamicQuoteIds(new Set(aiQuotes.map((q) => q.id)));
+    setLoadingVocab(false);
+  }, []);
+
+  useEffect(() => {
+    void loadUnifiedVocab();
+  }, [loadUnifiedVocab]);
+
+  useEffect(() => {
+    if (!urlEntryId || vocabEntries.length === 0) return;
+    const match = vocabEntries.find((e) => e.id === urlEntryId);
+    if (match) {
+      setSelectedEntry(match);
+    }
+  }, [urlEntryId, vocabEntries]);
+
+  useEffect(() => {
+    setVisibleSavedCount(PAGE_SIZE);
+  }, [savedQuery, filterType, filterLevel, filterStatus, filterSource, favoritesOnly, sortBy]);
+
+  const dashboardStats = useMemo(
+    () => computeVocabDashboardStats(vocabEntries, activeDays),
+    [vocabEntries, activeDays]
+  );
+
+  const filteredSavedEntries = useMemo(
+    () =>
+      filterAndSortVocabEntries(vocabEntries, {
+        query: savedQuery,
+        type: filterType,
+        level: filterLevel,
+        status: filterStatus,
+        sourceKind: filterSource,
+        favoritesOnly,
+        sort: sortBy,
+      }),
+    [vocabEntries, savedQuery, filterType, filterLevel, filterStatus, filterSource, favoritesOnly, sortBy]
+  );
+
+  const visibleSavedEntries = useMemo(
+    () => filteredSavedEntries.slice(0, visibleSavedCount),
+    [filteredSavedEntries, visibleSavedCount]
+  );
 
   const loadLists = async () => {
     const all = await db.lists.orderBy('createdAt').reverse().toArray();
@@ -66,6 +219,86 @@ export function VocabPage() {
   useEffect(() => {
     void loadListWords(selectedListId);
   }, [selectedListId]);
+
+  const handleSelectTab = (nextTab: VocabTab) => {
+    setTab(nextTab);
+    setSearchParams({ tab: nextTab }, { replace: true });
+  };
+
+  const handleManualAddSaved = async (e: React.FormEvent) => {
+    e.preventDefault();
+    const term = manualTerm.trim();
+    if (!term) return;
+    const { entry, action } = await saveVocabularyEntry({
+      term,
+      type: manualType,
+      meaningVi: manualMeaning.trim() || undefined,
+      exampleEn: manualExample.trim() || undefined,
+      sourceRef: {
+        kind: 'manual',
+        label: 'Thêm thủ công từ Kho từ',
+        route: '/vocab?tab=saved',
+      },
+    });
+    setVocabEntries((prev) => {
+      const idx = prev.findIndex((item) => item.id === entry.id);
+      if (idx === -1) return [entry, ...prev];
+      const next = [...prev];
+      next[idx] = entry;
+      return next;
+    });
+    setManualTerm('');
+    setManualMeaning('');
+    setManualExample('');
+    setShowManualAdd(false);
+    pushToast(
+      action === 'created'
+        ? `Đã lưu "${entry.term}" vào Kho từ vựng`
+        : `Đã cập nhật "${entry.term}" trong Kho từ vựng`,
+      'success'
+    );
+  };
+
+  const handleQuickToggleFavorite = async (entry: VocabEntry) => {
+    const res = await toggleVocabFavorite(entry.id);
+    if (res.entry) {
+      setVocabEntries((prev) =>
+        prev.map((item) => (item.id === res.entry!.id ? res.entry! : item))
+      );
+      pushToast(
+        res.isFavorite
+          ? `Đã đánh dấu yêu thích "${entry.term}"`
+          : `Đã bỏ yêu thích "${entry.term}"`,
+        res.isFavorite ? 'success' : 'info'
+      );
+    }
+  };
+
+  const handleRecommendationAction = () => {
+    const kind = dashboardStats.recommendation.actionKind;
+    if (kind === 'review-due') navigate('/review?mode=due');
+    else if (kind === 'study-new') navigate('/review?mode=new');
+    else if (kind === 'practice-quiz') navigate('/review?mode=all');
+    else navigate('/');
+  };
+
+  const resetSavedFilters = () => {
+    setSavedQuery('');
+    setFilterType('all');
+    setFilterLevel('all');
+    setFilterStatus('all');
+    setFilterSource('all');
+    setFavoritesOnly(false);
+    setSortBy('createdAt-desc');
+  };
+
+  const hasSavedFilters =
+    savedQuery.trim().length > 0 ||
+    filterType !== 'all' ||
+    filterLevel !== 'all' ||
+    filterStatus !== 'all' ||
+    filterSource !== 'all' ||
+    favoritesOnly;
 
   const handleCreateList = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -101,6 +334,7 @@ export function VocabPage() {
     if (selectedListId === null) return;
     const word = newWord.trim();
     if (!word) return;
+    const listName = lists.find((l) => l.id === selectedListId)?.name || 'Danh sách của tôi';
     await db.listWords.add({
       listId: selectedListId,
       word,
@@ -108,11 +342,23 @@ export function VocabPage() {
       notes: newNotes.trim(),
       addedAt: Date.now(),
     });
+    await saveVocabularyEntry({
+      term: word,
+      meaningVi: newMeaning.trim() || undefined,
+      notes: newNotes.trim() || undefined,
+      sourceRef: {
+        kind: 'list',
+        sourceId: String(selectedListId),
+        label: `Danh sách: ${listName}`,
+        route: '/vocab?tab=lists',
+      },
+    });
     setNewWord('');
     setNewMeaning('');
     setNewNotes('');
     await loadListWords(selectedListId);
-    pushToast(`Đã thêm "${word}"`, 'success');
+    await loadUnifiedVocab();
+    pushToast(`Đã thêm "${word}" vào danh sách & Kho từ vựng`, 'success');
   };
 
   const handleDeleteWord = async (id?: number) => {
@@ -126,21 +372,28 @@ export function VocabPage() {
       pushToast('Danh sách đang trống', 'danger');
       return;
     }
+    const listName = lists.find((l) => l.id === selectedListId)?.name || 'Danh sách của tôi';
     let added = 0;
     for (const w of listWords) {
-      const status = await addCardIfNotExists({
-        cardKey: `listword:${w.word.toLowerCase()}`,
-        front: w.word,
-        back: w.meaningVi || `Từ vựng: ${w.word}`,
-        example: w.notes,
-        source: 'Danh sách của tôi',
+      const { action } = await saveVocabularyEntry({
+        term: w.word,
+        meaningVi: w.meaningVi || undefined,
+        notes: w.notes || undefined,
+        sourceRef: {
+          kind: 'list',
+          sourceId: selectedListId !== null ? String(selectedListId) : undefined,
+          label: `Danh sách: ${listName}`,
+          route: '/vocab?tab=lists',
+        },
+        legacyCardKey: `listword:${w.word.toLowerCase()}`,
       });
-      if (status === 'added') added += 1;
+      if (action === 'created') added += 1;
     }
+    await loadUnifiedVocab();
     pushToast(
       added > 0
-        ? `Đã thêm ${added} thẻ mới vào Ôn tập`
-        : 'Tất cả từ trong danh sách đã có trong Ôn tập',
+        ? `Đã lưu ${added} mục mới vào Kho từ & Ôn tập`
+        : 'Tất cả từ trong danh sách đã có trong Kho từ & Ôn tập',
       'success'
     );
   };
@@ -155,6 +408,7 @@ export function VocabPage() {
           className="inline-flex flex-wrap gap-1 p-1 rounded-[16px] sm:rounded-full app-surface-2"
         >
           {[
+            { id: 'saved' as const, label: `Kho từ đã lưu (${vocabEntries.length})` },
             { id: 'irregular' as const, label: 'Động từ bất quy tắc' },
             { id: 'pos' as const, label: 'Từ loại' },
             { id: 'pronunciation' as const, label: 'Phát âm' },
@@ -165,7 +419,7 @@ export function VocabPage() {
               type="button"
               role="tab"
               aria-selected={tab === item.id}
-              onClick={() => setTab(item.id)}
+              onClick={() => handleSelectTab(item.id)}
               className={`px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition-colors whitespace-nowrap ${
                 tab === item.id
                   ? 'bg-[var(--primary)] text-[var(--primary-text)]'
@@ -178,10 +432,483 @@ export function VocabPage() {
         </div>
       </div>
 
-      {/* TAB 1: Irregular Verbs (360 verbs: search, filter, flashcard, quiz) */}
-      {tab === 'irregular' && <IrregularVerbsSection />}
+      {/* TAB 1: Unified Saved Vocabulary Library */}
+      {tab === 'saved' && (
+        <section className="space-y-5">
+          {/* Learning Dashboard Summary */}
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-3.5">
+            <div className="app-card p-4 space-y-1">
+              <p className="text-xs font-semibold text-[var(--text-muted)]">Tổng mục đã lưu</p>
+              <p className="text-2xl sm:text-3xl font-extrabold font-display tabular-nums">
+                {dashboardStats.total}
+              </p>
+              <p className="text-[11px] text-[var(--text-muted)]">
+                {dashboardStats.favoriteCount} yêu thích
+              </p>
+            </div>
+            <div className="app-card p-4 space-y-1 bg-[var(--lavender)]/45">
+              <p className="text-xs font-semibold text-[var(--text-muted)]">Đến hạn hôm nay</p>
+              <p className="text-2xl sm:text-3xl font-extrabold font-display tabular-nums">
+                {dashboardStats.dueCount}
+              </p>
+              <p className="text-[11px] text-[var(--text-muted)]">
+                {dashboardStats.newCount} từ mới chưa ôn
+              </p>
+            </div>
+            <div className="app-card p-4 space-y-1 bg-[var(--sky)]/45">
+              <p className="text-xs font-semibold text-[var(--text-muted)]">Đang học &amp; ôn</p>
+              <p className="text-2xl sm:text-3xl font-extrabold font-display tabular-nums">
+                {dashboardStats.learningCount + dashboardStats.reviewingCount}
+              </p>
+              <p className="text-[11px] text-[var(--text-muted)]">
+                {dashboardStats.learningCount} cần củng cố · {dashboardStats.reviewingCount} đang ôn
+              </p>
+            </div>
+            <div className="app-card p-4 space-y-1 bg-[var(--matcha)]/45">
+              <div className="flex items-center justify-between">
+                <p className="text-xs font-semibold text-[var(--text-muted)]">Đã thuộc &amp; Chuỗi</p>
+                <Flame className="w-4 h-4 text-[var(--text-muted)]" strokeWidth={1.75} />
+              </div>
+              <p className="text-2xl sm:text-3xl font-extrabold font-display tabular-nums">
+                {dashboardStats.masteredCount}
+              </p>
+              <p className="text-[11px] text-[var(--text-muted)]">
+                Chuỗi {dashboardStats.streak} ngày liên tiếp
+              </p>
+            </div>
+          </div>
 
-      {/* TAB 2: Parts of Speech (10 reference items in exact order) */}
+          {/* Smart Recommendation Bar */}
+          <div className="app-card p-4 sm:p-5 flex flex-wrap items-center justify-between gap-4 bg-[var(--surface)]">
+            <div className="space-y-1 min-w-0">
+              <h2 className="font-display text-base sm:text-lg font-extrabold">
+                {dashboardStats.recommendation.title}
+              </h2>
+              <p className="text-xs sm:text-sm text-[var(--text-muted)]">
+                {dashboardStats.recommendation.description}
+              </p>
+            </div>
+
+            <div className="flex flex-wrap items-center gap-2 shrink-0">
+              <button
+                type="button"
+                onClick={() => setShowManualAdd((v) => !v)}
+                className="px-3.5 py-2 rounded-full app-surface-2 hover:bg-[var(--border)] text-xs font-bold inline-flex items-center gap-1.5 whitespace-nowrap"
+              >
+                <BookmarkPlus className="w-3.5 h-3.5" strokeWidth={1.75} />
+                {showManualAdd ? 'Đóng form' : 'Thêm từ mới'}
+              </button>
+              <button
+                type="button"
+                onClick={handleRecommendationAction}
+                className="px-4 py-2 rounded-full bg-[var(--primary)] hover:bg-[var(--primary-hover)] text-[var(--primary-text)] text-xs sm:text-sm font-bold inline-flex items-center gap-1.5 whitespace-nowrap"
+              >
+                <Layers className="w-4 h-4" strokeWidth={1.75} />
+                {dashboardStats.recommendation.ctaLabel}
+              </button>
+            </div>
+          </div>
+
+          {/* Optional Inline Manual Add Form */}
+          {showManualAdd && (
+            <form onSubmit={handleManualAddSaved} className="app-card p-4 sm:p-5 space-y-3">
+              <div className="flex items-center justify-between">
+                <h3 className="font-display text-sm font-bold">Thêm từ / cụm từ thủ công (Offline)</h3>
+                <button
+                  type="button"
+                  onClick={() => setShowManualAdd(false)}
+                  aria-label="Đóng"
+                  className="p-1 rounded-full hover:bg-[var(--surface-2)] text-[var(--text-muted)]"
+                >
+                  <X className="w-4 h-4" strokeWidth={1.75} />
+                </button>
+              </div>
+              <div className="grid grid-cols-1 sm:grid-cols-12 gap-2.5">
+                <input
+                  type="text"
+                  value={manualTerm}
+                  onChange={(e) => setManualTerm(e.target.value)}
+                  placeholder="Từ hoặc cụm từ tiếng Anh *"
+                  aria-label="Từ hoặc cụm từ tiếng Anh"
+                  className="app-input sm:col-span-4 px-3 py-2 text-sm"
+                />
+                <select
+                  value={manualType}
+                  onChange={(e) => setManualType(e.target.value as VocabEntryType)}
+                  aria-label="Loại từ"
+                  className="app-input sm:col-span-2 px-3 py-2 text-sm"
+                >
+                  <option value="word">Từ đơn</option>
+                  <option value="phrasal verb">Phrasal Verb</option>
+                  <option value="collocation">Collocation</option>
+                  <option value="expression">Cụm / Thành ngữ</option>
+                </select>
+                <input
+                  type="text"
+                  value={manualMeaning}
+                  onChange={(e) => setManualMeaning(e.target.value)}
+                  placeholder="Nghĩa tiếng Việt"
+                  aria-label="Nghĩa tiếng Việt"
+                  className="app-input sm:col-span-3 px-3 py-2 text-sm"
+                />
+                <input
+                  type="text"
+                  value={manualExample}
+                  onChange={(e) => setManualExample(e.target.value)}
+                  placeholder="Ví dụ tiếng Anh (tùy chọn)"
+                  aria-label="Ví dụ tiếng Anh"
+                  className="app-input sm:col-span-3 px-3 py-2 text-sm"
+                />
+              </div>
+              <div className="flex justify-end">
+                <button
+                  type="submit"
+                  disabled={!manualTerm.trim()}
+                  className="px-4 py-2 rounded-full bg-[var(--primary)] hover:bg-[var(--primary-hover)] disabled:opacity-50 text-[var(--primary-text)] text-xs font-bold inline-flex items-center gap-1.5"
+                >
+                  <Plus className="w-3.5 h-3.5" strokeWidth={1.75} />
+                  Lưu vào Kho từ
+                </button>
+              </div>
+            </form>
+          )}
+
+          {/* Search, Filter & Sort Controls */}
+          <div className="app-card p-4 space-y-3">
+            <div className="grid grid-cols-1 md:grid-cols-12 gap-2.5">
+              <div className="relative md:col-span-5">
+                <Search
+                  className="w-4 h-4 text-[var(--text-muted)] absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"
+                  strokeWidth={1.75}
+                />
+                <input
+                  type="text"
+                  value={savedQuery}
+                  onChange={(e) => setSavedQuery(e.target.value)}
+                  placeholder="Tìm từ, cụm từ, nghĩa, ghi chú hoặc nguồn..."
+                  aria-label="Tìm trong kho từ đã lưu"
+                  className="app-input w-full pl-10 pr-9 py-2 text-sm"
+                />
+                {savedQuery && (
+                  <button
+                    type="button"
+                    onClick={() => setSavedQuery('')}
+                    aria-label="Xóa từ khóa"
+                    className="absolute right-2.5 top-1/2 -translate-y-1/2 p-1 rounded-full text-[var(--text-muted)] hover:text-[var(--text)]"
+                  >
+                    <X className="w-3.5 h-3.5" strokeWidth={1.75} />
+                  </button>
+                )}
+              </div>
+
+              <div className="md:col-span-2">
+                <select
+                  value={filterType}
+                  onChange={(e) => setFilterType(e.target.value as 'all' | VocabEntryType)}
+                  aria-label="Lọc theo loại"
+                  className="app-input w-full px-3 py-2 text-xs sm:text-sm"
+                >
+                  <option value="all">Mọi loại</option>
+                  <option value="word">Từ đơn</option>
+                  <option value="phrasal verb">Phrasal Verb</option>
+                  <option value="collocation">Collocation</option>
+                  <option value="expression">Cụm / Thành ngữ</option>
+                </select>
+              </div>
+
+              <div className="md:col-span-2">
+                <select
+                  value={filterStatus}
+                  onChange={(e) =>
+                    setFilterStatus(e.target.value as NonNullable<VocabFilterOptions['status']>)
+                  }
+                  aria-label="Lọc theo trạng thái học"
+                  className="app-input w-full px-3 py-2 text-xs sm:text-sm"
+                >
+                  <option value="all">Mọi trạng thái</option>
+                  <option value="due">Đến hạn ôn ({dashboardStats.dueCount})</option>
+                  <option value="new">Mới lưu ({dashboardStats.newCount})</option>
+                  <option value="learning">Đang học ({dashboardStats.learningCount})</option>
+                  <option value="reviewing">Đang ôn ({dashboardStats.reviewingCount})</option>
+                  <option value="mastered">Đã thuộc ({dashboardStats.masteredCount})</option>
+                </select>
+              </div>
+
+              <div className="md:col-span-3">
+                <select
+                  value={sortBy}
+                  onChange={(e) =>
+                    setSortBy(e.target.value as NonNullable<VocabFilterOptions['sort']>)
+                  }
+                  aria-label="Sắp xếp từ vựng"
+                  className="app-input w-full px-3 py-2 text-xs sm:text-sm"
+                >
+                  <option value="createdAt-desc">Mới lưu nhất</option>
+                  <option value="nextReviewAt-asc">Ưu tiên đến hạn ôn</option>
+                  <option value="alphabet-asc">A → Z</option>
+                  <option value="alphabet-desc">Z → A</option>
+                  <option value="createdAt-asc">Lưu lâu nhất</option>
+                </select>
+              </div>
+            </div>
+
+            <div className="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-[var(--border)]/60">
+              <div className="flex flex-wrap items-center gap-2">
+                <select
+                  value={filterLevel}
+                  onChange={(e) => setFilterLevel(e.target.value as 'all' | StoryLevel)}
+                  aria-label="Lọc theo trình độ"
+                  className="app-input px-3 py-1.5 text-xs font-semibold"
+                >
+                  <option value="all">Mọi trình độ</option>
+                  {(['A2', 'A2+', 'B1', 'B2', 'C1'] as StoryLevel[]).map((lvl) => (
+                    <option key={lvl} value={lvl}>
+                      Trình độ {lvl}
+                    </option>
+                  ))}
+                </select>
+
+                <select
+                  value={filterSource}
+                  onChange={(e) => setFilterSource(e.target.value as 'all' | VocabSourceKind)}
+                  aria-label="Lọc theo nguồn học"
+                  className="app-input px-3 py-1.5 text-xs font-semibold"
+                >
+                  <option value="all">Mọi nguồn</option>
+                  {(Object.keys(SOURCE_KIND_LABELS) as VocabSourceKind[]).map((kind) => (
+                    <option key={kind} value={kind}>
+                      {SOURCE_KIND_LABELS[kind]}
+                    </option>
+                  ))}
+                </select>
+
+                <button
+                  type="button"
+                  onClick={() => setFavoritesOnly((v) => !v)}
+                  aria-pressed={favoritesOnly}
+                  className={`px-3 py-1.5 rounded-full text-xs font-semibold inline-flex items-center gap-1.5 whitespace-nowrap transition-colors ${
+                    favoritesOnly
+                      ? 'bg-[var(--butter)] text-[var(--text)]'
+                      : 'app-surface-2 text-[var(--text-muted)] hover:text-[var(--text)]'
+                  }`}
+                >
+                  <Star
+                    className="w-3.5 h-3.5"
+                    fill={favoritesOnly ? 'currentColor' : 'none'}
+                    strokeWidth={1.75}
+                  />
+                  Yêu thích
+                </button>
+              </div>
+
+              <div className="flex items-center gap-3 text-xs text-[var(--text-muted)]">
+                <span className="tabular-nums">
+                  Hiển thị <strong className="text-[var(--text)]">{filteredSavedEntries.length}</strong> /{' '}
+                  {vocabEntries.length}
+                </span>
+                {hasSavedFilters && (
+                  <button
+                    type="button"
+                    onClick={resetSavedFilters}
+                    className="font-bold text-[var(--text)] hover:underline whitespace-nowrap"
+                  >
+                    Đặt lại
+                  </button>
+                )}
+              </div>
+            </div>
+          </div>
+
+          {/* Saved Vocabulary Grid */}
+          {loadingVocab ? (
+            <div className="app-card p-6 animate-pulse space-y-3">
+              <div className="h-5 w-48 rounded bg-[var(--surface-2)]" />
+              <div className="h-20 w-full rounded-[16px] bg-[var(--surface-2)]" />
+            </div>
+          ) : filteredSavedEntries.length === 0 ? (
+            <div className="app-card p-8 text-center space-y-3">
+              <p className="text-sm text-[var(--text-muted)]">
+                {vocabEntries.length === 0
+                  ? 'Kho từ vựng cá nhân chưa có mục nào. Hãy bấm "Lưu vào Kho" khi tra từ, đọc truyện, luyện Shadowing, Danh ngôn hoặc Phrases.'
+                  : 'Không có mục từ vựng nào khớp với bộ lọc hiện tại.'}
+              </p>
+              <div className="flex flex-wrap justify-center gap-2">
+                {hasSavedFilters ? (
+                  <button
+                    type="button"
+                    onClick={resetSavedFilters}
+                    className="px-4 py-2 rounded-full bg-[var(--primary)] text-[var(--primary-text)] text-xs font-bold"
+                  >
+                    Đặt lại bộ lọc
+                  </button>
+                ) : (
+                  <button
+                    type="button"
+                    onClick={() => navigate('/')}
+                    className="px-4 py-2 rounded-full bg-[var(--primary)] text-[var(--primary-text)] text-xs font-bold"
+                  >
+                    Mở Tra từ ngay
+                  </button>
+                )}
+              </div>
+            </div>
+          ) : (
+            <div className="space-y-4">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                {visibleSavedEntries.map((entry) => {
+                  const metaParts = [
+                    VOCAB_TYPE_LABELS[entry.type],
+                    entry.level,
+                    entry.topic,
+                    VOCAB_STATUS_LABELS[entry.learningStatus],
+                  ].filter(Boolean);
+                  const primaryRef = entry.sourceReferences?.[0];
+
+                  return (
+                    <article
+                      key={entry.id}
+                      className="app-card p-4 sm:p-5 flex flex-col justify-between gap-3"
+                    >
+                      <div className="space-y-2">
+                        <div className="flex items-start justify-between gap-2">
+                          <p className="text-[11px] font-semibold text-[var(--text-muted)] leading-snug">
+                            {metaParts.join(' · ')}
+                          </p>
+                          <button
+                            type="button"
+                            onClick={() => void handleQuickToggleFavorite(entry)}
+                            aria-label={entry.isFavorite ? `Bỏ yêu thích ${entry.term}` : `Yêu thích ${entry.term}`}
+                            className={`p-1.5 rounded-full shrink-0 transition-colors ${
+                              entry.isFavorite
+                                ? 'bg-[var(--butter)] text-[var(--text)]'
+                                : 'text-[var(--text-muted)] hover:bg-[var(--surface-2)]'
+                            }`}
+                          >
+                            <Star
+                              className="w-3.5 h-3.5"
+                              fill={entry.isFavorite ? 'currentColor' : 'none'}
+                              strokeWidth={1.75}
+                            />
+                          </button>
+                        </div>
+
+                        <div className="flex items-start justify-between gap-2">
+                          <div className="min-w-0">
+                            <button
+                              type="button"
+                              onClick={() => setSelectedEntry(entry)}
+                              className="text-left font-display text-lg font-extrabold hover:underline break-words"
+                            >
+                              {entry.term}
+                            </button>
+                            {(entry.pronunciation || entry.partOfSpeech) && (
+                              <p className="text-xs text-[var(--text-muted)]">
+                                {entry.pronunciation && (
+                                  <span className="font-mono mr-1.5">{entry.pronunciation}</span>
+                                )}
+                                {entry.partOfSpeech && <span className="italic">{entry.partOfSpeech}</span>}
+                              </p>
+                            )}
+                          </div>
+
+                          <div className="flex items-center gap-1 shrink-0">
+                            <button
+                              type="button"
+                              onClick={() =>
+                                void playPronunciation(entry.ukPronunciation?.audio, entry.term, 'uk')
+                              }
+                              aria-label={`Phát âm Anh-Anh ${entry.term}`}
+                              className="px-2 py-1 rounded-full app-surface-2 hover:bg-[var(--sky)] text-[11px] font-bold inline-flex items-center gap-1"
+                            >
+                              <span>UK</span>
+                              <Volume2 className="w-3 h-3" strokeWidth={1.75} />
+                            </button>
+                            <button
+                              type="button"
+                              onClick={() =>
+                                void playPronunciation(entry.usPronunciation?.audio, entry.term, 'us')
+                              }
+                              aria-label={`Phát âm Anh-Mỹ ${entry.term}`}
+                              className="px-2 py-1 rounded-full app-surface-2 hover:bg-[var(--peach)] text-[11px] font-bold inline-flex items-center gap-1"
+                            >
+                              <span>US</span>
+                              <Volume2 className="w-3 h-3" strokeWidth={1.75} />
+                            </button>
+                          </div>
+                        </div>
+
+                        <p className="text-sm font-bold text-[var(--text)] leading-snug">
+                          {entry.meaningVi || entry.definitionEn || 'Chưa có nghĩa tiếng Việt'}
+                        </p>
+
+                        {entry.exampleEn && (
+                          <div className="p-2.5 rounded-[12px] app-surface-2 text-xs space-y-0.5">
+                            <p className="italic font-medium line-clamp-2">{entry.exampleEn}</p>
+                            {entry.exampleVi && (
+                              <p className="text-[var(--text-muted)] line-clamp-1">{entry.exampleVi}</p>
+                            )}
+                          </div>
+                        )}
+
+                        <div className="flex flex-wrap items-center justify-between gap-2 text-[11px] text-[var(--text-muted)]">
+                          <span className="truncate max-w-[260px]">
+                            {primaryRef ? `Nguồn: ${primaryRef.label}` : 'Kho từ cá nhân'}
+                            {entry.sourceReferences.length > 1
+                              ? ` (+${entry.sourceReferences.length - 1})`
+                              : ''}
+                          </span>
+                          <span className="font-semibold">{formatNextReviewLabel(entry.nextReviewAt)}</span>
+                        </div>
+                      </div>
+
+                      <div className="flex flex-wrap items-center gap-2 pt-2.5 border-t border-[var(--border)]">
+                        <button
+                          type="button"
+                          onClick={() => setSelectedEntry(entry)}
+                          className="px-3 py-1.5 rounded-full app-surface-2 hover:bg-[var(--sky)] text-xs font-semibold inline-flex items-center gap-1.5 whitespace-nowrap"
+                        >
+                          <Eye className="w-3.5 h-3.5" strokeWidth={1.75} />
+                          Chi tiết
+                        </button>
+                        <button
+                          type="button"
+                          onClick={() => navigate(`/review?entry=${encodeURIComponent(entry.id)}`)}
+                          className="px-3 py-1.5 rounded-full bg-[var(--mint)] hover:bg-[var(--matcha)] text-[var(--primary-text)] text-xs font-bold inline-flex items-center gap-1.5 whitespace-nowrap"
+                        >
+                          <Layers className="w-3.5 h-3.5" strokeWidth={1.75} />
+                          Ôn ngay
+                        </button>
+                      </div>
+                    </article>
+                  );
+                })}
+              </div>
+
+              {visibleSavedEntries.length < filteredSavedEntries.length && (
+                <div className="flex justify-center pt-1">
+                  <button
+                    type="button"
+                    onClick={() => setVisibleSavedCount((prev) => prev + PAGE_SIZE)}
+                    className="px-5 py-2.5 rounded-full app-card hover:bg-[var(--surface-2)] text-sm font-bold inline-flex items-center gap-2"
+                  >
+                    <ChevronDown className="w-4 h-4" strokeWidth={2} />
+                    <span>
+                      Xem thêm ({filteredSavedEntries.length - visibleSavedEntries.length} mục)
+                    </span>
+                  </button>
+                </div>
+              )}
+            </div>
+          )}
+        </section>
+      )}
+
+      {/* TAB 2: Irregular Verbs */}
+      {tab === 'irregular' && (
+        <IrregularVerbsSection initialQuery={tab === 'irregular' ? urlQuery : ''} />
+      )}
+
+      {/* TAB 3: Parts of Speech (10 reference items in exact order) */}
       {tab === 'pos' && (
         <section className="grid grid-cols-1 md:grid-cols-2 gap-4">
           {POS_ITEMS.map((item) => (
@@ -199,7 +926,7 @@ export function VocabPage() {
                 {item.linkToIrregular && (
                   <button
                     type="button"
-                    onClick={() => setTab('irregular')}
+                    onClick={() => handleSelectTab('irregular')}
                     className="px-3.5 py-1.5 rounded-full bg-[var(--primary)] text-[var(--primary-text)] text-xs font-bold inline-flex items-center gap-1 shrink-0"
                   >
                     Mở bảng <ArrowRight className="w-3.5 h-3.5" strokeWidth={1.75} />
@@ -266,7 +993,7 @@ export function VocabPage() {
         </section>
       )}
 
-      {/* TAB 3: Pronunciation */}
+      {/* TAB 4: Pronunciation */}
       {tab === 'pronunciation' && (
         <section className="space-y-6">
           {/* Stress Rules */}
@@ -407,7 +1134,7 @@ export function VocabPage() {
         </section>
       )}
 
-      {/* TAB 4: My Lists */}
+      {/* TAB 5: My Lists */}
       {tab === 'lists' && (
         <section className="grid grid-cols-1 lg:grid-cols-3 gap-5">
           {/* Lists Column */}
@@ -521,7 +1248,7 @@ export function VocabPage() {
                     className="px-4 py-2 rounded-full bg-[var(--mint)] text-[var(--primary-text)] text-xs font-bold inline-flex items-center gap-1.5"
                   >
                     <Layers className="w-3.5 h-3.5" strokeWidth={1.75} />
-                    Thêm vào ôn tập
+                    Đồng bộ vào Kho &amp; Ôn tập
                   </button>
                 </div>
 
@@ -604,6 +1331,31 @@ export function VocabPage() {
           </div>
         </section>
       )}
+
+      {/* Vocabulary Detail Modal */}
+      <VocabDetailModal
+        entry={selectedEntry}
+        dynamicStoryIds={dynamicStoryIds}
+        dynamicQuoteIds={dynamicQuoteIds}
+        onClose={() => {
+          setSelectedEntry(null);
+          if (searchParams.get('entry')) {
+            const next = new URLSearchParams(searchParams);
+            next.delete('entry');
+            setSearchParams(next, { replace: true });
+          }
+        }}
+        onUpdated={(updated) => {
+          setVocabEntries((prev) =>
+            prev.map((item) => (item.id === updated.id ? updated : item))
+          );
+          setSelectedEntry(updated);
+        }}
+        onDeleted={(deletedId) => {
+          setVocabEntries((prev) => prev.filter((item) => item.id !== deletedId));
+          setSelectedEntry(null);
+        }}
+      />
     </div>
   );
 }

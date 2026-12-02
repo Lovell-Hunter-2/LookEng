@@ -204,7 +204,7 @@ export function getKnowledgeLibraryOverview(): KnowledgeLibraryOverview {
         ],
         totalItems: SHADOWING_SENTENCES.length + shadowing.totalScripts,
         readyItems: SHADOWING_SENTENCES.length + shadowing.totalScripts,
-        status: shadowing.totalScripts >= 45 ? 'complete' : 'partial',
+        status: shadowing.totalScripts >= 90 ? 'complete' : 'partial',
       },
     ],
   };

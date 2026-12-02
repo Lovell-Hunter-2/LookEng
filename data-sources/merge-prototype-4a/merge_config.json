@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "lookeng-merge-prototype-4a.v1",
+  "phase": "4A-staging-only",
+  "deterministicHashAlgorithm": "sha1-16hex",
+  "entryGroupingKey": "(normalizedHeadword, displayHeadwordCaseBucket, canonicalPartOfSpeech)",
+  "senseEquivalenceRule": "normalizedVietnameseExact OR LookEng areVietnameseMeaningsEquivalent()",
+  "vietnameseTrustTierPrecedence": [
+    "1: koreader-en-vi (human Wiktionary) & thichhoc-dict (wiktionary)",
+    "2: thichhoc-dict (llm_confidence=high) & skypediacode-en-vi (physics_curated)",
+    "3: skypediacode-en-vi (legacy_db) & thichhoc-dict (other)",
+    "4: thichhoc-dict (llm_confidence=medium)",
+    "5: thichhoc-dict (llm_confidence=low)",
+    "6: self-echo with definitionEn / unaccented outlier fallback"
+  ],
+  "englishDefinitionPrecedence": [
+    "1: koreader-en-vi (Wiktionary 1:1 aligned)",
+    "2: thichhoc-dict (strictly senses_en[idx] OR 1:1 single_vi+single_gloss)",
+    "3: skypediacode-en-vi (physics_curated)"
+  ],
+  "thichhocUnalignedGlossRule": "null definitionEn + preserve gloss_en in unalignedDefinitionsEn + flag THI-01_UNALIGNED_GLOSS_EN",
+  "ipaDeduplicationKey": "phonemicNormalized (strip syllable dots '.') with region preservation (uk/us/general)",
+  "inflectionExclusionRules": [
+    "KOR-03_BRAILLE_VARIANT_EXCLUDED (Unicode U+2800-U+28FF)",
+    "THI-03_ADV_INFLECTION_LEAK (adverb -er/-est forms outside VALID_GRADABLE_ADVERB_LEMMAS)"
+  ],
+  "validGradableAdverbAllowlistCount": 75,
+  "syntheticExampleTemplateRegexCount": 44
+}

@@ -1,9 +1,10 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useSearchParams } from 'react-router-dom';
 import {
   BookOpen,
+  BookmarkPlus,
   Check,
   ChevronDown,
-  Layers,
   Search,
   Star,
   Volume2,
@@ -17,7 +18,8 @@ import {
   getPhrasesLibraryStats,
 } from '../data/phrases';
 import { playPronunciation } from '../services/audio';
-import { addCardIfNotExists, db, markModuleItemLearned } from '../services/db';
+import { db, markModuleItemLearned } from '../services/db';
+import { recordLearningActivity } from '../services/learningActivity';
 import {
   computePhraseLearningProgress,
   filterPhrases,
@@ -25,18 +27,26 @@ import {
   normalizePhraseKey,
   type PhraseStatusFilter,
 } from '../services/phrasesUtils';
+import {
+  buildVocabEntryId,
+  getAllVocabEntries,
+  saveVocabularyEntry,
+  toggleVocabFavorite,
+  type VocabSourceRefInput,
+} from '../services/vocabFlow';
 import { useApp } from '../store/useApp';
 import type { PhraseEntry, PhraseType, StoryLevel } from '../types';
 
 const PAGE_SIZE = 24;
 
 export function PhrasesPage() {
+  const [searchParams] = useSearchParams();
   const pushToast = useApp((s) => s.pushToast);
   const openLookupModal = useApp((s) => s.openLookupModal);
 
   const stats = useMemo(() => getPhrasesLibraryStats(), []);
 
-  const [query, setQuery] = useState('');
+  const [query, setQuery] = useState(() => searchParams.get('q') || '');
   const [selectedType, setSelectedType] = useState<'all' | PhraseType>('all');
   const [selectedLevel, setSelectedLevel] = useState<'all' | StoryLevel>('all');
   const [selectedTopic, setSelectedTopic] = useState<string>('all');
@@ -45,11 +55,20 @@ export function PhrasesPage() {
 
   const [learnedIds, setLearnedIds] = useState<Set<string>>(() => new Set());
   const [savedPhraseKeys, setSavedPhraseKeys] = useState<Set<string>>(() => new Set());
+  const [savedVocabIds, setSavedVocabIds] = useState<Set<string>>(() => new Set());
+
+  useEffect(() => {
+    const qParam = searchParams.get('q');
+    if (qParam !== null) {
+      setQuery(qParam);
+    }
+  }, [searchParams]);
 
   const loadUserProgress = useCallback(async () => {
-    const [progressRows, favRows] = await Promise.all([
+    const [progressRows, favRows, vocabEntries] = await Promise.all([
       db.moduleProgress.where('module').equals('phrase').toArray(),
       db.favorites.where('type').equals('word').toArray(),
+      getAllVocabEntries(),
     ]);
 
     const learned = new Set<string>();
@@ -66,7 +85,14 @@ export function PhrasesPage() {
       const key = normalizePhraseKey(w);
       if (key) saved.add(key);
     }
+    for (const entry of vocabEntries) {
+      if (entry.isFavorite) {
+        const key = normalizePhraseKey(entry.term);
+        if (key) saved.add(key);
+      }
+    }
     setSavedPhraseKeys(saved);
+    setSavedVocabIds(new Set(vocabEntries.map((e) => e.id)));
   }, []);
 
   useEffect(() => {
@@ -101,37 +127,58 @@ export function PhrasesPage() {
     [filteredEntries, visibleCount]
   );
 
+  const getPhraseSourceRef = (entry: PhraseEntry): VocabSourceRefInput => ({
+    kind: 'phrase',
+    sourceId: entry.id,
+    label: `Phrases: ${entry.phrase}`,
+    contextSnippet: entry.exampleEn.slice(0, 180),
+    route: `/phrases?q=${encodeURIComponent(entry.phrase)}`,
+  });
+
   const handleToggleFavorite = async (entry: PhraseEntry) => {
     const key = normalizePhraseKey(entry.phrase);
-    const favId = `word:${key}`;
     const isSaved = savedPhraseKeys.has(key);
+    const { isFavorite, entry: savedEntry } = await toggleVocabFavorite(entry.phrase, !isSaved, {
+      type: entry.type,
+      meaningVi: entry.meaningVi,
+      definitionEn: entry.definitionEn,
+      pronunciation: entry.ipa,
+      partOfSpeech: entry.partOfSpeech || formatPhraseTypeLabel(entry.type),
+      exampleEn: entry.exampleEn,
+      exampleVi: entry.exampleVi,
+      level: entry.level,
+      topic: entry.topic,
+      sourceRef: getPhraseSourceRef(entry),
+      legacyCardKey: `word:${key}`,
+    });
 
-    if (isSaved) {
-      await db.favorites.delete(favId);
-      setSavedPhraseKeys((prev) => {
-        const next = new Set(prev);
-        next.delete(key);
-        return next;
-      });
-      pushToast(`Đã bỏ "${entry.phrase}" khỏi Yêu thích`);
-    } else {
-      await db.favorites.put({
-        id: favId,
-        type: 'word',
-        payload: {
-          word: key,
-          meaning: entry.meaningVi,
-        },
-        addedAt: Date.now(),
-      });
-      setSavedPhraseKeys((prev) => new Set(prev).add(key));
-      pushToast(`Đã lưu "${entry.phrase}" vào Yêu thích`, 'success');
+    setSavedPhraseKeys((prev) => {
+      const next = new Set(prev);
+      if (isFavorite) next.add(key);
+      else next.delete(key);
+      return next;
+    });
+    if (savedEntry) {
+      setSavedVocabIds((prev) => new Set(prev).add(savedEntry.id));
     }
+    pushToast(
+      isFavorite
+        ? `Đã lưu "${entry.phrase}" vào Yêu thích & Kho từ vựng`
+        : `Đã bỏ "${entry.phrase}" khỏi Yêu thích`,
+      isFavorite ? 'success' : 'info'
+    );
   };
 
   const handleToggleLearned = async (entry: PhraseEntry) => {
     const nextCompleted = !learnedIds.has(entry.id);
     await markModuleItemLearned('phrase', entry.id, nextCompleted);
+    if (nextCompleted) {
+      void recordLearningActivity({
+        activityType: 'phrase_learn',
+        dedupKey: entry.id,
+        label: entry.phrase,
+      });
+    }
     setLearnedIds((prev) => {
       const next = new Set(prev);
       if (nextCompleted) next.add(entry.id);
@@ -148,17 +195,25 @@ export function PhrasesPage() {
 
   const handleAddToReview = async (entry: PhraseEntry) => {
     const key = normalizePhraseKey(entry.phrase);
-    const status = await addCardIfNotExists({
-      cardKey: `word:${key}`,
-      front: entry.phrase,
-      back: entry.meaningVi,
-      example: `${entry.exampleEn} — ${entry.exampleVi}`,
-      source: 'Phrases & Collocations',
+    const { entry: savedEntry, action } = await saveVocabularyEntry({
+      term: entry.phrase,
+      type: entry.type,
+      meaningVi: entry.meaningVi,
+      definitionEn: entry.definitionEn,
+      pronunciation: entry.ipa,
+      partOfSpeech: entry.partOfSpeech || formatPhraseTypeLabel(entry.type),
+      exampleEn: entry.exampleEn,
+      exampleVi: entry.exampleVi,
+      level: entry.level,
+      topic: entry.topic,
+      sourceRef: getPhraseSourceRef(entry),
+      legacyCardKey: `word:${key}`,
     });
+    setSavedVocabIds((prev) => new Set(prev).add(savedEntry.id));
     pushToast(
-      status === 'added'
-        ? `Đã thêm "${entry.phrase}" vào Ôn tập`
-        : `"${entry.phrase}" đã có trong Ôn tập`,
+      action === 'created'
+        ? `Đã lưu "${entry.phrase}" vào Kho từ & Ôn tập`
+        : `"${entry.phrase}" đã được cập nhật trong Kho từ & Ôn tập`,
       'success'
     );
   };
@@ -337,7 +392,9 @@ export function PhrasesPage() {
             {visibleEntries.map((entry) => {
               const normKey = normalizePhraseKey(entry.phrase);
               const isSaved = savedPhraseKeys.has(normKey);
+              const isSavedInVocab = savedVocabIds.has(buildVocabEntryId(entry.phrase));
               const isLearned = learnedIds.has(entry.id);
+              const phraseSourceRef = getPhraseSourceRef(entry);
               const metaParts = [
                 entry.level,
                 formatPhraseTypeLabel(entry.type),
@@ -385,6 +442,7 @@ export function PhrasesPage() {
                                 note: entry.definitionEn,
                               },
                               sourceLabel: 'Phrases & Collocations',
+                              sourceRef: phraseSourceRef,
                             })
                           }
                           className="text-left font-display text-lg font-extrabold text-[var(--text)] hover:underline focus-visible:outline-2 focus-visible:outline-[var(--primary-hover)] rounded"
@@ -427,6 +485,7 @@ export function PhrasesPage() {
                         <ClickableEnglishText
                           text={entry.definitionEn}
                           sourceLabel="Phrases & Collocations"
+                          sourceRef={phraseSourceRef}
                         />
                       </p>
                     </div>
@@ -437,6 +496,7 @@ export function PhrasesPage() {
                         <ClickableEnglishText
                           text={entry.exampleEn}
                           sourceLabel="Phrases & Collocations"
+                          sourceRef={phraseSourceRef}
                         />
                       </p>
                       <p className="text-[var(--text-muted)] leading-relaxed">{entry.exampleVi}</p>
@@ -462,6 +522,7 @@ export function PhrasesPage() {
                                 onClick={(e) =>
                                   openLookupModal(syn, e.currentTarget, {
                                     sourceLabel: 'Phrases & Collocations',
+                                    sourceRef: phraseSourceRef,
                                   })
                                 }
                                 className="underline hover:text-[var(--text)] font-medium"
@@ -490,6 +551,7 @@ export function PhrasesPage() {
                             note: entry.definitionEn,
                           },
                           sourceLabel: 'Phrases & Collocations',
+                          sourceRef: phraseSourceRef,
                         })
                       }
                       className="px-3 py-1.5 rounded-full app-surface-2 hover:bg-[var(--sky)] text-[var(--text)] text-xs font-semibold inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 transition-colors"
@@ -533,10 +595,18 @@ export function PhrasesPage() {
                     <button
                       type="button"
                       onClick={() => void handleAddToReview(entry)}
-                      className="px-3 py-1.5 rounded-full bg-[var(--mint)] hover:bg-[var(--matcha)] text-[var(--primary-text)] text-xs font-bold inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 transition-colors"
+                      className={`px-3 py-1.5 rounded-full text-xs font-bold inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 transition-colors ${
+                        isSavedInVocab
+                          ? 'bg-[var(--matcha)] text-[var(--text)]'
+                          : 'bg-[var(--mint)] hover:bg-[var(--matcha)] text-[var(--primary-text)]'
+                      }`}
                     >
-                      <Layers className="w-3.5 h-3.5" strokeWidth={1.75} />
-                      <span>Ôn tập</span>
+                      {isSavedInVocab ? (
+                        <Check className="w-3.5 h-3.5" strokeWidth={2} />
+                      ) : (
+                        <BookmarkPlus className="w-3.5 h-3.5" strokeWidth={1.75} />
+                      )}
+                      <span>{isSavedInVocab ? 'Đã lưu' : 'Lưu & Ôn tập'}</span>
                     </button>
                   </div>
                 </article>

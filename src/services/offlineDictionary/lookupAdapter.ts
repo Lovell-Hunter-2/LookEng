@@ -1,0 +1,1038 @@
+import type {
+  DictSource,
+  DictTab,
+  EnEntry,
+  EnLookupResponse,
+  EnSense,
+  SmartInputType,
+  ViExample,
+  ViLookupResponse,
+  ViSense,
+} from '../../types';
+import {
+  detectInputType,
+  enhanceVietnameseLookupWithEnglishDefinitions,
+  fetchFreeDictionaryEntry,
+  lookupSmartTerm,
+  translateEnglishPartOfSpeech,
+  type DefinitionTranslationCacheAdapter,
+  type SmartLookupCacheAdapter,
+  type SmartLookupResult,
+  type TranslateTextsFn,
+} from '../smartDictionary';
+import { offlineDictionaryEngine, type OfflineDictionaryEngine } from './engine';
+import {
+  enforceOfflineCacheLimit,
+  getOfflineDictionaryPreferences,
+  type OfflineDictionaryPreferences,
+  type StorageLike,
+} from './preferences';
+import type {
+  OfflineCanonicalEntry,
+  OfflineSourceRepoKey,
+} from './types';
+
+export type OfflineFallbackLookupStatus =
+  | 'found'
+  | 'not_found'
+  | 'unavailable_offline'
+  | 'network_error'
+  | 'storage_error';
+
+export type LookupSourceLayer =
+  | 'local_expressions'
+  | 'online_api'
+  | 'offline_dictionary'
+  | 'personal_cache'
+  | 'none';
+
+export interface IntegratedLookupResult extends SmartLookupResult {
+  lookupStatus: OfflineFallbackLookupStatus;
+  sourceLayer: LookupSourceLayer;
+  fromOfflineDictionary: boolean;
+  matchedInflection: { variant: string; lemma: string } | null;
+  offlineShardId: string | null;
+  offlineErrorCode?: string;
+}
+
+export type OfflineAdapterEngine = Pick<
+  OfflineDictionaryEngine,
+  'lookupHeadword' | 'lookupInflection' | 'getDictionaryStorageStats' | 'evictLruShards'
+>;
+
+export interface IntegratedLookupOptions {
+  cache?: SmartLookupCacheAdapter;
+  definitionCache?: DefinitionTranslationCacheAdapter;
+  translateTextsFn?: TranslateTextsFn;
+  fetchFn?: typeof fetch;
+  lookupEnFn?: (word: string) => Promise<
+    { ok: true; data: EnLookupResponse } | { ok: false; reason: string; suggestions?: string[] }
+  >;
+  lookupViFn?: (word: string) => Promise<
+    { ok: true; data: ViLookupResponse } | { ok: false; reason: string; suggestions?: string[] }
+  >;
+  isOnlineFn?: () => boolean;
+  localSuggestions?: string[];
+  offlineEngine?: OfflineAdapterEngine;
+  preferences?: OfflineDictionaryPreferences;
+  preferencesStorage?: StorageLike;
+}
+
+const CLEAN_CORE_SOURCE_MAP: Record<OfflineSourceRepoKey, DictSource> = {
+  'thichhoc-dict': {
+    name: 'Từ điển Anh–Việt thichhoc.com (thichhoc-dict)',
+    url: 'https://github.com/thichhoc-org/thichhoc-dict',
+    license: 'CC BY-SA 4.0 · Đã chỉnh sửa',
+  },
+  'koreader-en-vi': {
+    name: 'KOReader EN–VI (DanielGregorini/koreader-dicts)',
+    url: 'https://github.com/DanielGregorini/koreader-dicts',
+    license: 'CC BY-SA 4.0 · Đã chỉnh sửa',
+  },
+};
+
+const EXTRA_POS_VI_MAP: Record<string, string> = {
+  'proper noun': 'Danh từ riêng',
+  'phrasal verb': 'Cụm động từ',
+  affix: 'Phụ tố',
+  particle: 'Tiểu từ',
+  other: 'Khác',
+};
+
+function mapOfflinePosEnglish(pos: OfflineCanonicalEntry['partOfSpeech']): string {
+  if (!pos) return 'other';
+  return pos.replace(/_/g, ' ');
+}
+
+function mapOfflinePosVietnamese(pos: OfflineCanonicalEntry['partOfSpeech']): string {
+  if (!pos) return '';
+  const spaced = pos.replace(/_/g, ' ').toLowerCase();
+  if (EXTRA_POS_VI_MAP[spaced]) return EXTRA_POS_VI_MAP[spaced];
+  return translateEnglishPartOfSpeech(spaced);
+}
+
+function extractOfflineSources(entries: OfflineCanonicalEntry[]): DictSource[] {
+  const seen = new Set<OfflineSourceRepoKey>();
+  const sources: DictSource[] = [];
+
+  for (const entry of entries) {
+    for (const ref of entry.sourceRefs || []) {
+      const repo = ref.sourceRepo;
+      if ((repo === 'thichhoc-dict' || repo === 'koreader-en-vi') && !seen.has(repo)) {
+        seen.add(repo);
+        sources.push(CLEAN_CORE_SOURCE_MAP[repo]);
+      }
+    }
+    for (const sense of entry.senses || []) {
+      for (const ref of sense.sourceRefs || []) {
+        const repo = ref.sourceRepo;
+        if ((repo === 'thichhoc-dict' || repo === 'koreader-en-vi') && !seen.has(repo)) {
+          seen.add(repo);
+          sources.push(CLEAN_CORE_SOURCE_MAP[repo]);
+        }
+      }
+    }
+  }
+
+  if (sources.length === 0) {
+    return [CLEAN_CORE_SOURCE_MAP['thichhoc-dict'], CLEAN_CORE_SOURCE_MAP['koreader-en-vi']];
+  }
+  return sources;
+}
+
+function extractUkUsPronunciations(entry: OfflineCanonicalEntry): {
+  ukIpa: string | null;
+  usIpa: string | null;
+} {
+  const prons = entry.pronunciations || [];
+  const uk = prons.find((p) => p.region === 'uk')?.ipa || prons.find((p) => p.region === 'general')?.ipa || null;
+  const us = prons.find((p) => p.region === 'us')?.ipa || prons.find((p) => p.region === 'general')?.ipa || null;
+  return {
+    ukIpa: uk ? uk.trim() : null,
+    usIpa: us ? us.trim() : null,
+  };
+}
+
+function deduplicateOfflineExamples(
+  examples: OfflineCanonicalEntry['senses'][number]['examples'],
+  limit = 3
+): ViExample[] {
+  const out: ViExample[] = [];
+  const seen = new Set<string>();
+  for (const ex of examples || []) {
+    const en = (ex.textEn || '').trim();
+    const vi = (ex.textVi || '').trim();
+    if (!en && !vi) continue;
+    const key = `${en.toLowerCase()}::${vi.toLowerCase()}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    out.push({ en, vi });
+    if (out.length >= limit) break;
+  }
+  return out;
+}
+
+export function convertOfflineEntriesToLookupData(
+  queryWord: string,
+  entries: OfflineCanonicalEntry[]
+): {
+  headword: string;
+  enData: EnLookupResponse;
+  viData: ViLookupResponse;
+} {
+  const validEntries = entries.filter((e) => e.recordType !== 'attribution_meta');
+  const headword = validEntries[0]?.headword || queryWord;
+  const sources = extractOfflineSources(validEntries);
+
+  const enEntries: EnEntry[] = [];
+  const viSenses: ViSense[] = [];
+  const seenViKeys = new Map<string, number>();
+
+  for (const entry of validEntries) {
+    const posEn = mapOfflinePosEnglish(entry.partOfSpeech);
+    const posVi = mapOfflinePosVietnamese(entry.partOfSpeech);
+    const { ukIpa, usIpa } = extractUkUsPronunciations(entry);
+
+    const enSensesWithPriority: Array<{ sense: EnSense; hasEnglishDef: boolean }> = [];
+    for (const sense of entry.senses || []) {
+      const defEn = (sense.definitionEn || sense.unalignedDefinitionsEn?.[0] || '').trim();
+      const meaningVi = (sense.meaningVi || '').trim();
+      const examples = deduplicateOfflineExamples(sense.examples, 3);
+
+      if (defEn || meaningVi) {
+        enSensesWithPriority.push({
+          hasEnglishDef: Boolean(defEn),
+          sense: {
+            definition: defEn || meaningVi,
+            examples: examples
+              .filter((e) => e.en)
+              .map((e) => ({ en: e.en, vi: e.vi || null })),
+            synonyms: [],
+            labels: [],
+          },
+        });
+      }
+
+      if (meaningVi || defEn) {
+        const dedupeKey = `${posVi.toLowerCase()}::${meaningVi.toLowerCase()}::${defEn.toLowerCase()}`;
+        const existingIdx = seenViKeys.get(dedupeKey);
+        if (existingIdx !== undefined) {
+          const prev = viSenses[existingIdx];
+          if (prev.examples.length < 3 && examples.length > 0) {
+            const existingExKeys = new Set(
+              prev.examples.map((e) => `${e.en.toLowerCase()}::${e.vi.toLowerCase()}`)
+            );
+            for (const ex of examples) {
+              const exKey = `${ex.en.toLowerCase()}::${ex.vi.toLowerCase()}`;
+              if (!existingExKeys.has(exKey) && prev.examples.length < 3) {
+                prev.examples.push(ex);
+                existingExKeys.add(exKey);
+              }
+            }
+          }
+        } else {
+          seenViKeys.set(dedupeKey, viSenses.length);
+          viSenses.push({
+            partOfSpeech: posVi,
+            meaningVi,
+            definitionEn: defEn || undefined,
+            isPendingTranslation: !meaningVi && Boolean(defEn),
+            examples,
+          });
+        }
+      }
+    }
+
+    if (enSensesWithPriority.length > 0) {
+      // Prioritize senses that have genuine English definitions for Anh-Anh display
+      enSensesWithPriority.sort((a, b) => {
+        if (a.hasEnglishDef === b.hasEnglishDef) return 0;
+        return a.hasEnglishDef ? -1 : 1;
+      });
+
+      enEntries.push({
+        partOfSpeech: posEn,
+        pronunciations: {
+          uk: { ipa: ukIpa, audio: null },
+          us: { ipa: usIpa, audio: null },
+        },
+        senses: enSensesWithPriority.map((item) => item.sense),
+      });
+    }
+  }
+
+  return {
+    headword,
+    enData: {
+      word: headword,
+      entries: enEntries,
+      sources,
+    },
+    viData: {
+      word: headword,
+      senses: viSenses,
+      sources,
+    },
+  };
+}
+
+function isStorageFailureReason(reason: string): boolean {
+  return (
+    reason === 'corrupted' ||
+    reason === 'insufficient_storage' ||
+    reason === 'quota_exceeded' ||
+    reason === 'version_mismatch' ||
+    reason === 'failed'
+  );
+}
+
+function isMissingShardReason(reason: string): boolean {
+  return (
+    reason === 'unavailable_offline' ||
+    reason === 'shard_not_installed' ||
+    reason === 'manifest_unavailable'
+  );
+}
+
+interface OfflineEngineProbeResult {
+  found: boolean;
+  status: 'found' | 'not_found' | 'unavailable_offline' | 'storage_error';
+  headword?: string;
+  enData?: EnLookupResponse;
+  viData?: ViLookupResponse;
+  matchedInflection?: { variant: string; lemma: string } | null;
+  shardId: string | null;
+  errorCode?: string;
+}
+
+async function queryOfflineEngineSafe(
+  engine: OfflineAdapterEngine,
+  term: string,
+  mode: DictTab,
+  allowNetworkAndLazy: boolean,
+  maxCacheBytes: number | null
+): Promise<OfflineEngineProbeResult> {
+  let sawUnavailableOffline = false;
+  let sawStorageError = false;
+  let lastShardId: string | null = null;
+  let lastErrorCode: string | undefined;
+
+  try {
+    const headRes = await engine.lookupHeadword(term, {
+      allowNetwork: allowNetworkAndLazy,
+      lazyInstall: allowNetworkAndLazy,
+    });
+
+    if (headRes.ok) {
+      lastShardId = headRes.shardId;
+      if (headRes.shardInstalledJustNow) {
+        try {
+          await enforceOfflineCacheLimit(engine, maxCacheBytes, {
+            excludeShardIds: [headRes.shardId],
+          });
+        } catch {
+          // Do not fail lookup if cache eviction encounters an error
+        }
+      }
+      const converted = convertOfflineEntriesToLookupData(term, headRes.entries);
+      const hasUsableContent =
+        mode === 'en' ? converted.enData.entries.length > 0 : converted.viData.senses.length > 0;
+      if (hasUsableContent) {
+        return {
+          found: true,
+          status: 'found',
+          headword: converted.headword,
+          enData: converted.enData,
+          viData: converted.viData,
+          matchedInflection: null,
+          shardId: headRes.shardId,
+        };
+      }
+    } else {
+      lastShardId = headRes.shardId;
+      if (isStorageFailureReason(headRes.reason)) {
+        sawStorageError = true;
+        lastErrorCode = headRes.reason;
+      } else if (isMissingShardReason(headRes.reason)) {
+        sawUnavailableOffline = true;
+        lastErrorCode = headRes.reason;
+      }
+    }
+
+    // Try inflection -> lemma resolution if exact headword was not returned
+    if (!headRes.ok && headRes.reason === 'invalid_query') {
+      return {
+        found: false,
+        status: 'not_found',
+        shardId: null,
+      };
+    }
+
+    const inflRes = await engine.lookupInflection(term, {
+      allowNetwork: allowNetworkAndLazy,
+      lazyInstall: allowNetworkAndLazy,
+      resolveEntriesForInflections: true,
+    });
+
+    if (inflRes.ok) {
+      lastShardId = inflRes.inflectionShardId;
+      if (inflRes.inflectionShardInstalledJustNow) {
+        try {
+          await enforceOfflineCacheLimit(engine, maxCacheBytes, {
+            excludeShardIds: [inflRes.inflectionShardId],
+          });
+        } catch {
+          // Non-fatal
+        }
+      }
+
+      if (inflRes.resolvedEntries.length > 0) {
+        const converted = convertOfflineEntriesToLookupData(term, inflRes.resolvedEntries);
+        const hasUsableContent =
+          mode === 'en' ? converted.enData.entries.length > 0 : converted.viData.senses.length > 0;
+        if (hasUsableContent) {
+          const primaryLemma =
+            inflRes.canonicalMatches[0]?.displayLemma ||
+            inflRes.broadLookupMatches[0]?.displayLemma ||
+            converted.headword;
+          return {
+            found: true,
+            status: 'found',
+            headword: converted.headword,
+            enData: converted.enData,
+            viData: converted.viData,
+            matchedInflection: {
+              variant: term,
+              lemma: primaryLemma,
+            },
+            shardId: inflRes.inflectionShardId,
+          };
+        }
+      }
+
+      for (const unresolved of inflRes.unresolvedLemmaShards) {
+        lastShardId = unresolved.shardId;
+        if (
+          unresolved.status === 'corrupted' ||
+          unresolved.status === 'insufficient_storage' ||
+          unresolved.status === 'quota_exceeded' ||
+          unresolved.status === 'version_mismatch' ||
+          unresolved.status === 'failed'
+        ) {
+          sawStorageError = true;
+          lastErrorCode = unresolved.status;
+        } else if (
+          unresolved.status === 'unavailable_offline' ||
+          unresolved.status === 'not_installed'
+        ) {
+          sawUnavailableOffline = true;
+          lastErrorCode = unresolved.status;
+        }
+      }
+    } else {
+      lastShardId = inflRes.inflectionShardId ?? lastShardId;
+      if (isStorageFailureReason(inflRes.reason)) {
+        sawStorageError = true;
+        lastErrorCode = inflRes.reason;
+      } else if (isMissingShardReason(inflRes.reason)) {
+        sawUnavailableOffline = true;
+        lastErrorCode = inflRes.reason;
+      }
+    }
+  } catch (err) {
+    return {
+      found: false,
+      status: 'storage_error',
+      shardId: lastShardId,
+      errorCode: err instanceof Error ? err.name : 'storage_error',
+    };
+  }
+
+  if (sawStorageError) {
+    return {
+      found: false,
+      status: 'storage_error',
+      shardId: lastShardId,
+      errorCode: lastErrorCode,
+    };
+  }
+  if (sawUnavailableOffline) {
+    return {
+      found: false,
+      status: 'unavailable_offline',
+      shardId: lastShardId,
+      errorCode: lastErrorCode,
+    };
+  }
+  return {
+    found: false,
+    status: 'not_found',
+    shardId: lastShardId,
+  };
+}
+
+async function checkPersonalCacheSafe(
+  term: string,
+  mode: DictTab,
+  inputType: SmartInputType,
+  isOnline: boolean,
+  options?: IntegratedLookupOptions
+): Promise<IntegratedLookupResult | null> {
+  if (!options?.cache) return null;
+  const cacheKey = `${mode}:${term}`;
+  try {
+    const cached = await options.cache.get(cacheKey);
+    const cachedEnForVi = mode === 'vi' ? await options.cache.get(`en:${term}`) : undefined;
+
+    if (cached) {
+      if (mode === 'en') {
+        return {
+          ok: true,
+          inputType,
+          term,
+          fromCache: true,
+          fromLocalDataset: false,
+          matchedExpression: null,
+          enData: cached.data as EnLookupResponse,
+          viData: null,
+          lookupStatus: 'found',
+          sourceLayer: 'personal_cache',
+          fromOfflineDictionary: false,
+          matchedInflection: null,
+          offlineShardId: null,
+        };
+      }
+
+      let cachedViData = cached.data as ViLookupResponse;
+      const hasPending = cachedViData.senses?.some((s) => s.isPendingTranslation);
+      if (hasPending && isOnline) {
+        const enSource = (cachedEnForVi?.data as EnLookupResponse | undefined) ?? null;
+        const hydrated = await enhanceVietnameseLookupWithEnglishDefinitions({
+          word: term,
+          viData: cachedViData,
+          enData: enSource,
+          definitionCache: options.definitionCache,
+          translateTextsFn: options.translateTextsFn,
+          isOnline: true,
+        });
+        if (hydrated) {
+          cachedViData = hydrated;
+          await options.cache.put({
+            key: cacheKey,
+            word: term,
+            lang: 'vi',
+            data: cachedViData,
+            cachedAt: Date.now(),
+          });
+        }
+      }
+
+      return {
+        ok: true,
+        inputType,
+        term,
+        fromCache: true,
+        fromLocalDataset: false,
+        matchedExpression: null,
+        enData: (cachedEnForVi?.data as EnLookupResponse | undefined) ?? null,
+        viData: cachedViData,
+        lookupStatus: 'found',
+        sourceLayer: 'personal_cache',
+        fromOfflineDictionary: false,
+        matchedInflection: null,
+        offlineShardId: null,
+      };
+    }
+
+    if (mode === 'vi' && cachedEnForVi?.data) {
+      const enCached = cachedEnForVi.data as EnLookupResponse;
+      const builtVi = await enhanceVietnameseLookupWithEnglishDefinitions({
+        word: term,
+        viData: null,
+        enData: enCached,
+        definitionCache: options.definitionCache,
+        translateTextsFn: options.translateTextsFn,
+        isOnline,
+      });
+      if (builtVi && builtVi.senses.length > 0) {
+        return {
+          ok: true,
+          inputType,
+          term,
+          fromCache: true,
+          fromLocalDataset: false,
+          matchedExpression: null,
+          enData: enCached,
+          viData: builtVi,
+          lookupStatus: 'found',
+          sourceLayer: 'personal_cache',
+          fromOfflineDictionary: false,
+          matchedInflection: null,
+          offlineShardId: null,
+        };
+      }
+    }
+  } catch {
+    return null;
+  }
+
+  return null;
+}
+
+function mapStatusToLegacyReason(
+  status: OfflineFallbackLookupStatus
+): 'not_found' | 'offline' | 'unavailable' | undefined {
+  if (status === 'found') return undefined;
+  if (status === 'not_found') return 'not_found';
+  if (status === 'unavailable_offline') return 'offline';
+  return 'unavailable';
+}
+
+function mergeEnAndOfflineAudio(
+  offlineEn: EnLookupResponse | undefined,
+  onlineEn: EnLookupResponse | null
+): EnLookupResponse | null {
+  if (onlineEn && offlineEn) {
+    // Keep offline dictionary senses/entries, enrich UK/US audio from online API if missing
+    const onlineFirst = onlineEn.entries?.[0];
+    if (!onlineFirst) return offlineEn;
+    return {
+      ...offlineEn,
+      entries: offlineEn.entries.map((entry) => ({
+        ...entry,
+        pronunciations: {
+          uk: {
+            ipa: entry.pronunciations.uk.ipa || onlineFirst.pronunciations.uk.ipa,
+            audio: entry.pronunciations.uk.audio || onlineFirst.pronunciations.uk.audio,
+          },
+          us: {
+            ipa: entry.pronunciations.us.ipa || onlineFirst.pronunciations.us.ipa,
+            audio: entry.pronunciations.us.audio || onlineFirst.pronunciations.us.audio,
+          },
+        },
+      })),
+    };
+  }
+  return offlineEn ?? onlineEn;
+}
+
+/**
+ * Integrated dictionary lookup pipeline for LookEng:
+ * - Preserves curated local expressions (idioms / phrasal verbs / collocations)
+ * - Online mode: prioritizes existing online API -> falls back to Offline Dictionary Engine
+ *   (with optional lazy shard download when `autoDownloadWhenOnline` is enabled) ->
+ *   falls back to TraTuDB personal cache (`db.lookups`).
+ * - Offline mode: queries Offline Dictionary Engine first (no network) -> falls back to
+ *   TraTuDB personal cache -> returns distinct `unavailable_offline` vs `not_found` vs `storage_error`.
+ */
+export async function lookupDictionaryWithOfflineFallback(
+  rawTerm: string,
+  mode: DictTab,
+  options?: IntegratedLookupOptions
+): Promise<IntegratedLookupResult> {
+  const detection = detectInputType(rawTerm);
+  const term = (detection.normalizedTerm || rawTerm.trim().toLowerCase()).trim();
+  const isOnline = options?.isOnlineFn
+    ? options.isOnlineFn()
+    : typeof navigator === 'undefined' || navigator.onLine !== false;
+  const engine = options?.offlineEngine ?? offlineDictionaryEngine;
+  const prefs =
+    options?.preferences ?? getOfflineDictionaryPreferences(options?.preferencesStorage);
+
+  // 1. Curated local expressions fast path (delegates to existing lookupSmartTerm)
+  if (detection.matchedExpression) {
+    const smartRes = await lookupSmartTerm(rawTerm, mode, {
+      cache: options?.cache,
+      definitionCache: options?.definitionCache,
+      translateTextsFn: options?.translateTextsFn,
+      fetchFn: options?.fetchFn,
+      lookupEnFn: options?.lookupEnFn,
+      lookupViFn: options?.lookupViFn,
+      isOnlineFn: options?.isOnlineFn,
+      localSuggestions: options?.localSuggestions,
+    });
+    const status: OfflineFallbackLookupStatus = smartRes.ok
+      ? 'found'
+      : smartRes.reason === 'offline'
+      ? 'unavailable_offline'
+      : smartRes.reason === 'unavailable'
+      ? 'network_error'
+      : 'not_found';
+    return {
+      ...smartRes,
+      lookupStatus: status,
+      sourceLayer: smartRes.ok ? 'local_expressions' : 'none',
+      fromOfflineDictionary: false,
+      matchedInflection: null,
+      offlineShardId: null,
+    };
+  }
+
+  // 2. OFFLINE MODE: Offline Dictionary Engine first -> TraTuDB personal cache fallback
+  if (!isOnline) {
+    const offlineProbe = await queryOfflineEngineSafe(
+      engine,
+      term,
+      mode,
+      false,
+      prefs.maxCacheBytes
+    );
+
+    if (offlineProbe.found) {
+      return {
+        ok: true,
+        inputType: detection.inputType,
+        term,
+        fromCache: false,
+        fromLocalDataset: false,
+        matchedExpression: null,
+        enData: offlineProbe.enData ?? null,
+        viData: mode === 'vi' ? offlineProbe.viData ?? null : null,
+        lookupStatus: 'found',
+        sourceLayer: 'offline_dictionary',
+        fromOfflineDictionary: true,
+        matchedInflection: offlineProbe.matchedInflection ?? null,
+        offlineShardId: offlineProbe.shardId,
+      };
+    }
+
+    const personalHit = await checkPersonalCacheSafe(term, mode, detection.inputType, false, options);
+    if (personalHit) {
+      return personalHit;
+    }
+
+    const finalStatus: OfflineFallbackLookupStatus =
+      offlineProbe.status === 'storage_error'
+        ? 'storage_error'
+        : offlineProbe.status === 'not_found'
+        ? 'not_found'
+        : 'unavailable_offline';
+
+    return {
+      ok: false,
+      inputType: detection.inputType,
+      term,
+      fromCache: false,
+      fromLocalDataset: false,
+      matchedExpression: null,
+      enData: null,
+      viData: null,
+      reason: mapStatusToLegacyReason(finalStatus),
+      suggestions: options?.localSuggestions ?? [],
+      lookupStatus: finalStatus,
+      sourceLayer: 'none',
+      fromOfflineDictionary: false,
+      matchedInflection: null,
+      offlineShardId: offlineProbe.shardId,
+      offlineErrorCode: offlineProbe.errorCode,
+    };
+  }
+
+  // 3. ONLINE MODE: Prioritize existing online API first
+  const resolveOnlineEn = async (): Promise<
+    { ok: true; data: EnLookupResponse } | { ok: false; reason: string; suggestions?: string[] }
+  > => {
+    if (options?.lookupEnFn) {
+      const primary = await options.lookupEnFn(term);
+      if (primary.ok) return primary;
+      if (options?.fetchFn) {
+        const direct = await fetchFreeDictionaryEntry(term, { fetchFn: options.fetchFn });
+        if (direct.ok) return direct;
+      }
+      return primary;
+    }
+    return fetchFreeDictionaryEntry(term, { fetchFn: options?.fetchFn });
+  };
+
+  if (mode === 'en') {
+    const onlineEn = await resolveOnlineEn();
+    if (onlineEn.ok) {
+      if (options?.cache) {
+        try {
+          await options.cache.put({
+            key: `en:${term}`,
+            word: term,
+            lang: 'en',
+            data: onlineEn.data,
+            cachedAt: Date.now(),
+          });
+        } catch {
+          // Non-fatal
+        }
+      }
+      return {
+        ok: true,
+        inputType: detection.inputType,
+        term,
+        fromCache: false,
+        fromLocalDataset: false,
+        matchedExpression: null,
+        enData: onlineEn.data,
+        viData: null,
+        lookupStatus: 'found',
+        sourceLayer: 'online_api',
+        fromOfflineDictionary: false,
+        matchedInflection: null,
+        offlineShardId: null,
+      };
+    }
+
+    // Online EN API failed or returned not_found -> fall back to Offline Dictionary Engine
+    const offlineProbe = await queryOfflineEngineSafe(
+      engine,
+      term,
+      'en',
+      prefs.autoDownloadWhenOnline,
+      prefs.maxCacheBytes
+    );
+    if (offlineProbe.found && offlineProbe.enData) {
+      return {
+        ok: true,
+        inputType: detection.inputType,
+        term,
+        fromCache: false,
+        fromLocalDataset: false,
+        matchedExpression: null,
+        enData: offlineProbe.enData,
+        viData: null,
+        lookupStatus: 'found',
+        sourceLayer: 'offline_dictionary',
+        fromOfflineDictionary: true,
+        matchedInflection: offlineProbe.matchedInflection ?? null,
+        offlineShardId: offlineProbe.shardId,
+      };
+    }
+
+    // Fall back to TraTuDB personal cache
+    const personalHit = await checkPersonalCacheSafe(term, 'en', detection.inputType, true, options);
+    if (personalHit) {
+      return personalHit;
+    }
+
+    const apiIsNetworkError = onlineEn.reason !== 'not_found';
+    const finalStatus: OfflineFallbackLookupStatus =
+      offlineProbe.status === 'storage_error'
+        ? 'storage_error'
+        : onlineEn.reason === 'offline' && offlineProbe.status === 'unavailable_offline'
+        ? 'unavailable_offline'
+        : apiIsNetworkError
+        ? 'network_error'
+        : 'not_found';
+
+    return {
+      ok: false,
+      inputType: detection.inputType,
+      term,
+      fromCache: false,
+      fromLocalDataset: false,
+      matchedExpression: null,
+      enData: null,
+      viData: null,
+      reason: mapStatusToLegacyReason(finalStatus),
+      suggestions:
+        ('suggestions' in onlineEn && onlineEn.suggestions && onlineEn.suggestions.length > 0
+          ? onlineEn.suggestions
+          : options?.localSuggestions) ?? [],
+      lookupStatus: finalStatus,
+      sourceLayer: 'none',
+      fromOfflineDictionary: false,
+      matchedInflection: null,
+      offlineShardId: offlineProbe.shardId,
+      offlineErrorCode: offlineProbe.errorCode,
+    };
+  }
+
+  // Mode: 'vi' when ONLINE
+  let cachedEnRecord: { data: EnLookupResponse | ViLookupResponse } | undefined;
+  if (options?.cache) {
+    try {
+      cachedEnRecord = await options.cache.get(`en:${term}`);
+    } catch {
+      cachedEnRecord = undefined;
+    }
+  }
+
+  const [viRes, enRes] = await Promise.all([
+    options?.lookupViFn
+      ? options.lookupViFn(term)
+      : Promise.resolve({ ok: false as const, reason: 'unavailable' as const }),
+    cachedEnRecord?.data
+      ? Promise.resolve({ ok: true as const, data: cachedEnRecord.data as EnLookupResponse })
+      : resolveOnlineEn(),
+  ]);
+
+  const onlineEnData = enRes.ok ? enRes.data : null;
+  if (enRes.ok && options?.cache && !cachedEnRecord) {
+    try {
+      await options.cache.put({
+        key: `en:${term}`,
+        word: term,
+        lang: 'en',
+        data: enRes.data,
+        cachedAt: Date.now(),
+      });
+    } catch {
+      // Non-fatal
+    }
+  }
+
+  // If online Vietnamese API succeeded with senses, preserve existing online enhancement pipeline
+  if (viRes.ok && viRes.data.senses.length > 0) {
+    const enhancedViData = await enhanceVietnameseLookupWithEnglishDefinitions({
+      word: term,
+      viData: viRes.data,
+      enData: onlineEnData,
+      definitionCache: options?.definitionCache,
+      translateTextsFn: options?.translateTextsFn,
+      isOnline: true,
+    });
+    if (enhancedViData && enhancedViData.senses.length > 0) {
+      if (options?.cache) {
+        try {
+          await options.cache.put({
+            key: `vi:${term}`,
+            word: term,
+            lang: 'vi',
+            data: enhancedViData,
+            cachedAt: Date.now(),
+          });
+        } catch {
+          // Non-fatal
+        }
+      }
+      return {
+        ok: true,
+        inputType: detection.inputType,
+        term,
+        fromCache: false,
+        fromLocalDataset: false,
+        matchedExpression: null,
+        enData: onlineEnData,
+        viData: enhancedViData,
+        lookupStatus: 'found',
+        sourceLayer: 'online_api',
+        fromOfflineDictionary: false,
+        matchedInflection: null,
+        offlineShardId: null,
+      };
+    }
+  }
+
+  // Online Vietnamese API failed or had no result -> fall back to Offline Dictionary Engine
+  const offlineProbe = await queryOfflineEngineSafe(
+    engine,
+    term,
+    'vi',
+    prefs.autoDownloadWhenOnline,
+    prefs.maxCacheBytes
+  );
+  if (offlineProbe.found && offlineProbe.viData) {
+    return {
+      ok: true,
+      inputType: detection.inputType,
+      term,
+      fromCache: false,
+      fromLocalDataset: false,
+      matchedExpression: null,
+      enData: mergeEnAndOfflineAudio(offlineProbe.enData, onlineEnData),
+      viData: offlineProbe.viData,
+      lookupStatus: 'found',
+      sourceLayer: 'offline_dictionary',
+      fromOfflineDictionary: true,
+      matchedInflection: offlineProbe.matchedInflection ?? null,
+      offlineShardId: offlineProbe.shardId,
+    };
+  }
+
+  // If online EN API succeeded earlier, fall back to English-definition translation enhancement
+  if (onlineEnData) {
+    const translatedEnFallback = await enhanceVietnameseLookupWithEnglishDefinitions({
+      word: term,
+      viData: null,
+      enData: onlineEnData,
+      definitionCache: options?.definitionCache,
+      translateTextsFn: options?.translateTextsFn,
+      isOnline: true,
+    });
+    if (translatedEnFallback && translatedEnFallback.senses.length > 0) {
+      if (options?.cache) {
+        try {
+          await options.cache.put({
+            key: `vi:${term}`,
+            word: term,
+            lang: 'vi',
+            data: translatedEnFallback,
+            cachedAt: Date.now(),
+          });
+        } catch {
+          // Non-fatal
+        }
+      }
+      return {
+        ok: true,
+        inputType: detection.inputType,
+        term,
+        fromCache: false,
+        fromLocalDataset: false,
+        matchedExpression: null,
+        enData: onlineEnData,
+        viData: translatedEnFallback,
+        lookupStatus: 'found',
+        sourceLayer: 'online_api',
+        fromOfflineDictionary: false,
+        matchedInflection: null,
+        offlineShardId: null,
+      };
+    }
+  }
+
+  // Fall back to TraTuDB personal cache
+  const personalHit = await checkPersonalCacheSafe(term, 'vi', detection.inputType, true, options);
+  if (personalHit) {
+    return personalHit;
+  }
+
+  const viReason = !viRes.ok ? viRes.reason : 'not_found';
+  const enReason = !enRes.ok ? enRes.reason : 'not_found';
+  const hasNetworkError =
+    (viReason !== 'not_found' && enReason !== 'not_found') ||
+    viReason === 'offline' ||
+    enReason === 'offline';
+
+  const finalStatus: OfflineFallbackLookupStatus =
+    offlineProbe.status === 'storage_error'
+      ? 'storage_error'
+      : (viReason === 'offline' || enReason === 'offline') &&
+        offlineProbe.status === 'unavailable_offline'
+      ? 'unavailable_offline'
+      : hasNetworkError
+      ? 'network_error'
+      : 'not_found';
+
+  return {
+    ok: false,
+    inputType: detection.inputType,
+    term,
+    fromCache: false,
+    fromLocalDataset: false,
+    matchedExpression: null,
+    enData: null,
+    viData: null,
+    reason: mapStatusToLegacyReason(finalStatus),
+    suggestions:
+      (!viRes.ok && 'suggestions' in viRes && viRes.suggestions?.length
+        ? viRes.suggestions
+        : undefined) ||
+      (!enRes.ok && 'suggestions' in enRes && enRes.suggestions?.length
+        ? enRes.suggestions
+        : undefined) ||
+      options?.localSuggestions ||
+      [],
+    lookupStatus: finalStatus,
+    sourceLayer: 'none',
+    fromOfflineDictionary: false,
+    matchedInflection: null,
+    offlineShardId: offlineProbe.shardId,
+    offlineErrorCode: offlineProbe.errorCode,
+  };
+}

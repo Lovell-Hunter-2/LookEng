@@ -182,6 +182,28 @@ export type StoryCategory =
   | 'Báo song ngữ'
   | 'Châm ngôn hay';
 
+export type QuoteCategory =
+  | 'Wisdom & Life'
+  | 'Learning & Growth'
+  | 'Courage & Resilience'
+  | 'Friendship & Kindness'
+  | 'Love & Relationships'
+  | 'Time & Patience'
+  | 'Creativity & Thinking'
+  | 'Work & Success'
+  | 'Happiness & Gratitude'
+  | 'Nature & Simplicity';
+
+export type QuoteType = 'direct' | 'proverb' | 'paraphrase' | 'adapted' | 'original';
+
+export type QuoteAttributionStatus =
+  | 'verified'
+  | 'adapted'
+  | 'paraphrase'
+  | 'proverb'
+  | 'unverified'
+  | 'original';
+
 export interface QuoteVocabEntry {
   word: string;
   ipa: string;
@@ -195,6 +217,16 @@ export interface QuoteItem {
   author: string;
   vi: string;
   vocab: QuoteVocabEntry[];
+  category?: QuoteCategory;
+  tags?: string[];
+  level?: StoryLevel;
+  source?: string;
+  quoteType?: QuoteType;
+  attributionStatus?: QuoteAttributionStatus;
+  attributionNote?: string;
+  explanationEn?: string;
+  explanationVi?: string;
+  usefulExpression?: string;
   isAi?: boolean;
 }
 
@@ -207,6 +239,8 @@ export interface ProverbItem {
     en: string;
     vi: string;
   };
+  category?: QuoteCategory;
+  level?: StoryLevel;
 }
 
 export interface IdiomItem {
@@ -434,4 +468,105 @@ export interface InputDetectionResult {
   detectedExpressions: DetectedExpressionMatch[];
 }
 
+export type VocabEntryType = 'word' | 'phrasal verb' | 'collocation' | 'expression';
+
+export type VocabLearningStatus = 'new' | 'learning' | 'reviewing' | 'mastered';
+
+export type VocabSourceKind =
+  | 'dictionary'
+  | 'reading'
+  | 'shadowing'
+  | 'quote'
+  | 'phrase'
+  | 'idiom'
+  | 'proverb'
+  | 'grammar'
+  | 'irregular-verb'
+  | 'manual'
+  | 'favorite'
+  | 'list';
+
+export interface VocabSourceReference {
+  kind: VocabSourceKind;
+  sourceId?: string;
+  label: string;
+  contextSnippet?: string;
+  route?: string;
+  addedAt: number;
+}
+
+export interface VocabExamplePair {
+  en: string;
+  vi?: string;
+  source?: string;
+}
+
+export interface VocabPronunciation {
+  ipa?: string | null;
+  audio?: string | null;
+}
+
+export interface VocabEntry {
+  id: string;
+  term: string;
+  normalizedTerm: string;
+  type: VocabEntryType;
+  meaningVi: string;
+  definitionEn?: string;
+  pronunciation?: string;
+  ukPronunciation?: VocabPronunciation;
+  usPronunciation?: VocabPronunciation;
+  partOfSpeech?: string;
+  exampleEn?: string;
+  exampleVi?: string;
+  examples?: VocabExamplePair[];
+  level?: StoryLevel;
+  topic?: string;
+  notes?: string;
+  isFavorite?: boolean;
+  learningStatus: VocabLearningStatus;
+  createdAt: number;
+  updatedAt: number;
+  lastReviewedAt?: number;
+  nextReviewAt: number;
+  reviewCount: number;
+  correctCount: number;
+  incorrectCount: number;
+  ease: number;
+  interval: number;
+  reps: number;
+  lapses: number;
+  sourceReferences: VocabSourceReference[];
+  legacyCardKey?: string;
+}
+
+export type LearningActivityCategory =
+  | 'vocab'
+  | 'phrase_idiom'
+  | 'shadowing'
+  | 'reading'
+  | 'quote_other';
+
+export type LearningActivityType =
+  | 'vocab_review'
+  | 'vocab_new'
+  | 'verb_learn'
+  | 'phrase_learn'
+  | 'idiom_learn'
+  | 'shadowing_sentence'
+  | 'shadowing_lesson'
+  | 'reading_complete'
+  | 'quote_learn'
+  | 'grammar_learn';
+
+export interface LearningActivityRecord {
+  id: string; // `${day}::${activityType}::${dedupKey}`
+  day: string; // Local calendar date YYYY-MM-DD
+  activityType: LearningActivityType;
+  category: LearningActivityCategory;
+  dedupKey: string;
+  points: number;
+  label?: string;
+  createdAt: number;
+}
 

@@ -1,0 +1,80 @@
+{
+  "datasetId": "skypediacode-en-vi",
+  "generatedAt": "2026-12-02T09:18:00Z",
+  "source": {
+    "repository": "skypediacode/english-vietnamese-dictionary",
+    "url": "https://github.com/skypediacode/english-vietnamese-dictionary",
+    "commitSha": "1b702312fa422f0bf85a805c0e0cbc7dc2122237",
+    "license": "CC-BY-SA-4.0",
+    "attributionRequired": true,
+    "shareAlikeRequired": true,
+    "attributionFiles": [
+      "ATTRIBUTION.md",
+      "LICENSE"
+    ],
+    "upstreamNotice": "Derived from MinhQND Dictionary (CC BY-SA 4.0), Wiktionary (CC BY-SA 3.0/4.0), vntk/dictionary (CC BY-SA), Ho Ngoc Duc Vietnamese Dictionary Project, WikDict & open-dict-data/ipa-dict (CC BY-SA), and OVDP (GPLv2, cited as headword spell-check reference)."
+  },
+  "dataFilesInspected": [
+    "dictionary_en_vi.db",
+    "data/physics/physics_en_vi.jsonl",
+    "schema.sql",
+    "stats.md",
+    "LICENSE",
+    "ATTRIBUTION.md"
+  ],
+  "outputFiles": {
+    "entries": "entries.jsonl",
+    "entriesFormat": "UTF-8 JSONL (1 normalized sense object per line)",
+    "entriesBytes": 70935007,
+    "entriesSha256": "2e55e57c8879465b2d0fa367e451a618a4be10a8aad91c354a5b215e2914852e",
+    "sampleEntries": "sample-entries.json",
+    "manifest": "manifest.json",
+    "auditReport": "AUDIT_REPORT.md",
+    "license": "LICENSE",
+    "attribution": "ATTRIBUTION.md"
+  },
+  "totals": {
+    "rawWordsInDb": 106555,
+    "rawDefinitionsInDb": 160139,
+    "rawSensesInspected": 177683,
+    "rawPronunciationsInDb": 110506,
+    "physicsJsonlRecordsInspected": 2950,
+    "validSensesExtracted": 171357,
+    "uniqueHeadwordsExtracted": 100704,
+    "totalSensesRejectedOrDeduplicated": 6326,
+    "rejectedByQualityRules": 6289,
+    "duplicateSensesRemoved": 37,
+    "caseDuplicateHeadwordGroupsMerged": 91
+  },
+  "rejectionReasons": {
+    "cross_reference_only": 6033,
+    "malformed_or_markup": 97,
+    "missing_vi_translation": 18,
+    "self_echo_no_translation": 141
+  },
+  "coverage": {
+    "sensesWithIpa": 171356,
+    "sensesWithoutIpa": 1,
+    "sensesWithExampleEn": 171357,
+    "sensesWithDefinitionEnFromPhysicsJsonl": 2927,
+    "multiwordExpressionSenses": 11412
+  },
+  "partOfSpeechDistribution": {
+    "noun": 91780,
+    "verb": 38415,
+    "adjective": 33084,
+    "adverb": 5030,
+    "idiom": 1515,
+    "other": 538,
+    "interjection": 268,
+    "preposition": 241,
+    "affix": 163,
+    "phrase": 94,
+    "conjunction": 89,
+    "pronoun": 86,
+    "proper_noun": 22,
+    "abbreviation": 14,
+    "numeral": 10,
+    "prefix": 8
+  }
+}

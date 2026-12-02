@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import {
+  AlertTriangle,
   BookmarkPlus,
   Check,
   ChevronDown,
@@ -22,8 +23,18 @@ import {
   standardTranslateText,
 } from '../services/api';
 import { playPronunciation } from '../services/audio';
-import { addCardIfNotExists, db } from '../services/db';
-import { lookupSmartTerm } from '../services/smartDictionary';
+import { db } from '../services/db';
+import {
+  lookupDictionaryWithOfflineFallback,
+  type OfflineFallbackLookupStatus,
+} from '../services/offlineDictionary';
+import {
+  buildVocabEntryId,
+  extractSaveInputFromDictionary,
+  saveVocabularyEntry,
+  toggleVocabFavorite,
+  type VocabSourceRefInput,
+} from '../services/vocabFlow';
 import { getSuggestions } from '../services/wordIndex';
 import { useApp } from '../store/useApp';
 import type {
@@ -39,6 +50,7 @@ import { AddToListModal } from './AddToListModal';
 interface DictionaryResultProps {
   word: string;
   mode: DictTab;
+  sourceRef?: VocabSourceRefInput;
   onSearchWord: (w: string) => void;
 }
 
@@ -106,7 +118,7 @@ function renderSourceFooter(sources: DictSource[]) {
   );
 }
 
-export function DictionaryResult({ word, mode, onSearchWord }: DictionaryResultProps) {
+export function DictionaryResult({ word, mode, sourceRef, onSearchWord }: DictionaryResultProps) {
   const navigate = useNavigate();
   const isOnline = useApp((s) => s.isOnline);
   const aiOrder = useApp((s) => s.aiOrder);
@@ -117,14 +129,21 @@ export function DictionaryResult({ word, mode, onSearchWord }: DictionaryResultP
   const [loading, setLoading] = useState(true);
   const [fromCache, setFromCache] = useState(false);
   const [fromLocalDataset, setFromLocalDataset] = useState(false);
+  const [fromOfflineDictionary, setFromOfflineDictionary] = useState(false);
+  const [matchedInflection, setMatchedInflection] = useState<{ variant: string; lemma: string } | null>(null);
   const [inputType, setInputType] = useState<SmartInputType>('word');
   const [enData, setEnData] = useState<EnLookupResponse | null>(null);
   const [viData, setViData] = useState<ViLookupResponse | null>(null);
   const [errorState, setErrorState] = useState<
-    null | { reason: 'not_found' | 'offline' | 'unavailable'; suggestions: string[] }
+    null | {
+      status: OfflineFallbackLookupStatus;
+      reason: 'not_found' | 'offline' | 'unavailable';
+      suggestions: string[];
+    }
   >(null);
 
   const [isFavorite, setIsFavorite] = useState(false);
+  const [savedInVocab, setSavedInVocab] = useState(false);
   const [copied, setCopied] = useState(false);
   const [showListModal, setShowListModal] = useState(false);
 
@@ -146,6 +165,8 @@ export function DictionaryResult({ word, mode, onSearchWord }: DictionaryResultP
     setLoading(true);
     setFromCache(false);
     setFromLocalDataset(false);
+    setFromOfflineDictionary(false);
+    setMatchedInflection(null);
     setInputType('word');
     setEnData(null);
     setViData(null);
@@ -155,10 +176,16 @@ export function DictionaryResult({ word, mode, onSearchWord }: DictionaryResultP
     setViExpanded(false);
 
     void (async () => {
-      const fav = await db.favorites.get(`word:${normalized}`);
-      if (!cancelled) setIsFavorite(Boolean(fav));
+      const [fav, vocabRec] = await Promise.all([
+        db.favorites.get(`word:${normalized}`),
+        db.vocabEntries.get(buildVocabEntryId(normalized)),
+      ]);
+      if (!cancelled) {
+        setIsFavorite(Boolean(fav || vocabRec?.isFavorite));
+        setSavedInVocab(Boolean(vocabRec));
+      }
 
-      const res = await lookupSmartTerm(word, mode, {
+      const res = await lookupDictionaryWithOfflineFallback(word, mode, {
         cache: {
           get: (key) => db.lookups.get(key),
           put: (rec) => db.lookups.put(rec),
@@ -179,6 +206,8 @@ export function DictionaryResult({ word, mode, onSearchWord }: DictionaryResultP
       setInputType(res.inputType);
       setFromCache(res.fromCache);
       setFromLocalDataset(res.fromLocalDataset);
+      setFromOfflineDictionary(res.fromOfflineDictionary);
+      setMatchedInflection(res.matchedInflection);
 
       if (res.ok) {
         setEnData(res.enData);
@@ -196,6 +225,7 @@ export function DictionaryResult({ word, mode, onSearchWord }: DictionaryResultP
         }
       } else {
         setErrorState({
+          status: res.lookupStatus,
           reason: res.reason || 'not_found',
           suggestions: res.suggestions || getSuggestions(normalized, 6),
         });
@@ -216,7 +246,7 @@ export function DictionaryResult({ word, mode, onSearchWord }: DictionaryResultP
     if (!normalized) return;
 
     void (async () => {
-      const res = await lookupSmartTerm(word, 'vi', {
+      const res = await lookupDictionaryWithOfflineFallback(word, 'vi', {
         cache: {
           get: (key) => db.lookups.get(key),
           put: (rec) => db.lookups.put(rec),
@@ -242,60 +272,45 @@ export function DictionaryResult({ word, mode, onSearchWord }: DictionaryResultP
     };
   }, [isOnline, hasPendingViTranslation, word]);
 
+  const buildSavePayload = () => {
+    const targetWord = enData?.word || viData?.word || word.trim();
+    const resolvedSourceRef: VocabSourceRefInput = sourceRef || {
+      kind: 'dictionary',
+      label: 'Tra từ điển',
+      route: `/?q=${encodeURIComponent(targetWord)}`,
+    };
+    const extracted = extractSaveInputFromDictionary({
+      word: targetWord,
+      enData,
+      viData,
+      localMeaning: aiExplanations['global']?.vi,
+      sourceRef: resolvedSourceRef,
+    });
+    return { targetWord, extracted };
+  };
+
   const handleToggleFavorite = async () => {
-    const normalized = word.trim().toLowerCase();
-    const id = `word:${normalized}`;
-    if (isFavorite) {
-      await db.favorites.delete(id);
-      setIsFavorite(false);
-      pushToast(`Đã bỏ "${normalized}" khỏi Yêu thích`);
+    const { targetWord, extracted } = buildSavePayload();
+    const res = await toggleVocabFavorite(targetWord, !isFavorite, extracted);
+    setIsFavorite(res.isFavorite);
+    if (res.isFavorite) {
+      setSavedInVocab(true);
+      pushToast(`Đã lưu "${targetWord}" vào Yêu thích & Kho từ vựng`, 'success');
     } else {
-      const meaningSummary =
-        mode === 'vi'
-          ? viData?.senses?.[0]?.meaningVi ||
-            viData?.senses?.[0]?.definitionVi ||
-            viData?.senses?.[0]?.definitionEn ||
-            ''
-          : enData?.entries?.[0]?.senses?.[0]?.definition || '';
-      await db.favorites.put({
-        id,
-        type: 'word',
-        payload: { word: normalized, meaning: meaningSummary },
-        addedAt: Date.now(),
-      });
-      await addCardIfNotExists({
-        cardKey: `word:${normalized}`,
-        front: normalized,
-        back: meaningSummary || `Từ vựng: ${normalized}`,
-        source: 'Yêu thích',
-      });
-      setIsFavorite(true);
-      pushToast(`Đã lưu "${normalized}" vào Yêu thích & Ôn tập`, 'success');
+      pushToast(`Đã bỏ "${targetWord}" khỏi Yêu thích`);
     }
   };
 
   const handleAddToReview = async () => {
-    const normalized = word.trim().toLowerCase();
-    const back =
-      viData?.senses?.[0]?.meaningVi ||
-      viData?.senses?.[0]?.definitionVi ||
-      viData?.senses?.[0]?.definitionEn ||
-      enData?.entries?.[0]?.senses?.[0]?.definition ||
-      aiExplanations['global']?.vi ||
-      `Từ tiếng Anh: ${normalized}`;
-    const ex =
-      viData?.senses?.[0]?.examples?.[0]?.en ||
-      enData?.entries?.[0]?.senses?.[0]?.examples?.[0]?.en ||
-      '';
-    const status = await addCardIfNotExists({
-      cardKey: `word:${normalized}`,
-      front: normalized,
-      back,
-      example: ex,
-      source: 'Tra từ',
-    });
+    const { targetWord, extracted } = buildSavePayload();
+    const { action } = await saveVocabularyEntry(extracted);
+    setSavedInVocab(true);
     pushToast(
-      status === 'added' ? `Đã thêm "${normalized}" vào Ôn tập` : `"${normalized}" đã có trong Ôn tập`,
+      action === 'created'
+        ? `Đã lưu "${targetWord}" vào Kho từ vựng & Ôn tập`
+        : action === 'updated'
+          ? `Đã cập nhật "${targetWord}" trong Kho từ vựng`
+          : `"${targetWord}" đã có trong Kho từ vựng`,
       'success'
     );
   };
@@ -375,16 +390,16 @@ export function DictionaryResult({ word, mode, onSearchWord }: DictionaryResultP
   }
 
   if (errorState) {
-    if (errorState.reason === 'offline') {
+    if (errorState.status === 'unavailable_offline' || errorState.reason === 'offline') {
       return (
-        <div className="app-card p-6 text-center space-y-4">
+        <div className="app-card p-6 text-center space-y-4" data-lookup-status="unavailable_offline">
           <div className="w-12 h-12 rounded-[16px] bg-[var(--accent)] text-[var(--accent-text)] flex items-center justify-center mx-auto">
             <WifiOff className="w-6 h-6" strokeWidth={1.75} />
           </div>
           <h2 className="text-xl font-bold">{word}</h2>
           <p className="text-sm text-[var(--text-muted)] max-w-md mx-auto">
-            Bạn đang offline và mục này chưa được lưu trên máy. Hãy kết nối mạng để tra hoặc chuyển
-            sang chế độ Dịch từng từ.
+            Bạn đang offline và dữ liệu từ điển offline cho nhóm từ này chưa được tải về máy. Hãy
+            kết nối mạng để tra cứu hoặc chuyển sang chế độ Dịch từng từ.
           </p>
           <div className="flex flex-wrap justify-center gap-2 pt-1">
             <button
@@ -420,11 +435,36 @@ export function DictionaryResult({ word, mode, onSearchWord }: DictionaryResultP
       );
     }
 
+    if (errorState.status === 'storage_error') {
+      return (
+        <div className="app-card p-6 text-center space-y-4" data-lookup-status="storage_error">
+          <div className="w-12 h-12 rounded-[16px] bg-[var(--danger)] text-[var(--danger-text)] flex items-center justify-center mx-auto">
+            <AlertTriangle className="w-6 h-6" strokeWidth={1.75} />
+          </div>
+          <h2 className="text-xl font-bold">{word}</h2>
+          <p className="text-sm text-[var(--text-muted)] max-w-md mx-auto">
+            Không thể đọc hoặc lưu dữ liệu từ điển offline trên trình duyệt (lỗi bộ nhớ cục bộ hoặc
+            dung lượng lưu trữ). Bạn có thể kiểm tra dung lượng trong mục Cài đặt.
+          </p>
+          <div className="flex flex-wrap justify-center gap-2 pt-1">
+            <button
+              type="button"
+              onClick={() => navigate('/settings')}
+              className="px-4 py-2 rounded-full app-surface-2 hover:bg-[var(--border)]/60 text-[var(--text)] text-sm font-semibold transition-colors"
+            >
+              Mở Cài đặt từ điển offline
+            </button>
+          </div>
+        </div>
+      );
+    }
+
     const isPhraseLike = inputType === 'phrase' || word.trim().includes(' ');
-    const isViEmpty = mode === 'vi' && errorState.reason === 'not_found' && !isPhraseLike;
+    const isNetworkErr = errorState.status === 'network_error';
+    const isViEmpty = !isNetworkErr && mode === 'vi' && errorState.reason === 'not_found' && !isPhraseLike;
 
     return (
-      <div className="app-card p-6 space-y-4">
+      <div className="app-card p-6 space-y-4" data-lookup-status={errorState.status}>
         <div className="flex items-start justify-between gap-3">
           <div>
             {INPUT_TYPE_LABELS[inputType] && (
@@ -434,7 +474,9 @@ export function DictionaryResult({ word, mode, onSearchWord }: DictionaryResultP
             )}
             <h2 className="text-2xl font-bold">{word}</h2>
             <p className="text-sm text-[var(--text-muted)] mt-1">
-              {isPhraseLike
+              {isNetworkErr
+                ? 'Không thể kết nối máy chủ từ điển lúc này và từ này chưa có dữ liệu offline dự phòng. Vui lòng thử lại sau.'
+                : isPhraseLike
                 ? 'Không tìm thấy cụm từ này trong mục từ điển cố định. Bạn có thể dịch cụm từ này hoặc hỏi AI.'
                 : isViEmpty
                 ? 'Chưa có nghĩa tiếng Việt cho từ này.'
@@ -529,9 +571,21 @@ export function DictionaryResult({ word, mode, onSearchWord }: DictionaryResultP
     enData?.entries?.[0]?.senses?.[0]?.definition ||
     '';
   const typeLabel = INPUT_TYPE_LABELS[inputType];
+  const inflectionNote =
+    matchedInflection &&
+    matchedInflection.lemma.toLowerCase() !== matchedInflection.variant.toLowerCase()
+      ? `Dạng biến thể của "${matchedInflection.lemma}"`
+      : null;
   const metaParts = [
     typeLabel,
-    fromLocalDataset ? 'Tra cứu nội bộ offline' : fromCache ? 'Đã lưu offline' : null,
+    fromLocalDataset
+      ? 'Tra cứu nội bộ offline'
+      : fromOfflineDictionary
+      ? 'Từ điển offline'
+      : fromCache
+      ? 'Đã lưu offline'
+      : null,
+    inflectionNote,
   ].filter(Boolean);
 
   return (
@@ -573,11 +627,20 @@ export function DictionaryResult({ word, mode, onSearchWord }: DictionaryResultP
           <button
             type="button"
             onClick={handleAddToReview}
-            aria-label="Thêm vào ôn tập"
-            title="Thêm vào ôn tập"
-            className="min-w-[40px] min-h-[40px] flex items-center justify-center rounded-full border border-[var(--border)] bg-[var(--surface)] hover:bg-[var(--surface-2)]"
+            aria-label={savedInVocab ? 'Đã lưu trong Kho từ vựng' : 'Lưu vào Kho từ vựng & Ôn tập'}
+            title={savedInVocab ? 'Đã lưu trong Kho từ vựng' : 'Lưu vào Kho từ vựng & Ôn tập'}
+            className={`min-w-[40px] min-h-[40px] px-3 flex items-center justify-center gap-1.5 rounded-full border border-[var(--border)] text-xs font-bold whitespace-nowrap transition-colors ${
+              savedInVocab
+                ? 'bg-[var(--matcha)] text-[var(--text)]'
+                : 'bg-[var(--surface)] hover:bg-[var(--surface-2)] text-[var(--text)]'
+            }`}
           >
-            <Layers className="w-4 h-4" strokeWidth={1.75} />
+            {savedInVocab ? (
+              <Check className="w-4 h-4 shrink-0" strokeWidth={2} />
+            ) : (
+              <Layers className="w-4 h-4 shrink-0" strokeWidth={1.75} />
+            )}
+            <span className="hidden sm:inline">{savedInVocab ? 'Đã lưu' : 'Lưu học'}</span>
           </button>
           <button
             type="button"

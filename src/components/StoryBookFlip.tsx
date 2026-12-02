@@ -42,12 +42,15 @@ interface StoryBookFlipProps {
   reduceMotion: boolean;
   isFavorite: boolean;
   onToggleFavorite: () => void;
+  isCompleted?: boolean;
+  onCompleteStory?: () => void;
   onRestartStory: () => void;
   onBackToList: () => void;
   onWordClick?: (
     word: string,
     anchorEl: HTMLButtonElement,
-    detectedLocal?: LocalWordTranslation | null
+    detectedLocal?: LocalWordTranslation | null,
+    contextSnippet?: string
   ) => void;
 }
 
@@ -78,6 +81,8 @@ export const StoryBookFlip = React.forwardRef<StoryBookFlipHandle, StoryBookFlip
       reduceMotion,
       isFavorite,
       onToggleFavorite,
+      isCompleted = false,
+      onCompleteStory,
       onRestartStory,
       onBackToList,
       onWordClick,
@@ -568,6 +573,23 @@ export const StoryBookFlip = React.forwardRef<StoryBookFlipHandle, StoryBookFlip
                   </div>
 
                   <div className="flex flex-col w-full gap-2 pt-2">
+                    {onCompleteStory && (
+                      <button
+                        type="button"
+                        onClick={onCompleteStory}
+                        className={`w-full min-h-[44px] px-4 py-2 rounded-full text-xs sm:text-sm font-bold inline-flex items-center justify-center gap-2 border border-[var(--border)] transition-colors ${
+                          isCompleted
+                            ? 'bg-[var(--matcha)] text-[var(--text)]'
+                            : 'bg-[var(--peach)] hover:bg-[var(--peach-hover)] text-[var(--text)]'
+                        }`}
+                      >
+                        <Check className="w-4 h-4 pointer-events-none" strokeWidth={2} />
+                        <span className="pointer-events-none">
+                          {isCompleted ? 'Đã ghi nhận hoàn thành' : 'Hoàn thành bài đọc'}
+                        </span>
+                      </button>
+                    )}
+
                     <button
                       type="button"
                       onClick={onToggleFavorite}
@@ -685,7 +707,20 @@ export const StoryBookFlip = React.forwardRef<StoryBookFlipHandle, StoryBookFlip
                           <div className="space-y-1.5">
                             {displayLang !== 'vi' && (
                               <p className={`${enClass} font-medium text-[var(--text)]`}>
-                                <ClickableEnglishText text={item.en} onWordClick={onWordClick} />
+                                <ClickableEnglishText
+                                  text={item.en}
+                                  onWordClick={
+                                    onWordClick
+                                      ? (word, anchorEl, detectedLocal) =>
+                                          onWordClick(
+                                            word,
+                                            anchorEl,
+                                            detectedLocal,
+                                            item.en.trim().slice(0, 180)
+                                          )
+                                      : undefined
+                                  }
+                                />
                               </p>
                             )}
                             {displayLang !== 'en' && (

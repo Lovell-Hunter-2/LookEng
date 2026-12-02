@@ -11,6 +11,7 @@ export function LookupModal() {
   const lookupAnchorEl = useApp((s) => s.lookupAnchorEl);
   const lookupLocalTranslation = useApp((s) => s.lookupLocalTranslation);
   const lookupSourceLabel = useApp((s) => s.lookupSourceLabel);
+  const lookupSourceRef = useApp((s) => s.lookupSourceRef);
   const openLookupModal = useApp((s) => s.openLookupModal);
   const lastDictTab = useApp((s) => s.lastDictTab);
   const setLastDictTab = useApp((s) => s.setLastDictTab);
@@ -49,10 +50,12 @@ export function LookupModal() {
         anchorEl={lookupAnchorEl}
         localTranslation={lookupLocalTranslation}
         sourceLabel={lookupSourceLabel || undefined}
+        sourceRef={lookupSourceRef}
         onSelectWord={(nextWord) =>
           openLookupModal(nextWord, lookupAnchorEl, {
             localTranslation: null,
             sourceLabel: lookupSourceLabel,
+            sourceRef: lookupSourceRef,
           })
         }
         onClose={() => openLookupModal(null)}
@@ -113,6 +116,7 @@ export function LookupModal() {
         <DictionaryResult
           word={lookupModalWord}
           mode={lastDictTab}
+          sourceRef={lookupSourceRef || undefined}
           onSearchWord={(w) => openLookupModal(w)}
         />
       </div>

@@ -1,9 +1,11 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate, useSearchParams } from 'react-router-dom';
 import {
   ArrowLeft,
   ArrowRight,
+  BookmarkPlus,
   BookOpen,
+  Check,
   ChevronLeft,
   ChevronRight,
   Search,
@@ -18,7 +20,8 @@ import { StoryWordPopover } from '../components/StoryWordPopover';
 import { STATIC_PROVERBS } from '../data/expressions';
 import { STATIC_STORIES, STORY_CATEGORIES } from '../data/stories';
 import { aiGenerateStory } from '../services/api';
-import { db, type ProgressRecord } from '../services/db';
+import { db, markModuleItemLearned, type ProgressRecord } from '../services/db';
+import { recordLearningActivity } from '../services/learningActivity';
 import {
   estimateReadingMinutes,
   filterStories,
@@ -33,6 +36,12 @@ import {
   buildLocalTranslationMap,
   lookupLocalWordTranslation,
 } from '../services/storyPopoverUtils';
+import {
+  buildVocabEntryId,
+  getAllVocabEntries,
+  saveVocabularyEntry,
+  type VocabSourceRefInput,
+} from '../services/vocabFlow';
 import { useApp } from '../store/useApp';
 import type { LocalWordTranslation, StoryCategory, StoryItem, StoryLevel } from '../types';
 
@@ -56,6 +65,7 @@ const FONT_LABELS: Record<StoryFontSize, string> = { sm: 'Nhỏ', md: 'Vừa', l
 
 export function StoriesPage() {
   const navigate = useNavigate();
+  const [searchParams, setSearchParams] = useSearchParams();
   const isOnline = useApp((s) => s.isOnline);
   const aiOrder = useApp((s) => s.aiOrder);
   const reduceMotion = useApp((s) => s.reduceMotion);
@@ -70,8 +80,11 @@ export function StoriesPage() {
   const [aiStories, setAiStories] = useState<StoryItem[]>([]);
   const [progressRecords, setProgressRecords] = useState<ProgressRecord[]>([]);
   const [favoriteStoryIds, setFavoriteStoryIds] = useState<Set<string>>(() => new Set());
+  const [completedStoryIds, setCompletedStoryIds] = useState<Set<string>>(() => new Set());
+  const [savedVocabIds, setSavedVocabIds] = useState<Set<string>>(() => new Set());
 
   const [activeStory, setActiveStory] = useState<StoryItem | null>(null);
+  const [showKeyVocab, setShowKeyVocab] = useState(false);
   const [displayLang, setDisplayLang] = useState<StoryDisplayMode>('both');
   const [readerScale, setReaderScale] = useState<StoryFontSize>('md');
   const [currentPageIndex, setCurrentPageIndex] = useState(0);
@@ -87,21 +100,28 @@ export function StoriesPage() {
     word: string;
     anchorEl: HTMLButtonElement;
     detectedLocal?: LocalWordTranslation | null;
+    contextSnippet?: string;
   } | null>(null);
 
   const bookRef = useRef<StoryBookFlipHandle | null>(null);
 
   const loadCached = useCallback(async () => {
-    const [cached, prog, favs] = await Promise.all([
+    const [cached, prog, favs, vocabEntries, storyDoneRows] = await Promise.all([
       db.storyCache.toArray(),
       db.progress.orderBy('updatedAt').reverse().toArray(),
       db.favorites.where('type').equals('story').toArray(),
+      getAllVocabEntries(),
+      db.moduleProgress.where('module').equals('story').toArray(),
     ]);
     setAiStories(cached.map((c) => c.story));
     setProgressRecords(prog);
     setFavoriteStoryIds(
       new Set(favs.map((f) => f.payload.storyId || f.id.replace(/^story:/, '')))
     );
+    setCompletedStoryIds(
+      new Set(storyDoneRows.filter((r) => r.completed).map((r) => r.itemId))
+    );
+    setSavedVocabIds(new Set(vocabEntries.map((e) => e.id)));
   }, []);
 
   useEffect(() => {
@@ -199,22 +219,91 @@ export function StoriesPage() {
     [pushToast]
   );
 
-  const handleOpenStory = async (story: StoryItem) => {
-    stopSpeech();
-    setActiveWordLookup(null);
-    const initialPages = paginateStoryParagraphs(story.paragraphs, displayLang, readerScale);
-    const saved = await db.progress.get(story.id);
-    const startIdx = saved ? findPageForParagraph(initialPages, saved.paragraphIndex) : 0;
-    setCurrentPageIndex(startIdx);
-    setActiveStory(story);
-    window.scrollTo({ top: 0, left: 0, behavior: 'auto' });
-  };
+  const markStoryCompleted = useCallback(
+    async (story: StoryItem, showToastMsg = true) => {
+      await markModuleItemLearned('story', story.id, true);
+      setCompletedStoryIds((prev) => {
+        if (prev.has(story.id)) return prev;
+        const next = new Set(prev);
+        next.add(story.id);
+        return next;
+      });
+      void recordLearningActivity({
+        activityType: 'reading_complete',
+        dedupKey: story.id,
+        label: story.title,
+      });
+      if (showToastMsg) {
+        pushToast(`Đã ghi nhận hoàn thành "${story.title}"`, 'success');
+      }
+    },
+    [pushToast]
+  );
+
+  const handleOpenStory = useCallback(
+    async (story: StoryItem) => {
+      stopSpeech();
+      setActiveWordLookup(null);
+      setShowKeyVocab(false);
+      const initialPages = paginateStoryParagraphs(story.paragraphs, displayLang, readerScale);
+      const saved = await db.progress.get(story.id);
+      const startIdx = saved ? findPageForParagraph(initialPages, saved.paragraphIndex) : 0;
+      setCurrentPageIndex(startIdx);
+      setActiveStory(story);
+      window.scrollTo({ top: 0, left: 0, behavior: 'auto' });
+    },
+    [displayLang, readerScale, stopSpeech]
+  );
+
+  useEffect(() => {
+    const storyIdParam = searchParams.get('story');
+    if (!storyIdParam) return;
+    if (activeStory?.id === storyIdParam) return;
+    const match = allStories.find((s) => s.id === storyIdParam);
+    if (match) {
+      void handleOpenStory(match);
+    }
+  }, [searchParams, allStories, activeStory?.id, handleOpenStory]);
 
   const handleCloseStory = () => {
     stopSpeech();
     setActiveWordLookup(null);
+    setShowKeyVocab(false);
     setActiveStory(null);
+    if (searchParams.has('story')) {
+      const next = new URLSearchParams(searchParams);
+      next.delete('story');
+      setSearchParams(next, { replace: true });
+    }
     window.scrollTo({ top: 0, left: 0, behavior: 'auto' });
+  };
+
+  const handleSaveStoryVocab = async (
+    story: StoryItem,
+    kv: { word: string; vi: string }
+  ) => {
+    const sourceRef: VocabSourceRefInput = {
+      kind: 'reading',
+      sourceId: story.id,
+      label: `Truyện: ${story.title}`,
+      route: `/stories?story=${encodeURIComponent(story.id)}`,
+    };
+    const { entry, action } = await saveVocabularyEntry({
+      term: kv.word,
+      meaningVi: kv.vi,
+      level: getStoryLevel(story),
+      topic: story.topic || story.category,
+      sourceRef,
+    });
+    setSavedVocabIds((prev) => new Set(prev).add(entry.id));
+    pushToast(
+      action === 'created'
+        ? `Đã lưu "${kv.word}" vào Kho từ vựng & Ôn tập`
+        : action === 'updated'
+          ? `Đã cập nhật nguồn đọc cho "${kv.word}"`
+          : `"${kv.word}" đã có trong Kho từ vựng`,
+      'success'
+    );
   };
 
   const handleToggleFavorite = async (story: StoryItem) => {
@@ -327,8 +416,12 @@ export function StoriesPage() {
       if (activeStory && pages[nextPageIdx]) {
         void persistProgress(activeStory.id, pages[nextPageIdx].startParagraphIndex, false);
       }
+      const visibleEnd = spreadActive ? nextPageIdx + 2 : nextPageIdx + 1;
+      if (activeStory && pages.length > 0 && nextPageIdx > 0 && visibleEnd >= pages.length) {
+        void markStoryCompleted(activeStory, false);
+      }
     },
-    [activeStory, pages, persistProgress, stopSpeech]
+    [activeStory, markStoryCompleted, pages, persistProgress, stopSpeech]
   );
 
   // Desktop keyboard navigation (ArrowLeft / ArrowRight)
@@ -527,6 +620,22 @@ export function StoriesPage() {
               </div>
             )}
 
+            {activeStory.keyVocab && activeStory.keyVocab.length > 0 && (
+              <button
+                type="button"
+                onClick={() => setShowKeyVocab((prev) => !prev)}
+                aria-expanded={showKeyVocab}
+                className={`min-h-[34px] sm:min-h-[38px] px-2.5 sm:px-3 rounded-full border border-[var(--border)] text-xs font-bold inline-flex items-center gap-1 whitespace-nowrap transition-colors ${
+                  showKeyVocab
+                    ? 'bg-[var(--sky)] text-[var(--text)]'
+                    : 'bg-[var(--surface-alt)] hover:bg-[var(--sky)]/60 text-[var(--text)]'
+                }`}
+              >
+                <BookmarkPlus className="w-3.5 h-3.5 shrink-0" strokeWidth={1.75} />
+                <span>Từ vựng ({activeStory.keyVocab.length})</span>
+              </button>
+            )}
+
             <button
               type="button"
               onClick={() => void handleToggleFavorite(activeStory)}
@@ -547,6 +656,65 @@ export function StoriesPage() {
           </div>
         </div>
 
+        {/* Collapsible Key Vocabulary Saver Panel */}
+        {showKeyVocab && activeStory.keyVocab && activeStory.keyVocab.length > 0 && (
+          <section
+            aria-label="Từ vựng nổi bật trong truyện"
+            className="app-card p-3.5 sm:p-4 space-y-2.5"
+          >
+            <div className="flex items-center justify-between gap-2">
+              <p className="text-xs font-bold text-[var(--text-muted)]">
+                Từ vựng nổi bật trong truyện — lưu nhanh 1 chạm vào Kho từ vựng &amp; Ôn tập
+              </p>
+              <button
+                type="button"
+                onClick={() => setShowKeyVocab(false)}
+                aria-label="Đóng danh sách từ vựng"
+                className="w-7 h-7 rounded-full hover:bg-[var(--surface-alt)] flex items-center justify-center text-[var(--text-muted)]"
+              >
+                <X className="w-4 h-4" strokeWidth={1.75} />
+              </button>
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2">
+              {activeStory.keyVocab.map((kv) => {
+                const isSaved = savedVocabIds.has(buildVocabEntryId(kv.word));
+                return (
+                  <div
+                    key={kv.word}
+                    className="rounded-[12px] bg-[var(--bg)] border border-[var(--border)] px-3 py-2 flex items-center justify-between gap-2"
+                  >
+                    <div className="min-w-0">
+                      <p className="text-xs font-extrabold text-[var(--text)] truncate">{kv.word}</p>
+                      <p className="text-[11px] text-[var(--text-muted)] truncate">{kv.vi}</p>
+                    </div>
+                    <button
+                      type="button"
+                      onClick={() => void handleSaveStoryVocab(activeStory, kv)}
+                      className={`px-2.5 py-1 rounded-full text-[11px] font-bold inline-flex items-center gap-1 whitespace-nowrap shrink-0 transition-colors ${
+                        isSaved
+                          ? 'bg-[var(--matcha)] text-[var(--text)]'
+                          : 'app-surface-2 hover:bg-[var(--matcha)] text-[var(--text)]'
+                      }`}
+                    >
+                      {isSaved ? (
+                        <>
+                          <Check className="w-3 h-3" strokeWidth={2} />
+                          <span>Đã lưu</span>
+                        </>
+                      ) : (
+                        <>
+                          <BookmarkPlus className="w-3 h-3" strokeWidth={1.75} />
+                          <span>Lưu</span>
+                        </>
+                      )}
+                    </button>
+                  </div>
+                );
+              })}
+            </div>
+          </section>
+        )}
+
         {/* E-Book Page Flip Stage */}
         <StoryBookFlip
           ref={bookRef}
@@ -562,14 +730,21 @@ export function StoriesPage() {
           reduceMotion={reduceMotion}
           isFavorite={isFav}
           onToggleFavorite={() => void handleToggleFavorite(activeStory)}
+          isCompleted={completedStoryIds.has(activeStory.id)}
+          onCompleteStory={() => void markStoryCompleted(activeStory, true)}
           onRestartStory={() => {
             setActiveWordLookup(null);
             setCurrentPageIndex(0);
             bookRef.current?.turnToPage(0);
           }}
           onBackToList={handleCloseStory}
-          onWordClick={(word, anchorEl, detectedLocal) =>
-            setActiveWordLookup({ word, anchorEl, detectedLocal: detectedLocal ?? null })
+          onWordClick={(word, anchorEl, detectedLocal, contextSnippet) =>
+            setActiveWordLookup({
+              word,
+              anchorEl,
+              detectedLocal: detectedLocal ?? null,
+              contextSnippet,
+            })
           }
         />
 
@@ -596,15 +771,31 @@ export function StoriesPage() {
               </p>
             </div>
 
-            <button
-              type="button"
-              onClick={() => bookRef.current?.flipNext()}
-              disabled={!canFlipNext}
-              className="min-h-[44px] px-4 sm:px-5 py-2 rounded-full bg-[var(--matcha)] hover:bg-[var(--matcha-hover)] text-[var(--text)] text-xs sm:text-sm font-bold inline-flex items-center gap-1.5 whitespace-nowrap transition-colors"
-            >
-              <span>Trang sau</span>
-              <ChevronRight className="w-4 h-4" strokeWidth={2} />
-            </button>
+            {canFlipNext ? (
+              <button
+                type="button"
+                onClick={() => bookRef.current?.flipNext()}
+                className="min-h-[44px] px-4 sm:px-5 py-2 rounded-full bg-[var(--matcha)] hover:bg-[var(--matcha-hover)] text-[var(--text)] text-xs sm:text-sm font-bold inline-flex items-center gap-1.5 whitespace-nowrap transition-colors"
+              >
+                <span>Trang sau</span>
+                <ChevronRight className="w-4 h-4" strokeWidth={2} />
+              </button>
+            ) : (
+              <button
+                type="button"
+                onClick={() => void markStoryCompleted(activeStory, true)}
+                className={`min-h-[44px] px-4 sm:px-5 py-2 rounded-full text-xs sm:text-sm font-bold inline-flex items-center gap-1.5 whitespace-nowrap transition-colors ${
+                  completedStoryIds.has(activeStory.id)
+                    ? 'bg-[var(--matcha)] text-[var(--text)]'
+                    : 'bg-[var(--peach)] hover:bg-[var(--peach-hover)] text-[var(--text)]'
+                }`}
+              >
+                <Check className="w-4 h-4" strokeWidth={2} />
+                <span>
+                  {completedStoryIds.has(activeStory.id) ? 'Đã đọc xong' : 'Hoàn thành bài đọc'}
+                </span>
+              </button>
+            )}
           </div>
 
           <div
@@ -631,7 +822,14 @@ export function StoriesPage() {
               activeWordLookup.detectedLocal ??
               null
             }
-            sourceLabel="Truyện song ngữ"
+            sourceLabel={`Truyện: ${activeStory.title}`}
+            sourceRef={{
+              kind: 'reading',
+              sourceId: activeStory.id,
+              label: `Truyện: ${activeStory.title}`,
+              route: `/stories?story=${encodeURIComponent(activeStory.id)}`,
+              contextSnippet: activeWordLookup.contextSnippet,
+            }}
             onSelectWord={(nextWord) =>
               setActiveWordLookup((prev) =>
                 prev ? { ...prev, word: nextWord, detectedLocal: null } : null

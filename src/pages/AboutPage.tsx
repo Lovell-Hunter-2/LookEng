@@ -91,6 +91,16 @@ export function AboutPage() {
           </div>
 
           <div className="p-3.5 rounded-[16px] app-surface-2 space-y-1">
+            <p className="font-bold">Từ điển Anh–Việt offline (Clean Core 4B0.1.0)</p>
+            <p className="text-xs text-[var(--text-muted)]">
+              Tổng hợp và chuẩn hóa từ thichhoc-dict (thichhoc.com) và KOReader EN–VI
+              (DanielGregorini/koreader-dicts). Phát hành theo giấy phép Creative Commons Ghi công –
+              Chia sẻ tương tự 4.0 (CC BY-SA 4.0 · Đã chỉnh sửa, phân mảnh theo tiền tố để dùng
+              offline trên trình duyệt).
+            </p>
+          </div>
+
+          <div className="p-3.5 rounded-[16px] app-surface-2 space-y-1">
             <p className="font-bold">MyMemory Translation</p>
             <p className="text-xs text-[var(--text-muted)]">
               Dịch vụ dịch đoạn văn chuẩn miễn phí (mymemory.translated.net) không cần khóa API.

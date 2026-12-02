@@ -1,0 +1,215 @@
+{
+  "name": "lookeng-offline-dictionary-core",
+  "version": "4B0.1.0-clean-core",
+  "status": "clean_core_staging_not_runtime_integrated",
+  "license": "CC BY-SA 4.0",
+  "excludedSources": [
+    "skypediacode-en-vi"
+  ],
+  "sources": {
+    "thichhoc-dict": {
+      "commit": "4d6e92e8bcf8e3e762410c2b0a9f98fea8e62e5b",
+      "sha256": "3868b9521a5d76a13b557400bcbb88957868db0ae7ac5be286c95ae1e15ee1c0",
+      "inputRecords": 182139,
+      "retainedRecords": 182139
+    },
+    "koreader-en-vi": {
+      "commit": "9548d7e8e49414592e408b8575e3226f81d7cf77",
+      "sha256": "d61e366793518e917e0b4e99f4fbc98dda8a2c9eba0ec39cd482141c80a76c2f",
+      "inputRecords": 19538,
+      "retainedRecords": 19538
+    }
+  },
+  "counts": {
+    "totalInputSourceRecords": 201677,
+    "totalRetainedSourceRecords": 201677,
+    "quarantinedSourceRecords": 0,
+    "quarantinedInflectionForms": 607,
+    "canonicalEntriesTotal": 160234,
+    "canonicalLexicalEntries": 160233,
+    "canonicalAttributionMetaEntries": 1,
+    "canonicalSensesTotal": 189091,
+    "canonicalSensesMergedMultiRecord": 12241,
+    "canonicalSensesCrossSource2Plus": 11580,
+    "uniqueNormalizedHeadwords": 151262,
+    "canonicalInflectionsTotal": 212543,
+    "canonicalInflectionsUniqueVariants": 183173,
+    "canonicalInflectionsTierCanonical": 166032,
+    "canonicalInflectionsTierBroadLookup": 46511,
+    "canonicalInflectionsUniqueCanonicalVariants": 143654,
+    "canonicalInflectionsUniqueBroadLookupVariants": 39779,
+    "inflectionVariantTypes": {
+      "archaic_or_dialectal": 6953,
+      "multiword_alias": 888,
+      "non_ascii_variant": 761,
+      "regular_or_irregular_inflection": 148208,
+      "rule_overgenerated": 37909,
+      "shared_inflection": 17824
+    }
+  },
+  "phase4aExclusionReconciliation": {
+    "phase4aCleanCoreEntries": 107431,
+    "excludedSkypediaHeadwordAliases": 196,
+    "phase4aSkypediaOnlyEntriesExcluded": 58499,
+    "excludedSkypediaSourceRefs": 171354,
+    "excludedSkypediaMeaningStrings": 171354,
+    "excludedSkypediaExamples": 171350,
+    "excludedSkypediaOnlyPronunciations": 104936,
+    "phase4aMixedEntriesSeparated": 52802,
+    "detachedSkypediaFromSharedPronunciations": 6365,
+    "excludedSkypediaEnglishDefs": 2927
+  },
+  "artifacts": {
+    "canonical-entries.jsonl": {
+      "sha256": "8327b97d9b2198d7b2e3654520cd8dcabfb8343ac4d7791be4d5a3340a544c30",
+      "lines": 160234,
+      "bytes": 401562298
+    },
+    "canonical-inflections.jsonl": {
+      "sha256": "ef14358dd9c9b85f280fc2290bc67c01ecc0e60fc5b2c38267ea91a3340d8d7b",
+      "lines": 212543,
+      "bytes": 112844249
+    },
+    "quarantined-records.jsonl": {
+      "sha256": "31028eef3bb952f617bbf2ac5fb7cba7147f45fa4e9c5310795b1eff5ffe44ff",
+      "lines": 607,
+      "bytes": 217138
+    }
+  },
+  "packagingBenchmark": {
+    "shardManifestPath": "packages/shard-manifest.json",
+    "shardManifestBytes": 134207,
+    "shardManifestSha256": "341c4edaaf9f7f4426fdb306c626573aa0fc71955a5cd0627e7949a57977fcc2",
+    "entries": {
+      "shardCount": 133,
+      "totalRecords": 160234,
+      "totalUncompressedBytes": 401562298,
+      "totalGzipBytes": 29699581,
+      "compressionRatio": 0.074,
+      "averageGzipBytes": 223305,
+      "medianGzipBytes": 239101,
+      "largestShard": {
+        "shardId": "e-gen",
+        "gzipBytes": 547674,
+        "uncompressedBytes": 8095353,
+        "recordCount": 3917
+      },
+      "smallestShard": {
+        "shardId": "e-other",
+        "gzipBytes": 21513,
+        "uncompressedBytes": 286214,
+        "recordCount": 132
+      }
+    },
+    "inflections": {
+      "shardCount": 129,
+      "totalRecords": 212543,
+      "totalUncompressedBytes": 112844249,
+      "totalGzipBytes": 8476209,
+      "compressionRatio": 0.0751,
+      "averageGzipBytes": 65707,
+      "medianGzipBytes": 68414,
+      "largestShard": {
+        "shardId": "i-gen",
+        "gzipBytes": 180836,
+        "uncompressedBytes": 2155988,
+        "recordCount": 4014
+      },
+      "smallestShard": {
+        "shardId": "i-ny-nz",
+        "gzipBytes": 4105,
+        "uncompressedBytes": 41782,
+        "recordCount": 79
+      }
+    },
+    "combined": {
+      "totalShards": 262,
+      "totalUncompressedBytes": 514406547,
+      "totalGzipBytes": 38175790,
+      "compactRuntimeEntriesProjectedUncompressedBytes": 107554347,
+      "compactRuntimeEntriesProjectedGzipBytes": 18067892
+    },
+    "sampleCommonWords": {
+      "the": {
+        "entryShardId": "e-th",
+        "entryShardGzipBytes": 240392,
+        "entryShardUncompressedBytes": 3223280,
+        "entryShardRecords": 1285,
+        "compactProjectedGzipBytes": 149218,
+        "inflectionShardId": "i-th",
+        "inflectionShardGzipBytes": 90889,
+        "inflectionShardRecords": 2057
+      },
+      "make": {
+        "entryShardId": "e-m-man",
+        "entryShardGzipBytes": 299260,
+        "entryShardUncompressedBytes": 3967982,
+        "entryShardRecords": 1599,
+        "compactProjectedGzipBytes": 182751,
+        "inflectionShardId": "i-m-maq",
+        "inflectionShardGzipBytes": 88845,
+        "inflectionShardRecords": 2155
+      },
+      "study": {
+        "entryShardId": "e-stj-sua",
+        "entryShardGzipBytes": 235146,
+        "entryShardUncompressedBytes": 3184853,
+        "entryShardRecords": 1207,
+        "compactProjectedGzipBytes": 139837,
+        "inflectionShardId": "i-sti-sua",
+        "inflectionShardGzipBytes": 81217,
+        "inflectionShardRecords": 2134
+      },
+      "stop": {
+        "entryShardId": "e-stj-sua",
+        "entryShardGzipBytes": 235146,
+        "entryShardUncompressedBytes": 3184853,
+        "entryShardRecords": 1207,
+        "compactProjectedGzipBytes": 139837,
+        "inflectionShardId": "i-sti-sua",
+        "inflectionShardGzipBytes": 81217,
+        "inflectionShardRecords": 2134
+      },
+      "acorn": {
+        "entryShardId": "e-a-ac",
+        "entryShardGzipBytes": 274276,
+        "entryShardUncompressedBytes": 3732566,
+        "entryShardRecords": 1469,
+        "compactProjectedGzipBytes": 167901,
+        "inflectionShardId": "i-a-ac",
+        "inflectionShardGzipBytes": 75764,
+        "inflectionShardRecords": 1905
+      },
+      "cooperate": {
+        "entryShardId": "e-con-cop",
+        "entryShardGzipBytes": 315697,
+        "entryShardUncompressedBytes": 4402084,
+        "entryShardRecords": 1591,
+        "compactProjectedGzipBytes": 184433,
+        "inflectionShardId": "i-con-coo",
+        "inflectionShardGzipBytes": 73739,
+        "inflectionShardRecords": 2035
+      },
+      "zebra": {
+        "entryShardId": "e-z",
+        "entryShardGzipBytes": 83154,
+        "entryShardUncompressedBytes": 1092030,
+        "entryShardRecords": 458,
+        "compactProjectedGzipBytes": 52665,
+        "inflectionShardId": "i-z",
+        "inflectionShardGzipBytes": 24230,
+        "inflectionShardRecords": 568
+      },
+      "thichhoc": {
+        "entryShardId": "e-th",
+        "entryShardGzipBytes": 240392,
+        "entryShardUncompressedBytes": 3223280,
+        "entryShardRecords": 1285,
+        "compactProjectedGzipBytes": 149218,
+        "inflectionShardId": "i-th",
+        "inflectionShardGzipBytes": 90889,
+        "inflectionShardRecords": 2057
+      }
+    }
+  }
+}

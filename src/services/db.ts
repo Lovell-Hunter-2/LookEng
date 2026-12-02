@@ -5,12 +5,14 @@ import type {
   EnLookupResponse,
   FontSizeMode,
   GrammarContent,
+  LearningActivityRecord,
   QuoteItem,
   QuoteVocabEntry,
   StoryItem,
   ThemeMode,
   TranslationParagraph,
   ViLookupResponse,
+  VocabEntry,
 } from '../types';
 
 export interface LookupRecord {
@@ -192,6 +194,8 @@ export class TraTuDatabase extends Dexie {
   moduleProgress!: Table<ModuleProgressRecord, string>;
   wrongExercises!: Table<WrongExerciseRecord, number>;
   definitionTranslations!: Table<DefinitionTranslationRecord, string>;
+  vocabEntries!: Table<VocabEntry, string>;
+  learningActivities!: Table<LearningActivityRecord, string>;
 
   constructor() {
     super('TraTuDB');
@@ -218,11 +222,22 @@ export class TraTuDatabase extends Dexie {
       moduleProgress: '&key, module, itemId, completed, updatedAt',
       wrongExercises: '++id, module, topicId, exerciseId, createdAt',
     };
-    this.version(1).stores(v1Stores);
-    this.version(2).stores(v2Stores);
-    this.version(3).stores({
+    const v3Stores = {
       ...v2Stores,
       definitionTranslations: '&key, targetLang, cachedAt',
+    };
+    const v4Stores = {
+      ...v3Stores,
+      vocabEntries:
+        '&id, normalizedTerm, type, level, learningStatus, nextReviewAt, createdAt, lastReviewedAt, isFavorite',
+    };
+    this.version(1).stores(v1Stores);
+    this.version(2).stores(v2Stores);
+    this.version(3).stores(v3Stores);
+    this.version(4).stores(v4Stores);
+    this.version(5).stores({
+      ...v4Stores,
+      learningActivities: '&id, day, category, activityType, createdAt',
     });
   }
 }
@@ -326,7 +341,7 @@ export async function markModuleItemLearned(
 
 export async function exportAllDataJson(): Promise<string> {
   const payload = {
-    version: 3,
+    version: 5,
     exportedAt: new Date().toISOString(),
     lookups: await db.lookups.toArray(),
     history: await db.history.toArray(),
@@ -334,6 +349,8 @@ export async function exportAllDataJson(): Promise<string> {
     lists: await db.lists.toArray(),
     listWords: await db.listWords.toArray(),
     cards: await db.cards.toArray(),
+    vocabEntries: await db.vocabEntries.toArray(),
+    learningActivities: await db.learningActivities.toArray(),
     grammarCache: await db.grammarCache.toArray(),
     grammarRead: await db.grammarRead.toArray(),
     storyCache: await db.storyCache.toArray(),
@@ -366,6 +383,8 @@ export async function importAllDataJson(rawJson: string): Promise<void> {
       db.lists,
       db.listWords,
       db.cards,
+      db.vocabEntries,
+      db.learningActivities,
       db.grammarCache,
       db.grammarRead,
       db.storyCache,
@@ -381,6 +400,14 @@ export async function importAllDataJson(rawJson: string): Promise<void> {
       db.definitionTranslations,
     ],
     async () => {
+      if (Array.isArray(data.vocabEntries)) {
+        await db.vocabEntries.bulkPut(data.vocabEntries as VocabEntry[]);
+      }
+      if (Array.isArray(data.learningActivities)) {
+        await db.learningActivities.bulkPut(
+          data.learningActivities as LearningActivityRecord[]
+        );
+      }
       if (Array.isArray(data.definitionTranslations)) {
         await db.definitionTranslations.bulkPut(
           data.definitionTranslations as DefinitionTranslationRecord[]

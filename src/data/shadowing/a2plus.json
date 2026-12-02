@@ -578,5 +578,594 @@
       { "word": "breeze", "ipa": "/briːz/", "pos": "n", "vi": "làn gió nhẹ" },
       { "word": "eager", "ipa": "/ˈiːɡə/", "pos": "adj", "vi": "háo hức, nôn nóng" }
     ]
+  },
+  {
+    "id": "shadow-a2p-10",
+    "level": "A2+",
+    "category": "Everyday English",
+    "topic": "Nhắn chủ nhà xử lý bồn rửa bếp bị rò rỉ nước",
+    "title": "Reporting a Leaking Kitchen Sink to the Landlord",
+    "titleVi": "Báo chủ nhà sửa bồn rửa bếp bị rò nước",
+    "summary": "Mô tả tình trạng ống nước dưới bồn rửa nhỏ giọt, cách tạm đặt xô hứng và hẹn giờ thợ sửa ống nước qua kiểm tra.",
+    "purpose": "Luyện báo sự cố sinh hoạt trong nhà thuê rõ ràng, lịch sự và chủ động sắp xếp thời gian.",
+    "durationSec": 58,
+    "durationLabel": "~58 giây",
+    "audio": { "uk": null, "us": null },
+    "segments": [
+      {
+        "id": "shadow-a2p-10-s1",
+        "en": "Hi Mr. Tan, I am calling about a small water leak under the kitchen sink in unit four.",
+        "vi": "Chào chú Tân, cháu gọi để báo về chỗ rò nước nhỏ dưới bồn rửa bếp ở căn số bốn ạ.",
+        "enUk": "Hi Mr Tan, I am calling about a small water leak under the kitchen sink in flat four.",
+        "focusNote": "Mở đầu thẳng vào vấn đề, nhấn nhẹ 'water leak'."
+      },
+      {
+        "id": "shadow-a2p-10-s2",
+        "en": "It started dripping slowly last night whenever we ran the tap for washing dishes.",
+        "vi": "Tối qua chỗ đó bắt đầu nhỏ giọt chậm mỗi khi tụi cháu mở vòi rửa bát.",
+        "focusNote": "Phát âm rõ động từ 'dripping'."
+      },
+      {
+        "id": "shadow-a2p-10-s3",
+        "en": "I put a plastic bucket underneath for the time being so the wooden cabinet stays dry.",
+        "vi": "Tạm thời cháu đã kê một chiếc xô nhựa ở dưới để tủ gỗ không bị ướt.",
+        "focusNote": "Đọc mượt cụm 'for the time being'."
+      },
+      {
+        "id": "shadow-a2p-10-s4",
+        "en": "I already took two clear photos of the pipe and can send them to you right away.",
+        "vi": "Cháu đã chụp sẵn hai tấm ảnh rõ đoạn ống nước và có thể gửi cho chú ngay bây giờ.",
+        "focusNote": "Nhấn nhẹ 'two clear photos'."
+      },
+      {
+        "id": "shadow-a2p-10-s5",
+        "en": "Could a plumber stop by tomorrow morning between nine and eleven o'clock?",
+        "vi": "Sáng mai từ chín đến mười một giờ có thợ sửa ống nước ghé qua xem giúp được không ạ?",
+        "focusNote": "Đọc rõ từ 'plumber' /ˈplʌmə/ (âm b câm)."
+      },
+      {
+        "id": "shadow-a2p-10-s6",
+        "en": "I will be working from home during those hours, so I can let him in easily.",
+        "vi": "Khoảng giờ đó cháu làm việc tại nhà nên sẽ mở cửa cho chú thợ rất tiện ạ.",
+        "focusNote": "Ngữ điệu hợp tác, thân thiện."
+      },
+      {
+        "id": "shadow-a2p-10-s7",
+        "en": "Thanks for looking into it quickly before the floor gets damaged.",
+        "vi": "Cảm ơn chú đã xử lý sớm trước khi nước làm hỏng sàn nhà nhé.",
+        "focusNote": "Nhấn cụm động từ 'looking into it'."
+      }
+    ],
+    "keyVocab": [
+      { "word": "leak", "ipa": "/liːk/", "pos": "n/v", "vi": "chỗ rò rỉ, rò nước" },
+      { "word": "plumber", "ipa": "/ˈplʌmə/", "pos": "n", "vi": "thợ sửa ống nước" },
+      { "word": "cabinet", "ipa": "/ˈkæbɪnət/", "pos": "n", "vi": "tủ bếp, tủ đựng đồ" },
+      { "word": "look into", "ipa": "/lʊk ˈɪntuː/", "pos": "phrasal v", "vi": "xem xét, kiểm tra" }
+    ]
+  },
+  {
+    "id": "shadow-a2p-11",
+    "level": "A2+",
+    "category": "Work & Study",
+    "topic": "Lập kế hoạch buổi học nhóm trước kỳ thi cuối kỳ",
+    "title": "Organizing a Group Study Session Before Finals",
+    "titleVi": "Sắp xếp buổi học nhóm trước kỳ thi cuối kỳ",
+    "summary": "Thảo luận với bạn cùng lớp về việc đặt phòng tự học, chia phần ôn tập và giữ nhịp nghỉ giải lao hợp lý.",
+    "purpose": "Thực hành đề xuất kế hoạch, phân chia nhiệm vụ và thống nhất lịch học nhóm.",
+    "durationSec": 58,
+    "durationLabel": "~58 giây",
+    "audio": { "uk": null, "us": null },
+    "segments": [
+      {
+        "id": "shadow-a2p-11-s1",
+        "en": "Since our economics exam is next Thursday, should we set up a study session tomorrow?",
+        "vi": "Vì thứ Năm tuần sau thi môn kinh tế rồi, mai tụi mình hẹn một buổi học nhóm nhé?",
+        "focusNote": "Nhấn cụm 'set up a study session'."
+      },
+      {
+        "id": "shadow-a2p-11-s2",
+        "en": "I already reserved a small glass room on the library's second floor from two to five.",
+        "vi": "Mình đã đặt sẵn một phòng kính nhỏ trên tầng hai thư viện từ hai giờ đến năm giờ chiều rồi.",
+        "focusNote": "Đọc rõ động từ 'reserved'."
+      },
+      {
+        "id": "shadow-a2p-11-s3",
+        "en": "To make progress faster, let's divide the six chapters so each person summarizes two.",
+        "vi": "Để ôn tiến độ nhanh hơn, tụi mình chia sáu chương ra để mỗi người tóm tắt hai chương nhé.",
+        "enUk": "To make progress faster, let's divide the six chapters so each person summarises two.",
+        "focusNote": "Nhấn cụm 'make progress' và động từ 'summarizes'."
+      },
+      {
+        "id": "shadow-a2p-11-s4",
+        "en": "I can explain chapters three and four because I took detailed notes during those lectures.",
+        "vi": "Mình có thể giảng lại chương ba và bốn vì mấy buổi đó mình ghi chú khá kỹ.",
+        "focusNote": "Nhấn cụm 'took detailed notes'."
+      },
+      {
+        "id": "shadow-a2p-11-s5",
+        "en": "After ninety minutes, let's take a ten-minute break so nobody loses focus.",
+        "vi": "Sau chín mươi phút học, tụi mình nghỉ giải lao mười phút để không ai bị mất tập trung.",
+        "focusNote": "Đọc mượt cụm 'take a ten-minute break'."
+      },
+      {
+        "id": "shadow-a2p-11-s6",
+        "en": "Also, please bring past practice questions if you still have copies saved on your laptop.",
+        "vi": "À, nhớ mang theo đề luyện tập các năm trước nếu cậu vẫn lưu bản mềm trên máy nhé.",
+        "focusNote": "Nhấn nhẹ 'past practice questions'."
+      },
+      {
+        "id": "shadow-a2p-11-s7",
+        "en": "If we work through the tough problems together, we will feel much calmer before test day.",
+        "vi": "Nếu cả nhóm cùng giải mấy bài khó trước, tới ngày thi tụi mình sẽ đỡ hồi hộp hơn nhiều.",
+        "focusNote": "Kết thúc tích cực, nhấn nhẹ 'much calmer'."
+      }
+    ],
+    "keyVocab": [
+      { "word": "reserve", "ipa": "/rɪˈzɜːv/", "pos": "v", "vi": "đặt trước (phòng, bàn)" },
+      { "word": "summarize", "ipa": "/ˈsʌməraɪz/", "pos": "v", "vi": "tóm tắt" },
+      { "word": "make progress", "ipa": "/meɪk ˈprəʊɡres/", "pos": "collocation", "vi": "tiến bộ, tiến triển" },
+      { "word": "take a break", "ipa": "/teɪk ə breɪk/", "pos": "collocation", "vi": "nghỉ giải lao" }
+    ]
+  },
+  {
+    "id": "shadow-a2p-12",
+    "level": "A2+",
+    "category": "Travel & Situations",
+    "topic": "Thuê xe đạp dạo bờ sông và kiểm tra khóa an toàn",
+    "title": "Renting a Bicycle Along the Riverfront",
+    "titleVi": "Thuê xe đạp dọc bờ sông",
+    "summary": "Hỏi giá thuê xe theo giờ, kiểm tra phanh và mũ bảo hiểm, cũng như hỏi vị trí trả xe trước khi trời tối.",
+    "purpose": "Luyện giao tiếp tự tin tại quầy cho thuê phương tiện du lịch.",
+    "durationSec": 57,
+    "durationLabel": "~57 giây",
+    "audio": { "uk": null, "us": null },
+    "segments": [
+      {
+        "id": "shadow-a2p-12-s1",
+        "en": "Hi, my friend and I would like to rent two city bicycles for the afternoon.",
+        "vi": "Chào bạn, tôi và bạn mình muốn thuê hai chiếc xe đạp dạo phố cho buổi chiều nay.",
+        "focusNote": "Nhấn nhẹ 'two city bicycles'."
+      },
+      {
+        "id": "shadow-a2p-12-s2",
+        "en": "Do you charge by the hour, or is there a cheaper rate for three hours?",
+        "vi": "Bên mình tính tiền theo giờ hay có gói rẻ hơn nếu thuê trọn ba tiếng ạ?",
+        "focusNote": "Nhấn đối lập giữa 'by the hour' và 'for three hours'."
+      },
+      {
+        "id": "shadow-a2p-12-s3",
+        "en": "Could you also adjust this seat slightly lower and check the front brake?",
+        "vi": "Bạn chỉnh giúp mình yên xe này thấp xuống một chút và kiểm tra phanh trước nhé.",
+        "focusNote": "Phát âm rõ 'adjust' và 'front brake'."
+      },
+      {
+        "id": "shadow-a2p-12-s4",
+        "en": "Yes, we definitely want helmets too, plus a small basket if one is available.",
+        "vi": "Vâng, tụi mình chắc chắn lấy thêm mũ bảo hiểm nhé, và thêm giỏ xe nhỏ nếu còn.",
+        "focusNote": "Nhấn vào 'helmets' và 'basket'."
+      },
+      {
+        "id": "shadow-a2p-12-s5",
+        "en": "If we stop for coffee near the bridge, how does this cable lock work?",
+        "vi": "Nếu tụi mình dừng uống cà phê gần cây cầu thì khóa dây này dùng thế nào ạ?",
+        "focusNote": "Đọc mượt 'cable lock'."
+      },
+      {
+        "id": "shadow-a2p-12-s6",
+        "en": "Do we have to return the bikes to this exact stand, or any dock along the river?",
+        "vi": "Tụi mình có phải trả xe đúng tại trạm này không, hay trả ở điểm nào dọc bờ sông cũng được?",
+        "focusNote": "Nhấn rõ 'exact stand'."
+      },
+      {
+        "id": "shadow-a2p-12-s7",
+        "en": "Great, we will bring them back before six o'clock—thank you very much!",
+        "vi": "Tuyệt vời, tụi mình sẽ mang xe về trước sáu giờ — cảm ơn bạn nhiều nhé!",
+        "focusNote": "Giọng vui vẻ, dứt khoát trước giờ hẹn."
+      }
+    ],
+    "keyVocab": [
+      { "word": "rate", "ipa": "/reɪt/", "pos": "n", "vi": "mức giá, đơn giá" },
+      { "word": "adjust", "ipa": "/əˈdʒʌst/", "pos": "v", "vi": "điều chỉnh" },
+      { "word": "brake", "ipa": "/breɪk/", "pos": "n", "vi": "phanh xe" },
+      { "word": "helmet", "ipa": "/ˈhelmɪt/", "pos": "n", "vi": "mũ bảo hiểm" }
+    ]
+  },
+  {
+    "id": "shadow-a2p-13",
+    "level": "A2+",
+    "category": "Everyday English",
+    "topic": "Hủy gia hạn tự động thẻ tập gym lịch sự và rõ ràng",
+    "title": "Cancelling an Unused Gym Membership Politely",
+    "titleVi": "Hủy gói tập gym ít dùng một cách lịch sự",
+    "summary": "Trao đổi tại quầy lễ tân phòng tập để dừng gia hạn tự động tháng tới và xin email xác nhận rõ ràng.",
+    "purpose": "Thực hành từ chối hoặc dừng dịch vụ đăng ký định kỳ một cách nhẹ nhàng nhưng dứt khoát.",
+    "durationSec": 60,
+    "durationLabel": "~1 phút",
+    "audio": { "uk": null, "us": null },
+    "segments": [
+      {
+        "id": "shadow-a2p-13-s1",
+        "en": "Good morning, I would like to cancel my monthly gym membership before next month's billing date.",
+        "vi": "Chào buổi sáng, tôi muốn hủy gói hội viên phòng tập hằng tháng trước ngày gia hạn tháng sau.",
+        "focusNote": "Nói rõ ràng nhưng lịch sự ngay từ câu mở đầu."
+      },
+      {
+        "id": "shadow-a2p-13-s2",
+        "en": "I really enjoyed the clean equipment here, but my new work schedule leaves almost no evening time.",
+        "vi": "Tôi rất thích máy móc sạch sẽ ở đây, nhưng lịch làm mới khiến buổi tối tôi gần như không còn thời gian.",
+        "focusNote": "Nhấn nhẹ lý do thực tế 'new work schedule'."
+      },
+      {
+        "id": "shadow-a2p-13-s3",
+        "en": "Could you check if I need to give notice seven days in advance to avoid auto-renewal?",
+        "vi": "Bạn kiểm tra giúp xem tôi có cần báo trước bảy ngày để tránh tự động gia hạn không nhé?",
+        "focusNote": "Đọc mượt cụm 'in advance' và 'auto-renewal'."
+      },
+      {
+        "id": "shadow-a2p-13-s4",
+        "en": "I appreciate the discount offer to pause it, though I would still prefer to close the plan.",
+        "vi": "Tôi rất trân trọng đề nghị giảm giá để tạm bảo lưu, nhưng tôi vẫn muốn đóng hẳn gói tập.",
+        "focusNote": "Lịch sự nhưng dứt khoát ở vế sau 'though I would still prefer...'."
+      },
+      {
+        "id": "shadow-a2p-13-s5",
+        "en": "Since today is the twentieth, will my access remain active until the end of this month?",
+        "vi": "Vì hôm nay là ngày hai mươi, quyền vào phòng tập của tôi vẫn còn hiệu lực đến hết tháng này chứ?",
+        "focusNote": "Nhấn nhẹ 'until the end of this month'."
+      },
+      {
+        "id": "shadow-a2p-13-s6",
+        "en": "Please send a short confirmation email so I have a record for my bank statement.",
+        "vi": "Nhờ bạn gửi giúp một email xác nhận ngắn để tôi lưu lại đối chiếu sao kê ngân hàng nhé.",
+        "focusNote": "Phát âm rõ 'confirmation' và 'bank statement'."
+      },
+      {
+        "id": "shadow-a2p-13-s7",
+        "en": "Thank you for making that quick and easy—I might sign up again if my hours change.",
+        "vi": "Cảm ơn bạn đã xử lý nhanh gọn — biết đâu sau này đổi giờ làm tôi sẽ đăng ký lại.",
+        "focusNote": "Kết thúc thân thiện, giữ thiện cảm."
+      }
+    ],
+    "keyVocab": [
+      { "word": "membership", "ipa": "/ˈmembəʃɪp/", "pos": "n", "vi": "tư cách hội viên" },
+      { "word": "in advance", "ipa": "/ɪn ədˈvɑːns/", "pos": "phrase", "vi": "trước (thời hạn)" },
+      { "word": "confirmation", "ipa": "/ˌkɒnfəˈmeɪʃn/", "pos": "n", "vi": "xác nhận" },
+      { "word": "sign up", "ipa": "/saɪn ʌp/", "pos": "phrasal v", "vi": "đăng ký tham gia" }
+    ]
+  },
+  {
+    "id": "shadow-a2p-14",
+    "level": "A2+",
+    "category": "Stories & Narration",
+    "topic": "Giúp bác hàng xóm lớn tuổi mang túi đồ lên tầng khi hỏng thang máy",
+    "title": "Helping an Elderly Neighbor Carry Groceries Upstairs",
+    "titleVi": "Giúp bác hàng xóm mang đồ lên cầu thang",
+    "summary": "Kỷ niệm nhỏ ấm áp trong tòa nhà khi thang máy bảo trì và cuộc trò chuyện ngắn giúp hàng xóm thân thiết hơn.",
+    "purpose": "Luyện kể câu chuyện đời thường có cảm xúc tự nhiên và chi tiết sinh động.",
+    "durationSec": 62,
+    "durationLabel": "~1 phút 02 giây",
+    "audio": { "uk": null, "us": null },
+    "segments": [
+      {
+        "id": "shadow-a2p-14-s1",
+        "en": "Last Saturday afternoon, the elevator in our building was out of order for routine repairs.",
+        "vi": "Chiều thứ Bảy tuần trước, thang máy trong tòa nhà chúng tôi bị ngưng hoạt động để bảo trì định kỳ.",
+        "enUk": "Last Saturday afternoon, the lift in our building was out of order for routine repairs.",
+        "focusNote": "Đọc mượt cụm 'out of order'."
+      },
+      {
+        "id": "shadow-a2p-14-s2",
+        "en": "When I came home, Mrs. Hoa from the fourth floor was resting beside two heavy grocery bags.",
+        "vi": "Lúc tôi về tới nơi, bác Hoa ở tầng bốn đang đứng nghỉ cạnh hai túi đồ chợ nặng trĩu.",
+        "focusNote": "Nhấn nhẹ 'two heavy grocery bags'."
+      },
+      {
+        "id": "shadow-a2p-14-s3",
+        "en": "I offered to take the heavier bag with rice and fruit while she carried her light umbrella.",
+        "vi": "Tôi đề nghị xách giúp túi nặng đựng gạo và trái cây để bác chỉ cầm chiếc ô nhẹ thôi.",
+        "focusNote": "Ngữ điệu ân cần, tự nhiên."
+      },
+      {
+        "id": "shadow-a2p-14-s4",
+        "en": "We walked up slowly, stopping on each landing for a minute so she could catch her breath.",
+        "vi": "Hai bác cháu bước lên chậm rãi, dừng ở mỗi chiếu nghỉ một phút cho bác lấy lại hơi.",
+        "focusNote": "Nhấn cụm 'catch her breath'."
+      },
+      {
+        "id": "shadow-a2p-14-s5",
+        "en": "On the way up, she told me funny stories about planting jasmine flowers on her narrow balcony.",
+        "vi": "Trên đường đi lên, bác kể cho tôi nghe mấy chuyện vui về việc trồng hoa nhài ngoài ban công hẹp.",
+        "focusNote": "Đọc nhẹ cụm 'narrow balcony'."
+      },
+      {
+        "id": "shadow-a2p-14-s6",
+        "en": "Once we reached her door, she insisted on giving me a warm cup of ginger tea.",
+        "vi": "Khi lên tới trước cửa nhà bác, bác cứ nhất quyết mời tôi một cốc trà gừng nóng.",
+        "focusNote": "Nhấn động từ 'insisted on'."
+      },
+      {
+        "id": "shadow-a2p-14-s7",
+        "en": "Before that afternoon, we had only nodded in the hallway, so a broken elevator actually made us friends.",
+        "vi": "Trước buổi chiều hôm đó, hai bác cháu chỉ gật đầu chào ngoài hành lang, vậy nên chuyện hỏng thang máy hóa ra lại kéo chúng tôi gần nhau hơn.",
+        "enUk": "Before that afternoon, we had only nodded in the hallway, so a broken lift actually made us friends.",
+        "focusNote": "Hạ giọng nhẹ ở cuối câu kết."
+      }
+    ],
+    "keyVocab": [
+      { "word": "out of order", "ipa": "/aʊt əv ˈɔːdə/", "pos": "phrase", "vi": "bị hỏng, ngưng hoạt động" },
+      { "word": "landing", "ipa": "/ˈlændɪŋ/", "pos": "n", "vi": "chiếu nghỉ cầu thang" },
+      { "word": "insist on", "ipa": "/ɪnˈsɪst ɒn/", "pos": "phrasal v", "vi": "khăng khăng, nài nỉ" },
+      { "word": "balcony", "ipa": "/ˈbælkəni/", "pos": "n", "vi": "ban công" }
+    ]
+  },
+  {
+    "id": "shadow-a2p-15",
+    "level": "A2+",
+    "category": "Opinions & Speaking",
+    "topic": "Tắt thông báo điện thoại buổi tối giúp cải thiện giấc ngủ",
+    "title": "Why Turning Off Phone Notifications Improves Sleep",
+    "titleVi": "Vì sao tắt thông báo điện thoại giúp ngủ ngon hơn",
+    "summary": "Chia sẻ trải nghiệm bỏ thói quen lướt màn hình khuya bằng cách đặt điện thoại sạc ngoài bàn học trước khi đi ngủ.",
+    "purpose": "Luyện nói rõ về thói quen sức khỏe số và kết quả thay đổi sau hai tuần.",
+    "durationSec": 59,
+    "durationLabel": "~59 giây",
+    "audio": { "uk": null, "us": null },
+    "segments": [
+      {
+        "id": "shadow-a2p-15-s1",
+        "en": "For months, I checked my phone right before closing my eyes and always woke up tired.",
+        "vi": "Suốt nhiều tháng, tối nào tôi cũng kiểm tra điện thoại ngay trước khi nhắm mắt và sáng dậy luôn thấy mệt.",
+        "focusNote": "Nhấn cụm 'always woke up tired'."
+      },
+      {
+        "id": "shadow-a2p-15-s2",
+        "en": "Even a single message chime after ten o'clock made my mind start thinking about tomorrow's chores.",
+        "vi": "Chỉ một tiếng chuông tin nhắn sau mười giờ tối cũng đủ làm đầu óc tôi bắt đầu nghĩ sang việc ngày mai.",
+        "focusNote": "Đọc rõ danh từ 'chime'."
+      },
+      {
+        "id": "shadow-a2p-15-s3",
+        "en": "Two weeks ago, I decided to break the habit by switching on silent mode at nine thirty.",
+        "vi": "Hai tuần trước, tôi quyết định bỏ thói quen đó bằng cách bật chế độ im lặng lúc chín giờ rưỡi.",
+        "focusNote": "Nhấn cụm 'break the habit'."
+      },
+      {
+        "id": "shadow-a2p-15-s4",
+        "en": "I also started charging my phone on the study desk instead of keeping it beside my pillow.",
+        "vi": "Tôi cũng bắt đầu cắm sạc điện thoại trên bàn học thay vì để ngay cạnh gối ngủ.",
+        "focusNote": "Nhấn đối lập 'on the study desk' và 'beside my pillow'."
+      },
+      {
+        "id": "shadow-a2p-15-s5",
+        "en": "At first, I felt a little curious about what group chats I might be missing.",
+        "vi": "Lúc đầu tôi cũng thấy hơi tò mò không biết mình có bỏ lỡ tin nhắn nhóm nào không.",
+        "focusNote": "Đọc nhẹ cụm 'At first,'."
+      },
+      {
+        "id": "shadow-a2p-15-s6",
+        "en": "Within five days, however, I fell asleep faster and stopped waking up in the middle of the night.",
+        "vi": "Thế nhưng chỉ trong năm ngày, tôi dễ ngủ hơn hẳn và không còn thức giấc giữa đêm nữa.",
+        "focusNote": "Nhấn nhẹ 'however,' và 'faster'."
+      },
+      {
+        "id": "shadow-a2p-15-s7",
+        "en": "In my opinion, protecting thirty quiet minutes before bed is the easiest way to feel refreshed.",
+        "vi": "Theo tôi, giữ lấy ba mươi phút yên tĩnh trước giờ ngủ là cách đơn giản nhất để sáng hôm sau tỉnh táo.",
+        "focusNote": "Kết bài chắc chắn với 'In my opinion,'."
+      }
+    ],
+    "keyVocab": [
+      { "word": "notification", "ipa": "/ˌnəʊtɪfɪˈkeɪʃn/", "pos": "n", "vi": "thông báo" },
+      { "word": "break a habit", "ipa": "/breɪk ə ˈhæbɪt/", "pos": "collocation", "vi": "bỏ một thói quen" },
+      { "word": "silent mode", "ipa": "/ˈsaɪlənt məʊd/", "pos": "n", "vi": "chế độ im lặng" },
+      { "word": "in my opinion", "ipa": "/ɪn maɪ əˈpɪnjən/", "pos": "phrase", "vi": "theo ý kiến của tôi" }
+    ]
+  },
+  {
+    "id": "shadow-a2p-16",
+    "level": "A2+",
+    "category": "Work & Study",
+    "topic": "Trao đổi với giảng viên để làm rõ yêu cầu bài tiểu luận",
+    "title": "Asking an Instructor to Clarify Assignment Guidelines",
+    "titleVi": "Hỏi giảng viên làm rõ yêu cầu bài tập",
+    "summary": "Hỏi giảng viên sau giờ học về giới hạn số từ, cách trích dẫn nguồn và định dạng nộp bài trực tuyến.",
+    "purpose": "Rèn cách đặt câu hỏi học thuật lịch sự và xác nhận chi tiết để không sai quy cách nộp bài.",
+    "durationSec": 62,
+    "durationLabel": "~1 phút 02 giây",
+    "audio": { "uk": null, "us": null },
+    "segments": [
+      {
+        "id": "shadow-a2p-16-s1",
+        "en": "Excuse me, Professor, do you have two minutes to clarify one detail about Friday's essay?",
+        "vi": "Thưa cô, cô có hai phút để làm rõ giúp em một chi tiết về bài luận thứ Sáu này không ạ?",
+        "focusNote": "Giọng lễ phép, nhấn động từ 'clarify'."
+      },
+      {
+        "id": "shadow-a2p-16-s2",
+        "en": "The handout says eight hundred words, so does that limit include our reference list?",
+        "vi": "Trong phiếu hướng dẫn ghi tám trăm từ, vậy giới hạn đó có tính phần danh mục tài liệu tham khảo không ạ?",
+        "focusNote": "Đọc rõ 'reference list'."
+      },
+      {
+        "id": "shadow-a2p-16-s3",
+        "en": "I also wanted to find out whether we should use APA style or simple numbered footnotes.",
+        "vi": "Em cũng muốn hỏi thêm là tụi em nên trích dẫn theo chuẩn APA hay chú thích đánh số đơn giản ạ.",
+        "focusNote": "Nhấn cụm 'find out' và 'APA style'."
+      },
+      {
+        "id": "shadow-a2p-16-s4",
+        "en": "For the main example, may I compare two local cafes instead of a national chain?",
+        "vi": "Ở phần ví dụ chính, em có thể so sánh hai quán cà phê địa phương thay vì chuỗi lớn toàn quốc được không ạ?",
+        "enUk": "For the main example, may I compare two local cafés instead of a national chain?",
+        "focusNote": "Nhấn đối lập 'local cafes' và 'national chain'."
+      },
+      {
+        "id": "shadow-a2p-16-s5",
+        "en": "Got it—focusing on one neighborhood makes the evidence easier to check.",
+        "vi": "Em hiểu rồi ạ — tập trung vào một khu phố sẽ giúp số liệu dẫn chứng dễ kiểm tra hơn.",
+        "enUk": "Got it—focusing on one neighbourhood makes the evidence easier to check.",
+        "focusNote": "Dừng nhẹ sau 'Got it—'."
+      },
+      {
+        "id": "shadow-a2p-16-s6",
+        "en": "Should we hand in a printed copy in class, or only upload a PDF before midnight?",
+        "vi": "Tụi em có cần nộp bản in trên lớp không, hay chỉ tải tệp PDF lên trước nửa đêm thôi ạ?",
+        "focusNote": "Nhấn cụm động từ 'hand in'."
+      },
+      {
+        "id": "shadow-a2p-16-s7",
+        "en": "Also, if my draft runs fifty words over, will there be any penalty or is a small margin okay?",
+        "vi": "Ngoài ra, nếu bản nháp của em dài hơn khoảng năm mươi từ thì có bị trừ điểm không hay chênh nhẹ vẫn ổn ạ?",
+        "focusNote": "Đọc mượt cụm 'a small margin'."
+      },
+      {
+        "id": "shadow-a2p-16-s8",
+        "en": "Thank you so much for explaining that—I will adjust my outline tonight.",
+        "vi": "Em cảm ơn cô đã giải thích rõ ạ — tối nay em sẽ chỉnh lại dàn ý ngay.",
+        "focusNote": "Hạ giọng nhẹ cuối câu."
+      }
+    ],
+    "keyVocab": [
+      { "word": "clarify", "ipa": "/ˈklærəfaɪ/", "pos": "v", "vi": "làm rõ" },
+      { "word": "hand in", "ipa": "/hænd ɪn/", "pos": "phrasal v", "vi": "nộp bài" },
+      { "word": "outline", "ipa": "/ˈaʊtlaɪn/", "pos": "n", "vi": "dàn ý" },
+      { "word": "find out", "ipa": "/faɪnd aʊt/", "pos": "phrasal v", "vi": "tìm hiểu, hỏi cho rõ" }
+    ]
+  },
+  {
+    "id": "shadow-a2p-17",
+    "level": "A2+",
+    "category": "Travel & Situations",
+    "topic": "Hỏi thành phần món chay và độ cay tại quầy ẩm thực đường phố",
+    "title": "Asking About Vegetarian Options at a Street Food Stall",
+    "titleVi": "Hỏi món chay tại quầy đồ ăn đường phố",
+    "summary": "Hỏi người bán về nước dùng, nước chấm và độ cay để chọn đúng món chay hợp khẩu vị khi đi du lịch.",
+    "purpose": "Thực hành đặt câu hỏi về thành phần món ăn và điều chỉnh gia vị rõ ràng.",
+    "durationSec": 62,
+    "durationLabel": "~1 phút 02 giây",
+    "audio": { "uk": null, "us": null },
+    "segments": [
+      {
+        "id": "shadow-a2p-17-s1",
+        "en": "Hi, everything here smells delicious! Could you tell me which dishes do not have meat or fish?",
+        "vi": "Chào cô, đồ ăn ở đây thơm quá! Cô cho cháu hỏi món nào không có thịt hay cá ạ?",
+        "focusNote": "Mở đầu bằng lời khen tự nhiên trước khi hỏi."
+      },
+      {
+        "id": "shadow-a2p-17-s2",
+        "en": "I eat vegetarian food, so I just want to make sure the noodle broth is plant-based.",
+        "vi": "Cháu ăn chay nên chỉ muốn hỏi chắc là nước dùng bún được nấu hoàn toàn từ rau củ ạ.",
+        "focusNote": "Nhấn nhẹ 'make sure' và 'plant-based'."
+      },
+      {
+        "id": "shadow-a2p-17-s3",
+        "en": "Does that crispy rice pancake come with soy sauce instead of fish sauce?",
+        "vi": "Món bánh xèo giòn kia có ăn kèm nước tương thay cho nước mắm được không ạ?",
+        "focusNote": "Nhấn đối lập 'soy sauce' và 'fish sauce'."
+      },
+      {
+        "id": "shadow-a2p-17-s4",
+        "en": "Wonderful, I would love one mushroom rice bowl with steamed greens on the side.",
+        "vi": "Tuyệt quá, vậy cho cháu một bát cơm nấm kèm rau luộc để riêng nhé.",
+        "focusNote": "Đọc mượt 'on the side'."
+      },
+      {
+        "id": "shadow-a2p-17-s5",
+        "en": "Could you make it mild, or put the fresh chili paste in a tiny dish?",
+        "vi": "Cô làm giúp cháu ít cay thôi, hoặc để riêng sa tế ớt tươi ra đĩa nhỏ được không ạ?",
+        "enUk": "Could you make it mild, or put the fresh chilli paste in a tiny dish?",
+        "focusNote": "Nhấn nhẹ 'mild' (ít cay)."
+      },
+      {
+        "id": "shadow-a2p-17-s6",
+        "en": "Do we sit at the wooden tables behind the cart after ordering?",
+        "vi": "Đặt món xong tụi cháu ngồi ở dãy bàn gỗ phía sau xe đẩy đúng không ạ?",
+        "focusNote": "Lên giọng nhẹ cuối câu hỏi."
+      },
+      {
+        "id": "shadow-a2p-17-s7",
+        "en": "By the way, we only carry cash today—does your stall accept small bills?",
+        "vi": "À cô ơi, hôm nay tụi cháu chỉ mang tiền mặt thôi — quầy mình có nhận tiền lẻ không ạ?",
+        "enUk": "By the way, we only carry cash today—does your stall accept small notes?",
+        "focusNote": "Nhấn nhẹ 'only carry cash'."
+      },
+      {
+        "id": "shadow-a2p-17-s8",
+        "en": "Thank you—we are really looking forward to trying your homemade tofu!",
+        "vi": "Cảm ơn cô — tụi cháu rất háo hức được thử món đậu phụ cô tự làm đấy ạ!",
+        "focusNote": "Nhấn cụm 'looking forward to'."
+      }
+    ],
+    "keyVocab": [
+      { "word": "vegetarian", "ipa": "/ˌvedʒəˈteəriən/", "pos": "adj/n", "vi": "chay, người ăn chay" },
+      { "word": "broth", "ipa": "/brɒθ/", "pos": "n", "vi": "nước dùng" },
+      { "word": "mild", "ipa": "/maɪld/", "pos": "adj", "vi": "ít cay, vị nhẹ" },
+      { "word": "look forward to", "ipa": "/lʊk ˈfɔːwəd tuː/", "pos": "phrasal v", "vi": "mong chờ" }
+    ]
+  },
+  {
+    "id": "shadow-a2p-18",
+    "level": "A2+",
+    "category": "Stories & Narration",
+    "topic": "Tìm lại chiếc thẻ tàu bị rơi vào buổi sáng vội vã",
+    "title": "Finding My Lost Transit Card on a Busy Morning",
+    "titleVi": "Tìm lại thẻ đi tàu bị rơi vào buổi sáng vội vã",
+    "summary": "Kể lại tình huống cuống cuồng nhận ra làm rơi thẻ đi tàu ở ga và may mắn nhận lại tại quầy đồ thất lạc.",
+    "purpose": "Luyện cách chuyển mạch cảm xúc từ lo lắng sang nhẹ nhõm khi kể sự cố thường ngày.",
+    "durationSec": 62,
+    "durationLabel": "~1 phút 02 giây",
+    "audio": { "uk": null, "us": null },
+    "segments": [
+      {
+        "id": "shadow-a2p-18-s1",
+        "en": "Yesterday morning I rushed toward the train platform because I left home ten minutes late.",
+        "vi": "Sáng hôm qua tôi vội vã chạy ra sân ga vì ra khỏi nhà muộn mất mười phút.",
+        "focusNote": "Nhịp đọc hơi nhanh nhẹ diễn tả sự vội vã."
+      },
+      {
+        "id": "shadow-a2p-18-s2",
+        "en": "When I reached the ticket gate, I tapped my jacket pocket and realized my transit card was gone.",
+        "vi": "Khi tới cổng soát vé, tôi sờ túi áo khoác và nhận ra thẻ đi tàu đã biến mất rồi.",
+        "enUk": "When I reached the ticket barrier, I tapped my jacket pocket and realised my travel card was gone.",
+        "focusNote": "Nhấn động từ 'realized' / 'realised'."
+      },
+      {
+        "id": "shadow-a2p-18-s3",
+        "en": "I emptied my backpack on a bench, yet all I found were keys, headphones, and old receipts.",
+        "vi": "Tôi dốc cả ba lô ra ghế dài mà chỉ thấy chìa khóa, tai nghe với mấy tờ hóa đơn cũ.",
+        "focusNote": "Nhấn vào danh sách đồ vật tìm thấy."
+      },
+      {
+        "id": "shadow-a2p-18-s4",
+        "en": "Instead of panicking, I calmed down and retraced my steps back to the bakery corner.",
+        "vi": "Thay vì hoảng hốt, tôi trấn tĩnh lại và đi ngược lại quãng đường vừa qua tới góc tiệm bánh.",
+        "focusNote": "Nhấn cụm 'calmed down' và 'retraced my steps'."
+      },
+      {
+        "id": "shadow-a2p-18-s5",
+        "en": "It was not on the sidewalk, so I asked the station clerk at the lost-and-found desk.",
+        "vi": "Trên vỉa hè không thấy đâu, nên tôi hỏi nhân viên nhà ga tại quầy đồ thất lạc.",
+        "enUk": "It was not on the pavement, so I asked the station clerk at the lost-property desk.",
+        "focusNote": "Đọc rõ 'lost-and-found desk'."
+      },
+      {
+        "id": "shadow-a2p-18-s6",
+        "en": "Believe it or not, a commuter had just handed in my green cardholder two minutes earlier.",
+        "vi": "Tin hay không thì tùy, một hành khách vừa mới nhặt được và gửi lại ví thẻ màu xanh của tôi hai phút trước đó.",
+        "focusNote": "Mở câu bằng 'Believe it or not,' đầy bất ngờ."
+      },
+      {
+        "id": "shadow-a2p-18-s7",
+        "en": "I still caught the next train to work, and now I clip that cardholder inside my bag.",
+        "vi": "Tôi vẫn kịp chuyến tàu tiếp theo đi làm, và từ đó tôi kẹp chặt chiếc ví thẻ vào bên trong túi xách.",
+        "focusNote": "Giọng nhẹ nhõm, kết thúc trọn vẹn."
+      }
+    ],
+    "keyVocab": [
+      { "word": "platform", "ipa": "/ˈplætfɔːm/", "pos": "n", "vi": "sân ga, ke ga" },
+      { "word": "calm down", "ipa": "/kɑːm daʊn/", "pos": "phrasal v", "vi": "bình tĩnh lại" },
+      { "word": "retrace", "ipa": "/ˌriːˈtreɪs/", "pos": "v", "vi": "lần lại đường cũ" },
+      { "word": "believe it or not", "ipa": "/bɪˈliːv ɪt ɔː nɒt/", "pos": "phrase", "vi": "tin hay không thì tùy" }
+    ]
   }
 ]

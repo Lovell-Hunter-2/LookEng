@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { FolderPlus, Plus, X } from 'lucide-react';
 import { db, type ListRecord } from '../services/db';
+import { saveVocabularyEntry } from '../services/vocabFlow';
 import { useApp } from '../store/useApp';
 
 interface AddToListModalProps {
@@ -34,7 +35,19 @@ export function AddToListModal({ word, defaultMeaningVi = '', onClose }: AddToLi
       notes: notes.trim(),
       addedAt: Date.now(),
     });
-    pushToast(`Đã thêm "${word}" vào "${list.name}"`, 'success');
+    await saveVocabularyEntry({
+      term: word,
+      meaningVi: meaningVi.trim() || undefined,
+      notes: notes.trim() || undefined,
+      sourceRef: {
+        kind: 'list',
+        sourceId: String(list.id),
+        label: `Danh sách: ${list.name}`,
+        route: '/vocab?tab=lists',
+      },
+      legacyCardKey: `listword:${word.trim().toLowerCase()}`,
+    });
+    pushToast(`Đã thêm "${word}" vào "${list.name}" & Kho từ vựng`, 'success');
     onClose();
   };
 
@@ -50,7 +63,19 @@ export function AddToListModal({ word, defaultMeaningVi = '', onClose }: AddToLi
       notes: notes.trim(),
       addedAt: Date.now(),
     });
-    pushToast(`Đã tạo "${name}" và thêm "${word}"`, 'success');
+    await saveVocabularyEntry({
+      term: word,
+      meaningVi: meaningVi.trim() || undefined,
+      notes: notes.trim() || undefined,
+      sourceRef: {
+        kind: 'list',
+        sourceId: String(listId),
+        label: `Danh sách: ${name}`,
+        route: '/vocab?tab=lists',
+      },
+      legacyCardKey: `listword:${word.trim().toLowerCase()}`,
+    });
+    pushToast(`Đã tạo "${name}" và lưu "${word}" vào Kho từ vựng`, 'success');
     onClose();
   };
 

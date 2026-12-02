@@ -6,6 +6,14 @@ import {
   type AppSettingsRecord,
 } from '../services/db';
 import { fetchHealth } from '../services/api';
+import {
+  migrateLegacyVocabularyToUnified,
+  type VocabSourceRefInput,
+} from '../services/vocabFlow';
+import {
+  ACTIVITY_UPDATED_EVENT,
+  backfillLegacyLearningActivities,
+} from '../services/learningActivity';
 import type {
   AiProvider,
   DictTab,
@@ -19,6 +27,7 @@ import type {
 export interface LookupModalOptions {
   localTranslation?: LocalWordTranslation | null;
   sourceLabel?: string | null;
+  sourceRef?: VocabSourceRefInput | null;
 }
 
 interface AppState {
@@ -33,10 +42,13 @@ interface AppState {
   healthOk: boolean;
   health: ServerHealth | null;
   toasts: ToastMessage[];
+  activityVersion: number;
+  bumpActivityVersion: () => void;
   lookupModalWord: string | null;
   lookupAnchorEl: HTMLElement | null;
   lookupLocalTranslation: LocalWordTranslation | null;
   lookupSourceLabel: string | null;
+  lookupSourceRef: VocabSourceRefInput | null;
   dictInputDraft: string;
   translateDraft: string;
   translateDirection: 'en-vi' | 'vi-en';
@@ -87,10 +99,13 @@ export const useApp = create<AppState>((set, get) => ({
   healthOk: true,
   health: null,
   toasts: [],
+  activityVersion: 0,
+  bumpActivityVersion: () => set((state) => ({ activityVersion: state.activityVersion + 1 })),
   lookupModalWord: null,
   lookupAnchorEl: null,
   lookupLocalTranslation: null,
   lookupSourceLabel: null,
+  lookupSourceRef: null,
   dictInputDraft: '',
   translateDraft: '',
   translateDirection: 'en-vi',
@@ -99,6 +114,7 @@ export const useApp = create<AppState>((set, get) => ({
   init: async () => {
     const settings = await ensureSettings();
     applyThemeToDom(settings.theme, settings.fontSize, settings.reduceMotion);
+    void migrateLegacyVocabularyToUnified().then(() => backfillLegacyLearningActivities());
 
     set({
       initialized: true,
@@ -204,6 +220,7 @@ export const useApp = create<AppState>((set, get) => ({
         lookupAnchorEl: null,
         lookupLocalTranslation: null,
         lookupSourceLabel: null,
+        lookupSourceRef: null,
       });
       return;
     }
@@ -222,6 +239,18 @@ export const useApp = create<AppState>((set, get) => ({
           : anchorEl !== undefined
             ? null
             : state.lookupSourceLabel,
+      lookupSourceRef:
+        options && 'sourceRef' in options
+          ? (options.sourceRef ?? null)
+          : anchorEl !== undefined
+            ? null
+            : state.lookupSourceRef,
     }));
   },
 }));
+
+if (typeof window !== 'undefined') {
+  window.addEventListener(ACTIVITY_UPDATED_EVENT, () => {
+    useApp.getState().bumpActivityVersion();
+  });
+}

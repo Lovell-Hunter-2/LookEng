@@ -519,5 +519,469 @@
       { "word": "stir-fried", "ipa": "/ˈstɜːfraɪd/", "pos": "adj", "vi": "xào" },
       { "word": "relax", "ipa": "/rɪˈlæks/", "pos": "v", "vi": "thư giãn" }
     ]
+  },
+  {
+    "id": "shadow-a2-10",
+    "level": "A2",
+    "category": "Everyday English",
+    "topic": "Nhận bưu kiện tại bưu điện và ký xác nhận",
+    "title": "Picking Up a Parcel at the Post Office",
+    "titleVi": "Nhận bưu kiện tại bưu điện",
+    "summary": "Luyện cách đưa giấy báo nhận hàng, xuất trình giấy tờ tùy thân và kiểm tra tình trạng hộp hàng tại quầy bưu điện.",
+    "purpose": "Phản xạ tự nhiên khi làm thủ tục nhận hàng trực tiếp bằng câu hỏi ngắn gọn.",
+    "durationSec": 42,
+    "durationLabel": "~42 giây",
+    "audio": { "uk": null, "us": null },
+    "segments": [
+      {
+        "id": "shadow-a2-10-s1",
+        "en": "Hello, I missed a delivery yesterday and got this yellow pickup slip.",
+        "vi": "Xin chào, hôm qua tôi bị lỡ chuyến giao hàng và nhận được phiếu hẹn lấy đồ màu vàng này.",
+        "enUk": "Hello, I missed a delivery yesterday and got this yellow collection slip.",
+        "focusNote": "Nhấn nhẹ vào 'missed a delivery' và 'pickup slip'."
+      },
+      {
+        "id": "shadow-a2-10-s2",
+        "en": "My name is Linh Nguyen, and here is my photo ID just in case.",
+        "vi": "Tên tôi là Linh Nguyễn, và đây là giấy tờ tùy thân có ảnh của tôi phòng khi cần kiểm tra.",
+        "focusNote": "Đọc liền mạch cụm 'just in case' ở cuối câu."
+      },
+      {
+        "id": "shadow-a2-10-s3",
+        "en": "Could you check if the small cardboard box from my sister has arrived?",
+        "vi": "Bạn kiểm tra giúp xem hộp bìa nhỏ chị gái tôi gửi đã tới nơi chưa nhé?",
+        "focusNote": "Lên giọng nhẹ ở cuối câu hỏi lịch sự."
+      },
+      {
+        "id": "shadow-a2-10-s4",
+        "en": "Yes, that brown box on the middle shelf looks like mine.",
+        "vi": "Vâng, chiếc hộp màu nâu trên kệ giữa trông đúng là của tôi đấy ạ.",
+        "focusNote": "Nhấn rõ vị trí 'middle shelf'."
+      },
+      {
+        "id": "shadow-a2-10-s5",
+        "en": "Where should I sign, and do I need to fill out another form?",
+        "vi": "Tôi ký ở chỗ nào ạ, và tôi có cần điền thêm tờ khai nào nữa không?",
+        "focusNote": "Nhấn cụm động từ 'fill out'."
+      },
+      {
+        "id": "shadow-a2-10-s6",
+        "en": "Everything looks dry and safe inside, so thank you very much for your help.",
+        "vi": "Mọi thứ bên trong trông khô ráo và an toàn rồi, cảm ơn bạn đã hỗ trợ rất nhiều.",
+        "focusNote": "Ngữ điệu thân thiện, hạ giọng nhẹ cuối câu."
+      }
+    ],
+    "keyVocab": [
+      { "word": "parcel", "ipa": "/ˈpɑːsl/", "pos": "n", "vi": "bưu kiện" },
+      { "word": "pickup slip", "ipa": "/ˈpɪkʌp slɪp/", "pos": "n", "vi": "phiếu hẹn nhận hàng" },
+      { "word": "fill out", "ipa": "/fɪl aʊt/", "pos": "phrasal v", "vi": "điền vào (biểu mẫu)" },
+      { "word": "just in case", "ipa": "/dʒʌst ɪn keɪs/", "pos": "phrase", "vi": "phòng khi, để đề phòng" }
+    ]
+  },
+  {
+    "id": "shadow-a2-11",
+    "level": "A2",
+    "category": "Travel & Situations",
+    "topic": "Mua vé xe buýt tháng và hỏi ưu đãi sinh viên",
+    "title": "Buying a Monthly Bus Pass",
+    "titleVi": "Mua vé xe buýt tháng",
+    "summary": "Hỏi thông tin về thẻ xe buýt theo tháng, mức giảm giá cho sinh viên và cách nạp thêm tiền khi di chuyển hằng ngày.",
+    "purpose": "Thực hành đặt câu hỏi rõ ràng về giá vé, tuyến đường và thời hạn sử dụng.",
+    "durationSec": 44,
+    "durationLabel": "~44 giây",
+    "audio": { "uk": null, "us": null },
+    "segments": [
+      {
+        "id": "shadow-a2-11-s1",
+        "en": "Excuse me, I take the number twelve bus every morning and want a monthly pass.",
+        "vi": "Xin lỗi, sáng nào tôi cũng đi tuyến xe buýt số mười hai nên muốn mua thẻ tháng.",
+        "focusNote": "Nhấn nhẹ 'number twelve' và 'monthly pass'."
+      },
+      {
+        "id": "shadow-a2-11-s2",
+        "en": "Do you offer a student discount if I show my university card today?",
+        "vi": "Bên mình có áp dụng giảm giá sinh viên nếu hôm nay tôi xuất trình thẻ trường không?",
+        "focusNote": "Ngắt hơi nhẹ trước mệnh đề 'if I show...'."
+      },
+      {
+        "id": "shadow-a2-11-s3",
+        "en": "Does this pass work on weekend buses too, or only from Monday to Friday?",
+        "vi": "Thẻ này có dùng được cho xe buýt cuối tuần không, hay chỉ áp dụng từ thứ Hai đến thứ Sáu?",
+        "focusNote": "Nhấn đối lập giữa 'weekend buses' và 'Monday to Friday'."
+      },
+      {
+        "id": "shadow-a2-11-s4",
+        "en": "I would like to start it on the first of next month, please.",
+        "vi": "Cho tôi bắt đầu kích hoạt thẻ vào ngày mùng một tháng sau nhé.",
+        "focusNote": "Đọc rõ ngày 'the first of next month'."
+      },
+      {
+        "id": "shadow-a2-11-s5",
+        "en": "Can I top up the card at any convenience store near my apartment?",
+        "vi": "Tôi có thể nạp thêm tiền vào thẻ tại cửa hàng tiện lợi gần chung cư của mình không?",
+        "enUk": "Can I top up the card at any corner shop near my flat?",
+        "focusNote": "Nhấn cụm 'top up' (nạp thêm tiền)."
+      },
+      {
+        "id": "shadow-a2-11-s6",
+        "en": "Great, I will pay by card now and keep the paper receipt in my wallet.",
+        "vi": "Tuyệt quá, giờ tôi sẽ thanh toán bằng thẻ và cất hóa đơn giấy vào ví.",
+        "focusNote": "Phát âm 'receipt' /rɪˈsiːt/ (âm p câm)."
+      }
+    ],
+    "keyVocab": [
+      { "word": "monthly pass", "ipa": "/ˈmʌnθli pɑːs/", "pos": "n", "vi": "vé tháng, thẻ tháng" },
+      { "word": "discount", "ipa": "/ˈdɪskaʊnt/", "pos": "n", "vi": "mức giảm giá" },
+      { "word": "top up", "ipa": "/tɒp ʌp/", "pos": "phrasal v", "vi": "nạp thêm tiền" },
+      { "word": "receipt", "ipa": "/rɪˈsiːt/", "pos": "n", "vi": "hóa đơn, biên lai" }
+    ]
+  },
+  {
+    "id": "shadow-a2-12",
+    "level": "A2",
+    "category": "Everyday English",
+    "topic": "Đặt lịch hẹn cắt tóc và mô tả kiểu tóc mong muốn",
+    "title": "Booking a Haircut Appointment",
+    "titleVi": "Đặt lịch cắt tóc",
+    "summary": "Gọi điện hoặc trao đổi tại tiệm để đặt khung giờ cắt tóc, gội đầu và nói độ dài tóc muốn tỉa.",
+    "purpose": "Luyện các mẫu câu đặt lịch hẹn và mô tả yêu cầu dịch vụ đơn giản.",
+    "durationSec": 42,
+    "durationLabel": "~42 giây",
+    "audio": { "uk": null, "us": null },
+    "segments": [
+      {
+        "id": "shadow-a2-12-s1",
+        "en": "Hi, I would like to book a haircut for this Saturday afternoon if possible.",
+        "vi": "Chào bạn, tôi muốn đặt lịch cắt tóc vào chiều thứ Bảy này nếu tiệm còn chỗ.",
+        "focusNote": "Đọc tự nhiên cụm 'if possible' ở cuối câu."
+      },
+      {
+        "id": "shadow-a2-12-s2",
+        "en": "Any time after two o'clock works well for me because I finish class at one.",
+        "vi": "Khung giờ nào sau hai giờ chiều cũng hợp với tôi vì một giờ tôi mới tan lớp.",
+        "focusNote": "Nhấn nhẹ 'after two o'clock'."
+      },
+      {
+        "id": "shadow-a2-12-s3",
+        "en": "I only need a quick wash and a light trim around the sides and back.",
+        "vi": "Tôi chỉ cần gội nhanh và tỉa nhẹ phần hai bên với phía sau gáy thôi.",
+        "focusNote": "Nối nhẹ 'wash_and a light trim'."
+      },
+      {
+        "id": "shadow-a2-12-s4",
+        "en": "Please do not cut the top too short, maybe just take off two centimeters.",
+        "vi": "Nhờ bạn đừng cắt phần mái trên ngắn quá nhé, chắc chỉ tỉa bớt khoảng hai phân thôi.",
+        "enUk": "Please do not cut the top too short, maybe just take off two centimetres.",
+        "focusNote": "Nhấn cụm 'take off' (cắt bớt)."
+      },
+      {
+        "id": "shadow-a2-12-s5",
+        "en": "How much does a basic wash and cut cost, and does it take under forty minutes?",
+        "vi": "Một lần gội và cắt cơ bản giá bao nhiêu, và có xong trong dưới bốn mươi phút không ạ?",
+        "focusNote": "Giữ nhịp hỏi rõ ràng ở hai vế câu."
+      },
+      {
+        "id": "shadow-a2-12-s6",
+        "en": "Three o'clock sounds good, so please put my name down for Saturday.",
+        "vi": "Ba giờ chiều nghe hợp lý đấy, bạn ghi tên tôi vào lịch thứ Bảy nhé.",
+        "focusNote": "Đọc thoải mái cụm 'sounds good'."
+      }
+    ],
+    "keyVocab": [
+      { "word": "appointment", "ipa": "/əˈpɔɪntmənt/", "pos": "n", "vi": "lịch hẹn" },
+      { "word": "trim", "ipa": "/trɪm/", "pos": "n/v", "vi": "cắt tỉa nhẹ" },
+      { "word": "take off", "ipa": "/teɪk ɒf/", "pos": "phrasal v", "vi": "cắt bớt, bỏ bớt" },
+      { "word": "sounds good", "ipa": "/saʊndz ɡʊd/", "pos": "phrase", "vi": "nghe hợp lý đấy" }
+    ]
+  },
+  {
+    "id": "shadow-a2-13",
+    "level": "A2",
+    "category": "Work & Study",
+    "topic": "Mượn sách tham khảo và hỏi hạn trả tại thư viện trường",
+    "title": "Borrowing Reference Books From the Library",
+    "titleVi": "Mượn sách tham khảo ở thư viện",
+    "summary": "Trao đổi với thủ thư về thời hạn mượn sách học tập, cách gia hạn trực tuyến và khu vực bàn đọc yên tĩnh.",
+    "purpose": "Thành thạo các cụm từ quen thuộc khi sử dụng thư viện đại học hoặc thư viện công cộng.",
+    "durationSec": 45,
+    "durationLabel": "~45 giây",
+    "audio": { "uk": null, "us": null },
+    "segments": [
+      {
+        "id": "shadow-a2-13-s1",
+        "en": "Hi there, I would like to check out these three books for my history class.",
+        "vi": "Chào bạn, mình muốn mượn ba cuốn sách này cho môn lịch sử.",
+        "focusNote": "Nhấn nhẹ động từ cụm 'check out' (mượn sách)."
+      },
+      {
+        "id": "shadow-a2-13-s2",
+        "en": "How long can students keep reference books before returning them?",
+        "vi": "Sinh viên được giữ sách tham khảo trong bao lâu trước khi phải trả lại ạ?",
+        "focusNote": "Phát âm rõ 'reference books'."
+      },
+      {
+        "id": "shadow-a2-13-s3",
+        "en": "If I need one more week to take notes, can I renew them online?",
+        "vi": "Nếu mình cần thêm một tuần để ghi chú thì có gia hạn trực tuyến được không?",
+        "focusNote": "Nhấn động từ 'renew' (gia hạn)."
+      },
+      {
+        "id": "shadow-a2-13-s4",
+        "en": "Let me write down the due date on my notebook so I do not pay a late fee.",
+        "vi": "Để mình ghi lại ngày đến hạn vào sổ tay kẻo phải đóng phí trễ hạn.",
+        "focusNote": "Nhấn cụm 'write down' và 'due date'."
+      },
+      {
+        "id": "shadow-a2-13-s5",
+        "en": "Also, where is the quiet reading room with power outlets for laptops?",
+        "vi": "À, phòng đọc yên tĩnh có ổ cắm điện cho máy tính xách tay nằm ở đâu nhỉ?",
+        "enUk": "Also, where is the quiet reading room with plug sockets for laptops?",
+        "focusNote": "Nối âm nhẹ 'power_outlets'."
+      },
+      {
+        "id": "shadow-a2-13-s6",
+        "en": "Third floor near the staircase—got it, thanks a lot for showing me.",
+        "vi": "Tầng ba gần cầu thang bộ — mình nhớ rồi, cảm ơn bạn nhiều nhé.",
+        "focusNote": "Ngắt nhịp tự nhiên ở dấu gạch ngang."
+      }
+    ],
+    "keyVocab": [
+      { "word": "reference book", "ipa": "/ˈrefrəns bʊk/", "pos": "n", "vi": "sách tham khảo" },
+      { "word": "renew", "ipa": "/rɪˈnjuː/", "pos": "v", "vi": "gia hạn" },
+      { "word": "due date", "ipa": "/djuː deɪt/", "pos": "n", "vi": "ngày đến hạn" },
+      { "word": "write down", "ipa": "/raɪt daʊn/", "pos": "phrasal v", "vi": "ghi chép lại" }
+    ]
+  },
+  {
+    "id": "shadow-a2-14",
+    "level": "A2",
+    "category": "Everyday English",
+    "topic": "Mô tả triệu chứng cảm nhẹ và hỏi liều dùng tại hiệu thuốc",
+    "title": "Asking a Pharmacist About Cold Medicine",
+    "titleVi": "Hỏi dược sĩ về thuốc cảm nhẹ",
+    "summary": "Diễn đạt tình trạng đau họng, nghẹt mũi nhẹ và hỏi cách uống thuốc không gây buồn ngủ ban ngày.",
+    "purpose": "Luyện nói rõ triệu chứng sức khỏe đơn giản và kiểm tra hướng dẫn dùng thuốc.",
+    "durationSec": 46,
+    "durationLabel": "~46 giây",
+    "audio": { "uk": null, "us": null },
+    "segments": [
+      {
+        "id": "shadow-a2-14-s1",
+        "en": "Excuse me, I think I caught a mild cold after walking home in the wind yesterday.",
+        "vi": "Xin lỗi, hình như tôi bị cảm nhẹ sau khi đi bộ về nhà giữa trời gió hôm qua.",
+        "focusNote": "Nhấn cụm 'caught a mild cold'."
+      },
+      {
+        "id": "shadow-a2-14-s2",
+        "en": "My throat feels a little sore today, and my nose is slightly blocked.",
+        "vi": "Hôm nay cổ họng tôi hơi rát một chút, còn mũi thì hơi nghẹt.",
+        "focusNote": "Đọc rõ tính từ 'sore' và 'blocked'."
+      },
+      {
+        "id": "shadow-a2-14-s3",
+        "en": "I do not have a fever, so could you recommend something gentle for the daytime?",
+        "vi": "Tôi không bị sốt, nên bạn gợi ý giúp loại thuốc nào nhẹ nhàng dùng ban ngày được không?",
+        "focusNote": "Nhấn nhẹ 'for the daytime'."
+      },
+      {
+        "id": "shadow-a2-14-s4",
+        "en": "I still have to drive to work later, so I need tablets that do not make me sleepy.",
+        "vi": "Lát nữa tôi vẫn phải lái xe đi làm nên tôi cần loại viên không gây buồn ngủ.",
+        "focusNote": "Ngắt hơi nhẹ ở giữa câu ghép."
+      },
+      {
+        "id": "shadow-a2-14-s5",
+        "en": "Should I take one pill after breakfast and another after dinner?",
+        "vi": "Tôi nên uống một viên sau bữa sáng và một viên nữa sau bữa tối đúng không ạ?",
+        "focusNote": "Lên giọng nhẹ ở cuối câu hỏi xác nhận."
+      },
+      {
+        "id": "shadow-a2-14-s6",
+        "en": "I will drink plenty of warm water too, so thank you for explaining everything clearly.",
+        "vi": "Tôi cũng sẽ uống thật nhiều nước ấm, cảm ơn bạn đã dặn dò rõ ràng nhé.",
+        "focusNote": "Nhấn nhẹ 'plenty of warm water'."
+      }
+    ],
+    "keyVocab": [
+      { "word": "sore throat", "ipa": "/sɔː θrəʊt/", "pos": "n", "vi": "đau rát cổ họng" },
+      { "word": "fever", "ipa": "/ˈfiːvə/", "pos": "n", "vi": "cơn sốt" },
+      { "word": "tablet", "ipa": "/ˈtæblət/", "pos": "n", "vi": "viên thuốc nén" },
+      { "word": "sleepy", "ipa": "/ˈsliːpi/", "pos": "adj", "vi": "buồn ngủ" }
+    ]
+  },
+  {
+    "id": "shadow-a2-15",
+    "level": "A2",
+    "category": "Stories & Narration",
+    "topic": "Kể lại chuyện tìm thấy chú cún đi lạc trước cổng chung cư",
+    "title": "The Stray Puppy Outside Our Apartment",
+    "titleVi": "Chú cún đi lạc trước khu chung cư",
+    "summary": "Câu chuyện ngắn dễ thương về buổi sáng phát hiện chú chó nhỏ đeo thẻ tên trước cửa và giúp liên hệ lại chủ.",
+    "purpose": "Luyện kể chuyện theo trình tự thời gian ở thì quá khứ đơn thật tự nhiên.",
+    "durationSec": 48,
+    "durationLabel": "~48 giây",
+    "audio": { "uk": null, "us": null },
+    "segments": [
+      {
+        "id": "shadow-a2-15-s1",
+        "en": "When I opened the apartment gate on Sunday morning, a tiny brown puppy sat by the mailbox.",
+        "vi": "Khi tôi mở cổng chung cư vào sáng Chủ Nhật, một chú cún nâu nhỏ xíu đang ngồi cạnh hộp thư.",
+        "enUk": "When I opened the gate to our flats on Sunday morning, a tiny brown puppy sat by the postbox.",
+        "focusNote": "Nhấn tính từ miêu tả 'tiny brown puppy'."
+      },
+      {
+        "id": "shadow-a2-15-s2",
+        "en": "He looked nervous at first, so I knelt down slowly and offered him a small bowl of water.",
+        "vi": "Lúc đầu bé trông hơi hoảng, nên tôi ngồi xuống từ tốn và đưa cho bé một bát nước nhỏ.",
+        "focusNote": "Đọc nhẹ cụm 'at first' và 'slowly'."
+      },
+      {
+        "id": "shadow-a2-15-s3",
+        "en": "While he drank, I noticed a silver tag on his blue collar with a phone number.",
+        "vi": "Trong lúc bé uống nước, tôi để ý thấy một thẻ bạc trên chiếc vòng cổ xanh có ghi số điện thoại.",
+        "focusNote": "Nhấn nhẹ 'silver tag' và 'phone number'."
+      },
+      {
+        "id": "shadow-a2-15-s4",
+        "en": "I called the number right away, and a worried neighbor answered on the second ring.",
+        "vi": "Tôi gọi vào số đó ngay lập tức, và một người hàng xóm đang lo lắng bắt máy ngay hồi chuông thứ hai.",
+        "enUk": "I called the number right away, and a worried neighbour answered on the second ring.",
+        "focusNote": "Đọc dứt khoát cụm 'right away'."
+      },
+      {
+        "id": "shadow-a2-15-s5",
+        "en": "Five minutes later, an older lady hurried down the block and hugged the puppy tightly.",
+        "vi": "Năm phút sau, một bác gái vội vã chạy xuống đầu dãy phố và ôm chầm lấy chú cún.",
+        "focusNote": "Nhấn trạng từ 'tightly'."
+      },
+      {
+        "id": "shadow-a2-15-s6",
+        "en": "Seeing his tail wag again made my whole Sunday morning feel much brighter.",
+        "vi": "Nhìn thấy đuôi bé vẫy trở lại khiến cả buổi sáng Chủ Nhật của tôi vui hẳn lên.",
+        "focusNote": "Giọng kể ấm áp, nhấn nhẹ 'much brighter'."
+      }
+    ],
+    "keyVocab": [
+      { "word": "stray", "ipa": "/streɪ/", "pos": "adj", "vi": "đi lạc" },
+      { "word": "collar", "ipa": "/ˈkɒlə/", "pos": "n", "vi": "vòng cổ" },
+      { "word": "right away", "ipa": "/raɪt əˈweɪ/", "pos": "phrase", "vi": "ngay lập tức" },
+      { "word": "nervous", "ipa": "/ˈnɜːvəs/", "pos": "adj", "vi": "lo lắng, hồi hộp" }
+    ]
+  },
+  {
+    "id": "shadow-a2-16",
+    "level": "A2",
+    "category": "Opinions & Speaking",
+    "topic": "Vì sao vẫn thích viết danh sách mua sắm ra giấy tay",
+    "title": "Why I Prefer Handwritten Shopping Lists",
+    "titleVi": "Vì sao tôi thích viết danh sách mua sắm bằng tay",
+    "summary": "Chia sẻ thói quen ghi chú những món cần mua trên mảnh giấy nhỏ giúp tiết kiệm thời gian và tránh mua thừa ở siêu thị.",
+    "purpose": "Tập trình bày quan điểm cá nhân đơn giản bằng các lý do rõ ràng và ví dụ gần gũi.",
+    "durationSec": 46,
+    "durationLabel": "~46 giây",
+    "audio": { "uk": null, "us": null },
+    "segments": [
+      {
+        "id": "shadow-a2-16-s1",
+        "en": "Many people keep shopping lists on their phones, but I still prefer writing mine on paper.",
+        "vi": "Nhiều người lưu danh sách mua sắm trên điện thoại, nhưng tôi vẫn thích viết ra giấy hơn.",
+        "focusNote": "Nhấn đối lập giữa 'on their phones' và 'on paper'."
+      },
+      {
+        "id": "shadow-a2-16-s2",
+        "en": "First of all, a small paper note keeps my hands free from checking messages in the store.",
+        "vi": "Trước hết, một mẩu giấy nhỏ giúp tay tôi đỡ bị cuốn vào việc kiểm tra tin nhắn trong cửa hàng.",
+        "focusNote": "Mở đầu rõ ràng bằng 'First of all,'."
+      },
+      {
+        "id": "shadow-a2-16-s3",
+        "en": "I also remember items much better when I write them down before leaving the kitchen.",
+        "vi": "Tôi cũng nhớ đồ cần mua tốt hơn nhiều khi tự tay viết ra trước lúc rời bếp.",
+        "focusNote": "Nhấn cụm 'write them down'."
+      },
+      {
+        "id": "shadow-a2-16-s4",
+        "en": "Without a list, I often spend extra money on snacks that I do not actually need.",
+        "vi": "Không có danh sách, tôi hay tiêu thêm tiền vào đồ ăn vặt mà thực ra mình không cần.",
+        "focusNote": "Nhấn nhẹ 'spend extra money'."
+      },
+      {
+        "id": "shadow-a2-16-s5",
+        "en": "Crossing off each item with a pen also helps me save time during busy evening hours.",
+        "vi": "Gạch bỏ từng món bằng bút bi cũng giúp tôi tiết kiệm thời gian vào giờ tan tầm đông đúc.",
+        "focusNote": "Phát âm rõ cụm 'crossing off' và 'save time'."
+      },
+      {
+        "id": "shadow-a2-16-s6",
+        "en": "It is a simple habit, yet it makes grocery shopping calm and organized every week.",
+        "vi": "Đó là một thói quen giản dị, nhưng tuần nào cũng giúp việc đi chợ trở nên gọn gàng và nhẹ nhàng.",
+        "enUk": "It is a simple habit, yet it makes food shopping calm and organised every week.",
+        "focusNote": "Hạ giọng nhẹ ở hai tính từ cuối câu."
+      }
+    ],
+    "keyVocab": [
+      { "word": "handwritten", "ipa": "/ˌhændˈrɪtn/", "pos": "adj", "vi": "viết bằng tay" },
+      { "word": "first of all", "ipa": "/fɜːst əv ɔːl/", "pos": "phrase", "vi": "trước hết" },
+      { "word": "save time", "ipa": "/seɪv taɪm/", "pos": "collocation", "vi": "tiết kiệm thời gian" },
+      { "word": "cross off", "ipa": "/krɒs ɒf/", "pos": "phrasal v", "vi": "gạch bỏ khỏi danh sách" }
+    ]
+  },
+  {
+    "id": "shadow-a2-17",
+    "level": "A2",
+    "category": "Travel & Situations",
+    "topic": "Kiểm tra cân nặng hành lý trước khi làm thủ tục bay",
+    "title": "Checking Luggage Weight Before Boarding",
+    "titleVi": "Kiểm tra cân nặng hành lý trước khi lên máy bay",
+    "summary": "Tình huống ở quầy làm thủ tục sân bay khi vali hơi quá cân và cần chuyển bớt sách sang túi xách tay.",
+    "purpose": "Phản xạ nhanh với các từ vựng sân bay cơ bản như cân hành lý, thẻ hành lý và cửa ra máy bay.",
+    "durationSec": 46,
+    "durationLabel": "~46 giây",
+    "audio": { "uk": null, "us": null },
+    "segments": [
+      {
+        "id": "shadow-a2-17-s1",
+        "en": "Good afternoon, here is my passport and booking code for the flight to Da Nang.",
+        "vi": "Chào buổi chiều, đây là hộ chiếu và mã đặt chỗ của tôi cho chuyến bay đi Đà Nẵng.",
+        "focusNote": "Đọc rõ 'passport' và 'booking code'."
+      },
+      {
+        "id": "shadow-a2-17-s2",
+        "en": "Oh, is my suitcase one kilogram over the limit on the scale?",
+        "vi": "Ồ, vali của tôi bị vượt quá giới hạn một cân trên bàn cân rồi ạ?",
+        "focusNote": "Lên giọng nhẹ ngạc nhiên ở cuối câu hỏi."
+      },
+      {
+        "id": "shadow-a2-17-s3",
+        "en": "No problem—let me step aside for a moment and take out two heavy books.",
+        "vi": "Không sao đâu — để tôi đứng nép sang một bên một lát và lấy bớt hai cuốn sách nặng ra.",
+        "focusNote": "Dừng nhẹ sau 'No problem—'."
+      },
+      {
+        "id": "shadow-a2-17-s4",
+        "en": "I will put the books inside my backpack since my carry-on bag is still light.",
+        "vi": "Tôi sẽ cất sách vào ba lô vì túi xách tay của tôi vẫn còn khá nhẹ.",
+        "enUk": "I will put the books inside my rucksack since my hand luggage is still light.",
+        "focusNote": "Nhấn nhẹ 'carry-on bag' / 'hand luggage'."
+      },
+      {
+        "id": "shadow-a2-17-s5",
+        "en": "Now it reads nineteen kilograms, so does it fit within the allowance?",
+        "vi": "Giờ cân chỉ mười chín ký rồi, vậy đã nằm trong mức quy định chưa ạ?",
+        "focusNote": "Phát âm rõ danh từ 'allowance'."
+      },
+      {
+        "id": "shadow-a2-17-s6",
+        "en": "Thank you—and could you remind me which gate we board from at four thirty?",
+        "vi": "Cảm ơn bạn — và bạn nhắc giúp tôi là bốn giờ rưỡi chúng tôi lên máy bay ở cửa số mấy nhé?",
+        "focusNote": "Nhấn nhẹ 'which gate' và 'four thirty'."
+      }
+    ],
+    "keyVocab": [
+      { "word": "suitcase", "ipa": "/ˈsuːtkeɪs/", "pos": "n", "vi": "va li" },
+      { "word": "carry-on", "ipa": "/ˈkæri ɒn/", "pos": "adj/n", "vi": "hành lý xách tay" },
+      { "word": "allowance", "ipa": "/əˈlaʊəns/", "pos": "n", "vi": "hạn mức hành lý cho phép" },
+      { "word": "boarding", "ipa": "/ˈbɔːdɪŋ/", "pos": "n", "vi": "lên máy bay" }
+    ]
   }
 ]

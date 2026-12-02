@@ -1,0 +1,204 @@
+import type {
+  OfflineCanonicalEntry,
+  OfflineCanonicalInflection,
+  ShardManifestItem,
+} from './types';
+
+export type ShardCodecErrorCode = 'corrupted' | 'version_mismatch' | 'failed';
+
+export class ShardValidationError extends Error {
+  readonly code: ShardCodecErrorCode;
+
+  constructor(code: ShardCodecErrorCode, message: string) {
+    super(message);
+    this.name = 'ShardValidationError';
+    this.code = code;
+  }
+}
+
+export async function sha256Hex(bytes: Uint8Array): Promise<string> {
+  if (!globalThis.crypto?.subtle) {
+    throw new ShardValidationError('failed', 'WebCrypto SHA-256 is unavailable in this environment');
+  }
+  const copy = new Uint8Array(bytes.byteLength);
+  copy.set(bytes);
+  const digest = await globalThis.crypto.subtle.digest('SHA-256', copy.buffer);
+  const view = new Uint8Array(digest);
+  let hex = '';
+  for (let i = 0; i < view.length; i += 1) {
+    hex += view[i].toString(16).padStart(2, '0');
+  }
+  return hex;
+}
+
+export async function decompressGzipBytes(gzBytes: Uint8Array): Promise<Uint8Array> {
+  if (typeof DecompressionStream === 'undefined') {
+    throw new ShardValidationError('failed', 'DecompressionStream("gzip") is unavailable');
+  }
+  try {
+    const stream = new Blob([gzBytes.slice().buffer]).stream().pipeThrough(
+      new DecompressionStream('gzip')
+    );
+    const buffer = await new Response(stream).arrayBuffer();
+    return new Uint8Array(buffer);
+  } catch (err) {
+    throw new ShardValidationError(
+      'corrupted',
+      `Failed to decompress gzip shard: ${err instanceof Error ? err.message : String(err)}`
+    );
+  }
+}
+
+function assertCleanCoreEntry(raw: unknown, shardId: string, lineNum: number): OfflineCanonicalEntry {
+  if (!raw || typeof raw !== 'object') {
+    throw new ShardValidationError('corrupted', `Invalid entry JSON at ${shardId}:${lineNum}`);
+  }
+  const obj = raw as Record<string, unknown>;
+  if (
+    typeof obj.id !== 'string' ||
+    typeof obj.headword !== 'string' ||
+    typeof obj.normalizedHeadword !== 'string' ||
+    !Array.isArray(obj.senses) ||
+    !Array.isArray(obj.sourceRefs)
+  ) {
+    throw new ShardValidationError('corrupted', `Malformed entry fields at ${shardId}:${lineNum}`);
+  }
+  if (obj.containsUnresolvedProvenance === true) {
+    throw new ShardValidationError(
+      'corrupted',
+      `Unresolved provenance entry rejected in clean core (${obj.id})`
+    );
+  }
+  if (
+    Array.isArray(obj.legalHoldStatuses) &&
+    obj.legalHoldStatuses.some((s) => s !== 'cc_by_sa_4_0_compatible')
+  ) {
+    throw new ShardValidationError(
+      'corrupted',
+      `Incompatible legal hold status rejected (${obj.id})`
+    );
+  }
+  for (const ref of obj.sourceRefs) {
+    if (!ref || typeof ref !== 'object') continue;
+    if ((ref as { sourceRepo?: string }).sourceRepo === 'skypediacode-en-vi') {
+      throw new ShardValidationError(
+        'corrupted',
+        `Excluded source skypediacode-en-vi rejected (${obj.id})`
+      );
+    }
+  }
+  return obj as unknown as OfflineCanonicalEntry;
+}
+
+function assertCleanCoreInflection(
+  raw: unknown,
+  shardId: string,
+  lineNum: number
+): OfflineCanonicalInflection {
+  if (!raw || typeof raw !== 'object') {
+    throw new ShardValidationError('corrupted', `Invalid inflection JSON at ${shardId}:${lineNum}`);
+  }
+  const obj = raw as Record<string, unknown>;
+  if (
+    typeof obj.id !== 'string' ||
+    typeof obj.normalizedVariant !== 'string' ||
+    typeof obj.normalizedLemma !== 'string' ||
+    typeof obj.canonicalEntryId !== 'string' ||
+    (obj.qualityTier !== 'canonical' && obj.qualityTier !== 'broad_lookup')
+  ) {
+    throw new ShardValidationError(
+      'corrupted',
+      `Malformed inflection fields at ${shardId}:${lineNum}`
+    );
+  }
+  if ((obj.sourceRepo as string) === 'skypediacode-en-vi') {
+    throw new ShardValidationError(
+      'corrupted',
+      `Excluded source skypediacode-en-vi rejected (${obj.id})`
+    );
+  }
+  return obj as unknown as OfflineCanonicalInflection;
+}
+
+export async function verifyDecompressAndParseShard(
+  gzOrDecodedBytes: Uint8Array,
+  shardMeta: ShardManifestItem,
+  options?: { alreadyDecompressedByTransport?: boolean }
+): Promise<
+  | { kind: 'entries'; records: OfflineCanonicalEntry[]; uncompressedBytes: number }
+  | { kind: 'inflections'; records: OfflineCanonicalInflection[]; uncompressedBytes: number }
+> {
+  const isGzipMagic =
+    gzOrDecodedBytes.byteLength >= 2 &&
+    gzOrDecodedBytes[0] === 0x1f &&
+    gzOrDecodedBytes[1] === 0x8b;
+
+  let rawBytes: Uint8Array;
+  if (options?.alreadyDecompressedByTransport && !isGzipMagic) {
+    rawBytes = gzOrDecodedBytes;
+  } else {
+    const actualGzipSha = await sha256Hex(gzOrDecodedBytes);
+    if (actualGzipSha !== shardMeta.gzipSha256.toLowerCase()) {
+      throw new ShardValidationError(
+        'corrupted',
+        `Gzip SHA-256 mismatch on ${shardMeta.shardId}: expected ${shardMeta.gzipSha256}, got ${actualGzipSha}`
+      );
+    }
+    rawBytes = await decompressGzipBytes(gzOrDecodedBytes);
+  }
+
+  const actualRawSha = await sha256Hex(rawBytes);
+  if (actualRawSha !== shardMeta.uncompressedSha256.toLowerCase()) {
+    throw new ShardValidationError(
+      'corrupted',
+      `Uncompressed SHA-256 mismatch on ${shardMeta.shardId}: expected ${shardMeta.uncompressedSha256}, got ${actualRawSha}`
+    );
+  }
+  if (rawBytes.byteLength !== shardMeta.uncompressedBytes) {
+    throw new ShardValidationError(
+      'corrupted',
+      `Uncompressed byte size mismatch on ${shardMeta.shardId}: expected ${shardMeta.uncompressedBytes}, got ${rawBytes.byteLength}`
+    );
+  }
+
+  const text = new TextDecoder('utf-8', { fatal: true }).decode(rawBytes);
+  const lines = text.split('\n').filter((line) => line.trim().length > 0);
+  if (lines.length !== shardMeta.recordCount) {
+    throw new ShardValidationError(
+      'corrupted',
+      `Record count mismatch on ${shardMeta.shardId}: expected ${shardMeta.recordCount}, got ${lines.length}`
+    );
+  }
+
+  if (shardMeta.kind === 'entries') {
+    const records: OfflineCanonicalEntry[] = [];
+    for (let i = 0; i < lines.length; i += 1) {
+      let parsed: unknown;
+      try {
+        parsed = JSON.parse(lines[i]);
+      } catch {
+        throw new ShardValidationError(
+          'corrupted',
+          `Invalid JSONL syntax in ${shardMeta.shardId} line ${i + 1}`
+        );
+      }
+      records.push(assertCleanCoreEntry(parsed, shardMeta.shardId, i + 1));
+    }
+    return { kind: 'entries', records, uncompressedBytes: rawBytes.byteLength };
+  }
+
+  const records: OfflineCanonicalInflection[] = [];
+  for (let i = 0; i < lines.length; i += 1) {
+    let parsed: unknown;
+    try {
+      parsed = JSON.parse(lines[i]);
+    } catch {
+      throw new ShardValidationError(
+        'corrupted',
+        `Invalid JSONL syntax in ${shardMeta.shardId} line ${i + 1}`
+      );
+    }
+    records.push(assertCleanCoreInflection(parsed, shardMeta.shardId, i + 1));
+  }
+  return { kind: 'inflections', records, uncompressedBytes: rawBytes.byteLength };
+}

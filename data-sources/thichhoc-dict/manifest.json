@@ -1,0 +1,110 @@
+{
+  "datasetId": "thichhoc-dict",
+  "generatedAt": "2026-12-02T09:28:00Z",
+  "source": {
+    "repository": "thichhoc-org/thichhoc-dict",
+    "url": "https://github.com/thichhoc-org/thichhoc-dict",
+    "commitSha": "4d6e92e8bcf8e3e762410c2b0a9f98fea8e62e5b",
+    "latestReleaseTag": "v0.9.0",
+    "codeLicense": "MIT",
+    "dataLicense": "CC BY-SA 4.0",
+    "attributionRequired": true,
+    "shareAlikeRequired": true,
+    "creditEntryPreservedId": "en:thichhoc:meta",
+    "attributionFiles": [
+      "ATTRIBUTION.md",
+      "LICENSE"
+    ],
+    "upstreamSources": [
+      "Princeton WordNet 3.1 (WordNet License)",
+      "CMUdict (BSD 2-clause)",
+      "wordfreq (MIT / compiled open frequency data)",
+      "LemmInflect (MIT)",
+      "Hunspell en_US (validation only, not redistributed)",
+      "Wiktionary EN via kaikki.org (CC BY-SA)",
+      "Automated LLM Vietnamese translation/synthesis (unreviewed beta)"
+    ]
+  },
+  "dataFilesInspected": {
+    "entriesDir": "dict-en-vi/data/entries/*.jsonl",
+    "entryFilesCount": 93,
+    "overridesFile": "dict-en-vi/data/overrides/corrections.jsonl",
+    "activeOverrideRows": 0,
+    "licenseDataFile": "dict-en-vi/LICENSE-DATA"
+  },
+  "totals": {
+    "rawEntryRecordsInspected": 155139,
+    "rawSenseItemsInspected": 182138,
+    "parseErrors": 0,
+    "validSensesExtractedFromEntries": 182138,
+    "creditEntriesAdded": 1,
+    "totalRecordsInEntriesJsonl": 182139,
+    "uniqueHeadwordsExtracted": 147192,
+    "multiwordHeadwordsCount": 64177,
+    "rejectedSenses": 0,
+    "duplicateSensesRemoved": 0,
+    "invalidIpaDropped": 1,
+    "invalidIpaEntryIds": [
+      "en:kleptomania:n"
+    ]
+  },
+  "rejectionReasons": {},
+  "inflections": {
+    "entriesWithInflections": 121217,
+    "totalInflectionMappingsPreserved": 148240,
+    "uniqueLowercaseInflectionForms": 143686
+  },
+  "coverage": {
+    "entriesWithValidIpa": 90717,
+    "sensesWithValidIpa": 112697,
+    "sensesWithDefinitionEn": 174499,
+    "sensesWithExampleEn": 0,
+    "sensesWithExampleVi": 0,
+    "definitionEnAlignmentModes": {
+      "gloss_en_aligned": 170301,
+      "senses_en_aligned": 3021,
+      "unaligned_or_missing": 7639,
+      "single_gloss_en_shared": 1177
+    }
+  },
+  "partOfSpeechDistribution": {
+    "noun": 133265,
+    "adjective": 26327,
+    "verb": 17330,
+    "adverb": 5216
+  },
+  "sourceProvenanceCounts": {
+    "wordnet+cmudict+llm": 79685,
+    "wordnet+llm": 64154,
+    "wordnet+cmudict+wiktionary": 8967,
+    "wordnet+cmudict+wiktionary+llm": 1298,
+    "wordnet+wiktionary": 1035
+  },
+  "llmConfidenceCounts": {
+    "high": 78709,
+    "medium": 34786,
+    "low": 31642
+  },
+  "outputFiles": {
+    "entries": {
+      "file": "entries.jsonl",
+      "bytes": 69509127,
+      "sha256": "3868b9521a5d76a13b557400bcbb88957868db0ae7ac5be286c95ae1e15ee1c0"
+    },
+    "sampleEntries": {
+      "file": "sample-entries.json",
+      "bytes": 9812,
+      "sha256": "a86863dbc320912c574b836b0e183a589c302278c2da108c1ee556161b45b20b"
+    },
+    "license": {
+      "file": "LICENSE",
+      "bytes": 7951,
+      "sha256": "25d0276c50ed086cabbbde454bc5326bbc72f088941e202d8e86b793788d8074"
+    },
+    "attribution": {
+      "file": "ATTRIBUTION.md",
+      "bytes": 9704,
+      "sha256": "fdc4576f9d4232f9ee8395989e5b3938803b978ccb75948a8b032619e86c0e8c"
+    }
+  }
+}

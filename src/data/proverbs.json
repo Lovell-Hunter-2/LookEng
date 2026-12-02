@@ -4,209 +4,269 @@
     "en": "Practice makes perfect.",
     "vi": "Có công mài sắt, có ngày nên kim.",
     "meaning": "Sự rèn luyện kiên trì hằng ngày sẽ giúp bạn thành thạo mọi kỹ năng.",
-    "example": { "en": "Don't worry about mistakes at first; practice makes perfect.", "vi": "Đừng lo lắng về lỗi sai lúc đầu; có công mài sắt, có ngày nên kim." }
+    "example": { "en": "Don't worry about mistakes at first; practice makes perfect.", "vi": "Đừng lo lắng về lỗi sai lúc đầu; có công mài sắt, có ngày nên kim." },
+    "category": "Learning & Growth",
+    "level": "A2"
   },
   {
     "id": "pv-2",
     "en": "Actions speak louder than words.",
     "vi": "Lời nói không bằng việc làm.",
     "meaning": "Hành động thực tế có sức thuyết phục và giá trị hơn lời hứa suông.",
-    "example": { "en": "He rarely brags, because actions speak louder than words.", "vi": "Anh ấy ít khi khoe khoang, vì việc làm có giá trị hơn lời nói." }
+    "example": { "en": "He rarely brags, because actions speak louder than words.", "vi": "Anh ấy ít khi khoe khoang, vì việc làm có giá trị hơn lời nói." },
+    "category": "Wisdom & Life",
+    "level": "A2"
   },
   {
     "id": "pv-3",
     "en": "Better late than never.",
     "vi": "Muộn còn hơn không.",
     "meaning": "Bắt đầu hoặc làm điều đúng đắn dù hơi muộn vẫn tốt hơn là bỏ cuộc hoàn toàn.",
-    "example": { "en": "She started learning English at fifty—better late than never!", "vi": "Cô ấy bắt đầu học tiếng Anh ở tuổi năm mươi — muộn còn hơn không!" }
+    "example": { "en": "She started learning English at fifty—better late than never!", "vi": "Cô ấy bắt đầu học tiếng Anh ở tuổi năm mươi — muộn còn hơn không!" },
+    "category": "Time & Patience",
+    "level": "A2"
   },
   {
     "id": "pv-4",
     "en": "Where there is a will, there is a way.",
     "vi": "Có chí thì nên.",
     "meaning": "Khi có quyết tâm đủ lớn, bạn sẽ luôn tìm được con đường vượt qua khó khăn.",
-    "example": { "en": "She studied every night after work; where there is a will, there is a way.", "vi": "Cô ấy học mỗi tối sau giờ làm; có chí thì nên." }
+    "example": { "en": "She studied every night after work; where there is a will, there is a way.", "vi": "Cô ấy học mỗi tối sau giờ làm; có chí thì nên." },
+    "category": "Courage & Resilience",
+    "level": "A2+"
   },
   {
     "id": "pv-5",
     "en": "A friend in need is a friend indeed.",
     "vi": "Hoạn nạn mới biết bạn hiền.",
     "meaning": "Người ở bên giúp đỡ lúc bạn gặp khó khăn mới là người bạn chân thành.",
-    "example": { "en": "Minh helped me move house in the rain—a friend in need is a friend indeed.", "vi": "Minh giúp tôi chuyển nhà dưới trời mưa — hoạn nạn mới biết bạn hiền." }
+    "example": { "en": "Minh helped me move house in the rain—a friend in need is a friend indeed.", "vi": "Minh giúp tôi chuyển nhà dưới trời mưa — hoạn nạn mới biết bạn hiền." },
+    "category": "Friendship & Kindness",
+    "level": "A2+"
   },
   {
     "id": "pv-6",
     "en": "Haste makes waste.",
     "vi": "Dục tốc bất đạt.",
     "meaning": "Làm việc quá vội vàng hấp tấp dễ dẫn đến sai sót và mất thêm thời gian sửa chữa.",
-    "example": { "en": "Check your essay slowly before submitting; haste makes waste.", "vi": "Hãy kiểm tra bài luận từ tốn trước khi nộp; dục tốc bất đạt." }
+    "example": { "en": "Check your essay slowly before submitting; haste makes waste.", "vi": "Hãy kiểm tra bài luận từ tốn trước khi nộp; dục tốc bất đạt." },
+    "category": "Time & Patience",
+    "level": "A2+"
   },
   {
     "id": "pv-7",
     "en": "Early bird catches the worm.",
     "vi": "Trâu chậm uống nước đục (Ai dậy sớm sẽ nắm bắt cơ hội).",
     "meaning": "Người chủ động chuẩn bị và bắt đầu sớm thường giành được lợi thế.",
-    "example": { "en": "We arrived at the book fair at eight—the early bird catches the worm.", "vi": "Chúng tôi đến hội sách lúc 8 giờ — người đến sớm luôn có lợi thế." }
+    "example": { "en": "We arrived at the book fair at eight—the early bird catches the worm.", "vi": "Chúng tôi đến hội sách lúc 8 giờ — người đến sớm luôn có lợi thế." },
+    "category": "Work & Success",
+    "level": "B1"
   },
   {
     "id": "pv-8",
     "en": "Look before you leap.",
     "vi": "Uốn lưỡi bảy lần trước khi nói / Nghĩ kỹ trước khi làm.",
     "meaning": "Cân nhắc hậu quả cẩn thận trước khi đưa ra quyết định quan trọng.",
-    "example": { "en": "Read the whole contract carefully—always look before you leap.", "vi": "Hãy đọc kỹ toàn bộ hợp đồng — luôn cân nhắc kỹ trước khi hành động." }
+    "example": { "en": "Read the whole contract carefully—always look before you leap.", "vi": "Hãy đọc kỹ toàn bộ hợp đồng — luôn cân nhắc kỹ trước khi hành động." },
+    "category": "Wisdom & Life",
+    "level": "A2+"
   },
   {
     "id": "pv-9",
     "en": "Honesty is the best policy.",
     "vi": "Trung thực là thượng sách.",
     "meaning": "Sự chân thật luôn là cách ứng xử đúng đắn và bền vững nhất.",
-    "example": { "en": "Tell them what really happened; honesty is the best policy.", "vi": "Hãy kể cho họ sự thật; trung thực luôn là cách tốt nhất." }
+    "example": { "en": "Tell them what really happened; honesty is the best policy.", "vi": "Hãy kể cho họ sự thật; trung thực luôn là cách tốt nhất." },
+    "category": "Wisdom & Life",
+    "level": "A2+"
   },
   {
     "id": "pv-10",
     "en": "No pain, no gain.",
     "vi": "Có làm thì mới có ăn / Không có thành công nào thiếu nỗ lực.",
     "meaning": "Muốn gặt hái thành quả tốt đẹp thì phải chấp nhận rèn luyện vất vả.",
-    "example": { "en": "Training every morning is tough, but no pain, no gain.", "vi": "Tập luyện mỗi sáng khá vất vả, nhưng có rèn luyện mới có thành quả." }
+    "example": { "en": "Training every morning is tough, but no pain, no gain.", "vi": "Tập luyện mỗi sáng khá vất vả, nhưng có rèn luyện mới có thành quả." },
+    "category": "Work & Success",
+    "level": "A2"
   },
   {
     "id": "pv-11",
     "en": "Every cloud has a silver lining.",
     "vi": "Trong cái rủi có cái may.",
     "meaning": "Ngay cả trong tình huống khó khăn nhất vẫn ẩn chứa tia hy vọng tích cực.",
-    "example": { "en": "Missing that flight led me to meet an old friend—every cloud has a silver lining.", "vi": "Lỡ chuyến bay giúp tôi gặp lại bạn cũ — trong cái rủi có cái may." }
+    "example": { "en": "Missing that flight led me to meet an old friend—every cloud has a silver lining.", "vi": "Lỡ chuyến bay giúp tôi gặp lại bạn cũ — trong cái rủi có cái may." },
+    "category": "Happiness & Gratitude",
+    "level": "B1"
   },
   {
     "id": "pv-12",
     "en": "Rome was not built in a day.",
     "vi": "Thành La Mã không xây trong một ngày (Việc lớn cần thời gian).",
     "meaning": "Những thành tựu lớn lao đòi hỏi sự kiên nhẫn tích lũy qua nhiều ngày.",
-    "example": { "en": "Be patient with your English grammar; Rome was not built in a day.", "vi": "Hãy kiên nhẫn với ngữ pháp tiếng Anh; việc lớn cần thời gian." }
+    "example": { "en": "Be patient with your English grammar; Rome was not built in a day.", "vi": "Hãy kiên nhẫn với ngữ pháp tiếng Anh; việc lớn cần thời gian." },
+    "category": "Time & Patience",
+    "level": "A2+"
   },
   {
     "id": "pv-13",
     "en": "Don't judge a book by its cover.",
     "vi": "Đừng trông mặt mà bắt hình dong.",
     "meaning": "Không nên đánh giá giá trị của con người hay sự vật chỉ qua vẻ bề ngoài.",
-    "example": { "en": "That small café looks simple, yet its coffee is amazing—don't judge a book by its cover.", "vi": "Quán nhỏ trông giản dị mà cà phê rất ngon — đừng trông mặt mà bắt hình dong." }
+    "example": { "en": "That small café looks simple, yet its coffee is amazing—don't judge a book by its cover.", "vi": "Quán nhỏ trông giản dị mà cà phê rất ngon — đừng trông mặt mà bắt hình dong." },
+    "category": "Wisdom & Life",
+    "level": "A2+"
   },
   {
     "id": "pv-14",
     "en": "Two heads are better than one.",
     "vi": "Một cây làm chẳng nên non, ba cây chụm lại nên hòn núi cao.",
     "meaning": "Hai người cùng bàn bạc hợp sức sẽ tìm ra ý tưởng tốt hơn làm một mình.",
-    "example": { "en": "Let's solve this puzzle together; two heads are better than one.", "vi": "Hãy cùng giải câu đố này nhé; hợp sức sẽ nghĩ ra nhanh hơn." }
+    "example": { "en": "Let's solve this puzzle together; two heads are better than one.", "vi": "Hãy cùng giải câu đố này nhé; hợp sức sẽ nghĩ ra nhanh hơn." },
+    "category": "Friendship & Kindness",
+    "level": "A2"
   },
   {
     "id": "pv-15",
     "en": "Time heals all wounds.",
     "vi": "Thời gian sẽ chữa lành mọi vết thương.",
     "meaning": "Nỗi buồn hay mất mát rồi sẽ dần nguôi ngoai theo năm tháng.",
-    "example": { "en": "Give yourself room to rest; time heals all wounds.", "vi": "Hãy cho bản thân thời gian nghỉ ngơi; thời gian sẽ xoa dịu mọi thứ." }
+    "example": { "en": "Give yourself room to rest; time heals all wounds.", "vi": "Hãy cho bản thân thời gian nghỉ ngơi; thời gian sẽ xoa dịu mọi thứ." },
+    "category": "Time & Patience",
+    "level": "A2+"
   },
   {
     "id": "pv-16",
     "en": "Slow and steady wins the race.",
     "vi": "Chậm mà chắc sẽ thắng.",
     "meaning": "Sự bền bỉ, điềm tĩnh từng bước vượt qua người vội vàng nhưng thiếu kiên trì.",
-    "example": { "en": "Read two pages every day; slow and steady wins the race.", "vi": "Mỗi ngày đọc hai trang thôi; chậm mà chắc sẽ về đích." }
+    "example": { "en": "Read two pages every day; slow and steady wins the race.", "vi": "Mỗi ngày đọc hai trang thôi; chậm mà chắc sẽ về đích." },
+    "category": "Time & Patience",
+    "level": "A2+"
   },
   {
     "id": "pv-17",
     "en": "Make hay while the sun shines.",
     "vi": "Nhân lúc trời nắng thì phơi cỏ (Tận dụng thời cơ tốt).",
     "meaning": "Hãy nắm bắt cơ hội thuận lợi ngay khi điều kiện cho phép.",
-    "example": { "en": "While you have free time this summer, make hay while the sun shines and study.", "vi": "Nhân dịp hè đang rảnh, hãy tận dụng thời cơ để học tập." }
+    "example": { "en": "While you have free time this summer, make hay while the sun shines and study.", "vi": "Nhân dịp hè đang rảnh, hãy tận dụng thời cơ để học tập." },
+    "category": "Work & Success",
+    "level": "B1"
   },
   {
     "id": "pv-18",
     "en": "A stitch in time saves nine.",
     "vi": "Phòng bệnh hơn chữa bệnh / Sửa sớm đỡ tốn công về sau.",
     "meaning": "Xử lý vấn đề nhỏ ngay từ đầu sẽ tránh được rắc rối lớn về sau.",
-    "example": { "en": "Fix that leaky roof before the rainy season—a stitch in time saves nine.", "vi": "Hãy sửa mái nhà dột trước mùa mưa — xử lý sớm đỡ tốn công sau này." }
+    "example": { "en": "Fix that leaky roof before the rainy season—a stitch in time saves nine.", "vi": "Hãy sửa mái nhà dột trước mùa mưa — xử lý sớm đỡ tốn công sau này." },
+    "category": "Work & Success",
+    "level": "B2"
   },
   {
     "id": "pv-19",
     "en": "Silence is golden.",
     "vi": "Im lặng là vàng.",
     "meaning": "Đôi khi giữ im lặng và lắng nghe khôn ngoan hơn việc nói quá nhiều.",
-    "example": { "en": "When people are angry, sometimes silence is golden.", "vi": "Khi mọi người đang nóng giận, đôi khi im lặng là vàng." }
+    "example": { "en": "When people are angry, sometimes silence is golden.", "vi": "Khi mọi người đang nóng giận, đôi khi im lặng là vàng." },
+    "category": "Wisdom & Life",
+    "level": "A2"
   },
   {
     "id": "pv-20",
     "en": "You reap what you sow.",
     "vi": "Gieo nhân nào gặt quả nấy.",
     "meaning": "Kết quả nhận được trong tương lai phản ánh chính những hành động bạn làm hôm nay.",
-    "example": { "en": "Help others sincerely, for you reap what you sow.", "vi": "Hãy giúp đỡ mọi người chân thành, vì gieo nhân nào gặt quả nấy." }
+    "example": { "en": "Help others sincerely, for you reap what you sow.", "vi": "Hãy giúp đỡ mọi người chân thành, vì gieo nhân nào gặt quả nấy." },
+    "category": "Wisdom & Life",
+    "level": "B1"
   },
   {
     "id": "pv-21",
     "en": "Easy come, easy go.",
     "vi": "Dễ đến thì cũng dễ đi.",
     "meaning": "Thứ gì có được quá dễ dàng mà không trải qua công sức thường khó giữ bền.",
-    "example": { "en": "He spent the bonus in one weekend—easy come, easy go.", "vi": "Anh ấy tiêu hết tiền thưởng chỉ trong một cuối tuần — dễ đến dễ đi." }
+    "example": { "en": "He spent the bonus in one weekend—easy come, easy go.", "vi": "Anh ấy tiêu hết tiền thưởng chỉ trong một cuối tuần — dễ đến dễ đi." },
+    "category": "Work & Success",
+    "level": "A2+"
   },
   {
     "id": "pv-22",
     "en": "Absence makes the heart grow fonder.",
     "vi": "Xa mặt thì càng thêm nhớ.",
     "meaning": "Khoảng cách giúp ta nhận ra giá trị và tình cảm dành cho người thân yêu.",
-    "example": { "en": "Living abroad taught me that absence makes the heart grow fonder.", "vi": "Sống xa nhà giúp tôi hiểu xa cách càng khiến ta thương nhớ nhiều hơn." }
+    "example": { "en": "Living abroad taught me that absence makes the heart grow fonder.", "vi": "Sống xa nhà giúp tôi hiểu xa cách càng khiến ta thương nhớ nhiều hơn." },
+    "category": "Love & Relationships",
+    "level": "B1"
   },
   {
     "id": "pv-23",
     "en": "Still waters run deep.",
     "vi": "Tẩm ngẩm tầm ngầm / Nước lặng là nước sâu.",
     "meaning": "Người trầm tính, ít nói thường có nội tâm sâu sắc và hiểu biết rộng.",
-    "example": { "en": "Nam rarely speaks in meetings, yet his ideas are brilliant—still waters run deep.", "vi": "Nam ít nói trong cuộc họp nhưng ý tưởng rất sắc bén — nước lặng là nước sâu." }
+    "example": { "en": "Nam rarely speaks in meetings, yet his ideas are brilliant—still waters run deep.", "vi": "Nam ít nói trong cuộc họp nhưng ý tưởng rất sắc bén — nước lặng là nước sâu." },
+    "category": "Wisdom & Life",
+    "level": "B2"
   },
   {
     "id": "pv-24",
     "en": "Blood is thicker than water.",
     "vi": "Một giọt máu đào hơn ao nước lã.",
     "meaning": "Tình cảm gia đình ruột thịt luôn bền chặt và sâu nặng.",
-    "example": { "en": "They always support each other during hard times; blood is thicker than water.", "vi": "Họ luôn nâng đỡ nhau lúc khó khăn; một giọt máu đào hơn ao nước lã." }
+    "example": { "en": "They always support each other during hard times; blood is thicker than water.", "vi": "Họ luôn nâng đỡ nhau lúc khó khăn; một giọt máu đào hơn ao nước lã." },
+    "category": "Love & Relationships",
+    "level": "B1"
   },
   {
     "id": "pv-25",
     "en": "Birds of a feather flock together.",
     "vi": "Ngưu tầm ngưu, mã tầm mã / Nồi nào úp vung nấy.",
     "meaning": "Những người có cùng sở thích, tính cách thường tìm đến và gắn bó với nhau.",
-    "example": { "en": "All of them love classical music—birds of a feather flock together.", "vi": "Tất cả họ đều yêu nhạc cổ điển — người cùng sở thích hay tụ họp với nhau." }
+    "example": { "en": "All of them love classical music—birds of a feather flock together.", "vi": "Tất cả họ đều yêu nhạc cổ điển — người cùng sở thích hay tụ họp với nhau." },
+    "category": "Friendship & Kindness",
+    "level": "B1"
   },
   {
     "id": "pv-26",
     "en": "When in Rome, do as the Romans do.",
     "vi": "Nhập gia tùy tục.",
     "meaning": "Khi đến một vùng đất mới, hãy tôn trọng và hòa nhập với phong tục nơi đó.",
-    "example": { "en": "We tried local dishes and customs on our trip—when in Rome, do as the Romans do.", "vi": "Chúng tôi thử món ăn và phong tục địa phương — nhập gia tùy tục." }
+    "example": { "en": "We tried local dishes and customs on our trip—when in Rome, do as the Romans do.", "vi": "Chúng tôi thử món ăn và phong tục địa phương — nhập gia tùy tục." },
+    "category": "Wisdom & Life",
+    "level": "B1"
   },
   {
     "id": "pv-27",
     "en": "Necessity is the mother of invention.",
     "vi": "Cái khó ló cái khôn.",
     "meaning": "Khi đối mặt với thiếu thốn hoặc thử thách, con người sẽ nghĩ ra sáng kiến mới.",
-    "example": { "en": "Without a projector, she drew clear charts on the board—necessity is the mother of invention.", "vi": "Không có máy chiếu, cô ấy vẽ sơ đồ rõ nét lên bảng — cái khó ló cái khôn." }
+    "example": { "en": "Without a projector, she drew clear charts on the board—necessity is the mother of invention.", "vi": "Không có máy chiếu, cô ấy vẽ sơ đồ rõ nét lên bảng — cái khó ló cái khôn." },
+    "category": "Creativity & Thinking",
+    "level": "B2"
   },
   {
     "id": "pv-28",
     "en": "Don't count your chickens before they hatch.",
     "vi": "Chưa đỗ ông nghè đã đe hàng tổng.",
     "meaning": "Đừng vội ăn mừng hay lên kế hoạch dựa trên kết quả chưa chắc chắn.",
-    "example": { "en": "Wait for the official result first; don't count your chickens before they hatch.", "vi": "Hãy đợi kết quả chính thức trước đã; đừng vội mừng quá sớm." }
+    "example": { "en": "Wait for the official result first; don't count your chickens before they hatch.", "vi": "Hãy đợi kết quả chính thức trước đã; đừng vội mừng quá sớm." },
+    "category": "Time & Patience",
+    "level": "B1"
   },
   {
     "id": "pv-29",
     "en": "A rolling stone gathers no moss.",
     "vi": "Năng đi thì không gỉ / Thay đổi liên tục khó tích lũy bền vững.",
     "meaning": "Người không chịu dừng chân một chỗ khó tích lũy được thành quả lâu dài (hoặc luôn năng động để không trì trệ).",
-    "example": { "en": "Stick to one learning method for a month; a rolling stone gathers no moss.", "vi": "Hãy kiên trì với một phương pháp học trong một tháng xem sao." }
+    "example": { "en": "Stick to one learning method for a month; a rolling stone gathers no moss.", "vi": "Hãy kiên trì với một phương pháp học trong một tháng xem sao." },
+    "category": "Work & Success",
+    "level": "B2"
   },
   {
     "id": "pv-30",
     "en": "A picture is worth a thousand words.",
     "vi": "Trăm nghe không bằng một thấy.",
     "meaning": "Một hình ảnh trực quan có thể truyền tải thông điệp rõ ràng hơn rất nhiều lời giải thích.",
-    "example": { "en": "Show them the diagram directly; a picture is worth a thousand words.", "vi": "Hãy cho họ xem thẳng sơ đồ; trăm nghe không bằng một thấy." }
+    "example": { "en": "Show them the diagram directly; a picture is worth a thousand words.", "vi": "Hãy cho họ xem thẳng sơ đồ; trăm nghe không bằng một thấy." },
+    "category": "Creativity & Thinking",
+    "level": "A2+"
   }
 ]
