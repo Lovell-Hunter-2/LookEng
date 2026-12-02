@@ -14,9 +14,19 @@ import {
 import { ClickableEnglishText } from '../components/ClickableEnglishText';
 import { DictionaryResult } from '../components/DictionaryResult';
 import { LearningHeatmapCard } from '../components/LearningHeatmapCard';
+import { OfflineDictionaryHomeHint } from '../components/OfflineDictionaryDiscoverability';
 import { STATIC_QUOTES } from '../data/expressions';
 import { db, markModuleItemLearned } from '../services/db';
 import { recordLearningActivity } from '../services/learningActivity';
+import {
+  OFFLINE_PACKS_UPDATED_EVENT,
+  buildHomeDiscoverabilityModel,
+  getOfflineDiscoverabilityDismissed,
+  offlineDictionaryEngine,
+  readOfflineDiscoverabilitySnapshot,
+  setOfflineDiscoverabilityDismissed,
+  type OfflineDiscoverabilitySnapshot,
+} from '../services/offlineDictionary';
 import { QUOTE_CATEGORY_VI_MAP, getDailyQuote } from '../services/quotes';
 import { detectInputType } from '../services/smartDictionary';
 import { buildLocalTranslationMap } from '../services/storyPopoverUtils';
@@ -61,7 +71,14 @@ export function HomePage() {
   const [dueCount, setDueCount] = useState(0);
   const [favCount, setFavCount] = useState(0);
   const [dailyQuoteLearned, setDailyQuoteLearned] = useState(false);
+  const isOnline = useApp((s) => s.isOnline);
   const pushToast = useApp((s) => s.pushToast);
+
+  const [discoverabilitySnapshot, setDiscoverabilitySnapshot] =
+    useState<OfflineDiscoverabilitySnapshot | null>(null);
+  const [discoverabilityDismissed, setDiscoverabilityDismissed] = useState<boolean>(() =>
+    getOfflineDiscoverabilityDismissed()
+  );
 
   const inputRef = useRef<HTMLInputElement>(null);
   const dropdownRef = useRef<HTMLDivElement>(null);
@@ -82,6 +99,36 @@ export function HomePage() {
   useEffect(() => {
     void loadWordIndex();
   }, []);
+
+  useEffect(() => {
+    let cancelled = false;
+    const syncDiscoverability = async () => {
+      try {
+        const snap = await readOfflineDiscoverabilitySnapshot(offlineDictionaryEngine);
+        if (!cancelled) {
+          setDiscoverabilitySnapshot(snap);
+        }
+      } catch {
+        // Ignore non-fatal local read errors
+      }
+      if (!cancelled) {
+        setDiscoverabilityDismissed(getOfflineDiscoverabilityDismissed());
+      }
+    };
+
+    void syncDiscoverability();
+
+    const handleRefresh = () => {
+      void syncDiscoverability();
+    };
+    window.addEventListener('focus', handleRefresh);
+    window.addEventListener(OFFLINE_PACKS_UPDATED_EVENT, handleRefresh);
+    return () => {
+      cancelled = true;
+      window.removeEventListener('focus', handleRefresh);
+      window.removeEventListener(OFFLINE_PACKS_UPDATED_EVENT, handleRefresh);
+    };
+  }, [isOnline, activeWord]);
 
   useEffect(() => {
     const q = searchParams.get('q') || '';
@@ -380,6 +427,21 @@ export function HomePage() {
             Dịch đoạn văn
           </button>
         </div>
+
+        {!activeWord && (
+          <OfflineDictionaryHomeHint
+            model={buildHomeDiscoverabilityModel({
+              snapshot: discoverabilitySnapshot,
+              isOnline,
+              dismissed: discoverabilityDismissed,
+            })}
+            isOnline={isOnline}
+            onDismiss={() => {
+              const next = setOfflineDiscoverabilityDismissed(true);
+              setDiscoverabilityDismissed(next);
+            }}
+          />
+        )}
       </section>
 
       {/* Results or Empty State */}
@@ -389,6 +451,8 @@ export function HomePage() {
             word={activeWord}
             mode={lastDictTab}
             onSearchWord={(w) => executeSearch(w)}
+            showOfflineDiscoverability
+            onDiscoverabilityDismissChange={setDiscoverabilityDismissed}
           />
         </section>
       ) : (

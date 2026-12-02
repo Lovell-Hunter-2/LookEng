@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "lookeng-dict-remediation-staging-4c2.v1",
+  "createdAt": "2026-12-02T17:00:06.600Z",
+  "mode": "isolated_staging_no_prod_mutation",
+  "baselineLocks": {
+    "datasetVersion": "4B0.1.0-clean-core",
+    "packsManifestPath": "public/dict-pack/packs-manifest.json",
+    "packsManifestSha256": "593e3029fcdc730a040f6a23c4e4c6b8028a7bef23b0cce4cabd17ed74049537",
+    "shardManifestPath": "public/dict-pack/shard-manifest.json",
+    "shardManifestSha256": "341c4edaaf9f7f4426fdb306c626573aa0fc71955a5cd0627e7949a57977fcc2"
+  },
+  "stagingOutput": {
+    "datasetVersion": "4C2.0.0-staged-remediation",
+    "packVersion": "4C2.0",
+    "stagingPacksManifestPath": "data-sources/dictionary-quality-audit/staging/staging-packs-manifest.json",
+    "stagingPacksManifestSha256": "6c55dfdf276beaeb1205714202587a19637fd45c82c458d1628b988ff320dc1d",
+    "stagedShardCount": 287
+  },
+  "appliedTransformations": {
+    "phaseB_exactInflectionDeduplications": 12985,
+    "phaseB_variantNormFixes": 1,
+    "phaseC_verifiedContentFixes": 4
+  },
+  "deferredForExpertReview": {
+    "manualReviewBacklogCount": 1681,
+    "backlogByCategory": {
+      "self_echo_meaning_vi": 786,
+      "thi05_unaccented_vietnamese": 649,
+      "pos_parenthetical_mismatch": 1,
+      "missing_pos_untagged": 1,
+      "ambiguous_or_truncated_paren": 3,
+      "mixed_english_usage_note": 1,
+      "unaccented_or_untranslated_non_thi05": 3,
+      "case_collision_same_pos": 44,
+      "inflection_distinct_pos_overlap": 193
+    },
+    "lowConfidenceSensesKeptUntouched": 32327
+  },
+  "artifacts": {
+    "stagingPacksManifest": {
+      "path": "data-sources/dictionary-quality-audit/staging/staging-packs-manifest.json",
+      "sha256": "6c55dfdf276beaeb1205714202587a19637fd45c82c458d1628b988ff320dc1d"
+    },
+    "correctionsContent": {
+      "path": "data-sources/dictionary-quality-audit/staging/corrections-content.jsonl",
+      "sha256": "8b9154dd894c986808598a1a86d0a83409f0b2aff70f4ef864955e72c54abdce",
+      "recordCount": 4
+    },
+    "correctionsInflections": {
+      "path": "data-sources/dictionary-quality-audit/staging/corrections-inflections.jsonl",
+      "sha256": "1f2b9b3be7e5abb5f37a8b3b39dab15093429b87113ece3bf62f79db67612297",
+      "recordCount": 12986
+    },
+    "reviewBacklog": {
+      "path": "data-sources/dictionary-quality-audit/staging/review-backlog.jsonl",
+      "sha256": "c3a32c34ff3ca2908a51434c920c4b6a43e8eca03ae2125d6bd3501e06159191",
+      "recordCount": 1681
+    },
+    "broadLookupAudit": {
+      "path": "data-sources/dictionary-quality-audit/staging/broad-lookup-audit.jsonl",
+      "sha256": "a02a6bb573c7e9e1fd244151e26132f0564a12292bc2bc5d84935ab85ae8b3aa",
+      "recordCount": 472
+    },
+    "beforeAfterMetrics": {
+      "path": "data-sources/dictionary-quality-audit/staging/BEFORE_AFTER_METRICS.json",
+      "sha256": "fe51896bc785e15e8a6bc589767d0b1cb3ec6e380da035abc819ac2b56a7b6df"
+    }
+  },
+  "rollback": {
+    "validateCommand": "npx --yes tsx scripts/dictionary-remediation/validate_staging_remediation.ts",
+    "verifyRollbackCommand": "npx --yes tsx scripts/dictionary-remediation/rollback_staging.ts --verify",
+    "cleanStagingCommand": "npx --yes tsx scripts/dictionary-remediation/rollback_staging.ts --clean",
+    "notes": "Production public/dict-pack/ was never modified. Both corrections-content.jsonl and corrections-inflections.jsonl embed full pre-change original records so every staged mutation is deterministically reversible."
+  }
+}

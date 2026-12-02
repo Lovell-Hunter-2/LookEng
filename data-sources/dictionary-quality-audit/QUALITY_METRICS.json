@@ -1,0 +1,567 @@
+{
+  "auditMetadata": {
+    "auditPhase": "Phase 4C-1",
+    "mode": "read_only",
+    "auditedAt": "2026-12-02T16:42:51.509Z",
+    "datasetVersion": "4B0.1.0-clean-core",
+    "packVersion": "4B3B.1.0",
+    "packsManifestSchemaVersion": "lookeng-offline-packs-4b3b.v1",
+    "shardManifestSchemaVersion": "lookeng-offline-pack-4b0.v1",
+    "packsManifestSha256": "593e3029fcdc730a040f6a23c4e4c6b8028a7bef23b0cce4cabd17ed74049537",
+    "shardManifestSha256": "341c4edaaf9f7f4426fdb306c626573aa0fc71955a5cd0627e7949a57977fcc2"
+  },
+  "totals": {
+    "basePacks": 4,
+    "totalPackShards": 287,
+    "prefixManifestShards": 262,
+    "totalEntries": 160234,
+    "lexicalEntries": 160233,
+    "attributionMetaEntries": 1,
+    "uniqueNormalizedHeadwords": 151262,
+    "totalSenses": 189091,
+    "uniqueSenseIds": 189091,
+    "totalInflections": 212543,
+    "uniqueInflectionIds": 212543,
+    "prefixManifestEntriesTotal": 160234,
+    "prefixManifestInflectionsTotal": 212543,
+    "prefixManifestMatchesPackTotals": true,
+    "packManifestStatMismatches": 0
+  },
+  "groupA_structuralIntegrity": {
+    "shardIntegrityFailures": 0,
+    "jsonParseErrors": 0,
+    "missingEntryRequiredFields": 0,
+    "duplicateEntryIds": 0,
+    "duplicateSenseIds": 0,
+    "duplicateInflectionIds": 0,
+    "normalizedHeadwordMismatches": 0,
+    "zeroSenseLexicalEntries": 0,
+    "entriesWithBothMeaningAndDefEmpty": 0,
+    "nullPosEntries": 2,
+    "nullPosLexicalEntries": 1,
+    "invalidPosValues": 0,
+    "unresolvedProvenanceEntries": 0,
+    "invalidLegalHoldEntries": 0,
+    "invalidLicenseEntries": 0,
+    "entriesWithDefinitionEn": 160194,
+    "sensesWithDefinitionEn": 189050,
+    "entriesWithIpa": 92962,
+    "entriesWithSyntheticG2p": 0,
+    "entriesWithExamples": 0,
+    "totalExamplesCount": 0
+  },
+  "groupB_duplicatesAndNormalization": {
+    "normHeadwordWithMultipleEntries": 8133,
+    "normHeadwordCaseCollisions": 675,
+    "normHeadwordDistinctPosOnly": 7458,
+    "normHeadwordSamePosDuplicateGroups": 44,
+    "normHeadwordSamePosExtraEntries": 44,
+    "crossPackNormalizedHeadwordOverlaps": 43,
+    "routingKeyCollisionGroups": 2103,
+    "routingKeyCollidingTerms": 4436,
+    "multiSpaceOrEdgeSpaceHeadwords": 0,
+    "nonAsciiOrWhitespaceTrimIssues": 0,
+    "punctuationOrSymbolOnlyHeadwords": 8,
+    "smartQuoteHeadwords": 0,
+    "nonAsciiHeadwords": 201,
+    "sampleCaseCollisions": [
+      {
+        "norm": "ad",
+        "forms": [
+          "AD",
+          "ad"
+        ]
+      },
+      {
+        "norm": "adam",
+        "forms": [
+          "Adam",
+          "adam"
+        ]
+      },
+      {
+        "norm": "adrian",
+        "forms": [
+          "Adrian",
+          "adrian"
+        ]
+      },
+      {
+        "norm": "advent",
+        "forms": [
+          "Advent",
+          "advent"
+        ]
+      },
+      {
+        "norm": "africa",
+        "forms": [
+          "Africa",
+          "africa"
+        ]
+      },
+      {
+        "norm": "afrikaans",
+        "forms": [
+          "Afrikaans",
+          "afrikaans"
+        ]
+      },
+      {
+        "norm": "albanian",
+        "forms": [
+          "Albanian",
+          "albanian"
+        ]
+      },
+      {
+        "norm": "alexander",
+        "forms": [
+          "Alexander",
+          "alexander"
+        ]
+      },
+      {
+        "norm": "algeria",
+        "forms": [
+          "Algeria",
+          "algeria"
+        ]
+      },
+      {
+        "norm": "algerian",
+        "forms": [
+          "Algerian",
+          "algerian"
+        ]
+      },
+      {
+        "norm": "allies",
+        "forms": [
+          "Allies",
+          "allies"
+        ]
+      },
+      {
+        "norm": "amazon",
+        "forms": [
+          "Amazon",
+          "amazon"
+        ]
+      },
+      {
+        "norm": "ambrose",
+        "forms": [
+          "Ambrose",
+          "ambrose"
+        ]
+      },
+      {
+        "norm": "analects",
+        "forms": [
+          "Analects",
+          "analects"
+        ]
+      },
+      {
+        "norm": "android",
+        "forms": [
+          "Android",
+          "android"
+        ]
+      }
+    ],
+    "sampleSamePosDuplicateGroups": [
+      {
+        "key": "apostle::noun",
+        "ids": [
+          "le4a:entry:e6bc20354db4fbee",
+          "le4a:entry:a695e4f208ee1d0b"
+        ]
+      },
+      {
+        "key": "buddha::noun",
+        "ids": [
+          "le4a:entry:69de46dfe1c510b4",
+          "le4a:entry:f26dcf952975e0f8"
+        ]
+      },
+      {
+        "key": "chinese::noun",
+        "ids": [
+          "le4a:entry:4413d55534873e61",
+          "le4a:entry:2682146cb73782ca"
+        ]
+      },
+      {
+        "key": "croatian::noun",
+        "ids": [
+          "le4a:entry:03709c1f82baa237",
+          "le4a:entry:42e324afa94e732c"
+        ]
+      },
+      {
+        "key": "czech::noun",
+        "ids": [
+          "le4a:entry:1ad1a3b24b38058a",
+          "le4a:entry:22a3c573f01d1613"
+        ]
+      },
+      {
+        "key": "doctor::noun",
+        "ids": [
+          "le4a:entry:484863886542b108",
+          "le4a:entry:bff9d1c644647162"
+        ]
+      },
+      {
+        "key": "egyptian::noun",
+        "ids": [
+          "le4a:entry:8b00dac9cad50322",
+          "le4a:entry:3caba479bbb57250"
+        ]
+      },
+      {
+        "key": "elector::noun",
+        "ids": [
+          "le4a:entry:db42d1ac8db83565",
+          "le4a:entry:38621bebe05769c6"
+        ]
+      },
+      {
+        "key": "english::noun",
+        "ids": [
+          "le4a:entry:14515bf5298cd642",
+          "le4a:entry:3f005cab57fceab7"
+        ]
+      },
+      {
+        "key": "filipino::noun",
+        "ids": [
+          "le4a:entry:2810fc89228b9ef1",
+          "le4a:entry:96b9a67d969587c5"
+        ]
+      },
+      {
+        "key": "french::noun",
+        "ids": [
+          "le4a:entry:a8eadc2c660001bb",
+          "le4a:entry:845066d7fcc4d39b"
+        ]
+      },
+      {
+        "key": "georgian::noun",
+        "ids": [
+          "le4a:entry:081d20cf8563bb0d",
+          "le4a:entry:e42938fa1a8eda2b"
+        ]
+      },
+      {
+        "key": "gin::noun",
+        "ids": [
+          "le4a:entry:55574cb2d329d7ac",
+          "le4a:entry:d10bb82d6c2b77dc"
+        ]
+      },
+      {
+        "key": "greek::noun",
+        "ids": [
+          "le4a:entry:6e601c9dee8313b5",
+          "le4a:entry:a1eb356f3293913e"
+        ]
+      },
+      {
+        "key": "gypsy::noun",
+        "ids": [
+          "le4a:entry:87f3fbe62dac0ae9",
+          "le4a:entry:0e6e311de012a045"
+        ]
+      }
+    ]
+  },
+  "groupC_meaningAndPosQuality": {
+    "emptyMeaningViSenses": 0,
+    "emptyMeaningViWithDefEnSenses": 0,
+    "emptyMeaningViAndDefEnSenses": 0,
+    "shortMeaningViSenses": 310,
+    "selfEchoMeaningSenses": 786,
+    "duplicateSensesWithinEntry": 0,
+    "englishInMeaningViSenses": 272,
+    "unaccentedViFlagEntries": 639,
+    "unaccentedViFlagSenses": 649,
+    "posParentheticalMismatchSenses": 1,
+    "crossSourcePosDisagreementEntries": 883,
+    "htmlTagInTextSenses": 0,
+    "controlCharInTextSenses": 0,
+    "mojibakeInTextSenses": 0,
+    "brailleInTextSenses": 0,
+    "unbalancedParensSenses": 6,
+    "ellipsisTruncatedSenses": 6,
+    "ipaConflictEntries": 7458,
+    "posDistribution": {
+      "noun": 119363,
+      "adjective": 21477,
+      "verb": 11799,
+      "adverb": 4526,
+      "proper_noun": 2312,
+      "phrase": 318,
+      "interjection": 130,
+      "preposition": 74,
+      "numeral": 59,
+      "prefix": 44,
+      "pronoun": 38,
+      "conjunction": 34,
+      "determiner": 29,
+      "suffix": 24,
+      "particle": 5,
+      "null": 2
+    },
+    "entryQualityFlags": {
+      "THI-02_LLM_HIGH_CONFIDENCE": 78769,
+      "THI-02_LLM_MEDIUM_CONFIDENCE": 34804,
+      "THI-02_LLM_LOW_CONFIDENCE": 31645,
+      "KOR-06_LOCAL_COMMIT_NOT_OFFICIAL_RELEASE": 17659,
+      "THI-01_UNALIGNED_GLOSS_EN": 13037,
+      "MRG-01_IPA_DIALECT_OR_VARIANT_CONFLICT": 7458,
+      "KOR-01_CASE_COLLISION_PRESERVED": 1480,
+      "MRG-02_POS_PROMOTED_PROPER_NOUN": 883,
+      "MRG-04_CROSS_SOURCE_POS_DISAGREEMENT": 883,
+      "THI-05_UNACCENTED_VIETNAMESE": 639,
+      "KOR-02_SELF_ECHO_WITH_DEF": 427,
+      "THI-04_SELF_ECHO_WITH_DEF": 406,
+      "KOR-05_UNTAGGED_POS": 1,
+      "THI-06_ATTRIBUTION_META_RECORD": 1
+    },
+    "senseQualityFlags": {
+      "THI-02_LLM_HIGH_CONFIDENCE": 97077,
+      "THI-02_LLM_MEDIUM_CONFIDENCE": 40843,
+      "THI-02_LLM_LOW_CONFIDENCE": 32327,
+      "THI-01_UNALIGNED_GLOSS_EN": 21157,
+      "KOR-06_LOCAL_COMMIT_NOT_OFFICIAL_RELEASE": 19189,
+      "MRG-02_POS_PROMOTED_PROPER_NOUN": 1569,
+      "THI-05_UNACCENTED_VIETNAMESE": 649,
+      "KOR-02_SELF_ECHO_WITH_DEF": 427,
+      "THI-04_SELF_ECHO_WITH_DEF": 406,
+      "KOR-05_UNTAGGED_POS": 1,
+      "THI-06_ATTRIBUTION_META_RECORD": 1
+    }
+  },
+  "groupD_inflectionQuality": {
+    "canonicalInflections": 166032,
+    "broadLookupInflections": 46511,
+    "uniqueVariantsCanonical": 143654,
+    "uniqueVariantsBroad": 39779,
+    "brokenInflectionEntryRefs": 0,
+    "mismatchedInflectionLemma": 0,
+    "mismatchedVariantNorm": 1,
+    "mismatchedLemmaNorm": 0,
+    "selfMappingInflections": 0,
+    "exactDuplicateInflections": 12985,
+    "sameVariantSameEntryDuplicates": 13178,
+    "invalidInflectionLegalHold": 0,
+    "invalidInflectionRepo": 0,
+    "brailleInInflectionVariant": 0,
+    "canonicalVariantsWithOver5Lemmas": 0,
+    "canonicalVariantsAlsoInHeadwords": 5525,
+    "broadVariantsWithOver5Lemmas": 43,
+    "broadVariantsShieldedByExistingHeadword": 3572,
+    "broadVariantsExposedToInflectionFallback": 36207,
+    "maxBroadFanoutVariant": "a.",
+    "maxBroadFanoutCount": 39,
+    "variantTypeCounts": {
+      "regular_or_irregular_inflection": 148208,
+      "rule_overgenerated": 37909,
+      "shared_inflection": 17824,
+      "archaic_or_dialectal": 6953,
+      "multiword_alias": 888,
+      "non_ascii_variant": 761
+    }
+  },
+  "groupE_sourceAttributionAndProvenance": {
+    "sourceBreakdown": {
+      "thichhocOnly": 142575,
+      "koreaderOnly": 5013,
+      "bothSources": 12646,
+      "otherOrEmpty": 0
+    },
+    "missingEntrySourceRefs": 0,
+    "missingSenseSourceRefs": 0,
+    "skypediacodeLeaks": 0,
+    "invalidSourceRefRepo": 0,
+    "entryVsSenseRepoMismatch": 0,
+    "pronRepoMismatch": 0,
+    "emptyConfidenceProvenance": 0,
+    "packAttributionExcessSources": 0,
+    "packAttributionAudit": [
+      {
+        "packId": "core-single-word",
+        "declaredSources": [
+          "koreader-en-vi",
+          "thichhoc-dict"
+        ],
+        "actualReposInShards": [
+          "koreader-en-vi",
+          "thichhoc-dict"
+        ],
+        "excessDeclaredSources": [],
+        "missingDeclaredSources": []
+      },
+      {
+        "packId": "phrasal-verbs-open",
+        "declaredSources": [
+          "koreader-en-vi",
+          "thichhoc-dict"
+        ],
+        "actualReposInShards": [
+          "koreader-en-vi",
+          "thichhoc-dict"
+        ],
+        "excessDeclaredSources": [],
+        "missingDeclaredSources": []
+      },
+      {
+        "packId": "expressions-koreader",
+        "declaredSources": [
+          "koreader-en-vi"
+        ],
+        "actualReposInShards": [
+          "koreader-en-vi"
+        ],
+        "excessDeclaredSources": [],
+        "missingDeclaredSources": []
+      },
+      {
+        "packId": "extended-multiword",
+        "declaredSources": [
+          "koreader-en-vi",
+          "thichhoc-dict"
+        ],
+        "actualReposInShards": [
+          "koreader-en-vi",
+          "thichhoc-dict"
+        ],
+        "excessDeclaredSources": [],
+        "missingDeclaredSources": []
+      }
+    ]
+  },
+  "groupF_multiwordEntries": {
+    "singleWordEntries": 93264,
+    "multiwordEntries": 66969,
+    "multiwordHyphenatedSingleTokens": 5625,
+    "multiwordTaxonomicNoun": 5578,
+    "multiwordEncyclopedicNumeric": 25,
+    "multiwordPhrasalStrictParticle": 1948,
+    "multiwordVerbOther": 1053,
+    "koreaderPhraseContractionsOrAbbr": 63,
+    "koreaderPhraseSentenceOrProverb": 87,
+    "koreaderPhraseOther": 164,
+    "multiwordByPack": {
+      "extended-multiword": 64517,
+      "phrasal-verbs-open": 2138,
+      "expressions-koreader": 314
+    },
+    "multiwordByPos": {
+      "noun": 61440,
+      "verb": 3001,
+      "proper_noun": 835,
+      "adverb": 732,
+      "adjective": 545,
+      "phrase": 314,
+      "interjection": 43,
+      "preposition": 26,
+      "conjunction": 13,
+      "pronoun": 9,
+      "numeral": 9,
+      "determiner": 2
+    },
+    "multiwordByWordCount": {
+      "2": 56468,
+      "3": 8268,
+      "4": 1636,
+      "5": 367,
+      "6": 117,
+      "7": 56,
+      "8": 36,
+      "9": 14,
+      "10": 3,
+      "11": 3,
+      "24": 1
+    }
+  },
+  "packDeclaredVsAudited": {
+    "core-single-word": {
+      "declared": {
+        "entries": 93261,
+        "senses": 119429,
+        "inflections": 132838,
+        "shards": 167
+      },
+      "audited": {
+        "entries": 93261,
+        "senses": 119429,
+        "inflections": 132838,
+        "shards": 167
+      },
+      "exactMatch": true
+    },
+    "phrasal-verbs-open": {
+      "declared": {
+        "entries": 2138,
+        "senses": 3039,
+        "inflections": 7204,
+        "shards": 6
+      },
+      "audited": {
+        "entries": 2138,
+        "senses": 3039,
+        "inflections": 7204,
+        "shards": 6
+      },
+      "exactMatch": true
+    },
+    "expressions-koreader": {
+      "declared": {
+        "entries": 318,
+        "senses": 324,
+        "inflections": 353,
+        "shards": 2
+      },
+      "audited": {
+        "entries": 318,
+        "senses": 324,
+        "inflections": 353,
+        "shards": 2
+      },
+      "exactMatch": true
+    },
+    "extended-multiword": {
+      "declared": {
+        "entries": 64517,
+        "senses": 66299,
+        "inflections": 72148,
+        "shards": 112
+      },
+      "audited": {
+        "entries": 64517,
+        "senses": 66299,
+        "inflections": 72148,
+        "shards": 112
+      },
+      "exactMatch": true
+    }
+  },
+  "issueSampleCounts": {
+    "duplicate_inflection_tuple": 12985,
+    "routing_key_punctuation_collision": 2103,
+    "broad_lookup_short_variant_noise": 1430,
+    "self_echo_meaning_vi": 786,
+    "very_short_meaning_vi": 310,
+    "english_text_in_meaning_vi": 272,
+    "case_collision_same_pos": 44,
+    "unbalanced_parens_or_brackets": 6,
+    "pos_parenthetical_mismatch": 1,
+    "null_part_of_speech": 1,
+    "inflection_variant_norm_mismatch": 1
+  }
+}

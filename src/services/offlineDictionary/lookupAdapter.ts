@@ -20,6 +20,10 @@ import {
   type SmartLookupResult,
   type TranslateTextsFn,
 } from '../smartDictionary';
+import {
+  evaluateBroadLookupMatches,
+  isPlaceholderMeaningVi,
+} from './broadLookupSafety';
 import { offlineDictionaryEngine, type OfflineDictionaryEngine } from './engine';
 import {
   enforceOfflineCacheLimit,
@@ -29,6 +33,7 @@ import {
 } from './preferences';
 import type {
   OfflineCanonicalEntry,
+  OfflineInflectionQualityTier,
   OfflineSourceRepoKey,
 } from './types';
 
@@ -50,9 +55,14 @@ export interface IntegratedLookupResult extends SmartLookupResult {
   lookupStatus: OfflineFallbackLookupStatus;
   sourceLayer: LookupSourceLayer;
   fromOfflineDictionary: boolean;
-  matchedInflection: { variant: string; lemma: string } | null;
+  matchedInflection: {
+    variant: string;
+    lemma: string;
+    qualityTier?: OfflineInflectionQualityTier;
+  } | null;
   offlineShardId: string | null;
   offlineErrorCode?: string;
+  blockedBroadLookupCount?: number;
 }
 
 export type OfflineAdapterEngine = Pick<
@@ -196,7 +206,8 @@ export function convertOfflineEntriesToLookupData(
     const enSensesWithPriority: Array<{ sense: EnSense; hasEnglishDef: boolean }> = [];
     for (const sense of entry.senses || []) {
       const defEn = (sense.definitionEn || sense.unalignedDefinitionsEn?.[0] || '').trim();
-      const meaningVi = (sense.meaningVi || '').trim();
+      const rawMeaningVi = (sense.meaningVi || '').trim();
+      const meaningVi = isPlaceholderMeaningVi(rawMeaningVi) ? '' : rawMeaningVi;
       const examples = deduplicateOfflineExamples(sense.examples, 3);
 
       if (defEn || meaningVi) {
@@ -300,9 +311,14 @@ interface OfflineEngineProbeResult {
   headword?: string;
   enData?: EnLookupResponse;
   viData?: ViLookupResponse;
-  matchedInflection?: { variant: string; lemma: string } | null;
+  matchedInflection?: {
+    variant: string;
+    lemma: string;
+    qualityTier?: OfflineInflectionQualityTier;
+  } | null;
   shardId: string | null;
   errorCode?: string;
+  blockedBroadLookupCount?: number;
 }
 
 async function queryOfflineEngineSafe(
@@ -386,15 +402,24 @@ async function queryOfflineEngineSafe(
         }
       }
 
-      if (inflRes.resolvedEntries.length > 0) {
-        const converted = convertOfflineEntriesToLookupData(term, inflRes.resolvedEntries);
+      const safety = evaluateBroadLookupMatches(
+        inflRes.normalizedQuery,
+        inflRes.canonicalMatches,
+        inflRes.broadLookupMatches
+      );
+      const acceptedTargets =
+        safety.decision === 'use_canonical' ? inflRes.canonicalMatches : safety.safeMatches;
+      const acceptedEntryIds = new Set(acceptedTargets.map((m) => m.canonicalEntryId));
+      const safeResolvedEntries = inflRes.resolvedEntries.filter((e) =>
+        acceptedEntryIds.has(e.id)
+      );
+
+      if (safeResolvedEntries.length > 0 && acceptedTargets.length > 0) {
+        const converted = convertOfflineEntriesToLookupData(term, safeResolvedEntries);
         const hasUsableContent =
           mode === 'en' ? converted.enData.entries.length > 0 : converted.viData.senses.length > 0;
         if (hasUsableContent) {
-          const primaryLemma =
-            inflRes.canonicalMatches[0]?.displayLemma ||
-            inflRes.broadLookupMatches[0]?.displayLemma ||
-            converted.headword;
+          const primaryMatch = acceptedTargets[0];
           return {
             found: true,
             status: 'found',
@@ -403,11 +428,21 @@ async function queryOfflineEngineSafe(
             viData: converted.viData,
             matchedInflection: {
               variant: term,
-              lemma: primaryLemma,
+              lemma: primaryMatch.displayLemma || converted.headword,
+              qualityTier: primaryMatch.qualityTier,
             },
             shardId: inflRes.inflectionShardId,
           };
         }
+      }
+
+      if (acceptedTargets.length === 0 && safety.rejectedMatches.length > 0) {
+        return {
+          found: false,
+          status: 'not_found',
+          shardId: inflRes.inflectionShardId,
+          blockedBroadLookupCount: safety.rejectedMatches.length,
+        };
       }
 
       for (const unresolved of inflRes.unresolvedLemmaShards) {
@@ -725,6 +760,9 @@ export async function lookupDictionaryWithOfflineFallback(
       matchedInflection: null,
       offlineShardId: offlineProbe.shardId,
       offlineErrorCode: offlineProbe.errorCode,
+      ...(offlineProbe.blockedBroadLookupCount
+        ? { blockedBroadLookupCount: offlineProbe.blockedBroadLookupCount }
+        : {}),
     };
   }
 
@@ -839,6 +877,9 @@ export async function lookupDictionaryWithOfflineFallback(
       matchedInflection: null,
       offlineShardId: offlineProbe.shardId,
       offlineErrorCode: offlineProbe.errorCode,
+      ...(offlineProbe.blockedBroadLookupCount
+        ? { blockedBroadLookupCount: offlineProbe.blockedBroadLookupCount }
+        : {}),
     };
   }
 
@@ -1034,5 +1075,8 @@ export async function lookupDictionaryWithOfflineFallback(
     matchedInflection: null,
     offlineShardId: offlineProbe.shardId,
     offlineErrorCode: offlineProbe.errorCode,
+    ...(offlineProbe.blockedBroadLookupCount
+      ? { blockedBroadLookupCount: offlineProbe.blockedBroadLookupCount }
+      : {}),
   };
 }

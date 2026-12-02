@@ -21,7 +21,9 @@ export {
   computeShardRoutingKey,
   normalizeDictionaryQuery,
   parseManifestJson,
+  parsePacksManifestJson,
   resolveManifestShard,
+  resolvePackDependencies,
   resolveShardAssetUrl,
 } from './normalization';
 
@@ -29,12 +31,18 @@ export {
   OfflineDictionaryEngine,
   clearOfflineDictionary,
   ensureShardInstalled,
+  getAvailableOfflinePacks,
   getDictionaryStorageStats,
   getInstalledShardStatus,
+  getOfflinePackStatus,
+  installOfflinePack,
+  listOfflinePacksWithStatus,
   lookupHeadword,
   lookupInflection,
   offlineDictionaryEngine,
   removeInstalledShard,
+  removeOfflinePack,
+  resolveOfflinePackInstallPlan,
   type OfflineDictionaryEngineConfig,
 } from './engine';
 
@@ -60,7 +68,15 @@ export {
   type OfflineFallbackLookupStatus,
 } from './lookupAdapter';
 
+export {
+  evaluateBroadLookupMatches,
+  isPlaceholderMeaningVi,
+  type BroadLookupEvaluation,
+  type BroadLookupSafetyReason,
+} from './broadLookupSafety';
+
 export type {
+  DeferredPackCategory,
   DictionaryStorageStats,
   EnsureShardOptions,
   EnsureShardResult,
@@ -73,6 +89,8 @@ export type {
   InflectionLookupSuccess,
   InflectionMatchItem,
   InstalledShardStatusSummary,
+  InstallPackOptions,
+  InstallPackResult,
   LookupEngineOptions,
   OfflineCanonicalEntry,
   OfflineCanonicalInflection,
@@ -82,6 +100,7 @@ export type {
   OfflineDictEntryRecord,
   OfflineDictInflectionRecord,
   OfflineDictMetaRecord,
+  OfflineDictPackRecord,
   OfflineDictShardRecord,
   OfflineEnglishDefinition,
   OfflineExample,
@@ -90,11 +109,22 @@ export type {
   OfflineInstallStatus,
   OfflineLegalHoldStatus,
   OfflineLlmConfidence,
+  OfflinePackDefinition,
+  OfflinePackStatusSummary,
   OfflinePronunciation,
   OfflineSourceMethod,
   OfflineSourceRef,
   OfflineSourceRepoKey,
   OfflineVietnameseGloss,
+  PackAttributionMeta,
+  PackDownloadProgress,
+  PackInstallStatus,
+  PackKind,
+  PackShardManifestItem,
+  PackSourceAttributionItem,
+  PacksManifest,
+  RemovePackResult,
+  ResolvedPackInstallPlan,
   ShardKind,
   ShardLoadStatus,
   ShardManifest,
@@ -102,3 +132,56 @@ export type {
   StorageEstimateInfo,
   VersionUpdateResult,
 } from './types';
+
+export {
+  buildInstallConfirmDetails,
+  buildRemoveConfirmDetails,
+  classifyPackInstallError,
+  computeInstalledPacksOverview,
+  formatProgressSummaryText,
+  getPackScopeNote,
+  getPackStatusLabel,
+  resolvePackUiStatus,
+  shouldConfirmPackInstall,
+  sortPackSummaries,
+  type InstalledPacksOverview,
+  type PackErrorCategory,
+  type PackInstallConfirmDetails,
+  type PackRemoveConfirmDetails,
+  type PackUiError,
+  type PackUiStatus,
+} from './packPresentation';
+
+export {
+  cancelPackInstallInSession,
+  clearAllPackSessionState,
+  clearPackSessionError,
+  getPackInstallerSessionSnapshot,
+  runPackInstallInSession,
+  subscribePackInstallerSession,
+  type ActivePackDownloadState,
+  type PackInstallerSessionSnapshot,
+} from './packInstallerSession';
+
+export {
+  OFFLINE_DICTIONARY_SETTINGS_ROUTE,
+  OFFLINE_DISCOVERABILITY_DISMISSED_KEY,
+  OFFLINE_PACKS_UPDATED_EVENT,
+  buildHomeDiscoverabilityModel,
+  buildLookupDiscoverabilityModel,
+  buildOfflineDiscoverabilitySnapshot,
+  getOfflineDiscoverabilityDismissed,
+  notifyOfflinePacksUpdated,
+  probeLocalOfflineAvailability,
+  readOfflineDiscoverabilitySnapshot,
+  setOfflineDiscoverabilityDismissed,
+  type HomeDiscoverabilityMode,
+  type HomeDiscoverabilityModel,
+  type InstalledPackBrief,
+  type LookupDiscoverabilityMode,
+  type LookupDiscoverabilityModel,
+  type LookupOfflineAvailability,
+  type OfflineDiscoverabilityEngine,
+  type OfflineDiscoverabilitySnapshot,
+} from './discoverability';
+

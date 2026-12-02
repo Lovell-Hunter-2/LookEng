@@ -7,6 +7,7 @@ import {
   ChevronDown,
   ChevronUp,
   Copy,
+  Database,
   Languages,
   Layers,
   Share2,
@@ -23,9 +24,27 @@ import {
   standardTranslateText,
 } from '../services/api';
 import { playPronunciation } from '../services/audio';
+import {
+  buildInflectionDisplayInfo,
+  buildPronunciationDisplayItems,
+  extractDefaultDisplayMeaning,
+  groupEnEntriesByPos,
+  groupViSensesByPos,
+} from '../services/dictionaryPresentation';
 import { db } from '../services/db';
 import {
+  OFFLINE_DICTIONARY_SETTINGS_ROUTE,
+  OFFLINE_PACKS_UPDATED_EVENT,
+  buildLookupDiscoverabilityModel,
+  getOfflineDiscoverabilityDismissed,
   lookupDictionaryWithOfflineFallback,
+  offlineDictionaryEngine,
+  probeLocalOfflineAvailability,
+  readOfflineDiscoverabilitySnapshot,
+  setOfflineDiscoverabilityDismissed,
+  type LookupOfflineAvailability,
+  type LookupSourceLayer,
+  type OfflineDiscoverabilitySnapshot,
   type OfflineFallbackLookupStatus,
 } from '../services/offlineDictionary';
 import {
@@ -46,12 +65,15 @@ import type {
   ViLookupResponse,
 } from '../types';
 import { AddToListModal } from './AddToListModal';
+import { OfflineDictionaryLookupHint } from './OfflineDictionaryDiscoverability';
 
 interface DictionaryResultProps {
   word: string;
   mode: DictTab;
   sourceRef?: VocabSourceRefInput;
   onSearchWord: (w: string) => void;
+  showOfflineDiscoverability?: boolean;
+  onDiscoverabilityDismissChange?: (dismissed: boolean) => void;
 }
 
 const POS_COLORS: Record<string, string> = {
@@ -118,7 +140,14 @@ function renderSourceFooter(sources: DictSource[]) {
   );
 }
 
-export function DictionaryResult({ word, mode, sourceRef, onSearchWord }: DictionaryResultProps) {
+export function DictionaryResult({
+  word,
+  mode,
+  sourceRef,
+  onSearchWord,
+  showOfflineDiscoverability = false,
+  onDiscoverabilityDismissChange,
+}: DictionaryResultProps) {
   const navigate = useNavigate();
   const isOnline = useApp((s) => s.isOnline);
   const aiOrder = useApp((s) => s.aiOrder);
@@ -153,9 +182,53 @@ export function DictionaryResult({ word, mode, sourceRef, onSearchWord }: Dictio
   const [extraExLoading, setExtraExLoading] = useState(false);
   const [viExpanded, setViExpanded] = useState(false);
 
+  const [discoverabilitySnapshot, setDiscoverabilitySnapshot] =
+    useState<OfflineDiscoverabilitySnapshot | null>(null);
+  const [offlineAvailability, setOfflineAvailability] =
+    useState<LookupOfflineAvailability>('unknown');
+  const [discoverabilityDismissed, setDiscoverabilityDismissed] = useState<boolean>(() =>
+    getOfflineDiscoverabilityDismissed()
+  );
+  const [lookupResolution, setLookupResolution] = useState<{
+    term: string;
+    mode: DictTab;
+    status: OfflineFallbackLookupStatus;
+    sourceLayer: LookupSourceLayer;
+  } | null>(null);
+
   const hasPendingViTranslation = Boolean(
     mode === 'vi' && viData?.senses?.some((s) => s.isPendingTranslation)
   );
+
+  useEffect(() => {
+    let cancelled = false;
+    const syncSnapshot = async () => {
+      try {
+        const snap = await readOfflineDiscoverabilitySnapshot(offlineDictionaryEngine);
+        if (!cancelled) {
+          setDiscoverabilitySnapshot(snap);
+        }
+      } catch {
+        // Ignore non-fatal local read errors
+      }
+      if (!cancelled) {
+        setDiscoverabilityDismissed(getOfflineDiscoverabilityDismissed());
+      }
+    };
+
+    void syncSnapshot();
+
+    const handleRefresh = () => {
+      void syncSnapshot();
+    };
+    window.addEventListener('focus', handleRefresh);
+    window.addEventListener(OFFLINE_PACKS_UPDATED_EVENT, handleRefresh);
+    return () => {
+      cancelled = true;
+      window.removeEventListener('focus', handleRefresh);
+      window.removeEventListener(OFFLINE_PACKS_UPDATED_EVENT, handleRefresh);
+    };
+  }, [isOnline]);
 
   useEffect(() => {
     let cancelled = false;
@@ -174,6 +247,8 @@ export function DictionaryResult({ word, mode, sourceRef, onSearchWord }: Dictio
     setAiExplanations({});
     setExtraExamples([]);
     setViExpanded(false);
+    setOfflineAvailability('unknown');
+    setLookupResolution(null);
 
     void (async () => {
       const [fav, vocabRec] = await Promise.all([
@@ -212,6 +287,12 @@ export function DictionaryResult({ word, mode, sourceRef, onSearchWord }: Dictio
       if (res.ok) {
         setEnData(res.enData);
         setViData(res.viData);
+        setLookupResolution({
+          term: res.term || normalized,
+          mode,
+          status: res.lookupStatus,
+          sourceLayer: res.sourceLayer,
+        });
 
         const lastHist = await db.history.orderBy('searchedAt').last();
         const histTerm = res.term || normalized;
@@ -224,6 +305,12 @@ export function DictionaryResult({ word, mode, sourceRef, onSearchWord }: Dictio
           });
         }
       } else {
+        setLookupResolution({
+          term: normalized,
+          mode,
+          status: res.lookupStatus,
+          sourceLayer: res.sourceLayer,
+        });
         setErrorState({
           status: res.lookupStatus,
           reason: res.reason || 'not_found',
@@ -237,6 +324,37 @@ export function DictionaryResult({ word, mode, sourceRef, onSearchWord }: Dictio
       cancelled = true;
     };
   }, [word, mode]);
+
+  // Probe strictly local offline availability in the background after lookup finishes
+  useEffect(() => {
+    if (!lookupResolution || lookupResolution.status !== 'found') return;
+    let cancelled = false;
+
+    void (async () => {
+      const snapshot =
+        discoverabilitySnapshot ??
+        (await readOfflineDiscoverabilitySnapshot(offlineDictionaryEngine).catch(() => null));
+      if (cancelled || !snapshot) return;
+      if (!discoverabilitySnapshot) {
+        setDiscoverabilitySnapshot(snapshot);
+      }
+
+      const availability = await probeLocalOfflineAvailability({
+        term: lookupResolution.term,
+        mode: lookupResolution.mode,
+        sourceLayer: lookupResolution.sourceLayer,
+        snapshot,
+        engine: offlineDictionaryEngine,
+      });
+      if (!cancelled) {
+        setOfflineAvailability(availability);
+      }
+    })();
+
+    return () => {
+      cancelled = true;
+    };
+  }, [lookupResolution, discoverabilitySnapshot]);
 
   // Automatically hydrate pending offline English definitions when connectivity returns
   useEffect(() => {
@@ -391,6 +509,9 @@ export function DictionaryResult({ word, mode, sourceRef, onSearchWord }: Dictio
 
   if (errorState) {
     if (errorState.status === 'unavailable_offline' || errorState.reason === 'offline') {
+      const hasAnyInstalledPacks = Boolean(
+        discoverabilitySnapshot && discoverabilitySnapshot.installedBasePacks.length > 0
+      );
       return (
         <div className="app-card p-6 text-center space-y-4" data-lookup-status="unavailable_offline">
           <div className="w-12 h-12 rounded-[16px] bg-[var(--accent)] text-[var(--accent-text)] flex items-center justify-center mx-auto">
@@ -398,8 +519,12 @@ export function DictionaryResult({ word, mode, sourceRef, onSearchWord }: Dictio
           </div>
           <h2 className="text-xl font-bold">{word}</h2>
           <p className="text-sm text-[var(--text-muted)] max-w-md mx-auto">
-            Bạn đang offline và dữ liệu từ điển offline cho nhóm từ này chưa được tải về máy. Hãy
-            kết nối mạng để tra cứu hoặc chuyển sang chế độ Dịch từng từ.
+            {hasAnyInstalledPacks
+              ? 'Bạn đang offline và mục này chưa nằm trong các gói từ điển offline hiện có trên máy. Kết nối mạng để tra cứu hoặc tải thêm gói trong Cài đặt.'
+              : 'Bạn đang offline và chưa cài gói từ điển offline cho mục này. Khi có mạng, bạn có thể tải gói trong Cài đặt để tra ngay cả khi mất mạng.'}
+          </p>
+          <p className="text-xs text-[var(--text-muted)] max-w-md mx-auto">
+            Từ vựng cá nhân bạn đã lưu trong Kho từ vựng vẫn sử dụng bình thường khi ngoại tuyến.
           </p>
           <div className="flex flex-wrap justify-center gap-2 pt-1">
             <button
@@ -408,10 +533,19 @@ export function DictionaryResult({ word, mode, sourceRef, onSearchWord }: Dictio
                 handoffToTranslate(word, translateDirection, true);
                 navigate('/translate');
               }}
-              className="px-4 py-2 rounded-full bg-[var(--matcha)] hover:bg-[var(--matcha-hover)] text-[var(--text)] text-sm font-semibold inline-flex items-center gap-2 whitespace-nowrap shrink-0 transition-colors"
+              className="min-h-[44px] px-4 py-2 rounded-full bg-[var(--matcha)] hover:bg-[var(--matcha-hover)] text-[var(--text)] text-sm font-semibold inline-flex items-center gap-2 whitespace-nowrap shrink-0 transition-colors"
             >
               <Languages className="w-4 h-4" strokeWidth={1.75} />
               Dịch từng từ (offline)
+            </button>
+            <button
+              type="button"
+              onClick={() => navigate(OFFLINE_DICTIONARY_SETTINGS_ROUTE)}
+              data-testid="unavailable-offline-settings-btn"
+              className="min-h-[44px] px-4 py-2 rounded-full app-surface-2 hover:bg-[var(--border)]/60 text-[var(--text)] text-sm font-semibold inline-flex items-center gap-2 whitespace-nowrap shrink-0 transition-colors"
+            >
+              <Database className="w-4 h-4" strokeWidth={1.75} />
+              Mở Cài đặt từ điển offline
             </button>
           </div>
           {errorState.suggestions.length > 0 && (
@@ -449,8 +583,8 @@ export function DictionaryResult({ word, mode, sourceRef, onSearchWord }: Dictio
           <div className="flex flex-wrap justify-center gap-2 pt-1">
             <button
               type="button"
-              onClick={() => navigate('/settings')}
-              className="px-4 py-2 rounded-full app-surface-2 hover:bg-[var(--border)]/60 text-[var(--text)] text-sm font-semibold transition-colors"
+              onClick={() => navigate(OFFLINE_DICTIONARY_SETTINGS_ROUTE)}
+              className="min-h-[44px] px-4 py-2 rounded-full app-surface-2 hover:bg-[var(--border)]/60 text-[var(--text)] text-sm font-semibold transition-colors"
             >
               Mở Cài đặt từ điển offline
             </button>
@@ -537,6 +671,16 @@ export function DictionaryResult({ word, mode, sourceRef, onSearchWord }: Dictio
               ? 'Hỏi AI'
               : 'Hỏi AI về mục này'}
           </button>
+          {isNetworkErr && discoverabilitySnapshot && !discoverabilitySnapshot.allBasePacksInstalled && (
+            <button
+              type="button"
+              onClick={() => navigate(OFFLINE_DICTIONARY_SETTINGS_ROUTE)}
+              className="min-h-[44px] px-4 py-2 rounded-full app-surface-2 hover:bg-[var(--border)]/60 text-[var(--text)] text-sm font-semibold inline-flex items-center gap-2 whitespace-nowrap shrink-0 transition-colors"
+            >
+              <Database className="w-4 h-4" strokeWidth={1.75} />
+              Mở Cài đặt từ điển offline
+            </button>
+          )}
         </div>
 
         {aiExplanations['global'] && (
@@ -561,21 +705,18 @@ export function DictionaryResult({ word, mode, sourceRef, onSearchWord }: Dictio
   }
 
   const headword = enData?.word || viData?.word || word;
-  const firstEntry = enData?.entries?.[0];
-  const ukPron = firstEntry?.pronunciations?.uk;
-  const usPron = firstEntry?.pronunciations?.us;
-  const defaultMeaning =
-    viData?.senses?.[0]?.meaningVi ||
-    viData?.senses?.[0]?.definitionVi ||
-    viData?.senses?.[0]?.definitionEn ||
-    enData?.entries?.[0]?.senses?.[0]?.definition ||
-    '';
-  const typeLabel = INPUT_TYPE_LABELS[inputType];
-  const inflectionNote =
-    matchedInflection &&
-    matchedInflection.lemma.toLowerCase() !== matchedInflection.variant.toLowerCase()
-      ? `Dạng biến thể của "${matchedInflection.lemma}"`
+  const pronunciationItems = buildPronunciationDisplayItems(enData);
+  const inflectionInfo = buildInflectionDisplayInfo({
+    headword,
+    matchedInflection,
+  });
+  const groupedEn = mode === 'en' && enData ? groupEnEntriesByPos(enData.entries) : null;
+  const groupedVi =
+    mode === 'vi' && viData
+      ? groupViSensesByPos(viData.senses, { limit: viExpanded ? undefined : 8 })
       : null;
+  const defaultMeaning = extractDefaultDisplayMeaning(viData, enData);
+  const typeLabel = INPUT_TYPE_LABELS[inputType];
   const metaParts = [
     typeLabel,
     fromLocalDataset
@@ -584,26 +725,96 @@ export function DictionaryResult({ word, mode, sourceRef, onSearchWord }: Dictio
       ? 'Từ điển offline'
       : fromCache
       ? 'Đã lưu offline'
+      : offlineAvailability === 'available_offline'
+      ? 'Có sẵn offline'
       : null,
-    inflectionNote,
   ].filter(Boolean);
 
+  const lookupDiscoverabilityModel = showOfflineDiscoverability
+    ? buildLookupDiscoverabilityModel({
+        snapshot: discoverabilitySnapshot,
+        lookupStatus: lookupResolution?.status ?? 'found',
+        availability: offlineAvailability,
+        isOnline,
+        dismissed: discoverabilityDismissed,
+      })
+    : null;
+
+  const handleDismissLookupHint = () => {
+    const next = setOfflineDiscoverabilityDismissed(true);
+    setDiscoverabilityDismissed(next);
+    onDiscoverabilityDismissChange?.(next);
+  };
+
   return (
-    <article className="app-card p-5 sm:p-6">
+    <>
+      <article className="app-card p-4 sm:p-6 min-w-0">
       {/* Header row */}
-      <div className="flex flex-wrap items-start justify-between gap-3">
-        <div className="space-y-1">
+      <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-3">
+        <div className="min-w-0 flex-1 space-y-1.5">
           {metaParts.length > 0 && (
-            <p className="text-xs font-medium text-[var(--text-muted)]">
+            <p className="text-xs font-medium text-[var(--text-muted)] break-words">
               {metaParts.join(' · ')}
             </p>
           )}
-          <div className="flex flex-wrap items-center gap-2.5">
-            <h2 className="text-3xl font-extrabold tracking-tight font-display">{headword}</h2>
+          <div className="min-w-0">
+            <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight font-display break-words">
+              {headword}
+            </h2>
           </div>
+
+          {inflectionInfo.relation && (
+            <div
+              data-testid="inflection-relation"
+              className="inline-flex flex-wrap items-center gap-1.5 px-2.5 py-1 rounded-xl app-surface-2 text-xs text-[var(--text-muted)] max-w-full"
+            >
+              {inflectionInfo.relation.showQueryVariant ? (
+                <>
+                  <span>
+                    Đã tìm từ dạng biến thể{' '}
+                    <strong className="font-semibold text-[var(--text)] break-words">
+                      &ldquo;{inflectionInfo.relation.variant}&rdquo;
+                    </strong>{' '}
+                    → từ gốc:
+                  </span>
+                </>
+              ) : (
+                <span>Dạng biến thể của từ gốc:</span>
+              )}
+              {inflectionInfo.relation.lemmaClickable ? (
+                <button
+                  type="button"
+                  onClick={() => onSearchWord(inflectionInfo.relation!.lemma)}
+                  className="font-bold text-[var(--text)] underline hover:opacity-80 break-words"
+                >
+                  {inflectionInfo.relation.lemma}
+                </button>
+              ) : (
+                <strong className="font-bold text-[var(--text)] break-words">
+                  {inflectionInfo.relation.lemma}
+                </strong>
+              )}
+            </div>
+          )}
+
+          {inflectionInfo.wordForms.length > 0 && (
+            <div className="flex flex-wrap items-center gap-1.5 pt-0.5 text-xs text-[var(--text-muted)]">
+              <span>Biến thể:</span>
+              {inflectionInfo.wordForms.map((form) => (
+                <button
+                  key={form}
+                  type="button"
+                  onClick={() => onSearchWord(form)}
+                  className="px-2 py-0.5 rounded-full app-surface-2 hover:bg-[var(--border)]/60 text-[var(--text)] font-medium transition-colors"
+                >
+                  {form}
+                </button>
+              ))}
+            </div>
+          )}
         </div>
 
-        <div className="flex items-center gap-1.5">
+        <div className="flex flex-wrap items-center gap-1.5 shrink-0">
           <button
             type="button"
             onClick={handleToggleFavorite}
@@ -661,64 +872,68 @@ export function DictionaryResult({ word, mode, sourceRef, onSearchWord }: Dictio
         </div>
       </div>
 
-      {/* Pronunciation row for EN or fallback TTS */}
-      <div className="flex flex-wrap items-center gap-2.5 mt-4">
-        <button
-          type="button"
-          onClick={() => playPronunciation(ukPron?.audio, headword, 'uk')}
-          className="inline-flex items-center gap-2 px-3.5 py-2 rounded-full app-surface-2 hover:bg-[var(--sky)] text-sm transition-colors"
-        >
-          <span className="font-bold text-xs">UK</span>
-          <span className="font-mono text-xs text-[var(--text-muted)]">
-            {ukPron?.ipa || 'Phát âm'}
-          </span>
-          <Volume2 className="w-4 h-4" strokeWidth={1.75} />
-        </button>
-
-        <button
-          type="button"
-          onClick={() => playPronunciation(usPron?.audio, headword, 'us')}
-          className="inline-flex items-center gap-2 px-3.5 py-2 rounded-full app-surface-2 hover:bg-[var(--peach)] text-sm transition-colors"
-        >
-          <span className="font-bold text-xs">US</span>
-          <span className="font-mono text-xs text-[var(--text-muted)]">
-            {usPron?.ipa || 'Phát âm'}
-          </span>
-          <Volume2 className="w-4 h-4" strokeWidth={1.75} />
-        </button>
-      </div>
+      {/* Pronunciation row (rendered only when phonetic or audio data exists) */}
+      {pronunciationItems.length > 0 && (
+        <div className="flex flex-wrap items-center gap-2 mt-4" data-testid="pronunciation-row">
+          {pronunciationItems.map((item) => (
+            <button
+              key={item.id}
+              type="button"
+              onClick={() => playPronunciation(item.audio, headword, item.accent)}
+              aria-label={
+                item.ipa
+                  ? `Phát âm ${item.label} ${item.ipa} cho từ ${headword}`
+                  : `Nghe phát âm ${item.label} từ ${headword}`
+              }
+              className={`inline-flex items-center gap-2 max-w-full px-3.5 py-2 rounded-full app-surface-2 text-sm transition-colors ${
+                item.accent === 'uk' ? 'hover:bg-[var(--sky)]' : 'hover:bg-[var(--peach)]'
+              }`}
+            >
+              <span className="font-bold text-xs shrink-0">{item.label}</span>
+              {item.ipa && (
+                <span className="font-mono text-xs text-[var(--text-muted)] break-all">
+                  {item.ipa}
+                </span>
+              )}
+              <Volume2 className="w-4 h-4 shrink-0" strokeWidth={1.75} />
+            </button>
+          ))}
+        </div>
+      )}
 
       {/* EN-EN Result */}
-      {mode === 'en' && enData && (
+      {mode === 'en' && enData && groupedEn && (
         <div className="mt-6 space-y-6">
-          {enData.entries.map((entry, eIdx) => (
-            <section key={`${entry.partOfSpeech}-${eIdx}`} className="space-y-3">
-              <div>
-                <span
-                  className={`inline-block px-3 py-1 rounded-full text-xs font-bold capitalize ${getPosClass(
-                    entry.partOfSpeech
-                  )}`}
-                >
-                  {entry.partOfSpeech}
-                </span>
-              </div>
+          {groupedEn.groups.map((group, gIdx) => (
+            <section key={`${group.posKey}-${gIdx}`} className="space-y-3" data-pos-group={group.posKey}>
+              {group.partOfSpeech && (
+                <div>
+                  <span
+                    className={`inline-block px-3 py-1 rounded-full text-xs font-bold ${getPosClass(
+                      group.partOfSpeech
+                    )}`}
+                  >
+                    {group.partOfSpeech}
+                  </span>
+                </div>
+              )}
 
               <ol className="space-y-4">
-                {entry.senses.map((sense, sIdx) => {
-                  const aiKey = `${eIdx}-${sIdx}`;
+                {group.senses.map((sense, sIdx) => {
+                  const aiKey = `${gIdx}-${sIdx}`;
                   return (
                     <li key={sIdx} className="space-y-2 pb-3 border-b border-[var(--border)]/60 last:border-b-0">
-                      <div className="flex items-start gap-2.5">
-                        <span className="text-xs font-bold text-[var(--text-muted)] mt-1 tabular-nums">
+                      <div className="flex items-start gap-2.5 min-w-0">
+                        <span className="text-xs font-bold text-[var(--text-muted)] mt-1 tabular-nums shrink-0">
                           {sIdx + 1}.
                         </span>
-                        <div className="flex-1 space-y-2">
-                          <p className="text-base leading-relaxed">{sense.definition}</p>
+                        <div className="flex-1 min-w-0 space-y-2">
+                          <p className="text-base leading-relaxed break-words">{sense.definition}</p>
 
                           {sense.labels.length > 0 && (
                             <div className="flex flex-wrap gap-1.5 text-xs text-[var(--text-muted)]">
                               {sense.labels.map((lbl, li) => (
-                                <span key={li}>
+                                <span key={li} className="break-words">
                                   {li > 0 ? '· ' : ''}
                                   {lbl}
                                 </span>
@@ -729,7 +944,7 @@ export function DictionaryResult({ word, mode, sourceRef, onSearchWord }: Dictio
                           {sense.examples.length > 0 && (
                             <div className="space-y-1.5 pl-3 border-l-2 border-[var(--primary)] bg-[var(--surface-2)]/60 rounded-r-xl py-2 pr-3">
                               {sense.examples.map((ex, exIdx) => (
-                                <p key={exIdx} className="text-sm italic text-[var(--text)]">
+                                <p key={exIdx} className="text-sm italic text-[var(--text)] break-words">
                                   &ldquo;{ex.en}&rdquo;
                                 </p>
                               ))}
@@ -774,12 +989,12 @@ export function DictionaryResult({ word, mode, sourceRef, onSearchWord }: Dictio
                               <p className="text-xs font-medium text-[var(--text-muted)]">
                                 Nội dung do AI tạo ({aiExplanations[aiKey].provider || 'AI'})
                               </p>
-                              <p className="font-semibold">{aiExplanations[aiKey].simple}</p>
-                              <p>{aiExplanations[aiKey].vi}</p>
+                              <p className="font-semibold break-words">{aiExplanations[aiKey].simple}</p>
+                              <p className="break-words">{aiExplanations[aiKey].vi}</p>
                               {aiExplanations[aiKey].examples?.map((ex, i) => (
                                 <div key={i} className="pt-1">
-                                  <p className="italic">{ex.en}</p>
-                                  <p className="text-xs text-[var(--text-muted)]">{ex.vi}</p>
+                                  <p className="italic break-words">{ex.en}</p>
+                                  <p className="text-xs text-[var(--text-muted)] break-words">{ex.vi}</p>
                                 </div>
                               ))}
                             </div>
@@ -815,8 +1030,8 @@ export function DictionaryResult({ word, mode, sourceRef, onSearchWord }: Dictio
                 <p className="text-xs font-medium text-[var(--text-muted)]">Nội dung do AI tạo — Ví dụ mở rộng</p>
                 {extraExamples.map((ex, i) => (
                   <div key={i} className="text-sm">
-                    <p className="font-medium">{ex.en}</p>
-                    <p className="text-[var(--text-muted)]">{ex.vi}</p>
+                    <p className="font-medium break-words">{ex.en}</p>
+                    <p className="text-[var(--text-muted)] break-words">{ex.vi}</p>
                   </div>
                 ))}
               </div>
@@ -828,9 +1043,9 @@ export function DictionaryResult({ word, mode, sourceRef, onSearchWord }: Dictio
       )}
 
       {/* EN-VI Result */}
-      {mode === 'vi' && viData && (
+      {mode === 'vi' && viData && groupedVi && (
         <div className="mt-6 space-y-5">
-          {viData.senses.length === 0 ? (
+          {groupedVi.totalCount === 0 ? (
             <div className="space-y-3">
               <p className="text-sm text-[var(--text-muted)]">
                 {inputType === 'phrase' || word.trim().includes(' ')
@@ -869,60 +1084,116 @@ export function DictionaryResult({ word, mode, sourceRef, onSearchWord }: Dictio
             </div>
           ) : (
             <>
-              <ol className="space-y-4">
-                {(viExpanded ? viData.senses : viData.senses.slice(0, 8)).map((sense, idx) => (
-                  <li key={idx} className="pb-3 border-b border-[var(--border)]/60 last:border-b-0 space-y-2">
-                    {sense.partOfSpeech && (
-                      <span className={`inline-block px-2.5 py-0.5 rounded-full text-xs font-semibold ${getPosClass(sense.partOfSpeech)}`}>
-                        {sense.partOfSpeech}
-                      </span>
+              <div className="space-y-5">
+                {groupedVi.groups.map((group, gIdx) => (
+                  <section
+                    key={`${group.posKey}-${gIdx}`}
+                    className="space-y-3"
+                    data-pos-group={group.posKey}
+                  >
+                    {group.partOfSpeech && (
+                      <div>
+                        <span
+                          className={`inline-block px-3 py-1 rounded-full text-xs font-bold ${getPosClass(
+                            group.partOfSpeech
+                          )}`}
+                        >
+                          {group.partOfSpeech}
+                        </span>
+                      </div>
                     )}
 
-                    {sense.meaningVi ? (
-                      <div className="space-y-1">
-                        <p className="text-base font-bold leading-relaxed text-[var(--text)]">
-                          {sense.meaningVi}
-                        </p>
-                        {sense.definitionVi && (
-                          <p className="text-sm leading-relaxed text-[var(--text)]">
-                            <span className="font-semibold text-[var(--text-muted)] mr-1.5">
-                              Giải thích:
-                            </span>
-                            {sense.definitionVi}
-                          </p>
-                        )}
-                        {sense.definitionEn && (
-                          <p className="text-xs italic text-[var(--text-muted)] leading-relaxed">
-                            {sense.definitionEn}
-                          </p>
-                        )}
-                      </div>
-                    ) : sense.definitionEn ? (
-                      <div className="space-y-1">
-                        <p className="text-base font-semibold leading-relaxed text-[var(--text)]">
-                          {sense.definitionEn}
-                        </p>
-                        <p className="text-xs text-[var(--text-muted)]">
-                          Đang hiển thị định nghĩa tiếng Anh (cần mạng để dịch tự động sang tiếng Việt).
-                        </p>
-                      </div>
-                    ) : null}
+                    <ol className="space-y-3.5">
+                      {group.senses.map((sense, sIdx) => (
+                        <li
+                          key={sIdx}
+                          className="pb-3.5 border-b border-[var(--border)]/60 last:border-b-0 last:pb-0 space-y-2"
+                        >
+                          <div className="flex items-start gap-2.5 min-w-0">
+                            {(group.senses.length > 1 || groupedVi.totalCount > 1) && (
+                              <span className="text-xs font-bold text-[var(--text-muted)] mt-1 tabular-nums shrink-0">
+                                {sIdx + 1}.
+                              </span>
+                            )}
+                            <div className="flex-1 min-w-0 space-y-2">
+                              {sense.meaningVi ? (
+                                <div className="space-y-1.5">
+                                  <p className="text-base font-bold leading-relaxed text-[var(--text)] break-words">
+                                    {sense.meaningVi}
+                                  </p>
+                                  {sense.labels.length > 0 && (
+                                    <div className="flex flex-wrap gap-1.5 text-xs text-[var(--text-muted)]">
+                                      {sense.labels.map((lbl, li) => (
+                                        <span key={li} className="break-words">
+                                          {li > 0 ? '· ' : ''}
+                                          {lbl}
+                                        </span>
+                                      ))}
+                                    </div>
+                                  )}
+                                  {sense.definitionVi && (
+                                    <p className="text-sm leading-relaxed text-[var(--text)] break-words">
+                                      <span className="font-semibold text-[var(--text-muted)] mr-1.5">
+                                        Giải thích:
+                                      </span>
+                                      {sense.definitionVi}
+                                    </p>
+                                  )}
+                                  {sense.definitionEn && (
+                                    <p className="text-xs italic text-[var(--text-muted)] leading-relaxed break-words">
+                                      {sense.definitionEn}
+                                    </p>
+                                  )}
+                                </div>
+                              ) : sense.definitionEn ? (
+                                <div className="space-y-1">
+                                  <p className="text-base font-semibold leading-relaxed text-[var(--text)] break-words">
+                                    {sense.definitionEn}
+                                  </p>
+                                  {sense.labels.length > 0 && (
+                                    <div className="flex flex-wrap gap-1.5 text-xs text-[var(--text-muted)]">
+                                      {sense.labels.map((lbl, li) => (
+                                        <span key={li} className="break-words">
+                                          {li > 0 ? '· ' : ''}
+                                          {lbl}
+                                        </span>
+                                      ))}
+                                    </div>
+                                  )}
+                                  <p className="text-xs text-[var(--text-muted)] break-words">
+                                    {sense.isPendingTranslation && !isOnline
+                                      ? 'Đang hiển thị định nghĩa tiếng Anh (cần mạng để dịch tự động sang tiếng Việt).'
+                                      : 'Chưa có nghĩa tiếng Việt — đang hiển thị định nghĩa tiếng Anh.'}
+                                  </p>
+                                </div>
+                              ) : sense.definitionVi ? (
+                                <p className="text-base font-semibold leading-relaxed text-[var(--text)] break-words">
+                                  {sense.definitionVi}
+                                </p>
+                              ) : null}
 
-                    {sense.examples.length > 0 && (
-                      <div className="space-y-2 pl-3 border-l-2 border-[var(--mint)] bg-[var(--surface-2)]/60 rounded-r-xl py-2 pr-3">
-                        {sense.examples.map((ex, exIdx) => (
-                          <div key={exIdx} className="text-sm">
-                            {ex.en && <p className="font-medium">{ex.en}</p>}
-                            {ex.vi && <p className="text-[var(--text-muted)]">{ex.vi}</p>}
+                              {sense.examples.length > 0 && (
+                                <div className="space-y-2 pl-3 border-l-2 border-[var(--mint)] bg-[var(--surface-2)]/60 rounded-r-xl py-2 pr-3">
+                                  {sense.examples.map((ex, exIdx) => (
+                                    <div key={exIdx} className="text-sm space-y-0.5">
+                                      {ex.en && <p className="font-medium break-words">{ex.en}</p>}
+                                      {ex.vi && (
+                                        <p className="text-[var(--text-muted)] break-words">{ex.vi}</p>
+                                      )}
+                                    </div>
+                                  ))}
+                                </div>
+                              )}
+                            </div>
                           </div>
-                        ))}
-                      </div>
-                    )}
-                  </li>
+                        </li>
+                      ))}
+                    </ol>
+                  </section>
                 ))}
-              </ol>
+              </div>
 
-              {viData.senses.length > 8 && (
+              {groupedVi.totalCount > 8 && (
                 <button
                   type="button"
                   onClick={() => setViExpanded((prev) => !prev)}
@@ -936,7 +1207,7 @@ export function DictionaryResult({ word, mode, sourceRef, onSearchWord }: Dictio
                   ) : (
                     <>
                       <ChevronDown className="w-3.5 h-3.5" strokeWidth={2} />
-                      <span>Xem thêm {viData.senses.length - 8} nghĩa</span>
+                      <span>Xem thêm {groupedVi.totalCount - 8} nghĩa</span>
                     </>
                   )}
                 </button>
@@ -1015,5 +1286,12 @@ export function DictionaryResult({ word, mode, sourceRef, onSearchWord }: Dictio
         />
       )}
     </article>
+    {lookupDiscoverabilityModel && lookupDiscoverabilityModel.mode !== 'none' && (
+      <OfflineDictionaryLookupHint
+        model={lookupDiscoverabilityModel}
+        onDismiss={handleDismissLookupHint}
+      />
+    )}
+    </>
   );
 }

@@ -149,6 +149,7 @@ export type ShardKind = 'entries' | 'inflections';
 
 export interface ShardManifestItem {
   shardId: string;
+  packId?: string;
   kind: ShardKind;
   relativePath: string;
   prefixStart: string;
@@ -178,6 +179,83 @@ export interface ShardManifest {
   inflectionShards: ShardManifestItem[];
 }
 
+export type PackKind = 'base_segment' | 'composite_bundle';
+
+export interface PackSourceAttributionItem {
+  name: string;
+  repo: OfflineSourceRepoKey;
+  url: string;
+  license: string;
+}
+
+export interface PackAttributionMeta {
+  license: string;
+  excludedSources: string[];
+  attributionNotice: string;
+  sources: PackSourceAttributionItem[];
+}
+
+export interface PackShardManifestItem extends ShardManifestItem {
+  packId: string;
+}
+
+export interface OfflinePackDefinition {
+  packId: string;
+  displayName: string;
+  description: string;
+  packKind: PackKind;
+  classificationRule: string;
+  classificationConfidence: string;
+  recommendedDefault: boolean;
+  datasetVersion: string;
+  packVersion: string;
+  license: string;
+  entryCount: number;
+  senseCount: number;
+  inflectionCount: number;
+  requiredShardIds: string[];
+  dependencies: string[];
+  compressedSizeBytes: number;
+  uncompressedSizeBytes: number;
+  estimatedStorageSizeBytes: number;
+  shardCount: number;
+  sha256: string;
+  attribution: PackAttributionMeta;
+  shards: PackShardManifestItem[];
+}
+
+export interface DeferredPackCategory {
+  categoryId: string;
+  proposedName: string;
+  status: 'deferred_unreliable_in_clean_core';
+  cleanCoreTaggedCount: number;
+  reason: string;
+  futureRequirement: string;
+}
+
+export interface PacksManifest {
+  schemaVersion: 'lookeng-offline-packs-4b3b.v1';
+  datasetVersion: string;
+  packVersion: string;
+  license: string;
+  activePayloadFormat: 'canonical_entry_jsonl_gz';
+  attribution: PackAttributionMeta;
+  sizeEstimationMethodology: {
+    compressedSizeBytes: string;
+    uncompressedSizeBytes: string;
+    estimatedStorageSizeBytes: string;
+  };
+  packs: OfflinePackDefinition[];
+  deferredCategories: DeferredPackCategory[];
+}
+
+export type PackInstallStatus =
+  | 'not_installed'
+  | 'downloading'
+  | 'partial'
+  | 'installed'
+  | 'failed';
+
 export type OfflineInstallStatus =
   | 'not_installed'
   | 'partial_lazy'
@@ -195,7 +273,7 @@ export type ShardLoadStatus =
   | 'not_installed';
 
 export interface OfflineDictMetaRecord {
-  key: 'pack_state' | `manifest:${string}`;
+  key: 'pack_state' | `manifest:${string}` | `packs_manifest:${string}`;
   datasetVersion?: string;
   activeDatasetVersion?: string | null;
   previousDatasetVersion?: string | null;
@@ -206,6 +284,7 @@ export interface OfflineDictMetaRecord {
   lastUpdatedAt: number;
   manifestSha256?: string;
   manifest?: ShardManifest;
+  packsManifest?: PacksManifest;
   progress?: {
     totalShards: number;
     completedShards: number;
@@ -215,9 +294,27 @@ export interface OfflineDictMetaRecord {
   };
 }
 
+export interface OfflineDictPackRecord {
+  pk: string; // `${datasetVersion}:${packId}`
+  packId: string;
+  datasetVersion: string;
+  packVersion: string;
+  packKind: PackKind;
+  status: PackInstallStatus;
+  requiredShardIds: string[];
+  installedShardIds: string[];
+  dependencies: string[];
+  sha256: string;
+  installedAt: number | null;
+  lastUpdatedAt: number;
+  lastErrorCode?: string;
+  lastErrorDetail?: string;
+}
+
 export interface OfflineDictShardRecord {
   pk: string; // `${datasetVersion}:${shardId}`
   shardId: string;
+  packId?: string;
   kind: ShardKind;
   datasetVersion: string;
   relativePath: string;
@@ -431,4 +528,84 @@ export interface VersionUpdateResult {
   rolledBack: boolean;
   errorCode?: string;
   errorDetail?: string;
+}
+
+export interface ResolvedPackInstallPlan {
+  packId: string;
+  datasetVersion: string;
+  packVersion: string;
+  orderedPackIds: string[];
+  requiredShardIds: string[];
+  alreadyInstalledShardIds: string[];
+  missingShardIds: string[];
+  missingShards: PackShardManifestItem[];
+  totalCompressedBytes: number;
+  remainingCompressedBytes: number;
+  totalUncompressedBytes: number;
+  remainingUncompressedBytes: number;
+  estimatedStorageSizeBytes: number;
+  remainingEstimatedStorageBytes: number;
+}
+
+export interface OfflinePackStatusSummary {
+  pack: OfflinePackDefinition;
+  status: PackInstallStatus;
+  record: OfflineDictPackRecord | null;
+  installedShardCount: number;
+  totalShardCount: number;
+  missingShardCount: number;
+  downloadedCompressedBytes: number;
+  remainingCompressedBytes: number;
+  estimatedStorageSizeBytes: number;
+  remainingEstimatedStorageBytes: number;
+  dependentInstalledPackIds: string[];
+  canRemoveSafely: boolean;
+}
+
+export interface PackDownloadProgress {
+  packId: string;
+  datasetVersion: string;
+  status: PackInstallStatus;
+  totalShards: number;
+  completedShards: number;
+  skippedAlreadyInstalledShards: number;
+  currentShardId: string | null;
+  totalCompressedBytes: number;
+  downloadedBytes: number;
+  remainingCompressedBytes: number;
+}
+
+export interface InstallPackOptions {
+  datasetVersion?: string;
+  allowNetwork?: boolean;
+  signal?: AbortSignal;
+  timeoutMs?: number;
+  concurrency?: number;
+  onProgress?: (progress: PackDownloadProgress) => void;
+}
+
+export interface InstallPackResult {
+  ok: boolean;
+  packId: string;
+  status: PackInstallStatus;
+  datasetVersion: string;
+  packVersion: string;
+  resolvedPackIds: string[];
+  installedShardIds: string[];
+  skippedAlreadyInstalledShardIds: string[];
+  failedShardId: string | null;
+  downloadedBytes: number;
+  totalCompressedBytes: number;
+  errorCode?: string;
+  errorDetail?: string;
+}
+
+export interface RemovePackResult {
+  removed: boolean;
+  packId: string;
+  reason?: 'not_installed' | 'pack_in_use' | 'required_by_installed_pack' | 'storage_error';
+  blockingPackIds: string[];
+  removedShardIds: string[];
+  retainedSharedShardIds: string[];
+  freedStorageBytes: number;
 }

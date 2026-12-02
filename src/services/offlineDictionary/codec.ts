@@ -36,7 +36,9 @@ export async function decompressGzipBytes(gzBytes: Uint8Array): Promise<Uint8Arr
     throw new ShardValidationError('failed', 'DecompressionStream("gzip") is unavailable');
   }
   try {
-    const stream = new Blob([gzBytes.slice().buffer]).stream().pipeThrough(
+    const copy = new Uint8Array(gzBytes.byteLength);
+    copy.set(gzBytes);
+    const stream = new Blob([copy.buffer]).stream().pipeThrough(
       new DecompressionStream('gzip')
     );
     const buffer = await new Response(stream).arrayBuffer();
@@ -56,8 +58,11 @@ function assertCleanCoreEntry(raw: unknown, shardId: string, lineNum: number): O
   const obj = raw as Record<string, unknown>;
   if (
     typeof obj.id !== 'string' ||
+    obj.id.trim().length === 0 ||
     typeof obj.headword !== 'string' ||
+    obj.headword.trim().length === 0 ||
     typeof obj.normalizedHeadword !== 'string' ||
+    obj.normalizedHeadword.trim().length === 0 ||
     !Array.isArray(obj.senses) ||
     !Array.isArray(obj.sourceRefs)
   ) {
@@ -79,12 +84,53 @@ function assertCleanCoreEntry(raw: unknown, shardId: string, lineNum: number): O
     );
   }
   for (const ref of obj.sourceRefs) {
-    if (!ref || typeof ref !== 'object') continue;
+    if (!ref || typeof ref !== 'object') {
+      throw new ShardValidationError('corrupted', `Malformed sourceRef in ${obj.id} at ${shardId}:${lineNum}`);
+    }
     if ((ref as { sourceRepo?: string }).sourceRepo === 'skypediacode-en-vi') {
       throw new ShardValidationError(
         'corrupted',
         `Excluded source skypediacode-en-vi rejected (${obj.id})`
       );
+    }
+  }
+  for (const sense of obj.senses) {
+    if (!sense || typeof sense !== 'object') {
+      throw new ShardValidationError('corrupted', `Malformed sense item in ${obj.id} at ${shardId}:${lineNum}`);
+    }
+    const sObj = sense as Record<string, unknown>;
+    if (Array.isArray(sObj.sourceRefs)) {
+      for (const ref of sObj.sourceRefs) {
+        if (!ref || typeof ref !== 'object') {
+          throw new ShardValidationError('corrupted', `Malformed sense sourceRef in ${obj.id} at ${shardId}:${lineNum}`);
+        }
+        if ((ref as { sourceRepo?: string }).sourceRepo === 'skypediacode-en-vi') {
+          throw new ShardValidationError(
+            'corrupted',
+            `Excluded source skypediacode-en-vi rejected (${obj.id})`
+          );
+        }
+      }
+    }
+    if (Array.isArray(sObj.vietnameseMeanings)) {
+      for (const vm of sObj.vietnameseMeanings) {
+        if (vm && typeof vm === 'object' && (vm as { sourceRepo?: string }).sourceRepo === 'skypediacode-en-vi') {
+          throw new ShardValidationError(
+            'corrupted',
+            `Excluded source skypediacode-en-vi rejected (${obj.id})`
+          );
+        }
+      }
+    }
+    if (Array.isArray(sObj.confidenceProvenance)) {
+      for (const cp of sObj.confidenceProvenance) {
+        if (cp && typeof cp === 'object' && (cp as { sourceRepo?: string }).sourceRepo === 'skypediacode-en-vi') {
+          throw new ShardValidationError(
+            'corrupted',
+            `Excluded source skypediacode-en-vi rejected (${obj.id})`
+          );
+        }
+      }
     }
   }
   return obj as unknown as OfflineCanonicalEntry;
@@ -101,14 +147,24 @@ function assertCleanCoreInflection(
   const obj = raw as Record<string, unknown>;
   if (
     typeof obj.id !== 'string' ||
+    obj.id.trim().length === 0 ||
     typeof obj.normalizedVariant !== 'string' ||
+    obj.normalizedVariant.trim().length === 0 ||
     typeof obj.normalizedLemma !== 'string' ||
+    obj.normalizedLemma.trim().length === 0 ||
     typeof obj.canonicalEntryId !== 'string' ||
+    obj.canonicalEntryId.trim().length === 0 ||
     (obj.qualityTier !== 'canonical' && obj.qualityTier !== 'broad_lookup')
   ) {
     throw new ShardValidationError(
       'corrupted',
       `Malformed inflection fields at ${shardId}:${lineNum}`
+    );
+  }
+  if (obj.legalHoldStatus !== undefined && obj.legalHoldStatus !== 'cc_by_sa_4_0_compatible') {
+    throw new ShardValidationError(
+      'corrupted',
+      `Incompatible legal hold status rejected (${obj.id})`
     );
   }
   if ((obj.sourceRepo as string) === 'skypediacode-en-vi') {
@@ -137,6 +193,12 @@ export async function verifyDecompressAndParseShard(
   if (options?.alreadyDecompressedByTransport && !isGzipMagic) {
     rawBytes = gzOrDecodedBytes;
   } else {
+    if (gzOrDecodedBytes.byteLength !== shardMeta.gzipBytes) {
+      throw new ShardValidationError(
+        'corrupted',
+        `Gzip byte size mismatch on ${shardMeta.shardId}: expected ${shardMeta.gzipBytes}, got ${gzOrDecodedBytes.byteLength}`
+      );
+    }
     const actualGzipSha = await sha256Hex(gzOrDecodedBytes);
     if (actualGzipSha !== shardMeta.gzipSha256.toLowerCase()) {
       throw new ShardValidationError(

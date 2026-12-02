@@ -14,6 +14,12 @@ import {
 } from 'lucide-react';
 import { lookupEnglish, lookupVietnamese, standardTranslateText } from '../services/api';
 import { playPronunciation } from '../services/audio';
+import {
+  buildInflectionDisplayInfo,
+  buildPronunciationDisplayItems,
+  groupEnEntriesByPos,
+  groupViSensesByPos,
+} from '../services/dictionaryPresentation';
 import { db } from '../services/db';
 import {
   lookupDictionaryWithOfflineFallback,
@@ -296,31 +302,15 @@ export function StoryWordPopover({
   }, []);
 
   const headword = enData?.word || viData?.word || normalized;
-  const firstEntry = enData?.entries?.[0];
-  const ukPron = firstEntry?.pronunciations?.uk;
-  const usPron = firstEntry?.pronunciations?.us;
   const fallbackIpa = localTranslation?.ipa || null;
-
-  const flatEnSenses = useMemo(() => {
-    if (!enData) return [];
-    const list: Array<{
-      pos: string;
-      definition: string;
-      example?: string;
-      synonyms: string[];
-    }> = [];
-    for (const entry of enData.entries) {
-      for (const sense of entry.senses) {
-        list.push({
-          pos: entry.partOfSpeech,
-          definition: sense.definition,
-          example: sense.examples?.[0]?.en,
-          synonyms: sense.synonyms || [],
-        });
-      }
-    }
-    return list;
-  }, [enData]);
+  const pronunciationItems = useMemo(
+    () => buildPronunciationDisplayItems(enData, fallbackIpa),
+    [enData, fallbackIpa]
+  );
+  const inflectionInfo = useMemo(
+    () => buildInflectionDisplayInfo({ headword, matchedInflection }),
+    [headword, matchedInflection]
+  );
 
   const buildResolvedSourceRef = (): VocabSourceRefInput => {
     if (sourceRef) return sourceRef;
@@ -379,9 +369,22 @@ export function StoryWordPopover({
     }
   };
 
-  const viSenses = viData?.senses || [];
-  const totalCount = lastDictTab === 'vi' ? viSenses.length : flatEnSenses.length;
-  const visibleLimit = expanded ? totalCount : DEFAULT_EXPANDED_SENSES;
+  const groupedVi = useMemo(
+    () =>
+      groupViSensesByPos(viData?.senses, {
+        limit: expanded ? undefined : DEFAULT_EXPANDED_SENSES,
+      }),
+    [viData, expanded]
+  );
+  const groupedEn = useMemo(
+    () =>
+      groupEnEntriesByPos(enData?.entries, {
+        limit: expanded ? undefined : DEFAULT_EXPANDED_SENSES,
+      }),
+    [enData, expanded]
+  );
+  const activeGrouped = lastDictTab === 'vi' ? groupedVi : groupedEn;
+  const totalCount = activeGrouped.totalCount;
   const hasMore = totalCount > DEFAULT_EXPANDED_SENSES;
   const showErrorBlock = Boolean(
     !loading && errorState && !(lastDictTab === 'vi' && localTranslation)
@@ -417,21 +420,37 @@ export function StoryWordPopover({
       {/* Compact Sticky Header */}
       <div className="px-3.5 pt-3 pb-2 border-b border-[var(--border)]/75 space-y-2 shrink-0">
         <div className="flex items-start justify-between gap-2">
-          <div className="min-w-0 flex flex-wrap items-center gap-1.5">
-            <h3 className="font-display text-lg font-extrabold leading-tight truncate text-[var(--text)]">
-              {headword}
-            </h3>
-            {(fromCache || fromOfflineDictionary || localTranslation) && (
-              <span className="px-2 py-0.5 rounded-full bg-[var(--sky)] text-[var(--text)] text-[10px] font-bold">
-                Offline
-              </span>
-            )}
-            {matchedInflection &&
-              matchedInflection.lemma.toLowerCase() !== matchedInflection.variant.toLowerCase() && (
-                <span className="text-[11px] text-[var(--text-muted)]">
-                  Biến thể của &ldquo;{matchedInflection.lemma}&rdquo;
+          <div className="min-w-0 flex-1 space-y-1">
+            <div className="flex flex-wrap items-center gap-1.5 min-w-0">
+              <h3 className="font-display text-lg font-extrabold leading-tight break-words text-[var(--text)]">
+                {headword}
+              </h3>
+              {(fromCache || fromOfflineDictionary || localTranslation) && (
+                <span className="px-2 py-0.5 rounded-full bg-[var(--sky)] text-[var(--text)] text-[10px] font-bold shrink-0">
+                  Offline
                 </span>
               )}
+            </div>
+            {inflectionInfo.relation && (
+              <p className="text-[11px] text-[var(--text-muted)] leading-snug break-words">
+                {inflectionInfo.relation.showQueryVariant
+                  ? `Biến thể “${inflectionInfo.relation.variant}” → gốc `
+                  : 'Từ gốc: '}
+                {inflectionInfo.relation.lemmaClickable ? (
+                  <button
+                    type="button"
+                    onClick={() => onSelectWord(inflectionInfo.relation!.lemma)}
+                    className="font-bold text-[var(--text)] underline hover:opacity-80"
+                  >
+                    {inflectionInfo.relation.lemma}
+                  </button>
+                ) : (
+                  <strong className="font-bold text-[var(--text)]">
+                    {inflectionInfo.relation.lemma}
+                  </strong>
+                )}
+              </p>
+            )}
           </div>
 
           <div className="flex items-center gap-1 shrink-0">
@@ -517,37 +536,33 @@ export function StoryWordPopover({
             </button>
           </div>
 
-          <div className="flex items-center gap-1.5">
-            <button
-              type="button"
-              onClick={() => void playPronunciation(ukPron?.audio, headword, 'uk')}
-              aria-label={`Phát âm Anh-Anh từ ${headword}`}
-              className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full app-surface-2 hover:bg-[var(--sky)] text-[11px] transition-colors"
-            >
-              <span className="font-bold">UK</span>
-              {(ukPron?.ipa || fallbackIpa) && (
-                <span className="font-mono text-[10px] text-[var(--text-muted)] max-w-[78px] truncate">
-                  {ukPron?.ipa || fallbackIpa}
-                </span>
-              )}
-              <Volume2 className="w-3.5 h-3.5 shrink-0" strokeWidth={1.75} />
-            </button>
-
-            <button
-              type="button"
-              onClick={() => void playPronunciation(usPron?.audio, headword, 'us')}
-              aria-label={`Phát âm Anh-Mỹ từ ${headword}`}
-              className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full app-surface-2 hover:bg-[var(--peach)] text-[11px] transition-colors"
-            >
-              <span className="font-bold">US</span>
-              {(usPron?.ipa || fallbackIpa) && (
-                <span className="font-mono text-[10px] text-[var(--text-muted)] max-w-[78px] truncate">
-                  {usPron?.ipa || fallbackIpa}
-                </span>
-              )}
-              <Volume2 className="w-3.5 h-3.5 shrink-0" strokeWidth={1.75} />
-            </button>
-          </div>
+          {pronunciationItems.length > 0 && (
+            <div className="flex flex-wrap items-center gap-1.5" data-testid="popover-pronunciation-row">
+              {pronunciationItems.map((item) => (
+                <button
+                  key={item.id}
+                  type="button"
+                  onClick={() => void playPronunciation(item.audio, headword, item.accent)}
+                  aria-label={
+                    item.ipa
+                      ? `Phát âm ${item.label} ${item.ipa} từ ${headword}`
+                      : `Nghe phát âm ${item.label} từ ${headword}`
+                  }
+                  className={`inline-flex items-center gap-1 max-w-full px-2.5 py-1 rounded-full app-surface-2 text-[11px] transition-colors ${
+                    item.accent === 'uk' ? 'hover:bg-[var(--sky)]' : 'hover:bg-[var(--peach)]'
+                  }`}
+                >
+                  <span className="font-bold shrink-0">{item.label}</span>
+                  {item.ipa && (
+                    <span className="font-mono text-[10px] text-[var(--text-muted)] break-all">
+                      {item.ipa}
+                    </span>
+                  )}
+                  <Volume2 className="w-3.5 h-3.5 shrink-0" strokeWidth={1.75} />
+                </button>
+              ))}
+            </div>
+          )}
         </div>
       </div>
 
@@ -644,104 +659,156 @@ export function StoryWordPopover({
 
         {!loading && !errorState && lastDictTab === 'vi' && viData && (
           <>
-            {viSenses.length === 0 ? (
+            {groupedVi.totalCount === 0 ? (
               !localTranslation && (
                 <p className="text-xs text-[var(--text-muted)]">
                   Chưa có nghĩa tiếng Việt. Thử chuyển sang tab &ldquo;Anh – Anh&rdquo; ở trên.
                 </p>
               )
             ) : (
-              <ol className="space-y-2.5">
-                {viSenses.slice(0, visibleLimit).map((sense, idx) => (
-                  <li
-                    key={idx}
-                    className="pb-2 border-b border-[var(--border)]/60 last:border-b-0 last:pb-0 space-y-1"
+              <div className="space-y-3">
+                {groupedVi.groups.map((group, gIdx) => (
+                  <section
+                    key={`${group.posKey}-${gIdx}`}
+                    className="space-y-1.5"
+                    data-pos-group={group.posKey}
                   >
-                    {sense.partOfSpeech && (
+                    {group.partOfSpeech && (
                       <span className="inline-block px-2 py-0.5 rounded-full bg-[var(--lavender)] text-[var(--text)] text-[10px] font-bold">
-                        {sense.partOfSpeech}
+                        {group.partOfSpeech}
                       </span>
                     )}
-                    {sense.meaningVi ? (
-                      <div className="space-y-0.5">
-                        <p className="text-sm font-bold leading-snug text-[var(--text)]">
-                          {sense.meaningVi}
-                        </p>
-                        {sense.definitionVi && (
-                          <p className="text-xs leading-snug text-[var(--text)]">
-                            <span className="font-semibold text-[var(--text-muted)] mr-1">
-                              Giải thích:
-                            </span>
-                            {sense.definitionVi}
-                          </p>
-                        )}
-                        {sense.definitionEn && (
-                          <p className="text-[11px] italic text-[var(--text-muted)] leading-snug">
-                            {sense.definitionEn}
-                          </p>
-                        )}
-                      </div>
-                    ) : sense.definitionEn ? (
-                      <div className="space-y-0.5">
-                        <p className="text-[13.5px] font-semibold leading-snug text-[var(--text)]">
-                          {sense.definitionEn}
-                        </p>
-                        <p className="text-[11px] text-[var(--text-muted)]">
-                          Đang hiển thị định nghĩa tiếng Anh (cần mạng để dịch tự động).
-                        </p>
-                      </div>
-                    ) : null}
-                    {sense.examples?.[0] && (
-                      <div className="pl-2.5 border-l-2 border-[var(--matcha)] text-xs space-y-0.5">
-                        {sense.examples[0].en && (
-                          <p className="font-medium text-[var(--text)]">{sense.examples[0].en}</p>
-                        )}
-                        {sense.examples[0].vi && (
-                          <p className="text-[var(--text-muted)]">{sense.examples[0].vi}</p>
-                        )}
-                      </div>
-                    )}
-                  </li>
+                    <ol className="space-y-2">
+                      {group.senses.map((sense, sIdx) => (
+                        <li
+                          key={sIdx}
+                          className="pb-2 border-b border-[var(--border)]/60 last:border-b-0 last:pb-0 space-y-1"
+                        >
+                          <div className="flex items-start gap-1.5 min-w-0">
+                            {(group.senses.length > 1 || groupedVi.totalCount > 1) && (
+                              <span className="text-[11px] font-bold text-[var(--text-muted)] mt-0.5 tabular-nums shrink-0">
+                                {sIdx + 1}.
+                              </span>
+                            )}
+                            <div className="flex-1 min-w-0 space-y-1">
+                              {sense.meaningVi ? (
+                                <div className="space-y-0.5">
+                                  <p className="text-sm font-bold leading-snug text-[var(--text)] break-words">
+                                    {sense.meaningVi}
+                                  </p>
+                                  {sense.definitionVi && (
+                                    <p className="text-xs leading-snug text-[var(--text)] break-words">
+                                      <span className="font-semibold text-[var(--text-muted)] mr-1">
+                                        Giải thích:
+                                      </span>
+                                      {sense.definitionVi}
+                                    </p>
+                                  )}
+                                  {sense.definitionEn && (
+                                    <p className="text-[11px] italic text-[var(--text-muted)] leading-snug break-words">
+                                      {sense.definitionEn}
+                                    </p>
+                                  )}
+                                </div>
+                              ) : sense.definitionEn ? (
+                                <div className="space-y-0.5">
+                                  <p className="text-[13.5px] font-semibold leading-snug text-[var(--text)] break-words">
+                                    {sense.definitionEn}
+                                  </p>
+                                  <p className="text-[11px] text-[var(--text-muted)] break-words">
+                                    {sense.isPendingTranslation && !isOnline
+                                      ? 'Đang hiển thị định nghĩa tiếng Anh (cần mạng để dịch tự động).'
+                                      : 'Chưa có nghĩa tiếng Việt — hiển thị định nghĩa tiếng Anh.'}
+                                  </p>
+                                </div>
+                              ) : sense.definitionVi ? (
+                                <p className="text-[13.5px] font-semibold leading-snug text-[var(--text)] break-words">
+                                  {sense.definitionVi}
+                                </p>
+                              ) : null}
+                              {sense.examples?.[0] && (
+                                <div className="pl-2.5 border-l-2 border-[var(--matcha)] text-xs space-y-0.5">
+                                  {sense.examples[0].en && (
+                                    <p className="font-medium text-[var(--text)] break-words">
+                                      {sense.examples[0].en}
+                                    </p>
+                                  )}
+                                  {sense.examples[0].vi && (
+                                    <p className="text-[var(--text-muted)] break-words">
+                                      {sense.examples[0].vi}
+                                    </p>
+                                  )}
+                                </div>
+                              )}
+                            </div>
+                          </div>
+                        </li>
+                      ))}
+                    </ol>
+                  </section>
                 ))}
-              </ol>
+              </div>
             )}
           </>
         )}
 
         {!loading && !errorState && lastDictTab === 'en' && enData && (
-          <ol className="space-y-2.5">
-            {flatEnSenses.slice(0, visibleLimit).map((item, idx) => (
-              <li
-                key={idx}
-                className="pb-2 border-b border-[var(--border)]/60 last:border-b-0 last:pb-0 space-y-1"
+          <div className="space-y-3">
+            {groupedEn.groups.map((group, gIdx) => (
+              <section
+                key={`${group.posKey}-${gIdx}`}
+                className="space-y-1.5"
+                data-pos-group={group.posKey}
               >
-                <span className="inline-block px-2 py-0.5 rounded-full bg-[var(--sky)] text-[var(--text)] text-[10px] font-bold capitalize">
-                  {item.pos}
-                </span>
-                <p className="text-[13.5px] leading-snug text-[var(--text)]">{item.definition}</p>
-                {item.example && (
-                  <p className="pl-2.5 border-l-2 border-[var(--matcha)] text-xs italic text-[var(--text-muted)]">
-                    &ldquo;{item.example}&rdquo;
-                  </p>
+                {group.partOfSpeech && (
+                  <span className="inline-block px-2 py-0.5 rounded-full bg-[var(--sky)] text-[var(--text)] text-[10px] font-bold">
+                    {group.partOfSpeech}
+                  </span>
                 )}
-                {item.synonyms.length > 0 && (
-                  <div className="flex flex-wrap items-center gap-1 pt-0.5">
-                    <span className="text-[11px] text-[var(--text-muted)]">Đồng nghĩa:</span>
-                    {item.synonyms.slice(0, 4).map((syn) => (
-                      <button
-                        key={syn}
-                        type="button"
-                        onClick={() => onSelectWord(syn)}
-                        className="px-2 py-0.5 rounded-full bg-[var(--lavender)] hover:bg-[var(--lavender-deep)] text-[var(--text)] text-[11px] font-semibold transition-colors"
-                      >
-                        {syn}
-                      </button>
-                    ))}
-                  </div>
-                )}
-              </li>
+                <ol className="space-y-2">
+                  {group.senses.map((item, sIdx) => (
+                    <li
+                      key={sIdx}
+                      className="pb-2 border-b border-[var(--border)]/60 last:border-b-0 last:pb-0 space-y-1"
+                    >
+                      <div className="flex items-start gap-1.5 min-w-0">
+                        {(group.senses.length > 1 || groupedEn.totalCount > 1) && (
+                          <span className="text-[11px] font-bold text-[var(--text-muted)] mt-0.5 tabular-nums shrink-0">
+                            {sIdx + 1}.
+                          </span>
+                        )}
+                        <div className="flex-1 min-w-0 space-y-1">
+                          <p className="text-[13.5px] leading-snug text-[var(--text)] break-words">
+                            {item.definition}
+                          </p>
+                          {item.examples[0]?.en && (
+                            <p className="pl-2.5 border-l-2 border-[var(--matcha)] text-xs italic text-[var(--text-muted)] break-words">
+                              &ldquo;{item.examples[0].en}&rdquo;
+                            </p>
+                          )}
+                          {item.synonyms.length > 0 && (
+                            <div className="flex flex-wrap items-center gap-1 pt-0.5">
+                              <span className="text-[11px] text-[var(--text-muted)]">Đồng nghĩa:</span>
+                              {item.synonyms.slice(0, 4).map((syn) => (
+                                <button
+                                  key={syn}
+                                  type="button"
+                                  onClick={() => onSelectWord(syn)}
+                                  className="px-2 py-0.5 rounded-full bg-[var(--lavender)] hover:bg-[var(--lavender-deep)] text-[var(--text)] text-[11px] font-semibold transition-colors"
+                                >
+                                  {syn}
+                                </button>
+                              ))}
+                            </div>
+                          )}
+                        </div>
+                      </div>
+                    </li>
+                  ))}
+                </ol>
+              </section>
             ))}
-          </ol>
+          </div>
         )}
 
         {!loading && !errorState && hasMore && (

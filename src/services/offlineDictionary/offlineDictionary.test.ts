@@ -261,33 +261,35 @@ function createDiskPackFetch(baseDir: string): {
 
 test('1-2. LookEngOfflineDictDB schema definition, upgrade path, and strict isolation from TraTuDB', () => {
   assert.equal(OFFLINE_DICT_DB_NAME, 'LookEngOfflineDictDB');
-  assert.equal(OFFLINE_DICT_DB_SCHEMA_VERSION, 1);
+  assert.equal(OFFLINE_DICT_DB_SCHEMA_VERSION, 2);
   assert.notEqual(OFFLINE_DICT_DB_NAME, traTuDb.name);
 
-  const dbV1 = new LookEngOfflineDictDB('LookEngOfflineDictDB');
-  assert.equal(dbV1.name, 'LookEngOfflineDictDB');
-  assert.equal(dbV1.verno, 1);
+  const dbV2 = new LookEngOfflineDictDB('LookEngOfflineDictDB');
+  assert.equal(dbV2.name, 'LookEngOfflineDictDB');
+  assert.equal(dbV2.verno, 2);
   assert.deepEqual(
-    dbV1.tables.map((t) => t.name).sort(),
-    ['entries', 'inflections', 'meta', 'shards']
+    dbV2.tables.map((t) => t.name).sort(),
+    ['entries', 'inflections', 'meta', 'packs', 'shards']
   );
 
-  // Verify clean Dexie schema upgrade path (v1 -> v2)
+  // Verify clean Dexie schema upgrade path (v2 -> v3)
   class UpgradedOfflineDb extends LookEngOfflineDictDB {
     constructor() {
       super('LookEngOfflineDictDB');
-      this.version(2).stores({
+      this.version(3).stores({
         meta: '&key',
-        shards: '&pk, [datasetVersion+shardId], [datasetVersion+kind], [datasetVersion+lastAccessedAt], datasetVersion',
+        shards:
+          '&pk, [datasetVersion+shardId], [datasetVersion+kind], [datasetVersion+lastAccessedAt], [datasetVersion+packId], datasetVersion',
         entries: '&pk, [datasetVersion+normalizedHeadword], [datasetVersion+shardId], id, datasetVersion',
         inflections:
           '&pk, [datasetVersion+normalizedVariant], [datasetVersion+normalizedLemma], [datasetVersion+canonicalEntryId], [datasetVersion+shardId], [datasetVersion+qualityTier], datasetVersion',
+        packs: '&pk, [datasetVersion+packId], datasetVersion',
       });
     }
   }
-  const dbV2 = new UpgradedOfflineDb();
-  assert.equal(dbV2.verno, 2);
-  assert.ok(dbV2 instanceof Dexie);
+  const dbV3 = new UpgradedOfflineDb();
+  assert.equal(dbV3.verno, 3);
+  assert.ok(dbV3 instanceof Dexie);
   assert.equal(traTuDb.name, 'TraTuDB');
   assert.equal(traTuDb.verno, 5);
 });

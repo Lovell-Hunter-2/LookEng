@@ -1,0 +1,219 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lookeng.local/schemas/offline-dictionary-packs-4b3a.v1.json",
+  "title": "LookEng Offline Dictionary Content-Type Pack Manifest",
+  "description": "Manifest schema for LookEng content-type offline dictionary packs (Phase 4B-3A), enforcing disjoint base segments, SHA-256 verification, dependency-based composite bundles, and empirically computed byte sizes.",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "datasetVersion",
+    "license",
+    "activePayloadFormat",
+    "sizeEstimationMethodology",
+    "packs",
+    "deferredCategories"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "schemaVersion": {
+      "type": "string",
+      "const": "lookeng-offline-packs-4b3a.v1"
+    },
+    "datasetVersion": {
+      "type": "string",
+      "minLength": 1
+    },
+    "license": {
+      "type": "string",
+      "const": "CC BY-SA 4.0"
+    },
+    "activePayloadFormat": {
+      "type": "string",
+      "enum": ["canonical_entry_jsonl_gz", "compact_projection_jsonl_gz"]
+    },
+    "sizeEstimationMethodology": {
+      "type": "object",
+      "required": [
+        "compressedSizeBytes",
+        "uncompressedSizeBytes",
+        "estimatedStorageSizeBytes"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "compressedSizeBytes": { "type": "string" },
+        "uncompressedSizeBytes": { "type": "string" },
+        "estimatedStorageSizeBytes": { "type": "string" }
+      }
+    },
+    "packs": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/PackDefinition"
+      }
+    },
+    "deferredCategories": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/DeferredCategory"
+      }
+    }
+  },
+  "$defs": {
+    "PackShardItem": {
+      "type": "object",
+      "required": [
+        "shardId",
+        "packId",
+        "kind",
+        "relativePath",
+        "prefixStart",
+        "prefixEnd",
+        "minKey",
+        "maxKey",
+        "recordCount",
+        "uncompressedBytes",
+        "gzipBytes",
+        "uncompressedSha256",
+        "gzipSha256"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "shardId": { "type": "string", "minLength": 1 },
+        "packId": { "type": "string", "minLength": 1 },
+        "kind": { "type": "string", "enum": ["entries", "inflections"] },
+        "relativePath": { "type": "string", "pattern": "^packs/.+\\.jsonl\\.gz$" },
+        "prefixStart": { "type": "string", "minLength": 1 },
+        "prefixEnd": { "type": "string", "minLength": 1 },
+        "minKey": { "type": "string", "minLength": 1 },
+        "maxKey": { "type": "string", "minLength": 1 },
+        "recordCount": { "type": "integer", "minimum": 1 },
+        "uncompressedBytes": { "type": "integer", "minimum": 1 },
+        "gzipBytes": { "type": "integer", "minimum": 1 },
+        "uncompressedSha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+        "gzipSha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" }
+      }
+    },
+    "PackDefinition": {
+      "type": "object",
+      "required": [
+        "packId",
+        "displayName",
+        "description",
+        "packKind",
+        "classificationRule",
+        "classificationConfidence",
+        "recommendedDefault",
+        "dependencies",
+        "datasetVersion",
+        "license",
+        "entryCount",
+        "senseCount",
+        "inflectionCount",
+        "compressedSizeBytes",
+        "uncompressedSizeBytes",
+        "estimatedStorageSizeBytes",
+        "shardCount",
+        "shards",
+        "sha256"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "packId": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+        "displayName": { "type": "string", "minLength": 1 },
+        "description": { "type": "string", "minLength": 1 },
+        "packKind": {
+          "type": "string",
+          "enum": ["base_segment", "composite_bundle"]
+        },
+        "classificationRule": { "type": "string", "minLength": 1 },
+        "classificationConfidence": {
+          "type": "string",
+          "enum": [
+            "high",
+            "heuristic_medium",
+            "native_pos_heterogeneous",
+            "high_mixed_domain",
+            "exact_clean_core_union"
+          ]
+        },
+        "recommendedDefault": { "type": "boolean" },
+        "dependencies": {
+          "type": "array",
+          "items": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+          "uniqueItems": true
+        },
+        "datasetVersion": { "type": "string", "minLength": 1 },
+        "license": { "type": "string", "const": "CC BY-SA 4.0" },
+        "entryCount": { "type": "integer", "minimum": 0 },
+        "senseCount": { "type": "integer", "minimum": 0 },
+        "inflectionCount": { "type": "integer", "minimum": 0 },
+        "compressedSizeBytes": { "type": "integer", "minimum": 0 },
+        "uncompressedSizeBytes": { "type": "integer", "minimum": 0 },
+        "estimatedStorageSizeBytes": { "type": "integer", "minimum": 0 },
+        "compactReferenceBytes": {
+          "type": "object",
+          "required": [
+            "compressedSizeBytes",
+            "uncompressedSizeBytes",
+            "estimatedStorageSizeBytes"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "compressedSizeBytes": { "type": "integer", "minimum": 0 },
+            "uncompressedSizeBytes": { "type": "integer", "minimum": 0 },
+            "estimatedStorageSizeBytes": { "type": "integer", "minimum": 0 }
+          }
+        },
+        "shardCount": { "type": "integer", "minimum": 0 },
+        "shards": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/PackShardItem" }
+        },
+        "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "packKind": { "const": "composite_bundle" } } },
+          "then": {
+            "properties": {
+              "dependencies": { "minItems": 1 },
+              "shards": { "maxItems": 0 }
+            }
+          }
+        },
+        {
+          "if": { "properties": { "packKind": { "const": "base_segment" } } },
+          "then": {
+            "properties": {
+              "shards": { "minItems": 1 }
+            }
+          }
+        }
+      ]
+    },
+    "DeferredCategory": {
+      "type": "object",
+      "required": [
+        "categoryId",
+        "proposedName",
+        "status",
+        "cleanCoreTaggedCount",
+        "reason",
+        "futureRequirement"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "categoryId": { "type": "string" },
+        "proposedName": { "type": "string" },
+        "status": { "type": "string", "const": "deferred_unreliable_in_clean_core" },
+        "cleanCoreTaggedCount": { "type": "integer", "minimum": 0 },
+        "reason": { "type": "string" },
+        "futureRequirement": { "type": "string" }
+      }
+    }
+  }
+}

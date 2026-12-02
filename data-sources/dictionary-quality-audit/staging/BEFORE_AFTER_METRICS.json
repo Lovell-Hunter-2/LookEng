@@ -1,0 +1,71 @@
+{
+  "generatedAt": "2026-12-02T17:00:06.597Z",
+  "baselineDatasetVersion": "4B0.1.0-clean-core",
+  "stagedDatasetVersion": "4C2.0.0-staged-remediation",
+  "phaseA_runtimeBroadLookupSafety": {
+    "totalBroadLookupRows": 46511,
+    "uniqueBroadLookupVariants": 39779,
+    "exposedBroadVariantsWithoutCanonicalOrHeadword": 36035,
+    "before_exposedUnsafeVariantsAutoAccepted": 36035,
+    "after_exposedSafeVariantsAcceptedAtRuntime": 35563,
+    "after_exposedUnsafeVariantsBlockedAtRuntime": 472,
+    "blockedBreakdownByReason": {
+      "punctuation_or_symbol_only": 35,
+      "ambiguous_archaic_or_dialectal": 11,
+      "reconstructed_or_markup_prefix": 2,
+      "ambiguous_overgenerated_short_variant": 213,
+      "excessive_fanout_ambiguity": 72,
+      "single_ascii_letter_dotted": 17,
+      "multiword_gloss_leak": 122
+    }
+  },
+  "phaseB_inflectionDeduplicationAndNorm": {
+    "before_totalInflections": 212543,
+    "after_totalInflections": 199558,
+    "before_exactTupleDuplicates": 12985,
+    "after_exactTupleDuplicates": 0,
+    "deduplicatedGroupsApplied": 12985,
+    "dedupMergedSourceRecordIdsPreserved": 33004,
+    "dedupCasingVariantPairsPreserved": 235,
+    "preservedDistinctPosVariantPairs": 193,
+    "before_variantNormalizationMismatches": 1,
+    "after_variantNormalizationMismatches": 0
+  },
+  "phaseC_verifiedContentFixesAndBacklog": {
+    "before_totalEntries": 160234,
+    "after_totalEntries": 160234,
+    "before_totalSenses": 189091,
+    "after_totalSenses": 189091,
+    "before_placeholderMeaningsVi": 1,
+    "after_placeholderMeaningsVi": 0,
+    "before_unbalancedParensSenses": 6,
+    "after_unbalancedParensSenses": 3,
+    "verifiedDeterministicContentFixesApplied": 4,
+    "fabricatedVietnameseMeanings": 0,
+    "lowConfidenceSensesUntouchedPolicyApplied": 32327,
+    "manualReviewBacklogTotal": 1681,
+    "manualReviewBacklogByCategory": {
+      "self_echo_meaning_vi": 786,
+      "thi05_unaccented_vietnamese": 649,
+      "pos_parenthetical_mismatch": 1,
+      "missing_pos_untagged": 1,
+      "ambiguous_or_truncated_paren": 3,
+      "mixed_english_usage_note": 1,
+      "unaccented_or_untranslated_non_thi05": 3,
+      "case_collision_same_pos": 44,
+      "inflection_distinct_pos_overlap": 193
+    }
+  },
+  "phaseD_stagingStorageImpact": {
+    "contentModifiedShards": 4,
+    "inflectionModifiedShards": 140,
+    "unmodifiedShardsCopiedVerbatim": 143,
+    "before_compressedBytes": 38296355,
+    "after_compressedBytes": 38032824
+  },
+  "baselineAuditRef": {
+    "auditPhase": "Phase 4C-1",
+    "packsManifestSha256": "593e3029fcdc730a040f6a23c4e4c6b8028a7bef23b0cce4cabd17ed74049537",
+    "shardManifestSha256": "341c4edaaf9f7f4426fdb306c626573aa0fc71955a5cd0627e7949a57977fcc2"
+  }
+}

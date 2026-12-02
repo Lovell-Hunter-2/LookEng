@@ -3,32 +3,43 @@ import type {
   OfflineDictEntryRecord,
   OfflineDictInflectionRecord,
   OfflineDictMetaRecord,
+  OfflineDictPackRecord,
   OfflineDictShardRecord,
   ShardKind,
 } from './types';
 
 export const OFFLINE_DICT_DB_NAME = 'LookEngOfflineDictDB' as const;
-export const OFFLINE_DICT_DB_SCHEMA_VERSION = 1;
+export const OFFLINE_DICT_DB_SCHEMA_VERSION = 2;
 
 /**
  * Isolated IndexedDB store for LookEng's offline dictionary clean core.
  * Kept strictly separate from `TraTuDB` so user study data and JSON backups
- * never mix with static dictionary shards.
+ * never mix with static dictionary shards or packs.
  */
 export class LookEngOfflineDictDB extends Dexie {
   meta!: Table<OfflineDictMetaRecord, string>;
   shards!: Table<OfflineDictShardRecord, string>;
   entries!: Table<OfflineDictEntryRecord, string>;
   inflections!: Table<OfflineDictInflectionRecord, string>;
+  packs!: Table<OfflineDictPackRecord, string>;
 
   constructor(dbName: string = OFFLINE_DICT_DB_NAME) {
     super(dbName);
-    this.version(OFFLINE_DICT_DB_SCHEMA_VERSION).stores({
+    this.version(1).stores({
       meta: '&key',
       shards: '&pk, [datasetVersion+shardId], [datasetVersion+kind], [datasetVersion+lastAccessedAt], datasetVersion',
       entries: '&pk, [datasetVersion+normalizedHeadword], [datasetVersion+shardId], id, datasetVersion',
       inflections:
         '&pk, [datasetVersion+normalizedVariant], [datasetVersion+normalizedLemma], [datasetVersion+canonicalEntryId], [datasetVersion+shardId], [datasetVersion+qualityTier], datasetVersion',
+    });
+    this.version(OFFLINE_DICT_DB_SCHEMA_VERSION).stores({
+      meta: '&key',
+      shards:
+        '&pk, [datasetVersion+shardId], [datasetVersion+kind], [datasetVersion+lastAccessedAt], [datasetVersion+packId], datasetVersion',
+      entries: '&pk, [datasetVersion+normalizedHeadword], [datasetVersion+shardId], id, datasetVersion',
+      inflections:
+        '&pk, [datasetVersion+normalizedVariant], [datasetVersion+normalizedLemma], [datasetVersion+canonicalEntryId], [datasetVersion+shardId], [datasetVersion+qualityTier], datasetVersion',
+      packs: '&pk, [datasetVersion+packId], datasetVersion',
     });
   }
 }
@@ -37,6 +48,8 @@ export interface OfflineDictImportTx {
   putShard(record: OfflineDictShardRecord): Promise<void>;
   putEntries(records: OfflineDictEntryRecord[]): Promise<void>;
   putInflections(records: OfflineDictInflectionRecord[]): Promise<void>;
+  getEntryShardOwners(pks: string[]): Promise<Map<string, string>>;
+  getInflectionShardOwners(pks: string[]): Promise<Map<string, string>>;
   deleteEntriesByShard(datasetVersion: string, shardId: string): Promise<void>;
   deleteInflectionsByShard(datasetVersion: string, shardId: string): Promise<void>;
 }
@@ -47,6 +60,10 @@ export interface OfflineDictStorageAdapter {
   getMeta(key: OfflineDictMetaRecord['key']): Promise<OfflineDictMetaRecord | undefined>;
   putMeta(record: OfflineDictMetaRecord): Promise<void>;
   deleteMeta(key: OfflineDictMetaRecord['key']): Promise<void>;
+  getPack(datasetVersion: string, packId: string): Promise<OfflineDictPackRecord | undefined>;
+  putPack(record: OfflineDictPackRecord): Promise<void>;
+  listPacks(datasetVersion?: string): Promise<OfflineDictPackRecord[]>;
+  deletePack(datasetVersion: string, packId: string): Promise<void>;
   getShard(datasetVersion: string, shardId: string): Promise<OfflineDictShardRecord | undefined>;
   listShards(datasetVersion?: string, kind?: ShardKind): Promise<OfflineDictShardRecord[]>;
   touchShardAccess(datasetVersion: string, shardId: string, accessedAt: number): Promise<void>;
@@ -64,6 +81,8 @@ export interface OfflineDictStorageAdapter {
   ): Promise<OfflineDictInflectionRecord[]>;
   countEntries(datasetVersion?: string): Promise<number>;
   countInflections(datasetVersion?: string): Promise<number>;
+  countEntriesByShard?(datasetVersion: string, shardId: string): Promise<number>;
+  countInflectionsByShard?(datasetVersion: string, shardId: string): Promise<number>;
   runImportTransaction(fn: (tx: OfflineDictImportTx) => Promise<void>): Promise<void>;
   removeShardAndRecords(datasetVersion: string, shardId: string): Promise<void>;
   deleteDatasetVersionData(datasetVersion: string): Promise<void>;
@@ -91,6 +110,28 @@ export class DexieOfflineDictStorage implements OfflineDictStorageAdapter {
 
   async deleteMeta(key: OfflineDictMetaRecord['key']): Promise<void> {
     await this.db.meta.delete(key);
+  }
+
+  async getPack(
+    datasetVersion: string,
+    packId: string
+  ): Promise<OfflineDictPackRecord | undefined> {
+    return this.db.packs.get(`${datasetVersion}:${packId}`);
+  }
+
+  async putPack(record: OfflineDictPackRecord): Promise<void> {
+    await this.db.packs.put(record);
+  }
+
+  async listPacks(datasetVersion?: string): Promise<OfflineDictPackRecord[]> {
+    if (datasetVersion) {
+      return this.db.packs.where('datasetVersion').equals(datasetVersion).toArray();
+    }
+    return this.db.packs.toArray();
+  }
+
+  async deletePack(datasetVersion: string, packId: string): Promise<void> {
+    await this.db.packs.delete(`${datasetVersion}:${packId}`);
   }
 
   async getShard(
@@ -160,6 +201,14 @@ export class DexieOfflineDictStorage implements OfflineDictStorageAdapter {
     return this.db.inflections.count();
   }
 
+  async countEntriesByShard(datasetVersion: string, shardId: string): Promise<number> {
+    return this.db.entries.where('[datasetVersion+shardId]').equals([datasetVersion, shardId]).count();
+  }
+
+  async countInflectionsByShard(datasetVersion: string, shardId: string): Promise<number> {
+    return this.db.inflections.where('[datasetVersion+shardId]').equals([datasetVersion, shardId]).count();
+  }
+
   async runImportTransaction(fn: (tx: OfflineDictImportTx) => Promise<void>): Promise<void> {
     await this.db.transaction('rw', [this.db.shards, this.db.entries, this.db.inflections], async () => {
       const tx: OfflineDictImportTx = {
@@ -175,6 +224,28 @@ export class DexieOfflineDictStorage implements OfflineDictStorageAdapter {
           for (let i = 0; i < records.length; i += CHUNK_SIZE) {
             await this.db.inflections.bulkPut(records.slice(i, i + CHUNK_SIZE));
           }
+        },
+        getEntryShardOwners: async (pks) => {
+          const owners = new Map<string, string>();
+          for (let i = 0; i < pks.length; i += CHUNK_SIZE) {
+            const slice = pks.slice(i, i + CHUNK_SIZE);
+            const existing = await this.db.entries.bulkGet(slice);
+            for (const row of existing) {
+              if (row) owners.set(row.pk, row.shardId);
+            }
+          }
+          return owners;
+        },
+        getInflectionShardOwners: async (pks) => {
+          const owners = new Map<string, string>();
+          for (let i = 0; i < pks.length; i += CHUNK_SIZE) {
+            const slice = pks.slice(i, i + CHUNK_SIZE);
+            const existing = await this.db.inflections.bulkGet(slice);
+            for (const row of existing) {
+              if (row) owners.set(row.pk, row.shardId);
+            }
+          }
+          return owners;
         },
         deleteEntriesByShard: async (datasetVersion, shardId) => {
           await this.db.entries
@@ -208,22 +279,28 @@ export class DexieOfflineDictStorage implements OfflineDictStorageAdapter {
   }
 
   async deleteDatasetVersionData(datasetVersion: string): Promise<void> {
-    await this.db.transaction('rw', [this.db.shards, this.db.entries, this.db.inflections], async () => {
-      await this.db.entries.where('datasetVersion').equals(datasetVersion).delete();
-      await this.db.inflections.where('datasetVersion').equals(datasetVersion).delete();
-      await this.db.shards.where('datasetVersion').equals(datasetVersion).delete();
-    });
+    await this.db.transaction(
+      'rw',
+      [this.db.shards, this.db.entries, this.db.inflections, this.db.packs],
+      async () => {
+        await this.db.entries.where('datasetVersion').equals(datasetVersion).delete();
+        await this.db.inflections.where('datasetVersion').equals(datasetVersion).delete();
+        await this.db.shards.where('datasetVersion').equals(datasetVersion).delete();
+        await this.db.packs.where('datasetVersion').equals(datasetVersion).delete();
+      }
+    );
   }
 
   async clearAll(): Promise<void> {
     await this.db.transaction(
       'rw',
-      [this.db.meta, this.db.shards, this.db.entries, this.db.inflections],
+      [this.db.meta, this.db.shards, this.db.entries, this.db.inflections, this.db.packs],
       async () => {
         await this.db.meta.clear();
         await this.db.shards.clear();
         await this.db.entries.clear();
         await this.db.inflections.clear();
+        await this.db.packs.clear();
       }
     );
   }
@@ -248,6 +325,7 @@ export function createInMemoryOfflineDictStorage(
   let shards = new Map<string, OfflineDictShardRecord>();
   let entries = new Map<string, OfflineDictEntryRecord>();
   let inflections = new Map<string, OfflineDictInflectionRecord>();
+  let packs = new Map<string, OfflineDictPackRecord>();
   let quotaLimitBytes = options?.quotaLimitBytes;
   const dbSchemaVersion = options?.dbSchemaVersion ?? OFFLINE_DICT_DB_SCHEMA_VERSION;
 
@@ -290,6 +368,28 @@ export function createInMemoryOfflineDictStorage(
 
     async deleteMeta(key) {
       meta.delete(key);
+    },
+
+    async getPack(datasetVersion, packId) {
+      const rec = packs.get(`${datasetVersion}:${packId}`);
+      return rec ? structuredClone(rec) : undefined;
+    },
+
+    async putPack(record) {
+      packs.set(record.pk, structuredClone(record));
+    },
+
+    async listPacks(datasetVersion) {
+      const list: OfflineDictPackRecord[] = [];
+      for (const p of packs.values()) {
+        if (datasetVersion && p.datasetVersion !== datasetVersion) continue;
+        list.push(structuredClone(p));
+      }
+      return list;
+    },
+
+    async deletePack(datasetVersion, packId) {
+      packs.delete(`${datasetVersion}:${packId}`);
     },
 
     async getShard(datasetVersion, shardId) {
@@ -358,6 +458,22 @@ export function createInMemoryOfflineDictStorage(
       return count;
     },
 
+    async countEntriesByShard(datasetVersion, shardId) {
+      let count = 0;
+      for (const e of entries.values()) {
+        if (e.datasetVersion === datasetVersion && e.shardId === shardId) count += 1;
+      }
+      return count;
+    },
+
+    async countInflectionsByShard(datasetVersion, shardId) {
+      let count = 0;
+      for (const i of inflections.values()) {
+        if (i.datasetVersion === datasetVersion && i.shardId === shardId) count += 1;
+      }
+      return count;
+    },
+
     async runImportTransaction(fn) {
       // Snapshot-and-restore transactional semantics
       const snapShards = new Map(shards);
@@ -391,6 +507,22 @@ export function createInMemoryOfflineDictStorage(
             for (const r of records) {
               inflections.set(r.pk, structuredClone(r));
             }
+          },
+          getEntryShardOwners: async (pks) => {
+            const owners = new Map<string, string>();
+            for (const pk of pks) {
+              const existing = entries.get(pk);
+              if (existing) owners.set(pk, existing.shardId);
+            }
+            return owners;
+          },
+          getInflectionShardOwners: async (pks) => {
+            const owners = new Map<string, string>();
+            for (const pk of pks) {
+              const existing = inflections.get(pk);
+              if (existing) owners.set(pk, existing.shardId);
+            }
+            return owners;
           },
           deleteEntriesByShard: async (datasetVersion, shardId) => {
             for (const [pk, r] of entries.entries()) {
@@ -440,6 +572,9 @@ export function createInMemoryOfflineDictStorage(
       for (const [pk, s] of shards.entries()) {
         if (s.datasetVersion === datasetVersion) shards.delete(pk);
       }
+      for (const [pk, p] of packs.entries()) {
+        if (p.datasetVersion === datasetVersion) packs.delete(pk);
+      }
     },
 
     async clearAll() {
@@ -447,6 +582,7 @@ export function createInMemoryOfflineDictStorage(
       shards.clear();
       entries.clear();
       inflections.clear();
+      packs.clear();
     },
   };
 }

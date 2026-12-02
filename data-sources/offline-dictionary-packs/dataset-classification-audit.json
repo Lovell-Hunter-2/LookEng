@@ -1,0 +1,416 @@
+{
+  "auditVersion": "4B3A.1.0",
+  "datasetVersion": "4B0.1.0-clean-core",
+  "license": "CC BY-SA 4.0",
+  "cleanCoreTotals": {
+    "totalEntryRecords": 160234,
+    "lexicalEntryRecords": 160233,
+    "attributionMetaRecords": 1,
+    "totalSenses": 189091,
+    "lexicalSenses": 189090,
+    "uniqueNormalizedHeadwords": 151262,
+    "totalInflectionRecords": 212543,
+    "repoDistribution": {
+      "koreader-en-vi": 5013,
+      "thichhoc-dict": 142574,
+      "koreader-en-vi+thichhoc-dict": 12646
+    },
+    "enrichmentCoverage": {
+      "withMeaningVi": 160233,
+      "withDefinitionEn": 152095,
+      "withIpa": 92962
+    },
+    "vietnameseTextMarkers": {
+      "idiomTag": 1,
+      "thanhNguSubstring": 12,
+      "collocationSubstring": 1,
+      "phrasalVerbSubstring": 2
+    },
+    "wordCountDistribution": {
+      "1": 93264,
+      "2": 56468,
+      "3": 8268,
+      "5": 367,
+      "4": 1636,
+      "6+": 230
+    },
+    "multiwordTaxonomicPrefixCount": 5476,
+    "multiwordHyphenatedCount": 1883,
+    "phrasalVerbCandidateBreakdown": {
+      "strict2WordVerbParticle": 1884,
+      "broad2To3WordVerbPrepOrParticle": 254
+    }
+  },
+  "partOfSpeechAudit": {
+    "canonicalPartOfSpeech": {
+      "conjunction": {
+        "singleWord": 21,
+        "multiWord": 13,
+        "senses": 39
+      },
+      "noun": {
+        "singleWord": 57923,
+        "multiWord": 61440,
+        "senses": 135104
+      },
+      "adverb": {
+        "singleWord": 3794,
+        "multiWord": 732,
+        "senses": 5377
+      },
+      "suffix": {
+        "singleWord": 24,
+        "multiWord": 0,
+        "senses": 24
+      },
+      "adjective": {
+        "singleWord": 20932,
+        "multiWord": 545,
+        "senses": 26792
+      },
+      "proper_noun": {
+        "singleWord": 1477,
+        "multiWord": 835,
+        "senses": 3022
+      },
+      "interjection": {
+        "singleWord": 87,
+        "multiWord": 43,
+        "senses": 142
+      },
+      "numeral": {
+        "singleWord": 50,
+        "multiWord": 9,
+        "senses": 60
+      },
+      "preposition": {
+        "singleWord": 48,
+        "multiWord": 26,
+        "senses": 90
+      },
+      "verb": {
+        "singleWord": 8798,
+        "multiWord": 3001,
+        "senses": 17996
+      },
+      "phrase": {
+        "singleWord": 4,
+        "multiWord": 314,
+        "senses": 324
+      },
+      "pronoun": {
+        "singleWord": 29,
+        "multiWord": 9,
+        "senses": 40
+      },
+      "determiner": {
+        "singleWord": 27,
+        "multiWord": 2,
+        "senses": 30
+      },
+      "prefix": {
+        "singleWord": 44,
+        "multiWord": 0,
+        "senses": 44
+      },
+      "null": {
+        "singleWord": 1,
+        "multiWord": 0,
+        "senses": 1
+      },
+      "particle": {
+        "singleWord": 5,
+        "multiWord": 0,
+        "senses": 5
+      }
+    },
+    "sourceOriginalPartOfSpeech": {
+      "thichhoc-dict": {
+        "noun": 133265,
+        "adverb": 5216,
+        "adjective": 26327,
+        "verb": 17330
+      },
+      "koreader-en-vi": {
+        "conjunction": 40,
+        "suffix": 24,
+        "adjective": 1605,
+        "noun": 12267,
+        "adverb": 291,
+        "proper_noun": 2382,
+        "interjection": 143,
+        "numeral": 60,
+        "preposition": 92,
+        "phrase": 324,
+        "verb": 2189,
+        "pronoun": 40,
+        "determiner": 31,
+        "prefix": 44,
+        "null": 1,
+        "particle": 5
+      }
+    },
+    "explicitCategoryTagCounts": {
+      "phrasal_verb": 0,
+      "idiom": 0,
+      "collocation": 0,
+      "phrase": 318
+    }
+  },
+  "inflectionAudit": {
+    "variantTypes": {
+      "rule_overgenerated": 37909,
+      "archaic_or_dialectal": 6953,
+      "regular_or_irregular_inflection": 148208,
+      "non_ascii_variant": 761,
+      "multiword_alias": 888,
+      "shared_inflection": 17824
+    },
+    "qualityTiers": {
+      "broad_lookup": 46511,
+      "canonical": 166032
+    }
+  },
+  "runtimeSyncAudit": {
+    "sourcePackagesDir": "data-sources/offline-dictionary-core/packages",
+    "runtimePublicDir": "public/dict-pack",
+    "publicManifestExists": false,
+    "entryShardsInSource": 133,
+    "entryShardsInPublic": 133,
+    "missingEntryShards": [],
+    "inflectionShardsInSource": 129,
+    "inflectionShardsInPublic": 76,
+    "missingInflectionShardCount": 53,
+    "missingInflectionShards": [
+      "i-ng-nx.jsonl.gz",
+      "i-ny-nz.jsonl.gz",
+      "i-o-oo.jsonl.gz",
+      "i-op-ou.jsonl.gz",
+      "i-other.jsonl.gz",
+      "i-ov-oz.jsonl.gz",
+      "i-p-par.jsonl.gz",
+      "i-pas-pd.jsonl.gz",
+      "i-pe-pg.jsonl.gz",
+      "i-ph.jsonl.gz",
+      "i-pi-pk.jsonl.gz",
+      "i-pl-pok.jsonl.gz",
+      "i-pol-pr.jsonl.gz",
+      "i-pra-prn.jsonl.gz",
+      "i-pro-pt.jsonl.gz",
+      "i-pu-py.jsonl.gz",
+      "i-q.jsonl.gz",
+      "i-r-reb.jsonl.gz",
+      "i-rec-rem.jsonl.gz",
+      "i-ren-rh.jsonl.gz",
+      "i-ri-rn.jsonl.gz",
+      "i-ro-rt.jsonl.gz",
+      "i-ru-ry.jsonl.gz",
+      "i-s-sav.jsonl.gz",
+      "i-saw-seb.jsonl.gz",
+      "i-sec-sg.jsonl.gz",
+      "i-sh.jsonl.gz",
+      "i-si-sk.jsonl.gz",
+      "i-sl-sn.jsonl.gz",
+      "i-so.jsonl.gz",
+      "i-sp.jsonl.gz",
+      "i-sq-sth.jsonl.gz",
+      "i-sti-sua.jsonl.gz",
+      "i-sub-sur.jsonl.gz",
+      "i-sus-sz.jsonl.gz",
+      "i-t-td.jsonl.gz",
+      "i-te-tg.jsonl.gz",
+      "i-th.jsonl.gz",
+      "i-ti-tn.jsonl.gz",
+      "i-to-tr.jsonl.gz",
+      "i-tra-trs.jsonl.gz",
+      "i-tru-tz.jsonl.gz",
+      "i-u-ur.jsonl.gz",
+      "i-us-uz.jsonl.gz",
+      "i-v-vg.jsonl.gz",
+      "i-vi-vy.jsonl.gz",
+      "i-w-wd.jsonl.gz",
+      "i-we-wh.jsonl.gz",
+      "i-wi-wp.jsonl.gz",
+      "i-wr-wz.jsonl.gz",
+      "i-x.jsonl.gz",
+      "i-y.jsonl.gz",
+      "i-z.jsonl.gz"
+    ]
+  },
+  "curatedAppAssetsOverlap": {
+    "phrasalVerbs_legacy40": {
+      "totalItems": 40,
+      "foundInCleanCore": 35,
+      "coverageRate": 0.875,
+      "matchedCleanCorePos": {
+        "verb": 35,
+        "adjective": 1
+      }
+    },
+    "phrasalVerbs_100": {
+      "totalItems": 100,
+      "foundInCleanCore": 85,
+      "coverageRate": 0.85,
+      "matchedCleanCorePos": {
+        "verb": 85,
+        "adjective": 1
+      }
+    },
+    "idioms_en50": {
+      "totalItems": 50,
+      "foundInCleanCore": 19,
+      "coverageRate": 0.38,
+      "matchedCleanCorePos": {
+        "verb": 13,
+        "adjective": 3,
+        "adverb": 2,
+        "phrase": 3
+      }
+    },
+    "collocations_100": {
+      "totalItems": 100,
+      "foundInCleanCore": 16,
+      "coverageRate": 0.16,
+      "matchedCleanCorePos": {
+        "verb": 11,
+        "noun": 5
+      }
+    },
+    "expressions_100": {
+      "totalItems": 100,
+      "foundInCleanCore": 56,
+      "coverageRate": 0.56,
+      "matchedCleanCorePos": {
+        "adverb": 42,
+        "phrase": 12,
+        "verb": 4,
+        "adjective": 5,
+        "preposition": 2
+      }
+    },
+    "proverbs_30": {
+      "totalItems": 30,
+      "foundInCleanCore": 0,
+      "coverageRate": 0.0,
+      "matchedCleanCorePos": {}
+    }
+  },
+  "disjointSegmentStats": {
+    "core-single-word": {
+      "entryCount": 93261,
+      "senseCount": 119429,
+      "inflectionCount": 132838,
+      "canonicalSummary": {
+        "entryShardCount": 81,
+        "inflectionShardCount": 86,
+        "totalShardCount": 167,
+        "entriesUncompressedBytes": 246916332,
+        "entriesGzipBytes": 17883700,
+        "inflectionsUncompressedBytes": 69654628,
+        "inflectionsGzipBytes": 4738925,
+        "totalUncompressedBytes": 316570960,
+        "totalGzipBytes": 22622625,
+        "estimatedStorageSizeBytes": 474856440
+      },
+      "compactSummary": {
+        "entryShardCount": 81,
+        "inflectionShardCount": 86,
+        "totalShardCount": 167,
+        "entriesUncompressedBytes": 62831770,
+        "entriesGzipBytes": 10476804,
+        "inflectionsUncompressedBytes": 69654628,
+        "inflectionsGzipBytes": 4738925,
+        "totalUncompressedBytes": 132486398,
+        "totalGzipBytes": 15215729,
+        "estimatedStorageSizeBytes": 198729597
+      }
+    },
+    "phrasal-verbs-open": {
+      "entryCount": 2138,
+      "senseCount": 3039,
+      "inflectionCount": 7204,
+      "canonicalSummary": {
+        "entryShardCount": 2,
+        "inflectionShardCount": 4,
+        "totalShardCount": 6,
+        "entriesUncompressedBytes": 5869562,
+        "entriesGzipBytes": 404667,
+        "inflectionsUncompressedBytes": 3740296,
+        "inflectionsGzipBytes": 228019,
+        "totalUncompressedBytes": 9609858,
+        "totalGzipBytes": 632686,
+        "estimatedStorageSizeBytes": 14414787
+      },
+      "compactSummary": {
+        "entryShardCount": 2,
+        "inflectionShardCount": 4,
+        "totalShardCount": 6,
+        "entriesUncompressedBytes": 1447808,
+        "entriesGzipBytes": 235242,
+        "inflectionsUncompressedBytes": 3740296,
+        "inflectionsGzipBytes": 228019,
+        "totalUncompressedBytes": 5188104,
+        "totalGzipBytes": 463261,
+        "estimatedStorageSizeBytes": 7782156
+      }
+    },
+    "expressions-koreader": {
+      "entryCount": 318,
+      "senseCount": 324,
+      "inflectionCount": 353,
+      "canonicalSummary": {
+        "entryShardCount": 1,
+        "inflectionShardCount": 1,
+        "totalShardCount": 2,
+        "entriesUncompressedBytes": 746348,
+        "entriesGzipBytes": 55080,
+        "inflectionsUncompressedBytes": 220534,
+        "inflectionsGzipBytes": 16966,
+        "totalUncompressedBytes": 966882,
+        "totalGzipBytes": 72046,
+        "estimatedStorageSizeBytes": 1450323
+      },
+      "compactSummary": {
+        "entryShardCount": 1,
+        "inflectionShardCount": 1,
+        "totalShardCount": 2,
+        "entriesUncompressedBytes": 221935,
+        "entriesGzipBytes": 39755,
+        "inflectionsUncompressedBytes": 220534,
+        "inflectionsGzipBytes": 16966,
+        "totalUncompressedBytes": 442469,
+        "totalGzipBytes": 56721,
+        "estimatedStorageSizeBytes": 663704
+      }
+    },
+    "extended-multiword": {
+      "entryCount": 64517,
+      "senseCount": 66299,
+      "inflectionCount": 72148,
+      "canonicalSummary": {
+        "entryShardCount": 59,
+        "inflectionShardCount": 53,
+        "totalShardCount": 112,
+        "entriesUncompressedBytes": 148030056,
+        "entriesGzipBytes": 11504731,
+        "inflectionsUncompressedBytes": 39228791,
+        "inflectionsGzipBytes": 3464267,
+        "totalUncompressedBytes": 187258847,
+        "totalGzipBytes": 14968998,
+        "estimatedStorageSizeBytes": 280888270
+      },
+      "compactSummary": {
+        "entryShardCount": 59,
+        "inflectionShardCount": 53,
+        "totalShardCount": 112,
+        "entriesUncompressedBytes": 43052834,
+        "entriesGzipBytes": 7535313,
+        "inflectionsUncompressedBytes": 39228791,
+        "inflectionsGzipBytes": 3464267,
+        "totalUncompressedBytes": 82281625,
+        "totalGzipBytes": 10999580,
+        "estimatedStorageSizeBytes": 123422438
+      }
+    }
+  }
+}

@@ -561,7 +561,7 @@ test('7 & 8. TraTuDB personal cache fallback works when offline shard is missing
 test('9. Storage/IndexedDB exception never crashes lookup; falls back to personal cache or returns storage_error', async () => {
   const brokenStorage: OfflineDictStorageAdapter = {
     dbName: 'LookEngOfflineDictDB',
-    dbSchemaVersion: 1,
+    dbSchemaVersion: 2,
     getMeta: async () => {
       throw new Error('IndexedDB read failure');
     },
@@ -571,6 +571,14 @@ test('9. Storage/IndexedDB exception never crashes lookup; falls back to persona
     deleteMeta: async () => {
       throw new Error('IndexedDB delete failure');
     },
+    getPack: async () => {
+      throw new Error('IndexedDB read failure');
+    },
+    putPack: async () => {
+      throw new Error('IndexedDB write failure');
+    },
+    listPacks: async () => [],
+    deletePack: async () => {},
     listShards: async () => [],
     getShard: async () => {
       throw new Error('IndexedDB read failure');
