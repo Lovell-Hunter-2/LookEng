@@ -4,6 +4,7 @@ import type {
   EnEntry,
   EnLookupResponse,
   EnSense,
+  SenseSourceProvenance,
   SmartInputType,
   ViExample,
   ViLookupResponse,
@@ -26,6 +27,11 @@ import {
 } from './broadLookupSafety';
 import { offlineDictionaryEngine, type OfflineDictionaryEngine } from './engine';
 import {
+  buildSenseComparisonKey,
+  mergeEnLookupWithLocalData,
+  mergeViLookupWithLocalData,
+} from './multiSourceMerge';
+import {
   enforceOfflineCacheLimit,
   getOfflineDictionaryPreferences,
   type OfflineDictionaryPreferences,
@@ -34,6 +40,7 @@ import {
 import type {
   OfflineCanonicalEntry,
   OfflineInflectionQualityTier,
+  OfflineSourceRef,
   OfflineSourceRepoKey,
 } from './types';
 
@@ -51,6 +58,12 @@ export type LookupSourceLayer =
   | 'personal_cache'
   | 'none';
 
+export interface OnlineLocalEnrichmentStats {
+  localEntriesMatched: number;
+  addedSensesCount: number;
+  deduplicatedSensesCount: number;
+}
+
 export interface IntegratedLookupResult extends SmartLookupResult {
   lookupStatus: OfflineFallbackLookupStatus;
   sourceLayer: LookupSourceLayer;
@@ -63,6 +76,7 @@ export interface IntegratedLookupResult extends SmartLookupResult {
   offlineShardId: string | null;
   offlineErrorCode?: string;
   blockedBroadLookupCount?: number;
+  enrichmentStats?: OnlineLocalEnrichmentStats;
 }
 
 export type OfflineAdapterEngine = Pick<
@@ -86,6 +100,8 @@ export interface IntegratedLookupOptions {
   offlineEngine?: OfflineAdapterEngine;
   preferences?: OfflineDictionaryPreferences;
   preferencesStorage?: StorageLike;
+  /** Enrich online API results with already-installed local dictionary shards (strictly no network). Defaults to true. */
+  enrichOnlineWithLocal?: boolean;
 }
 
 const CLEAN_CORE_SOURCE_MAP: Record<OfflineSourceRepoKey, DictSource> = {
@@ -182,6 +198,59 @@ function deduplicateOfflineExamples(
   return out;
 }
 
+function buildSenseProvenanceFromRefs(
+  refs: ReadonlyArray<OfflineSourceRef> | undefined,
+  partOfSpeech: string | null | undefined,
+  originalMeaning: string,
+  fallbackId: string
+): SenseSourceProvenance[] {
+  const compKey = buildSenseComparisonKey(partOfSpeech, originalMeaning);
+  if (!refs || refs.length === 0) {
+    return [
+      {
+        sourceId: fallbackId,
+        sourceRepo: 'thichhoc-dict',
+        license: 'CC BY-SA 4.0',
+        originalMeaning,
+        normalizedComparisonKey: compKey,
+      },
+    ];
+  }
+
+  const out: SenseSourceProvenance[] = [];
+  const seen = new Set<string>();
+  for (const ref of refs) {
+    const key = `${ref.sourceRepo}::${ref.sourceRecordId}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    out.push({
+      sourceId: `${ref.sourceRepo}:${ref.sourceRecordId}`,
+      sourceRepo: ref.sourceRepo,
+      sourceRecordId: ref.sourceRecordId,
+      license: ref.license || 'CC BY-SA 4.0',
+      originalMeaning,
+      normalizedComparisonKey: compKey,
+    });
+  }
+  return out;
+}
+
+function mergeProvenanceLists(
+  a: ReadonlyArray<SenseSourceProvenance> | undefined,
+  b: ReadonlyArray<SenseSourceProvenance> | undefined
+): SenseSourceProvenance[] {
+  const out: SenseSourceProvenance[] = [];
+  const seen = new Set<string>();
+  for (const item of [...(a || []), ...(b || [])]) {
+    if (!item || !item.sourceRepo) continue;
+    const key = `${item.sourceId}::${item.sourceRepo}::${item.sourceRecordId || ''}::${item.normalizedComparisonKey || ''}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    out.push(item);
+  }
+  return out;
+}
+
 export function convertOfflineEntriesToLookupData(
   queryWord: string,
   entries: OfflineCanonicalEntry[]
@@ -209,17 +278,21 @@ export function convertOfflineEntriesToLookupData(
       const rawMeaningVi = (sense.meaningVi || '').trim();
       const meaningVi = isPlaceholderMeaningVi(rawMeaningVi) ? '' : rawMeaningVi;
       const examples = deduplicateOfflineExamples(sense.examples, 3);
+      const effectiveRefs =
+        sense.sourceRefs && sense.sourceRefs.length > 0 ? sense.sourceRefs : entry.sourceRefs;
 
       if (defEn || meaningVi) {
+        const enText = defEn || meaningVi;
         enSensesWithPriority.push({
           hasEnglishDef: Boolean(defEn),
           sense: {
-            definition: defEn || meaningVi,
+            definition: enText,
             examples: examples
               .filter((e) => e.en)
               .map((e) => ({ en: e.en, vi: e.vi || null })),
             synonyms: [],
             labels: [],
+            provenance: buildSenseProvenanceFromRefs(effectiveRefs, posEn, enText, sense.id),
           },
         });
       }
@@ -227,8 +300,15 @@ export function convertOfflineEntriesToLookupData(
       if (meaningVi || defEn) {
         const dedupeKey = `${posVi.toLowerCase()}::${meaningVi.toLowerCase()}::${defEn.toLowerCase()}`;
         const existingIdx = seenViKeys.get(dedupeKey);
+        const senseProvenance = buildSenseProvenanceFromRefs(
+          effectiveRefs,
+          posVi || posEn,
+          meaningVi || defEn,
+          sense.id
+        );
         if (existingIdx !== undefined) {
           const prev = viSenses[existingIdx];
+          prev.provenance = mergeProvenanceLists(prev.provenance, senseProvenance);
           if (prev.examples.length < 3 && examples.length > 0) {
             const existingExKeys = new Set(
               prev.examples.map((e) => `${e.en.toLowerCase()}::${e.vi.toLowerCase()}`)
@@ -249,6 +329,7 @@ export function convertOfflineEntriesToLookupData(
             definitionEn: defEn || undefined,
             isPendingTranslation: !meaningVi && Boolean(defEn),
             examples,
+            provenance: senseProvenance,
           });
         }
       }
@@ -652,11 +733,74 @@ function mergeEnAndOfflineAudio(
 }
 
 /**
+ * Strictly local, zero-network query against already-installed offline shards
+ * inside LookEngOfflineDictDB. Used to enrich online lookups without triggering
+ * downloads or failing when IndexedDB is empty or unavailable.
+ */
+async function queryLocalInstalledDictionaryNoNetwork(
+  engine: OfflineAdapterEngine,
+  term: string
+): Promise<{
+  localEntriesMatched: number;
+  enData: EnLookupResponse;
+  viData: ViLookupResponse;
+} | null> {
+  try {
+    const headRes = await engine.lookupHeadword(term, {
+      allowNetwork: false,
+      lazyInstall: false,
+    });
+    if (headRes.ok && headRes.entries.length > 0) {
+      const converted = convertOfflineEntriesToLookupData(term, headRes.entries);
+      return {
+        localEntriesMatched: headRes.entries.length,
+        enData: converted.enData,
+        viData: converted.viData,
+      };
+    }
+
+    if (!headRes.ok && headRes.reason === 'invalid_query') {
+      return null;
+    }
+
+    const inflRes = await engine.lookupInflection(term, {
+      allowNetwork: false,
+      lazyInstall: false,
+      resolveEntriesForInflections: true,
+    });
+    if (inflRes.ok) {
+      const safety = evaluateBroadLookupMatches(
+        inflRes.normalizedQuery,
+        inflRes.canonicalMatches,
+        inflRes.broadLookupMatches
+      );
+      const acceptedTargets =
+        safety.decision === 'use_canonical' ? inflRes.canonicalMatches : safety.safeMatches;
+      const acceptedIds = new Set(acceptedTargets.map((m) => m.canonicalEntryId));
+      const safeEntries = inflRes.resolvedEntries.filter((e) => acceptedIds.has(e.id));
+      if (safeEntries.length > 0) {
+        const converted = convertOfflineEntriesToLookupData(term, safeEntries);
+        return {
+          localEntriesMatched: safeEntries.length,
+          enData: converted.enData,
+          viData: converted.viData,
+        };
+      }
+    }
+  } catch {
+    return null;
+  }
+
+  return null;
+}
+
+/**
  * Integrated dictionary lookup pipeline for LookEng:
  * - Preserves curated local expressions (idioms / phrasal verbs / collocations)
- * - Online mode: prioritizes existing online API -> falls back to Offline Dictionary Engine
- *   (with optional lazy shard download when `autoDownloadWhenOnline` is enabled) ->
- *   falls back to TraTuDB personal cache (`db.lookups`).
+ * - Online mode: prioritizes existing online API -> enriches conservatively from
+ *   already-installed local indexed dictionary data (zero extra network requests) ->
+ *   falls back to Offline Dictionary Engine (with optional lazy shard download when
+ *   `autoDownloadWhenOnline` is enabled) -> falls back to TraTuDB personal cache (`db.lookups`).
  * - Offline mode: queries Offline Dictionary Engine first (no network) -> falls back to
  *   TraTuDB personal cache -> returns distinct `unavailable_offline` vs `not_found` vs `storage_error`.
  */
@@ -673,6 +817,7 @@ export async function lookupDictionaryWithOfflineFallback(
   const engine = options?.offlineEngine ?? offlineDictionaryEngine;
   const prefs =
     options?.preferences ?? getOfflineDictionaryPreferences(options?.preferencesStorage);
+  const shouldEnrichOnline = options?.enrichOnlineWithLocal !== false;
 
   // 1. Curated local expressions fast path (delegates to existing lookupSmartTerm)
   if (detection.matchedExpression) {
@@ -693,13 +838,53 @@ export async function lookupDictionaryWithOfflineFallback(
       : smartRes.reason === 'unavailable'
       ? 'network_error'
       : 'not_found';
+
+    let finalEn = smartRes.enData;
+    let finalVi = smartRes.viData;
+    let enrichmentStats: OnlineLocalEnrichmentStats | undefined;
+
+    if (smartRes.ok && shouldEnrichOnline) {
+      const localHit = await queryLocalInstalledDictionaryNoNetwork(engine, term);
+      if (localHit) {
+        if (mode === 'en' && finalEn) {
+          const mergedEn = mergeEnLookupWithLocalData(finalEn, localHit.enData, {
+            mode: 'production',
+          });
+          finalEn = mergedEn.data;
+          enrichmentStats = {
+            localEntriesMatched: localHit.localEntriesMatched,
+            addedSensesCount: mergedEn.stats.addedCount,
+            deduplicatedSensesCount: mergedEn.stats.deduplicatedCount,
+          };
+        } else if (mode === 'vi' && finalVi) {
+          const mergedVi = mergeViLookupWithLocalData(finalVi, localHit.viData, {
+            mode: 'production',
+          });
+          finalVi = mergedVi.data;
+          finalEn = finalEn
+            ? mergeEnLookupWithLocalData(finalEn, localHit.enData, { mode: 'production' }).data
+            : localHit.enData.entries.length > 0
+            ? localHit.enData
+            : null;
+          enrichmentStats = {
+            localEntriesMatched: localHit.localEntriesMatched,
+            addedSensesCount: mergedVi.stats.addedCount,
+            deduplicatedSensesCount: mergedVi.stats.deduplicatedCount,
+          };
+        }
+      }
+    }
+
     return {
       ...smartRes,
+      enData: finalEn,
+      viData: finalVi,
       lookupStatus: status,
       sourceLayer: smartRes.ok ? 'local_expressions' : 'none',
       fromOfflineDictionary: false,
       matchedInflection: null,
       offlineShardId: null,
+      ...(enrichmentStats ? { enrichmentStats } : {}),
     };
   }
 
@@ -798,6 +983,25 @@ export async function lookupDictionaryWithOfflineFallback(
           // Non-fatal
         }
       }
+
+      let finalEn = onlineEn.data;
+      let enrichmentStats: OnlineLocalEnrichmentStats | undefined;
+
+      if (shouldEnrichOnline) {
+        const localHit = await queryLocalInstalledDictionaryNoNetwork(engine, term);
+        if (localHit && localHit.enData.entries.length > 0) {
+          const mergedEn = mergeEnLookupWithLocalData(onlineEn.data, localHit.enData, {
+            mode: 'production',
+          });
+          finalEn = mergedEn.data;
+          enrichmentStats = {
+            localEntriesMatched: localHit.localEntriesMatched,
+            addedSensesCount: mergedEn.stats.addedCount,
+            deduplicatedSensesCount: mergedEn.stats.deduplicatedCount,
+          };
+        }
+      }
+
       return {
         ok: true,
         inputType: detection.inputType,
@@ -805,13 +1009,14 @@ export async function lookupDictionaryWithOfflineFallback(
         fromCache: false,
         fromLocalDataset: false,
         matchedExpression: null,
-        enData: onlineEn.data,
+        enData: finalEn,
         viData: null,
         lookupStatus: 'found',
         sourceLayer: 'online_api',
         fromOfflineDictionary: false,
         matchedInflection: null,
         offlineShardId: null,
+        ...(enrichmentStats ? { enrichmentStats } : {}),
       };
     }
 
@@ -918,6 +1123,7 @@ export async function lookupDictionaryWithOfflineFallback(
   }
 
   // If online Vietnamese API succeeded with senses, preserve existing online enhancement pipeline
+  // and conservatively enrich with non-duplicate meanings from already-installed local dictionary shards
   if (viRes.ok && viRes.data.senses.length > 0) {
     const enhancedViData = await enhanceVietnameseLookupWithEnglishDefinitions({
       word: term,
@@ -941,6 +1147,33 @@ export async function lookupDictionaryWithOfflineFallback(
           // Non-fatal
         }
       }
+
+      let finalVi = enhancedViData;
+      let finalEn = onlineEnData;
+      let enrichmentStats: OnlineLocalEnrichmentStats | undefined;
+
+      if (shouldEnrichOnline) {
+        const localHit = await queryLocalInstalledDictionaryNoNetwork(engine, term);
+        if (localHit) {
+          const mergedVi = mergeViLookupWithLocalData(enhancedViData, localHit.viData, {
+            mode: 'production',
+          });
+          finalVi = mergedVi.data;
+          if (localHit.enData.entries.length > 0) {
+            finalEn = onlineEnData
+              ? mergeEnLookupWithLocalData(onlineEnData, localHit.enData, {
+                  mode: 'production',
+                }).data
+              : localHit.enData;
+          }
+          enrichmentStats = {
+            localEntriesMatched: localHit.localEntriesMatched,
+            addedSensesCount: mergedVi.stats.addedCount,
+            deduplicatedSensesCount: mergedVi.stats.deduplicatedCount,
+          };
+        }
+      }
+
       return {
         ok: true,
         inputType: detection.inputType,
@@ -948,13 +1181,14 @@ export async function lookupDictionaryWithOfflineFallback(
         fromCache: false,
         fromLocalDataset: false,
         matchedExpression: null,
-        enData: onlineEnData,
-        viData: enhancedViData,
+        enData: finalEn,
+        viData: finalVi,
         lookupStatus: 'found',
         sourceLayer: 'online_api',
         fromOfflineDictionary: false,
         matchedInflection: null,
         offlineShardId: null,
+        ...(enrichmentStats ? { enrichmentStats } : {}),
       };
     }
   }
@@ -1009,6 +1243,31 @@ export async function lookupDictionaryWithOfflineFallback(
           // Non-fatal
         }
       }
+
+      let finalVi = translatedEnFallback;
+      let finalEn: EnLookupResponse | null = onlineEnData;
+      let enrichmentStats: OnlineLocalEnrichmentStats | undefined;
+
+      if (shouldEnrichOnline) {
+        const localHit = await queryLocalInstalledDictionaryNoNetwork(engine, term);
+        if (localHit) {
+          const mergedVi = mergeViLookupWithLocalData(translatedEnFallback, localHit.viData, {
+            mode: 'production',
+          });
+          finalVi = mergedVi.data;
+          if (localHit.enData.entries.length > 0) {
+            finalEn = mergeEnLookupWithLocalData(onlineEnData, localHit.enData, {
+              mode: 'production',
+            }).data;
+          }
+          enrichmentStats = {
+            localEntriesMatched: localHit.localEntriesMatched,
+            addedSensesCount: mergedVi.stats.addedCount,
+            deduplicatedSensesCount: mergedVi.stats.deduplicatedCount,
+          };
+        }
+      }
+
       return {
         ok: true,
         inputType: detection.inputType,
@@ -1016,13 +1275,14 @@ export async function lookupDictionaryWithOfflineFallback(
         fromCache: false,
         fromLocalDataset: false,
         matchedExpression: null,
-        enData: onlineEnData,
-        viData: translatedEnFallback,
+        enData: finalEn,
+        viData: finalVi,
         lookupStatus: 'found',
         sourceLayer: 'online_api',
         fromOfflineDictionary: false,
         matchedInflection: null,
         offlineShardId: null,
+        ...(enrichmentStats ? { enrichmentStats } : {}),
       };
     }
   }

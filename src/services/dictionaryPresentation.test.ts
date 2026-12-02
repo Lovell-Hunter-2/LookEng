@@ -331,3 +331,60 @@ test('10. UI components avoid fake "Phát âm" IPA placeholders and headword tru
   assert.equal(popoverSrc.includes('groupEnEntriesByPos'), true);
   assert.equal(popoverSrc.includes('font-display text-lg font-extrabold leading-tight truncate'), false);
 });
+
+test('11. Presentation preserves primary-before-supplemental order and merges provenance on exact duplicate senses', () => {
+  const viSenses: ViLookupResponse['senses'] = [
+    {
+      partOfSpeech: 'Danh từ',
+      meaningVi: 'bờ sông',
+      isSupplemental: true,
+      provenance: [
+        {
+          sourceId: 'kor:bank',
+          sourceRepo: 'koreader-en-vi',
+          sourceRecordId: 'kor:bank',
+          license: 'CC BY-SA 4.0',
+        },
+      ],
+      examples: [],
+    },
+    {
+      partOfSpeech: 'Danh từ',
+      meaningVi: 'ngân hàng',
+      isSupplemental: false,
+      provenance: [
+        {
+          sourceId: 'online:bank',
+          sourceRepo: 'Tra Câu',
+          license: 'CC BY-SA',
+        },
+      ],
+      examples: [],
+    },
+    {
+      partOfSpeech: 'Danh từ',
+      meaningVi: 'ngân hàng',
+      isSupplemental: true,
+      provenance: [
+        {
+          sourceId: 'thichhoc:bank',
+          sourceRepo: 'thichhoc-dict',
+          sourceRecordId: 'en:bank:n',
+          license: 'CC BY-SA 4.0',
+        },
+      ],
+      examples: [],
+    },
+  ];
+
+  const grouped = groupViSensesByPos(viSenses);
+  assert.equal(grouped.groups.length, 1);
+  assert.equal(grouped.groups[0].senses.length, 2);
+  // Primary sense stays first even if a supplemental sense appeared earlier
+  assert.equal(grouped.groups[0].senses[0].meaningVi, 'ngân hàng');
+  assert.equal(grouped.groups[0].senses[0].isSupplemental, undefined);
+  assert.equal(grouped.groups[0].senses[0].provenance?.length, 2);
+  assert.equal(grouped.groups[0].senses[1].meaningVi, 'bờ sông');
+  assert.equal(grouped.groups[0].senses[1].isSupplemental, true);
+});
+

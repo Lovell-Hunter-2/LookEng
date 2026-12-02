@@ -185,3 +185,17 @@ export {
   type OfflineDiscoverabilitySnapshot,
 } from './discoverability';
 
+export {
+  SOURCE_ELIGIBILITY_REGISTRY,
+  buildSenseComparisonKey,
+  isSourceEligibleForMode,
+  mergeCanonicalOfflineEntries,
+  mergeEnLookupWithLocalData,
+  mergeViLookupWithLocalData,
+  normalizeCanonicalPosKey,
+  normalizeMeaningComparisonKey,
+  type MultiSourceLookupMergeResult,
+  type MultiSourceMergeStats,
+  type SourceEligibilityRecord,
+  type SourceEligibilityStatus,
+} from './multiSourceMerge';

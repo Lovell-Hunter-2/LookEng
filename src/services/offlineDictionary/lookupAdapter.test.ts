@@ -321,7 +321,7 @@ test('convertOfflineEntriesToLookupData maps IPA, POS, senses, and CC BY-SA 4.0 
   assert.ok(!converted.viData.sources.some((s) => s.name.toLowerCase().includes('skypedia')));
 });
 
-test('1. Online API succeeds -> preserves online API priority without calling offline engine', async () => {
+test('1. Online API succeeds -> preserves online API priority and optionally enriches locally with zero network requests', async () => {
   let offlineCalled = false;
   const mockEngine = {
     lookupHeadword: async () => {
@@ -341,10 +341,12 @@ test('1. Online API succeeds -> preserves online API priority without calling of
   };
   const cache = makeMemoryLookupCache();
 
-  const res = await lookupDictionaryWithOfflineFallback('acorn', 'en', {
+  // Case 1a: enrichOnlineWithLocal: false never touches offlineEngine
+  const resNoEnrich = await lookupDictionaryWithOfflineFallback('acorn', 'en', {
     isOnlineFn: () => true,
     cache: cache.adapter,
     offlineEngine: mockEngine,
+    enrichOnlineWithLocal: false,
     lookupEnFn: async () => ({
       ok: true,
       data: {
@@ -364,12 +366,48 @@ test('1. Online API succeeds -> preserves online API priority without calling of
     }),
   });
 
-  assert.equal(res.ok, true);
-  assert.equal(res.lookupStatus, 'found');
-  assert.equal(res.sourceLayer, 'online_api');
-  assert.equal(res.fromOfflineDictionary, false);
+  assert.equal(resNoEnrich.ok, true);
+  assert.equal(resNoEnrich.lookupStatus, 'found');
+  assert.equal(resNoEnrich.sourceLayer, 'online_api');
+  assert.equal(resNoEnrich.fromOfflineDictionary, false);
   assert.equal(offlineCalled, false);
   assert.ok(cache.store.has('en:acorn'));
+
+  // Case 1b: default enrichOnlineWithLocal queries local shards strictly with allowNetwork:false & lazyInstall:false,
+  // and keeps online result intact even if local storage throws
+  const observedFlags: Array<{ allowNetwork?: boolean; lazyInstall?: boolean }> = [];
+  const resEnrichResilient = await lookupDictionaryWithOfflineFallback('acorn', 'en', {
+    isOnlineFn: () => true,
+    cache: cache.adapter,
+    offlineEngine: {
+      ...mockEngine,
+      lookupHeadword: async (_q, opts) => {
+        observedFlags.push({ allowNetwork: opts?.allowNetwork, lazyInstall: opts?.lazyInstall });
+        throw new Error('Simulated local storage hiccup');
+      },
+    },
+    lookupEnFn: async () => ({
+      ok: true,
+      data: {
+        word: 'acorn',
+        entries: [
+          {
+            partOfSpeech: 'noun',
+            pronunciations: {
+              uk: { ipa: '/ˈeɪ.kɔːn/', audio: 'https://example.com/uk.mp3' },
+              us: { ipa: '/ˈeɪ.kɔːrn/', audio: null },
+            },
+            senses: [{ definition: 'Fruit of the oak.', examples: [], synonyms: [], labels: [] }],
+          },
+        ],
+        sources: [{ name: 'Free Dictionary API', url: 'https://dictionaryapi.dev', license: 'CC BY-SA 3.0' }],
+      },
+    }),
+  });
+
+  assert.equal(resEnrichResilient.ok, true);
+  assert.equal(resEnrichResilient.sourceLayer, 'online_api');
+  assert.deepEqual(observedFlags, [{ allowNetwork: false, lazyInstall: false }]);
 });
 
 test('2 & 3. Online API network error or not_found falls back cleanly to Offline Dictionary Engine (with lazy install)', async () => {

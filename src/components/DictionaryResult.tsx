@@ -928,7 +928,17 @@ export function DictionaryResult({
                           {sIdx + 1}.
                         </span>
                         <div className="flex-1 min-w-0 space-y-2">
-                          <p className="text-base leading-relaxed break-words">{sense.definition}</p>
+                          <p className="text-base leading-relaxed break-words">
+                            {sense.definition}
+                            {sense.isSupplemental && (
+                              <span
+                                data-supplemental-sense="true"
+                                className="ml-2 inline-block align-baseline text-[11px] font-medium text-[var(--text-muted)]"
+                              >
+                                · Bổ sung
+                              </span>
+                            )}
+                          </p>
 
                           {sense.labels.length > 0 && (
                             <div className="flex flex-wrap gap-1.5 text-xs text-[var(--text-muted)]">
@@ -1120,6 +1130,14 @@ export function DictionaryResult({
                                 <div className="space-y-1.5">
                                   <p className="text-base font-bold leading-relaxed text-[var(--text)] break-words">
                                     {sense.meaningVi}
+                                    {sense.isSupplemental && (
+                                      <span
+                                        data-supplemental-sense="true"
+                                        className="ml-2 inline-block align-baseline text-[11px] font-medium text-[var(--text-muted)]"
+                                      >
+                                        · Bổ sung
+                                      </span>
+                                    )}
                                   </p>
                                   {sense.labels.length > 0 && (
                                     <div className="flex flex-wrap gap-1.5 text-xs text-[var(--text-muted)]">
@@ -1149,6 +1167,14 @@ export function DictionaryResult({
                                 <div className="space-y-1">
                                   <p className="text-base font-semibold leading-relaxed text-[var(--text)] break-words">
                                     {sense.definitionEn}
+                                    {sense.isSupplemental && (
+                                      <span
+                                        data-supplemental-sense="true"
+                                        className="ml-2 inline-block align-baseline text-[11px] font-medium text-[var(--text-muted)]"
+                                      >
+                                        · Bổ sung
+                                      </span>
+                                    )}
                                   </p>
                                   {sense.labels.length > 0 && (
                                     <div className="flex flex-wrap gap-1.5 text-xs text-[var(--text-muted)]">

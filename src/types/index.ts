@@ -9,6 +9,15 @@ export interface DictSource {
   license: string;
 }
 
+export interface SenseSourceProvenance {
+  sourceId: string;
+  sourceRepo: string;
+  sourceRecordId?: string;
+  license: string;
+  originalMeaning?: string;
+  normalizedComparisonKey?: string;
+}
+
 export interface PronunciationInfo {
   ipa: string | null;
   audio: string | null;
@@ -24,6 +33,8 @@ export interface EnSense {
   examples: EnExample[];
   synonyms: string[];
   labels: string[];
+  isSupplemental?: boolean;
+  provenance?: SenseSourceProvenance[];
 }
 
 export interface EnEntry {
@@ -53,6 +64,8 @@ export interface ViSense {
   definitionVi?: string;
   isPendingTranslation?: boolean;
   examples: ViExample[];
+  isSupplemental?: boolean;
+  provenance?: SenseSourceProvenance[];
 }
 
 export interface ViLookupResponse {

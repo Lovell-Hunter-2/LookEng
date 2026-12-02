@@ -3,6 +3,7 @@ import type {
   EnExample,
   EnLookupResponse,
   EnSense,
+  SenseSourceProvenance,
   ViExample,
   ViLookupResponse,
   ViSense,
@@ -37,6 +38,8 @@ export interface DisplayViSense {
   isPendingTranslation: boolean;
   examples: ViExample[];
   labels: string[];
+  isSupplemental?: boolean;
+  provenance?: SenseSourceProvenance[];
 }
 
 export interface DisplayViPosGroup {
@@ -60,6 +63,8 @@ export interface DisplayEnSense {
   examples: EnExample[];
   synonyms: string[];
   labels: string[];
+  isSupplemental?: boolean;
+  provenance?: SenseSourceProvenance[];
 }
 
 export interface DisplayEnPosGroup {
@@ -133,6 +138,22 @@ function deduplicateStringsCaseInsensitive(items: ReadonlyArray<string | null | 
     if (seen.has(key)) continue;
     seen.add(key);
     out.push(cleaned);
+  }
+  return out;
+}
+
+function deduplicateProvenanceList(
+  items: ReadonlyArray<SenseSourceProvenance> | undefined
+): SenseSourceProvenance[] {
+  if (!Array.isArray(items) || items.length === 0) return [];
+  const out: SenseSourceProvenance[] = [];
+  const seen = new Set<string>();
+  for (const item of items) {
+    if (!item || !item.sourceRepo) continue;
+    const key = `${item.sourceId}::${item.sourceRepo}::${item.sourceRecordId || ''}::${item.normalizedComparisonKey || ''}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    out.push(item);
   }
   return out;
 }
@@ -339,14 +360,18 @@ function cleanViSense(sense: ViSense & { labels?: string[] }): {
       isPendingTranslation: Boolean(sense.isPendingTranslation) && !meaningVi && !definitionVi,
       examples,
       labels,
+      ...(sense.isSupplemental ? { isSupplemental: true } : {}),
+      ...(sense.provenance && sense.provenance.length > 0
+        ? { provenance: deduplicateProvenanceList(sense.provenance) }
+        : {}),
     },
   };
 }
 
 /**
  * Groups EN–VI senses deterministically by normalized part of speech, preserving
- * source sense order within each POS, removing placeholder/empty senses, and
- * safely deduplicating exact sense duplicates while preserving distinct nuances.
+ * source sense order within each POS (with primary senses before supplemental),
+ * removing placeholder/empty senses, and safely deduplicating exact sense duplicates.
  */
 export function groupViSensesByPos(
   senses: ReadonlyArray<ViSense> | null | undefined,
@@ -381,6 +406,16 @@ export function groupViSensesByPos(
         ...existingSense.labels,
         ...display.labels,
       ]);
+      const combinedProv = deduplicateProvenanceList([
+        ...(existingSense.provenance || []),
+        ...(display.provenance || []),
+      ]);
+      if (combinedProv.length > 0) {
+        existingSense.provenance = combinedProv;
+      }
+      if (!display.isSupplemental && existingSense.isSupplemental) {
+        existingSense.isSupplemental = false;
+      }
       continue;
     }
 
@@ -400,7 +435,11 @@ export function groupViSensesByPos(
     totalCount += 1;
   }
 
-  const allGroups = orderedGroupKeys.map((k) => groupsMap.get(k)!);
+  const allGroups = orderedGroupKeys.map((k) => {
+    const grp = groupsMap.get(k)!;
+    grp.senses.sort((a, b) => Number(Boolean(a.isSupplemental)) - Number(Boolean(b.isSupplemental)));
+    return grp;
+  });
   const limit = options?.limit;
 
   let visibleGroups: DisplayViPosGroup[];
@@ -448,6 +487,10 @@ function cleanEnSense(sense: EnSense): DisplayEnSense | null {
     examples: deduplicateEnExamples(sense.examples, 4),
     synonyms: deduplicateStringsCaseInsensitive(sense.synonyms || []),
     labels: deduplicateStringsCaseInsensitive(sense.labels || []),
+    ...(sense.isSupplemental ? { isSupplemental: true } : {}),
+    ...(sense.provenance && sense.provenance.length > 0
+      ? { provenance: deduplicateProvenanceList(sense.provenance) }
+      : {}),
   };
 }
 
@@ -489,6 +532,16 @@ export function groupEnEntriesByPos(
           ...existingSense.labels,
           ...cleaned.labels,
         ]);
+        const combinedProv = deduplicateProvenanceList([
+          ...(existingSense.provenance || []),
+          ...(cleaned.provenance || []),
+        ]);
+        if (combinedProv.length > 0) {
+          existingSense.provenance = combinedProv;
+        }
+        if (!cleaned.isSupplemental && existingSense.isSupplemental) {
+          existingSense.isSupplemental = false;
+        }
         continue;
       }
 
@@ -509,7 +562,11 @@ export function groupEnEntriesByPos(
     }
   }
 
-  const allGroups = orderedGroupKeys.map((k) => groupsMap.get(k)!);
+  const allGroups = orderedGroupKeys.map((k) => {
+    const grp = groupsMap.get(k)!;
+    grp.senses.sort((a, b) => Number(Boolean(a.isSupplemental)) - Number(Boolean(b.isSupplemental)));
+    return grp;
+  });
   const limit = options?.limit;
 
   let visibleGroups: DisplayEnPosGroup[];
