@@ -1,12 +1,29 @@
 import type {
   DeferredPackCategory,
   OfflinePackDefinition,
+  OwnerPrivateUseOverrideMeta,
   PackAttributionMeta,
   PackShardManifestItem,
   PacksManifest,
   ShardManifest,
   ShardManifestItem,
 } from './types';
+
+function isValidOwnerPrivateUseOverride(raw: unknown): raw is OwnerPrivateUseOverrideMeta {
+  if (!raw || typeof raw !== 'object') return false;
+  const o = raw as Record<string, unknown>;
+  return (
+    o.authorizedByOwner === true &&
+    o.scope === 'private_personal_use_only' &&
+    o.publicRedistributionApproved === false &&
+    typeof o.heldSource === 'string' &&
+    o.heldSource.trim().length > 0 &&
+    typeof o.upstreamHoldStatus === 'string' &&
+    o.upstreamHoldStatus.trim().length > 0 &&
+    typeof o.reason === 'string' &&
+    o.reason.trim().length > 0
+  );
+}
 
 const ASCII_ALPHA_START = /^[a-z]/;
 const ALLOWED_MANIFEST_SCHEMA = 'lookeng-offline-pack-4b0.v1';
@@ -172,10 +189,24 @@ export function parseManifestJson(raw: unknown): ShardManifest {
     }
   }
 
+  if (
+    obj.ownerPrivateUseOverride !== undefined &&
+    obj.ownerPrivateUseOverride !== null &&
+    !isValidOwnerPrivateUseOverride(obj.ownerPrivateUseOverride)
+  ) {
+    throw new Error('Manifest has invalid ownerPrivateUseOverride metadata');
+  }
+
   return {
     schemaVersion: obj.schemaVersion,
     datasetVersion: obj.datasetVersion,
     license: obj.license,
+    ...(obj.ownerPrivateUseOverride
+      ? { ownerPrivateUseOverride: obj.ownerPrivateUseOverride as OwnerPrivateUseOverrideMeta }
+      : {}),
+    ...(Array.isArray(obj.privateUsePromotedHolds)
+      ? { privateUsePromotedHolds: [...(obj.privateUsePromotedHolds as string[])] }
+      : {}),
     shardingStrategy: obj.shardingStrategy as ShardManifest['shardingStrategy'],
     benchmarkSummary: (obj.benchmarkSummary as Record<string, unknown> | undefined) ?? undefined,
     entryShards,
@@ -200,12 +231,25 @@ function assertValidPackAttribution(raw: unknown, context: string): PackAttribut
   if (!Array.isArray(obj.sources) || obj.sources.length === 0) {
     throw new Error(`Missing sources on ${context}`);
   }
+  const hasValidOverride = isValidOwnerPrivateUseOverride(obj.ownerPrivateUseOverride);
+  if (
+    obj.ownerPrivateUseOverride !== undefined &&
+    obj.ownerPrivateUseOverride !== null &&
+    !hasValidOverride
+  ) {
+    throw new Error(`Invalid ownerPrivateUseOverride on ${context}`);
+  }
   for (const s of obj.sources) {
     if (!s || typeof s !== 'object') {
       throw new Error(`Invalid attribution source item on ${context}`);
     }
     const src = s as Record<string, unknown>;
-    if (src.repo !== 'thichhoc-dict' && src.repo !== 'koreader-en-vi') {
+    const isPromotedSky =
+      src.repo === 'skypediacode-en-vi' &&
+      hasValidOverride &&
+      src.privateUseOverride === true &&
+      src.publicRedistributionApproved === false;
+    if (src.repo !== 'thichhoc-dict' && src.repo !== 'koreader-en-vi' && !isPromotedSky) {
       throw new Error(`Disallowed attribution repo "${String(src.repo)}" on ${context}`);
     }
     if (
@@ -522,12 +566,26 @@ export function parsePacksManifestJson(raw: unknown): PacksManifest {
     }
   }
 
+  if (
+    obj.privatePersonalUsePromotion !== undefined &&
+    obj.privatePersonalUsePromotion !== null &&
+    !isValidOwnerPrivateUseOverride(obj.privatePersonalUsePromotion)
+  ) {
+    throw new Error('Packs manifest contains invalid privatePersonalUsePromotion metadata');
+  }
+
   return {
     schemaVersion: ALLOWED_PACKS_MANIFEST_SCHEMA,
     datasetVersion: obj.datasetVersion,
     packVersion: obj.packVersion,
     license: obj.license,
     activePayloadFormat: obj.activePayloadFormat,
+    ...(obj.privatePersonalUsePromotion
+      ? {
+          privatePersonalUsePromotion:
+            obj.privatePersonalUsePromotion as OwnerPrivateUseOverrideMeta,
+        }
+      : {}),
     attribution,
     sizeEstimationMethodology: sem as PacksManifest['sizeEstimationMethodology'],
     packs: parsedPacks,

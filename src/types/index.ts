@@ -14,6 +14,8 @@ export interface SenseSourceProvenance {
   sourceRepo: string;
   sourceRecordId?: string;
   license: string;
+  legalHoldStatus?: string;
+  ownerPrivateUseOverride?: boolean;
   originalMeaning?: string;
   normalizedComparisonKey?: string;
 }

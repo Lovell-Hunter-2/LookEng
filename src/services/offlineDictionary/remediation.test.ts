@@ -458,6 +458,7 @@ test('Phase A + C runtime: unsafe broad_lookup blocked, valid 10x/1st resolved, 
 test('Phase B, C, D: staging artifacts are consistent, deduplicated with full provenance, reversible, and leave production untouched', async () => {
   const root = process.cwd();
   const prodDir = path.join(root, 'public', 'dict-pack');
+  const cleanCoreDir = path.join(root, 'data-sources', 'offline-dictionary-core', 'packages');
   const stagingDir = path.join(root, 'data-sources', 'dictionary-quality-audit', 'staging');
 
   const corrManifestPath = path.join(stagingDir, 'correction-manifest.json');
@@ -477,16 +478,20 @@ test('Phase B, C, D: staging artifacts are consistent, deduplicated with full pr
     };
   };
 
-  // Production manifests SHA-256 unchanged
+  // Clean Core canonical baseline SHA-256 unchanged; public/dict-pack holds promoted 4D2.1.0-personal-skypedia
   const sha = (p: string) => crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
   assert.equal(
-    sha(path.join(prodDir, 'packs-manifest.json')),
+    sha(path.join(cleanCoreDir, 'packs-manifest.json')),
     corrManifest.baselineLocks.packsManifestSha256
   );
   assert.equal(
-    sha(path.join(prodDir, 'shard-manifest.json')),
+    sha(path.join(cleanCoreDir, 'shard-manifest.json')),
     corrManifest.baselineLocks.shardManifestSha256
   );
+  const promotedProdManifest = JSON.parse(
+    fs.readFileSync(path.join(prodDir, 'packs-manifest.json'), 'utf8')
+  ) as PacksManifest;
+  assert.equal(promotedProdManifest.datasetVersion, '4D2.1.0-personal-skypedia');
 
   assert.equal(corrManifest.appliedTransformations.phaseB_exactInflectionDeduplications, 12985);
   assert.equal(corrManifest.appliedTransformations.phaseB_variantNormFixes, 1);
@@ -532,11 +537,11 @@ test('Phase B, C, D: staging artifacts are consistent, deduplicated with full pr
   assert.equal(metrics.phaseC_verifiedContentFixesAndBacklog.fabricatedVietnameseMeanings, 0);
   assert.equal(metrics.phaseC_verifiedContentFixesAndBacklog.after_placeholderMeaningsVi, 0);
 
-  // Compare production vs staged shard `i-a-ae`:
+  // Compare Clean Core baseline vs staged shard `i-a-ae`:
   // "aardvarks -> aardvark (noun)" was duplicated twice across thichhoc-dict & koreader-en-vi;
   // "adams -> adam" (proper_noun vs noun) and homograph variants must NOT be merged.
   const prodManifest = JSON.parse(
-    fs.readFileSync(path.join(prodDir, 'packs-manifest.json'), 'utf8')
+    fs.readFileSync(path.join(cleanCoreDir, 'packs-manifest.json'), 'utf8')
   ) as PacksManifest;
   const stagedManifest = JSON.parse(fs.readFileSync(stagingManifestPath, 'utf8')) as PacksManifest;
 
@@ -552,7 +557,7 @@ test('Phase B, C, D: staging artifacts are consistent, deduplicated with full pr
   const stagedIAaeMeta = findShard(stagedManifest, 'core-single-word:i-a-ae');
 
   const prodIAae = await verifyDecompressAndParseShard(
-    new Uint8Array(fs.readFileSync(path.join(prodDir, prodIAaeMeta.relativePath))),
+    new Uint8Array(fs.readFileSync(path.join(cleanCoreDir, prodIAaeMeta.relativePath))),
     prodIAaeMeta
   );
   const stagedIAae = await verifyDecompressAndParseShard(
@@ -591,10 +596,10 @@ test('Phase B, C, D: staging artifacts are consistent, deduplicated with full pr
   assert.ok(spoonInfl);
   assert.equal(spoonInfl.normalizedVariant, 'call a spoon a "spoon" and a spade a "spade"');
 
-  // Verify Cuba content fix in staged shard vs production shard
+  // Verify Cuba content fix in staged shard vs Clean Core baseline shard
   const prodCubaMeta = findShard(prodManifest, 'core-single-word:e-cu-cz');
   const stagedCubaMeta = findShard(stagedManifest, 'core-single-word:e-cu-cz');
-  const prodCubaRaw = gunzipSync(fs.readFileSync(path.join(prodDir, prodCubaMeta.relativePath))).toString('utf8');
+  const prodCubaRaw = gunzipSync(fs.readFileSync(path.join(cleanCoreDir, prodCubaMeta.relativePath))).toString('utf8');
   const stagedCuba = await verifyDecompressAndParseShard(
     new Uint8Array(fs.readFileSync(path.join(stagingDir, stagedCubaMeta.relativePath))),
     stagedCubaMeta

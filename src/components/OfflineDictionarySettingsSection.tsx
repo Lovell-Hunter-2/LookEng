@@ -712,10 +712,32 @@ export function OfflineDictionarySettingsSection() {
               {loading ? 'Đang đọc...' : activeVersionLabel}
             </p>
             <p className="text-xs text-[var(--text-muted)]">
-              {packsManifest?.license ?? 'CC BY-SA 4.0'} · Độc lập với dữ liệu học tập
+              {packsManifest?.privatePersonalUsePromotion?.authorizedByOwner
+                ? 'Clean Core CC BY-SA 4.0 + SkyPedia (bản cá nhân) · Độc lập với dữ liệu học tập'
+                : `${packsManifest?.license ?? 'CC BY-SA 4.0'} · Độc lập với dữ liệu học tập`}
             </p>
           </div>
         </div>
+
+        {packsManifest?.privatePersonalUsePromotion?.authorizedByOwner && (
+          <div
+            data-testid="offline-dict-personal-use-disclosure"
+            className="p-3.5 rounded-[12px] bg-[var(--butter)]/35 border border-[var(--border)] space-y-1 text-xs"
+          >
+            <p className="font-bold text-[var(--text)] flex items-center gap-1.5">
+              <ShieldCheck className="w-3.5 h-3.5 shrink-0" strokeWidth={1.75} />
+              Nguồn dữ liệu bản cá nhân ({packsManifest.datasetVersion})
+            </p>
+            <p className="text-[var(--text-muted)] leading-relaxed">
+              Bao gồm Clean Core 4B0.1.0 (CC BY-SA 4.0) và toàn bộ 171.357 nghĩa bổ sung từ SkyPedia
+              EN–VI được chủ sở hữu cho phép tích hợp riêng cho mục đích sử dụng cá nhân. Nguồn
+              SkyPedia giữ trạng thái{' '}
+              <span className="font-mono text-[var(--text)]">hold_unresolved_license</span> (vấn đề
+              bản quyền thượng nguồn OVDP GPLv2, Hồ Ngọc Đức và IPA g2p_en chưa được giải quyết) và{' '}
+              <strong className="text-[var(--text)]">không được phép phân phối công khai</strong>.
+            </p>
+          </div>
+        )}
       </div>
 
       {/* 3. Available Packs */}

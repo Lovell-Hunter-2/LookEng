@@ -108,7 +108,7 @@ export function getPackScopeNote(pack: OfflinePackDefinition): string {
   if (pack.packId === 'extended-multiword' || pack.classificationConfidence === 'high_mixed_domain') {
     return 'Gồm danh từ ghép thông dụng, danh từ riêng và thuật ngữ khoa học/sinh học WordNet.';
   }
-  return 'Dữ liệu sạch CC BY-SA 4.0 dùng cho tra cứu ngoại tuyến.';
+  return 'Dữ liệu Clean Core (CC BY-SA 4.0) kết hợp bổ sung SkyPedia bản dùng cá nhân.';
 }
 
 export function resolvePackUiStatus(

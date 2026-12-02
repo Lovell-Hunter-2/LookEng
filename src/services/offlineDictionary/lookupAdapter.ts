@@ -115,6 +115,11 @@ const CLEAN_CORE_SOURCE_MAP: Record<OfflineSourceRepoKey, DictSource> = {
     url: 'https://github.com/DanielGregorini/koreader-dicts',
     license: 'CC BY-SA 4.0 · Đã chỉnh sửa',
   },
+  'skypediacode-en-vi': {
+    name: 'SkyPedia EN–VI (Bản cá nhân · Unresolved Hold)',
+    url: 'https://github.com/skypediacode/english-vietnamese-dictionary',
+    license: 'CC-BY-SA-4.0 · Private Personal Use Only',
+  },
 };
 
 const EXTRA_POS_VI_MAP: Record<string, string> = {
@@ -137,6 +142,24 @@ function mapOfflinePosVietnamese(pos: OfflineCanonicalEntry['partOfSpeech']): st
   return translateEnglishPartOfSpeech(spaced);
 }
 
+function isSupportedOfflineSourceRepo(repo: OfflineSourceRepoKey): boolean {
+  return (
+    repo === 'thichhoc-dict' ||
+    repo === 'koreader-en-vi' ||
+    repo === 'skypediacode-en-vi'
+  );
+}
+
+function hasValidEntryPrivateUseOverride(entry: OfflineCanonicalEntry): boolean {
+  const ov = entry.ownerPrivateUseOverride;
+  return Boolean(
+    ov &&
+      ov.authorizedByOwner === true &&
+      ov.scope === 'private_personal_use_only' &&
+      ov.publicRedistributionApproved === false
+  );
+}
+
 function extractOfflineSources(entries: OfflineCanonicalEntry[]): DictSource[] {
   const seen = new Set<OfflineSourceRepoKey>();
   const sources: DictSource[] = [];
@@ -144,7 +167,7 @@ function extractOfflineSources(entries: OfflineCanonicalEntry[]): DictSource[] {
   for (const entry of entries) {
     for (const ref of entry.sourceRefs || []) {
       const repo = ref.sourceRepo;
-      if ((repo === 'thichhoc-dict' || repo === 'koreader-en-vi') && !seen.has(repo)) {
+      if (isSupportedOfflineSourceRepo(repo) && !seen.has(repo)) {
         seen.add(repo);
         sources.push(CLEAN_CORE_SOURCE_MAP[repo]);
       }
@@ -152,7 +175,7 @@ function extractOfflineSources(entries: OfflineCanonicalEntry[]): DictSource[] {
     for (const sense of entry.senses || []) {
       for (const ref of sense.sourceRefs || []) {
         const repo = ref.sourceRepo;
-        if ((repo === 'thichhoc-dict' || repo === 'koreader-en-vi') && !seen.has(repo)) {
+        if (isSupportedOfflineSourceRepo(repo) && !seen.has(repo)) {
           seen.add(repo);
           sources.push(CLEAN_CORE_SOURCE_MAP[repo]);
         }
@@ -183,9 +206,15 @@ function deduplicateOfflineExamples(
   examples: OfflineCanonicalEntry['senses'][number]['examples'],
   limit = 3
 ): ViExample[] {
+  // Prioritize curated / natural examples ahead of synthetic templates
+  const ordered = [...(examples || [])].sort((a, b) => {
+    const aSynth = a?.isSyntheticExample ? 1 : 0;
+    const bSynth = b?.isSyntheticExample ? 1 : 0;
+    return aSynth - bSynth;
+  });
   const out: ViExample[] = [];
   const seen = new Set<string>();
-  for (const ex of examples || []) {
+  for (const ex of ordered) {
     const en = (ex.textEn || '').trim();
     const vi = (ex.textVi || '').trim();
     if (!en && !vi) continue;
@@ -202,7 +231,8 @@ function buildSenseProvenanceFromRefs(
   refs: ReadonlyArray<OfflineSourceRef> | undefined,
   partOfSpeech: string | null | undefined,
   originalMeaning: string,
-  fallbackId: string
+  fallbackId: string,
+  entryPrivateUseOverride = false
 ): SenseSourceProvenance[] {
   const compKey = buildSenseComparisonKey(partOfSpeech, originalMeaning);
   if (!refs || refs.length === 0) {
@@ -223,11 +253,16 @@ function buildSenseProvenanceFromRefs(
     const key = `${ref.sourceRepo}::${ref.sourceRecordId}`;
     if (seen.has(key)) continue;
     seen.add(key);
+    const hasOverrideForRef =
+      entryPrivateUseOverride &&
+      (ref.sourceRepo === 'skypediacode-en-vi' || ref.legalHoldStatus === 'hold_unresolved_license');
     out.push({
       sourceId: `${ref.sourceRepo}:${ref.sourceRecordId}`,
       sourceRepo: ref.sourceRepo,
       sourceRecordId: ref.sourceRecordId,
       license: ref.license || 'CC BY-SA 4.0',
+      ...(ref.legalHoldStatus ? { legalHoldStatus: ref.legalHoldStatus } : {}),
+      ...(hasOverrideForRef ? { ownerPrivateUseOverride: true } : {}),
       originalMeaning,
       normalizedComparisonKey: compKey,
     });
@@ -271,6 +306,7 @@ export function convertOfflineEntriesToLookupData(
     const posEn = mapOfflinePosEnglish(entry.partOfSpeech);
     const posVi = mapOfflinePosVietnamese(entry.partOfSpeech);
     const { ukIpa, usIpa } = extractUkUsPronunciations(entry);
+    const entryHasPrivateUseOverride = hasValidEntryPrivateUseOverride(entry);
 
     const enSensesWithPriority: Array<{ sense: EnSense; hasEnglishDef: boolean }> = [];
     for (const sense of entry.senses || []) {
@@ -280,6 +316,7 @@ export function convertOfflineEntriesToLookupData(
       const examples = deduplicateOfflineExamples(sense.examples, 3);
       const effectiveRefs =
         sense.sourceRefs && sense.sourceRefs.length > 0 ? sense.sourceRefs : entry.sourceRefs;
+      const isSupplemental = Boolean(sense.isSupplemental);
 
       if (defEn || meaningVi) {
         const enText = defEn || meaningVi;
@@ -292,7 +329,14 @@ export function convertOfflineEntriesToLookupData(
               .map((e) => ({ en: e.en, vi: e.vi || null })),
             synonyms: [],
             labels: [],
-            provenance: buildSenseProvenanceFromRefs(effectiveRefs, posEn, enText, sense.id),
+            ...(isSupplemental ? { isSupplemental: true } : {}),
+            provenance: buildSenseProvenanceFromRefs(
+              effectiveRefs,
+              posEn,
+              enText,
+              sense.id,
+              entryHasPrivateUseOverride
+            ),
           },
         });
       }
@@ -304,10 +348,14 @@ export function convertOfflineEntriesToLookupData(
           effectiveRefs,
           posVi || posEn,
           meaningVi || defEn,
-          sense.id
+          sense.id,
+          entryHasPrivateUseOverride
         );
         if (existingIdx !== undefined) {
           const prev = viSenses[existingIdx];
+          if (!isSupplemental && prev.isSupplemental) {
+            delete prev.isSupplemental;
+          }
           prev.provenance = mergeProvenanceLists(prev.provenance, senseProvenance);
           if (prev.examples.length < 3 && examples.length > 0) {
             const existingExKeys = new Set(
@@ -329,6 +377,7 @@ export function convertOfflineEntriesToLookupData(
             definitionEn: defEn || undefined,
             isPendingTranslation: !meaningVi && Boolean(defEn),
             examples,
+            ...(isSupplemental ? { isSupplemental: true } : {}),
             provenance: senseProvenance,
           });
         }

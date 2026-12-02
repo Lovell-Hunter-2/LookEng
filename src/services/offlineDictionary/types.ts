@@ -1,4 +1,4 @@
-export type OfflineSourceRepoKey = 'koreader-en-vi' | 'thichhoc-dict';
+export type OfflineSourceRepoKey = 'koreader-en-vi' | 'thichhoc-dict' | 'skypediacode-en-vi';
 
 export type OfflineCanonicalPos =
   | 'noun'
@@ -25,7 +25,16 @@ export type OfflineCanonicalPos =
 
 export type OfflineSourceMethod = 'wiktionary' | 'llm' | 'physics_curated' | 'legacy_db' | 'other';
 export type OfflineLlmConfidence = 'high' | 'medium' | 'low';
-export type OfflineLegalHoldStatus = 'cc_by_sa_4_0_compatible';
+export type OfflineLegalHoldStatus = 'cc_by_sa_4_0_compatible' | 'hold_unresolved_license';
+
+export interface OwnerPrivateUseOverrideMeta {
+  authorizedByOwner: boolean;
+  scope: 'private_personal_use_only';
+  publicRedistributionApproved: false;
+  heldSource: string;
+  upstreamHoldStatus: string;
+  reason: string;
+}
 export type OfflineInflectionQualityTier = 'canonical' | 'broad_lookup';
 
 export type OfflineInflectionVariantType =
@@ -82,12 +91,14 @@ export interface OfflineConfidenceProvenanceItem {
 export interface OfflineSourceRef {
   sourceRepo: OfflineSourceRepoKey;
   sourceRecordId: string;
+  originalRecordId?: string;
   license: string;
   originalPartOfSpeech: string | null;
   legalHoldStatus: OfflineLegalHoldStatus;
   sourceMethod: OfflineSourceMethod;
   llmConfidence: OfflineLlmConfidence | null;
   flags: string[];
+  sourceIds?: Record<string, unknown>;
 }
 
 export interface OfflineCanonicalSense {
@@ -105,6 +116,7 @@ export interface OfflineCanonicalSense {
   qualityFlags: string[];
   isSelfEchoMeaning: boolean;
   isIsolatedOutlier: boolean;
+  isSupplemental?: boolean;
 }
 
 export interface OfflineCanonicalEntry {
@@ -123,6 +135,7 @@ export interface OfflineCanonicalEntry {
   qualityFlags: string[];
   legalHoldStatuses: OfflineLegalHoldStatus[];
   containsUnresolvedProvenance: boolean;
+  ownerPrivateUseOverride?: OwnerPrivateUseOverrideMeta | null;
   freqTier: number | null;
   freq: number | null;
   license: string;
@@ -167,6 +180,8 @@ export interface ShardManifest {
   schemaVersion: string;
   datasetVersion: string;
   license: string;
+  ownerPrivateUseOverride?: OwnerPrivateUseOverrideMeta | null;
+  privateUsePromotedHolds?: string[];
   shardingStrategy: {
     algorithm: string;
     entryTargetMaxRecords: number;
@@ -186,11 +201,16 @@ export interface PackSourceAttributionItem {
   repo: OfflineSourceRepoKey;
   url: string;
   license: string;
+  legalHoldStatus?: string;
+  privateUseOverride?: boolean;
+  publicRedistributionApproved?: boolean;
 }
 
 export interface PackAttributionMeta {
   license: string;
   excludedSources: string[];
+  privateUsePromotedHolds?: string[];
+  ownerPrivateUseOverride?: OwnerPrivateUseOverrideMeta | null;
   attributionNotice: string;
   sources: PackSourceAttributionItem[];
 }
@@ -239,6 +259,7 @@ export interface PacksManifest {
   packVersion: string;
   license: string;
   activePayloadFormat: 'canonical_entry_jsonl_gz';
+  privatePersonalUsePromotion?: OwnerPrivateUseOverrideMeta | null;
   attribution: PackAttributionMeta;
   sizeEstimationMethodology: {
     compressedSizeBytes: string;

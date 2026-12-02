@@ -695,6 +695,14 @@ export function StoryWordPopover({
                                 <div className="space-y-0.5">
                                   <p className="text-sm font-bold leading-snug text-[var(--text)] break-words">
                                     {sense.meaningVi}
+                                    {sense.isSupplemental && (
+                                      <span
+                                        data-supplemental-sense="true"
+                                        className="ml-1.5 inline-block align-baseline text-[10px] font-medium text-[var(--text-muted)]"
+                                      >
+                                        · Bổ sung
+                                      </span>
+                                    )}
                                   </p>
                                   {sense.definitionVi && (
                                     <p className="text-xs leading-snug text-[var(--text)] break-words">
@@ -714,6 +722,14 @@ export function StoryWordPopover({
                                 <div className="space-y-0.5">
                                   <p className="text-[13.5px] font-semibold leading-snug text-[var(--text)] break-words">
                                     {sense.definitionEn}
+                                    {sense.isSupplemental && (
+                                      <span
+                                        data-supplemental-sense="true"
+                                        className="ml-1.5 inline-block align-baseline text-[10px] font-medium text-[var(--text-muted)]"
+                                      >
+                                        · Bổ sung
+                                      </span>
+                                    )}
                                   </p>
                                   <p className="text-[11px] text-[var(--text-muted)] break-words">
                                     {sense.isPendingTranslation && !isOnline
@@ -780,6 +796,14 @@ export function StoryWordPopover({
                         <div className="flex-1 min-w-0 space-y-1">
                           <p className="text-[13.5px] leading-snug text-[var(--text)] break-words">
                             {item.definition}
+                            {item.isSupplemental && (
+                              <span
+                                data-supplemental-sense="true"
+                                className="ml-1.5 inline-block align-baseline text-[10px] font-medium text-[var(--text-muted)]"
+                              >
+                                · Bổ sung
+                              </span>
+                            )}
                           </p>
                           {item.examples[0]?.en && (
                             <p className="pl-2.5 border-l-2 border-[var(--matcha)] text-xs italic text-[var(--text-muted)] break-words">

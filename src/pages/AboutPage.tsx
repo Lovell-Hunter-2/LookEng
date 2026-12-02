@@ -90,13 +90,21 @@ export function AboutPage() {
             </p>
           </div>
 
-          <div className="p-3.5 rounded-[16px] app-surface-2 space-y-1">
-            <p className="font-bold">Từ điển Anh–Việt offline (Clean Core 4B0.1.0)</p>
-            <p className="text-xs text-[var(--text-muted)]">
-              Tổng hợp và chuẩn hóa từ thichhoc-dict (thichhoc.com) và KOReader EN–VI
-              (DanielGregorini/koreader-dicts). Phát hành theo giấy phép Creative Commons Ghi công –
-              Chia sẻ tương tự 4.0 (CC BY-SA 4.0 · Đã chỉnh sửa, phân mảnh theo tiền tố để dùng
-              offline trên trình duyệt).
+          <div className="p-3.5 rounded-[16px] app-surface-2 space-y-1.5" data-testid="about-offline-dict-source">
+            <p className="font-bold">
+              Từ điển Anh–Việt offline (4D2.1.0-personal-skypedia · Bản cá nhân)
+            </p>
+            <p className="text-xs text-[var(--text-muted)] leading-relaxed">
+              Nền tảng Clean Core 4B0.1.0 từ thichhoc-dict (thichhoc.com) và KOReader EN–VI
+              (DanielGregorini/koreader-dicts) theo giấy phép Creative Commons Ghi công – Chia sẻ
+              tương tự 4.0 (CC BY-SA 4.0 · Đã chỉnh sửa, phân mảnh theo tiền tố).
+            </p>
+            <p className="text-xs text-[var(--text-muted)] leading-relaxed">
+              Bổ sung 171.357 nghĩa từ SkyPedia EN–VI (skypediacode/english-vietnamese-dictionary)
+              theo quyết định ngoại lệ sử dụng cá nhân của chủ sở hữu dự án. Nguồn bổ sung này vẫn
+              giữ trạng thái chưa hoàn tất rà soát bản quyền thượng nguồn (
+              <span className="font-mono">hold_unresolved_license</span> đối với OVDP GPLv2, Hồ
+              Ngọc Đức và IPA g2p_en) và <strong>không được phê duyệt phân phối công khai</strong>.
             </p>
           </div>
 

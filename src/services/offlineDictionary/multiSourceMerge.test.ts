@@ -322,13 +322,23 @@ test('1. License gate blocks skypediacode-en-vi in production and allows control
     ],
   };
 
-  // Production gate rejects skypediacode-en-vi
+  // Bare un-overridden skypediacode-en-vi is still rejected by production gate
   const prodRes = mergeViLookupWithLocalData(primary, skypediaCandidate, { mode: 'production' });
   assert.equal(prodRes.data.senses.length, 1);
   assert.equal(prodRes.stats.addedCount, 0);
   assert.equal(prodRes.stats.rejectedByLicenseGateCount, 1);
 
-  // Staging mode (explicit opt-in) merges the genuinely new meaning cleanly
+  // Explicit owner private-use override allows merging SkyPedia in personal production while retaining hold status
+  const privateUseRes = mergeViLookupWithLocalData(primary, skypediaCandidate, {
+    mode: 'production',
+    allowPrivateUsePromotedSources: true,
+  });
+  assert.equal(privateUseRes.data.senses.length, 2);
+  assert.equal(privateUseRes.stats.addedCount, 1);
+  assert.equal(privateUseRes.data.senses[1].meaningVi, 'Mẫu, gương mẫu, gương.');
+  assert.equal(privateUseRes.data.senses[1].isSupplemental, true);
+
+  // Staging mode (explicit opt-in) also merges the genuinely new meaning cleanly
   const stagingRes = mergeViLookupWithLocalData(primary, skypediaCandidate, {
     mode: 'staging',
     allowUnverifiedSourcesInStaging: true,
@@ -904,17 +914,30 @@ test('11. Online pack enrichment does not pollute TraTuDB personal cache', async
   assert.equal(traTuDb.tables.some((t) => t.name === 'entries'), false);
 });
 
-test('12. App initialization / startup modules make 0 dictionary pack fetch requests and do not promote held sources', () => {
+test('12. App initialization makes 0 dictionary pack fetch requests and retains private-use hold boundary', () => {
   const appSrc = fs.readFileSync(path.resolve('src/App.tsx'), 'utf8');
   const codecSrc = fs.readFileSync(path.resolve('src/services/offlineDictionary/codec.ts'), 'utf8');
   const packsManifest = JSON.parse(
     fs.readFileSync(path.resolve('public/dict-pack/packs-manifest.json'), 'utf8')
-  ) as { attribution?: { excludedSources?: string[] } };
+  ) as {
+    privatePersonalUsePromotion?: {
+      authorizedByOwner?: boolean;
+      scope?: string;
+      publicRedistributionApproved?: boolean;
+      upstreamHoldStatus?: string;
+    };
+    attribution?: { privateUsePromotedHolds?: string[] };
+  };
 
   // App boot never triggers eager pack download
   assert.equal(appSrc.includes('installOfflinePack'), false);
   assert.equal(appSrc.includes('ensureShardInstalled'), false);
-  // codec & manifest keep skypediacode-en-vi excluded
+  // codec enforces ownerPrivateUseOverride on skypediacode-en-vi, and manifest retains hold + private-use boundary
   assert.equal(codecSrc.includes('skypediacode'), true);
-  assert.ok(packsManifest.attribution?.excludedSources?.includes('skypediacode-en-vi'));
+  assert.equal(codecSrc.includes('hasValidOwnerPrivateUseOverride'), true);
+  assert.ok(packsManifest.attribution?.privateUsePromotedHolds?.includes('skypediacode-en-vi'));
+  assert.equal(packsManifest.privatePersonalUsePromotion?.authorizedByOwner, true);
+  assert.equal(packsManifest.privatePersonalUsePromotion?.scope, 'private_personal_use_only');
+  assert.equal(packsManifest.privatePersonalUsePromotion?.publicRedistributionApproved, false);
+  assert.equal(packsManifest.privatePersonalUsePromotion?.upstreamHoldStatus, 'hold_unresolved_license');
 });

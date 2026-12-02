@@ -1,8 +1,25 @@
 import type {
   OfflineCanonicalEntry,
   OfflineCanonicalInflection,
+  OwnerPrivateUseOverrideMeta,
   ShardManifestItem,
 } from './types';
+
+function hasValidOwnerPrivateUseOverride(raw: unknown): raw is OwnerPrivateUseOverrideMeta {
+  if (!raw || typeof raw !== 'object') return false;
+  const o = raw as Record<string, unknown>;
+  return (
+    o.authorizedByOwner === true &&
+    o.scope === 'private_personal_use_only' &&
+    o.publicRedistributionApproved === false &&
+    typeof o.heldSource === 'string' &&
+    o.heldSource.trim().length > 0 &&
+    typeof o.upstreamHoldStatus === 'string' &&
+    o.upstreamHoldStatus.trim().length > 0 &&
+    typeof o.reason === 'string' &&
+    o.reason.trim().length > 0
+  );
+}
 
 export type ShardCodecErrorCode = 'corrupted' | 'version_mismatch' | 'failed';
 
@@ -68,7 +85,8 @@ function assertCleanCoreEntry(raw: unknown, shardId: string, lineNum: number): O
   ) {
     throw new ShardValidationError('corrupted', `Malformed entry fields at ${shardId}:${lineNum}`);
   }
-  if (obj.containsUnresolvedProvenance === true) {
+  const privateUseAuthorized = hasValidOwnerPrivateUseOverride(obj.ownerPrivateUseOverride);
+  if (obj.containsUnresolvedProvenance === true && !privateUseAuthorized) {
     throw new ShardValidationError(
       'corrupted',
       `Unresolved provenance entry rejected in clean core (${obj.id})`
@@ -76,7 +94,11 @@ function assertCleanCoreEntry(raw: unknown, shardId: string, lineNum: number): O
   }
   if (
     Array.isArray(obj.legalHoldStatuses) &&
-    obj.legalHoldStatuses.some((s) => s !== 'cc_by_sa_4_0_compatible')
+    obj.legalHoldStatuses.some(
+      (s) =>
+        s !== 'cc_by_sa_4_0_compatible' &&
+        !(s === 'hold_unresolved_license' && privateUseAuthorized)
+    )
   ) {
     throw new ShardValidationError(
       'corrupted',
@@ -87,7 +109,7 @@ function assertCleanCoreEntry(raw: unknown, shardId: string, lineNum: number): O
     if (!ref || typeof ref !== 'object') {
       throw new ShardValidationError('corrupted', `Malformed sourceRef in ${obj.id} at ${shardId}:${lineNum}`);
     }
-    if ((ref as { sourceRepo?: string }).sourceRepo === 'skypediacode-en-vi') {
+    if ((ref as { sourceRepo?: string }).sourceRepo === 'skypediacode-en-vi' && !privateUseAuthorized) {
       throw new ShardValidationError(
         'corrupted',
         `Excluded source skypediacode-en-vi rejected (${obj.id})`
@@ -104,7 +126,7 @@ function assertCleanCoreEntry(raw: unknown, shardId: string, lineNum: number): O
         if (!ref || typeof ref !== 'object') {
           throw new ShardValidationError('corrupted', `Malformed sense sourceRef in ${obj.id} at ${shardId}:${lineNum}`);
         }
-        if ((ref as { sourceRepo?: string }).sourceRepo === 'skypediacode-en-vi') {
+        if ((ref as { sourceRepo?: string }).sourceRepo === 'skypediacode-en-vi' && !privateUseAuthorized) {
           throw new ShardValidationError(
             'corrupted',
             `Excluded source skypediacode-en-vi rejected (${obj.id})`
@@ -114,7 +136,12 @@ function assertCleanCoreEntry(raw: unknown, shardId: string, lineNum: number): O
     }
     if (Array.isArray(sObj.vietnameseMeanings)) {
       for (const vm of sObj.vietnameseMeanings) {
-        if (vm && typeof vm === 'object' && (vm as { sourceRepo?: string }).sourceRepo === 'skypediacode-en-vi') {
+        if (
+          vm &&
+          typeof vm === 'object' &&
+          (vm as { sourceRepo?: string }).sourceRepo === 'skypediacode-en-vi' &&
+          !privateUseAuthorized
+        ) {
           throw new ShardValidationError(
             'corrupted',
             `Excluded source skypediacode-en-vi rejected (${obj.id})`
@@ -124,7 +151,12 @@ function assertCleanCoreEntry(raw: unknown, shardId: string, lineNum: number): O
     }
     if (Array.isArray(sObj.confidenceProvenance)) {
       for (const cp of sObj.confidenceProvenance) {
-        if (cp && typeof cp === 'object' && (cp as { sourceRepo?: string }).sourceRepo === 'skypediacode-en-vi') {
+        if (
+          cp &&
+          typeof cp === 'object' &&
+          (cp as { sourceRepo?: string }).sourceRepo === 'skypediacode-en-vi' &&
+          !privateUseAuthorized
+        ) {
           throw new ShardValidationError(
             'corrupted',
             `Excluded source skypediacode-en-vi rejected (${obj.id})`
@@ -161,13 +193,18 @@ function assertCleanCoreInflection(
       `Malformed inflection fields at ${shardId}:${lineNum}`
     );
   }
-  if (obj.legalHoldStatus !== undefined && obj.legalHoldStatus !== 'cc_by_sa_4_0_compatible') {
+  const privateUseAuthorized = hasValidOwnerPrivateUseOverride(obj.ownerPrivateUseOverride);
+  if (
+    obj.legalHoldStatus !== undefined &&
+    obj.legalHoldStatus !== 'cc_by_sa_4_0_compatible' &&
+    !(obj.legalHoldStatus === 'hold_unresolved_license' && privateUseAuthorized)
+  ) {
     throw new ShardValidationError(
       'corrupted',
       `Incompatible legal hold status rejected (${obj.id})`
     );
   }
-  if ((obj.sourceRepo as string) === 'skypediacode-en-vi') {
+  if ((obj.sourceRepo as string) === 'skypediacode-en-vi' && !privateUseAuthorized) {
     throw new ShardValidationError(
       'corrupted',
       `Excluded source skypediacode-en-vi rejected (${obj.id})`

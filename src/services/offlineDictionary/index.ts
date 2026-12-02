@@ -116,6 +116,7 @@ export type {
   OfflineSourceRef,
   OfflineSourceRepoKey,
   OfflineVietnameseGloss,
+  OwnerPrivateUseOverrideMeta,
   PackAttributionMeta,
   PackDownloadProgress,
   PackInstallStatus,
@@ -186,6 +187,7 @@ export {
 } from './discoverability';
 
 export {
+  PRIVATE_USE_PROMOTION_POLICY,
   SOURCE_ELIGIBILITY_REGISTRY,
   buildSenseComparisonKey,
   isSourceEligibleForMode,

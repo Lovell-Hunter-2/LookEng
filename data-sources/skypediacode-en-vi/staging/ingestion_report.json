@@ -1,0 +1,61 @@
+{
+  "phase": "4D-1B",
+  "mode": "staging_only",
+  "licenseGateStatus": "hold_unresolved_license",
+  "batchSizeHeadwords": 500,
+  "cursorFetchSize": 2000,
+  "elapsedSeconds": 13.629,
+  "sourceDatabase": {
+    "path": "data-sources/skypediacode-en-vi/dictionary_en_vi.db",
+    "bytes": 44953600
+  },
+  "outputStagingFile": {
+    "path": "data-sources/skypediacode-en-vi/entries.jsonl",
+    "bytes": 151463622,
+    "sha256": "c09b328f31be233cd441a8cbf97158bd1fdb913454f9e0ca59b25cb4acdf9e01"
+  },
+  "totals": {
+    "rawWordsInDb": 106555,
+    "rawDefinitionsInDb": 160139,
+    "rawWordDefinitionsInDb": 177683,
+    "rawPronunciationsInDb": 110506,
+    "rawSensesInspected": 177683,
+    "validSensesExtracted": 171357,
+    "uniqueHeadwordsExtracted": 100704,
+    "rejectedByQualityRules": 6289,
+    "duplicateSensesRemoved": 37,
+    "totalSensesRejectedOrDeduplicated": 6326,
+    "caseDuplicateHeadwordGroupsMerged": 91,
+    "batchesProcessed": 213
+  },
+  "coverage": {
+    "sensesWithIpa": 171356,
+    "sensesWithoutIpa": 1,
+    "sensesWithExampleEn": 171357,
+    "multiwordExpressionSenses": 11412
+  },
+  "rejectionReasons": {
+    "cross_reference_only": 6033,
+    "malformed_or_markup": 97,
+    "missing_vi_translation": 18,
+    "self_echo_no_translation": 141
+  },
+  "partOfSpeechDistribution": {
+    "noun": 91780,
+    "verb": 38415,
+    "adjective": 33084,
+    "adverb": 5030,
+    "idiom": 1515,
+    "other": 538,
+    "interjection": 268,
+    "preposition": 241,
+    "affix": 163,
+    "phrase": 94,
+    "conjunction": 89,
+    "pronoun": 86,
+    "proper_noun": 22,
+    "abbreviation": 14,
+    "numeral": 10,
+    "prefix": 8
+  }
+}

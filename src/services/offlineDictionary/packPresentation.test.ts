@@ -122,8 +122,8 @@ test('1. Production manifest metadata maps cleanly to all 5 pack cards with hone
 
   const core = sorted[0];
   assert.equal(core.pack.recommendedDefault, true);
-  assert.equal(core.pack.entryCount, 93261);
-  assert.equal(core.pack.senseCount, 119429);
+  assert.equal(core.pack.entryCount, 143691);
+  assert.equal(core.pack.senseCount, 275515);
   assert.equal(resolvePackUiStatus(core), 'not_installed');
   assert.equal(getPackStatusLabel('not_installed'), 'Chưa cài đặt');
 
@@ -135,7 +135,8 @@ test('1. Production manifest metadata maps cleanly to all 5 pack cards with hone
 
   const full = sorted[4];
   assert.equal(full.pack.packKind, 'composite_bundle');
-  assert.equal(full.pack.entryCount, 160234);
+  assert.equal(full.pack.entryCount, 218772);
+  assert.equal(full.pack.senseCount, 356219);
   assert.match(getPackScopeNote(full.pack), /không lưu trùng lặp/i);
 
   const overview = computeInstalledPacksOverview(sorted);
@@ -284,10 +285,16 @@ test('3. Install confirmation calculates exact additional bytes & storage quota 
     browserEstimate: stats.browserEstimate,
   });
 
-  // Exact additional compressed bytes excludes already-installed expressions-koreader (72,046 B)
-  assert.equal(confirmDetails.alreadyInstalledShardCount, 2);
-  assert.equal(confirmDetails.alreadySavedCompressedBytes, 72046);
-  assert.equal(confirmDetails.additionalCompressedBytes, 38296355 - 72046);
+  const expressionsDef = manifest.packs.find((p) => p.packId === 'expressions-koreader')!;
+  const fullDef = manifest.packs.find((p) => p.packId === 'full-offline-dictionary')!;
+
+  // Exact additional compressed bytes excludes already-installed expressions-koreader
+  assert.equal(confirmDetails.alreadyInstalledShardCount, expressionsDef.shardCount);
+  assert.equal(confirmDetails.alreadySavedCompressedBytes, expressionsDef.compressedSizeBytes);
+  assert.equal(
+    confirmDetails.additionalCompressedBytes,
+    fullDef.compressedSizeBytes - expressionsDef.compressedSizeBytes
+  );
   assert.equal(confirmDetails.hasInsufficientStorageWarning, true);
   assert.equal(confirmDetails.includedPackNames.length, 4);
 

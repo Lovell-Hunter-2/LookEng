@@ -1,0 +1,100 @@
+{
+  "phase": "4D-2",
+  "scope": "private_personal_use_only",
+  "publicRedistributionApproved": false,
+  "datasetVersion": "4D2.1.0-personal-skypedia",
+  "packVersion": "4D2.1.0",
+  "sourcesVerified": {
+    "dictionary_en_vi.db": {
+      "path": "data-sources/skypediacode-en-vi/dictionary_en_vi.db",
+      "bytes": 44953600,
+      "sha256": "0166ecc317694b8cc210b634689b42302a7a4b11188c8810df31f5b5a90cd791"
+    },
+    "entries.jsonl": {
+      "path": "data-sources/skypediacode-en-vi/entries.jsonl",
+      "bytes": 151463622,
+      "sha256": "c09b328f31be233cd441a8cbf97158bd1fdb913454f9e0ca59b25cb4acdf9e01"
+    },
+    "ingestion_report.json": {
+      "path": "data-sources/skypediacode-en-vi/staging/ingestion_report.json",
+      "bytes": 1631,
+      "sha256": "578f2a54cb455368527d28a1e170b02fc31152161614f6b1bb9f1ff86c25f91b"
+    }
+  },
+  "cleanCoreBaseline": {
+    "entriesTotal": 160234,
+    "lexicalEntries": 160233,
+    "sensesTotal": 189091,
+    "inflectionsTotal": 212543
+  },
+  "skypediaPromotion": {
+    "totalValidSensesProcessed": 171357,
+    "addedNewSenses": 167128,
+    "mergedDuplicateSenses": 4229,
+    "accountingCheckPassed": true,
+    "newEntriesCreated": 58538,
+    "cleanCoreEntriesEnriched": 52731,
+    "syntheticExamplesTagged": 15394,
+    "naturalOrCuratedExamplesAdded": 155963,
+    "pronunciationsAdded": 112604,
+    "pronunciationsCorroborated": 65578
+  },
+  "promotedTotals": {
+    "entriesTotal": 218772,
+    "sensesTotal": 356219,
+    "inflectionsTotal": 212543,
+    "entryShards": 175,
+    "inflectionShards": 129,
+    "packShardsTotal": 329,
+    "fullCompressedSizeBytes": 68672866,
+    "fullUncompressedSizeBytes": 1039808762,
+    "fullEstimatedStorageSizeBytes": 1559713144
+  },
+  "packsSummary": [
+    {
+      "packId": "core-single-word",
+      "entryCount": 143691,
+      "senseCount": 275515,
+      "inflectionCount": 132838,
+      "shardCount": 204,
+      "compressedSizeBytes": 49920905,
+      "uncompressedSizeBytes": 801705966
+    },
+    {
+      "packId": "phrasal-verbs-open",
+      "entryCount": 3260,
+      "senseCount": 6250,
+      "inflectionCount": 7204,
+      "shardCount": 7,
+      "compressedSizeBytes": 1208179,
+      "uncompressedSizeBytes": 19664549
+    },
+    {
+      "packId": "expressions-koreader",
+      "entryCount": 367,
+      "senseCount": 418,
+      "inflectionCount": 353,
+      "shardCount": 2,
+      "compressedSizeBytes": 94536,
+      "uncompressedSizeBytes": 1256445
+    },
+    {
+      "packId": "extended-multiword",
+      "entryCount": 71454,
+      "senseCount": 74036,
+      "inflectionCount": 72148,
+      "shardCount": 116,
+      "compressedSizeBytes": 17449246,
+      "uncompressedSizeBytes": 217181802
+    },
+    {
+      "packId": "full-offline-dictionary",
+      "entryCount": 218772,
+      "senseCount": 356219,
+      "inflectionCount": 212543,
+      "shardCount": 329,
+      "compressedSizeBytes": 68672866,
+      "uncompressedSizeBytes": 1039808762
+    }
+  ]
+}

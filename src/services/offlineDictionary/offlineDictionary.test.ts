@@ -11,7 +11,9 @@ import {
   OFFLINE_DICT_DB_SCHEMA_VERSION,
   OfflineDictionaryEngine,
   computeShardRoutingKey,
+  convertOfflineEntriesToLookupData,
   createInMemoryOfflineDictStorage,
+  lookupDictionaryWithOfflineFallback,
   normalizeDictionaryQuery,
   parseManifestJson,
   resolveManifestShard,
@@ -113,6 +115,9 @@ function makeEntry(overrides: Partial<OfflineCanonicalEntry>): OfflineCanonicalE
     qualityFlags: overrides.qualityFlags ?? [],
     legalHoldStatuses: overrides.legalHoldStatuses ?? ['cc_by_sa_4_0_compatible'],
     containsUnresolvedProvenance: overrides.containsUnresolvedProvenance ?? false,
+    ...(overrides.ownerPrivateUseOverride !== undefined
+      ? { ownerPrivateUseOverride: overrides.ownerPrivateUseOverride }
+      : {}),
     freqTier: overrides.freqTier ?? 3,
     freq: overrides.freq ?? 3.5,
     license: overrides.license ?? 'CC BY-SA 4.0',
@@ -301,7 +306,11 @@ test('3-4. Real packaged shard-manifest.json parsing & shard URL resolution', ()
   const rawManifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
   const manifest = parseManifestJson(rawManifest);
 
-  assert.equal(manifest.entryShards.length, 133);
+  assert.equal(manifest.datasetVersion, '4D2.1.0-personal-skypedia');
+  assert.equal(manifest.ownerPrivateUseOverride?.authorizedByOwner, true);
+  assert.equal(manifest.ownerPrivateUseOverride?.scope, 'private_personal_use_only');
+  assert.equal(manifest.ownerPrivateUseOverride?.publicRedistributionApproved, false);
+  assert.equal(manifest.entryShards.length, 175);
   assert.equal(manifest.inflectionShards.length, 129);
   assert.equal(manifest.shardingStrategy.workboxPrecache, false);
 
@@ -310,14 +319,14 @@ test('3-4. Real packaged shard-manifest.json parsing & shard URL resolution', ()
   const symbolShard = resolveManifestShard(manifest.entryShards, '-ation');
   const zebraShard = resolveManifestShard(manifest.entryShards, 'zebra');
 
-  assert.equal(acornShard?.shardId, 'e-a-ac');
+  assert.equal(acornShard?.shardId, 'e-ac');
   assert.equal(bushShard?.shardId, 'e-bu-by');
   assert.equal(symbolShard?.shardId, 'e-other');
   assert.equal(zebraShard?.shardId, 'e-z');
 
   assert.equal(
     resolveShardAssetUrl('/dict-pack/', acornShard!.relativePath),
-    '/dict-pack/entries/e-a-ac.jsonl.gz'
+    '/dict-pack/entries/e-ac.jsonl.gz'
   );
   assert.throws(() => resolveShardAssetUrl('/dict-pack', '../secret.json'));
   assert.throws(() => resolveShardAssetUrl('/dict-pack', 'https://evil.example/a.gz'));
@@ -341,26 +350,26 @@ test('5-6 & 8-12. Real packaged shard decompression, SHA-256 checksum, multi-sen
   // Startup creates zero network requests
   assert.equal(requestedUrls.length, 0);
 
-  // Lookup "acorn" lazily fetches manifest + e-a-ac.jsonl.gz only
+  // Lookup "acorn" lazily fetches manifest + e-ac.jsonl.gz only
   const acornRes = await engine.lookupHeadword('  “Acorn” '.replace(/[“”]/g, ''));
   assert.equal(acornRes.ok, true);
   if (acornRes.ok) {
-    assert.equal(acornRes.shardId, 'e-a-ac');
+    assert.equal(acornRes.shardId, 'e-ac');
     assert.equal(acornRes.shardInstalledJustNow, true);
     assert.equal(acornRes.entries[0]?.senses[0]?.meaningVi, 'hạt sồi');
     assert.ok(acornRes.entries[0]?.sourceRefs.length >= 2);
   }
   assert.deepEqual(requestedUrls, [
     '/dict-pack/shard-manifest.json',
-    '/dict-pack/entries/e-a-ac.jsonl.gz',
+    '/dict-pack/entries/e-ac.jsonl.gz',
   ]);
 
-  // Second lookup inside same shard costs 0 network calls
-  const aRes = await engine.lookupHeadword('a');
-  assert.equal(aRes.ok, true);
-  if (aRes.ok) {
-    assert.equal(aRes.shardInstalledJustNow, false);
-    assert.ok(aRes.entries.length >= 2); // multiple POS entries for 'a'
+  // Second lookup inside same shard ("act") costs 0 network calls
+  const actRes = await engine.lookupHeadword('act');
+  assert.equal(actRes.ok, true);
+  if (actRes.ok) {
+    assert.equal(actRes.shardInstalledJustNow, false);
+    assert.ok(actRes.entries.length >= 2); // multiple POS entries for 'act'
   }
   assert.equal(requestedUrls.length, 2);
 
@@ -398,7 +407,7 @@ test('5-6 & 8-12. Real packaged shard decompression, SHA-256 checksum, multi-sen
   assert.equal(missingInInstalled.ok, false);
   if (!missingInInstalled.ok) {
     assert.equal(missingInInstalled.reason, 'not_found');
-    assert.equal(missingInInstalled.shardId, 'e-a-ac');
+    assert.equal(missingInInstalled.shardId, 'e-ac');
     assert.equal(missingInInstalled.shardStatus, 'installed');
   }
 });
@@ -498,6 +507,54 @@ test('7 & 18. Transactional shard import rollback on failure & corrupted shard r
     () => verifyDecompressAndParseShard(skyGz, skyMeta),
     /Excluded source skypediacode-en-vi rejected/
   );
+
+  // 18c. Authorized personal-use override allows skypediacode-en-vi while preserving hold status
+  const skyAuthorizedEntry = makeEntry({
+    id: 'le4d2:entry:skyok',
+    headword: 'skyok',
+    legalHoldStatuses: ['hold_unresolved_license'],
+    containsUnresolvedProvenance: true,
+    ownerPrivateUseOverride: {
+      authorizedByOwner: true,
+      scope: 'private_personal_use_only',
+      publicRedistributionApproved: false,
+      heldSource: 'skypediacode-en-vi',
+      upstreamHoldStatus: 'hold_unresolved_license',
+      reason: 'Owner personal-use override',
+    },
+    sourceRefs: [
+      {
+        sourceRepo: 'skypediacode-en-vi',
+        sourceRecordId: 'skypedia-wd:1',
+        license: 'CC-BY-SA-4.0 (Private Personal Use Override · Unresolved Hold)',
+        originalPartOfSpeech: 'noun',
+        legalHoldStatus: 'hold_unresolved_license',
+        sourceMethod: 'legacy_db',
+        llmConfidence: null,
+        flags: ['private_personal_use_override'],
+      },
+    ],
+  });
+  const skyAuthRaw = new TextEncoder().encode(JSON.stringify(skyAuthorizedEntry) + '\n');
+  const skyAuthGz = new Uint8Array(gzipSync(skyAuthRaw, { level: 9 }));
+  const skyAuthMeta: ShardManifestItem = {
+    shardId: 'e-s',
+    kind: 'entries',
+    relativePath: 'entries/e-s.jsonl.gz',
+    prefixStart: 's',
+    prefixEnd: 's',
+    minKey: 'skyok',
+    maxKey: 'skyok',
+    recordCount: 1,
+    uncompressedBytes: skyAuthRaw.byteLength,
+    gzipBytes: skyAuthGz.byteLength,
+    uncompressedSha256: await sha256Hex(skyAuthRaw),
+    gzipSha256: await sha256Hex(skyAuthGz),
+  };
+  const decodedAuthorized = await verifyDecompressAndParseShard(skyAuthGz, skyAuthMeta);
+  assert.equal(decodedAuthorized.kind, 'entries');
+  assert.equal(decodedAuthorized.records[0]?.ownerPrivateUseOverride?.authorizedByOwner, true);
+  assert.equal(decodedAuthorized.records[0]?.legalHoldStatuses[0], 'hold_unresolved_license');
 });
 
 test('13-15. Offline missing-shard behavior, non-installed vs not_found, and concurrent download deduplication', async () => {
@@ -857,4 +914,94 @@ test('21. Query normalization, HTTP 500 error, AbortError, and recordCount misma
   const mismatchRes = await countMismatchEngine.ensureShardInstalled('e-a');
   assert.equal(mismatchRes.ok, false);
   assert.equal(mismatchRes.status, 'corrupted');
+});
+
+test('23. Phase 4D-2 promoted shards resolve SkyPedia-enriched Clean Core and SkyPedia-only entries offline and enrich online with provenance', async () => {
+  const storage = createInMemoryOfflineDictStorage();
+  const { fetchFn } = createDiskPackFetch(DICT_PACK_DIR);
+  let online = true;
+  const engine = new OfflineDictionaryEngine({
+    storage,
+    fetchFn,
+    isOnlineFn: () => online,
+  });
+
+  // Install shard e-ac cleanly while online
+  const installed = await engine.ensureShardInstalled('e-ac');
+  assert.equal(installed.ok, true);
+
+  // Switch offline -> verify Clean Core + SkyPedia enriched entry ("acacia")
+  online = false;
+  const acaciaOffline = await lookupDictionaryWithOfflineFallback('acacia', 'vi', {
+    isOnlineFn: () => false,
+    offlineEngine: engine,
+    preferences: { autoDownloadWhenOnline: false, maxCacheBytes: null },
+  });
+  assert.equal(acaciaOffline.ok, true);
+  assert.equal(acaciaOffline.sourceLayer, 'offline_dictionary');
+  assert.ok(acaciaOffline.viData);
+  assert.ok(acaciaOffline.viData.senses.length >= 2);
+  assert.equal(acaciaOffline.viData.senses[0].isSupplemental, undefined);
+  assert.equal(acaciaOffline.viData.senses.some((s) => s.isSupplemental === true), true);
+  assert.ok(
+    acaciaOffline.viData.senses.some((s) =>
+      s.provenance?.some(
+        (p) =>
+          p.sourceRepo === 'skypediacode-en-vi' &&
+          p.legalHoldStatus === 'hold_unresolved_license' &&
+          p.ownerPrivateUseOverride === true
+      )
+    )
+  );
+
+  // Verify SkyPedia-only entry ("academese") resolves offline with IPA, example, and disclosure
+  const academeseOffline = await lookupDictionaryWithOfflineFallback('academese', 'vi', {
+    isOnlineFn: () => false,
+    offlineEngine: engine,
+    preferences: { autoDownloadWhenOnline: false, maxCacheBytes: null },
+  });
+  assert.equal(academeseOffline.ok, true);
+  assert.equal(academeseOffline.sourceLayer, 'offline_dictionary');
+  assert.ok(academeseOffline.viData);
+  assert.equal(academeseOffline.viData.senses[0]?.meaningVi, 'Phong cách hàn lâm viện.');
+  assert.equal(academeseOffline.viData.senses[0]?.examples[0]?.en, 'The essay used too much academese.');
+  assert.ok(academeseOffline.enData?.entries[0]?.pronunciations.uk.ipa);
+  assert.ok(
+    academeseOffline.viData.sources.some((s) => s.name.includes('SkyPedia EN–VI'))
+  );
+
+  // Verify online enrichment adds SkyPedia supplemental sense onto primary online result without overwriting
+  online = true;
+  const enrichedOnline = await lookupDictionaryWithOfflineFallback('acacia', 'vi', {
+    isOnlineFn: () => true,
+    offlineEngine: engine,
+    lookupViFn: async () => ({
+      ok: true,
+      data: {
+        word: 'acacia',
+        senses: [
+          {
+            partOfSpeech: 'Danh từ',
+            meaningVi: 'cây keo',
+            examples: [],
+          },
+        ],
+        sources: [{ name: 'Tra Câu', url: 'https://tracau.vn', license: 'CC' }],
+      },
+    }),
+    lookupEnFn: async () => ({ ok: false, reason: 'not_found' }),
+  });
+  assert.equal(enrichedOnline.ok, true);
+  assert.equal(enrichedOnline.sourceLayer, 'online_api');
+  assert.equal(enrichedOnline.viData?.senses[0]?.meaningVi, 'cây keo');
+  assert.ok((enrichedOnline.viData?.senses.length ?? 0) >= 2);
+  assert.ok((enrichedOnline.enrichmentStats?.addedSensesCount ?? 0) >= 1);
+
+  // Verify convertOfflineEntriesToLookupData keeps non-supplemental sense priority when deduplicating
+  const rawHead = await engine.lookupHeadword('acacia', { allowNetwork: false });
+  assert.equal(rawHead.ok, true);
+  if (rawHead.ok) {
+    const converted = convertOfflineEntriesToLookupData('acacia', rawHead.entries);
+    assert.equal(converted.viData.senses[0].isSupplemental, undefined);
+  }
 });

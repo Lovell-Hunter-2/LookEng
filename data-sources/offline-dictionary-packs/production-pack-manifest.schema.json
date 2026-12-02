@@ -29,6 +29,7 @@
       "type": "string",
       "const": "canonical_entry_jsonl_gz"
     },
+    "privatePersonalUsePromotion": { "$ref": "#/$defs/OwnerPrivateUseOverride" },
     "attribution": { "$ref": "#/$defs/AttributionMeta" },
     "sizeEstimationMethodology": {
       "type": "object",
@@ -55,15 +56,41 @@
     }
   },
   "$defs": {
+    "OwnerPrivateUseOverride": {
+      "type": "object",
+      "required": [
+        "authorizedByOwner",
+        "scope",
+        "publicRedistributionApproved",
+        "heldSource",
+        "upstreamHoldStatus",
+        "reason"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "authorizedByOwner": { "type": "boolean" },
+        "scope": { "type": "string", "const": "private_personal_use_only" },
+        "publicRedistributionApproved": { "type": "boolean", "const": false },
+        "heldSource": { "type": "string", "minLength": 1 },
+        "upstreamHoldStatus": { "type": "string", "minLength": 1 },
+        "reason": { "type": "string", "minLength": 1 }
+      }
+    },
     "SourceAttributionItem": {
       "type": "object",
       "required": ["name", "repo", "url", "license"],
       "additionalProperties": false,
       "properties": {
         "name": { "type": "string", "minLength": 1 },
-        "repo": { "type": "string", "enum": ["thichhoc-dict", "koreader-en-vi"] },
+        "repo": {
+          "type": "string",
+          "enum": ["thichhoc-dict", "koreader-en-vi", "skypediacode-en-vi"]
+        },
         "url": { "type": "string", "minLength": 1 },
-        "license": { "type": "string", "minLength": 1 }
+        "license": { "type": "string", "minLength": 1 },
+        "legalHoldStatus": { "type": "string", "minLength": 1 },
+        "privateUseOverride": { "type": "boolean" },
+        "publicRedistributionApproved": { "type": "boolean", "const": false }
       }
     },
     "AttributionMeta": {
@@ -75,6 +102,16 @@
         "excludedSources": {
           "type": "array",
           "items": { "type": "string" }
+        },
+        "privateUsePromotedHolds": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "ownerPrivateUseOverride": {
+          "oneOf": [
+            { "type": "null" },
+            { "$ref": "#/$defs/OwnerPrivateUseOverride" }
+          ]
         },
         "attributionNotice": { "type": "string", "minLength": 1 },
         "sources": {

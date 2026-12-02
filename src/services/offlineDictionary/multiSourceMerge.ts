@@ -71,6 +71,14 @@ export const SOURCE_ELIGIBILITY_REGISTRY: Record<string, SourceEligibilityRecord
   },
 };
 
+export const PRIVATE_USE_PROMOTION_POLICY = {
+  authorizedByOwner: true,
+  heldSource: 'skypediacode-en-vi',
+  upstreamHoldStatus: 'hold_unresolved_license',
+  scope: 'private_personal_use_only' as const,
+  publicRedistributionApproved: false as const,
+};
+
 export interface MultiSourceMergeStats {
   primaryCount: number;
   secondaryCount: number;
@@ -196,7 +204,10 @@ export function buildSenseComparisonKey(
 export function isSourceEligibleForMode(
   sourceIdOrRepo: string,
   mode: 'production' | 'staging',
-  options?: { allowUnverifiedSourcesInStaging?: boolean }
+  options?: {
+    allowUnverifiedSourcesInStaging?: boolean;
+    allowPrivateUsePromotedSources?: boolean;
+  }
 ): boolean {
   const record = SOURCE_ELIGIBILITY_REGISTRY[sourceIdOrRepo];
   if (!record) {
@@ -204,6 +215,9 @@ export function isSourceEligibleForMode(
     return true;
   }
   if (record.status === 'eligible_production') {
+    return true;
+  }
+  if (mode === 'production' && options?.allowPrivateUsePromotedSources) {
     return true;
   }
   return mode === 'staging' && Boolean(options?.allowUnverifiedSourcesInStaging);
@@ -333,7 +347,8 @@ function buildDefaultProvenanceFromSources(
 function filterSensesByEligibility<T extends { provenance?: SenseSourceProvenance[] }>(
   senses: ReadonlyArray<T>,
   mode: 'production' | 'staging',
-  allowUnverifiedSourcesInStaging: boolean
+  allowUnverifiedSourcesInStaging: boolean,
+  allowPrivateUsePromotedSources = false
 ): { eligible: T[]; rejectedCount: number } {
   const eligible: T[] = [];
   let rejectedCount = 0;
@@ -342,15 +357,19 @@ function filterSensesByEligibility<T extends { provenance?: SenseSourceProvenanc
     const prov = sense.provenance || [];
     if (
       prov.length > 0 &&
-      prov.some(
-        (p) =>
-          !isSourceEligibleForMode(p.sourceRepo, mode, {
-            allowUnverifiedSourcesInStaging,
-          }) ||
-          !isSourceEligibleForMode(p.sourceId, mode, {
-            allowUnverifiedSourcesInStaging,
-          })
-      )
+      prov.some((p) => {
+        const hasPrivateOverride = Boolean(p.ownerPrivateUseOverride) && allowPrivateUsePromotedSources;
+        const allowPrivateForItem = allowPrivateUsePromotedSources || Boolean(p.ownerPrivateUseOverride);
+        const repoOk = isSourceEligibleForMode(p.sourceRepo, mode, {
+          allowUnverifiedSourcesInStaging,
+          allowPrivateUsePromotedSources: allowPrivateForItem || hasPrivateOverride,
+        });
+        const idOk = isSourceEligibleForMode(p.sourceId, mode, {
+          allowUnverifiedSourcesInStaging,
+          allowPrivateUsePromotedSources: allowPrivateForItem || hasPrivateOverride,
+        });
+        return !repoOk || !idOk;
+      })
     ) {
       rejectedCount += 1;
       continue;
@@ -374,10 +393,12 @@ export function mergeViLookupWithLocalData(
   options?: {
     mode?: 'production' | 'staging';
     allowUnverifiedSourcesInStaging?: boolean;
+    allowPrivateUsePromotedSources?: boolean;
   }
 ): MultiSourceLookupMergeResult<ViLookupResponse> {
   const mode = options?.mode ?? 'production';
   const allowStaging = Boolean(options?.allowUnverifiedSourcesInStaging);
+  const allowPrivateUse = Boolean(options?.allowPrivateUsePromotedSources);
 
   if (!secondaryVi || secondaryVi.senses.length === 0) {
     return {
@@ -397,7 +418,8 @@ export function mergeViLookupWithLocalData(
   const { eligible: eligibleSecondary, rejectedCount } = filterSensesByEligibility(
     secondaryVi.senses,
     mode,
-    allowStaging
+    allowStaging,
+    allowPrivateUse
   );
 
   const mergedSenses: ViSense[] = [];
@@ -525,7 +547,11 @@ export function mergeViLookupWithLocalData(
   }
 
   const eligibleSecondarySources = secondaryVi.sources.filter((src) =>
-    isSourceEligibleForMode(src.name, mode, { allowUnverifiedSourcesInStaging: allowStaging })
+    isSourceEligibleForMode(src.name, mode, {
+      allowUnverifiedSourcesInStaging: allowStaging,
+      allowPrivateUsePromotedSources:
+        allowPrivateUse || eligibleSecondary.some((s) => s.provenance?.some((p) => p.ownerPrivateUseOverride)),
+    })
   );
 
   const mergedSources = contributedFromSecondary
@@ -562,10 +588,12 @@ export function mergeEnLookupWithLocalData(
   options?: {
     mode?: 'production' | 'staging';
     allowUnverifiedSourcesInStaging?: boolean;
+    allowPrivateUsePromotedSources?: boolean;
   }
 ): MultiSourceLookupMergeResult<EnLookupResponse> {
   const mode = options?.mode ?? 'production';
   const allowStaging = Boolean(options?.allowUnverifiedSourcesInStaging);
+  const allowPrivateUse = Boolean(options?.allowPrivateUsePromotedSources);
 
   if (!secondaryEn || secondaryEn.entries.length === 0) {
     const count = primaryEn.entries.reduce((acc, e) => acc + e.senses.length, 0);
@@ -661,7 +689,8 @@ export function mergeEnLookupWithLocalData(
     const { eligible, rejectedCount: entryRejected } = filterSensesByEligibility(
       secEntry.senses,
       mode,
-      allowStaging
+      allowStaging,
+      allowPrivateUse
     );
     rejectedCount += entryRejected;
     const posKey = normalizeCanonicalPosKey(secEntry.partOfSpeech);
@@ -737,7 +766,14 @@ export function mergeEnLookupWithLocalData(
 
   const finalEntries = orderedPosKeys.map((k) => entriesByPos.get(k)!);
   const eligibleSecondarySources = secondaryEn.sources.filter((src) =>
-    isSourceEligibleForMode(src.name, mode, { allowUnverifiedSourcesInStaging: allowStaging })
+    isSourceEligibleForMode(src.name, mode, {
+      allowUnverifiedSourcesInStaging: allowStaging,
+      allowPrivateUsePromotedSources:
+        allowPrivateUse ||
+        secondaryEn.entries.some((e) =>
+          e.senses.some((s) => s.provenance?.some((p) => p.ownerPrivateUseOverride))
+        ),
+    })
   );
 
   return {
@@ -763,19 +799,22 @@ export function mergeEnLookupWithLocalData(
 function areSourceRefsEligible(
   refs: ReadonlyArray<OfflineSourceRef>,
   mode: 'production' | 'staging',
-  allowUnverifiedSourcesInStaging: boolean
+  allowUnverifiedSourcesInStaging: boolean,
+  allowPrivateUsePromotedSources = false
 ): boolean {
   for (const ref of refs) {
     if (
       !isSourceEligibleForMode(ref.sourceRepo, mode, {
         allowUnverifiedSourcesInStaging,
+        allowPrivateUsePromotedSources,
       })
     ) {
       return false;
     }
     if (
       mode === 'production' &&
-      ref.legalHoldStatus !== 'cc_by_sa_4_0_compatible'
+      ref.legalHoldStatus !== 'cc_by_sa_4_0_compatible' &&
+      !(allowPrivateUsePromotedSources && ref.legalHoldStatus === 'hold_unresolved_license')
     ) {
       return false;
     }
@@ -910,6 +949,7 @@ export function mergeCanonicalOfflineEntries(
   options?: {
     mode?: 'production' | 'staging';
     allowUnverifiedSourcesInStaging?: boolean;
+    allowPrivateUsePromotedSources?: boolean;
   }
 ): {
   entries: OfflineCanonicalEntry[];
@@ -917,6 +957,15 @@ export function mergeCanonicalOfflineEntries(
 } {
   const mode = options?.mode ?? 'production';
   const allowStaging = Boolean(options?.allowUnverifiedSourcesInStaging);
+  const allowPrivateUse = Boolean(options?.allowPrivateUsePromotedSources);
+
+  const hasAuthorizedPrivateOverride = (entry: OfflineCanonicalEntry): boolean =>
+    Boolean(
+      allowPrivateUse &&
+        entry.ownerPrivateUseOverride?.authorizedByOwner === true &&
+        entry.ownerPrivateUseOverride?.scope === 'private_personal_use_only' &&
+        entry.ownerPrivateUseOverride?.publicRedistributionApproved === false
+    );
 
   const byHeadwordPos = new Map<string, OfflineCanonicalEntry>();
   const orderedKeys: string[] = [];
@@ -932,9 +981,10 @@ export function mergeCanonicalOfflineEntries(
     `${entry.normalizedHeadword}::${normalizeCanonicalPosKey(entry.partOfSpeech)}`;
 
   for (const rawPrimary of primaryEntries) {
+    const allowPrimaryPrivate = hasAuthorizedPrivateOverride(rawPrimary);
     if (
-      !areSourceRefsEligible(rawPrimary.sourceRefs, mode, allowStaging) ||
-      (mode === 'production' && rawPrimary.containsUnresolvedProvenance)
+      !areSourceRefsEligible(rawPrimary.sourceRefs, mode, allowStaging, allowPrimaryPrivate) ||
+      (mode === 'production' && rawPrimary.containsUnresolvedProvenance && !allowPrimaryPrivate)
     ) {
       rejectedByGate += rawPrimary.senses.length;
       continue;
@@ -975,9 +1025,10 @@ export function mergeCanonicalOfflineEntries(
   }
 
   for (const rawSec of secondaryEntries) {
+    const allowSecPrivate = hasAuthorizedPrivateOverride(rawSec);
     if (
-      !areSourceRefsEligible(rawSec.sourceRefs, mode, allowStaging) ||
-      (mode === 'production' && rawSec.containsUnresolvedProvenance)
+      !areSourceRefsEligible(rawSec.sourceRefs, mode, allowStaging, allowSecPrivate) ||
+      (mode === 'production' && rawSec.containsUnresolvedProvenance && !allowSecPrivate)
     ) {
       rejectedByGate += rawSec.senses.length;
       continue;
@@ -1019,7 +1070,7 @@ export function mergeCanonicalOfflineEntries(
     const hadInitialSenses = target.senses.length > 0;
 
     for (const secSense of rawSec.senses) {
-      if (!areSourceRefsEligible(secSense.sourceRefs, mode, allowStaging)) {
+      if (!areSourceRefsEligible(secSense.sourceRefs, mode, allowStaging, allowSecPrivate)) {
         rejectedByGate += 1;
         continue;
       }
