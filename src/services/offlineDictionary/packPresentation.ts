@@ -251,11 +251,13 @@ export function classifyPackInstallError(
     };
   }
 
-  if (code === 'version_mismatch') {
+  if (code === 'version_mismatch' || code === 'http_404' || /\bhttp 404\b/i.test(detail)) {
     return {
       category: 'version',
-      title: 'Phiên bản dữ liệu không khớp',
-      detail: `Danh sách gói trên máy chủ đã thay đổi so với dữ liệu hiện tại.${partialNote}`,
+      title: code === 'http_404' || /\bhttp 404\b/i.test(detail)
+        ? 'Không tìm thấy mảnh dữ liệu trên máy chủ (HTTP 404)'
+        : 'Phiên bản dữ liệu không khớp',
+      detail: `Danh sách gói trên máy chủ đã thay đổi so với dữ liệu đang lưu trên thiết bị.${partialNote} Hãy tải lại danh sách gói hoặc cập nhật bộ dữ liệu mới rồi thử lại.`,
       canRetry: true,
     };
   }

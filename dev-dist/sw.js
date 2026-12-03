@@ -67,7 +67,7 @@ if (!self.define) {
     });
   };
 }
-define(['./workbox-90f62ff3'], (function (workbox) { 'use strict';
+define(['./workbox-25ee6505'], (function (workbox) { 'use strict';
 
   self.skipWaiting();
   workbox.clientsClaim();
@@ -78,12 +78,13 @@ define(['./workbox-90f62ff3'], (function (workbox) { 'use strict';
    */
   workbox.precacheAndRoute([{
     "url": "index.html",
-    "revision": "0.luqda1ria5g"
+    "revision": "0.k3thlafqgm"
   }], {});
   workbox.cleanupOutdatedCaches();
   workbox.registerRoute(new workbox.NavigationRoute(workbox.createHandlerBoundToURL("index.html"), {
     allowlist: [/^\/$/]
   }));
+  workbox.registerRoute(/\/dict-pack\/.*/i, new workbox.NetworkOnly(), 'GET');
   workbox.registerRoute(/\/api\/(en|vi)\/.*/i, new workbox.NetworkFirst({
     "cacheName": "dict-api",
     "networkTimeoutSeconds": 3,

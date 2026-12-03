@@ -14,6 +14,7 @@ and packs-manifest.json integrity. Does NOT add shards to Workbox precache
 
 from __future__ import annotations
 
+import argparse
 import hashlib
 import json
 import shutil
@@ -21,7 +22,11 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-SRC_PKG_DIR = ROOT / "data-sources" / "offline-dictionary-core" / "packages"
+SOURCE_DIRS = {
+    "personal-4d2": ROOT / "data-sources" / "offline-dictionary-personal-4d2" / "packages",
+    "clean-core": ROOT / "data-sources" / "offline-dictionary-core" / "packages",
+}
+SRC_PKG_DIR = SOURCE_DIRS["personal-4d2"]
 DEST_PACK_DIR = ROOT / "public" / "dict-pack"
 
 
@@ -33,8 +38,10 @@ def sha256_file(path: Path) -> str:
     return h.hexdigest()
 
 
-def copy_and_verify_shard(rel_path: str, expected_sha: str, expected_bytes: int) -> int:
-    src_file = SRC_PKG_DIR / rel_path
+def copy_and_verify_shard(
+    src_pkg_dir: Path, rel_path: str, expected_sha: str, expected_bytes: int
+) -> int:
+    src_file = src_pkg_dir / rel_path
     dest_file = DEST_PACK_DIR / rel_path
     if not src_file.exists():
         raise FileNotFoundError(f"Missing source shard: {src_file}")
@@ -55,8 +62,8 @@ def copy_and_verify_shard(rel_path: str, expected_sha: str, expected_bytes: int)
     return dest_file.stat().st_size
 
 
-def sync_dict_pack() -> dict[str, object]:
-    manifest_src = SRC_PKG_DIR / "shard-manifest.json"
+def sync_dict_pack(src_pkg_dir: Path = SRC_PKG_DIR) -> dict[str, object]:
+    manifest_src = src_pkg_dir / "shard-manifest.json"
     if not manifest_src.exists():
         raise FileNotFoundError(f"Missing source shard-manifest.json: {manifest_src}")
 
@@ -78,11 +85,11 @@ def sync_dict_pack() -> dict[str, object]:
     total_gzip_bytes = 0
     for sh in all_shards:
         total_gzip_bytes += copy_and_verify_shard(
-            sh["relativePath"], sh["gzipSha256"], sh["gzipBytes"]
+            src_pkg_dir, sh["relativePath"], sh["gzipSha256"], sh["gzipBytes"]
         )
         copied += 1
 
-    packs_manifest_src = SRC_PKG_DIR / "packs-manifest.json"
+    packs_manifest_src = src_pkg_dir / "packs-manifest.json"
     pack_shards_copied = 0
     pack_gzip_bytes = 0
     packs_manifest_sha = None
@@ -92,7 +99,7 @@ def sync_dict_pack() -> dict[str, object]:
         for pack in packs_manifest["packs"]:
             for sh in pack.get("shards", []):
                 pack_gzip_bytes += copy_and_verify_shard(
-                    sh["relativePath"], sh["gzipSha256"], sh["gzipBytes"]
+                    src_pkg_dir, sh["relativePath"], sh["gzipSha256"], sh["gzipBytes"]
                 )
                 pack_shards_copied += 1
         packs_manifest_sha = sha256_file(DEST_PACK_DIR / "packs-manifest.json")
@@ -112,8 +119,16 @@ def sync_dict_pack() -> dict[str, object]:
 
 
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description="Sync validated LookEng offline dictionary assets to public/dict-pack/")
+    parser.add_argument(
+        "--source",
+        choices=sorted(SOURCE_DIRS.keys()),
+        default="personal-4d2",
+        help="Dataset package directory to sync (default: personal-4d2).",
+    )
+    args = parser.parse_args()
     try:
-        info = sync_dict_pack()
+        info = sync_dict_pack(SOURCE_DIRS[args.source])
         print(
             f"Synced {info['copiedShards']} prefix shards ({info['entryShards']} entries, "
             f"{info['inflectionShards']} inflections, {info['totalGzipBytes']:,} gzip bytes) "

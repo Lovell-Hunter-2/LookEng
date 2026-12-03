@@ -327,18 +327,27 @@ export class OfflineDictionaryEngine {
       const pack = await this.storage.getMeta('pack_state');
       const cachedVersion = pack?.activeDatasetVersion ?? pack?.datasetVersion;
       if (cachedVersion) {
-        const cachedMeta = await this.storage.getMeta(`manifest:${cachedVersion}`);
-        if (cachedMeta?.manifest) {
-          try {
-            const validated = parseManifestJson(cachedMeta.manifest);
-            this.memoryManifest = validated;
-            return {
-              ok: true,
-              manifest: validated,
-              manifestSha256: cachedMeta.manifestSha256 ?? '',
-            };
-          } catch {
-            // Fall through to network fetch if cached manifest was somehow malformed
+        const hasInstalledActiveShards = pack?.activeDatasetVersion
+          ? (await this.storage.listShards(pack.activeDatasetVersion)).some(
+              (s) => s.decodeStatus === 'decoded'
+            )
+          : false;
+        const canUseIdbManifest =
+          hasInstalledActiveShards || !allowNetwork || !this.isOnlineFn() || !this.fetchFn;
+        if (canUseIdbManifest) {
+          const cachedMeta = await this.storage.getMeta(`manifest:${cachedVersion}`);
+          if (cachedMeta?.manifest) {
+            try {
+              const validated = parseManifestJson(cachedMeta.manifest);
+              this.memoryManifest = validated;
+              return {
+                ok: true,
+                manifest: validated,
+                manifestSha256: cachedMeta.manifestSha256 ?? '',
+              };
+            } catch {
+              // Fall through to network fetch if cached manifest was somehow malformed
+            }
           }
         }
       }
@@ -372,6 +381,7 @@ export class OfflineDictionaryEngine {
         const url = resolveShardAssetUrl(this.assetBaseUrl, 'shard-manifest.json');
         const signal = combineSignals(options?.timeoutMs ?? this.defaultTimeoutMs, options?.signal);
         const res = await this.fetchFn!(url, {
+          cache: 'no-cache',
           headers: { Accept: 'application/json' },
           signal,
         });
@@ -483,18 +493,27 @@ export class OfflineDictionaryEngine {
       const pack = await this.storage.getMeta('pack_state');
       const cachedVersion = pack?.activeDatasetVersion ?? pack?.datasetVersion;
       if (cachedVersion) {
-        const cachedMeta = await this.storage.getMeta(`packs_manifest:${cachedVersion}`);
-        if (cachedMeta?.packsManifest) {
-          try {
-            const validated = parsePacksManifestJson(cachedMeta.packsManifest);
-            this.memoryPacksManifest = validated;
-            return {
-              ok: true,
-              manifest: validated,
-              manifestSha256: cachedMeta.manifestSha256 ?? '',
-            };
-          } catch {
-            // Fall through to network fetch if cached packs manifest was malformed
+        const hasInstalledActiveShards = pack?.activeDatasetVersion
+          ? (await this.storage.listShards(pack.activeDatasetVersion)).some(
+              (s) => s.decodeStatus === 'decoded'
+            )
+          : false;
+        const canUseIdbManifest =
+          hasInstalledActiveShards || !allowNetwork || !this.isOnlineFn() || !this.fetchFn;
+        if (canUseIdbManifest) {
+          const cachedMeta = await this.storage.getMeta(`packs_manifest:${cachedVersion}`);
+          if (cachedMeta?.packsManifest) {
+            try {
+              const validated = parsePacksManifestJson(cachedMeta.packsManifest);
+              this.memoryPacksManifest = validated;
+              return {
+                ok: true,
+                manifest: validated,
+                manifestSha256: cachedMeta.manifestSha256 ?? '',
+              };
+            } catch {
+              // Fall through to network fetch if cached packs manifest was malformed
+            }
           }
         }
       }
@@ -528,6 +547,7 @@ export class OfflineDictionaryEngine {
         const url = resolveShardAssetUrl(this.assetBaseUrl, 'packs-manifest.json');
         const signal = combineSignals(options?.timeoutMs ?? this.defaultTimeoutMs, options?.signal);
         const res = await this.fetchFn!(url, {
+          cache: 'no-cache',
           headers: { Accept: 'application/json' },
           signal,
         });
@@ -557,7 +577,7 @@ export class OfflineDictionaryEngine {
         });
 
         const currentPack = await this.getOrInitPackState();
-        if (!currentPack.activeDatasetVersion && !currentPack.datasetVersion) {
+        if (!currentPack.activeDatasetVersion) {
           await this.storage.putMeta({
             ...currentPack,
             datasetVersion: manifest.datasetVersion,
@@ -2750,11 +2770,40 @@ export class OfflineDictionaryEngine {
         const postPlan = this.buildInstallPlanFromManifest(manifest, packId, postShards);
 
         if (failureInfo || postPlan.missingShardIds.length > 0) {
-          const fail = failureInfo ?? {
+          let fail = failureInfo ?? {
             shardId: postPlan.missingShardIds[0] ?? packId,
             code: 'incomplete_pack',
             detail: `${postPlan.missingShardIds.length} shard(s) still missing after pack install`,
           };
+
+          if (
+            fail.code === 'http_404' &&
+            this.fetchFn &&
+            this.isOnlineFn() &&
+            options?.allowNetwork !== false
+          ) {
+            try {
+              const probeUrl = resolveShardAssetUrl(this.assetBaseUrl, 'packs-manifest.json');
+              const probeRes = await this.fetchFn(probeUrl, {
+                cache: 'no-cache',
+                headers: { Accept: 'application/json' },
+              });
+              if (probeRes.ok) {
+                const probeRaw = (await probeRes.json()) as unknown;
+                const remoteManifest = parsePacksManifestJson(probeRaw);
+                if (remoteManifest.datasetVersion !== targetVersion) {
+                  fail = {
+                    shardId: fail.shardId,
+                    code: 'version_mismatch',
+                    detail: `Máy chủ đã nâng cấp bộ dữ liệu từ ${targetVersion} lên ${remoteManifest.datasetVersion}; mảnh ${fail.shardId} không còn trên máy chủ.`,
+                  };
+                }
+              }
+            } catch {
+              // Preserve original http_404 failure if probe fails
+            }
+          }
+
           const finalStatus: PackInstallStatus =
             postPlan.alreadyInstalledShardIds.length > 0 ? 'partial' : 'failed';
 
@@ -3459,9 +3508,11 @@ export class OfflineDictionaryEngine {
         manifestSchemaVersion: loaded.manifest.schemaVersion,
         dbSchemaVersion: this.storage.dbSchemaVersion,
         installStatus:
-          finalShards.length >= totalAvailable || allBaseInstalled
-            ? 'installed_full'
-            : 'partial_lazy',
+          finalShards.length === 0
+            ? 'not_installed'
+            : finalShards.length >= totalAvailable || allBaseInstalled
+              ? 'installed_full'
+              : 'partial_lazy',
         lastUpdatedAt: this.nowFn(),
         manifestSha256: loaded.manifestSha256,
         progress: {

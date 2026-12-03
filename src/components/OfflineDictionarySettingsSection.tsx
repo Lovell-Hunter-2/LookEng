@@ -166,11 +166,12 @@ export function OfflineDictionarySettingsSection() {
       if (mountedRef.current) {
         setStorageError(null);
       }
+      const allowNetwork = options?.allowNetworkForManifest ?? true;
       const [nextStatus, nextStats, nextPacks] = await Promise.all([
         offlineDictionaryEngine.getInstalledShardStatus(),
         offlineDictionaryEngine.getDictionaryStorageStats(),
         offlineDictionaryEngine.listPacksWithStatus({
-          allowNetwork: options?.allowNetworkForManifest ?? true,
+          allowNetwork,
         }),
       ]);
 
@@ -188,6 +189,31 @@ export function OfflineDictionarySettingsSection() {
           reason: nextPacks.reason,
           detail: nextPacks.detail,
         });
+      }
+
+      if (
+        allowNetwork &&
+        nextStatus.activeDatasetVersion &&
+        (typeof navigator === 'undefined' || navigator.onLine !== false)
+      ) {
+        try {
+          const remoteUpdate = await offlineDictionaryEngine.checkForDatasetUpdate({
+            allowNetwork: true,
+          });
+          if (mountedRef.current && remoteUpdate.ok) {
+            setUpdateCheck({
+              checkedAt: Date.now(),
+              ok: remoteUpdate.ok,
+              currentVersion: remoteUpdate.currentVersion,
+              remoteVersion: remoteUpdate.remoteVersion,
+              hasUpdate: remoteUpdate.hasUpdate,
+              totalAvailableShards: remoteUpdate.totalAvailableShards,
+              errorDetail: remoteUpdate.errorDetail,
+            });
+          }
+        } catch {
+          // Non-fatal background update check
+        }
       }
     } catch (err) {
       if (!mountedRef.current) return;
@@ -270,6 +296,12 @@ export function OfflineDictionarySettingsSection() {
         pushToast(`Không đủ bộ nhớ để cài gói "${packDisplayName}"`, 'danger');
       } else if (res.errorCode === 'unavailable_offline') {
         pushToast('Mất kết nối mạng khi đang tải gói từ điển', 'danger');
+      } else if (res.errorCode === 'version_mismatch' || res.errorCode === 'http_404') {
+        void loadOfflineData({ allowNetworkForManifest: true });
+        pushToast(
+          `Dữ liệu gói trên máy chủ đã cập nhật — hãy bấm cập nhật danh sách gói rồi thử lại`,
+          'danger'
+        );
       } else {
         pushToast(`Tải gói "${packDisplayName}" chưa hoàn tất`, 'danger');
       }
@@ -460,19 +492,54 @@ export function OfflineDictionarySettingsSection() {
       pushToast('Cần kết nối mạng để cập nhật dữ liệu từ điển', 'danger');
       return;
     }
-    const installedIds = [
-      ...(status?.installedEntryShards.map((s) => s.shardId) ?? []),
-      ...(status?.installedInflectionShards.map((s) => s.shardId) ?? []),
-    ];
     setApplyingUpdate(true);
     try {
-      const res = await offlineDictionaryEngine.stageAndActivateDatasetUpdate(installedIds, {
-        allowNetwork: true,
-      });
+      const [remoteShardRes, remotePacksRes] = await Promise.all([
+        offlineDictionaryEngine.loadManifest({ forceRefresh: true, allowNetwork: true }),
+        offlineDictionaryEngine.loadPacksManifest({ forceRefresh: true, allowNetwork: true }),
+      ]);
+
+      const targetShardSet = new Set<string>();
+      const installedPackIds = packSummaries
+        .filter((s) => s.status === 'installed' || s.status === 'partial')
+        .map((s) => s.pack.packId);
+
+      if (remotePacksRes.ok) {
+        for (const pid of installedPackIds) {
+          const remotePack = remotePacksRes.manifest.packs.find((p) => p.packId === pid);
+          if (remotePack) {
+            for (const sid of remotePack.requiredShardIds) {
+              targetShardSet.add(sid);
+            }
+          }
+        }
+      }
+
+      if (remoteShardRes.ok) {
+        const remotePrefixIds = new Set([
+          ...remoteShardRes.manifest.entryShards.map((s) => s.shardId),
+          ...remoteShardRes.manifest.inflectionShards.map((s) => s.shardId),
+        ]);
+        const currentInstalledIds = [
+          ...(status?.installedEntryShards.map((s) => s.shardId) ?? []),
+          ...(status?.installedInflectionShards.map((s) => s.shardId) ?? []),
+        ];
+        for (const sid of currentInstalledIds) {
+          if (!sid.includes(':') && remotePrefixIds.has(sid)) {
+            targetShardSet.add(sid);
+          }
+        }
+      }
+
+      const res = await offlineDictionaryEngine.stageAndActivateDatasetUpdate(
+        Array.from(targetShardSet),
+        { allowNetwork: true }
+      );
       if (!mountedRef.current) return;
       await loadOfflineData({ allowNetworkForManifest: false });
 
       if (res.ok) {
+        notifyOfflinePacksUpdated();
         setUpdateCheck((prev) =>
           prev
             ? {
@@ -645,6 +712,37 @@ export function OfflineDictionarySettingsSection() {
         >
           <AlertCircle className="w-4 h-4 shrink-0 mt-0.5" strokeWidth={1.75} />
           <span>{storageError}</span>
+        </div>
+      )}
+
+      {updateCheck?.ok && updateCheck.hasUpdate && (
+        <div
+          role="status"
+          data-testid="offline-dict-update-banner"
+          className="p-3.5 rounded-[12px] bg-[var(--peach)]/35 border border-[var(--border)] flex flex-wrap items-center justify-between gap-3 text-xs"
+        >
+          <div className="space-y-0.5 min-w-0">
+            <p className="font-bold text-[var(--text)]">
+              Đã có bộ dữ liệu từ điển mới ({updateCheck.remoteVersion})
+            </p>
+            <p className="text-[var(--text-muted)]">
+              Dữ liệu đang cài trên thiết bị thuộc phiên bản cũ ({updateCheck.currentVersion}). Cập nhật để đồng bộ đầy đủ các gói mới nhất.
+            </p>
+          </div>
+          <button
+            type="button"
+            disabled={!isOnline || applyingUpdate}
+            data-loading={applyingUpdate ? 'true' : undefined}
+            data-testid="offline-dict-update-banner-btn"
+            onClick={() => void handleApplySafeUpdate()}
+            className="min-h-[40px] px-4 py-1.5 rounded-full bg-[var(--primary)] hover:bg-[var(--primary-hover)] text-[var(--primary-text)] font-bold inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 transition-colors"
+          >
+            <RefreshCw
+              className={`w-3.5 h-3.5 ${applyingUpdate ? 'animate-spin' : ''}`}
+              strokeWidth={1.75}
+            />
+            {applyingUpdate ? 'Đang cập nhật...' : 'Cập nhật ngay'}
+          </button>
         </div>
       )}
 

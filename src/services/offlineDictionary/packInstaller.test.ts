@@ -8,6 +8,7 @@ import { db as traTuDb } from '../db';
 import {
   OFFLINE_DICT_DB_NAME,
   OfflineDictionaryEngine,
+  classifyPackInstallError,
   createInMemoryOfflineDictStorage,
   lookupDictionaryWithOfflineFallback,
   parsePacksManifestJson,
@@ -802,4 +803,121 @@ test('8-10. Dataset version mismatch, storage preflight, LRU eviction protection
   assert.ok(!traTuTables.includes('packs'));
   assert.ok(!traTuTables.includes('entries'));
   assert.ok(!traTuTables.includes('inflections'));
+});
+
+test('11. Uninstalled IDB manifest cache refreshes online to 4D2 and HTTP 404 shard mismatch detects remote version drift', async () => {
+  const { manifest: oldManifest } = await buildSyntheticPackFixture('4B0.1.0-clean-core');
+  const { manifest: newManifest, files: newFiles } = await buildSyntheticPackFixture('4D2.1.0-personal-skypedia');
+
+  const storage = createInMemoryOfflineDictStorage();
+  // Simulate returning user whose IDB had 4B0 manifest cached from an earlier visit, with 0 installed shards
+  await storage.putMeta({
+    key: `packs_manifest:${oldManifest.datasetVersion}`,
+    datasetVersion: oldManifest.datasetVersion,
+    manifestSchemaVersion: oldManifest.schemaVersion,
+    dbSchemaVersion: storage.dbSchemaVersion,
+    installStatus: 'not_installed',
+    lastUpdatedAt: 1000,
+    packsManifest: oldManifest,
+  });
+  await storage.putMeta({
+    key: 'pack_state',
+    datasetVersion: oldManifest.datasetVersion,
+    activeDatasetVersion: null,
+    previousDatasetVersion: null,
+    stagedDatasetVersion: null,
+    dbSchemaVersion: storage.dbSchemaVersion,
+    installStatus: 'not_installed',
+    lastUpdatedAt: 1000,
+  });
+
+  const engine = new OfflineDictionaryEngine({
+    storage,
+    fetchFn: (async (input: RequestInfo | URL) => {
+      const payload = newFiles.get(String(input));
+      return payload
+        ? new Response(Buffer.from(payload), { status: 200 })
+        : new Response('Not Found', { status: 404 });
+    }) as unknown as typeof fetch,
+    isOnlineFn: () => true,
+  });
+
+  // Online listPacksWithStatus refreshes to 4D2 instead of staying stuck on stale 4B0 cache
+  const packsRes = await engine.listPacksWithStatus({ allowNetwork: true });
+  assert.equal(packsRes.ok, true);
+  if (packsRes.ok) {
+    assert.equal(packsRes.manifest.datasetVersion, newManifest.datasetVersion);
+  }
+
+  // Case B: User had 1 active shard from 4B0 (missing shard triggers HTTP 404 against 4D2 server)
+  const driftStorage = createInMemoryOfflineDictStorage();
+  await driftStorage.putMeta({
+    key: `packs_manifest:${oldManifest.datasetVersion}`,
+    datasetVersion: oldManifest.datasetVersion,
+    manifestSchemaVersion: oldManifest.schemaVersion,
+    dbSchemaVersion: driftStorage.dbSchemaVersion,
+    installStatus: 'partial_lazy',
+    lastUpdatedAt: 1000,
+    packsManifest: oldManifest,
+  });
+  await driftStorage.putMeta({
+    key: 'pack_state',
+    datasetVersion: oldManifest.datasetVersion,
+    activeDatasetVersion: oldManifest.datasetVersion,
+    previousDatasetVersion: null,
+    stagedDatasetVersion: null,
+    dbSchemaVersion: driftStorage.dbSchemaVersion,
+    installStatus: 'partial_lazy',
+    lastUpdatedAt: 1000,
+  });
+  const missingShardPath = oldManifest.packs[0].shards[0].relativePath;
+  await driftStorage.runImportTransaction(async (tx) => {
+    await tx.putShard({
+      pk: `${oldManifest.datasetVersion}:core-single-word:i-a`,
+      shardId: 'core-single-word:i-a',
+      packId: 'core-single-word',
+      kind: 'inflections',
+      datasetVersion: oldManifest.datasetVersion,
+      relativePath: 'packs/core-single-word/inflections/i-a.jsonl.gz',
+      prefixStart: 'a',
+      prefixEnd: 'a',
+      minKey: 'acorns',
+      maxKey: 'acorns',
+      compressionFormat: 'gzip-level-9',
+      decodeStatus: 'decoded',
+      recordCount: 1,
+      checksumSha256: oldManifest.packs[0].shards[1].uncompressedSha256,
+      gzipSha256: oldManifest.packs[0].shards[1].gzipSha256,
+      uncompressedBytes: oldManifest.packs[0].shards[1].uncompressedBytes,
+      gzipBytes: oldManifest.packs[0].shards[1].gzipBytes,
+      storageSizeBytes: oldManifest.packs[0].shards[1].uncompressedBytes,
+      installedAt: 1000,
+      lastAccessedAt: 1000,
+      pinned: true,
+    });
+  });
+
+  const driftEngine = new OfflineDictionaryEngine({
+    storage: driftStorage,
+    fetchFn: (async (input: RequestInfo | URL) => {
+      const urlStr = String(input);
+      if (urlStr.endsWith(missingShardPath)) {
+        return new Response('Not Found', { status: 404 });
+      }
+      const payload = newFiles.get(urlStr);
+      return payload
+        ? new Response(Buffer.from(payload), { status: 200 })
+        : new Response('Not Found', { status: 404 });
+    }) as unknown as typeof fetch,
+    isOnlineFn: () => true,
+  });
+
+  const driftInstall = await driftEngine.installOfflinePack('core-single-word');
+  assert.equal(driftInstall.ok, false);
+  assert.equal(driftInstall.errorCode, 'version_mismatch');
+  assert.match(driftInstall.errorDetail ?? '', /4D2\.1\.0-personal-skypedia/);
+
+  const classified404 = classifyPackInstallError('http_404', 'HTTP 404 downloading packs/core-single-word/entries/e-a-ae.jsonl.gz');
+  assert.equal(classified404.category, 'version');
+  assert.match(classified404.title, /HTTP 404/);
 });

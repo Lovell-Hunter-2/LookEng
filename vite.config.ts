@@ -62,6 +62,10 @@ export default defineConfig(() => {
           maximumFileSizeToCacheInBytes: 8 * 1024 * 1024,
           runtimeCaching: [
             {
+              urlPattern: /\/dict-pack\/.*/i,
+              handler: 'NetworkOnly',
+            },
+            {
               urlPattern: /\/api\/(en|vi)\/.*/i,
               handler: 'NetworkFirst',
               options: {
