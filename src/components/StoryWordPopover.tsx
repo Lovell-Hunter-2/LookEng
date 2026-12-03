@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
+import { useNavigate } from 'react-router-dom';
 import {
   AlertTriangle,
   Check,
@@ -7,6 +8,7 @@ import {
   ChevronUp,
   Copy,
   Layers,
+  RefreshCw,
   Star,
   Volume2,
   WifiOff,
@@ -22,7 +24,9 @@ import {
 } from '../services/dictionaryPresentation';
 import { db } from '../services/db';
 import {
+  OFFLINE_DICTIONARY_SETTINGS_ROUTE,
   lookupDictionaryWithOfflineFallback,
+  type OfflineFailureDetails,
   type OfflineFallbackLookupStatus,
 } from '../services/offlineDictionary';
 import { enhanceVietnameseLookupWithEnglishDefinitions } from '../services/smartDictionary';
@@ -62,6 +66,7 @@ export function StoryWordPopover({
   onSelectWord,
   onClose,
 }: StoryWordPopoverProps) {
+  const navigate = useNavigate();
   const lastDictTab = useApp((s) => s.lastDictTab);
   const setLastDictTab = useApp((s) => s.setLastDictTab);
   const isOnline = useApp((s) => s.isOnline);
@@ -82,8 +87,10 @@ export function StoryWordPopover({
       status: OfflineFallbackLookupStatus;
       reason: 'not_found' | 'offline' | 'unavailable';
       suggestions: string[];
+      offlineFailure?: OfflineFailureDetails;
     }
   >(null);
+  const [retryNonce, setRetryNonce] = useState(0);
 
   const [isFavorite, setIsFavorite] = useState(false);
   const [savedInVocab, setSavedInVocab] = useState(false);
@@ -126,68 +133,92 @@ export function StoryWordPopover({
     setErrorState(null);
 
     void (async () => {
-      const [fav, vocabRec] = await Promise.all([
-        db.favorites.get(`word:${normalized}`),
-        db.vocabEntries.get(buildVocabEntryId(normalized)),
-      ]);
+      try {
+        try {
+          const [fav, vocabRec] = await Promise.all([
+            db.favorites.get(`word:${normalized}`),
+            db.vocabEntries.get(buildVocabEntryId(normalized)),
+          ]);
+          if (!cancelled) {
+            setIsFavorite(Boolean(fav || vocabRec?.isFavorite));
+            setSavedInVocab(Boolean(vocabRec));
+          }
+        } catch (dbErr) {
+          console.warn('[LookEng] Non-fatal popover DB read failure:', dbErr);
+        }
 
-      if (cancelled) return;
-      setIsFavorite(Boolean(fav || vocabRec?.isFavorite));
-      setSavedInVocab(Boolean(vocabRec));
+        const res = await lookupDictionaryWithOfflineFallback(normalized, lastDictTab, {
+          cache: {
+            get: (key) => db.lookups.get(key),
+            put: (rec) => db.lookups.put(rec),
+          },
+          definitionCache: {
+            get: (key) => db.definitionTranslations.get(key),
+            put: (rec) => db.definitionTranslations.put(rec),
+          },
+          translateTextsFn: standardTranslateText,
+          lookupEnFn: lookupEnglish,
+          lookupViFn: lookupVietnamese,
+          isOnlineFn: () => typeof navigator === 'undefined' || navigator.onLine !== false,
+          localSuggestions: getSuggestions(normalized, 5),
+        });
 
-      const res = await lookupDictionaryWithOfflineFallback(normalized, lastDictTab, {
-        cache: {
-          get: (key) => db.lookups.get(key),
-          put: (rec) => db.lookups.put(rec),
-        },
-        definitionCache: {
-          get: (key) => db.definitionTranslations.get(key),
-          put: (rec) => db.definitionTranslations.put(rec),
-        },
-        translateTextsFn: standardTranslateText,
-        lookupEnFn: lookupEnglish,
-        lookupViFn: lookupVietnamese,
-        isOnlineFn: () => typeof navigator === 'undefined' || navigator.onLine !== false,
-        localSuggestions: getSuggestions(normalized, 5),
-      });
+        if (cancelled) return;
 
-      if (cancelled) return;
+        setFromCache(res.fromCache || res.fromLocalDataset);
+        setFromOfflineDictionary(res.fromOfflineDictionary);
+        setMatchedInflection(res.matchedInflection);
 
-      setFromCache(res.fromCache || res.fromLocalDataset);
-      setFromOfflineDictionary(res.fromOfflineDictionary);
-      setMatchedInflection(res.matchedInflection);
+        if (res.ok) {
+          setEnData(res.enData);
+          setViData(res.viData);
 
-      if (res.ok) {
-        setEnData(res.enData);
-        setViData(res.viData);
-
-        const lastHist = await db.history.orderBy('searchedAt').last();
-        const histTerm = res.term || normalized;
-        if (!lastHist || lastHist.word !== histTerm || lastHist.lang !== lastDictTab) {
-          await db.history.add({
-            word: histTerm,
-            lang: lastDictTab,
-            type: 'lookup',
-            searchedAt: Date.now(),
+          try {
+            const lastHist = await db.history.orderBy('searchedAt').last();
+            const histTerm = res.term || normalized;
+            if (!lastHist || lastHist.word !== histTerm || lastHist.lang !== lastDictTab) {
+              await db.history.add({
+                word: histTerm,
+                lang: lastDictTab,
+                type: 'lookup',
+                searchedAt: Date.now(),
+              });
+            }
+          } catch (histErr) {
+            console.warn('[LookEng] Non-fatal popover history write failure:', histErr);
+          }
+        } else {
+          setErrorState({
+            status: res.lookupStatus,
+            reason: res.reason || 'not_found',
+            suggestions:
+              res.suggestions && res.suggestions.length > 0
+                ? res.suggestions
+                : getSuggestions(normalized, 5),
+            offlineFailure: res.offlineFailure,
           });
         }
-      } else {
-        setErrorState({
-          status: res.lookupStatus,
-          reason: res.reason || 'not_found',
-          suggestions:
-            res.suggestions && res.suggestions.length > 0
-              ? res.suggestions
-              : getSuggestions(normalized, 5),
-        });
+      } catch (err) {
+        console.error('[LookEng] Unexpected popover lookup error:', err);
+        if (!cancelled) {
+          setErrorState({
+            status: 'storage_error',
+            reason: 'unavailable',
+            suggestions: getSuggestions(normalized, 5),
+            offlineFailure: { kind: 'unexpected_internal_error' },
+          });
+        }
+      } finally {
+        if (!cancelled) {
+          setLoading(false);
+        }
       }
-      setLoading(false);
     })();
 
     return () => {
       cancelled = true;
     };
-  }, [normalized, lastDictTab]);
+  }, [normalized, lastDictTab, retryNonce]);
 
   const hasPendingViTranslation = Boolean(
     lastDictTab === 'vi' && viData?.senses?.some((s) => s.isPendingTranslation)
@@ -616,7 +647,11 @@ export function StoryWordPopover({
         )}
 
         {showErrorBlock && errorState && (
-          <div className="space-y-2.5 py-0.5" data-lookup-status={errorState.status}>
+          <div
+            className="space-y-2.5 py-0.5"
+            data-lookup-status={errorState.status}
+            data-offline-failure-kind={errorState.offlineFailure?.kind}
+          >
             <div className="flex items-start gap-2 text-xs text-[var(--text-muted)] leading-relaxed">
               {(errorState.status === 'unavailable_offline' || errorState.reason === 'offline') && (
                 <WifiOff className="w-4 h-4 shrink-0 mt-0.5 text-[var(--accent-text)]" strokeWidth={1.75} />
@@ -628,14 +663,53 @@ export function StoryWordPopover({
                 {errorState.status === 'unavailable_offline' || errorState.reason === 'offline'
                   ? 'Đang offline và dữ liệu từ điển offline cho từ này chưa được tải về máy.'
                   : errorState.status === 'storage_error'
-                    ? 'Không thể truy cập dữ liệu từ điển offline trên trình duyệt (lỗi bộ nhớ cục bộ).'
+                    ? errorState.offlineFailure?.kind === 'quota_exceeded'
+                      ? 'Bộ nhớ trình duyệt đã đầy nên tạm thời không thể đọc hoặc lưu thêm từ điển offline.'
+                      : errorState.offlineFailure?.kind === 'indexeddb_unavailable'
+                        ? 'Trình duyệt đang hạn chế bộ nhớ ngoại tuyến. Bạn vẫn có thể tra khi có mạng.'
+                        : errorState.offlineFailure?.kind === 'pack_integrity_error'
+                          ? `Gói từ điển offline${
+                              errorState.offlineFailure.affectedPackName || errorState.offlineFailure.affectedPackId
+                                ? ` "${errorState.offlineFailure.affectedPackName || errorState.offlineFailure.affectedPackId}"`
+                                : ''
+                            } có dấu hiệu thiếu dữ liệu hoặc không khớp phiên bản.`
+                          : 'Đã xảy ra sự cố tạm thời khi đọc dữ liệu từ điển trên thiết bị.'
                     : errorState.status === 'network_error' || errorState.reason === 'unavailable'
                       ? 'Máy chủ từ điển tạm thời bận và từ này chưa có bản offline. Thử lại sau hoặc chuyển tab Anh – Anh.'
-                      : lastDictTab === 'vi'
-                        ? 'Chưa có nghĩa tiếng Việt cho từ này. Bạn có thể chuyển sang tab Anh – Anh.'
-                        : 'Không tìm thấy từ này trong từ điển.'}
+                      : !isOnline && errorState.offlineFailure?.kind === 'not_found_in_installed_packs'
+                        ? 'Không tìm thấy từ này trong các gói từ điển offline đã cài.'
+                        : lastDictTab === 'vi'
+                          ? 'Chưa có nghĩa tiếng Việt cho từ này. Bạn có thể chuyển sang tab Anh – Anh.'
+                          : 'Không tìm thấy từ này trong từ điển.'}
               </p>
             </div>
+
+            {(errorState.status === 'storage_error' || errorState.status === 'unavailable_offline') && (
+              <div className="flex flex-wrap gap-1.5">
+                {errorState.status === 'storage_error' && (
+                  <button
+                    type="button"
+                    onClick={() => setRetryNonce((n) => n + 1)}
+                    className="px-2.5 py-1 rounded-full bg-[var(--matcha)] hover:bg-[var(--matcha-hover)] text-[var(--text)] text-[11px] font-bold inline-flex items-center gap-1 transition-colors"
+                  >
+                    <RefreshCw className="w-3 h-3" strokeWidth={1.75} />
+                    Thử lại
+                  </button>
+                )}
+                {errorState.offlineFailure?.kind !== 'indexeddb_unavailable' && (
+                  <button
+                    type="button"
+                    onClick={() => {
+                      onClose();
+                      navigate(OFFLINE_DICTIONARY_SETTINGS_ROUTE);
+                    }}
+                    className="px-2.5 py-1 rounded-full app-surface-2 hover:bg-[var(--border)]/60 text-[var(--text)] text-[11px] font-bold transition-colors"
+                  >
+                    Mở Cài đặt
+                  </button>
+                )}
+              </div>
+            )}
 
             {errorState.suggestions.length > 0 && (
               <div className="space-y-1.5">

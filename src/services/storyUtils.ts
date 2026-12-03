@@ -304,4 +304,20 @@ export function shouldActivateMouseDragFlip({
   return absDx >= minHorizontalPx && absDx > absDy * 1.15;
 }
 
+/**
+ * Enforces exact book page-turn bounds in both single-page mode and 2-page spread mode,
+ * preventing flips past the final spread (including spreads ending with an ending back slot).
+ */
+export function canFlipStoryStep(
+  direction: 'next' | 'prev',
+  currentPageIndex: number,
+  totalSlots: number,
+  isSpread: boolean
+): boolean {
+  if (totalSlots <= 0) return false;
+  if (direction === 'prev') {
+    return currentPageIndex > 0;
+  }
+  return isSpread ? currentPageIndex + 2 < totalSlots : currentPageIndex < totalSlots - 1;
+}
 

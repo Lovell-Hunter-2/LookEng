@@ -26,7 +26,7 @@ const MORE_ITEMS = [
   { to: '/favorites', label: 'Yêu thích', desc: 'Từ vựng và danh ngôn đã đánh dấu', icon: Star },
   { to: '/history', label: 'Lịch sử', desc: 'Các từ đã tra và đoạn văn đã dịch', icon: History },
   { to: '/feedback', label: 'Góp ý', desc: 'Lưu góp ý và sao chép nội dung', icon: MessageSquareHeart },
-  { to: '/settings', label: 'Cài đặt', desc: 'Giao diện, thứ tự AI, sao lưu dữ liệu', icon: Settings },
+  { to: '/settings', label: 'Cài đặt', desc: 'Giao diện, từ điển offline, sao lưu dữ liệu', icon: Settings },
   { to: '/about', label: 'Giới thiệu & nguồn', desc: 'Thông tin phiên bản, PWA và nguồn từ điển', icon: Info },
 ];
 

@@ -91,20 +91,15 @@ export function AboutPage() {
           </div>
 
           <div className="p-3.5 rounded-[16px] app-surface-2 space-y-1.5" data-testid="about-offline-dict-source">
-            <p className="font-bold">
-              Từ điển Anh–Việt offline (4D2.1.0-personal-skypedia · Bản cá nhân)
+            <p className="font-bold">Từ điển Anh–Việt offline (bản cá nhân)</p>
+            <p className="text-xs text-[var(--text-muted)] leading-relaxed">
+              Tổng hợp từ các nguồn từ điển mở: Wiktionary tiếng Việt, Thichhoc Dictionary,
+              KOReader English–Vietnamese và dữ liệu bổ sung SkyPedia English–Vietnamese (bản cá
+              nhân).
             </p>
             <p className="text-xs text-[var(--text-muted)] leading-relaxed">
-              Nền tảng Clean Core 4B0.1.0 từ thichhoc-dict (thichhoc.com) và KOReader EN–VI
-              (DanielGregorini/koreader-dicts) theo giấy phép Creative Commons Ghi công – Chia sẻ
-              tương tự 4.0 (CC BY-SA 4.0 · Đã chỉnh sửa, phân mảnh theo tiền tố).
-            </p>
-            <p className="text-xs text-[var(--text-muted)] leading-relaxed">
-              Bổ sung 171.357 nghĩa từ SkyPedia EN–VI (skypediacode/english-vietnamese-dictionary)
-              theo quyết định ngoại lệ sử dụng cá nhân của chủ sở hữu dự án. Nguồn bổ sung này vẫn
-              giữ trạng thái chưa hoàn tất rà soát bản quyền thượng nguồn (
-              <span className="font-mono">hold_unresolved_license</span> đối với OVDP GPLv2, Hồ
-              Ngọc Đức và IPA g2p_en) và <strong>không được phê duyệt phân phối công khai</strong>.
+              Dữ liệu SkyPedia được kích hoạt riêng cho mục đích sử dụng cá nhân nhằm mở rộng vốn từ
+              và ví dụ tra cứu, không áp dụng cho phân phối công khai.
             </p>
           </div>
 
@@ -135,14 +130,14 @@ export function AboutPage() {
           Tính năng AI hỗ trợ
         </h2>
         <p className="text-sm text-[var(--text-muted)] leading-relaxed">
-          Khi trực tuyến và có khóa API trên máy chủ (Gemini, Groq, OpenRouter), ứng dụng hỗ trợ
-          giải thích từ, tạo thêm ví dụ, dịch nâng cao theo ngữ cảnh, tạo bài đọc song ngữ và hỏi
-          đáp gia sư. Các câu nói do AI tạo đều được gắn nhãn rõ ràng là nội dung do AI biên soạn.
+          Khi trực tuyến và có khóa API trên máy chủ, ứng dụng hỗ trợ giải thích từ, tạo thêm ví
+          dụ, dịch nâng cao theo ngữ cảnh, tạo bài đọc song ngữ và hỏi đáp gia sư. Các câu nói do AI
+          tạo đều được gắn nhãn rõ ràng.
         </p>
         <p className="text-xs text-[var(--text-muted)] flex items-center gap-1.5 pt-1">
           <Info className="w-3.5 h-3.5 shrink-0" strokeWidth={1.75} />
-          Mọi dữ liệu cá nhân (lịch sử, thẻ ôn, yêu thích) được lưu hoàn toàn trong trình duyệt của
-          bạn (IndexedDB).
+          Mọi dữ liệu cá nhân (lịch sử, thẻ ôn, yêu thích) được lưu hoàn toàn ngay trên thiết bị của
+          bạn.
         </p>
       </section>
     </div>

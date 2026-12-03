@@ -263,8 +263,8 @@ export function OfflinePackRemoveDialog({
             <p className="flex items-start gap-1.5 text-[var(--text-muted)]">
               <ShieldCheck className="w-4 h-4 shrink-0 mt-0.5 text-[var(--text)]" strokeWidth={1.75} />
               <span>
-                Từ vựng đã lưu, danh sách, thẻ ôn tập và lịch sử học tập cá nhân trong{' '}
-                <span className="font-mono">TraTuDB</span> luôn được giữ nguyên.
+                Từ vựng đã lưu, danh sách, thẻ ôn tập và lịch sử học tập cá nhân luôn được lưu tách
+                biệt và giữ nguyên.
               </span>
             </p>
           </div>

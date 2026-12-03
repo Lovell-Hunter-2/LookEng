@@ -23,6 +23,7 @@ import { aiGenerateStory } from '../services/api';
 import { db, markModuleItemLearned, type ProgressRecord } from '../services/db';
 import { recordLearningActivity } from '../services/learningActivity';
 import {
+  canFlipStoryStep,
   estimateReadingMinutes,
   filterStories,
   findPageForParagraph,
@@ -512,13 +513,11 @@ export function StoriesPage() {
       Math.round((visibleEndPage / totalContentPages) * 100)
     );
 
-    const canFlipPrev = currentPageIndex > 0;
-    const canFlipNext = isSpreadMode
-      ? currentPageIndex + 2 < totalBookSlots
-      : currentPageIndex < totalBookSlots - 1;
+    const canFlipPrev = canFlipStoryStep('prev', currentPageIndex, totalBookSlots, isSpreadMode);
+    const canFlipNext = canFlipStoryStep('next', currentPageIndex, totalBookSlots, isSpreadMode);
 
     return (
-      <div className="mx-auto w-full max-w-[980px] space-y-2.5 sm:space-y-4">
+      <div className="mx-auto w-full max-w-[980px] space-y-2.5 sm:space-y-4 pb-24 lg:pb-2">
         {/* Compact Reader Toolbar (2 compact rows on mobile, 1 row on desktop) */}
         <div className="flex flex-wrap items-center justify-between gap-2 bg-[var(--surface)] border border-[var(--border)] rounded-[16px] shadow-[var(--shadow-card)] p-2 sm:px-4 sm:py-2.5">
           <button
@@ -748,55 +747,67 @@ export function StoriesPage() {
           }
         />
 
-        {/* Bottom Thumb-Zone Navigation & Progress Bar */}
-        <div className="bg-[var(--surface)] border border-[var(--border)] rounded-[16px] shadow-[var(--shadow-card)] p-3 sm:px-5 sm:py-3 space-y-2">
-          <div className="flex items-center justify-between gap-3">
+        {/* Persistent Docked Reader Navigation & Progress Bar */}
+        <div
+          data-testid="story-reader-nav-bar"
+          className="fixed bottom-[calc(4rem+env(safe-area-inset-bottom))] inset-x-0 z-20 px-3 py-2 bg-[var(--surface)]/95 backdrop-blur-sm border-t border-[var(--border)] shadow-[0_-4px_16px_rgba(0,0,0,0.06)] lg:sticky lg:bottom-3 lg:px-5 lg:py-3 lg:rounded-[16px] lg:border lg:shadow-[var(--shadow-card)] space-y-1.5 sm:space-y-2"
+        >
+          <div className="mx-auto max-w-[980px] flex items-center justify-between gap-2 sm:gap-3">
             <button
               type="button"
+              data-testid="story-prev-btn"
               onClick={() => bookRef.current?.flipPrev()}
               disabled={!canFlipPrev}
-              className="min-h-[44px] px-4 sm:px-5 py-2 rounded-full bg-[var(--surface-alt)] hover:bg-[var(--sky)] text-[var(--text)] text-xs sm:text-sm font-bold inline-flex items-center gap-1.5 whitespace-nowrap transition-colors"
+              className="min-h-[42px] sm:min-h-[44px] px-3 sm:px-5 py-1.5 sm:py-2 rounded-full bg-[var(--surface-alt)] hover:bg-[var(--sky)] text-[var(--text)] text-xs sm:text-sm font-bold inline-flex items-center gap-1 sm:gap-1.5 whitespace-nowrap shrink-0 transition-colors disabled:opacity-45 disabled:cursor-not-allowed disabled:hover:bg-[var(--surface-alt)]"
             >
-              <ChevronLeft className="w-4 h-4" strokeWidth={2} />
+              <ChevronLeft className="w-4 h-4 shrink-0" strokeWidth={2} />
               <span>Trang trước</span>
             </button>
 
-            <div className="text-center min-w-0">
-              <p className="text-xs sm:text-sm font-extrabold tabular-nums text-[var(--text)]">
+            <div className="text-center min-w-0 flex-1 px-1">
+              <p
+                data-testid="story-page-indicator"
+                className="text-xs sm:text-sm font-extrabold tabular-nums text-[var(--text)] truncate"
+              >
                 {pageLabel}
               </p>
-              <p className="text-[11px] font-medium text-[var(--text-muted)] tabular-nums">
+              <p className="text-[11px] font-medium text-[var(--text-muted)] tabular-nums truncate">
                 Tiến độ {readingPercent}%
                 <span className="hidden sm:inline"> · Kéo chuột, vuốt hoặc dùng phím ← →</span>
               </p>
             </div>
 
-            {canFlipNext ? (
+            <button
+              type="button"
+              data-testid="story-next-btn"
+              onClick={() => bookRef.current?.flipNext()}
+              disabled={!canFlipNext}
+              className="min-h-[42px] sm:min-h-[44px] px-3 sm:px-5 py-1.5 sm:py-2 rounded-full bg-[var(--matcha)] hover:bg-[var(--matcha-hover)] text-[var(--text)] text-xs sm:text-sm font-bold inline-flex items-center gap-1 sm:gap-1.5 whitespace-nowrap shrink-0 transition-colors disabled:opacity-45 disabled:cursor-not-allowed disabled:hover:bg-[var(--matcha)]"
+            >
+              <span>Trang sau</span>
+              <ChevronRight className="w-4 h-4 shrink-0" strokeWidth={2} />
+            </button>
+          </div>
+
+          {!canFlipNext && (
+            <div className="mx-auto max-w-[980px] flex justify-center">
               <button
                 type="button"
-                onClick={() => bookRef.current?.flipNext()}
-                className="min-h-[44px] px-4 sm:px-5 py-2 rounded-full bg-[var(--matcha)] hover:bg-[var(--matcha-hover)] text-[var(--text)] text-xs sm:text-sm font-bold inline-flex items-center gap-1.5 whitespace-nowrap transition-colors"
-              >
-                <span>Trang sau</span>
-                <ChevronRight className="w-4 h-4" strokeWidth={2} />
-              </button>
-            ) : (
-              <button
-                type="button"
+                data-testid="story-complete-btn"
                 onClick={() => void markStoryCompleted(activeStory, true)}
-                className={`min-h-[44px] px-4 sm:px-5 py-2 rounded-full text-xs sm:text-sm font-bold inline-flex items-center gap-1.5 whitespace-nowrap transition-colors ${
+                className={`min-h-[36px] px-4 py-1 rounded-full text-xs font-bold inline-flex items-center gap-1.5 whitespace-nowrap transition-colors ${
                   completedStoryIds.has(activeStory.id)
                     ? 'bg-[var(--matcha)] text-[var(--text)]'
                     : 'bg-[var(--peach)] hover:bg-[var(--peach-hover)] text-[var(--text)]'
                 }`}
               >
-                <Check className="w-4 h-4" strokeWidth={2} />
+                <Check className="w-3.5 h-3.5 shrink-0" strokeWidth={2} />
                 <span>
                   {completedStoryIds.has(activeStory.id) ? 'Đã đọc xong' : 'Hoàn thành bài đọc'}
                 </span>
               </button>
-            )}
-          </div>
+            </div>
+          )}
 
           <div
             role="progressbar"
@@ -804,7 +815,7 @@ export function StoriesPage() {
             aria-valuemin={0}
             aria-valuemax={100}
             aria-label="Tiến độ đọc truyện"
-            className="w-full h-1.5 rounded-full bg-[var(--surface-alt)] overflow-hidden"
+            className="mx-auto max-w-[980px] w-full h-1.5 rounded-full bg-[var(--surface-alt)] overflow-hidden"
           >
             <div
               className="h-full rounded-full bg-[var(--matcha-deep)] transition-all duration-300"

@@ -32,6 +32,7 @@ import {
   enforceOfflineCacheLimit,
   formatByteSize,
   formatProgressSummaryText,
+  getFriendlyPackDescription,
   getOfflineDictionaryPreferences,
   getPackInstallerSessionSnapshot,
   getPackScopeNote,
@@ -597,11 +598,14 @@ export function OfflineDictionarySettingsSection() {
   }, [packSummaries, status?.totalAvailableShards, updateCheck?.totalAvailableShards]);
 
   const browserEst = stats?.browserEstimate;
-  const activeVersionLabel =
-    status?.activeDatasetVersion ||
-    packsManifest?.datasetVersion ||
-    status?.manifestDatasetVersion ||
-    'Chưa tải dữ liệu';
+  const hasVersionData = Boolean(
+    status?.activeDatasetVersion || packsManifest?.datasetVersion || status?.manifestDatasetVersion
+  );
+  const activeVersionLabel = !hasVersionData
+    ? 'Chưa tải dữ liệu'
+    : packsManifest?.privatePersonalUsePromotion?.authorizedByOwner
+      ? 'Bản cá nhân đầy đủ'
+      : 'Sẵn sàng ngoại tuyến';
 
   const anyActiveDownload = Object.keys(session.activeDownloads).length > 0;
   const hasAnyInstalledData =
@@ -713,8 +717,8 @@ export function OfflineDictionarySettingsSection() {
             </p>
             <p className="text-xs text-[var(--text-muted)]">
               {packsManifest?.privatePersonalUsePromotion?.authorizedByOwner
-                ? 'Clean Core CC BY-SA 4.0 + SkyPedia (bản cá nhân) · Độc lập với dữ liệu học tập'
-                : `${packsManifest?.license ?? 'CC BY-SA 4.0'} · Độc lập với dữ liệu học tập`}
+                ? 'Tổng hợp từ Wiktionary tiếng Việt, Thichhoc Dictionary, KOReader English–Vietnamese & SkyPedia EN–VI (bản cá nhân) · Lưu tách biệt với từ vựng cá nhân'
+                : 'Từ điển mở đa nguồn · Lưu tách biệt với dữ liệu học tập cá nhân'}
             </p>
           </div>
         </div>
@@ -726,15 +730,12 @@ export function OfflineDictionarySettingsSection() {
           >
             <p className="font-bold text-[var(--text)] flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 shrink-0" strokeWidth={1.75} />
-              Nguồn dữ liệu bản cá nhân ({packsManifest.datasetVersion})
+              Nguồn dữ liệu bản cá nhân
             </p>
             <p className="text-[var(--text-muted)] leading-relaxed">
-              Bao gồm Clean Core 4B0.1.0 (CC BY-SA 4.0) và toàn bộ 171.357 nghĩa bổ sung từ SkyPedia
-              EN–VI được chủ sở hữu cho phép tích hợp riêng cho mục đích sử dụng cá nhân. Nguồn
-              SkyPedia giữ trạng thái{' '}
-              <span className="font-mono text-[var(--text)]">hold_unresolved_license</span> (vấn đề
-              bản quyền thượng nguồn OVDP GPLv2, Hồ Ngọc Đức và IPA g2p_en chưa được giải quyết) và{' '}
-              <strong className="text-[var(--text)]">không được phép phân phối công khai</strong>.
+              Kết hợp các bộ từ điển mở (Wiktionary tiếng Việt, Thichhoc Dictionary, KOReader
+              English–Vietnamese) cùng dữ liệu bổ sung SkyPedia English–Vietnamese được kích hoạt
+              riêng cho mục đích sử dụng cá nhân, không phân phối công khai.
             </p>
           </div>
         )}
@@ -916,7 +917,9 @@ export function OfflineDictionarySettingsSection() {
 
                   {/* Description & Honest Scope */}
                   <div className="space-y-1">
-                    <p className="text-xs sm:text-sm text-[var(--text)]">{pack.description}</p>
+                    <p className="text-xs sm:text-sm text-[var(--text)]">
+                      {getFriendlyPackDescription(pack)}
+                    </p>
                     <p className="text-xs text-[var(--text-muted)]">{scopeNote}</p>
                   </div>
 
@@ -1356,14 +1359,14 @@ export function OfflineDictionarySettingsSection() {
                     Xóa toàn bộ dữ liệu từ điển offline
                   </p>
                   <p className="text-xs text-[var(--text-muted)]">
-                    Thao tác này xóa tất cả gói từ điển đã tải trong{' '}
-                    <span className="font-mono">LookEngOfflineDictDB</span> để giải phóng bộ nhớ.
+                    Thao tác này xóa tất cả gói từ điển offline đã tải về thiết bị để giải phóng bộ
+                    nhớ.
                   </p>
                   <p className="text-xs text-[var(--text)] flex items-start gap-1.5">
                     <ShieldCheck className="w-3.5 h-3.5 shrink-0 mt-0.5" strokeWidth={1.75} />
                     <span>
-                      Kho từ vựng cá nhân, thẻ ôn tập, danh sách, yêu thích và lịch sử trong{' '}
-                      <span className="font-mono">TraTuDB</span> luôn được giữ nguyên.
+                      Kho từ vựng cá nhân, thẻ ôn tập, danh sách, yêu thích và lịch sử học tập của
+                      bạn luôn được lưu tách biệt và giữ nguyên.
                     </span>
                   </p>
                 </div>

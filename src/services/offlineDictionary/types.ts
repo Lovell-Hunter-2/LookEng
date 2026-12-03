@@ -429,6 +429,7 @@ export interface HeadwordLookupFailure {
     | 'corrupted'
     | 'insufficient_storage'
     | 'quota_exceeded'
+    | 'storage_unavailable'
     | 'version_mismatch'
     | 'manifest_unavailable'
     | 'invalid_query'
@@ -440,6 +441,8 @@ export interface HeadwordLookupFailure {
   shardId: string | null;
   shardStatus: ShardLoadStatus | null;
   requiredBytes: number | null;
+  affectedPackId?: string | null;
+  affectedPackName?: string | null;
   errorDetail?: string;
 }
 
@@ -490,6 +493,7 @@ export interface InflectionLookupFailure {
     | 'corrupted'
     | 'insufficient_storage'
     | 'quota_exceeded'
+    | 'storage_unavailable'
     | 'version_mismatch'
     | 'manifest_unavailable'
     | 'invalid_query'
@@ -501,6 +505,8 @@ export interface InflectionLookupFailure {
   inflectionShardId: string | null;
   shardStatus: ShardLoadStatus | null;
   requiredBytes: number | null;
+  affectedPackId?: string | null;
+  affectedPackName?: string | null;
   errorDetail?: string;
 }
 

@@ -25,6 +25,12 @@ import {
   evaluateBroadLookupMatches,
   isPlaceholderMeaningVi,
 } from './broadLookupSafety';
+import {
+  classifyOfflineEngineFailure,
+  classifyStorageExceptionReason,
+  resolvePackInfoFromShardId,
+  type OfflineFailureDetails,
+} from './errorClassification';
 import { offlineDictionaryEngine, type OfflineDictionaryEngine } from './engine';
 import {
   buildSenseComparisonKey,
@@ -75,6 +81,7 @@ export interface IntegratedLookupResult extends SmartLookupResult {
   } | null;
   offlineShardId: string | null;
   offlineErrorCode?: string;
+  offlineFailure?: OfflineFailureDetails;
   blockedBroadLookupCount?: number;
   enrichmentStats?: OnlineLocalEnrichmentStats;
 }
@@ -106,19 +113,19 @@ export interface IntegratedLookupOptions {
 
 const CLEAN_CORE_SOURCE_MAP: Record<OfflineSourceRepoKey, DictSource> = {
   'thichhoc-dict': {
-    name: 'Từ điển Anh–Việt thichhoc.com (thichhoc-dict)',
+    name: 'Thichhoc Dictionary',
     url: 'https://github.com/thichhoc-org/thichhoc-dict',
-    license: 'CC BY-SA 4.0 · Đã chỉnh sửa',
+    license: 'CC BY-SA 4.0',
   },
   'koreader-en-vi': {
-    name: 'KOReader EN–VI (DanielGregorini/koreader-dicts)',
+    name: 'KOReader English–Vietnamese',
     url: 'https://github.com/DanielGregorini/koreader-dicts',
-    license: 'CC BY-SA 4.0 · Đã chỉnh sửa',
+    license: 'CC BY-SA 4.0',
   },
   'skypediacode-en-vi': {
-    name: 'SkyPedia EN–VI (Bản cá nhân · Unresolved Hold)',
+    name: 'SkyPedia EN–VI (bản cá nhân)',
     url: 'https://github.com/skypediacode/english-vietnamese-dictionary',
-    license: 'CC-BY-SA-4.0 · Private Personal Use Only',
+    license: 'Bản dùng cá nhân',
   },
 };
 
@@ -422,6 +429,7 @@ function isStorageFailureReason(reason: string): boolean {
     reason === 'corrupted' ||
     reason === 'insufficient_storage' ||
     reason === 'quota_exceeded' ||
+    reason === 'storage_unavailable' ||
     reason === 'version_mismatch' ||
     reason === 'failed'
   );
@@ -448,6 +456,7 @@ interface OfflineEngineProbeResult {
   } | null;
   shardId: string | null;
   errorCode?: string;
+  offlineFailure?: OfflineFailureDetails;
   blockedBroadLookupCount?: number;
 }
 
@@ -462,6 +471,8 @@ async function queryOfflineEngineSafe(
   let sawStorageError = false;
   let lastShardId: string | null = null;
   let lastErrorCode: string | undefined;
+  let lastPackId: string | null = null;
+  let lastPackName: string | null = null;
 
   try {
     const headRes = await engine.lookupHeadword(term, {
@@ -499,6 +510,13 @@ async function queryOfflineEngineSafe(
       if (isStorageFailureReason(headRes.reason)) {
         sawStorageError = true;
         lastErrorCode = headRes.reason;
+        const resolvedPack = resolvePackInfoFromShardId(
+          headRes.shardId,
+          null,
+          headRes.affectedPackId
+        );
+        lastPackId = headRes.affectedPackId ?? resolvedPack.packId;
+        lastPackName = headRes.affectedPackName ?? resolvedPack.packName;
       } else if (isMissingShardReason(headRes.reason)) {
         sawUnavailableOffline = true;
         lastErrorCode = headRes.reason;
@@ -511,6 +529,7 @@ async function queryOfflineEngineSafe(
         found: false,
         status: 'not_found',
         shardId: null,
+        offlineFailure: { kind: 'not_found_in_installed_packs' },
       };
     }
 
@@ -571,6 +590,7 @@ async function queryOfflineEngineSafe(
           found: false,
           status: 'not_found',
           shardId: inflRes.inflectionShardId,
+          offlineFailure: { kind: 'not_found_in_installed_packs' },
           blockedBroadLookupCount: safety.rejectedMatches.length,
         };
       }
@@ -586,6 +606,9 @@ async function queryOfflineEngineSafe(
         ) {
           sawStorageError = true;
           lastErrorCode = unresolved.status;
+          const resolvedPack = resolvePackInfoFromShardId(unresolved.shardId);
+          lastPackId = resolvedPack.packId;
+          lastPackName = resolvedPack.packName;
         } else if (
           unresolved.status === 'unavailable_offline' ||
           unresolved.status === 'not_installed'
@@ -599,17 +622,32 @@ async function queryOfflineEngineSafe(
       if (isStorageFailureReason(inflRes.reason)) {
         sawStorageError = true;
         lastErrorCode = inflRes.reason;
+        const resolvedPack = resolvePackInfoFromShardId(
+          inflRes.inflectionShardId,
+          null,
+          inflRes.affectedPackId
+        );
+        lastPackId = inflRes.affectedPackId ?? resolvedPack.packId ?? lastPackId;
+        lastPackName = inflRes.affectedPackName ?? resolvedPack.packName ?? lastPackName;
       } else if (isMissingShardReason(inflRes.reason)) {
         sawUnavailableOffline = true;
         lastErrorCode = inflRes.reason;
       }
     }
   } catch (err) {
+    const classifiedReason = classifyStorageExceptionReason(err);
+    if (classifiedReason === 'failed') {
+      console.error('[LookEngOfflineDict] Query adapter failure:', err);
+    }
     return {
       found: false,
       status: 'storage_error',
       shardId: lastShardId,
-      errorCode: err instanceof Error ? err.name : 'storage_error',
+      errorCode: classifiedReason,
+      offlineFailure: classifyOfflineEngineFailure({
+        reason: classifiedReason,
+        status: 'storage_error',
+      }),
     };
   }
 
@@ -619,6 +657,12 @@ async function queryOfflineEngineSafe(
       status: 'storage_error',
       shardId: lastShardId,
       errorCode: lastErrorCode,
+      offlineFailure: classifyOfflineEngineFailure({
+        reason: lastErrorCode,
+        status: 'storage_error',
+        affectedPackId: lastPackId,
+        affectedPackName: lastPackName,
+      }),
     };
   }
   if (sawUnavailableOffline) {
@@ -627,12 +671,14 @@ async function queryOfflineEngineSafe(
       status: 'unavailable_offline',
       shardId: lastShardId,
       errorCode: lastErrorCode,
+      offlineFailure: { kind: 'missing_offline_pack' },
     };
   }
   return {
     found: false,
     status: 'not_found',
     shardId: lastShardId,
+    offlineFailure: { kind: 'not_found_in_installed_packs' },
   };
 }
 
@@ -994,6 +1040,12 @@ export async function lookupDictionaryWithOfflineFallback(
       matchedInflection: null,
       offlineShardId: offlineProbe.shardId,
       offlineErrorCode: offlineProbe.errorCode,
+      offlineFailure:
+        finalStatus === 'storage_error'
+          ? offlineProbe.offlineFailure ?? { kind: 'unexpected_internal_error' }
+          : finalStatus === 'not_found'
+          ? { kind: 'not_found_in_installed_packs' }
+          : { kind: 'missing_offline_pack' },
       ...(offlineProbe.blockedBroadLookupCount
         ? { blockedBroadLookupCount: offlineProbe.blockedBroadLookupCount }
         : {}),
@@ -1131,6 +1183,14 @@ export async function lookupDictionaryWithOfflineFallback(
       matchedInflection: null,
       offlineShardId: offlineProbe.shardId,
       offlineErrorCode: offlineProbe.errorCode,
+      offlineFailure:
+        finalStatus === 'storage_error'
+          ? offlineProbe.offlineFailure ?? { kind: 'unexpected_internal_error' }
+          : finalStatus === 'unavailable_offline'
+          ? { kind: 'missing_offline_pack' }
+          : finalStatus === 'not_found'
+          ? { kind: 'not_found_in_installed_packs' }
+          : undefined,
       ...(offlineProbe.blockedBroadLookupCount
         ? { blockedBroadLookupCount: offlineProbe.blockedBroadLookupCount }
         : {}),
@@ -1384,6 +1444,14 @@ export async function lookupDictionaryWithOfflineFallback(
     matchedInflection: null,
     offlineShardId: offlineProbe.shardId,
     offlineErrorCode: offlineProbe.errorCode,
+    offlineFailure:
+      finalStatus === 'storage_error'
+        ? offlineProbe.offlineFailure ?? { kind: 'unexpected_internal_error' }
+        : finalStatus === 'unavailable_offline'
+        ? { kind: 'missing_offline_pack' }
+        : finalStatus === 'not_found'
+        ? { kind: 'not_found_in_installed_packs' }
+        : undefined,
     ...(offlineProbe.blockedBroadLookupCount
       ? { blockedBroadLookupCount: offlineProbe.blockedBroadLookupCount }
       : {}),

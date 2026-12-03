@@ -78,6 +78,7 @@ import {
 } from './shadowingUtils.ts';
 import {
   MISSING_VI_FALLBACK,
+  canFlipStoryStep,
   canStartMouseDragFlip,
   countStoryEnglishWords,
   detectHorizontalSwipe,
@@ -2315,6 +2316,24 @@ test('detectHorizontalSwipe classifies deliberate touch swipes and StoryBookFlip
     shouldActivateMouseDragFlip({ startX: 800, startY: 300, currentX: 780, currentY: 303 }),
     true
   );
+
+  // Story page turn bounds across single-page and spread-mode readers (including odd-page ending back slot)
+  assert.equal(canFlipStoryStep('prev', 0, 4, false), false);
+  assert.equal(canFlipStoryStep('next', 0, 4, false), true);
+  assert.equal(canFlipStoryStep('next', 3, 4, false), false);
+  assert.equal(canFlipStoryStep('prev', 3, 4, false), true);
+
+  // Spread mode with 4 pages (spreads: [0,1] and [2,3]) -> cur=2 is the final spread
+  assert.equal(canFlipStoryStep('prev', 0, 4, true), false);
+  assert.equal(canFlipStoryStep('next', 0, 4, true), true);
+  assert.equal(canFlipStoryStep('next', 2, 4, true), false);
+  assert.equal(canFlipStoryStep('prev', 2, 4, true), true);
+
+  // Spread mode with 5 content pages + 1 ending back page = 6 slots ([0,1], [2,3], [4,5]) -> cur=4 is final spread
+  assert.equal(canFlipStoryStep('next', 2, 6, true), true);
+  assert.equal(canFlipStoryStep('next', 4, 6, true), false);
+  assert.equal(canFlipStoryStep('prev', 4, 6, true), true);
+  assert.equal(canFlipStoryStep('next', 0, 0, true), false);
 });
 
 test('buildLocalTranslationMap and lookupLocalWordTranslation resolve exact, inflected, and multi-word local entries offline', () => {

@@ -10,6 +10,7 @@ import {
   Database,
   Languages,
   Layers,
+  RefreshCw,
   Share2,
   Sparkles,
   Star,
@@ -45,6 +46,7 @@ import {
   type LookupOfflineAvailability,
   type LookupSourceLayer,
   type OfflineDiscoverabilitySnapshot,
+  type OfflineFailureDetails,
   type OfflineFallbackLookupStatus,
 } from '../services/offlineDictionary';
 import {
@@ -130,7 +132,7 @@ function renderSourceFooter(sources: DictSource[]) {
                 rel="noopener noreferrer"
                 className="underline hover:text-[var(--text)]"
               >
-                {src.name} ({src.license})
+                {src.name}
               </a>
             )}
           </span>
@@ -168,8 +170,10 @@ export function DictionaryResult({
       status: OfflineFallbackLookupStatus;
       reason: 'not_found' | 'offline' | 'unavailable';
       suggestions: string[];
+      offlineFailure?: OfflineFailureDetails;
     }
   >(null);
+  const [retryNonce, setRetryNonce] = useState(0);
 
   const [isFavorite, setIsFavorite] = useState(false);
   const [savedInVocab, setSavedInVocab] = useState(false);
@@ -251,79 +255,103 @@ export function DictionaryResult({
     setLookupResolution(null);
 
     void (async () => {
-      const [fav, vocabRec] = await Promise.all([
-        db.favorites.get(`word:${normalized}`),
-        db.vocabEntries.get(buildVocabEntryId(normalized)),
-      ]);
-      if (!cancelled) {
-        setIsFavorite(Boolean(fav || vocabRec?.isFavorite));
-        setSavedInVocab(Boolean(vocabRec));
-      }
+      try {
+        try {
+          const [fav, vocabRec] = await Promise.all([
+            db.favorites.get(`word:${normalized}`),
+            db.vocabEntries.get(buildVocabEntryId(normalized)),
+          ]);
+          if (!cancelled) {
+            setIsFavorite(Boolean(fav || vocabRec?.isFavorite));
+            setSavedInVocab(Boolean(vocabRec));
+          }
+        } catch (dbErr) {
+          console.warn('[LookEng] Non-fatal personal storage read failure:', dbErr);
+        }
 
-      const res = await lookupDictionaryWithOfflineFallback(word, mode, {
-        cache: {
-          get: (key) => db.lookups.get(key),
-          put: (rec) => db.lookups.put(rec),
-        },
-        definitionCache: {
-          get: (key) => db.definitionTranslations.get(key),
-          put: (rec) => db.definitionTranslations.put(rec),
-        },
-        translateTextsFn: standardTranslateText,
-        lookupEnFn: lookupEnglish,
-        lookupViFn: lookupVietnamese,
-        isOnlineFn: () => typeof navigator === 'undefined' || navigator.onLine !== false,
-        localSuggestions: getSuggestions(normalized, 6),
-      });
-
-      if (cancelled) return;
-
-      setInputType(res.inputType);
-      setFromCache(res.fromCache);
-      setFromLocalDataset(res.fromLocalDataset);
-      setFromOfflineDictionary(res.fromOfflineDictionary);
-      setMatchedInflection(res.matchedInflection);
-
-      if (res.ok) {
-        setEnData(res.enData);
-        setViData(res.viData);
-        setLookupResolution({
-          term: res.term || normalized,
-          mode,
-          status: res.lookupStatus,
-          sourceLayer: res.sourceLayer,
+        const res = await lookupDictionaryWithOfflineFallback(word, mode, {
+          cache: {
+            get: (key) => db.lookups.get(key),
+            put: (rec) => db.lookups.put(rec),
+          },
+          definitionCache: {
+            get: (key) => db.definitionTranslations.get(key),
+            put: (rec) => db.definitionTranslations.put(rec),
+          },
+          translateTextsFn: standardTranslateText,
+          lookupEnFn: lookupEnglish,
+          lookupViFn: lookupVietnamese,
+          isOnlineFn: () => typeof navigator === 'undefined' || navigator.onLine !== false,
+          localSuggestions: getSuggestions(normalized, 6),
         });
 
-        const lastHist = await db.history.orderBy('searchedAt').last();
-        const histTerm = res.term || normalized;
-        if (!lastHist || lastHist.word !== histTerm || lastHist.lang !== mode) {
-          await db.history.add({
-            word: histTerm,
-            lang: mode,
-            type: 'lookup',
-            searchedAt: Date.now(),
+        if (cancelled) return;
+
+        setInputType(res.inputType);
+        setFromCache(res.fromCache);
+        setFromLocalDataset(res.fromLocalDataset);
+        setFromOfflineDictionary(res.fromOfflineDictionary);
+        setMatchedInflection(res.matchedInflection);
+
+        if (res.ok) {
+          setEnData(res.enData);
+          setViData(res.viData);
+          setLookupResolution({
+            term: res.term || normalized,
+            mode,
+            status: res.lookupStatus,
+            sourceLayer: res.sourceLayer,
+          });
+
+          try {
+            const lastHist = await db.history.orderBy('searchedAt').last();
+            const histTerm = res.term || normalized;
+            if (!lastHist || lastHist.word !== histTerm || lastHist.lang !== mode) {
+              await db.history.add({
+                word: histTerm,
+                lang: mode,
+                type: 'lookup',
+                searchedAt: Date.now(),
+              });
+            }
+          } catch (histErr) {
+            console.warn('[LookEng] Non-fatal history write failure:', histErr);
+          }
+        } else {
+          setLookupResolution({
+            term: normalized,
+            mode,
+            status: res.lookupStatus,
+            sourceLayer: res.sourceLayer,
+          });
+          setErrorState({
+            status: res.lookupStatus,
+            reason: res.reason || 'not_found',
+            suggestions: res.suggestions || getSuggestions(normalized, 6),
+            offlineFailure: res.offlineFailure,
           });
         }
-      } else {
-        setLookupResolution({
-          term: normalized,
-          mode,
-          status: res.lookupStatus,
-          sourceLayer: res.sourceLayer,
-        });
-        setErrorState({
-          status: res.lookupStatus,
-          reason: res.reason || 'not_found',
-          suggestions: res.suggestions || getSuggestions(normalized, 6),
-        });
+      } catch (err) {
+        console.error('[LookEng] Unexpected dictionary lookup error:', err);
+        if (!cancelled) {
+          setErrorState({
+            status: 'storage_error',
+            reason: 'unavailable',
+            suggestions: getSuggestions(normalized, 6),
+            offlineFailure: { kind: 'unexpected_internal_error' },
+          });
+        }
+      } finally {
+        if (!cancelled) {
+          setLoading(false);
+        }
       }
-      setLoading(false);
     })();
 
     return () => {
       cancelled = true;
     };
-  }, [word, mode]);
+  }, [word, mode, retryNonce]);
 
   // Probe strictly local offline availability in the background after lookup finishes
   useEffect(() => {
@@ -570,24 +598,68 @@ export function DictionaryResult({
     }
 
     if (errorState.status === 'storage_error') {
+      const failureKind = errorState.offlineFailure?.kind ?? 'unexpected_internal_error';
+      const affectedPackLabel =
+        errorState.offlineFailure?.affectedPackName || errorState.offlineFailure?.affectedPackId;
+
+      let titleText = 'Không thể truy cập dữ liệu từ điển offline';
+      let bodyText =
+        'Đã xảy ra sự cố tạm thời khi đọc dữ liệu từ điển trên thiết bị. Bạn có thể thử lại hoặc kiểm tra mục Cài đặt từ điển offline.';
+      let showSettingsAction = true;
+
+      if (failureKind === 'quota_exceeded') {
+        titleText = 'Bộ nhớ lưu trữ trên thiết bị đã đầy';
+        bodyText =
+          'Trình duyệt không còn đủ dung lượng trống để đọc hoặc lưu thêm dữ liệu từ điển offline. Dữ liệu từ vựng cá nhân và các gói đã tải vẫn được giữ nguyên.';
+        showSettingsAction = true;
+      } else if (failureKind === 'indexeddb_unavailable') {
+        titleText = 'Bộ nhớ ngoại tuyến chưa sẵn sàng';
+        bodyText =
+          'Trình duyệt đang hạn chế quyền lưu trữ ngoại tuyến (ví dụ ở chế độ ẩn danh hoặc đã tắt lưu trữ cục bộ). Bạn vẫn có thể tra từ bình thường khi có kết nối mạng.';
+        showSettingsAction = false;
+      } else if (failureKind === 'pack_integrity_error') {
+        titleText = 'Dữ liệu gói từ điển offline chưa đầy đủ';
+        bodyText = affectedPackLabel
+          ? `Gói "${affectedPackLabel}" có dấu hiệu thiếu dữ liệu hoặc chưa khớp phiên bản. Bạn có thể thử tra lại hoặc kiểm tra và cài lại gói trong Cài đặt.`
+          : 'Một phần dữ liệu từ điển offline có dấu hiệu thiếu hoặc chưa khớp phiên bản. Bạn có thể thử tra lại hoặc kiểm tra các gói trong Cài đặt.';
+        showSettingsAction = true;
+      }
+
       return (
-        <div className="app-card p-6 text-center space-y-4" data-lookup-status="storage_error">
+        <div
+          className="app-card p-6 text-center space-y-4"
+          data-lookup-status="storage_error"
+          data-offline-failure-kind={failureKind}
+        >
           <div className="w-12 h-12 rounded-[16px] bg-[var(--danger)] text-[var(--danger-text)] flex items-center justify-center mx-auto">
             <AlertTriangle className="w-6 h-6" strokeWidth={1.75} />
           </div>
-          <h2 className="text-xl font-bold">{word}</h2>
-          <p className="text-sm text-[var(--text-muted)] max-w-md mx-auto">
-            Không thể đọc hoặc lưu dữ liệu từ điển offline trên trình duyệt (lỗi bộ nhớ cục bộ hoặc
-            dung lượng lưu trữ). Bạn có thể kiểm tra dung lượng trong mục Cài đặt.
-          </p>
+          <div className="space-y-1.5">
+            <h2 className="text-xl font-bold">{word}</h2>
+            <p className="text-sm font-semibold text-[var(--text)]">{titleText}</p>
+            <p className="text-sm text-[var(--text-muted)] max-w-md mx-auto leading-relaxed">
+              {bodyText}
+            </p>
+          </div>
           <div className="flex flex-wrap justify-center gap-2 pt-1">
             <button
               type="button"
-              onClick={() => navigate(OFFLINE_DICTIONARY_SETTINGS_ROUTE)}
-              className="min-h-[44px] px-4 py-2 rounded-full app-surface-2 hover:bg-[var(--border)]/60 text-[var(--text)] text-sm font-semibold transition-colors"
+              onClick={() => setRetryNonce((n) => n + 1)}
+              className="min-h-[44px] px-4 py-2 rounded-full bg-[var(--matcha)] hover:bg-[var(--matcha-hover)] text-[var(--text)] text-sm font-semibold inline-flex items-center gap-2 whitespace-nowrap shrink-0 transition-colors"
             >
-              Mở Cài đặt từ điển offline
+              <RefreshCw className="w-4 h-4" strokeWidth={1.75} />
+              Thử lại
             </button>
+            {showSettingsAction && (
+              <button
+                type="button"
+                onClick={() => navigate(OFFLINE_DICTIONARY_SETTINGS_ROUTE)}
+                className="min-h-[44px] px-4 py-2 rounded-full app-surface-2 hover:bg-[var(--border)]/60 text-[var(--text)] text-sm font-semibold inline-flex items-center gap-2 whitespace-nowrap shrink-0 transition-colors"
+              >
+                <Database className="w-4 h-4" strokeWidth={1.75} />
+                Mở Cài đặt từ điển offline
+              </button>
+            )}
           </div>
         </div>
       );
@@ -598,7 +670,11 @@ export function DictionaryResult({
     const isViEmpty = !isNetworkErr && mode === 'vi' && errorState.reason === 'not_found' && !isPhraseLike;
 
     return (
-      <div className="app-card p-6 space-y-4" data-lookup-status={errorState.status}>
+      <div
+        className="app-card p-6 space-y-4"
+        data-lookup-status={errorState.status}
+        data-offline-failure-kind={errorState.offlineFailure?.kind}
+      >
         <div className="flex items-start justify-between gap-3">
           <div>
             {INPUT_TYPE_LABELS[inputType] && (
@@ -610,6 +686,8 @@ export function DictionaryResult({
             <p className="text-sm text-[var(--text-muted)] mt-1">
               {isNetworkErr
                 ? 'Không thể kết nối máy chủ từ điển lúc này và từ này chưa có dữ liệu offline dự phòng. Vui lòng thử lại sau.'
+                : !isOnline && errorState.offlineFailure?.kind === 'not_found_in_installed_packs'
+                ? 'Không tìm thấy mục này trong các gói từ điển offline đã cài trên máy.'
                 : isPhraseLike
                 ? 'Không tìm thấy cụm từ này trong mục từ điển cố định. Bạn có thể dịch cụm từ này hoặc hỏi AI.'
                 : isViEmpty

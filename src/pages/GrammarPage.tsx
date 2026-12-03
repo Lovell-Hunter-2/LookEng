@@ -133,7 +133,7 @@ export function GrammarPage() {
           setErrorMsg('Bạn đang offline và bài ngữ pháp này chưa được lưu trên máy.');
         } else if (main.reason === 'not_configured') {
           setErrorMsg(
-            'Chủ đề này chưa có dữ liệu offline và máy chủ chưa cấu hình AI API key (Gemini/Groq/OpenRouter) để tự động biên soạn.'
+            'Chủ đề này chưa có dữ liệu offline và máy chủ chưa cấu hình AI để tự động biên soạn.'
           );
         } else {
           setErrorMsg('Không thể tải bài ngữ pháp lúc này. Vui lòng thử lại.');

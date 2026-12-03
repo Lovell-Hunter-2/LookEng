@@ -8,6 +8,13 @@ import {
   type OfflineDictStorageAdapter,
 } from './database';
 import {
+  classifyStorageExceptionReason,
+  isAbortError,
+  isIndexedDbUnavailableError,
+  isQuotaExceededError,
+  resolvePackInfoFromShardId,
+} from './errorClassification';
+import {
   computeShardRoutingKey,
   normalizeDictionaryQuery,
   parseManifestJson,
@@ -61,20 +68,6 @@ export interface OfflineDictionaryEngineConfig {
 const DEFAULT_ASSET_BASE_URL = '/dict-pack';
 const DEFAULT_TIMEOUT_MS = 15_000;
 const IMPORT_HEADROOM_MULTIPLIER = 1.5;
-
-function isQuotaExceededError(err: unknown): boolean {
-  if (!err || typeof err !== 'object') return false;
-  const e = err as { name?: string; message?: string; code?: number };
-  if (e.name === 'QuotaExceededError' || e.name === 'NS_ERROR_DOM_QUOTA_REACHED' || e.code === 22) {
-    return true;
-  }
-  return typeof e.message === 'string' && /quota/i.test(e.message);
-}
-
-function isAbortError(err: unknown): boolean {
-  if (!err || typeof err !== 'object') return false;
-  return (err as { name?: string }).name === 'AbortError';
-}
 
 function combineSignals(timeoutMs: number, externalSignal?: AbortSignal): AbortSignal | undefined {
   const hasTimeout = typeof AbortSignal !== 'undefined' && 'timeout' in AbortSignal && timeoutMs > 0;
@@ -200,31 +193,51 @@ export class OfflineDictionaryEngine {
     return initial;
   }
 
-  private async isShardPayloadValid(
+  private async touchShardAccessBestEffort(
+    datasetVersion: string,
+    shardId: string,
+    accessedAt: number
+  ): Promise<void> {
+    try {
+      await this.storage.touchShardAccess(datasetVersion, shardId, accessedAt);
+    } catch (err) {
+      console.warn('[LookEngOfflineDict] Non-fatal touchShardAccess failure:', err);
+    }
+  }
+
+  private async inspectShardPayloadHealth(
     datasetVersion: string,
     shard: OfflineDictShardRecord
-  ): Promise<boolean> {
-    if (shard.decodeStatus !== 'decoded') return false;
-    if (shard.recordCount <= 0) return false;
+  ): Promise<{ status: 'valid' } | { status: 'corrupt' } | { status: 'io_error'; error: unknown }> {
+    if (shard.decodeStatus !== 'decoded') return { status: 'corrupt' };
+    if (shard.recordCount <= 0) return { status: 'corrupt' };
     try {
       if (shard.kind === 'entries' && this.storage.countEntriesByShard) {
         const count = await this.storage.countEntriesByShard(datasetVersion, shard.shardId);
         if (shard.packId) {
-          return count >= shard.recordCount;
+          return count >= shard.recordCount ? { status: 'valid' } : { status: 'corrupt' };
         }
-        return count > 0;
+        return count > 0 ? { status: 'valid' } : { status: 'corrupt' };
       }
       if (shard.kind === 'inflections' && this.storage.countInflectionsByShard) {
         const count = await this.storage.countInflectionsByShard(datasetVersion, shard.shardId);
         if (shard.packId) {
-          return count >= shard.recordCount;
+          return count >= shard.recordCount ? { status: 'valid' } : { status: 'corrupt' };
         }
-        return count > 0;
+        return count > 0 ? { status: 'valid' } : { status: 'corrupt' };
       }
-    } catch {
-      return false;
+    } catch (err) {
+      return { status: 'io_error', error: err };
     }
-    return true;
+    return { status: 'valid' };
+  }
+
+  private async isShardPayloadValid(
+    datasetVersion: string,
+    shard: OfflineDictShardRecord
+  ): Promise<boolean> {
+    const res = await this.inspectShardPayloadHealth(datasetVersion, shard);
+    return res.status === 'valid';
   }
 
   private async recoverOrphanedStagingIfNeeded(): Promise<void> {
@@ -407,6 +420,9 @@ export class OfflineDictionaryEngine {
             detail: err instanceof Error ? err.message : 'Manifest fetch aborted',
           };
         }
+        if (isQuotaExceededError(err) || isIndexedDbUnavailableError(err)) {
+          throw err;
+        }
         if (!this.isOnlineFn()) {
           return {
             ok: false,
@@ -557,6 +573,9 @@ export class OfflineDictionaryEngine {
             reason: 'aborted',
             detail: err instanceof Error ? err.message : 'Packs manifest fetch aborted',
           };
+        }
+        if (isQuotaExceededError(err) || isIndexedDbUnavailableError(err)) {
+          throw err;
         }
         if (!this.isOnlineFn()) {
           return {
@@ -759,7 +778,11 @@ export class OfflineDictionaryEngine {
       }
       let payloadHealthy = true;
       if (existing.decodeStatus === 'decoded' && !options?.stageOnly) {
-        payloadHealthy = await this.isShardPayloadValid(targetVersion, existing);
+        const health = await this.inspectShardPayloadHealth(targetVersion, existing);
+        if (health.status === 'io_error') {
+          throw health.error;
+        }
+        payloadHealthy = health.status === 'valid';
       }
       if (!payloadHealthy) {
         await this.storage.removeShardAndRecords(targetVersion, shardId);
@@ -774,7 +797,7 @@ export class OfflineDictionaryEngine {
             });
           });
         } else {
-          await this.storage.touchShardAccess(targetVersion, shardId, this.nowFn());
+          await this.touchShardAccessBestEffort(targetVersion, shardId, this.nowFn());
         }
         return {
           ok: true,
@@ -1224,6 +1247,7 @@ export class OfflineDictionaryEngine {
       let shardInstalledJustNow = false;
       let resolvedShardId: string | null = null;
       let entries: OfflineDictEntryRecord[] = [];
+      let corruptedShard: OfflineDictShardRecord | null = null;
 
       if (manifest) {
         const targetShard = resolveManifestShard(manifest.entryShards, normalizedQuery);
@@ -1232,17 +1256,25 @@ export class OfflineDictionaryEngine {
           const installedShard = await this.storage.getShard(datasetVersion, targetShard.shardId);
           if (installedShard?.decodeStatus === 'decoded') {
             entries = await this.withShardLock(datasetVersion, targetShard.shardId, async () => {
-              await this.storage.touchShardAccess(datasetVersion, targetShard.shardId, this.nowFn());
+              await this.touchShardAccessBestEffort(datasetVersion, targetShard.shardId, this.nowFn());
               return this.storage.queryEntriesByNormalizedHeadword(datasetVersion, normalizedQuery);
             });
             if (entries.length === 0) {
-              const shardIntact = await this.isShardPayloadValid(datasetVersion, installedShard);
-              if (!shardIntact) {
+              const health = await this.inspectShardPayloadHealth(datasetVersion, installedShard);
+              if (health.status === 'io_error') {
+                throw health.error;
+              }
+              if (health.status === 'corrupt') {
+                corruptedShard = installedShard;
                 const packCount = installedShard.packId
                   ? 1
                   : (await this.storage.listPacks(datasetVersion)).length;
                 if (installedShard.packId || packCount === 0) {
-                  await this.storage.removeShardAndRecords(datasetVersion, targetShard.shardId);
+                  try {
+                    await this.storage.removeShardAndRecords(datasetVersion, targetShard.shardId);
+                  } catch (rmErr) {
+                    console.warn('[LookEngOfflineDict] Failed cleaning corrupt entry shard:', rmErr);
+                  }
                 }
               }
             }
@@ -1266,9 +1298,17 @@ export class OfflineDictionaryEngine {
             sh.prefixStart <= routeKey &&
             (routeKey <= sh.maxKey || routeKey <= sh.prefixEnd || routeKey.startsWith(sh.prefixEnd));
           if (!inRange) continue;
-          const intact = await this.isShardPayloadValid(datasetVersion, sh);
-          if (!intact) {
-            await this.storage.removeShardAndRecords(datasetVersion, sh.shardId);
+          const health = await this.inspectShardPayloadHealth(datasetVersion, sh);
+          if (health.status === 'io_error') {
+            throw health.error;
+          }
+          if (health.status === 'corrupt') {
+            if (!corruptedShard) corruptedShard = sh;
+            try {
+              await this.storage.removeShardAndRecords(datasetVersion, sh.shardId);
+            } catch (rmErr) {
+              console.warn('[LookEngOfflineDict] Failed cleaning corrupt pack entry shard:', rmErr);
+            }
           }
         }
       }
@@ -1278,11 +1318,36 @@ export class OfflineDictionaryEngine {
         const uniqueShardIds = Array.from(new Set(entries.map((e) => e.shardId)));
         for (const sid of uniqueShardIds) {
           if (sid !== resolvedShardId) {
-            await this.storage.touchShardAccess(datasetVersion, sid, now);
+            await this.touchShardAccessBestEffort(datasetVersion, sid, now);
           }
         }
         resolvedShardId = resolvedShardId ?? uniqueShardIds[0] ?? null;
       } else {
+        if (
+          corruptedShard &&
+          (options?.allowNetwork === false || !this.isOnlineFn() || options?.lazyInstall === false)
+        ) {
+          const packInfo = resolvePackInfoFromShardId(
+            corruptedShard.shardId,
+            packsManifest,
+            corruptedShard.packId
+          );
+          return {
+            ok: false,
+            matchKind: 'none',
+            reason: 'corrupted',
+            query: trimmedRaw,
+            normalizedQuery,
+            datasetVersion,
+            shardId: corruptedShard.shardId,
+            shardStatus: 'corrupted',
+            requiredBytes: corruptedShard.gzipBytes,
+            affectedPackId: packInfo.packId,
+            affectedPackName: packInfo.packName,
+            errorDetail: 'Installed offline shard payload is missing or corrupted',
+          };
+        }
+
         if (!manifest && options?.allowNetwork !== false && this.isOnlineFn()) {
           const loaded = await this.loadManifest({
             allowNetwork: options?.allowNetwork,
@@ -1328,14 +1393,13 @@ export class OfflineDictionaryEngine {
           return {
             ok: false,
             matchKind: 'none',
-            reason: 'failed',
+            reason: 'not_found',
             query: trimmedRaw,
             normalizedQuery,
             datasetVersion,
             shardId: null,
-            shardStatus: null,
+            shardStatus: 'installed',
             requiredBytes: null,
-            errorDetail: 'Unable to map normalized query to any manifest entry shard',
           };
         }
         resolvedShardId = targetShard.shardId;
@@ -1396,13 +1460,18 @@ export class OfflineDictionaryEngine {
               quota_exceeded: 'quota_exceeded',
               version_mismatch: 'version_mismatch',
             };
+            const failureReason =
+              installRes.errorCode === 'aborted'
+                ? 'aborted'
+                : reasonMap[installRes.status] ?? 'failed';
+            const packInfo =
+              failureReason === 'corrupted' || failureReason === 'version_mismatch'
+                ? resolvePackInfoFromShardId(targetShard.shardId, packsManifest)
+                : { packId: null, packName: null };
             return {
               ok: false,
               matchKind: 'none',
-              reason:
-                installRes.errorCode === 'aborted'
-                  ? 'aborted'
-                  : reasonMap[installRes.status] ?? 'failed',
+              reason: failureReason,
               query: trimmedRaw,
               normalizedQuery,
               datasetVersion,
@@ -1414,13 +1483,15 @@ export class OfflineDictionaryEngine {
                   ? installRes.status
                   : 'failed',
               requiredBytes: targetShard.gzipBytes,
+              affectedPackId: packInfo.packId,
+              affectedPackName: packInfo.packName,
               errorDetail: installRes.errorDetail,
             };
           }
           shardInstalledJustNow = !installRes.fromCache;
 
           entries = await this.withShardLock(datasetVersion, targetShard.shardId, async () => {
-            await this.storage.touchShardAccess(datasetVersion, targetShard.shardId, this.nowFn());
+            await this.touchShardAccessBestEffort(datasetVersion, targetShard.shardId, this.nowFn());
             return this.storage.queryEntriesByNormalizedHeadword(datasetVersion, normalizedQuery);
           });
         }
@@ -1473,10 +1544,14 @@ export class OfflineDictionaryEngine {
         hasProperNoun,
       };
     } catch (err) {
+      const reason = classifyStorageExceptionReason(err);
+      if (reason === 'failed') {
+        console.error('[LookEngOfflineDict] Headword lookup failure:', err);
+      }
       return {
         ok: false,
         matchKind: 'none',
-        reason: isAbortError(err) ? 'aborted' : 'failed',
+        reason,
         query: trimmedRaw,
         normalizedQuery,
         datasetVersion: null,
@@ -1545,6 +1620,7 @@ export class OfflineDictionaryEngine {
       let inflectionShardInstalledJustNow = false;
       let resolvedInflectionShardId: string | null = null;
       let records: OfflineDictInflectionRecord[] = [];
+      let corruptedShard: OfflineDictShardRecord | null = null;
 
       if (manifest) {
         const targetShard = resolveManifestShard(manifest.inflectionShards, normalizedQuery);
@@ -1553,20 +1629,28 @@ export class OfflineDictionaryEngine {
           const installedShard = await this.storage.getShard(datasetVersion, targetShard.shardId);
           if (installedShard?.decodeStatus === 'decoded') {
             records = await this.withShardLock(datasetVersion, targetShard.shardId, async () => {
-              await this.storage.touchShardAccess(datasetVersion, targetShard.shardId, this.nowFn());
+              await this.touchShardAccessBestEffort(datasetVersion, targetShard.shardId, this.nowFn());
               return this.storage.queryInflectionsByNormalizedVariant(
                 datasetVersion,
                 normalizedQuery
               );
             });
             if (records.length === 0) {
-              const shardIntact = await this.isShardPayloadValid(datasetVersion, installedShard);
-              if (!shardIntact) {
+              const health = await this.inspectShardPayloadHealth(datasetVersion, installedShard);
+              if (health.status === 'io_error') {
+                throw health.error;
+              }
+              if (health.status === 'corrupt') {
+                corruptedShard = installedShard;
                 const packCount = installedShard.packId
                   ? 1
                   : (await this.storage.listPacks(datasetVersion)).length;
                 if (installedShard.packId || packCount === 0) {
-                  await this.storage.removeShardAndRecords(datasetVersion, targetShard.shardId);
+                  try {
+                    await this.storage.removeShardAndRecords(datasetVersion, targetShard.shardId);
+                  } catch (rmErr) {
+                    console.warn('[LookEngOfflineDict] Failed cleaning corrupt inflection shard:', rmErr);
+                  }
                 }
               }
             }
@@ -1590,9 +1674,17 @@ export class OfflineDictionaryEngine {
             sh.prefixStart <= routeKey &&
             (routeKey <= sh.maxKey || routeKey <= sh.prefixEnd || routeKey.startsWith(sh.prefixEnd));
           if (!inRange) continue;
-          const intact = await this.isShardPayloadValid(datasetVersion, sh);
-          if (!intact) {
-            await this.storage.removeShardAndRecords(datasetVersion, sh.shardId);
+          const health = await this.inspectShardPayloadHealth(datasetVersion, sh);
+          if (health.status === 'io_error') {
+            throw health.error;
+          }
+          if (health.status === 'corrupt') {
+            if (!corruptedShard) corruptedShard = sh;
+            try {
+              await this.storage.removeShardAndRecords(datasetVersion, sh.shardId);
+            } catch (rmErr) {
+              console.warn('[LookEngOfflineDict] Failed cleaning corrupt pack inflection shard:', rmErr);
+            }
           }
         }
       }
@@ -1602,11 +1694,36 @@ export class OfflineDictionaryEngine {
         const uniqueShardIds = Array.from(new Set(records.map((r) => r.shardId)));
         for (const sid of uniqueShardIds) {
           if (sid !== resolvedInflectionShardId) {
-            await this.storage.touchShardAccess(datasetVersion, sid, now);
+            await this.touchShardAccessBestEffort(datasetVersion, sid, now);
           }
         }
         resolvedInflectionShardId = resolvedInflectionShardId ?? uniqueShardIds[0] ?? null;
       } else {
+        if (
+          corruptedShard &&
+          (options?.allowNetwork === false || !this.isOnlineFn() || options?.lazyInstall === false)
+        ) {
+          const packInfo = resolvePackInfoFromShardId(
+            corruptedShard.shardId,
+            packsManifest,
+            corruptedShard.packId
+          );
+          return {
+            ok: false,
+            matchKind: 'none',
+            reason: 'corrupted',
+            query: trimmedRaw,
+            normalizedQuery,
+            datasetVersion,
+            inflectionShardId: corruptedShard.shardId,
+            shardStatus: 'corrupted',
+            requiredBytes: corruptedShard.gzipBytes,
+            affectedPackId: packInfo.packId,
+            affectedPackName: packInfo.packName,
+            errorDetail: 'Installed offline inflection shard payload is missing or corrupted',
+          };
+        }
+
         if (!manifest && options?.allowNetwork !== false && this.isOnlineFn()) {
           const loaded = await this.loadManifest({
             allowNetwork: options?.allowNetwork,
@@ -1652,14 +1769,13 @@ export class OfflineDictionaryEngine {
           return {
             ok: false,
             matchKind: 'none',
-            reason: 'failed',
+            reason: 'not_found',
             query: trimmedRaw,
             normalizedQuery,
             datasetVersion,
             inflectionShardId: null,
-            shardStatus: null,
+            shardStatus: 'installed',
             requiredBytes: null,
-            errorDetail: 'Unable to map normalized query to any manifest inflection shard',
           };
         }
         resolvedInflectionShardId = targetShard.shardId;
@@ -1704,23 +1820,28 @@ export class OfflineDictionaryEngine {
           });
 
           if (!installRes.ok) {
+            const failureReason =
+              installRes.errorCode === 'aborted'
+                ? 'aborted'
+                : installRes.status === 'unavailable_offline'
+                ? 'unavailable_offline'
+                : installRes.status === 'corrupted'
+                ? 'corrupted'
+                : installRes.status === 'insufficient_storage'
+                ? 'insufficient_storage'
+                : installRes.status === 'quota_exceeded'
+                ? 'quota_exceeded'
+                : installRes.status === 'version_mismatch'
+                ? 'version_mismatch'
+                : 'failed';
+            const packInfo =
+              failureReason === 'corrupted' || failureReason === 'version_mismatch'
+                ? resolvePackInfoFromShardId(targetShard.shardId, packsManifest)
+                : { packId: null, packName: null };
             return {
               ok: false,
               matchKind: 'none',
-              reason:
-                installRes.errorCode === 'aborted'
-                  ? 'aborted'
-                  : installRes.status === 'unavailable_offline'
-                  ? 'unavailable_offline'
-                  : installRes.status === 'corrupted'
-                  ? 'corrupted'
-                  : installRes.status === 'insufficient_storage'
-                  ? 'insufficient_storage'
-                  : installRes.status === 'quota_exceeded'
-                  ? 'quota_exceeded'
-                  : installRes.status === 'version_mismatch'
-                  ? 'version_mismatch'
-                  : 'failed',
+              reason: failureReason,
               query: trimmedRaw,
               normalizedQuery,
               datasetVersion,
@@ -1732,13 +1853,15 @@ export class OfflineDictionaryEngine {
                   ? installRes.status
                   : 'failed',
               requiredBytes: targetShard.gzipBytes,
+              affectedPackId: packInfo.packId,
+              affectedPackName: packInfo.packName,
               errorDetail: installRes.errorDetail,
             };
           }
           inflectionShardInstalledJustNow = !installRes.fromCache;
 
           records = await this.withShardLock(datasetVersion, targetShard.shardId, async () => {
-            await this.storage.touchShardAccess(datasetVersion, targetShard.shardId, this.nowFn());
+            await this.touchShardAccessBestEffort(datasetVersion, targetShard.shardId, this.nowFn());
             return this.storage.queryInflectionsByNormalizedVariant(datasetVersion, normalizedQuery);
           });
         }
@@ -1803,7 +1926,7 @@ export class OfflineDictionaryEngine {
           );
 
           if (entryRec) {
-            await this.storage.touchShardAccess(datasetVersion, entryRec.shardId, this.nowFn());
+            await this.touchShardAccessBestEffort(datasetVersion, entryRec.shardId, this.nowFn());
           } else {
             if (!manifest && options?.allowNetwork !== false && this.isOnlineFn()) {
               const loaded = await this.loadManifest({
@@ -1865,7 +1988,7 @@ export class OfflineDictionaryEngine {
               }
             }
             entryRec = await this.withShardLock(datasetVersion, lemmaShard.shardId, async () => {
-              await this.storage.touchShardAccess(datasetVersion, lemmaShard.shardId, this.nowFn());
+              await this.touchShardAccessBestEffort(datasetVersion, lemmaShard.shardId, this.nowFn());
               return this.storage.queryEntryByCanonicalId(datasetVersion, item.canonicalEntryId);
             });
           }
@@ -1891,10 +2014,14 @@ export class OfflineDictionaryEngine {
         unresolvedLemmaShards,
       };
     } catch (err) {
+      const reason = classifyStorageExceptionReason(err);
+      if (reason === 'failed') {
+        console.error('[LookEngOfflineDict] Inflection lookup failure:', err);
+      }
       return {
         ok: false,
         matchKind: 'none',
-        reason: isAbortError(err) ? 'aborted' : 'failed',
+        reason,
         query: trimmedRaw,
         normalizedQuery,
         datasetVersion: null,

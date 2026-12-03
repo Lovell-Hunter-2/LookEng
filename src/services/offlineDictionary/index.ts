@@ -69,6 +69,16 @@ export {
 } from './lookupAdapter';
 
 export {
+  classifyOfflineEngineFailure,
+  classifyStorageExceptionReason,
+  isIndexedDbUnavailableError,
+  isQuotaExceededError,
+  resolvePackInfoFromShardId,
+  type OfflineFailureDetails,
+  type OfflineFailureKind,
+} from './errorClassification';
+
+export {
   evaluateBroadLookupMatches,
   isPlaceholderMeaningVi,
   type BroadLookupEvaluation,
@@ -140,6 +150,7 @@ export {
   classifyPackInstallError,
   computeInstalledPacksOverview,
   formatProgressSummaryText,
+  getFriendlyPackDescription,
   getPackScopeNote,
   getPackStatusLabel,
   resolvePackUiStatus,

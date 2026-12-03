@@ -850,3 +850,134 @@ test('12. Preferences persistence, LRU cache limit enforcement, and real engine 
   const remainingIds = statusAfter.installedEntryShards.map((s) => s.shardId);
   assert.deepEqual(remainingIds, ['e-ba-bz']);
 });
+
+test('13. Phase 5 read resilience & 6-state failure classification (touch failure, missing pack for multi-word query, prefix miss, quota, IDB unavailable, pack integrity)', async () => {
+  const pack = await buildSyntheticPack(
+    '4B0.1.0-test',
+    [
+      { shardId: 'core-single-word:e-aa-az', prefixStart: 'aa', prefixEnd: 'az', records: [makeEntry({ headword: 'acorn' })] },
+      { shardId: 'extended-multiword:e-pa-pz', prefixStart: 'pa', prefixEnd: 'pz', records: [makeEntry({ id: 'le4a:entry:put_up', headword: 'put up', normalizedHeadword: 'put up' })] },
+    ],
+    [{ shardId: 'core-single-word:i-aa-az', prefixStart: 'aa', prefixEnd: 'az', records: [makeInflection({})] }]
+  );
+
+  // 13a. Non-fatal touchShardAccess throw must NEVER turn a valid offline hit into storage_error
+  const baseStorage = createInMemoryOfflineDictStorage();
+  const resilientStorage: OfflineDictStorageAdapter = {
+    ...baseStorage,
+    touchShardAccess: async () => {
+      throw new DOMException('Quota exceeded on access touch', 'QuotaExceededError');
+    },
+  };
+  const resilientEngine = new OfflineDictionaryEngine({
+    storage: resilientStorage,
+    fetchFn: makePackFetch(pack.files),
+    isOnlineFn: () => true,
+  });
+  await resilientEngine.ensureShardInstalled('core-single-word:e-aa-az');
+  await resilientEngine.ensureShardInstalled('core-single-word:i-aa-az');
+
+  const hitDespiteTouchErr = await lookupDictionaryWithOfflineFallback('acorn', 'vi', {
+    isOnlineFn: () => false,
+    offlineEngine: resilientEngine,
+  });
+  assert.equal(hitDespiteTouchErr.ok, true);
+  assert.equal(hitDespiteTouchErr.lookupStatus, 'found');
+  assert.equal(hitDespiteTouchErr.viData?.senses[0].meaningVi, 'quả sồi');
+
+  // 13b. Multi-word phrase "put in this way" offline when only core shard installed (missing p-shard) -> missing_offline_pack (NEVER storage_error)
+  const missingPackPhrase = await lookupDictionaryWithOfflineFallback('put in this way', 'vi', {
+    isOnlineFn: () => false,
+    offlineEngine: resilientEngine,
+  });
+  assert.equal(missingPackPhrase.ok, false);
+  assert.equal(missingPackPhrase.lookupStatus, 'unavailable_offline');
+  assert.equal(missingPackPhrase.offlineFailure?.kind, 'missing_offline_pack');
+
+  // 13c. Offline with all shards covering p installed, but "put in this way" absent -> not_found_in_installed_packs
+  await resilientEngine.ensureShardInstalled('extended-multiword:e-pa-pz');
+  const absentInstalledPhrase = await lookupDictionaryWithOfflineFallback('put in this way', 'vi', {
+    isOnlineFn: () => false,
+    offlineEngine: resilientEngine,
+  });
+  assert.equal(absentInstalledPhrase.ok, false);
+  assert.equal(absentInstalledPhrase.lookupStatus, 'not_found');
+  assert.equal(absentInstalledPhrase.offlineFailure?.kind, 'not_found_in_installed_packs');
+
+  // 13d. Prefix shard miss ("zebra" not in aa-az / pa-pz ranges) -> not_found (NOT failed / storage_error)
+  const prefixMiss = await lookupDictionaryWithOfflineFallback('zebra', 'vi', {
+    isOnlineFn: () => false,
+    offlineEngine: resilientEngine,
+  });
+  assert.equal(prefixMiss.ok, false);
+  assert.equal(prefixMiss.lookupStatus, 'not_found');
+  assert.equal(prefixMiss.offlineFailure?.kind, 'not_found_in_installed_packs');
+
+  // 13e. Corrupt shard on read -> storage_error + pack_integrity_error with pack ID & name
+  const corruptStorage = createInMemoryOfflineDictStorage();
+  const corruptEngine = new OfflineDictionaryEngine({
+    storage: corruptStorage,
+    fetchFn: makePackFetch(pack.files),
+    isOnlineFn: () => true,
+  });
+  await corruptEngine.ensureShardInstalled('core-single-word:e-aa-az');
+  await corruptEngine.ensureShardInstalled('core-single-word:i-aa-az');
+  const shardBeforeCorrupt = await corruptStorage.getShard('4B0.1.0-test', 'core-single-word:e-aa-az');
+  assert.ok(shardBeforeCorrupt);
+  await corruptStorage.runImportTransaction(async (tx) => {
+    await tx.deleteEntriesByShard('4B0.1.0-test', 'core-single-word:e-aa-az');
+  });
+  const corruptLookup = await lookupDictionaryWithOfflineFallback('acorn', 'vi', {
+    isOnlineFn: () => false,
+    offlineEngine: corruptEngine,
+  });
+  assert.equal(corruptLookup.ok, false);
+  assert.equal(corruptLookup.lookupStatus, 'storage_error');
+  assert.equal(corruptLookup.offlineFailure?.kind, 'pack_integrity_error');
+  assert.equal(corruptLookup.offlineFailure?.affectedPackId, 'core-single-word');
+  assert.equal(corruptLookup.offlineFailure?.affectedPackName, 'Gói từ vựng cốt lõi (A–Z)');
+
+  // 13f. QuotaExceededError -> quota_exceeded
+  const quotaStorage: OfflineDictStorageAdapter = {
+    ...baseStorage,
+    getMeta: async () => {
+      throw new DOMException('QuotaExceededError: storage full', 'QuotaExceededError');
+    },
+  };
+  const quotaEngine = new OfflineDictionaryEngine({
+    storage: quotaStorage,
+    isOnlineFn: () => false,
+  });
+  const quotaRes = await lookupDictionaryWithOfflineFallback('acorn', 'vi', {
+    isOnlineFn: () => false,
+    offlineEngine: quotaEngine,
+  });
+  assert.equal(quotaRes.ok, false);
+  assert.equal(quotaRes.lookupStatus, 'storage_error');
+  assert.equal(quotaRes.offlineFailure?.kind, 'quota_exceeded');
+
+  // 13g. IndexedDB unavailable/blocked (nested Dexie-like error chain) -> indexeddb_unavailable
+  const idbUnavailableStorage: OfflineDictStorageAdapter = {
+    ...baseStorage,
+    getMeta: async () => {
+      const inner = new DOMException('The operation is insecure.', 'SecurityError');
+      const wrapped = Object.assign(new Error('DatabaseClosedError'), {
+        name: 'DatabaseClosedError',
+        inner,
+      });
+      throw wrapped;
+    },
+  };
+  const idbUnavailableEngine = new OfflineDictionaryEngine({
+    storage: idbUnavailableStorage,
+    isOnlineFn: () => false,
+  });
+  const idbRes = await lookupDictionaryWithOfflineFallback('acorn', 'vi', {
+    isOnlineFn: () => false,
+    offlineEngine: idbUnavailableEngine,
+  });
+  assert.equal(idbRes.ok, false);
+  assert.equal(idbRes.lookupStatus, 'storage_error');
+  assert.equal(idbRes.offlineFailure?.kind, 'indexeddb_unavailable');
+});
+

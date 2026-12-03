@@ -108,7 +108,16 @@ export function getPackScopeNote(pack: OfflinePackDefinition): string {
   if (pack.packId === 'extended-multiword' || pack.classificationConfidence === 'high_mixed_domain') {
     return 'Gồm danh từ ghép thông dụng, danh từ riêng và thuật ngữ khoa học/sinh học WordNet.';
   }
-  return 'Dữ liệu Clean Core (CC BY-SA 4.0) kết hợp bổ sung SkyPedia bản dùng cá nhân.';
+  return 'Dữ liệu từ điển mở kết hợp bổ sung SkyPedia bản cá nhân.';
+}
+
+export function getFriendlyPackDescription(pack: OfflinePackDefinition): string {
+  return pack.description
+    .replace(/\bClean Core\b/gi, 'từ điển mở')
+    .replace(/\bthichhoc-dict\b/gi, 'Thichhoc Dictionary')
+    .replace(/\bKOReader EN–VI\b/g, 'KOReader English–Vietnamese')
+    .replace(/\(chế độ cá nhân\)/g, '(bản cá nhân)')
+    .replace(/\(bản sử dụng cá nhân, không lưu trùng lặp\)/g, '(bản cá nhân, không lưu trùng lặp)');
 }
 
 export function resolvePackUiStatus(
@@ -221,7 +230,7 @@ export function classifyPackInstallError(
     return {
       category: 'storage',
       title: 'Lỗi bộ nhớ lưu trữ trình duyệt',
-      detail: `Không thể đọc hoặc ghi dữ liệu từ điển vào bộ nhớ cục bộ (IndexedDB).${partialNote}`,
+      detail: `Không thể đọc hoặc ghi dữ liệu từ điển vào bộ nhớ thiết bị.${partialNote}`,
       canRetry: true,
     };
   }

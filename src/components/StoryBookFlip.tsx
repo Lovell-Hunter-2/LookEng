@@ -11,6 +11,7 @@ import { PageFlip } from 'page-flip';
 import { Bookmark, Check, RotateCcw, Star, Volume2 } from 'lucide-react';
 import { ClickableEnglishText } from './ClickableEnglishText';
 import {
+  canFlipStoryStep,
   canStartMouseDragFlip,
   detectHorizontalSwipe,
   estimateReadingMinutes,
@@ -97,6 +98,7 @@ export const StoryBookFlip = React.forwardRef<StoryBookFlipHandle, StoryBookFlip
 
     const latestPageIndexRef = useRef(currentPageIndex);
     latestPageIndexRef.current = currentPageIndex;
+    const flipCooldownUntilRef = useRef(0);
 
     const [prefersReducedMotion, setPrefersReducedMotion] = useState(() =>
       typeof window !== 'undefined' && typeof window.matchMedia === 'function'
@@ -129,8 +131,8 @@ export const StoryBookFlip = React.forwardRef<StoryBookFlipHandle, StoryBookFlip
       const pageHeight = isSpread
         ? Math.max(500, Math.min(580, Math.round(pageWidth * 1.18)))
         : vw < 640
-          ? Math.max(345, Math.min(440, Math.round(vh - 385)))
-          : Math.max(430, Math.min(540, Math.round(vh * 0.56)));
+          ? Math.max(300, Math.min(420, Math.round(vh - 355)))
+          : Math.max(420, Math.min(540, Math.round(vh * 0.56)));
       return { isSpread, pageWidth, pageHeight };
     });
 
@@ -149,8 +151,8 @@ export const StoryBookFlip = React.forwardRef<StoryBookFlipHandle, StoryBookFlip
         const pageHeight = isSpread
           ? Math.max(500, Math.min(580, Math.round(pageWidth * 1.18)))
           : vw < 640
-            ? Math.max(345, Math.min(440, Math.round(vh - 385)))
-            : Math.max(430, Math.min(540, Math.round(vh * 0.56)));
+            ? Math.max(300, Math.min(420, Math.round(vh - 355)))
+            : Math.max(420, Math.min(540, Math.round(vh * 0.56)));
 
         setMetrics((prev) => {
           if (
@@ -195,6 +197,33 @@ export const StoryBookFlip = React.forwardRef<StoryBookFlipHandle, StoryBookFlip
       // eslint-disable-next-line react-hooks/exhaustive-deps
     }, [pagesSignature, metrics.isSpread, metrics.pageWidth, metrics.pageHeight]);
 
+    const triggerPageStep = useCallback(
+      (dir: 'next' | 'prev') => {
+        const pf = pageFlipRef.current;
+        if (!pf) return;
+        const now = Date.now();
+        if (now < flipCooldownUntilRef.current) return;
+        const cur = pf.getCurrentPageIndex();
+        if (!canFlipStoryStep(dir, cur, pageContainers.length, metrics.isSpread)) return;
+        flipCooldownUntilRef.current = now + (effectiveReduceMotion ? 60 : 380);
+        if (dir === 'next') {
+          if (effectiveReduceMotion) {
+            pf.turnToNextPage();
+          } else {
+            pf.flipNext('bottom' as never);
+          }
+        } else if (effectiveReduceMotion) {
+          pf.turnToPrevPage();
+        } else {
+          pf.flipPrev('bottom' as never);
+        }
+      },
+      [effectiveReduceMotion, metrics.isSpread, pageContainers.length]
+    );
+
+    const triggerPageStepRef = useRef(triggerPageStep);
+    triggerPageStepRef.current = triggerPageStep;
+
     useEffect(() => {
       const stageEl = stageRef.current;
       if (!stageEl || pageContainers.length === 0) return;
@@ -231,6 +260,7 @@ export const StoryBookFlip = React.forwardRef<StoryBookFlipHandle, StoryBookFlip
       });
 
       pf.on('flip', (e: { data?: unknown }) => {
+        flipCooldownUntilRef.current = 0;
         const nextIdx = typeof e.data === 'number' ? e.data : 0;
         latestPageIndexRef.current = nextIdx;
         onPageChangeRef.current(nextIdx, metrics.isSpread);
@@ -330,12 +360,8 @@ export const StoryBookFlip = React.forwardRef<StoryBookFlipHandle, StoryBookFlip
 
             const dir: 'next' | 'prev' = moveEvent.clientX < startClientX ? 'next' : 'prev';
             const cur = pf.getCurrentPageIndex();
-            const canGoNext = metrics.isSpread
-              ? cur + 2 < pageContainers.length
-              : cur < pageContainers.length - 1;
-            const canGoPrev = cur > 0;
 
-            if ((dir === 'next' && !canGoNext) || (dir === 'prev' && !canGoPrev)) {
+            if (!canFlipStoryStep(dir, cur, pageContainers.length, metrics.isSpread)) {
               cleanupListeners();
               return;
             }
@@ -445,20 +471,7 @@ export const StoryBookFlip = React.forwardRef<StoryBookFlipHandle, StoryBookFlip
           durationMs: Date.now() - start.time,
         });
         if (!dir) return;
-        const cur = pf.getCurrentPageIndex();
-        if (dir === 'next' && cur < pageContainers.length - 1) {
-          if (effectiveReduceMotion) {
-            pf.turnToNextPage();
-          } else {
-            pf.flipNext('bottom' as never);
-          }
-        } else if (dir === 'prev' && cur > 0) {
-          if (effectiveReduceMotion) {
-            pf.turnToPrevPage();
-          } else {
-            pf.flipPrev('bottom' as never);
-          }
-        }
+        triggerPageStepRef.current(dir);
       };
 
       const handleTouchCancel = () => {
@@ -487,28 +500,12 @@ export const StoryBookFlip = React.forwardRef<StoryBookFlipHandle, StoryBookFlip
     }, [pageContainers, metrics.isSpread, metrics.pageWidth, metrics.pageHeight, effectiveReduceMotion]);
 
     const flipNext = useCallback(() => {
-      const pf = pageFlipRef.current;
-      if (!pf) return;
-      const cur = pf.getCurrentPageIndex();
-      if (cur >= pageContainers.length - 1) return;
-      if (effectiveReduceMotion) {
-        pf.turnToNextPage();
-      } else {
-        pf.flipNext('bottom' as never);
-      }
-    }, [effectiveReduceMotion, pageContainers.length]);
+      triggerPageStep('next');
+    }, [triggerPageStep]);
 
     const flipPrev = useCallback(() => {
-      const pf = pageFlipRef.current;
-      if (!pf) return;
-      const cur = pf.getCurrentPageIndex();
-      if (cur <= 0) return;
-      if (effectiveReduceMotion) {
-        pf.turnToPrevPage();
-      } else {
-        pf.flipPrev('bottom' as never);
-      }
-    }, [effectiveReduceMotion]);
+      triggerPageStep('prev');
+    }, [triggerPageStep]);
 
     const turnToPage = useCallback(
       (pageIndex: number) => {
