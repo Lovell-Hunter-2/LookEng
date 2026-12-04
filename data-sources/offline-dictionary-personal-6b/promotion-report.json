@@ -1,0 +1,87 @@
+{
+  "phase": "6B",
+  "scope": "private_personal_use_only",
+  "publicRedistributionApproved": false,
+  "datasetVersion": "6B.1.0-personal-oewn",
+  "packVersion": "6B.1.0",
+  "rawOewnVerified": {
+    "edition": "2025+ (JSON)",
+    "path": "data-sources/open-english-wordnet/raw/english-wordnet-2025-plus-json.zip",
+    "bytes": 11298794,
+    "sha256": "8832b8fa26a14c0ba8c99bb1ef8db6f9e122a6d9193b65ca9e0ef572580fee7e",
+    "resolvedDownloadUrl": "https://en-word.net/downloads/english-wordnet-2025-plus-json.zip"
+  },
+  "baseline6A": {
+    "entriesTotal": 219660,
+    "sensesTotal": 360722,
+    "inflectionsTotal": 212543
+  },
+  "oewnPromotion": {
+    "stagedCanonicalRecordsProcessed": 162171,
+    "existing6aEntriesEnriched": 122729,
+    "newEntriesCreated": 39442,
+    "addedNewSenses": 136965,
+    "existingSensesEnriched": 75694,
+    "skippedDuplicateSenses": 0,
+    "addedInflections": 3,
+    "skippedOrphanInflections": 0
+  },
+  "promotedTotals": {
+    "entriesTotal": 259102,
+    "sensesTotal": 497687,
+    "inflectionsTotal": 212546,
+    "entryShards": 200,
+    "inflectionShards": 129,
+    "packShardsTotal": 361,
+    "fullCompressedSizeBytes": 96999033,
+    "fullUncompressedSizeBytes": 1401827864,
+    "fullEstimatedStorageSizeBytes": 2102741798
+  },
+  "packsSummary": [
+    {
+      "packId": "core-single-word",
+      "entryCount": 160843,
+      "senseCount": 375775,
+      "inflectionCount": 132841,
+      "shardCount": 216,
+      "compressedSizeBytes": 69972786,
+      "uncompressedSizeBytes": 1044367339
+    },
+    {
+      "packId": "phrasal-verbs-open",
+      "entryCount": 3279,
+      "senseCount": 9027,
+      "inflectionCount": 7204,
+      "shardCount": 7,
+      "compressedSizeBytes": 1772453,
+      "uncompressedSizeBytes": 26365777
+    },
+    {
+      "packId": "expressions-koreader",
+      "entryCount": 883,
+      "senseCount": 955,
+      "inflectionCount": 353,
+      "shardCount": 2,
+      "compressedSizeBytes": 166200,
+      "uncompressedSizeBytes": 2280279
+    },
+    {
+      "packId": "extended-multiword",
+      "entryCount": 94097,
+      "senseCount": 111930,
+      "inflectionCount": 72148,
+      "shardCount": 136,
+      "compressedSizeBytes": 25087594,
+      "uncompressedSizeBytes": 328814469
+    },
+    {
+      "packId": "full-offline-dictionary",
+      "entryCount": 259102,
+      "senseCount": 497687,
+      "inflectionCount": 212546,
+      "shardCount": 361,
+      "compressedSizeBytes": 96999033,
+      "uncompressedSizeBytes": 1401827864
+    }
+  ]
+}
