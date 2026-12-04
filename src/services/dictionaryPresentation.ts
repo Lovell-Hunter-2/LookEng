@@ -3,6 +3,7 @@ import type {
   EnExample,
   EnLookupResponse,
   EnSense,
+  SemanticRelations,
   SenseSourceProvenance,
   ViExample,
   ViLookupResponse,
@@ -37,6 +38,9 @@ export interface DisplayViSense {
   definitionEn: string | null;
   isPendingTranslation: boolean;
   examples: ViExample[];
+  synonyms: string[];
+  antonyms: string[];
+  semanticRelations?: SemanticRelations;
   labels: string[];
   isSupplemental?: boolean;
   provenance?: SenseSourceProvenance[];
@@ -62,6 +66,8 @@ export interface DisplayEnSense {
   definition: string;
   examples: EnExample[];
   synonyms: string[];
+  antonyms: string[];
+  semanticRelations?: SemanticRelations;
   labels: string[];
   isSupplemental?: boolean;
   provenance?: SenseSourceProvenance[];
@@ -128,18 +134,55 @@ export function normalizePosForDisplay(rawPos?: string | null): {
   };
 }
 
-function deduplicateStringsCaseInsensitive(items: ReadonlyArray<string | null | undefined>): string[] {
+const RAW_SYNSET_ID_RE = /^(?:oewn-)?\d{6,}-[nvars]$/i;
+
+function sanitizeRelationTerms(
+  items: ReadonlyArray<string | null | undefined>,
+  excludeLower?: string
+): string[] {
   const out: string[] = [];
   const seen = new Set<string>();
   for (const raw of items) {
     const cleaned = cleanText(raw);
-    if (!cleaned) continue;
+    if (!cleaned || RAW_SYNSET_ID_RE.test(cleaned)) continue;
     const key = cleaned.toLowerCase();
+    if (excludeLower && key === excludeLower) continue;
     if (seen.has(key)) continue;
     seen.add(key);
     out.push(cleaned);
   }
   return out;
+}
+
+function deduplicateStringsCaseInsensitive(items: ReadonlyArray<string | null | undefined>): string[] {
+  return sanitizeRelationTerms(items);
+}
+
+function mergeDisplaySemanticRelations(
+  a?: SemanticRelations,
+  b?: SemanticRelations,
+  excludeLower?: string
+): SemanticRelations | undefined {
+  if (!a && !b) return undefined;
+  const keys: ReadonlyArray<keyof SemanticRelations> = [
+    'synonyms',
+    'antonyms',
+    'hypernyms',
+    'hyponyms',
+    'meronyms',
+    'holonyms',
+    'related',
+  ];
+  const out: SemanticRelations = {};
+  let hasAny = false;
+  for (const k of keys) {
+    const merged = sanitizeRelationTerms([...(a?.[k] || []), ...(b?.[k] || [])], excludeLower);
+    if (merged.length > 0) {
+      out[k] = merged;
+      hasAny = true;
+    }
+  }
+  return hasAny ? out : undefined;
 }
 
 function deduplicateProvenanceList(
@@ -344,6 +387,15 @@ function cleanViSense(sense: ViSense & { labels?: string[] }): {
 
   const examples = deduplicateViExamples(sense.examples, 4);
   const labels = deduplicateStringsCaseInsensitive(sense.labels || []);
+  const semanticRelations = mergeDisplaySemanticRelations(sense.semanticRelations);
+  const synonyms = deduplicateStringsCaseInsensitive([
+    ...(sense.synonyms || []),
+    ...(semanticRelations?.synonyms || []),
+  ]);
+  const antonyms = deduplicateStringsCaseInsensitive([
+    ...(sense.antonyms || []),
+    ...(semanticRelations?.antonyms || []),
+  ]);
 
   if (!meaningVi && !definitionVi && !definitionEn && examples.length === 0) {
     return null;
@@ -359,6 +411,9 @@ function cleanViSense(sense: ViSense & { labels?: string[] }): {
       definitionEn,
       isPendingTranslation: Boolean(sense.isPendingTranslation) && !meaningVi && !definitionVi,
       examples,
+      synonyms,
+      antonyms,
+      ...(semanticRelations ? { semanticRelations } : {}),
       labels,
       ...(sense.isSupplemental ? { isSupplemental: true } : {}),
       ...(sense.provenance && sense.provenance.length > 0
@@ -368,9 +423,16 @@ function cleanViSense(sense: ViSense & { labels?: string[] }): {
   };
 }
 
+function getViSenseSortTier(sense: DisplayViSense): number {
+  const hasVietnamese = Boolean(sense.meaningVi || sense.definitionVi);
+  if (hasVietnamese && !sense.isSupplemental) return 0;
+  if (hasVietnamese && sense.isSupplemental) return 1;
+  return 2;
+}
+
 /**
- * Groups EN–VI senses deterministically by normalized part of speech, preserving
- * source sense order within each POS (with primary senses before supplemental),
+ * Groups EN–VI senses deterministically by normalized part of speech, prioritizing
+ * primary Vietnamese meanings -> supplemental Vietnamese meanings -> English-only fallbacks,
  * removing placeholder/empty senses, and safely deduplicating exact sense duplicates.
  */
 export function groupViSensesByPos(
@@ -402,6 +464,21 @@ export function groupViSensesByPos(
         [...existingSense.examples, ...display.examples],
         4
       );
+      existingSense.synonyms = deduplicateStringsCaseInsensitive([
+        ...existingSense.synonyms,
+        ...display.synonyms,
+      ]);
+      existingSense.antonyms = deduplicateStringsCaseInsensitive([
+        ...existingSense.antonyms,
+        ...display.antonyms,
+      ]);
+      const combinedRel = mergeDisplaySemanticRelations(
+        existingSense.semanticRelations,
+        display.semanticRelations
+      );
+      if (combinedRel) {
+        existingSense.semanticRelations = combinedRel;
+      }
       existingSense.labels = deduplicateStringsCaseInsensitive([
         ...existingSense.labels,
         ...display.labels,
@@ -437,7 +514,7 @@ export function groupViSensesByPos(
 
   const allGroups = orderedGroupKeys.map((k) => {
     const grp = groupsMap.get(k)!;
-    grp.senses.sort((a, b) => Number(Boolean(a.isSupplemental)) - Number(Boolean(b.isSupplemental)));
+    grp.senses.sort((a, b) => getViSenseSortTier(a) - getViSenseSortTier(b));
     return grp;
   });
   const limit = options?.limit;
@@ -482,10 +559,22 @@ function cleanEnSense(sense: EnSense): DisplayEnSense | null {
   const rawDef = cleanText(sense.definition);
   if (!rawDef || isPlaceholderMeaningVi(rawDef)) return null;
 
+  const semanticRelations = mergeDisplaySemanticRelations(sense.semanticRelations);
+  const synonyms = deduplicateStringsCaseInsensitive([
+    ...(sense.synonyms || []),
+    ...(semanticRelations?.synonyms || []),
+  ]);
+  const antonyms = deduplicateStringsCaseInsensitive([
+    ...(sense.antonyms || []),
+    ...(semanticRelations?.antonyms || []),
+  ]);
+
   return {
     definition: rawDef,
     examples: deduplicateEnExamples(sense.examples, 4),
-    synonyms: deduplicateStringsCaseInsensitive(sense.synonyms || []),
+    synonyms,
+    antonyms,
+    ...(semanticRelations ? { semanticRelations } : {}),
     labels: deduplicateStringsCaseInsensitive(sense.labels || []),
     ...(sense.isSupplemental ? { isSupplemental: true } : {}),
     ...(sense.provenance && sense.provenance.length > 0
@@ -528,6 +617,17 @@ export function groupEnEntriesByPos(
           ...existingSense.synonyms,
           ...cleaned.synonyms,
         ]);
+        existingSense.antonyms = deduplicateStringsCaseInsensitive([
+          ...existingSense.antonyms,
+          ...cleaned.antonyms,
+        ]);
+        const combinedRel = mergeDisplaySemanticRelations(
+          existingSense.semanticRelations,
+          cleaned.semanticRelations
+        );
+        if (combinedRel) {
+          existingSense.semanticRelations = combinedRel;
+        }
         existingSense.labels = deduplicateStringsCaseInsensitive([
           ...existingSense.labels,
           ...cleaned.labels,
@@ -620,4 +720,94 @@ export function extractDefaultDisplayMeaning(
   }
   const enGrouped = groupEnEntriesByPos(enData?.entries);
   return enGrouped.groups[0]?.senses[0]?.definition || '';
+}
+
+export interface AggregatedSemanticRelations {
+  synonyms: string[];
+  antonyms: string[];
+  hypernyms: string[];
+  hyponyms: string[];
+  meronyms: string[];
+  holonyms: string[];
+  related: string[];
+  totalCount: number;
+}
+
+/**
+ * Aggregates and deduplicates WordNet / dictionary semantic relations across
+ * response-level and sense-level data while stripping the headword itself and
+ * any malformed/raw synset identifiers.
+ */
+export function aggregateSemanticRelations(
+  enData: EnLookupResponse | null | undefined,
+  viData: ViLookupResponse | null | undefined,
+  excludeWord?: string | null
+): AggregatedSemanticRelations | null {
+  const excludeLower = cleanText(excludeWord).toLowerCase() || undefined;
+  let merged: SemanticRelations | undefined;
+
+  if (enData?.semanticRelations) {
+    merged = mergeDisplaySemanticRelations(merged, enData.semanticRelations, excludeLower);
+  }
+  if (viData?.semanticRelations) {
+    merged = mergeDisplaySemanticRelations(merged, viData.semanticRelations, excludeLower);
+  }
+
+  for (const entry of enData?.entries || []) {
+    for (const s of entry.senses || []) {
+      merged = mergeDisplaySemanticRelations(
+        merged,
+        {
+          ...(s.semanticRelations || {}),
+          synonyms: [...(s.synonyms || []), ...(s.semanticRelations?.synonyms || [])],
+          antonyms: [...(s.antonyms || []), ...(s.semanticRelations?.antonyms || [])],
+        },
+        excludeLower
+      );
+    }
+  }
+
+  for (const s of viData?.senses || []) {
+    merged = mergeDisplaySemanticRelations(
+      merged,
+      {
+        ...(s.semanticRelations || {}),
+        synonyms: [...(s.synonyms || []), ...(s.semanticRelations?.synonyms || [])],
+        antonyms: [...(s.antonyms || []), ...(s.semanticRelations?.antonyms || [])],
+      },
+      excludeLower
+    );
+  }
+
+  if (!merged) return null;
+
+  const synonyms = (merged.synonyms || []).slice(0, 12);
+  const antonyms = (merged.antonyms || []).slice(0, 10);
+  const hypernyms = (merged.hypernyms || []).slice(0, 8);
+  const hyponyms = (merged.hyponyms || []).slice(0, 10);
+  const meronyms = (merged.meronyms || []).slice(0, 8);
+  const holonyms = (merged.holonyms || []).slice(0, 8);
+  const related = (merged.related || []).slice(0, 10);
+
+  const totalCount =
+    synonyms.length +
+    antonyms.length +
+    hypernyms.length +
+    hyponyms.length +
+    meronyms.length +
+    holonyms.length +
+    related.length;
+
+  if (totalCount === 0) return null;
+
+  return {
+    synonyms,
+    antonyms,
+    hypernyms,
+    hyponyms,
+    meronyms,
+    holonyms,
+    related,
+    totalCount,
+  };
 }

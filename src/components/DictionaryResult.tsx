@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import {
   AlertTriangle,
@@ -6,6 +6,7 @@ import {
   Check,
   ChevronDown,
   ChevronUp,
+  Compass,
   Copy,
   Database,
   Languages,
@@ -26,6 +27,7 @@ import {
 } from '../services/api';
 import { playPronunciation } from '../services/audio';
 import {
+  aggregateSemanticRelations,
   buildInflectionDisplayInfo,
   buildPronunciationDisplayItems,
   extractDefaultDisplayMeaning,
@@ -37,8 +39,12 @@ import {
   OFFLINE_DICTIONARY_SETTINGS_ROUTE,
   OFFLINE_PACKS_UPDATED_EVENT,
   buildLookupDiscoverabilityModel,
+  enrichOnlineLookupWithLazyOfflineShard,
+  getOfflineDictionaryPreferences,
   getOfflineDiscoverabilityDismissed,
   lookupDictionaryWithOfflineFallback,
+  mergeEnLookupWithLocalData,
+  mergeViLookupWithLocalData,
   offlineDictionaryEngine,
   probeLocalOfflineAvailability,
   readOfflineDiscoverabilitySnapshot,
@@ -49,6 +55,7 @@ import {
   type OfflineFailureDetails,
   type OfflineFallbackLookupStatus,
 } from '../services/offlineDictionary';
+import { enhanceVietnameseLookupWithEnglishDefinitions } from '../services/smartDictionary';
 import {
   buildVocabEntryId,
   extractSaveInputFromDictionary,
@@ -56,13 +63,20 @@ import {
   toggleVocabFavorite,
   type VocabSourceRefInput,
 } from '../services/vocabFlow';
+import {
+  formatRegisterLabelVi,
+  formatSeparabilityLabelVi,
+  getEnglishCueLexicalEnrichment,
+} from '../services/englishcue/enrichment';
 import { getSuggestions } from '../services/wordIndex';
 import { useApp } from '../store/useApp';
 import type {
   AiExplainWord,
+  DetectedExpressionMatch,
   DictSource,
   DictTab,
   EnLookupResponse,
+  EnglishCueLexicalEnrichment,
   SmartInputType,
   ViLookupResponse,
 } from '../types';
@@ -163,6 +177,9 @@ export function DictionaryResult({
   const [fromOfflineDictionary, setFromOfflineDictionary] = useState(false);
   const [matchedInflection, setMatchedInflection] = useState<{ variant: string; lemma: string } | null>(null);
   const [inputType, setInputType] = useState<SmartInputType>('word');
+  const [matchedExpression, setMatchedExpression] = useState<DetectedExpressionMatch | null>(null);
+  const [lexicalEnrichment, setLexicalEnrichment] = useState<EnglishCueLexicalEnrichment | null>(null);
+  const [collocationsExpanded, setCollocationsExpanded] = useState(false);
   const [enData, setEnData] = useState<EnLookupResponse | null>(null);
   const [viData, setViData] = useState<ViLookupResponse | null>(null);
   const [errorState, setErrorState] = useState<
@@ -185,6 +202,10 @@ export function DictionaryResult({
   const [extraExamples, setExtraExamples] = useState<Array<{ en: string; vi: string }>>([]);
   const [extraExLoading, setExtraExLoading] = useState(false);
   const [viExpanded, setViExpanded] = useState(false);
+  const [semanticExpanded, setSemanticExpanded] = useState(false);
+  const [localEnrichmentMatchedCount, setLocalEnrichmentMatchedCount] = useState(0);
+  const lazyEnrichAttemptedRef = useRef<string>('');
+  const hydrationAttemptedRef = useRef<string>('');
 
   const [discoverabilitySnapshot, setDiscoverabilitySnapshot] =
     useState<OfflineDiscoverabilitySnapshot | null>(null);
@@ -245,14 +266,21 @@ export function DictionaryResult({
     setFromOfflineDictionary(false);
     setMatchedInflection(null);
     setInputType('word');
+    setMatchedExpression(null);
+    setLexicalEnrichment(null);
+    setCollocationsExpanded(false);
     setEnData(null);
     setViData(null);
     setErrorState(null);
     setAiExplanations({});
     setExtraExamples([]);
     setViExpanded(false);
+    setSemanticExpanded(false);
+    setLocalEnrichmentMatchedCount(0);
     setOfflineAvailability('unknown');
     setLookupResolution(null);
+    lazyEnrichAttemptedRef.current = '';
+    hydrationAttemptedRef.current = '';
 
     void (async () => {
       try {
@@ -292,12 +320,19 @@ export function DictionaryResult({
         setFromLocalDataset(res.fromLocalDataset);
         setFromOfflineDictionary(res.fromOfflineDictionary);
         setMatchedInflection(res.matchedInflection);
+        setLocalEnrichmentMatchedCount(res.enrichmentStats?.localEntriesMatched ?? 0);
 
         if (res.ok) {
           setEnData(res.enData);
           setViData(res.viData);
+          setMatchedExpression(res.matchedExpression ?? null);
+          const resolvedTerm = res.term || normalized;
+          setLexicalEnrichment(
+            res.lexicalEnrichment ??
+              getEnglishCueLexicalEnrichment(resolvedTerm, res.matchedInflection?.lemma)
+          );
           setLookupResolution({
-            term: res.term || normalized,
+            term: resolvedTerm,
             mode,
             status: res.lookupStatus,
             sourceLayer: res.sourceLayer,
@@ -384,39 +419,90 @@ export function DictionaryResult({
     };
   }, [lookupResolution, discoverabilitySnapshot]);
 
-  // Automatically hydrate pending offline English definitions when connectivity returns
+  // Non-blocking lazy shard enrichment when an online lookup succeeds without installed local shards
   useEffect(() => {
-    if (!isOnline || !hasPendingViTranslation) return;
-    let cancelled = false;
-    const normalized = word.trim().toLowerCase();
-    if (!normalized) return;
+    if (!lookupResolution || lookupResolution.status !== 'found') return;
+    if (lookupResolution.sourceLayer !== 'online_api' || !isOnline) return;
+    if (localEnrichmentMatchedCount > 0) return;
+    if (!getOfflineDictionaryPreferences().autoDownloadWhenOnline) return;
 
+    const attemptKey = `${lookupResolution.term}::${lookupResolution.mode}::${retryNonce}`;
+    if (lazyEnrichAttemptedRef.current === attemptKey) return;
+    lazyEnrichAttemptedRef.current = attemptKey;
+
+    let cancelled = false;
     void (async () => {
-      const res = await lookupDictionaryWithOfflineFallback(word, 'vi', {
-        cache: {
-          get: (key) => db.lookups.get(key),
-          put: (rec) => db.lookups.put(rec),
-        },
-        definitionCache: {
-          get: (key) => db.definitionTranslations.get(key),
-          put: (rec) => db.definitionTranslations.put(rec),
-        },
-        translateTextsFn: standardTranslateText,
-        lookupEnFn: lookupEnglish,
-        lookupViFn: lookupVietnamese,
-        isOnlineFn: () => true,
-        localSuggestions: getSuggestions(normalized, 6),
+      const enriched = await enrichOnlineLookupWithLazyOfflineShard({
+        term: lookupResolution.term,
+        mode: lookupResolution.mode,
+        currentEn: null,
+        currentVi: null,
       });
-      if (!cancelled && res.ok && res.viData) {
-        setViData(res.viData);
-        if (res.enData) setEnData(res.enData);
+      if (!cancelled && enriched?.matched) {
+        if (enriched.enData) {
+          const lazyEn = enriched.enData;
+          setEnData((prev) =>
+            prev
+              ? mergeEnLookupWithLocalData(prev, lazyEn, { mode: 'production' }).data
+              : lazyEn
+          );
+        }
+        if (enriched.viData) {
+          const lazyVi = enriched.viData;
+          setViData((prev) =>
+            prev
+              ? mergeViLookupWithLocalData(prev, lazyVi, { mode: 'production' }).data
+              : lazyVi
+          );
+        }
       }
     })();
 
     return () => {
       cancelled = true;
     };
-  }, [isOnline, hasPendingViTranslation, word]);
+  }, [lookupResolution, isOnline, localEnrichmentMatchedCount, retryNonce]);
+
+  // Automatically hydrate pending offline English definitions when connectivity returns (without retry loops)
+  useEffect(() => {
+    if (!isOnline || !hasPendingViTranslation || !viData) return;
+    const normalized = word.trim().toLowerCase();
+    if (!normalized) return;
+
+    const attemptKey = `${normalized}::${retryNonce}::${viData.senses.length}`;
+    if (hydrationAttemptedRef.current === attemptKey) return;
+    hydrationAttemptedRef.current = attemptKey;
+
+    let cancelled = false;
+    void (async () => {
+      const hydrated = await enhanceVietnameseLookupWithEnglishDefinitions({
+        word: normalized,
+        viData,
+        enData,
+        definitionCache: db.definitionTranslations,
+        translateTextsFn: standardTranslateText,
+        isOnline: true,
+      });
+      if (!cancelled && hydrated && hydrated.senses.length > 0) {
+        setViData(hydrated);
+        try {
+          await db.lookups.put({
+            key: `vi:${normalized}`,
+            word: normalized,
+            lang: 'vi',
+            data: hydrated,
+            cachedAt: Date.now(),
+          });
+        } catch {
+          // Non-fatal
+        }
+      }
+    })();
+
+    return () => {
+      cancelled = true;
+    };
+  }, [isOnline, hasPendingViTranslation, word, retryNonce, viData, enData]);
 
   const buildSavePayload = () => {
     const targetWord = enData?.word || viData?.word || word.trim();
@@ -818,6 +904,52 @@ export function DictionaryResult({
       })
     : null;
 
+  const resolvedEnrichment =
+    lexicalEnrichment ?? getEnglishCueLexicalEnrichment(headword, matchedInflection?.lemma);
+  const cefrBadge = matchedExpression?.level || resolvedEnrichment?.cefrLevel;
+  const separabilityBadges =
+    resolvedEnrichment?.separabilityTypes && resolvedEnrichment.separabilityTypes.length > 0
+      ? resolvedEnrichment.separabilityTypes
+      : matchedExpression?.separabilityLabel
+        ? [matchedExpression.separabilityLabel]
+        : [];
+  const registerBadges =
+    resolvedEnrichment?.registerLabels && resolvedEnrichment.registerLabels.length > 0
+      ? resolvedEnrichment.registerLabels
+      : matchedExpression?.register
+        ? [matchedExpression.register]
+        : [];
+  const baseVerbLink = matchedExpression?.baseVerb || resolvedEnrichment?.baseVerb;
+  const similarExpressions =
+    resolvedEnrichment?.similarExpressions && resolvedEnrichment.similarExpressions.length > 0
+      ? resolvedEnrichment.similarExpressions
+      : matchedExpression?.similar ?? [];
+  const semanticRelations = aggregateSemanticRelations(enData, viData, headword);
+  const topicLabels =
+    resolvedEnrichment?.topicTags && resolvedEnrichment.topicTags.length > 0
+      ? Array.from(new Set(resolvedEnrichment.topicTags.map((t) => t.topic).filter(Boolean)))
+      : matchedExpression?.topic
+        ? [matchedExpression.topic]
+        : [];
+
+  const appendEnglishCueSourceIfUsed = (sources: DictSource[]): DictSource[] => {
+    const hasEnrichment = Boolean(
+      resolvedEnrichment || matchedExpression?.sourceAttribution === 'englishcue' || matchedExpression?.sourceAttribution === 'combined'
+    );
+    if (!hasEnrichment) return sources;
+    if (sources.some((s) => s.url.includes('englishcue.app') || s.name.toLowerCase().includes('englishcue'))) {
+      return sources;
+    }
+    return [
+      ...sources,
+      {
+        name: 'EnglishCue Datasets (CC BY 4.0)',
+        url: 'https://englishcue.app/datasets',
+        license: 'CC BY 4.0',
+      },
+    ];
+  };
+
   const handleDismissLookupHint = () => {
     const next = setOfflineDiscoverabilityDismissed(true);
     setDiscoverabilityDismissed(next);
@@ -888,6 +1020,57 @@ export function DictionaryResult({
                   {form}
                 </button>
               ))}
+            </div>
+          )}
+
+          {(cefrBadge ||
+            separabilityBadges.length > 0 ||
+            registerBadges.length > 0 ||
+            topicLabels.length > 0 ||
+            (baseVerbLink && baseVerbLink !== headword.toLowerCase())) && (
+            <div
+              className="flex flex-wrap items-center gap-1.5 pt-1 text-xs"
+              data-testid="lexical-meta-row"
+            >
+              {cefrBadge && (
+                <span className="px-2 py-0.5 rounded-md bg-[var(--butter)] text-[var(--text)] font-bold">
+                  CEFR {cefrBadge}
+                </span>
+              )}
+              {separabilityBadges.map((sep) => (
+                <span
+                  key={sep}
+                  className="px-2.5 py-0.5 rounded-md bg-[var(--peach)]/70 text-[var(--text)] font-semibold"
+                >
+                  {formatSeparabilityLabelVi(sep)}
+                </span>
+              ))}
+              {registerBadges.map((reg) => (
+                <span
+                  key={reg}
+                  className="px-2.5 py-0.5 rounded-md bg-[var(--lavender)] text-[var(--text)] font-semibold"
+                >
+                  Sắc thái: {formatRegisterLabelVi(reg)}
+                </span>
+              ))}
+              {topicLabels.map((topic) => (
+                <span
+                  key={topic}
+                  className="px-2.5 py-0.5 rounded-md app-surface-2 text-[var(--text-muted)] font-medium"
+                >
+                  Chủ đề: {topic}
+                </span>
+              ))}
+              {baseVerbLink && baseVerbLink !== headword.toLowerCase() && (
+                <button
+                  type="button"
+                  onClick={() => onSearchWord(baseVerbLink)}
+                  data-testid="base-verb-link"
+                  className="px-2.5 py-0.5 rounded-md bg-[var(--sky)] hover:bg-[var(--sky-deep)] text-[var(--text)] font-semibold transition-colors"
+                >
+                  Từ gốc: <span className="underline">{baseVerbLink}</span>
+                </button>
+              )}
             </div>
           )}
         </div>
@@ -979,6 +1162,42 @@ export function DictionaryResult({
         </div>
       )}
 
+      {/* Compact EnglishCue Verb Forms strip */}
+      {resolvedEnrichment?.verbForms && (
+        <section
+          className="mt-4 p-3 rounded-[14px] app-surface-2 space-y-2"
+          data-testid="verb-forms-strip"
+        >
+          <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
+            <span className="font-bold text-[var(--text)]">
+              Các dạng động từ ({resolvedEnrichment.verbForms.verb})
+            </span>
+            <span className="text-[var(--text-muted)] font-medium">
+              {resolvedEnrichment.verbForms.irregular ? 'Bất quy tắc' : 'Hợp quy tắc'}
+              {resolvedEnrichment.verbForms.level ? ` · ${resolvedEnrichment.verbForms.level}` : ''}
+            </span>
+          </div>
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs">
+            <div className="px-2.5 py-1.5 rounded-lg bg-[var(--surface)] border border-[var(--border)]/70">
+              <span className="block text-[10px] text-[var(--text-muted)]">Ngôi 3 số ít</span>
+              <span className="font-bold break-words">{resolvedEnrichment.verbForms.thirdPerson}</span>
+            </div>
+            <div className="px-2.5 py-1.5 rounded-lg bg-[var(--surface)] border border-[var(--border)]/70">
+              <span className="block text-[10px] text-[var(--text-muted)]">Quá khứ đơn (V2)</span>
+              <span className="font-bold break-words">{resolvedEnrichment.verbForms.pastSimple}</span>
+            </div>
+            <div className="px-2.5 py-1.5 rounded-lg bg-[var(--surface)] border border-[var(--border)]/70">
+              <span className="block text-[10px] text-[var(--text-muted)]">Quá khứ phân từ (V3)</span>
+              <span className="font-bold break-words">{resolvedEnrichment.verbForms.pastParticiple}</span>
+            </div>
+            <div className="px-2.5 py-1.5 rounded-lg bg-[var(--surface)] border border-[var(--border)]/70">
+              <span className="block text-[10px] text-[var(--text-muted)]">Dạng V-ing</span>
+              <span className="font-bold break-words">{resolvedEnrichment.verbForms.ingForm}</span>
+            </div>
+          </div>
+        </section>
+      )}
+
       {/* EN-EN Result */}
       {mode === 'en' && enData && groupedEn && (
         <div className="mt-6 space-y-6">
@@ -1039,19 +1258,38 @@ export function DictionaryResult({
                             </div>
                           )}
 
-                          {sense.synonyms.length > 0 && (
-                            <div className="flex flex-wrap items-center gap-1.5 pt-1">
-                              <span className="text-xs text-[var(--text-muted)] mr-1">Đồng nghĩa:</span>
-                              {sense.synonyms.map((syn) => (
-                                <button
-                                  key={syn}
-                                  type="button"
-                                  onClick={() => onSearchWord(syn)}
-                                  className="px-2.5 py-0.5 rounded-full bg-[var(--lavender)] hover:bg-[var(--lavender-deep)] text-[var(--text)] text-xs font-semibold transition-colors"
-                                >
-                                  {syn}
-                                </button>
-                              ))}
+                          {(sense.synonyms.length > 0 || sense.antonyms.length > 0) && (
+                            <div className="space-y-1.5 pt-1">
+                              {sense.synonyms.length > 0 && (
+                                <div className="flex flex-wrap items-center gap-1.5">
+                                  <span className="text-xs text-[var(--text-muted)] mr-1">Đồng nghĩa:</span>
+                                  {sense.synonyms.slice(0, 6).map((syn) => (
+                                    <button
+                                      key={syn}
+                                      type="button"
+                                      onClick={() => onSearchWord(syn)}
+                                      className="px-2.5 py-0.5 rounded-full bg-[var(--lavender)] hover:bg-[var(--lavender-deep)] text-[var(--text)] text-xs font-semibold transition-colors"
+                                    >
+                                      {syn}
+                                    </button>
+                                  ))}
+                                </div>
+                              )}
+                              {sense.antonyms.length > 0 && (
+                                <div className="flex flex-wrap items-center gap-1.5">
+                                  <span className="text-xs text-[var(--text-muted)] mr-1">Trái nghĩa:</span>
+                                  {sense.antonyms.slice(0, 6).map((ant) => (
+                                    <button
+                                      key={ant}
+                                      type="button"
+                                      onClick={() => onSearchWord(ant)}
+                                      className="px-2.5 py-0.5 rounded-full bg-[var(--peach)]/75 hover:bg-[var(--peach)] text-[var(--text)] text-xs font-semibold transition-colors"
+                                    >
+                                      {ant}
+                                    </button>
+                                  ))}
+                                </div>
+                              )}
                             </div>
                           )}
 
@@ -1126,7 +1364,7 @@ export function DictionaryResult({
             )}
           </div>
 
-          {renderSourceFooter(enData.sources)}
+          {renderSourceFooter(appendEnglishCueSourceIfUsed(enData.sources))}
         </div>
       )}
 
@@ -1288,6 +1526,41 @@ export function DictionaryResult({
                                   ))}
                                 </div>
                               )}
+
+                              {(sense.synonyms.length > 0 || sense.antonyms.length > 0) && (
+                                <div className="space-y-1 pt-0.5">
+                                  {sense.synonyms.length > 0 && (
+                                    <div className="flex flex-wrap items-center gap-1.5">
+                                      <span className="text-xs text-[var(--text-muted)]">Đồng nghĩa:</span>
+                                      {sense.synonyms.slice(0, 4).map((syn) => (
+                                        <button
+                                          key={syn}
+                                          type="button"
+                                          onClick={() => onSearchWord(syn)}
+                                          className="px-2 py-0.5 rounded-full bg-[var(--lavender)] hover:bg-[var(--lavender-deep)] text-[var(--text)] text-xs font-semibold transition-colors"
+                                        >
+                                          {syn}
+                                        </button>
+                                      ))}
+                                    </div>
+                                  )}
+                                  {sense.antonyms.length > 0 && (
+                                    <div className="flex flex-wrap items-center gap-1.5">
+                                      <span className="text-xs text-[var(--text-muted)]">Trái nghĩa:</span>
+                                      {sense.antonyms.slice(0, 4).map((ant) => (
+                                        <button
+                                          key={ant}
+                                          type="button"
+                                          onClick={() => onSearchWord(ant)}
+                                          className="px-2 py-0.5 rounded-full bg-[var(--peach)]/75 hover:bg-[var(--peach)] text-[var(--text)] text-xs font-semibold transition-colors"
+                                        >
+                                          {ant}
+                                        </button>
+                                      ))}
+                                    </div>
+                                  )}
+                                </div>
+                              )}
                             </div>
                           </div>
                         </li>
@@ -1378,7 +1651,314 @@ export function DictionaryResult({
             </div>
           )}
 
-          {renderSourceFooter(viData.sources)}
+          {renderSourceFooter(appendEnglishCueSourceIfUsed(viData.sources))}
+        </div>
+      )}
+
+      {/* Compact, Expandable WordNet Semantic Discovery Panel */}
+      {semanticRelations && semanticRelations.totalCount > 0 && (
+        <section
+          className="mt-5 pt-4 border-t border-[var(--border)] space-y-3"
+          data-testid="semantic-discovery-panel"
+        >
+          <button
+            type="button"
+            data-testid="semantic-discovery-toggle"
+            aria-expanded={semanticExpanded}
+            onClick={() => setSemanticExpanded((prev) => !prev)}
+            className="w-full flex items-center justify-between gap-3 p-3 rounded-[14px] app-surface-2 hover:bg-[var(--border)]/50 text-left transition-colors"
+          >
+            <div className="flex items-center gap-2.5 min-w-0">
+              <div className="w-8 h-8 rounded-[10px] bg-[var(--sky)] text-[var(--text)] flex items-center justify-center shrink-0">
+                <Compass className="w-4 h-4" strokeWidth={1.75} />
+              </div>
+              <div className="min-w-0">
+                <p className="font-display font-bold text-sm text-[var(--text)] truncate">
+                  Liên kết từ vựng
+                </p>
+                <p className="text-xs text-[var(--text-muted)] truncate">
+                  {[
+                    semanticRelations.synonyms.length > 0
+                      ? `${semanticRelations.synonyms.length} đồng nghĩa`
+                      : null,
+                    semanticRelations.antonyms.length > 0
+                      ? `${semanticRelations.antonyms.length} trái nghĩa`
+                      : null,
+                    semanticRelations.hypernyms.length + semanticRelations.hyponyms.length > 0
+                      ? `${semanticRelations.hypernyms.length + semanticRelations.hyponyms.length} phân cấp nghĩa`
+                      : null,
+                    semanticRelations.meronyms.length +
+                      semanticRelations.holonyms.length +
+                      semanticRelations.related.length >
+                    0
+                      ? `${
+                          semanticRelations.meronyms.length +
+                          semanticRelations.holonyms.length +
+                          semanticRelations.related.length
+                        } từ liên quan`
+                      : null,
+                  ]
+                    .filter(Boolean)
+                    .join(' · ')}{' '}
+                  · Open English WordNet
+                </p>
+              </div>
+            </div>
+            <span className="inline-flex items-center gap-1 text-xs font-bold text-[var(--text)] shrink-0">
+              <span>{semanticExpanded ? 'Thu gọn' : 'Khám phá'}</span>
+              {semanticExpanded ? (
+                <ChevronUp className="w-4 h-4" strokeWidth={2} />
+              ) : (
+                <ChevronDown className="w-4 h-4" strokeWidth={2} />
+              )}
+            </span>
+          </button>
+
+          {semanticExpanded && (
+            <div className="space-y-3 p-3.5 rounded-[14px] bg-[var(--surface-2)]/65 border border-[var(--border)]/70">
+              {[
+                {
+                  key: 'synonyms',
+                  label: 'Đồng nghĩa',
+                  items: semanticRelations.synonyms,
+                  chipClass: 'bg-[var(--lavender)] hover:bg-[var(--lavender-deep)]',
+                },
+                {
+                  key: 'antonyms',
+                  label: 'Trái nghĩa',
+                  items: semanticRelations.antonyms,
+                  chipClass: 'bg-[var(--peach)]/75 hover:bg-[var(--peach)]',
+                },
+                {
+                  key: 'hypernyms',
+                  label: 'Nghĩa rộng hơn',
+                  items: semanticRelations.hypernyms,
+                  chipClass: 'bg-[var(--sky)] hover:bg-[var(--sky-deep)]',
+                },
+                {
+                  key: 'hyponyms',
+                  label: 'Nghĩa hẹp hơn',
+                  items: semanticRelations.hyponyms,
+                  chipClass: 'bg-[var(--matcha)]/80 hover:bg-[var(--matcha)]',
+                },
+                {
+                  key: 'meronyms',
+                  label: 'Bộ phận / Thành phần',
+                  items: semanticRelations.meronyms,
+                  chipClass: 'bg-[var(--butter)]/80 hover:bg-[var(--butter)]',
+                },
+                {
+                  key: 'holonyms',
+                  label: 'Thuộc toàn thể',
+                  items: semanticRelations.holonyms,
+                  chipClass: 'bg-[var(--butter)]/80 hover:bg-[var(--butter)]',
+                },
+                {
+                  key: 'related',
+                  label: 'Từ phái sinh & liên quan',
+                  items: semanticRelations.related,
+                  chipClass: 'app-surface-2 hover:bg-[var(--border)]/70',
+                },
+              ]
+                .filter((group) => group.items.length > 0)
+                .map((group) => (
+                  <div key={group.key} className="space-y-1.5" data-semantic-group={group.key}>
+                    <p className="text-xs font-bold text-[var(--text-muted)]">{group.label}</p>
+                    <div className="flex flex-wrap gap-1.5">
+                      {group.items.map((relWord) => (
+                        <button
+                          key={`${group.key}-${relWord}`}
+                          type="button"
+                          onClick={() => onSearchWord(relWord)}
+                          className={`px-2.5 py-1 rounded-full text-xs font-semibold text-[var(--text)] transition-colors ${group.chipClass}`}
+                        >
+                          {relWord}
+                        </button>
+                      ))}
+                    </div>
+                  </div>
+                ))}
+            </div>
+          )}
+        </section>
+      )}
+
+      {/* Rich EnglishCue Lexical Enrichment Panels (Similar idioms, Collocations, Confused Words) */}
+      {(similarExpressions.length > 0 ||
+        resolvedEnrichment?.collocations ||
+        (resolvedEnrichment?.confusedWordGroups && resolvedEnrichment.confusedWordGroups.length > 0)) && (
+        <div className="mt-6 pt-5 border-t border-[var(--border)] space-y-5" data-testid="englishcue-enrichment-panels">
+          {similarExpressions.length > 0 && (
+            <section className="space-y-2" data-testid="similar-expressions-panel">
+              <h3 className="font-display font-bold text-sm text-[var(--text)]">
+                Cách diễn đạt tương đồng
+              </h3>
+              <div className="flex flex-wrap gap-2">
+                {similarExpressions.map((sim) => (
+                  <button
+                    key={sim}
+                    type="button"
+                    onClick={() => onSearchWord(sim)}
+                    className="px-3 py-1 rounded-full bg-[var(--lavender)] hover:bg-[var(--lavender-deep)] text-[var(--text)] text-xs font-semibold transition-colors"
+                  >
+                    {sim}
+                  </button>
+                ))}
+              </div>
+            </section>
+          )}
+
+          {resolvedEnrichment?.collocations && resolvedEnrichment.collocations.groups.length > 0 && (
+            <section className="space-y-3" data-testid="collocations-panel">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <h3 className="font-display font-bold text-sm text-[var(--text)]">
+                  Cụm từ kết hợp phổ biến với &ldquo;{resolvedEnrichment.collocations.headword}&rdquo; (Collocations)
+                </h3>
+                <span className="text-xs text-[var(--text-muted)]">
+                  {resolvedEnrichment.collocations.kind}
+                </span>
+              </div>
+
+              <div className="space-y-3">
+                {(collocationsExpanded
+                  ? resolvedEnrichment.collocations.groups
+                  : resolvedEnrichment.collocations.groups.slice(0, 2)
+                ).map((group) => (
+                  <div
+                    key={group.group}
+                    className="p-3.5 rounded-[14px] app-surface-2 space-y-2.5"
+                  >
+                    <p className="text-xs font-bold uppercase tracking-wide text-[var(--text-muted)]">
+                      Nhóm nghĩa: {group.group}
+                    </p>
+                    <ul className="space-y-2">
+                      {group.items.map((item) => (
+                        <li
+                          key={item.id}
+                          className="pb-2 border-b border-[var(--border)]/50 last:border-b-0 last:pb-0 space-y-1"
+                        >
+                          <div className="flex flex-wrap items-center gap-2">
+                            <button
+                              type="button"
+                              onClick={() => onSearchWord(item.collocation)}
+                              className="text-sm font-bold text-[var(--text)] underline hover:opacity-80 text-left break-words"
+                            >
+                              {item.collocation}
+                            </button>
+                            {item.level && (
+                              <span className="px-1.5 py-0.5 rounded bg-[var(--butter)] text-[var(--text)] text-[10px] font-bold">
+                                {item.level}
+                              </span>
+                            )}
+                          </div>
+                          {item.meaning && (
+                            <p className="text-xs text-[var(--text)] break-words">{item.meaning}</p>
+                          )}
+                          {item.example && (
+                            <p className="text-xs italic text-[var(--text-muted)] break-words">
+                              &ldquo;{item.example}&rdquo;
+                            </p>
+                          )}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                ))}
+              </div>
+
+              {resolvedEnrichment.collocations.groups.length > 2 && (
+                <button
+                  type="button"
+                  onClick={() => setCollocationsExpanded((prev) => !prev)}
+                  className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full app-surface-2 hover:bg-[var(--border)]/60 text-xs font-bold text-[var(--text)] transition-colors"
+                >
+                  {collocationsExpanded ? (
+                    <>
+                      <ChevronUp className="w-3.5 h-3.5" strokeWidth={2} />
+                      <span>Thu gọn nhóm collocations</span>
+                    </>
+                  ) : (
+                    <>
+                      <ChevronDown className="w-3.5 h-3.5" strokeWidth={2} />
+                      <span>
+                        Xem thêm {resolvedEnrichment.collocations.groups.length - 2} nhóm collocations
+                      </span>
+                    </>
+                  )}
+                </button>
+              )}
+            </section>
+          )}
+
+          {resolvedEnrichment?.confusedWordGroups &&
+            resolvedEnrichment.confusedWordGroups.length > 0 && (
+              <section className="space-y-3" data-testid="confused-words-panel">
+                <h3 className="font-display font-bold text-sm text-[var(--text)]">
+                  Cặp từ dễ nhầm lẫn (Commonly Confused Words)
+                </h3>
+                <div className="space-y-3">
+                  {resolvedEnrichment.confusedWordGroups.map((grp) => (
+                    <div
+                      key={grp.pair}
+                      className="p-3.5 rounded-[14px] bg-[var(--peach)]/18 border border-[var(--border)] space-y-2.5"
+                    >
+                      <div className="flex flex-wrap items-center justify-between gap-2">
+                        <p className="font-bold text-sm text-[var(--text)]">{grp.pair}</p>
+                        {grp.level && (
+                          <span className="px-2 py-0.5 rounded bg-[var(--butter)] text-[var(--text)] text-[10px] font-bold">
+                            CEFR {grp.level}
+                          </span>
+                        )}
+                      </div>
+
+                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                        {grp.words.map((w) => {
+                          const isCurrent = w.normalizedWord === headword.toLowerCase();
+                          return (
+                            <div
+                              key={w.id}
+                              className={`p-2.5 rounded-[12px] border space-y-1 ${
+                                isCurrent
+                                  ? 'bg-[var(--surface)] border-[var(--matcha-deep)]'
+                                  : 'bg-[var(--surface)]/80 border-[var(--border)]'
+                              }`}
+                            >
+                              <div className="flex flex-wrap items-center gap-1.5">
+                                <button
+                                  type="button"
+                                  onClick={() => onSearchWord(w.word)}
+                                  className="text-sm font-bold text-[var(--text)] underline hover:opacity-80"
+                                >
+                                  {w.word}
+                                </button>
+                                {w.partOfSpeech && (
+                                  <span className="text-[11px] font-medium text-[var(--text-muted)]">
+                                    ({w.partOfSpeech})
+                                  </span>
+                                )}
+                              </div>
+                              <p className="text-xs text-[var(--text)] break-words">{w.meaning}</p>
+                              {w.example && (
+                                <p className="text-xs italic text-[var(--text-muted)] break-words">
+                                  &ldquo;{w.example}&rdquo;
+                                </p>
+                              )}
+                            </div>
+                          );
+                        })}
+                      </div>
+
+                      {grp.tip && (
+                        <div className="p-2.5 rounded-[10px] bg-[var(--butter)]/45 text-xs text-[var(--text)] leading-relaxed">
+                          <span className="font-bold mr-1">Mẹo ghi nhớ:</span>
+                          {grp.tip}
+                        </div>
+                      )}
+                    </div>
+                  ))}
+                </div>
+              </section>
+            )}
         </div>
       )}
 

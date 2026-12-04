@@ -1,4 +1,10 @@
-export type OfflineSourceRepoKey = 'koreader-en-vi' | 'thichhoc-dict' | 'skypediacode-en-vi';
+export type OfflineSourceRepoKey =
+  | 'koreader-en-vi'
+  | 'thichhoc-dict'
+  | 'skypediacode-en-vi'
+  | 'englishcue'
+  | 'open-english-wordnet'
+  | 'slanglane';
 
 export type OfflineCanonicalPos =
   | 'noun'
@@ -101,6 +107,16 @@ export interface OfflineSourceRef {
   sourceIds?: Record<string, unknown>;
 }
 
+export interface OfflineSemanticRelations {
+  synonyms?: string[];
+  antonyms?: string[];
+  hypernyms?: string[];
+  hyponyms?: string[];
+  meronyms?: string[];
+  holonyms?: string[];
+  related?: string[];
+}
+
 export interface OfflineCanonicalSense {
   id: string;
   meaningVi: string;
@@ -117,6 +133,19 @@ export interface OfflineCanonicalSense {
   isSelfEchoMeaning: boolean;
   isIsolatedOutlier: boolean;
   isSupplemental?: boolean;
+  semanticRelations?: OfflineSemanticRelations;
+  labels?: string[];
+  slangMeta?: {
+    category: string;
+    register: string;
+    maturity: 'general' | 'mature';
+    safetyTier: 'sfw' | 'informal' | 'vulgar' | 'offensive' | 'mature';
+    regions: string[];
+    suitableForDefaultLearningList: boolean;
+    releaseId?: string;
+    checkedAt?: string;
+    canonicalUrl?: string;
+  };
 }
 
 export interface OfflineCanonicalEntry {

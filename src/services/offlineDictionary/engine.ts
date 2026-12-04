@@ -1531,7 +1531,8 @@ export class OfflineDictionaryEngine {
         };
       }
 
-      // Preserve exact query case preference first if caller typed uppercase (e.g. "Bush" vs "bush")
+      // Preserve exact query case preference first if caller typed uppercase (e.g. "Bush" vs "bush"),
+      // and ensure lowercase queries surface common lexical entries ahead of proper nouns.
       const hasExplicitUppercase = trimmedRaw !== normalizedQuery;
       const sortedEntries: OfflineCanonicalEntry[] = [...entries]
         .map(({ pk: _pk, datasetVersion: _dv, shardId: _sid, ...canonical }) => canonical)
@@ -1540,10 +1541,17 @@ export class OfflineDictionaryEngine {
             const aExact = a.headword === trimmedRaw || a.displayForms.includes(trimmedRaw) ? 0 : 1;
             const bExact = b.headword === trimmedRaw || b.displayForms.includes(trimmedRaw) ? 0 : 1;
             if (aExact !== bExact) return aExact - bExact;
+            const aProper = a.partOfSpeech === 'proper_noun' ? 0 : 1;
+            const bProper = b.partOfSpeech === 'proper_noun' ? 0 : 1;
+            if (aProper !== bProper) return aProper - bProper;
+          } else {
+            const aLowerExact = a.headword === normalizedQuery ? 0 : 1;
+            const bLowerExact = b.headword === normalizedQuery ? 0 : 1;
+            if (aLowerExact !== bLowerExact) return aLowerExact - bLowerExact;
+            const aCommon = a.partOfSpeech === 'proper_noun' ? 1 : 0;
+            const bCommon = b.partOfSpeech === 'proper_noun' ? 1 : 0;
+            if (aCommon !== bCommon) return aCommon - bCommon;
           }
-          const aProper = a.partOfSpeech === 'proper_noun' ? 0 : 1;
-          const bProper = b.partOfSpeech === 'proper_noun' ? 0 : 1;
-          if (hasExplicitUppercase && aProper !== bProper) return aProper - bProper;
           if (a.headword !== b.headword) return a.headword < b.headword ? -1 : 1;
           return (a.partOfSpeech ?? '') < (b.partOfSpeech ?? '') ? -1 : 1;
         });

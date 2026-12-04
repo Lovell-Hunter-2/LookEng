@@ -3,13 +3,26 @@ import { PHRASES_LIBRARY } from '../data/phrases';
 import { SHADOWING_SCRIPTS } from '../data/shadowing';
 import { STATIC_STORIES } from '../data/stories';
 import { IRREGULAR_VERBS } from '../data/vocab';
+import {
+  formatRegisterLabelVi,
+  formatSeparabilityLabelVi,
+  getEnglishCueCollocationPhrases,
+  getEnglishCueIdioms,
+  getEnglishCueLexicalEnrichment,
+  getEnglishCuePhrasalVerbs,
+  getEnglishCueTopicPhrases,
+  getEnglishCueVerbFormArray,
+  normalizeEnglishCueCefrLevel,
+} from './englishcue/enrichment';
 import type {
   DetectedExpressionMatch,
+  DetectedExpressionSense,
   DictSource,
   DictTab,
   EnEntry,
   EnLookupResponse,
   EnSense,
+  EnglishCueLexicalEnrichment,
   InputDetectionResult,
   PhraseEntry,
   SmartInputType,
@@ -57,6 +70,7 @@ export interface SmartLookupResult {
   matchedExpression: DetectedExpressionMatch | null;
   enData: EnLookupResponse | null;
   viData: ViLookupResponse | null;
+  lexicalEnrichment?: EnglishCueLexicalEnrichment | null;
   reason?: 'not_found' | 'offline' | 'unavailable';
   suggestions?: string[];
 }
@@ -87,6 +101,12 @@ const LOCAL_DATASET_SOURCE: DictSource = {
   name: 'LookEng Offline Expressions',
   url: 'https://lookeng.local',
   license: 'LookEng Curated Dataset',
+};
+
+const ENGLISHCUE_DICT_SOURCE: DictSource = {
+  name: 'EnglishCue Datasets',
+  url: 'https://englishcue.app/datasets',
+  license: 'CC BY 4.0',
 };
 
 const SENTENCE_STARTER_PRONOUNS = new Set([
@@ -531,18 +551,75 @@ interface CompiledExpression {
   canonicalForms: Set<string>;
 }
 
+function normalizeSenseKey(raw?: string): string {
+  return (raw || '')
+    .normalize('NFC')
+    .replace(/[’‘]/g, "'")
+    .replace(/\s+/g, ' ')
+    .trim()
+    .toLowerCase()
+    .replace(/[.;,!]+$/g, '');
+}
+
+function appendUniqueExpressionSenses(
+  existing: CompiledExpression,
+  incoming: DetectedExpressionSense[]
+): void {
+  const current = existing.match.senses ? [...existing.match.senses] : [];
+  const seenEn = new Set(
+    current.map((s) => normalizeSenseKey(s.meaningEn)).filter(Boolean)
+  );
+  const seenVi = new Set(
+    current.map((s) => normalizeSenseKey(s.meaningVi)).filter(Boolean)
+  );
+  for (const s of incoming) {
+    const enKey = normalizeSenseKey(s.meaningEn);
+    const viKey = normalizeSenseKey(s.meaningVi);
+    if (enKey && seenEn.has(enKey)) continue;
+    if (!enKey && viKey && seenVi.has(viKey)) continue;
+    if (enKey) seenEn.add(enKey);
+    if (viKey) seenVi.add(viKey);
+    current.push(s);
+  }
+  existing.match.senses = current;
+  existing.match.sourceAttribution =
+    existing.match.sourceAttribution === 'local' ? 'combined' : existing.match.sourceAttribution;
+}
+
 const COMPILED_EXPRESSIONS: CompiledExpression[] = (() => {
   const list: CompiledExpression[] = [];
-  const seenTerms = new Set<string>();
+  const byCanonical = new Map<string, CompiledExpression>();
+
+  const registerItem = (canonical: string, item: CompiledExpression) => {
+    byCanonical.set(canonical, item);
+    list.push(item);
+  };
 
   // 1. Curated 300 Phrases & Collocations Library (highest priority offline entries)
   for (const entry of PHRASES_LIBRARY) {
     const canonical = normalizeLookupSpacing(entry.phrase);
-    if (!canonical || seenTerms.has(canonical)) continue;
-    seenTerms.add(canonical);
+    if (!canonical || byCanonical.has(canonical)) continue;
 
     const { bodyPattern, canonicalForms } = buildPhraseEntryRegexStrings(entry);
-    list.push({
+    const firstSense: DetectedExpressionSense = {
+      id: entry.id,
+      level: entry.level,
+      meaningVi: entry.meaningVi,
+      meaningEn: entry.definitionEn,
+      ipa: entry.ipa,
+      synonyms: entry.synonyms,
+      topic: entry.topic,
+      partOfSpeech: entry.partOfSpeech,
+      separable: entry.separable,
+      transitivity: entry.transitivity,
+      patterns: entry.patterns,
+      example: {
+        en: entry.exampleEn,
+        vi: entry.exampleVi,
+      },
+      source: 'local',
+    };
+    registerItem(canonical, {
       match: {
         id: entry.id,
         kind: mapPhraseTypeToKind(entry.type),
@@ -557,11 +634,14 @@ const COMPILED_EXPRESSIONS: CompiledExpression[] = (() => {
         partOfSpeech: entry.partOfSpeech,
         separable: entry.separable,
         transitivity: entry.transitivity,
+        baseVerb: entry.type === 'phrasal verb' ? canonical.split(' ')[0] : undefined,
         patterns: entry.patterns,
         example: {
           en: entry.exampleEn,
           vi: entry.exampleVi,
         },
+        senses: [firstSense],
+        sourceAttribution: 'local',
       },
       regex: new RegExp(`\\b${bodyPattern}\\b`, 'gi'),
       exactRegex: new RegExp(`^${bodyPattern}$`, 'i'),
@@ -572,11 +652,17 @@ const COMPILED_EXPRESSIONS: CompiledExpression[] = (() => {
   // 2. Existing Curated English Idioms
   for (const item of EN_IDIOMS) {
     const canonical = normalizeLookupSpacing(item.text);
-    if (!canonical || seenTerms.has(canonical)) continue;
-    seenTerms.add(canonical);
+    if (!canonical || byCanonical.has(canonical)) continue;
 
     const bodyPattern = buildIdiomPattern(item.text);
-    list.push({
+    const firstSense: DetectedExpressionSense = {
+      id: item.id,
+      meaningVi: item.meaning,
+      literal: item.literal,
+      example: item.example,
+      source: 'local',
+    };
+    registerItem(canonical, {
       match: {
         id: item.id,
         kind: 'idiom',
@@ -585,6 +671,8 @@ const COMPILED_EXPRESSIONS: CompiledExpression[] = (() => {
         meaningVi: item.meaning,
         literal: item.literal,
         example: item.example,
+        senses: [firstSense],
+        sourceAttribution: 'local',
       },
       regex: new RegExp(`\\b${bodyPattern}\\b`, 'gi'),
       exactRegex: new RegExp(`^${bodyPattern}$`, 'i'),
@@ -595,8 +683,7 @@ const COMPILED_EXPRESSIONS: CompiledExpression[] = (() => {
   // 3. Remaining Legacy Phrasal Verbs (if any not already in PHRASES_LIBRARY)
   for (const pv of PHRASAL_VERBS) {
     const canonical = normalizeLookupSpacing(pv.text);
-    if (!canonical || seenTerms.has(canonical)) continue;
-    seenTerms.add(canonical);
+    if (!canonical || byCanonical.has(canonical)) continue;
 
     const particles = canonical.split(' ').slice(1).join(' ');
     const forms = new Set([canonical]);
@@ -604,7 +691,17 @@ const COMPILED_EXPRESSIONS: CompiledExpression[] = (() => {
       forms.add(`${vf.toLowerCase()} ${particles}`);
     }
     const bodyPattern = buildPhrasalVerbPattern(pv.text, pv.verbForms, pv.separable);
-    list.push({
+    const firstSense: DetectedExpressionSense = {
+      id: pv.id,
+      meaningVi: pv.meaningVi,
+      meaningEn: pv.meaningEn,
+      ipa: pv.ipa,
+      synonyms: pv.synonyms,
+      separable: pv.separable,
+      example: pv.example,
+      source: 'local',
+    };
+    registerItem(canonical, {
       match: {
         id: pv.id,
         kind: 'phrasalVerb',
@@ -615,11 +712,247 @@ const COMPILED_EXPRESSIONS: CompiledExpression[] = (() => {
         ipa: pv.ipa,
         synonyms: pv.synonyms,
         separable: pv.separable,
+        baseVerb: canonical.split(' ')[0],
         example: pv.example,
+        senses: [firstSense],
+        sourceAttribution: 'local',
       },
       regex: new RegExp(`\\b${bodyPattern}\\b`, 'gi'),
       exactRegex: new RegExp(`^${bodyPattern}$`, 'i'),
       canonicalForms: forms,
+    });
+  }
+
+  // 4. EnglishCue Phrasal Verbs (multi-sense, preserves all senses & separability)
+  for (const pv of getEnglishCuePhrasalVerbs()) {
+    const canonical = normalizeLookupSpacing(pv.phrasalVerb);
+    if (!canonical) continue;
+
+    const ecSenses: DetectedExpressionSense[] = pv.senses.map((s) => ({
+      id: s.id,
+      level: normalizeEnglishCueCefrLevel(s.level),
+      meaningVi: '',
+      meaningEn: s.meaning,
+      synonyms: s.synonyms,
+      partOfSpeech: 'phrasal verb',
+      separable: s.type === 'separable',
+      transitivity: s.type === 'intransitive' ? 'intransitive' : 'transitive',
+      separabilityLabel: s.type,
+      example: s.example ? { en: s.example, vi: '' } : undefined,
+      source: 'englishcue',
+    }));
+
+    const existing = byCanonical.get(canonical);
+    if (existing) {
+      appendUniqueExpressionSenses(existing, ecSenses);
+      if (!existing.match.baseVerb) existing.match.baseVerb = pv.baseVerb;
+      if (!existing.match.separabilityLabel && pv.senses[0]?.type) {
+        existing.match.separabilityLabel = pv.senses[0].type;
+      }
+      if (!existing.match.level) existing.match.level = ecSenses[0]?.level;
+      continue;
+    }
+
+    const verbForms = getEnglishCueVerbFormArray(pv.baseVerb);
+    const particles = canonical.split(' ').slice(1).join(' ');
+    const forms = new Set([canonical]);
+    for (const vf of verbForms) {
+      forms.add(`${vf} ${particles}`);
+    }
+    const anySeparable = pv.senses.some((s) => s.type === 'separable');
+    const bodyPattern = buildPhrasalVerbPattern(pv.phrasalVerb, verbForms, anySeparable);
+    const first = ecSenses[0];
+    registerItem(canonical, {
+      match: {
+        id: first.id,
+        kind: 'phrasalVerb',
+        term: pv.phrasalVerb,
+        matchedText: pv.phrasalVerb,
+        meaningVi: '',
+        meaningEn: first.meaningEn,
+        synonyms: Array.from(new Set(pv.senses.flatMap((s) => s.synonyms))),
+        level: first.level,
+        partOfSpeech: 'phrasal verb',
+        separable: anySeparable,
+        transitivity: first.transitivity,
+        separabilityLabel: first.separabilityLabel,
+        baseVerb: pv.baseVerb,
+        example: first.example,
+        senses: ecSenses,
+        sourceAttribution: 'englishcue',
+      },
+      regex: new RegExp(`\\b${bodyPattern}\\b`, 'gi'),
+      exactRegex: new RegExp(`^${bodyPattern}$`, 'i'),
+      canonicalForms: forms,
+    });
+  }
+
+  // 5. EnglishCue Idioms (preserves register, topic, similar)
+  for (const idm of getEnglishCueIdioms()) {
+    const canonical = normalizeLookupSpacing(idm.idiom);
+    if (!canonical) continue;
+
+    const ecSenses: DetectedExpressionSense[] = idm.senses.map((s) => ({
+      id: s.id,
+      level: normalizeEnglishCueCefrLevel(s.level),
+      meaningVi: '',
+      meaningEn: s.meaning,
+      register: s.register,
+      topic: s.topic,
+      similar: s.similar,
+      example: s.example ? { en: s.example, vi: '' } : undefined,
+      source: 'englishcue',
+    }));
+
+    const existing = byCanonical.get(canonical);
+    if (existing) {
+      appendUniqueExpressionSenses(existing, ecSenses);
+      if (!existing.match.register) existing.match.register = ecSenses[0]?.register;
+      if (!existing.match.similar?.length && ecSenses[0]?.similar?.length) {
+        existing.match.similar = ecSenses[0].similar;
+      }
+      if (!existing.match.topic && ecSenses[0]?.topic) existing.match.topic = ecSenses[0].topic;
+      if (!existing.match.level) existing.match.level = ecSenses[0]?.level;
+      continue;
+    }
+
+    const bodyPattern = buildIdiomPattern(idm.idiom);
+    const first = ecSenses[0];
+    registerItem(canonical, {
+      match: {
+        id: first.id,
+        kind: 'idiom',
+        term: idm.idiom,
+        matchedText: idm.idiom,
+        meaningVi: '',
+        meaningEn: first.meaningEn,
+        level: first.level,
+        topic: first.topic,
+        register: first.register,
+        similar: first.similar,
+        example: first.example,
+        senses: ecSenses,
+        sourceAttribution: 'englishcue',
+      },
+      regex: new RegExp(`\\b${bodyPattern}\\b`, 'gi'),
+      exactRegex: new RegExp(`^${bodyPattern}$`, 'i'),
+      canonicalForms: new Set([canonical]),
+    });
+  }
+
+  // 6. EnglishCue Collocation Phrases
+  for (const col of getEnglishCueCollocationPhrases()) {
+    const canonical = normalizeLookupSpacing(col.collocation);
+    if (!canonical) continue;
+
+    const ecSenses: DetectedExpressionSense[] = col.senses.map((s) => ({
+      id: s.id,
+      level: normalizeEnglishCueCefrLevel(s.level),
+      meaningVi: '',
+      meaningEn: s.meaning,
+      group: s.group,
+      partOfSpeech: col.kind,
+      example: s.example ? { en: s.example, vi: '' } : undefined,
+      source: 'englishcue',
+    }));
+
+    const existing = byCanonical.get(canonical);
+    if (existing) {
+      appendUniqueExpressionSenses(existing, ecSenses);
+      if (!existing.match.baseVerb && col.headword) {
+        existing.match.baseVerb = normalizeLookupSpacing(col.headword);
+      }
+      continue;
+    }
+
+    const headwordForms = getEnglishCueVerbFormArray(col.headword);
+    const bodyPattern = buildIdiomPattern(col.collocation, headwordForms);
+    const tokens = canonical.split(' ');
+    const rest = tokens.slice(1).join(' ');
+    const forms = new Set([canonical]);
+    for (const hf of headwordForms) {
+      if (rest) forms.add(`${hf} ${rest}`);
+    }
+
+    const first = ecSenses[0];
+    registerItem(canonical, {
+      match: {
+        id: first.id,
+        kind: 'collocation',
+        term: col.collocation,
+        matchedText: col.collocation,
+        meaningVi: '',
+        meaningEn: first.meaningEn,
+        level: first.level,
+        partOfSpeech: col.kind,
+        example: first.example,
+        senses: ecSenses,
+        sourceAttribution: 'englishcue',
+      },
+      regex: new RegExp(`\\b${bodyPattern}\\b`, 'gi'),
+      exactRegex: new RegExp(`^${bodyPattern}$`, 'i'),
+      canonicalForms: forms,
+    });
+  }
+
+  // 7. EnglishCue Topic Multi-Word Phrases & Expressions (kept strictly separated from single-word lists)
+  for (const tp of getEnglishCueTopicPhrases()) {
+    const canonical = normalizeLookupSpacing(tp.phrase);
+    if (!canonical) continue;
+
+    const posLower = (tp.partOfSpeech || '').toLowerCase();
+    const mappedKind: DetectedExpressionMatch['kind'] =
+      posLower === 'phrasal verb'
+        ? 'phrasalVerb'
+        : posLower === 'idiom'
+        ? 'idiom'
+        : posLower === 'expression' || posLower === 'phrase'
+        ? 'expression'
+        : 'phrase';
+
+    const ecSenses: DetectedExpressionSense[] = tp.senses.map((s) => ({
+      id: s.id,
+      level: normalizeEnglishCueCefrLevel(s.level),
+      meaningVi: '',
+      meaningEn: s.meaning,
+      topic: s.topic,
+      partOfSpeech: s.partOfSpeech,
+      example: s.example ? { en: s.example, vi: '' } : undefined,
+      source: 'englishcue',
+    }));
+
+    const existing = byCanonical.get(canonical);
+    if (existing) {
+      appendUniqueExpressionSenses(existing, ecSenses);
+      continue;
+    }
+
+    const baseVerb = mappedKind === 'phrasalVerb' ? canonical.split(' ')[0] : undefined;
+    const verbForms = baseVerb ? getEnglishCueVerbFormArray(baseVerb) : [];
+    const bodyPattern =
+      mappedKind === 'phrasalVerb'
+        ? buildPhrasalVerbPattern(tp.phrase, verbForms, false)
+        : buildIdiomPattern(tp.phrase, verbForms);
+    const first = ecSenses[0];
+    registerItem(canonical, {
+      match: {
+        id: first.id,
+        kind: mappedKind,
+        term: tp.phrase,
+        matchedText: tp.phrase,
+        meaningVi: '',
+        meaningEn: first.meaningEn,
+        level: first.level,
+        topic: first.topic,
+        partOfSpeech: tp.partOfSpeech,
+        baseVerb,
+        example: first.example,
+        senses: ecSenses,
+        sourceAttribution: 'englishcue',
+      },
+      regex: new RegExp(`\\b${bodyPattern}\\b`, 'gi'),
+      exactRegex: new RegExp(`^${bodyPattern}$`, 'i'),
+      canonicalForms: new Set([canonical]),
     });
   }
 
@@ -1050,7 +1383,7 @@ function buildLocalExpressionResponses(expr: DetectedExpressionMatch): {
   enData: EnLookupResponse;
   viData: ViLookupResponse;
 } {
-  let posLabelEn = 'idiom';
+  let posLabelEn = expr.partOfSpeech || 'idiom';
   let posLabelVi = 'Thành ngữ';
 
   if (expr.kind === 'phrasalVerb') {
@@ -1067,15 +1400,100 @@ function buildLocalExpressionResponses(expr: DetectedExpressionMatch): {
   } else if (expr.kind === 'expression') {
     posLabelEn = expr.partOfSpeech ? `expression · ${expr.partOfSpeech}` : 'useful expression';
     posLabelVi = 'Cách diễn đạt thông dụng';
+  } else if (expr.kind === 'phrase') {
+    posLabelEn = expr.partOfSpeech || 'phrase';
+    posLabelVi = expr.partOfSpeech ? translateEnglishPartOfSpeech(expr.partOfSpeech) || 'Cụm từ' : 'Cụm từ';
   }
 
-  const enDef = expr.meaningEn || expr.meaningVi;
-  const senseLabels = [
-    expr.level ? `Trình độ ${expr.level}` : null,
-    expr.topic || null,
-    ...(expr.patterns || []).map((p) => `Mẫu: ${p}`),
-    expr.literal ? `Nghĩa đen: ${expr.literal}` : null,
-  ].filter((item): item is string => Boolean(item));
+  const allSenses: DetectedExpressionSense[] =
+    expr.senses && expr.senses.length > 0
+      ? expr.senses
+      : [
+          {
+            id: expr.id,
+            level: expr.level,
+            meaningVi: expr.meaningVi,
+            meaningEn: expr.meaningEn,
+            literal: expr.literal,
+            ipa: expr.ipa,
+            synonyms: expr.synonyms,
+            topic: expr.topic,
+            partOfSpeech: expr.partOfSpeech,
+            separable: expr.separable,
+            transitivity: expr.transitivity,
+            separabilityLabel: expr.separabilityLabel,
+            register: expr.register,
+            similar: expr.similar,
+            patterns: expr.patterns,
+            example: expr.example,
+            source: expr.sourceAttribution === 'englishcue' ? 'englishcue' : 'local',
+          },
+        ];
+
+  const hasLocal = allSenses.some((s) => s.source !== 'englishcue');
+  const hasEnglishCue =
+    allSenses.some((s) => s.source === 'englishcue') ||
+    expr.sourceAttribution === 'englishcue' ||
+    expr.sourceAttribution === 'combined';
+
+  const sources: DictSource[] = [];
+  if (hasLocal) sources.push(LOCAL_DATASET_SOURCE);
+  if (hasEnglishCue) sources.push(ENGLISHCUE_DICT_SOURCE);
+  if (sources.length === 0) sources.push(LOCAL_DATASET_SOURCE);
+
+  const enSenses: EnSense[] = [];
+  const viSenses: ViSense[] = [];
+
+  for (const s of allSenses) {
+    const enDef = s.meaningEn || s.meaningVi;
+    const senseLabels = [
+      s.level ? `Trình độ ${s.level}` : null,
+      s.separabilityLabel ? formatSeparabilityLabelVi(s.separabilityLabel) : null,
+      s.register ? `Sắc thái: ${formatRegisterLabelVi(s.register)}` : null,
+      s.group ? `Nhóm: ${s.group}` : null,
+      s.topic || null,
+      ...(s.patterns || []).map((p) => `Mẫu: ${p}`),
+      s.literal ? `Nghĩa đen: ${s.literal}` : null,
+    ].filter((item): item is string => Boolean(item));
+
+    if (enDef) {
+      enSenses.push({
+        definition: enDef,
+        examples: s.example ? [{ en: s.example.en, vi: s.example.vi || null }] : [],
+        synonyms: s.synonyms || [],
+        labels: senseLabels,
+        ...(s.source === 'englishcue' && hasLocal ? { isSupplemental: true } : {}),
+      });
+    }
+
+    const viMeaningText = s.literal
+      ? `${s.meaningVi} (Nghĩa đen: "${s.literal}")`
+      : s.meaningVi;
+
+    const extraNote =
+      s.patterns && s.patterns.length > 0
+        ? `${s.meaningEn ? `${s.meaningEn} — ` : ''}Mẫu câu: ${s.patterns.join('; ')}`
+        : s.meaningEn;
+
+    let sensePosVi = posLabelVi;
+    if (expr.kind === 'phrasalVerb' && s.separabilityLabel) {
+      sensePosVi =
+        s.separabilityLabel === 'separable'
+          ? 'Cụm động từ (Tách được)'
+          : s.separabilityLabel === 'inseparable'
+          ? 'Cụm động từ (Không tách)'
+          : 'Cụm động từ (Nội động từ)';
+    }
+
+    viSenses.push({
+      partOfSpeech: sensePosVi,
+      meaningVi: viMeaningText,
+      definitionEn: extraNote,
+      isPendingTranslation: !viMeaningText && Boolean(extraNote),
+      examples: s.example ? [{ en: s.example.en, vi: s.example.vi || '' }] : [],
+      ...(s.source === 'englishcue' && hasLocal ? { isSupplemental: true } : {}),
+    });
+  }
 
   const enData: EnLookupResponse = {
     word: expr.term,
@@ -1086,39 +1504,16 @@ function buildLocalExpressionResponses(expr: DetectedExpressionMatch): {
           uk: { ipa: expr.ipa || null, audio: null },
           us: { ipa: expr.ipa || null, audio: null },
         },
-        senses: [
-          {
-            definition: enDef,
-            examples: expr.example ? [{ en: expr.example.en, vi: expr.example.vi }] : [],
-            synonyms: expr.synonyms || [],
-            labels: senseLabels,
-          },
-        ],
+        senses: enSenses,
       },
     ],
-    sources: [LOCAL_DATASET_SOURCE],
+    sources,
   };
-
-  const viMeaningText = expr.literal
-    ? `${expr.meaningVi} (Nghĩa đen: "${expr.literal}")`
-    : expr.meaningVi;
-
-  const extraNote =
-    expr.patterns && expr.patterns.length > 0
-      ? `${expr.meaningEn ? `${expr.meaningEn} — ` : ''}Mẫu câu: ${expr.patterns.join('; ')}`
-      : expr.meaningEn;
 
   const viData: ViLookupResponse = {
     word: expr.term,
-    senses: [
-      {
-        partOfSpeech: posLabelVi,
-        meaningVi: viMeaningText,
-        definitionEn: extraNote,
-        examples: expr.example ? [{ en: expr.example.en, vi: expr.example.vi }] : [],
-      },
-    ],
-    sources: [LOCAL_DATASET_SOURCE],
+    senses: viSenses,
+    sources,
   };
 
   return { enData, viData };
@@ -1352,32 +1747,44 @@ export async function translateEnglishTextsWithCache(
     }
   };
 
-  for (const batch of batches) {
-    const joined = batch.map((b) => b.sourceText).join('\n');
-    const res = await translateFn(joined, 'en-vi');
+  const batchConcurrency = Math.min(2, batches.length);
+  let batchCursor = 0;
+  const runBatchWorker = async () => {
+    while (true) {
+      const idx = batchCursor;
+      batchCursor += 1;
+      if (idx >= batches.length) break;
+      const batch = batches[idx];
+      const joined = batch.map((b) => b.sourceText).join('\n');
+      const res = await translateFn(joined, 'en-vi');
 
-    if (res.ok && Array.isArray(res.data.paragraphs) && res.data.paragraphs.length === batch.length) {
-      for (let i = 0; i < batch.length; i += 1) {
-        const cleaned = cleanTranslatedVietnameseLine(res.data.paragraphs[i]?.target || '');
-        if (cleaned) {
-          await saveTranslation(batch[i].key, batch[i].sourceText, cleaned);
-        }
-      }
-      continue;
-    }
-
-    // Fallback: translate individual items in this batch if batch length mismatched
-    if (batch.length > 1) {
-      for (const item of batch) {
-        const singleRes = await translateFn(item.sourceText, 'en-vi');
-        if (singleRes.ok && singleRes.data.paragraphs[0]?.target) {
-          const cleaned = cleanTranslatedVietnameseLine(singleRes.data.paragraphs[0].target);
+      if (res.ok && Array.isArray(res.data.paragraphs) && res.data.paragraphs.length === batch.length) {
+        for (let i = 0; i < batch.length; i += 1) {
+          const cleaned = cleanTranslatedVietnameseLine(res.data.paragraphs[i]?.target || '');
           if (cleaned) {
-            await saveTranslation(item.key, item.sourceText, cleaned);
+            await saveTranslation(batch[i].key, batch[i].sourceText, cleaned);
+          }
+        }
+        continue;
+      }
+
+      // Only retry individually if the upstream succeeded with a mismatched paragraph count
+      if (res.ok && batch.length > 1) {
+        for (const item of batch) {
+          const singleRes = await translateFn(item.sourceText, 'en-vi');
+          if (singleRes.ok && singleRes.data.paragraphs[0]?.target) {
+            const cleaned = cleanTranslatedVietnameseLine(singleRes.data.paragraphs[0].target);
+            if (cleaned) {
+              await saveTranslation(item.key, item.sourceText, cleaned);
+            }
           }
         }
       }
     }
+  };
+
+  if (batchConcurrency > 0) {
+    await Promise.all(Array.from({ length: batchConcurrency }, () => runBatchWorker()));
   }
 
   return result;
@@ -1448,8 +1855,11 @@ export async function enhanceVietnameseLookupWithEnglishDefinitions(params: {
     }
   }
 
-  // Cap at 24 English senses to keep huge polysemous words fast & within rate limits
-  const MAX_EN_SENSES = 24;
+  // Cap extra English definitions when rich Vietnamese senses already exist so UI stays responsive
+  const existingLexicalViCount = existingSenses.filter(
+    (s) => !isPureSentenceExampleSense(s) && Boolean(s.meaningVi.trim())
+  ).length;
+  const MAX_EN_SENSES = existingLexicalViCount >= 6 ? 8 : 24;
   let collectedCount = 0;
   for (const entry of enEntries) {
     for (const sense of entry.senses) {
@@ -1570,6 +1980,24 @@ export async function enhanceVietnameseLookupWithEnglishDefinitions(params: {
         const existing = lexicalViSenses[matchedViIdx];
         const hasExistingVi = Boolean(existing.meaningVi.trim());
         const existingDefVi = existing.definitionVi || defVi;
+        const mergedSyns = Array.from(
+          new Set([
+            ...(existing.synonyms || []),
+            ...(enSense.synonyms || []),
+            ...(enSense.semanticRelations?.synonyms || []),
+          ])
+        ).slice(0, 10);
+        const mergedAnts = Array.from(
+          new Set([
+            ...(existing.antonyms || []),
+            ...(enSense.antonyms || []),
+            ...(enSense.semanticRelations?.antonyms || []),
+          ])
+        ).slice(0, 10);
+        const mergedRel = existing.semanticRelations || enSense.semanticRelations;
+        const mergedLabels = Array.from(
+          new Set([...(existing.labels || []), ...(enSense.labels || [])])
+        );
 
         if (!hasExistingVi) {
           enhancedSenses.push({
@@ -1579,6 +2007,12 @@ export async function enhanceVietnameseLookupWithEnglishDefinitions(params: {
             definitionVi: undefined,
             isPendingTranslation: !existingDefVi,
             examples: mergeExamplesDeduplicated(existing.examples, translatedExamples),
+            ...(mergedSyns.length > 0 ? { synonyms: mergedSyns } : {}),
+            ...(mergedAnts.length > 0 ? { antonyms: mergedAnts } : {}),
+            ...(mergedRel ? { semanticRelations: mergedRel } : {}),
+            ...(mergedLabels.length > 0 ? { labels: mergedLabels } : {}),
+            ...(existing.isSupplemental ? { isSupplemental: true } : {}),
+            ...(existing.provenance?.length ? { provenance: existing.provenance } : {}),
           });
         } else {
           const isDup = existingDefVi
@@ -1592,10 +2026,22 @@ export async function enhanceVietnameseLookupWithEnglishDefinitions(params: {
             definitionVi: existingDefVi && !isDup ? existingDefVi : undefined,
             isPendingTranslation: false,
             examples: mergeExamplesDeduplicated(existing.examples, translatedExamples),
+            ...(mergedSyns.length > 0 ? { synonyms: mergedSyns } : {}),
+            ...(mergedAnts.length > 0 ? { antonyms: mergedAnts } : {}),
+            ...(mergedRel ? { semanticRelations: mergedRel } : {}),
+            ...(mergedLabels.length > 0 ? { labels: mergedLabels } : {}),
+            ...(existing.isSupplemental ? { isSupplemental: true } : {}),
+            ...(existing.provenance?.length ? { provenance: existing.provenance } : {}),
           });
         }
       } else {
         // Entry with English definition only (or additional API sense beyond short VI entry)
+        const enSyns = Array.from(
+          new Set([...(enSense.synonyms || []), ...(enSense.semanticRelations?.synonyms || [])])
+        ).slice(0, 10);
+        const enAnts = Array.from(
+          new Set([...(enSense.antonyms || []), ...(enSense.semanticRelations?.antonyms || [])])
+        ).slice(0, 10);
         enhancedSenses.push({
           partOfSpeech: posVi,
           meaningVi: defVi || '',
@@ -1603,6 +2049,12 @@ export async function enhanceVietnameseLookupWithEnglishDefinitions(params: {
           definitionVi: undefined,
           isPendingTranslation: !defVi,
           examples: translatedExamples,
+          ...(enSyns.length > 0 ? { synonyms: enSyns } : {}),
+          ...(enAnts.length > 0 ? { antonyms: enAnts } : {}),
+          ...(enSense.semanticRelations ? { semanticRelations: enSense.semanticRelations } : {}),
+          ...(enSense.labels?.length ? { labels: [...enSense.labels] } : {}),
+          ...(enSense.isSupplemental ? { isSupplemental: true } : {}),
+          ...(enSense.provenance?.length ? { provenance: enSense.provenance } : {}),
         });
       }
     }
@@ -1652,10 +2104,13 @@ export async function enhanceVietnameseLookupWithEnglishDefinitions(params: {
 
   if (finalSenses.length === 0) return null;
 
+  const topRel = viData?.semanticRelations || enData?.semanticRelations;
+
   return {
     word: viData?.word || enData?.word || word,
     senses: finalSenses,
     sources: deduplicateSources([...(viData?.sources || []), ...(enData?.sources || [])]),
+    ...(topRel ? { semanticRelations: topRel } : {}),
   };
 }
 
@@ -1750,6 +2205,7 @@ export async function lookupSmartTerm(
       });
     }
 
+    const lexicalEnrichment = getEnglishCueLexicalEnrichment(term);
     return {
       ok: true,
       inputType: detection.inputType,
@@ -1759,6 +2215,7 @@ export async function lookupSmartTerm(
       matchedExpression: detection.matchedExpression,
       enData,
       viData: mode === 'vi' ? viData : null,
+      ...(lexicalEnrichment ? { lexicalEnrichment } : {}),
     };
   }
 
@@ -1960,6 +2417,9 @@ export async function lookupSmartTerm(
       matchedExpression: null,
       enData,
       viData: enhancedViData,
+      ...(getEnglishCueLexicalEnrichment(term)
+        ? { lexicalEnrichment: getEnglishCueLexicalEnrichment(term) }
+        : {}),
     };
   }
 

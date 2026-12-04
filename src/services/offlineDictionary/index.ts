@@ -60,6 +60,7 @@ export {
 
 export {
   convertOfflineEntriesToLookupData,
+  enrichOnlineLookupWithLazyOfflineShard,
   lookupDictionaryWithOfflineFallback,
   type IntegratedLookupOptions,
   type IntegratedLookupResult,

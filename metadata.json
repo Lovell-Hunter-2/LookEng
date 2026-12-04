@@ -1,5 +1,5 @@
 {
-  "name": "Tra Từ",
+  "name": "LookEng",
   "description": "Ứng dụng từ điển Anh–Anh, Anh–Việt, ngữ pháp, truyện song ngữ và ôn tập từ vựng offline cho người Việt học tiếng Anh.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
