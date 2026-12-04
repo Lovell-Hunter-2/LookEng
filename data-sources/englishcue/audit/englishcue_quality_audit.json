@@ -1,0 +1,129 @@
+{
+  "source": "EnglishCue Datasets (CC BY 4.0)",
+  "homepage": "https://englishcue.app/datasets",
+  "datasets": {
+    "english-phrasal-verbs": {
+      "rawRows": 327,
+      "normalizedRows": 327,
+      "uniqueHeadwords": 216,
+      "polysemousHeadwords": 97,
+      "missingMeanings": 0,
+      "missingExamples": 0,
+      "invalidCefrLevels": 0,
+      "malformedExpressions": 0,
+      "duplicatePhrasalMeaningsDropped": 0,
+      "recommendation": "APPROVE_PRODUCTION"
+    },
+    "english-idioms": {
+      "rawRows": 255,
+      "normalizedRows": 255,
+      "uniqueIdioms": 255,
+      "missingMeanings": 0,
+      "missingExamples": 0,
+      "invalidCefrLevels": 0,
+      "malformedExpressions": 0,
+      "duplicateMeaningsDropped": 0,
+      "registers": {
+        "neutral": 99,
+        "informal": 154,
+        "very informal": 2
+      },
+      "recommendation": "APPROVE_PRODUCTION"
+    },
+    "english-collocations": {
+      "rawRows": 429,
+      "normalizedRows": 429,
+      "uniqueHeadwords": 23,
+      "uniqueCollocations": 418,
+      "missingMeanings": 0,
+      "missingExamples": 0,
+      "invalidCefrLevels": 0,
+      "malformedExpressions": 0,
+      "duplicateRowsDropped": 0,
+      "recommendation": "APPROVE_PRODUCTION"
+    },
+    "commonly-confused-english-words": {
+      "rawRows": 120,
+      "normalizedRows": 120,
+      "uniqueGroups": 57,
+      "uniqueWords": 119,
+      "compoundPosTags": 18,
+      "missingMeanings": 0,
+      "missingExamples": 0,
+      "invalidCefrLevels": 0,
+      "recommendation": "APPROVE_PRODUCTION"
+    },
+    "english-vocabulary-by-topic": {
+      "rawRows": 2525,
+      "normalizedRows": 2450,
+      "singleWordRows": 1815,
+      "multiwordOrPhraseRowsIsolated": 635,
+      "phraseTypePosRows": 392,
+      "missingMeanings": 0,
+      "missingExamples": 0,
+      "invalidCefrLevels": 0,
+      "malformedExpressions": 0,
+      "duplicateRowsDropped": 75,
+      "posDistribution": {
+        "noun": 1288,
+        "verb": 327,
+        "adjective": 426,
+        "phrasal verb": 129,
+        "phrase": 122,
+        "idiom": 130,
+        "preposition": 2,
+        "adverb": 23,
+        "expression": 3
+      },
+      "recommendation": "APPROVE_PRODUCTION_WITH_MULTIWORD_ISOLATION"
+    },
+    "english-verb-forms": {
+      "rawRows": 1000,
+      "normalizedRows": 1000,
+      "irregularCount": 146,
+      "regularCount": 854,
+      "missingMeanings": 0,
+      "invalidCefrLevels": 0,
+      "duplicateVerbsDropped": 0,
+      "recommendation": "APPROVE_PRODUCTION"
+    }
+  },
+  "overlaps": {
+    "phrasalVerbsIn4d2": 215,
+    "phrasalVerbsInCuratedPhrases300": 79,
+    "phrasalVerbsInCuratedPhrasalJson": 39,
+    "idiomsIn4d2": 154,
+    "idiomsInCuratedEnIdioms50": 29,
+    "idiomsInCuratedPhrases300": 4,
+    "collocationsIn4d2": 72,
+    "collocationsInCuratedPhrases300": 34,
+    "confusedWordsIn4d2": 117,
+    "topicVocabHeadwordsIn4d2": 2130,
+    "verbFormsIn4d2": 1000,
+    "verbFormsInCuratedIrregular360": 158
+  },
+  "inflectionSafety": {
+    "existing4d2InflectionsCount": 185826,
+    "candidateFormSlotsEvaluated": 4024,
+    "skippedSelfIdentity": 53,
+    "skippedExisting4d2Preserved": 3971,
+    "skippedMissingEntry": 0,
+    "newInflectionsStaged": 0,
+    "overwritesOfExistingInflections": 0
+  },
+  "recommendations": {
+    "promoteOfflinePack": true,
+    "attributionRequired": true,
+    "attributionUrl": "https://englishcue.app/datasets",
+    "license": "CC BY 4.0",
+    "multiWordIsolationRule": "Topic entries with whitespace or POS in {phrasal verb, idiom, phrase, expression} are excluded from core-single-word.",
+    "inflectionSafetyRule": "Never overwrite existing 4D2 inflections; add only verified missing regular/irregular verb forms pointing to existing or newly staged canonical verb entries."
+  },
+  "stagingSummary": {
+    "stagedCanonicalEntriesWithNewSenses": 3819,
+    "existing4d2EntriesEnriched": 2931,
+    "newCanonicalEntriesCreated": 888,
+    "newSensesStaged": 4503,
+    "newInflectionsStaged": 0
+  }
+}

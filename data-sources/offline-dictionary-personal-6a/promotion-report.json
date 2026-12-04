@@ -1,0 +1,116 @@
+{
+  "phase": "6A",
+  "scope": "private_personal_use_only",
+  "publicRedistributionApproved": false,
+  "datasetVersion": "6A.1.0-personal-englishcue",
+  "packVersion": "6A.1.0",
+  "rawEnglishCueVerified": {
+    "commonly-confused-english-words.json": {
+      "path": "data-sources/englishcue/raw/commonly-confused-english-words.json",
+      "bytes": 42024,
+      "sha256": "4cf5ef08caa5242c87ca1efd08daafa532b39e0715270ed50d584dfa5207cb28",
+      "rows": 120
+    },
+    "english-collocations.json": {
+      "path": "data-sources/englishcue/raw/english-collocations.json",
+      "bytes": 104135,
+      "sha256": "acefc6b02722563120739e9075d0f854c934662fc7e74290d55fcadb2d6770d3",
+      "rows": 429
+    },
+    "english-idioms.json": {
+      "path": "data-sources/englishcue/raw/english-idioms.json",
+      "bytes": 69232,
+      "sha256": "19fb6bdbc318dc931709e49fe875efde7425b62f688fe5dfb62ed4cd3b196c91",
+      "rows": 255
+    },
+    "english-phrasal-verbs.json": {
+      "path": "data-sources/englishcue/raw/english-phrasal-verbs.json",
+      "bytes": 77750,
+      "sha256": "42b58fc4ec40cb7ea6cafb61430f7c1bdf8a6f3023bb5aae7abf19e675056ab8",
+      "rows": 327
+    },
+    "english-verb-forms.json": {
+      "path": "data-sources/englishcue/raw/english-verb-forms.json",
+      "bytes": 266660,
+      "sha256": "2720dfbc20ba4591b5420c6568d10e6f1ccc23a2d5980cd780d18f24a796e840",
+      "rows": 1000
+    },
+    "english-vocabulary-by-topic.json": {
+      "path": "data-sources/englishcue/raw/english-vocabulary-by-topic.json",
+      "bytes": 633248,
+      "sha256": "e16a70bdf0b4d06387bab2fe2efde692dc27dcde69f724a32988039f43950003",
+      "rows": 2525
+    }
+  },
+  "baseline4D2": {
+    "entriesTotal": 218772,
+    "sensesTotal": 356219,
+    "inflectionsTotal": 212543
+  },
+  "englishCuePromotion": {
+    "stagedCanonicalRecordsProcessed": 3819,
+    "existing4d2EntriesEnriched": 2931,
+    "newEntriesCreated": 888,
+    "addedNewSenses": 4503,
+    "skippedDuplicateSenses": 0,
+    "addedInflections": 0
+  },
+  "promotedTotals": {
+    "entriesTotal": 219660,
+    "sensesTotal": 360722,
+    "inflectionsTotal": 212543,
+    "entryShards": 174,
+    "inflectionShards": 129,
+    "packShardsTotal": 329,
+    "fullCompressedSizeBytes": 69484334,
+    "fullUncompressedSizeBytes": 1046691837,
+    "fullEstimatedStorageSizeBytes": 1570037757
+  },
+  "packsSummary": [
+    {
+      "packId": "core-single-word",
+      "entryCount": 143759,
+      "senseCount": 278414,
+      "inflectionCount": 132838,
+      "shardCount": 204,
+      "compressedSizeBytes": 50459311,
+      "uncompressedSizeBytes": 805836490
+    },
+    {
+      "packId": "phrasal-verbs-open",
+      "entryCount": 3273,
+      "senseCount": 6700,
+      "inflectionCount": 7204,
+      "shardCount": 7,
+      "compressedSizeBytes": 1274249,
+      "uncompressedSizeBytes": 20337981
+    },
+    {
+      "packId": "expressions-koreader",
+      "entryCount": 883,
+      "senseCount": 955,
+      "inflectionCount": 353,
+      "shardCount": 2,
+      "compressedSizeBytes": 166200,
+      "uncompressedSizeBytes": 2280279
+    },
+    {
+      "packId": "extended-multiword",
+      "entryCount": 71745,
+      "senseCount": 74653,
+      "inflectionCount": 72148,
+      "shardCount": 116,
+      "compressedSizeBytes": 17584574,
+      "uncompressedSizeBytes": 218237087
+    },
+    {
+      "packId": "full-offline-dictionary",
+      "entryCount": 219660,
+      "senseCount": 360722,
+      "inflectionCount": 212543,
+      "shardCount": 329,
+      "compressedSizeBytes": 69484334,
+      "uncompressedSizeBytes": 1046691837
+    }
+  ]
+}
