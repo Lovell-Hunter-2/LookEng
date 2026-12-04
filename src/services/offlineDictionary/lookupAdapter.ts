@@ -4,12 +4,14 @@ import type {
   EnEntry,
   EnLookupResponse,
   EnSense,
+  SemanticRelations,
   SenseSourceProvenance,
   SmartInputType,
   ViExample,
   ViLookupResponse,
   ViSense,
 } from '../../types';
+import { getEnglishCueLexicalEnrichment } from '../englishcue/enrichment';
 import {
   detectInputType,
   enhanceVietnameseLookupWithEnglishDefinitions,
@@ -33,8 +35,10 @@ import {
 } from './errorClassification';
 import { offlineDictionaryEngine, type OfflineDictionaryEngine } from './engine';
 import {
+  aggregateResponseSemanticRelations,
   buildSenseComparisonKey,
   mergeEnLookupWithLocalData,
+  mergeSemanticRelations,
   mergeViLookupWithLocalData,
 } from './multiSourceMerge';
 import {
@@ -127,6 +131,21 @@ const CLEAN_CORE_SOURCE_MAP: Record<OfflineSourceRepoKey, DictSource> = {
     url: 'https://github.com/skypediacode/english-vietnamese-dictionary',
     license: 'Bản dùng cá nhân',
   },
+  englishcue: {
+    name: 'EnglishCue Datasets',
+    url: 'https://englishcue.app/datasets',
+    license: 'CC BY 4.0',
+  },
+  'open-english-wordnet': {
+    name: 'Open English WordNet',
+    url: 'https://en-word.net',
+    license: 'CC BY 4.0',
+  },
+  slanglane: {
+    name: 'SlangLane (CC BY 4.0)',
+    url: 'https://slanglane.com/data',
+    license: 'CC BY 4.0',
+  },
 };
 
 const EXTRA_POS_VI_MAP: Record<string, string> = {
@@ -153,7 +172,10 @@ function isSupportedOfflineSourceRepo(repo: OfflineSourceRepoKey): boolean {
   return (
     repo === 'thichhoc-dict' ||
     repo === 'koreader-en-vi' ||
-    repo === 'skypediacode-en-vi'
+    repo === 'skypediacode-en-vi' ||
+    repo === 'englishcue' ||
+    repo === 'open-english-wordnet' ||
+    repo === 'slanglane'
   );
 }
 
@@ -308,6 +330,7 @@ export function convertOfflineEntriesToLookupData(
   const enEntries: EnEntry[] = [];
   const viSenses: ViSense[] = [];
   const seenViKeys = new Map<string, number>();
+  const collectedRelations: SemanticRelations[] = [];
 
   for (const entry of validEntries) {
     const posEn = mapOfflinePosEnglish(entry.partOfSpeech);
@@ -324,6 +347,15 @@ export function convertOfflineEntriesToLookupData(
       const effectiveRefs =
         sense.sourceRefs && sense.sourceRefs.length > 0 ? sense.sourceRefs : entry.sourceRefs;
       const isSupplemental = Boolean(sense.isSupplemental);
+      const senseRel = mergeSemanticRelations(sense.semanticRelations, undefined, 16);
+      if (senseRel) {
+        collectedRelations.push(senseRel);
+      }
+      const senseSyns = senseRel?.synonyms ? [...senseRel.synonyms] : [];
+      const senseAnts = senseRel?.antonyms ? [...senseRel.antonyms] : [];
+      const senseLabels = Array.isArray(sense.labels)
+        ? Array.from(new Set(sense.labels.map((l) => (l || '').trim()).filter(Boolean)))
+        : [];
 
       if (defEn || meaningVi) {
         const enText = defEn || meaningVi;
@@ -334,8 +366,10 @@ export function convertOfflineEntriesToLookupData(
             examples: examples
               .filter((e) => e.en)
               .map((e) => ({ en: e.en, vi: e.vi || null })),
-            synonyms: [],
-            labels: [],
+            synonyms: senseSyns,
+            ...(senseAnts.length > 0 ? { antonyms: senseAnts } : {}),
+            ...(senseRel ? { semanticRelations: senseRel } : {}),
+            labels: senseLabels,
             ...(isSupplemental ? { isSupplemental: true } : {}),
             provenance: buildSenseProvenanceFromRefs(
               effectiveRefs,
@@ -364,6 +398,18 @@ export function convertOfflineEntriesToLookupData(
             delete prev.isSupplemental;
           }
           prev.provenance = mergeProvenanceLists(prev.provenance, senseProvenance);
+          if (senseLabels.length > 0) {
+            prev.labels = Array.from(new Set([...(prev.labels || []), ...senseLabels]));
+          }
+          if (senseRel) {
+            prev.semanticRelations = mergeSemanticRelations(prev.semanticRelations, senseRel, 16);
+          }
+          if (senseSyns.length > 0) {
+            prev.synonyms = Array.from(new Set([...(prev.synonyms || []), ...senseSyns])).slice(0, 10);
+          }
+          if (senseAnts.length > 0) {
+            prev.antonyms = Array.from(new Set([...(prev.antonyms || []), ...senseAnts])).slice(0, 10);
+          }
           if (prev.examples.length < 3 && examples.length > 0) {
             const existingExKeys = new Set(
               prev.examples.map((e) => `${e.en.toLowerCase()}::${e.vi.toLowerCase()}`)
@@ -384,6 +430,10 @@ export function convertOfflineEntriesToLookupData(
             definitionEn: defEn || undefined,
             isPendingTranslation: !meaningVi && Boolean(defEn),
             examples,
+            ...(senseSyns.length > 0 ? { synonyms: senseSyns } : {}),
+            ...(senseAnts.length > 0 ? { antonyms: senseAnts } : {}),
+            ...(senseRel ? { semanticRelations: senseRel } : {}),
+            ...(senseLabels.length > 0 ? { labels: senseLabels } : {}),
             ...(isSupplemental ? { isSupplemental: true } : {}),
             provenance: senseProvenance,
           });
@@ -409,17 +459,21 @@ export function convertOfflineEntriesToLookupData(
     }
   }
 
+  const aggregatedRelations = aggregateResponseSemanticRelations(collectedRelations, 20);
+
   return {
     headword,
     enData: {
       word: headword,
       entries: enEntries,
       sources,
+      ...(aggregatedRelations ? { semanticRelations: aggregatedRelations } : {}),
     },
     viData: {
       word: headword,
       senses: viSenses,
       sources,
+      ...(aggregatedRelations ? { semanticRelations: aggregatedRelations } : {}),
     },
   };
 }
@@ -890,6 +944,63 @@ async function queryLocalInstalledDictionaryNoNetwork(
 }
 
 /**
+ * Non-blocking online enrichment helper: lazily fetches only the relevant headword/inflection
+ * shard when `autoDownloadWhenOnline` is enabled and no local shard was previously installed,
+ * then merges WordNet/offline senses & semanticRelations conservatively with the online response.
+ */
+export async function enrichOnlineLookupWithLazyOfflineShard(params: {
+  term: string;
+  mode: DictTab;
+  currentEn: EnLookupResponse | null;
+  currentVi: ViLookupResponse | null;
+  offlineEngine?: OfflineAdapterEngine;
+  preferences?: OfflineDictionaryPreferences;
+  preferencesStorage?: StorageLike;
+}): Promise<{
+  matched: boolean;
+  enData: EnLookupResponse | null;
+  viData: ViLookupResponse | null;
+} | null> {
+  const { term, mode, currentEn, currentVi } = params;
+  const engine = params.offlineEngine ?? offlineDictionaryEngine;
+  const prefs =
+    params.preferences ?? getOfflineDictionaryPreferences(params.preferencesStorage);
+
+  if (!prefs.autoDownloadWhenOnline) return null;
+
+  try {
+    const probe = await queryOfflineEngineSafe(
+      engine,
+      term,
+      mode,
+      true,
+      prefs.maxCacheBytes
+    );
+    if (!probe.found) return null;
+
+    const mergedEn = currentEn
+      ? probe.enData && probe.enData.entries.length > 0
+        ? mergeEnLookupWithLocalData(currentEn, probe.enData, { mode: 'production' }).data
+        : currentEn
+      : probe.enData ?? null;
+
+    const mergedVi = currentVi
+      ? probe.viData && probe.viData.senses.length > 0
+        ? mergeViLookupWithLocalData(currentVi, probe.viData, { mode: 'production' }).data
+        : currentVi
+      : probe.viData ?? null;
+
+    return {
+      matched: true,
+      enData: mergedEn,
+      viData: mergedVi,
+    };
+  } catch {
+    return null;
+  }
+}
+
+/**
  * Integrated dictionary lookup pipeline for LookEng:
  * - Preserves curated local expressions (idioms / phrasal verbs / collocations)
  * - Online mode: prioritizes existing online API -> enriches conservatively from
@@ -970,10 +1081,14 @@ export async function lookupDictionaryWithOfflineFallback(
       }
     }
 
+    const lexicalEnrichment =
+      smartRes.lexicalEnrichment ?? getEnglishCueLexicalEnrichment(finalEn?.word || finalVi?.word || term);
+
     return {
       ...smartRes,
       enData: finalEn,
       viData: finalVi,
+      ...(lexicalEnrichment ? { lexicalEnrichment } : {}),
       lookupStatus: status,
       sourceLayer: smartRes.ok ? 'local_expressions' : 'none',
       fromOfflineDictionary: false,
@@ -994,6 +1109,10 @@ export async function lookupDictionaryWithOfflineFallback(
     );
 
     if (offlineProbe.found) {
+      const lexicalEnrichment = getEnglishCueLexicalEnrichment(
+        offlineProbe.headword || term,
+        offlineProbe.matchedInflection?.lemma
+      );
       return {
         ok: true,
         inputType: detection.inputType,
@@ -1003,6 +1122,7 @@ export async function lookupDictionaryWithOfflineFallback(
         matchedExpression: null,
         enData: offlineProbe.enData ?? null,
         viData: mode === 'vi' ? offlineProbe.viData ?? null : null,
+        ...(lexicalEnrichment ? { lexicalEnrichment } : {}),
         lookupStatus: 'found',
         sourceLayer: 'offline_dictionary',
         fromOfflineDictionary: true,
@@ -1013,7 +1133,8 @@ export async function lookupDictionaryWithOfflineFallback(
 
     const personalHit = await checkPersonalCacheSafe(term, mode, detection.inputType, false, options);
     if (personalHit) {
-      return personalHit;
+      const lexicalEnrichment = getEnglishCueLexicalEnrichment(term);
+      return lexicalEnrichment ? { ...personalHit, lexicalEnrichment } : personalHit;
     }
 
     const finalStatus: OfflineFallbackLookupStatus =
@@ -1103,6 +1224,7 @@ export async function lookupDictionaryWithOfflineFallback(
         }
       }
 
+      const lexicalEnrichment = getEnglishCueLexicalEnrichment(finalEn.word || term);
       return {
         ok: true,
         inputType: detection.inputType,
@@ -1112,6 +1234,7 @@ export async function lookupDictionaryWithOfflineFallback(
         matchedExpression: null,
         enData: finalEn,
         viData: null,
+        ...(lexicalEnrichment ? { lexicalEnrichment } : {}),
         lookupStatus: 'found',
         sourceLayer: 'online_api',
         fromOfflineDictionary: false,
@@ -1130,6 +1253,10 @@ export async function lookupDictionaryWithOfflineFallback(
       prefs.maxCacheBytes
     );
     if (offlineProbe.found && offlineProbe.enData) {
+      const lexicalEnrichment = getEnglishCueLexicalEnrichment(
+        offlineProbe.headword || term,
+        offlineProbe.matchedInflection?.lemma
+      );
       return {
         ok: true,
         inputType: detection.inputType,
@@ -1139,6 +1266,7 @@ export async function lookupDictionaryWithOfflineFallback(
         matchedExpression: null,
         enData: offlineProbe.enData,
         viData: null,
+        ...(lexicalEnrichment ? { lexicalEnrichment } : {}),
         lookupStatus: 'found',
         sourceLayer: 'offline_dictionary',
         fromOfflineDictionary: true,
@@ -1150,7 +1278,8 @@ export async function lookupDictionaryWithOfflineFallback(
     // Fall back to TraTuDB personal cache
     const personalHit = await checkPersonalCacheSafe(term, 'en', detection.inputType, true, options);
     if (personalHit) {
-      return personalHit;
+      const lexicalEnrichment = getEnglishCueLexicalEnrichment(term);
+      return lexicalEnrichment ? { ...personalHit, lexicalEnrichment } : personalHit;
     }
 
     const apiIsNetworkError = onlineEn.reason !== 'not_found';
@@ -1283,6 +1412,7 @@ export async function lookupDictionaryWithOfflineFallback(
         }
       }
 
+      const lexicalEnrichment = getEnglishCueLexicalEnrichment(finalVi.word || term);
       return {
         ok: true,
         inputType: detection.inputType,
@@ -1292,6 +1422,7 @@ export async function lookupDictionaryWithOfflineFallback(
         matchedExpression: null,
         enData: finalEn,
         viData: finalVi,
+        ...(lexicalEnrichment ? { lexicalEnrichment } : {}),
         lookupStatus: 'found',
         sourceLayer: 'online_api',
         fromOfflineDictionary: false,
@@ -1311,6 +1442,24 @@ export async function lookupDictionaryWithOfflineFallback(
     prefs.maxCacheBytes
   );
   if (offlineProbe.found && offlineProbe.viData) {
+    let hydratedOfflineVi = offlineProbe.viData;
+    if (hydratedOfflineVi.senses.some((s) => s.isPendingTranslation)) {
+      const translated = await enhanceVietnameseLookupWithEnglishDefinitions({
+        word: offlineProbe.headword || term,
+        viData: hydratedOfflineVi,
+        enData: null,
+        definitionCache: options?.definitionCache,
+        translateTextsFn: options?.translateTextsFn,
+        isOnline: true,
+      });
+      if (translated && translated.senses.length > 0) {
+        hydratedOfflineVi = translated;
+      }
+    }
+    const lexicalEnrichment = getEnglishCueLexicalEnrichment(
+      offlineProbe.headword || term,
+      offlineProbe.matchedInflection?.lemma
+    );
     return {
       ok: true,
       inputType: detection.inputType,
@@ -1319,7 +1468,8 @@ export async function lookupDictionaryWithOfflineFallback(
       fromLocalDataset: false,
       matchedExpression: null,
       enData: mergeEnAndOfflineAudio(offlineProbe.enData, onlineEnData),
-      viData: offlineProbe.viData,
+      viData: hydratedOfflineVi,
+      ...(lexicalEnrichment ? { lexicalEnrichment } : {}),
       lookupStatus: 'found',
       sourceLayer: 'offline_dictionary',
       fromOfflineDictionary: true,
@@ -1377,6 +1527,7 @@ export async function lookupDictionaryWithOfflineFallback(
         }
       }
 
+      const lexicalEnrichment = getEnglishCueLexicalEnrichment(finalVi.word || term);
       return {
         ok: true,
         inputType: detection.inputType,
@@ -1386,6 +1537,7 @@ export async function lookupDictionaryWithOfflineFallback(
         matchedExpression: null,
         enData: finalEn,
         viData: finalVi,
+        ...(lexicalEnrichment ? { lexicalEnrichment } : {}),
         lookupStatus: 'found',
         sourceLayer: 'online_api',
         fromOfflineDictionary: false,
@@ -1399,7 +1551,8 @@ export async function lookupDictionaryWithOfflineFallback(
   // Fall back to TraTuDB personal cache
   const personalHit = await checkPersonalCacheSafe(term, 'vi', detection.inputType, true, options);
   if (personalHit) {
-    return personalHit;
+    const lexicalEnrichment = getEnglishCueLexicalEnrichment(term);
+    return lexicalEnrichment ? { ...personalHit, lexicalEnrichment } : personalHit;
   }
 
   const viReason = !viRes.ok ? viRes.reason : 'not_found';

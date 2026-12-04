@@ -1,0 +1,102 @@
+{
+  "phase": "6C",
+  "source": "SlangLane Summary Dataset (CC BY 4.0)",
+  "snapshot": {
+    "sourceId": "slanglane",
+    "releaseId": "daily-2026-12-04",
+    "snapshotCheckedAt": "2026-12-04T06:10:25.667Z",
+    "downloadedAt": "2026-12-04T09:55:37Z",
+    "etag": "97a5baf715037052a84b75b2b85398f14310d049292ee6f81ccf15c761d6d4b3",
+    "license": "CC BY 4.0",
+    "files": {
+      "datasetJsonl": {
+        "url": "https://slanglane.com/api/dataset.jsonl",
+        "relativePath": "data-sources/slanglane/raw/dataset.jsonl",
+        "bytes": 526144,
+        "sha256": "97a5baf715037052a84b75b2b85398f14310d049292ee6f81ccf15c761d6d4b3"
+      },
+      "datasetCsv": {
+        "url": "https://slanglane.com/api/dataset.csv",
+        "relativePath": "data-sources/slanglane/raw/dataset.csv",
+        "bytes": 289060,
+        "sha256": "bd0a4bc7f2f33523a58e67eba6949d4f2bd24d1e0423a5f634c81f64bdeec182"
+      },
+      "searchIndexJson": {
+        "url": "https://slanglane.com/api/search-index",
+        "relativePath": "data-sources/slanglane/raw/search-index.json",
+        "bytes": 382935,
+        "sha256": "2100791b0ff9fc4ce4145eed7df643b2431c8e861e5c44a1d4dc27347be705e9"
+      },
+      "dataPageHtml": {
+        "url": "https://slanglane.com/data",
+        "relativePath": "data-sources/slanglane/raw/data-page.html",
+        "bytes": 17985,
+        "sha256": "d12a2a76b0a35e1c323e5db2023ba06e8c5c9e6ddde06c2afaa946189d82a6a0"
+      }
+    }
+  },
+  "baseline6B": {
+    "datasetVersion": "6B.1.0-personal-oewn",
+    "entriesTotal": 259101,
+    "sensesTotal": 497686
+  },
+  "counts": {
+    "rawRecords": 1295,
+    "validNormalizedRecords": 1282,
+    "rejectedRecords": 13,
+    "rejectionReasons": {
+      "numeric_leetspeak_low_learning_value": 2,
+      "self_harm_or_suicide_exclusion": 7,
+      "csam_or_extremist_hate_exclusion": 4
+    },
+    "exactDuplicatesSkippedSense": 2,
+    "existingHeadwordNewSlangSense": 231,
+    "similarButDistinctRetained": 4,
+    "newHeadwords": 1049,
+    "rawAliasesTotal": 132,
+    "aliasesSameAsHeadwordCase": 7,
+    "distinctCrossFormAliases": 124,
+    "aliasesMatchingExisting6bHeadword": 6
+  },
+  "distributions": {
+    "category": {
+      "internet": 1041,
+      "mature": 55,
+      "social": 41,
+      "regional": 37,
+      "digital": 19,
+      "workplace": 19,
+      "communication": 18,
+      "gaming": 16,
+      "texting": 16,
+      "fandom": 7,
+      "aesthetics": 7,
+      "pets": 6
+    },
+    "safetyTier": {
+      "informal": 1073,
+      "mature": 153,
+      "vulgar": 43,
+      "offensive": 13
+    },
+    "maturityEffective": {
+      "general": 1086,
+      "mature": 196
+    },
+    "registerBuckets": {
+      "informal": 969,
+      "context-dependent": 138,
+      "specialized_descriptive": 95,
+      "informal conversational": 80
+    },
+    "regions": {
+      "Online": 1224,
+      "UK": 101,
+      "IE": 74,
+      "US": 74
+    },
+    "curatedOverlaps": {
+      "irregularVerbs": 3
+    }
+  }
+}

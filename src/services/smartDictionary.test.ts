@@ -533,7 +533,7 @@ test('lookupSmartTerm handles EN-only entries, phrasal verbs without VI entry, d
 
   // 3. Phrasal verb not in local dataset, resolved from EN Dictionary API in Anh-Việt mode
   const callsBeforePv = translator.getCalls();
-  const pvLookup = await lookupSmartTerm('put away', 'vi', {
+  const pvLookup = await lookupSmartTerm('stow away', 'vi', {
     cache,
     definitionCache,
     translateTextsFn: translator.translateTextsFn,
@@ -541,7 +541,7 @@ test('lookupSmartTerm handles EN-only entries, phrasal verbs without VI entry, d
     lookupEnFn: async () => ({
       ok: true,
       data: {
-        word: 'put away',
+        word: 'stow away',
         entries: [
           {
             partOfSpeech: 'phrasal verb',

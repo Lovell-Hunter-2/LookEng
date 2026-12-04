@@ -25,6 +25,16 @@ export interface PronunciationInfo {
   audio: string | null;
 }
 
+export interface SemanticRelations {
+  synonyms?: string[];
+  antonyms?: string[];
+  hypernyms?: string[];
+  hyponyms?: string[];
+  meronyms?: string[];
+  holonyms?: string[];
+  related?: string[];
+}
+
 export interface EnExample {
   en: string;
   vi: string | null;
@@ -34,7 +44,9 @@ export interface EnSense {
   definition: string;
   examples: EnExample[];
   synonyms: string[];
+  antonyms?: string[];
   labels: string[];
+  semanticRelations?: SemanticRelations;
   isSupplemental?: boolean;
   provenance?: SenseSourceProvenance[];
 }
@@ -52,6 +64,7 @@ export interface EnLookupResponse {
   word: string;
   entries: EnEntry[];
   sources: DictSource[];
+  semanticRelations?: SemanticRelations;
 }
 
 export interface ViExample {
@@ -66,6 +79,10 @@ export interface ViSense {
   definitionVi?: string;
   isPendingTranslation?: boolean;
   examples: ViExample[];
+  synonyms?: string[];
+  antonyms?: string[];
+  semanticRelations?: SemanticRelations;
+  labels?: string[];
   isSupplemental?: boolean;
   provenance?: SenseSourceProvenance[];
 }
@@ -74,6 +91,7 @@ export interface ViLookupResponse {
   word: string;
   senses: ViSense[];
   sources: DictSource[];
+  semanticRelations?: SemanticRelations;
 }
 
 export interface AiExplainWord {
@@ -452,9 +470,33 @@ export type SmartInputType =
   | 'sentence'
   | 'paragraph';
 
+export interface DetectedExpressionSense {
+  id: string;
+  level?: StoryLevel;
+  meaningVi: string;
+  meaningEn?: string;
+  literal?: string;
+  ipa?: string;
+  synonyms?: string[];
+  topic?: string;
+  partOfSpeech?: string;
+  separable?: boolean;
+  transitivity?: 'transitive' | 'intransitive' | 'both';
+  separabilityLabel?: 'separable' | 'inseparable' | 'intransitive';
+  register?: string;
+  group?: string;
+  similar?: string[];
+  patterns?: string[];
+  example?: {
+    en: string;
+    vi: string;
+  };
+  source?: string;
+}
+
 export interface DetectedExpressionMatch {
   id: string;
-  kind: 'idiom' | 'phrasalVerb' | 'collocation' | 'expression';
+  kind: 'idiom' | 'phrasalVerb' | 'collocation' | 'expression' | 'phrase';
   term: string;
   matchedText: string;
   meaningVi: string;
@@ -467,11 +509,79 @@ export interface DetectedExpressionMatch {
   partOfSpeech?: string;
   separable?: boolean;
   transitivity?: 'transitive' | 'intransitive' | 'both';
+  separabilityLabel?: 'separable' | 'inseparable' | 'intransitive';
+  register?: string;
+  similar?: string[];
+  baseVerb?: string;
   patterns?: string[];
   example?: {
     en: string;
     vi: string;
   };
+  senses?: DetectedExpressionSense[];
+  sourceAttribution?: 'local' | 'englishcue' | 'combined';
+}
+
+export interface EnglishCueCollocationItem {
+  id: string;
+  collocation: string;
+  level: string;
+  meaning: string;
+  example: string;
+}
+
+export interface EnglishCueCollocationGroup {
+  group: string;
+  items: EnglishCueCollocationItem[];
+}
+
+export interface EnglishCueHeadwordCollocations {
+  headword: string;
+  normalizedHeadword: string;
+  kind: string;
+  url: string;
+  groups: EnglishCueCollocationGroup[];
+}
+
+export interface EnglishCueConfusedWordItem {
+  id: string;
+  word: string;
+  normalizedWord: string;
+  partOfSpeech: string;
+  meaning: string;
+  example: string;
+}
+
+export interface EnglishCueConfusedWordGroup {
+  pair: string;
+  level: string;
+  tip: string;
+  url: string;
+  words: EnglishCueConfusedWordItem[];
+}
+
+export interface EnglishCueVerbFormsInfo {
+  verb: string;
+  thirdPerson: string;
+  pastSimple: string;
+  pastParticiple: string;
+  ingForm: string;
+  irregular: boolean;
+  level: string;
+  meaning: string;
+  url: string;
+}
+
+export interface EnglishCueLexicalEnrichment {
+  baseVerb?: string;
+  separabilityTypes?: Array<'separable' | 'inseparable' | 'intransitive'>;
+  registerLabels?: string[];
+  similarExpressions?: string[];
+  cefrLevel?: string;
+  collocations?: EnglishCueHeadwordCollocations | null;
+  confusedWordGroups?: EnglishCueConfusedWordGroup[];
+  verbForms?: EnglishCueVerbFormsInfo | null;
+  topicTags?: Array<{ topic: string; level: string }>;
 }
 
 export interface InputDetectionResult {

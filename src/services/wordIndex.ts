@@ -1,7 +1,11 @@
 import { PHRASES_LIBRARY } from '../data/phrases';
+import { getEnglishCueSuggestionTerms } from './englishcue/enrichment';
 
 const PHRASE_SUGGESTIONS: string[] = Array.from(
-  new Set(PHRASES_LIBRARY.map((p) => p.phrase.trim().toLowerCase()).filter(Boolean))
+  new Set([
+    ...PHRASES_LIBRARY.map((p) => p.phrase.trim().toLowerCase()).filter(Boolean),
+    ...getEnglishCueSuggestionTerms(),
+  ])
 );
 
 let wordsList: string[] = [];

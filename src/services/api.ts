@@ -24,13 +24,23 @@ function isOfflineNow(): boolean {
   return typeof navigator !== 'undefined' && navigator.onLine === false;
 }
 
-async function fetchJson<T>(url: string, init?: RequestInit): Promise<ApiResult<T>> {
+async function fetchJson<T>(
+  url: string,
+  init?: RequestInit,
+  timeoutMs = 10000
+): Promise<ApiResult<T>> {
   if (isOfflineNow()) {
     return { ok: false, reason: 'offline' };
   }
 
+  const controller = typeof AbortController !== 'undefined' ? new AbortController() : null;
+  const timer = controller && timeoutMs > 0 ? setTimeout(() => controller.abort(), timeoutMs) : null;
+
   try {
-    const res = await fetch(url, init);
+    const res = await fetch(url, {
+      ...init,
+      signal: init?.signal ?? controller?.signal,
+    });
     if (res.status === 404) {
       const body = await res.json().catch(() => ({}));
       return {
@@ -56,6 +66,8 @@ async function fetchJson<T>(url: string, init?: RequestInit): Promise<ApiResult<
     return { ok: true, data };
   } catch {
     return { ok: false, reason: isOfflineNow() ? 'offline' : 'unavailable' };
+  } finally {
+    if (timer) clearTimeout(timer);
   }
 }
 
@@ -242,11 +254,15 @@ export async function callAiTask<T>(
     payload.providerOrder = options.providerOrder;
   }
 
-  return fetchJson<T>('/api/ai', {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify(payload),
-  });
+  return fetchJson<T>(
+    '/api/ai',
+    {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload),
+    },
+    30000
+  );
 }
 
 export async function aiExplainWord(

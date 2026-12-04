@@ -122,8 +122,8 @@ test('1. Production manifest metadata maps cleanly to all 5 pack cards with hone
 
   const core = sorted[0];
   assert.equal(core.pack.recommendedDefault, true);
-  assert.equal(core.pack.entryCount, 143691);
-  assert.equal(core.pack.senseCount, 275515);
+  assert.equal(core.pack.entryCount, 161608);
+  assert.equal(core.pack.senseCount, 376750);
   assert.equal(resolvePackUiStatus(core), 'not_installed');
   assert.equal(getPackStatusLabel('not_installed'), 'Chưa cài đặt');
 
@@ -135,8 +135,8 @@ test('1. Production manifest metadata maps cleanly to all 5 pack cards with hone
 
   const full = sorted[4];
   assert.equal(full.pack.packKind, 'composite_bundle');
-  assert.equal(full.pack.entryCount, 218772);
-  assert.equal(full.pack.senseCount, 356219);
+  assert.equal(full.pack.entryCount, 260151);
+  assert.equal(full.pack.senseCount, 498967);
   assert.match(getPackScopeNote(full.pack), /không lưu trùng lặp/i);
 
   const overview = computeInstalledPacksOverview(sorted);

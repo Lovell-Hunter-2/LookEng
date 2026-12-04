@@ -1,0 +1,114 @@
+{
+  "phase": "6C",
+  "scope": "private_personal_use_only",
+  "publicRedistributionApproved": false,
+  "datasetVersion": "6C.1.0-personal-slanglane",
+  "packVersion": "6C.1.0",
+  "rawSlanglaneVerified": {
+    "sourceId": "slanglane",
+    "releaseId": "daily-2026-12-04",
+    "snapshotCheckedAt": "2026-12-04T06:10:25.667Z",
+    "downloadedAt": "2026-12-04T09:55:37Z",
+    "etag": "97a5baf715037052a84b75b2b85398f14310d049292ee6f81ccf15c761d6d4b3",
+    "license": "CC BY 4.0",
+    "files": {
+      "datasetJsonl": {
+        "url": "https://slanglane.com/api/dataset.jsonl",
+        "relativePath": "data-sources/slanglane/raw/dataset.jsonl",
+        "bytes": 526144,
+        "sha256": "97a5baf715037052a84b75b2b85398f14310d049292ee6f81ccf15c761d6d4b3"
+      },
+      "datasetCsv": {
+        "url": "https://slanglane.com/api/dataset.csv",
+        "relativePath": "data-sources/slanglane/raw/dataset.csv",
+        "bytes": 289060,
+        "sha256": "bd0a4bc7f2f33523a58e67eba6949d4f2bd24d1e0423a5f634c81f64bdeec182"
+      },
+      "searchIndexJson": {
+        "url": "https://slanglane.com/api/search-index",
+        "relativePath": "data-sources/slanglane/raw/search-index.json",
+        "bytes": 382935,
+        "sha256": "2100791b0ff9fc4ce4145eed7df643b2431c8e861e5c44a1d4dc27347be705e9"
+      },
+      "dataPageHtml": {
+        "url": "https://slanglane.com/data",
+        "relativePath": "data-sources/slanglane/raw/data-page.html",
+        "bytes": 17985,
+        "sha256": "d12a2a76b0a35e1c323e5db2023ba06e8c5c9e6ddde06c2afaa946189d82a6a0"
+      }
+    }
+  },
+  "baseline6B": {
+    "entriesTotal": 259102,
+    "sensesTotal": 497687,
+    "inflectionsTotal": 212546
+  },
+  "slanglanePromotion": {
+    "stagedCanonicalRecordsProcessed": 1282,
+    "existing6bEntriesEnriched": 231,
+    "newEntriesCreated": 1049,
+    "addedNewSenses": 1280,
+    "skippedDuplicateSenses": 2,
+    "addedAliasesAsInflections": 115,
+    "skippedDuplicateAliases": 9,
+    "skippedOrphanAliases": 0
+  },
+  "promotedTotals": {
+    "entriesTotal": 260151,
+    "sensesTotal": 498967,
+    "inflectionsTotal": 212661,
+    "entryShards": 201,
+    "inflectionShards": 129,
+    "packShardsTotal": 362,
+    "fullCompressedSizeBytes": 97397419,
+    "fullUncompressedSizeBytes": 1404859003,
+    "fullEstimatedStorageSizeBytes": 2107288505
+  },
+  "packsSummary": [
+    {
+      "packId": "core-single-word",
+      "entryCount": 161608,
+      "senseCount": 376750,
+      "inflectionCount": 132915,
+      "shardCount": 217,
+      "compressedSizeBytes": 70303959,
+      "uncompressedSizeBytes": 1046614374
+    },
+    {
+      "packId": "phrasal-verbs-open",
+      "entryCount": 3279,
+      "senseCount": 9029,
+      "inflectionCount": 7204,
+      "shardCount": 7,
+      "compressedSizeBytes": 1773281,
+      "uncompressedSizeBytes": 26369969
+    },
+    {
+      "packId": "expressions-koreader",
+      "entryCount": 1167,
+      "senseCount": 1239,
+      "inflectionCount": 387,
+      "shardCount": 2,
+      "compressedSizeBytes": 224360,
+      "uncompressedSizeBytes": 3016474
+    },
+    {
+      "packId": "extended-multiword",
+      "entryCount": 94097,
+      "senseCount": 111949,
+      "inflectionCount": 72155,
+      "shardCount": 136,
+      "compressedSizeBytes": 25095819,
+      "uncompressedSizeBytes": 328858186
+    },
+    {
+      "packId": "full-offline-dictionary",
+      "entryCount": 260151,
+      "senseCount": 498967,
+      "inflectionCount": 212661,
+      "shardCount": 362,
+      "compressedSizeBytes": 97397419,
+      "uncompressedSizeBytes": 1404859003
+    }
+  ]
+}

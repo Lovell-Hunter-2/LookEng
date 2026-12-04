@@ -94,21 +94,21 @@ export function getPackScopeNote(pack: OfflinePackDefinition): string {
     return 'Gói tổng hợp: tự động bỏ qua dữ liệu đã có và không lưu trùng lặp giữa các gói.';
   }
   if (pack.packId === 'core-single-word' || pack.recommendedDefault) {
-    return 'Khuyên dùng để bắt đầu — bao phủ phần lớn từ đơn và biến thể chia thì/số nhiều.';
+    return 'Khuyên dùng để bắt đầu — bao phủ phần lớn từ đơn, biến thể chia thì/số nhiều, từ vựng EnglishCue, mạng nghĩa Open English WordNet 2025+ và tiếng lóng SlangLane (CC BY 4.0).';
   }
   if (pack.packId === 'phrasal-verbs-open' || pack.classificationConfidence === 'heuristic_medium') {
-    return 'Lọc theo quy tắc từ nguồn mở; bổ sung cho bộ cụm động từ chuẩn có sẵn trong LookEng.';
+    return 'Lọc theo quy tắc từ nguồn mở kết hợp EnglishCue (CC BY 4.0); bổ sung cho bộ cụm động từ chuẩn có sẵn trong LookEng.';
   }
   if (
     pack.packId === 'expressions-koreader' ||
     pack.classificationConfidence === 'native_pos_heterogeneous'
   ) {
-    return 'Chỉ gồm các mục gắn nhãn phrase từ KOReader (tục ngữ, cụm câu, viết tắt), không phải từ điển thành ngữ đầy đủ.';
+    return 'Gồm các mục gắn nhãn phrase từ KOReader (tục ngữ, cụm câu, viết tắt), cụm từ theo chủ đề EnglishCue và cụm tiếng lóng hiện đại SlangLane (CC BY 4.0), không phải từ điển thành ngữ đầy đủ.';
   }
   if (pack.packId === 'extended-multiword' || pack.classificationConfidence === 'high_mixed_domain') {
-    return 'Gồm danh từ ghép thông dụng, danh từ riêng và thuật ngữ khoa học/sinh học WordNet.';
+    return 'Gồm danh từ ghép thông dụng, thành ngữ/collocations EnglishCue (CC BY 4.0), danh từ riêng, thuật ngữ Open English WordNet 2025+ và cụm từ hiện đại SlangLane.';
   }
-  return 'Dữ liệu từ điển mở kết hợp bổ sung SkyPedia bản cá nhân.';
+  return 'Dữ liệu từ điển mở (bao gồm EnglishCue, Open English WordNet 2025+ & SlangLane CC BY 4.0) kết hợp bổ sung SkyPedia bản cá nhân.';
 }
 
 export function getFriendlyPackDescription(pack: OfflinePackDefinition): string {

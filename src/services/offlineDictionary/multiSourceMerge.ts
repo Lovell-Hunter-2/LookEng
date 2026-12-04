@@ -4,6 +4,7 @@ import type {
   EnExample,
   EnLookupResponse,
   EnSense,
+  SemanticRelations,
   SenseSourceProvenance,
   ViExample,
   ViLookupResponse,
@@ -14,6 +15,7 @@ import type {
   OfflineCanonicalEntry,
   OfflineCanonicalSense,
   OfflinePronunciation,
+  OfflineSemanticRelations,
   OfflineSourceRef,
   OfflineSourceRepoKey,
   OfflineVietnameseGloss,
@@ -68,6 +70,36 @@ export const SOURCE_ELIGIBILITY_REGISTRY: Record<string, SourceEligibilityRecord
     ],
     attributionRequired: true,
     shareAlikeRequired: true,
+  },
+  englishcue: {
+    sourceId: 'englishcue',
+    repository: 'englishcue.app/datasets',
+    datasetVersion: 'phase6a-2026-cc-by-4.0',
+    declaredLicense: 'CC BY 4.0',
+    status: 'eligible_production',
+    blockingReasons: [],
+    attributionRequired: true,
+    shareAlikeRequired: false,
+  },
+  'open-english-wordnet': {
+    sourceId: 'open-english-wordnet',
+    repository: 'globalwordnet/english-wordnet',
+    datasetVersion: '2025+',
+    declaredLicense: 'CC BY 4.0',
+    status: 'eligible_production',
+    blockingReasons: [],
+    attributionRequired: true,
+    shareAlikeRequired: false,
+  },
+  slanglane: {
+    sourceId: 'slanglane',
+    repository: 'slanglane.com',
+    datasetVersion: 'daily-2026-12-03',
+    declaredLicense: 'CC BY 4.0',
+    status: 'eligible_production',
+    blockingReasons: [],
+    attributionRequired: true,
+    shareAlikeRequired: false,
   },
 };
 
@@ -318,6 +350,46 @@ function mergeUniqueStrings(
   return out;
 }
 
+const SEMANTIC_RELATION_KEYS: ReadonlyArray<keyof SemanticRelations> = [
+  'synonyms',
+  'antonyms',
+  'hypernyms',
+  'hyponyms',
+  'meronyms',
+  'holonyms',
+  'related',
+];
+
+export function mergeSemanticRelations(
+  a?: SemanticRelations | OfflineSemanticRelations | null,
+  b?: SemanticRelations | OfflineSemanticRelations | null,
+  limit = 16
+): SemanticRelations | undefined {
+  if (!a && !b) return undefined;
+  const out: SemanticRelations = {};
+  let hasAny = false;
+  for (const key of SEMANTIC_RELATION_KEYS) {
+    const merged = mergeUniqueStrings(a?.[key], b?.[key], limit);
+    if (merged.length > 0) {
+      out[key] = merged;
+      hasAny = true;
+    }
+  }
+  return hasAny ? out : undefined;
+}
+
+export function aggregateResponseSemanticRelations(
+  items: ReadonlyArray<SemanticRelations | OfflineSemanticRelations | undefined | null>,
+  limit = 20
+): SemanticRelations | undefined {
+  let acc: SemanticRelations | undefined;
+  for (const item of items) {
+    if (!item) continue;
+    acc = mergeSemanticRelations(acc, item, limit);
+  }
+  return acc;
+}
+
 function buildDefaultProvenanceFromSources(
   sources: ReadonlyArray<DictSource>,
   originalMeaning: string,
@@ -450,6 +522,12 @@ export function mergeViLookupWithLocalData(
     const cloned: ViSense = {
       ...raw,
       examples: [...(raw.examples || [])],
+      ...(raw.synonyms?.length ? { synonyms: [...raw.synonyms] } : {}),
+      ...(raw.antonyms?.length ? { antonyms: [...raw.antonyms] } : {}),
+      ...(raw.semanticRelations
+        ? { semanticRelations: mergeSemanticRelations(raw.semanticRelations, undefined) }
+        : {}),
+      ...(raw.labels?.length ? { labels: [...raw.labels] } : {}),
       isSupplemental: Boolean(raw.isSupplemental),
       provenance,
     };
@@ -512,6 +590,14 @@ export function mergeViLookupWithLocalData(
       if (!existing.definitionVi && sec.definitionVi) {
         existing.definitionVi = sec.definitionVi;
       }
+      const mergedSyns = mergeUniqueStrings(existing.synonyms, sec.synonyms, 10);
+      if (mergedSyns.length > 0) existing.synonyms = mergedSyns;
+      const mergedAnts = mergeUniqueStrings(existing.antonyms, sec.antonyms, 10);
+      if (mergedAnts.length > 0) existing.antonyms = mergedAnts;
+      const mergedRel = mergeSemanticRelations(existing.semanticRelations, sec.semanticRelations);
+      if (mergedRel) existing.semanticRelations = mergedRel;
+      const mergedLabels = mergeUniqueStrings(existing.labels, sec.labels, 6);
+      if (mergedLabels.length > 0) existing.labels = mergedLabels;
       existing.provenance = deduplicateProvenance([
         ...(existing.provenance || []),
         ...secProvenance,
@@ -525,6 +611,11 @@ export function mergeViLookupWithLocalData(
       preservedConflictCount += 1;
     }
 
+    const newSyns = mergeUniqueStrings(sec.synonyms, undefined, 10);
+    const newAnts = mergeUniqueStrings(sec.antonyms, undefined, 10);
+    const newRel = mergeSemanticRelations(sec.semanticRelations, undefined);
+    const newLabels = mergeUniqueStrings(sec.labels, undefined, 6);
+
     const newSense: ViSense = {
       partOfSpeech: sec.partOfSpeech,
       meaningVi,
@@ -532,6 +623,10 @@ export function mergeViLookupWithLocalData(
       ...(sec.definitionVi ? { definitionVi: sec.definitionVi } : {}),
       ...(sec.isPendingTranslation ? { isPendingTranslation: sec.isPendingTranslation } : {}),
       examples: mergeViExamples(sec.examples, [], 4),
+      ...(newSyns.length > 0 ? { synonyms: newSyns } : {}),
+      ...(newAnts.length > 0 ? { antonyms: newAnts } : {}),
+      ...(newRel ? { semanticRelations: newRel } : {}),
+      ...(newLabels.length > 0 ? { labels: newLabels } : {}),
       isSupplemental: true,
       provenance: secProvenance,
     };
@@ -558,11 +653,18 @@ export function mergeViLookupWithLocalData(
     ? deduplicateSources([...primaryVi.sources, ...eligibleSecondarySources])
     : primaryVi.sources;
 
+  const aggregatedRelations = aggregateResponseSemanticRelations([
+    primaryVi.semanticRelations,
+    contributedFromSecondary ? secondaryVi.semanticRelations : undefined,
+    ...mergedSenses.map((s) => s.semanticRelations),
+  ]);
+
   return {
     data: {
       word: primaryVi.word || secondaryVi.word,
       senses: mergedSenses,
       sources: mergedSources,
+      ...(aggregatedRelations ? { semanticRelations: aggregatedRelations } : {}),
     },
     stats: {
       primaryCount: primaryVi.senses.length,
@@ -667,6 +769,10 @@ export function mergeEnLookupWithLocalData(
         ...s,
         examples: [...(s.examples || [])],
         synonyms: [...(s.synonyms || [])],
+        ...(s.antonyms?.length ? { antonyms: [...s.antonyms] } : {}),
+        ...(s.semanticRelations
+          ? { semanticRelations: mergeSemanticRelations(s.semanticRelations, undefined) }
+          : {}),
         labels: [...(s.labels || [])],
         isSupplemental: Boolean(s.isSupplemental),
         provenance,
@@ -715,7 +821,15 @@ export function mergeEnLookupWithLocalData(
       const existing = compKey ? exactSenseByKey.get(compKey) : undefined;
       if (existing) {
         existing.examples = mergeEnExamples(existing.examples, secSense.examples, 4);
-        existing.synonyms = mergeUniqueStrings(existing.synonyms, secSense.synonyms, 8);
+        existing.synonyms = mergeUniqueStrings(existing.synonyms, secSense.synonyms, 10);
+        const mergedAnts = mergeUniqueStrings(existing.antonyms, secSense.antonyms, 10);
+        if (mergedAnts.length > 0) existing.antonyms = mergedAnts;
+        const mergedRel = mergeSemanticRelations(
+          existing.semanticRelations,
+          secSense.semanticRelations
+        );
+        if (mergedRel) existing.semanticRelations = mergedRel;
+        existing.labels = mergeUniqueStrings(existing.labels, secSense.labels, 6);
         existing.provenance = deduplicateProvenance([
           ...(existing.provenance || []),
           ...secProv,
@@ -749,10 +863,14 @@ export function mergeEnLookupWithLocalData(
         orderedPosKeys.push(posKey);
       }
 
+      const newAnts = mergeUniqueStrings(secSense.antonyms, undefined, 10);
+      const newRel = mergeSemanticRelations(secSense.semanticRelations, undefined);
       const added: EnSense = {
         definition: def,
         examples: mergeEnExamples(secSense.examples, [], 4),
-        synonyms: mergeUniqueStrings(secSense.synonyms, [], 8),
+        synonyms: mergeUniqueStrings(secSense.synonyms, [], 10),
+        ...(newAnts.length > 0 ? { antonyms: newAnts } : {}),
+        ...(newRel ? { semanticRelations: newRel } : {}),
         labels: mergeUniqueStrings(secSense.labels, [], 4),
         isSupplemental: true,
         provenance: secProv,
@@ -776,6 +894,12 @@ export function mergeEnLookupWithLocalData(
     })
   );
 
+  const aggregatedRelations = aggregateResponseSemanticRelations([
+    primaryEn.semanticRelations,
+    contributed ? secondaryEn.semanticRelations : undefined,
+    ...finalEntries.flatMap((e) => e.senses.map((s) => s.semanticRelations)),
+  ]);
+
   return {
     data: {
       word: primaryEn.word || secondaryEn.word,
@@ -783,6 +907,7 @@ export function mergeEnLookupWithLocalData(
       sources: contributed
         ? deduplicateSources([...primaryEn.sources, ...eligibleSecondarySources])
         : primaryEn.sources,
+      ...(aggregatedRelations ? { semanticRelations: aggregatedRelations } : {}),
     },
     stats: {
       primaryCount: primaryTotal,
@@ -918,6 +1043,11 @@ function mergeCanonicalSenseItems(
 
   const mergedSourceRefs = mergeSourceRefs(primary.sourceRefs, secondary.sourceRefs);
   const distinctRepos = new Set(mergedSourceRefs.map((r) => r.sourceRepo));
+  const mergedSemanticRelations = mergeSemanticRelations(
+    primary.semanticRelations,
+    secondary.semanticRelations,
+    16
+  );
 
   return {
     ...primary,
@@ -930,6 +1060,10 @@ function mergeCanonicalSenseItems(
       10
     ),
     examples: mergedExamples,
+    ...(mergedSemanticRelations ? { semanticRelations: mergedSemanticRelations } : {}),
+    ...(primary.labels?.length || secondary.labels?.length
+      ? { labels: mergeUniqueStrings(primary.labels, secondary.labels, 6) }
+      : {}),
     agreementCount: Math.max(primary.agreementCount, distinctRepos.size),
     confidenceProvenance: [...primary.confidenceProvenance, ...secondary.confidenceProvenance],
     sourceRefs: mergedSourceRefs,
@@ -1002,6 +1136,9 @@ export function mergeCanonicalOfflineEntries(
         englishDefinitions: [...s.englishDefinitions],
         unalignedDefinitionsEn: [...s.unalignedDefinitionsEn],
         examples: [...s.examples],
+        ...(s.semanticRelations
+          ? { semanticRelations: mergeSemanticRelations(s.semanticRelations, undefined, 16) }
+          : {}),
         confidenceProvenance: [...s.confidenceProvenance],
         sourceRefs: [...s.sourceRefs],
         qualityFlags: [...s.qualityFlags],
@@ -1089,6 +1226,9 @@ export function mergeCanonicalOfflineEntries(
           englishDefinitions: [...secSense.englishDefinitions],
           unalignedDefinitionsEn: [...secSense.unalignedDefinitionsEn],
           examples: [...secSense.examples],
+          ...(secSense.semanticRelations
+            ? { semanticRelations: mergeSemanticRelations(secSense.semanticRelations, undefined, 16) }
+            : {}),
           confidenceProvenance: [...secSense.confidenceProvenance],
           sourceRefs: [...secSense.sourceRefs],
           qualityFlags: [...secSense.qualityFlags],

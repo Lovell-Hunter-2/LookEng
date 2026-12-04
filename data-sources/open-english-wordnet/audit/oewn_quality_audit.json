@@ -1,0 +1,85 @@
+{
+  "phase": "6B",
+  "source": "Open English WordNet 2025+ (CC BY 4.0; derived from Princeton WordNet)",
+  "archiveVerified": {
+    "edition": "2025+ (JSON)",
+    "archivePath": "data-sources/open-english-wordnet/raw/english-wordnet-2025-plus-json.zip",
+    "bytes": 11298794,
+    "sha256": "8832b8fa26a14c0ba8c99bb1ef8db6f9e122a6d9193b65ca9e0ef572580fee7e",
+    "extractedJsonFiles": 73,
+    "resolvedDownloadUrl": "https://en-word.net/downloads/english-wordnet-2025-plus-json.zip"
+  },
+  "baseline6A": {
+    "entriesTotal": 219659,
+    "sensesTotal": 360721,
+    "uniqueNormalizedHeadwords": 202249
+  },
+  "metrics14": {
+    "1_rawWordNetEntryCount": 161875,
+    "2_rawWordNetSynsetCount": 120564,
+    "3_rawWordNetSenseCount": 212659,
+    "4_normalizedValidEntriesCount": 162171,
+    "5_rejectedOrMalformedCount": 0,
+    "6_headwordsAlreadyInBaseline": 147319,
+    "7_netNewHeadwordsAdded": 5140,
+    "8_existingHeadwordsEnrichedWithNewSenses": 122729,
+    "9_existingSensesEnrichedWithDefsExamplesOrRelations": 75694,
+    "10_exactDuplicateSensesMergedOrSkipped": 75694,
+    "11_similarButDistinctSensesRetained": 34401,
+    "12_semanticRelationCoverage": {
+      "sensesWithAnySemanticRelation": 211877,
+      "uniqueHeadwordsWithAnySemanticRelation": 152237,
+      "sensesByRelationType": {
+        "synonyms": 147048,
+        "hypernyms": 176700,
+        "holonyms": 40028,
+        "hyponyms": 41857,
+        "related": 61348,
+        "meronyms": 19532,
+        "antonyms": 7774
+      },
+      "totalRelationEdges": {
+        "synonyms": 319106,
+        "hypernyms": 182917,
+        "holonyms": 43327,
+        "hyponyms": 132139,
+        "related": 86142,
+        "meronyms": 38008,
+        "antonyms": 7967
+      }
+    },
+    "13_estimatedStorageImpactBytes": {
+      "stagedDeltaUncompressedBytes": 422040134,
+      "estimatedAddedCompressedBytes": 28072914
+    },
+    "14_curatedAndBaselineOverlaps": {
+      "with6A_thichhoc": 146927,
+      "with6A_koreader": 12754,
+      "with6A_skypedia": 50192,
+      "with6A_englishcue": 2718,
+      "withCurated_phrases": 143,
+      "withCurated_idioms": 14,
+      "withCurated_phrasalVerbs": 35,
+      "withCurated_irregularVerbs": 331,
+      "withCurated_proverbs": 0
+    }
+  },
+  "additionalStats": {
+    "rawHomographsMerged": 108,
+    "validNormalizedSenses": 212659,
+    "sensesWithExamples": 62286,
+    "posBreakdown": {
+      "noun": 135031,
+      "proper_noun": 16701,
+      "adverb": 5601,
+      "adjective": 30179,
+      "verb": 25147
+    },
+    "rejectionReasons": {},
+    "newEntriesCreated": 39442,
+    "newSensesAdded": 136965,
+    "normalizedInflectionsFromForms": 4451,
+    "netNewInflectionsStaged": 3,
+    "skippedExistingInflections": 4448
+  }
+}
