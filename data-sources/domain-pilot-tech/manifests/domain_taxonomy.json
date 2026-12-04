@@ -1,0 +1,181 @@
+{
+  "schemaVersion": "lookeng-domain-taxonomy-6d2.v1",
+  "generatedAt": "2026-12-04T04:22:00-08:00",
+  "pilotScope": {
+    "primaryDomain": "tech_it",
+    "secondarySampleDomain": "science_edu",
+    "plannedFullDomains": 10
+  },
+  "domains": [
+    {
+      "domainId": "tech_it",
+      "groupNumber": 1,
+      "nameEn": "Technology & IT",
+      "nameVi": "Công nghệ & CNTT",
+      "pilotStatus": "full_pilot",
+      "subdomains": [
+        { "subdomainId": "programming", "nameEn": "Programming", "nameVi": "Lập trình" },
+        { "subdomainId": "software_engineering", "nameEn": "Software Engineering", "nameVi": "Kỹ thuật phần mềm" },
+        { "subdomainId": "ai_ml", "nameEn": "Artificial Intelligence & Machine Learning", "nameVi": "Trí tuệ nhân tạo & Học máy" },
+        { "subdomainId": "data_science", "nameEn": "Data Science", "nameVi": "Khoa học dữ liệu" },
+        { "subdomainId": "cybersecurity", "nameEn": "Cybersecurity", "nameVi": "An ninh mạng" },
+        { "subdomainId": "computer_networks", "nameEn": "Computer Networks", "nameVi": "Mạng máy tính" },
+        { "subdomainId": "cloud_computing", "nameEn": "Cloud Computing", "nameVi": "Điện toán đám mây" },
+        { "subdomainId": "devops", "nameEn": "DevOps", "nameVi": "DevOps & Vận hành" }
+      ]
+    },
+    {
+      "domainId": "business_econ",
+      "groupNumber": 2,
+      "nameEn": "Business & Economics",
+      "nameVi": "Kinh doanh & Kinh tế học",
+      "pilotStatus": "taxonomy_defined_only",
+      "subdomains": [
+        { "subdomainId": "business_administration", "nameEn": "Business Administration", "nameVi": "Quản trị kinh doanh" },
+        { "subdomainId": "management", "nameEn": "Management", "nameVi": "Quản lý" },
+        { "subdomainId": "economics", "nameEn": "Economics", "nameVi": "Kinh tế học" },
+        { "subdomainId": "international_trade", "nameEn": "International Trade", "nameVi": "Thương mại quốc tế" },
+        { "subdomainId": "entrepreneurship", "nameEn": "Entrepreneurship", "nameVi": "Khởi nghiệp" },
+        { "subdomainId": "human_resources", "nameEn": "Human Resources", "nameVi": "Nhân sự" },
+        { "subdomainId": "operations_management", "nameEn": "Operations Management", "nameVi": "Quản trị vận hành" }
+      ]
+    },
+    {
+      "domainId": "finance_banking",
+      "groupNumber": 3,
+      "nameEn": "Finance & Banking",
+      "nameVi": "Tài chính & Ngân hàng",
+      "pilotStatus": "taxonomy_defined_only",
+      "subdomains": [
+        { "subdomainId": "accounting", "nameEn": "Accounting", "nameVi": "Kế toán" },
+        { "subdomainId": "financial_statements", "nameEn": "Financial Statements", "nameVi": "Báo cáo tài chính" },
+        { "subdomainId": "corporate_finance", "nameEn": "Corporate Finance", "nameVi": "Tài chính doanh nghiệp" },
+        { "subdomainId": "banking", "nameEn": "Banking", "nameVi": "Ngân hàng" },
+        { "subdomainId": "investment", "nameEn": "Investment", "nameVi": "Đầu tư" },
+        { "subdomainId": "financial_markets", "nameEn": "Financial Markets", "nameVi": "Thị trường tài chính" },
+        { "subdomainId": "insurance", "nameEn": "Insurance", "nameVi": "Bảo hiểm" },
+        { "subdomainId": "risk_management", "nameEn": "Risk Management", "nameVi": "Quản trị rủi ro" }
+      ]
+    },
+    {
+      "domainId": "marketing_ecom",
+      "groupNumber": 4,
+      "nameEn": "Marketing & E-commerce",
+      "nameVi": "Tiếp thị & Thương mại điện tử",
+      "pilotStatus": "taxonomy_defined_only",
+      "subdomains": [
+        { "subdomainId": "digital_marketing", "nameEn": "Digital Marketing", "nameVi": "Tiếp thị số" },
+        { "subdomainId": "seo", "nameEn": "SEO", "nameVi": "Tối ưu hóa công cụ tìm kiếm (SEO)" },
+        { "subdomainId": "sem", "nameEn": "SEM", "nameVi": "Tiếp thị công cụ tìm kiếm (SEM)" },
+        { "subdomainId": "branding", "nameEn": "Branding", "nameVi": "Thương hiệu" },
+        { "subdomainId": "advertising", "nameEn": "Advertising", "nameVi": "Quảng cáo" },
+        { "subdomainId": "social_media_marketing", "nameEn": "Social Media Marketing", "nameVi": "Tiếp thị mạng xã hội" },
+        { "subdomainId": "marketing_analytics", "nameEn": "Marketing Analytics", "nameVi": "Phân tích tiếp thị" },
+        { "subdomainId": "ecommerce", "nameEn": "E-commerce", "nameVi": "Thương mại điện tử" },
+        { "subdomainId": "consumer_behavior", "nameEn": "Consumer Behavior", "nameVi": "Hành vi người tiêu dùng" }
+      ]
+    },
+    {
+      "domainId": "law",
+      "groupNumber": 5,
+      "nameEn": "Law",
+      "nameVi": "Luật học",
+      "pilotStatus": "taxonomy_defined_only",
+      "subdomains": [
+        { "subdomainId": "contract_law", "nameEn": "Contract Law", "nameVi": "Luật hợp đồng" },
+        { "subdomainId": "commercial_law", "nameEn": "Commercial Law", "nameVi": "Luật thương mại" },
+        { "subdomainId": "corporate_law", "nameEn": "Corporate Law", "nameVi": "Luật doanh nghiệp" },
+        { "subdomainId": "intellectual_property", "nameEn": "Intellectual Property", "nameVi": "Sở hữu trí tuệ" },
+        { "subdomainId": "competition_law", "nameEn": "Competition Law", "nameVi": "Luật cạnh tranh" },
+        { "subdomainId": "legal_procedure", "nameEn": "Legal Procedure", "nameVi": "Tố tụng pháp lý" },
+        { "subdomainId": "international_law", "nameEn": "International Law", "nameVi": "Luật quốc tế" }
+      ]
+    },
+    {
+      "domainId": "science_edu",
+      "groupNumber": 6,
+      "nameEn": "Science & Education",
+      "nameVi": "Khoa học & Giáo dục",
+      "pilotStatus": "subset_pilot",
+      "subdomains": [
+        { "subdomainId": "biology", "nameEn": "Biology", "nameVi": "Sinh học" },
+        { "subdomainId": "chemistry", "nameEn": "Chemistry", "nameVi": "Hóa học" },
+        { "subdomainId": "physics", "nameEn": "Physics", "nameVi": "Vật lý" },
+        { "subdomainId": "mathematics", "nameEn": "Mathematics", "nameVi": "Toán học" },
+        { "subdomainId": "environmental_science", "nameEn": "Environmental Science", "nameVi": "Khoa học môi trường" },
+        { "subdomainId": "academic_research", "nameEn": "Academic Research", "nameVi": "Nghiên cứu học thuật" },
+        { "subdomainId": "educational_terminology", "nameEn": "Educational Terminology", "nameVi": "Thuật ngữ giáo dục" }
+      ]
+    },
+    {
+      "domainId": "literature",
+      "groupNumber": 7,
+      "nameEn": "Literature",
+      "nameVi": "Văn học",
+      "pilotStatus": "taxonomy_defined_only",
+      "subdomains": [
+        { "subdomainId": "literary_terminology", "nameEn": "Literary Terminology", "nameVi": "Thuật ngữ văn học" },
+        { "subdomainId": "literary_devices", "nameEn": "Literary Devices", "nameVi": "Biện pháp tu từ văn học" },
+        { "subdomainId": "poetry", "nameEn": "Poetry", "nameVi": "Thơ ca" },
+        { "subdomainId": "prose", "nameEn": "Prose", "nameVi": "Văn xuôi" },
+        { "subdomainId": "drama", "nameEn": "Drama", "nameVi": "Kịch nghệ" },
+        { "subdomainId": "narrative_techniques", "nameEn": "Narrative Techniques", "nameVi": "Kỹ thuật tự sự" },
+        { "subdomainId": "literary_genres", "nameEn": "Literary Genres", "nameVi": "Thể loại văn học" },
+        { "subdomainId": "rhetoric", "nameEn": "Rhetoric", "nameVi": "Tu từ học" },
+        { "subdomainId": "archaic_classical_vocabulary", "nameEn": "Archaic and Classical Vocabulary", "nameVi": "Từ vựng cổ & văn chương" }
+      ]
+    },
+    {
+      "domainId": "journalism_media",
+      "groupNumber": 8,
+      "nameEn": "Journalism & Media",
+      "nameVi": "Báo chí & Truyền thông",
+      "pilotStatus": "taxonomy_defined_only",
+      "subdomains": [
+        { "subdomainId": "journalism", "nameEn": "Journalism", "nameVi": "Báo chí" },
+        { "subdomainId": "news_writing", "nameEn": "News Writing", "nameVi": "Viết tin báo chí" },
+        { "subdomainId": "editing", "nameEn": "Editing", "nameVi": "Biên tập" },
+        { "subdomainId": "publishing", "nameEn": "Publishing", "nameVi": "Xuất bản" },
+        { "subdomainId": "broadcasting", "nameEn": "Broadcasting", "nameVi": "Phát thanh & Truyền hình" },
+        { "subdomainId": "digital_media", "nameEn": "Digital Media", "nameVi": "Truyền thông số" },
+        { "subdomainId": "media_studies", "nameEn": "Media Studies", "nameVi": "Truyền thông học" },
+        { "subdomainId": "public_relations", "nameEn": "Public Relations", "nameVi": "Quan hệ công chúng" },
+        { "subdomainId": "newsroom_terminology", "nameEn": "Newsroom Terminology", "nameVi": "Thuật ngữ tòa soạn" }
+      ]
+    },
+    {
+      "domainId": "linguistics",
+      "groupNumber": 9,
+      "nameEn": "Linguistics",
+      "nameVi": "Ngôn ngữ học",
+      "pilotStatus": "taxonomy_defined_only",
+      "subdomains": [
+        { "subdomainId": "phonetics", "nameEn": "Phonetics", "nameVi": "Ngữ âm học" },
+        { "subdomainId": "phonology", "nameEn": "Phonology", "nameVi": "Âm vị học" },
+        { "subdomainId": "morphology", "nameEn": "Morphology", "nameVi": "Hình thái học" },
+        { "subdomainId": "syntax", "nameEn": "Syntax", "nameVi": "Cú pháp học" },
+        { "subdomainId": "semantics", "nameEn": "Semantics", "nameVi": "Ngữ nghĩa học" },
+        { "subdomainId": "pragmatics", "nameEn": "Pragmatics", "nameVi": "Ngữ dụng học" },
+        { "subdomainId": "sociolinguistics", "nameEn": "Sociolinguistics", "nameVi": "Ngôn ngữ học xã hội" },
+        { "subdomainId": "discourse_analysis", "nameEn": "Discourse Analysis", "nameVi": "Phân tích diễn ngôn" },
+        { "subdomainId": "psycholinguistics", "nameEn": "Psycholinguistics", "nameVi": "Ngôn ngữ học tâm lý" }
+      ]
+    },
+    {
+      "domainId": "academic_english",
+      "groupNumber": 10,
+      "nameEn": "Academic English",
+      "nameVi": "Tiếng Anh học thuật",
+      "pilotStatus": "taxonomy_defined_only",
+      "subdomains": [
+        { "subdomainId": "academic_vocabulary", "nameEn": "Academic Vocabulary", "nameVi": "Từ vựng học thuật" },
+        { "subdomainId": "academic_writing", "nameEn": "Academic Writing", "nameVi": "Viết học thuật" },
+        { "subdomainId": "research_methodology", "nameEn": "Research Methodology", "nameVi": "Phương pháp nghiên cứu" },
+        { "subdomainId": "critical_analysis", "nameEn": "Critical Analysis", "nameVi": "Phân tích phản biện" },
+        { "subdomainId": "argumentation", "nameEn": "Argumentation", "nameVi": "Lập luận" },
+        { "subdomainId": "citation_referencing", "nameEn": "Citation and Referencing", "nameVi": "Trích dẫn & Tài liệu tham khảo" },
+        { "subdomainId": "scientific_communication", "nameEn": "Scientific Communication", "nameVi": "Giao tiếp khoa học" }
+      ]
+    }
+  ]
+}

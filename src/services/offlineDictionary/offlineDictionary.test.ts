@@ -306,11 +306,11 @@ test('3-4. Real packaged shard-manifest.json parsing & shard URL resolution', ()
   const rawManifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
   const manifest = parseManifestJson(rawManifest);
 
-  assert.equal(manifest.datasetVersion, '4D2.1.0-personal-skypedia');
+  assert.equal(manifest.datasetVersion, '6C.1.0-personal-slanglane');
   assert.equal(manifest.ownerPrivateUseOverride?.authorizedByOwner, true);
   assert.equal(manifest.ownerPrivateUseOverride?.scope, 'private_personal_use_only');
   assert.equal(manifest.ownerPrivateUseOverride?.publicRedistributionApproved, false);
-  assert.equal(manifest.entryShards.length, 175);
+  assert.equal(manifest.entryShards.length, 201);
   assert.equal(manifest.inflectionShards.length, 129);
   assert.equal(manifest.shardingStrategy.workboxPrecache, false);
 
@@ -320,7 +320,7 @@ test('3-4. Real packaged shard-manifest.json parsing & shard URL resolution', ()
   const zebraShard = resolveManifestShard(manifest.entryShards, 'zebra');
 
   assert.equal(acornShard?.shardId, 'e-ac');
-  assert.equal(bushShard?.shardId, 'e-bu-by');
+  assert.equal(bushShard?.shardId, 'e-bul-by');
   assert.equal(symbolShard?.shardId, 'e-other');
   assert.equal(zebraShard?.shardId, 'e-z');
 

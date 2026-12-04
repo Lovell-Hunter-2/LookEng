@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "lookeng-phase6d2-staging-manifest.v1",
+  "generatedAt": "2026-12-04T12:43:12Z",
+  "targetPhase": "6D.3",
+  "licenseBoundary": "PUBLIC-COMPATIBLE only (CONDITIONAL sources strictly excluded)",
+  "artifacts": {
+    "canonical_entries.jsonl": {
+      "relativePath": "staging/canonical_entries.jsonl",
+      "lines": 4878,
+      "bytes": 17488491,
+      "sha256": "76d82537136cc2fa8cceb42d9aed52defb11846c89277e5dd5a124a9b22eb2c2"
+    },
+    "canonical_inflections.jsonl": {
+      "relativePath": "staging/canonical_inflections.jsonl",
+      "lines": 1908,
+      "bytes": 1049927,
+      "sha256": "b7c990bf2d07f3ce8f325d411180c53d44ad734f5e92cc53e5d7073a9aed6b89"
+    }
+  },
+  "counts": {
+    "stagedEntries": 4878,
+    "uniqueHeadwords": 4799,
+    "stagedSenses": 5292,
+    "stagedInflections": 1908,
+    "techItSenses": 4792,
+    "scienceEduSubsetSenses": 500
+  }
+}

@@ -369,7 +369,7 @@ test('1. Production packs-manifest.json validates against schema, canonical disk
   const manifest = parsePacksManifestJson(rawManifest);
 
   assert.equal(manifest.schemaVersion, 'lookeng-offline-packs-4b3b.v1');
-  assert.equal(manifest.datasetVersion, '4D2.1.0-personal-skypedia');
+  assert.equal(manifest.datasetVersion, '6C.1.0-personal-slanglane');
   assert.equal(manifest.activePayloadFormat, 'canonical_entry_jsonl_gz');
   assert.equal(manifest.license, 'CC BY-SA 4.0');
   assert.equal(manifest.privatePersonalUsePromotion?.authorizedByOwner, true);
@@ -413,13 +413,13 @@ test('1. Production packs-manifest.json validates against schema, canonical disk
     } else {
       assert.equal(pack.packId, 'full-offline-dictionary');
       assert.equal(pack.shards.length, 0);
-      assert.equal(pack.entryCount, 218772);
-      assert.equal(pack.senseCount, 356219);
-      assert.equal(pack.inflectionCount, 212543);
-      assert.equal(pack.shardCount, 329);
+      assert.equal(pack.entryCount, 260151);
+      assert.equal(pack.senseCount, 498967);
+      assert.equal(pack.inflectionCount, 212661);
+      assert.equal(pack.shardCount, 362);
     }
   }
-  assert.equal(uniqueBaseShards, 329);
+  assert.equal(uniqueBaseShards, 362);
   assert.equal(manifest.deferredCategories.length, 2);
 
   // Parser rejects duplicate shardId, cyclic dependency, and bad schemaVersion
@@ -442,8 +442,8 @@ test('2. Pack dependency resolution & deduplication across overlapping/composite
     'extended-multiword',
     'full-offline-dictionary',
   ]);
-  assert.equal(resolvedFull.uniqueShards.length, 329);
-  assert.equal(new Set(resolvedFull.uniqueShardIds).size, 329);
+  assert.equal(resolvedFull.uniqueShards.length, 362);
+  assert.equal(new Set(resolvedFull.uniqueShardIds).size, 362);
 
   // Install expressions-koreader (2 shards) + phrasal-verbs-open (7 shards) from real disk pack
   const storage = createInMemoryOfflineDictStorage();

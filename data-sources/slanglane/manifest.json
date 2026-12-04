@@ -1,0 +1,42 @@
+{
+  "sourceId": "slanglane",
+  "name": "SlangLane Summary Dataset",
+  "homepageUrl": "https://slanglane.com",
+  "datasetPageUrl": "https://slanglane.com/data",
+  "releaseId": "daily-2026-12-04",
+  "snapshotCheckedAt": "2026-12-04T06:10:25.667Z",
+  "downloadedAt": "2026-12-04T09:55:37Z",
+  "etag": "97a5baf715037052a84b75b2b85398f14310d049292ee6f81ccf15c761d6d4b3",
+  "license": "CC BY 4.0",
+  "declaredLicenseId": "CC-BY-4.0",
+  "scopeNotes": "Contains ONLY official CC BY 4.0 summary dataset records (canonical slugs, names, aliases, summaries, category, register, maturity, regions, published/checked timestamps, canonical URLs, release ID). Excludes external source texts, full article bodies, images, and animated media.",
+  "rawFiles": {
+    "datasetJsonl": {
+      "url": "https://slanglane.com/api/dataset.jsonl",
+      "relativePath": "raw/dataset.jsonl",
+      "bytes": 526144,
+      "lines": 1295,
+      "sha256": "97a5baf715037052a84b75b2b85398f14310d049292ee6f81ccf15c761d6d4b3"
+    },
+    "datasetCsv": {
+      "url": "https://slanglane.com/api/dataset.csv",
+      "relativePath": "raw/dataset.csv",
+      "bytes": 289060,
+      "lines": 1296,
+      "sha256": "bd0a4bc7f2f33523a58e67eba6949d4f2bd24d1e0423a5f634c81f64bdeec182"
+    },
+    "searchIndexJson": {
+      "url": "https://slanglane.com/api/search-index",
+      "relativePath": "raw/search-index.json",
+      "bytes": 382935,
+      "recordCount": 1295,
+      "sha256": "2100791b0ff9fc4ce4145eed7df643b2431c8e861e5c44a1d4dc27347be705e9"
+    },
+    "dataPageHtml": {
+      "url": "https://slanglane.com/data",
+      "relativePath": "raw/data-page.html",
+      "bytes": 17985,
+      "sha256": "d12a2a76b0a35e1c323e5db2023ba06e8c5c9e6ddde06c2afaa946189d82a6a0"
+    }
+  }
+}

@@ -41,9 +41,20 @@ import {
   toggleVocabFavorite,
   type VocabSourceRefInput,
 } from '../services/vocabFlow';
+import {
+  formatRegisterLabelVi,
+  formatSeparabilityLabelVi,
+  getEnglishCueLexicalEnrichment,
+} from '../services/englishcue/enrichment';
 import { getSuggestions } from '../services/wordIndex';
 import { useApp } from '../store/useApp';
-import type { EnLookupResponse, LocalWordTranslation, ViLookupResponse } from '../types';
+import type {
+  DetectedExpressionMatch,
+  EnLookupResponse,
+  EnglishCueLexicalEnrichment,
+  LocalWordTranslation,
+  ViLookupResponse,
+} from '../types';
 
 interface StoryWordPopoverProps {
   word: string;
@@ -80,6 +91,8 @@ export function StoryWordPopover({
   const [fromCache, setFromCache] = useState(false);
   const [fromOfflineDictionary, setFromOfflineDictionary] = useState(false);
   const [matchedInflection, setMatchedInflection] = useState<{ variant: string; lemma: string } | null>(null);
+  const [matchedExpression, setMatchedExpression] = useState<DetectedExpressionMatch | null>(null);
+  const [lexicalEnrichment, setLexicalEnrichment] = useState<EnglishCueLexicalEnrichment | null>(null);
   const [enData, setEnData] = useState<EnLookupResponse | null>(null);
   const [viData, setViData] = useState<ViLookupResponse | null>(null);
   const [errorState, setErrorState] = useState<
@@ -96,6 +109,7 @@ export function StoryWordPopover({
   const [savedInVocab, setSavedInVocab] = useState(false);
   const [copied, setCopied] = useState(false);
   const [expanded, setExpanded] = useState(false);
+  const hydrationAttemptedRef = useRef<string>('');
 
   const [position, setPosition] = useState<PopoverPositionResult>(() => {
     const rect = anchorEl.getBoundingClientRect();
@@ -128,6 +142,8 @@ export function StoryWordPopover({
     setFromCache(false);
     setFromOfflineDictionary(false);
     setMatchedInflection(null);
+    setMatchedExpression(null);
+    setLexicalEnrichment(null);
     setEnData(null);
     setViData(null);
     setErrorState(null);
@@ -172,6 +188,11 @@ export function StoryWordPopover({
         if (res.ok) {
           setEnData(res.enData);
           setViData(res.viData);
+          setMatchedExpression(res.matchedExpression ?? null);
+          setLexicalEnrichment(
+            res.lexicalEnrichment ??
+              getEnglishCueLexicalEnrichment(res.term || normalized, res.matchedInflection?.lemma)
+          );
 
           try {
             const lastHist = await db.history.orderBy('searchedAt').last();
@@ -224,9 +245,13 @@ export function StoryWordPopover({
     lastDictTab === 'vi' && viData?.senses?.some((s) => s.isPendingTranslation)
   );
 
-  // Re-hydrate pending offline English definitions automatically once online
+  // Re-hydrate pending offline English definitions automatically once online (without retry loops)
   useEffect(() => {
     if (!isOnline || !hasPendingViTranslation || !viData || !normalized) return;
+    const attemptKey = `${normalized}::${retryNonce}::${viData.senses.length}`;
+    if (hydrationAttemptedRef.current === attemptKey) return;
+    hydrationAttemptedRef.current = attemptKey;
+
     let cancelled = false;
     void (async () => {
       const hydrated = await enhanceVietnameseLookupWithEnglishDefinitions({
@@ -239,19 +264,23 @@ export function StoryWordPopover({
       });
       if (!cancelled && hydrated && hydrated.senses.length > 0) {
         setViData(hydrated);
-        await db.lookups.put({
-          key: `vi:${normalized}`,
-          word: normalized,
-          lang: 'vi',
-          data: hydrated,
-          cachedAt: Date.now(),
-        });
+        try {
+          await db.lookups.put({
+            key: `vi:${normalized}`,
+            word: normalized,
+            lang: 'vi',
+            data: hydrated,
+            cachedAt: Date.now(),
+          });
+        } catch {
+          // Non-fatal
+        }
       }
     })();
     return () => {
       cancelled = true;
     };
-  }, [isOnline, hasPendingViTranslation, normalized, viData, enData]);
+  }, [isOnline, hasPendingViTranslation, normalized, retryNonce, viData, enData]);
 
   // Measure and keep popover positioned cleanly inside viewport near anchorEl
   const updatePlacement = useCallback(() => {
@@ -482,6 +511,47 @@ export function StoryWordPopover({
                 )}
               </p>
             )}
+            {(lexicalEnrichment || matchedExpression) && (() => {
+              const eff =
+                lexicalEnrichment ?? getEnglishCueLexicalEnrichment(headword, matchedInflection?.lemma);
+              const baseVerb = matchedExpression?.baseVerb || eff?.baseVerb;
+              const seps = eff?.separabilityTypes?.length
+                ? eff.separabilityTypes
+                : matchedExpression?.separabilityLabel
+                  ? [matchedExpression.separabilityLabel]
+                  : [];
+              const regs = eff?.registerLabels?.length
+                ? eff.registerLabels
+                : matchedExpression?.register
+                  ? [matchedExpression.register]
+                  : [];
+              if (seps.length === 0 && regs.length === 0 && (!baseVerb || baseVerb === headword.toLowerCase())) {
+                return null;
+              }
+              return (
+                <div className="flex flex-wrap items-center gap-1 pt-0.5 text-[10px]">
+                  {seps.map((s) => (
+                    <span key={s} className="px-1.5 py-0.5 rounded bg-[var(--peach)]/70 font-semibold">
+                      {formatSeparabilityLabelVi(s)}
+                    </span>
+                  ))}
+                  {regs.map((r) => (
+                    <span key={r} className="px-1.5 py-0.5 rounded bg-[var(--lavender)] font-semibold">
+                      {formatRegisterLabelVi(r)}
+                    </span>
+                  ))}
+                  {baseVerb && baseVerb !== headword.toLowerCase() && (
+                    <button
+                      type="button"
+                      onClick={() => onSelectWord(baseVerb)}
+                      className="px-1.5 py-0.5 rounded bg-[var(--sky)] hover:bg-[var(--sky-deep)] font-semibold"
+                    >
+                      Từ gốc: <span className="underline">{baseVerb}</span>
+                    </button>
+                  )}
+                </div>
+              );
+            })()}
           </div>
 
           <div className="flex items-center gap-1 shrink-0">
@@ -830,6 +900,30 @@ export function StoryWordPopover({
                                   )}
                                 </div>
                               )}
+                              {(sense.synonyms.length > 0 || sense.antonyms.length > 0) && (
+                                <div className="flex flex-wrap items-center gap-1 pt-0.5">
+                                  {sense.synonyms.slice(0, 3).map((syn) => (
+                                    <button
+                                      key={`syn-${syn}`}
+                                      type="button"
+                                      onClick={() => onSelectWord(syn)}
+                                      className="px-2 py-0.5 rounded-full bg-[var(--lavender)] hover:bg-[var(--lavender-deep)] text-[var(--text)] text-[10px] font-semibold transition-colors"
+                                    >
+                                      ≈ {syn}
+                                    </button>
+                                  ))}
+                                  {sense.antonyms.slice(0, 2).map((ant) => (
+                                    <button
+                                      key={`ant-${ant}`}
+                                      type="button"
+                                      onClick={() => onSelectWord(ant)}
+                                      className="px-2 py-0.5 rounded-full bg-[var(--peach)]/75 hover:bg-[var(--peach)] text-[var(--text)] text-[10px] font-semibold transition-colors"
+                                    >
+                                      ≠ {ant}
+                                    </button>
+                                  ))}
+                                </div>
+                              )}
                             </div>
                           </div>
                         </li>
@@ -884,19 +978,38 @@ export function StoryWordPopover({
                               &ldquo;{item.examples[0].en}&rdquo;
                             </p>
                           )}
-                          {item.synonyms.length > 0 && (
+                          {(item.synonyms.length > 0 || item.antonyms.length > 0) && (
                             <div className="flex flex-wrap items-center gap-1 pt-0.5">
-                              <span className="text-[11px] text-[var(--text-muted)]">Đồng nghĩa:</span>
-                              {item.synonyms.slice(0, 4).map((syn) => (
-                                <button
-                                  key={syn}
-                                  type="button"
-                                  onClick={() => onSelectWord(syn)}
-                                  className="px-2 py-0.5 rounded-full bg-[var(--lavender)] hover:bg-[var(--lavender-deep)] text-[var(--text)] text-[11px] font-semibold transition-colors"
-                                >
-                                  {syn}
-                                </button>
-                              ))}
+                              {item.synonyms.length > 0 && (
+                                <>
+                                  <span className="text-[11px] text-[var(--text-muted)]">Đồng nghĩa:</span>
+                                  {item.synonyms.slice(0, 4).map((syn) => (
+                                    <button
+                                      key={syn}
+                                      type="button"
+                                      onClick={() => onSelectWord(syn)}
+                                      className="px-2 py-0.5 rounded-full bg-[var(--lavender)] hover:bg-[var(--lavender-deep)] text-[var(--text)] text-[11px] font-semibold transition-colors"
+                                    >
+                                      {syn}
+                                    </button>
+                                  ))}
+                                </>
+                              )}
+                              {item.antonyms.length > 0 && (
+                                <>
+                                  <span className="text-[11px] text-[var(--text-muted)] ml-1">Trái nghĩa:</span>
+                                  {item.antonyms.slice(0, 3).map((ant) => (
+                                    <button
+                                      key={ant}
+                                      type="button"
+                                      onClick={() => onSelectWord(ant)}
+                                      className="px-2 py-0.5 rounded-full bg-[var(--peach)]/75 hover:bg-[var(--peach)] text-[var(--text)] text-[11px] font-semibold transition-colors"
+                                    >
+                                      {ant}
+                                    </button>
+                                  ))}
+                                </>
+                              )}
                             </div>
                           )}
                         </div>
@@ -908,6 +1021,75 @@ export function StoryWordPopover({
             ))}
           </div>
         )}
+
+        {!loading && !errorState && (() => {
+          const eff =
+            lexicalEnrichment ?? getEnglishCueLexicalEnrichment(headword, matchedInflection?.lemma);
+          if (!eff || (!eff.verbForms && !eff.confusedWordGroups?.length && !eff.collocations)) {
+            return null;
+          }
+          return (
+            <div className="pt-2 border-t border-[var(--border)]/70 space-y-2 text-xs">
+              {eff.verbForms && (
+                <div className="p-2 rounded-[10px] app-surface-2 text-[11px] leading-snug">
+                  <span className="font-bold">Dạng động từ: </span>
+                  <span>
+                    V2: <strong>{eff.verbForms.pastSimple}</strong> · V3:{' '}
+                    <strong>{eff.verbForms.pastParticiple}</strong> · V-ing:{' '}
+                    <strong>{eff.verbForms.ingForm}</strong>
+                  </span>
+                </div>
+              )}
+
+              {eff.collocations && eff.collocations.groups.length > 0 && (
+                <div className="space-y-1">
+                  <p className="text-[11px] font-bold text-[var(--text-muted)]">
+                    Collocations tiêu biểu:
+                  </p>
+                  <div className="flex flex-wrap gap-1">
+                    {eff.collocations.groups
+                      .flatMap((g) => g.items)
+                      .slice(0, 4)
+                      .map((col) => (
+                        <button
+                          key={col.id}
+                          type="button"
+                          onClick={() => onSelectWord(col.collocation)}
+                          className="px-2 py-0.5 rounded-full app-surface-2 hover:bg-[var(--matcha)]/50 text-[11px] font-semibold transition-colors"
+                        >
+                          {col.collocation}
+                        </button>
+                      ))}
+                  </div>
+                </div>
+              )}
+
+              {eff.confusedWordGroups?.map((grp) => (
+                <div
+                  key={grp.pair}
+                  className="p-2 rounded-[10px] bg-[var(--butter)]/40 text-[11px] space-y-1"
+                >
+                  <div className="flex flex-wrap items-center gap-1.5">
+                    <span className="font-bold">Dễ nhầm ({grp.pair}):</span>
+                    {grp.words
+                      .filter((w) => w.normalizedWord !== headword.toLowerCase())
+                      .map((w) => (
+                        <button
+                          key={w.id}
+                          type="button"
+                          onClick={() => onSelectWord(w.word)}
+                          className="underline font-bold hover:opacity-80"
+                        >
+                          {w.word}
+                        </button>
+                      ))}
+                  </div>
+                  {grp.tip && <p className="text-[var(--text)] leading-snug">{grp.tip}</p>}
+                </div>
+              ))}
+            </div>
+          );
+        })()}
 
         {!loading && !errorState && hasMore && (
           <button

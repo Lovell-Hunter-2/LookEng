@@ -94,13 +94,86 @@ export function AboutPage() {
             <p className="font-bold">Từ điển Anh–Việt offline (bản cá nhân)</p>
             <p className="text-xs text-[var(--text-muted)] leading-relaxed">
               Tổng hợp từ các nguồn từ điển mở: Wiktionary tiếng Việt, Thichhoc Dictionary,
-              KOReader English–Vietnamese và dữ liệu bổ sung SkyPedia English–Vietnamese (bản cá
-              nhân).
+              KOReader English–Vietnamese, EnglishCue Datasets (CC BY 4.0), Open English WordNet
+              2025+ (CC BY 4.0), SlangLane (CC BY 4.0) và dữ liệu bổ sung SkyPedia English–Vietnamese (bản cá nhân).
             </p>
             <p className="text-xs text-[var(--text-muted)] leading-relaxed">
               Dữ liệu SkyPedia được kích hoạt riêng cho mục đích sử dụng cá nhân nhằm mở rộng vốn từ
               và ví dụ tra cứu, không áp dụng cho phân phối công khai.
             </p>
+          </div>
+
+          <div className="p-3.5 rounded-[16px] app-surface-2 space-y-1.5" data-testid="about-englishcue-source">
+            <p className="font-bold">EnglishCue Datasets (CC BY 4.0)</p>
+            <p className="text-xs text-[var(--text-muted)] leading-relaxed">
+              Bổ sung dữ liệu cụm động từ, thành ngữ, collocations theo từ gốc, từ vựng theo chủ
+              đề, cặp từ dễ nhầm lẫn và bảng dạng động từ phát hành theo giấy phép Creative Commons
+              Ghi công 4.0 Quốc tế (CC BY 4.0).
+            </p>
+            <a
+              href="https://englishcue.app/datasets"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-block text-xs font-semibold underline hover:text-[var(--text)]"
+            >
+              https://englishcue.app/datasets
+            </a>
+          </div>
+
+          <div className="p-3.5 rounded-[16px] app-surface-2 space-y-1.5" data-testid="about-oewn-source">
+            <p className="font-bold">Open English WordNet 2025+ (CC BY 4.0)</p>
+            <p className="text-xs text-[var(--text-muted)] leading-relaxed">
+              Bổ sung nghĩa mở rộng, nghĩa chuyên ngành, ví dụ sử dụng và mạng lưới quan hệ ngữ nghĩa
+              (đồng nghĩa, trái nghĩa, nghĩa rộng hơn, nghĩa hẹp hơn, thành phần/toàn thể, từ liên
+              quan) từ Open English WordNet 2025+ (Global WordNet Association, giấy phép CC BY 4.0),
+              xây dựng trên nền tảng Princeton WordNet (Princeton University).
+            </p>
+            <div className="flex flex-wrap gap-3 text-xs font-semibold">
+              <a
+                href="https://en-word.net"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline hover:text-[var(--text)]"
+              >
+                https://en-word.net
+              </a>
+              <a
+                href="https://github.com/globalwordnet/english-wordnet"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline hover:text-[var(--text)]"
+              >
+                github.com/globalwordnet/english-wordnet
+              </a>
+            </div>
+          </div>
+
+          <div className="p-3.5 rounded-[16px] app-surface-2 space-y-1.5" data-testid="about-slanglane-source">
+            <p className="font-bold">SlangLane (CC BY 4.0)</p>
+            <p className="text-xs text-[var(--text-muted)] leading-relaxed">
+              Bổ sung nghĩa tiếng lóng hiện đại, viết tắt mạng xã hội/nhắn tin, ngữ cảnh sử dụng và
+              biến thể tương đương từ bộ dữ liệu tóm tắt SlangLane (bản{' '}
+              <span className="font-mono">daily-2026-12-04</span>, giấy phép Creative Commons Ghi
+              công 4.0 Quốc tế — CC BY 4.0).
+            </p>
+            <div className="flex flex-wrap gap-3 text-xs font-semibold">
+              <a
+                href="https://slanglane.com/data"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline hover:text-[var(--text)]"
+              >
+                https://slanglane.com/data
+              </a>
+              <a
+                href="https://slanglane.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline hover:text-[var(--text)]"
+              >
+                slanglane.com
+              </a>
+            </div>
           </div>
 
           <div className="p-3.5 rounded-[16px] app-surface-2 space-y-1">

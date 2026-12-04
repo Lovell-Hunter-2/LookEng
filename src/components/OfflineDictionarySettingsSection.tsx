@@ -815,8 +815,8 @@ export function OfflineDictionarySettingsSection() {
             </p>
             <p className="text-xs text-[var(--text-muted)]">
               {packsManifest?.privatePersonalUsePromotion?.authorizedByOwner
-                ? 'Tổng hợp từ Wiktionary tiếng Việt, Thichhoc Dictionary, KOReader English–Vietnamese & SkyPedia EN–VI (bản cá nhân) · Lưu tách biệt với từ vựng cá nhân'
-                : 'Từ điển mở đa nguồn · Lưu tách biệt với dữ liệu học tập cá nhân'}
+                ? 'Tổng hợp từ Wiktionary tiếng Việt, Thichhoc Dictionary, KOReader English–Vietnamese, EnglishCue (CC BY 4.0), Open English WordNet 2025+ (CC BY 4.0), SlangLane (CC BY 4.0) & SkyPedia EN–VI (bản cá nhân) · Lưu tách biệt với từ vựng cá nhân'
+                : 'Từ điển mở đa nguồn (bao gồm EnglishCue, Open English WordNet & SlangLane CC BY 4.0) · Lưu tách biệt với dữ liệu học tập cá nhân'}
             </p>
           </div>
         </div>
@@ -832,7 +832,8 @@ export function OfflineDictionarySettingsSection() {
             </p>
             <p className="text-[var(--text-muted)] leading-relaxed">
               Kết hợp các bộ từ điển mở (Wiktionary tiếng Việt, Thichhoc Dictionary, KOReader
-              English–Vietnamese) cùng dữ liệu bổ sung SkyPedia English–Vietnamese được kích hoạt
+              English–Vietnamese, EnglishCue CC BY 4.0, Open English WordNet 2025+ CC BY 4.0,
+              SlangLane CC BY 4.0) cùng dữ liệu bổ sung SkyPedia English–Vietnamese được kích hoạt
               riêng cho mục đích sử dụng cá nhân, không phân phối công khai.
             </p>
           </div>

@@ -1,0 +1,414 @@
+{
+  "schemaVersion": "lookeng-phase6d2-raw-manifest.v1",
+  "generatedAt": "2026-12-04T12:32:37Z",
+  "stagingRoot": "data-sources/domain-pilot-tech",
+  "sources": [
+    {
+      "sourceId": "nist-csrc-glossary",
+      "name": "NIST CSRC Cybersecurity & Privacy Glossary",
+      "domainScope": [
+        "tech_it"
+      ],
+      "url": "https://csrc.nist.gov/glossary",
+      "downloadUrl": "https://csrc.nist.gov/csrc/media/glossary/glossary-export.zip",
+      "license": "U.S. Government Public Domain (NIST SP/FIPS/IR citation required)",
+      "licenseTier": "PUBLIC-COMPATIBLE",
+      "status": "acquired",
+      "acquiredAt": "2026-12-04T12:32:10Z",
+      "sha256MatchesUpstreamMeta": false,
+      "files": [
+        {
+          "relativePath": "raw/nist-csrc/glossary-export.meta",
+          "status": 200,
+          "bytes": 156,
+          "sha256": "c3fceca2a6afe5151b57c44d035e8c8c4d6413ad1b5ff96695255c65212a3968",
+          "reusedExistingSnapshot": true
+        },
+        {
+          "relativePath": "raw/nist-csrc/glossary-export.zip",
+          "status": 200,
+          "bytes": 760906,
+          "sha256": "857ed5081f0033240b88bd382adff040999054467b16fdd802d0ff728249dc45",
+          "reusedExistingSnapshot": true
+        }
+      ]
+    },
+    {
+      "sourceId": "cncf-glossary",
+      "name": "CNCF Cloud Native Glossary",
+      "domainScope": [
+        "tech_it"
+      ],
+      "url": "https://github.com/cncf/glossary",
+      "downloadUrl": "https://codeload.github.com/cncf/glossary/tar.gz/refs/heads/main",
+      "license": "CC BY 4.0 (content) / Apache-2.0 (code)",
+      "licenseTier": "PUBLIC-COMPATIBLE",
+      "status": "acquired",
+      "acquiredAt": "2026-12-04T12:32:10Z",
+      "files": [
+        {
+          "relativePath": "raw/cncf-glossary/cncf-glossary-main.tar.gz",
+          "status": 200,
+          "bytes": 67895532,
+          "sha256": "2d6c469ea6ec60390733635f58db906aa8e70991961919a7b5faaf8fa28c20ca",
+          "reusedExistingSnapshot": true
+        }
+      ]
+    },
+    {
+      "sourceId": "mdn-web-docs-glossary",
+      "name": "MDN Web Docs Glossary (en-us)",
+      "domainScope": [
+        "tech_it"
+      ],
+      "url": "https://github.com/mdn/content/tree/main/files/en-us/glossary",
+      "downloadUrl": "https://github.com/mdn/content.git",
+      "license": "CC BY-SA 2.5 (MDN contributors; see LICENSE.md in snapshot)",
+      "licenseTier": "PUBLIC-COMPATIBLE",
+      "status": "acquired",
+      "reusedExistingSnapshot": true,
+      "acquiredAt": "2026-12-04T12:32:10Z",
+      "files": [
+        {
+          "relativePath": "raw/mdn-glossary/mdn-glossary-en-us.tar.gz",
+          "bytes": 1153805,
+          "sha256": "156c60f971168edd62126375342b665b15f1249751e6c1d6f34a9f4f6a8bf464"
+        }
+      ]
+    },
+    {
+      "sourceId": "google-ml-glossary",
+      "name": "Google Machine Learning Glossary",
+      "domainScope": [
+        "tech_it"
+      ],
+      "url": "https://developers.google.com/machine-learning/glossary",
+      "downloadUrl": "https://developers.google.com/machine-learning/glossary",
+      "license": "CC BY 4.0 (Google Developers Site Policies)",
+      "licenseTier": "PUBLIC-COMPATIBLE",
+      "status": "acquired",
+      "acquiredAt": "2026-12-04T12:32:10Z",
+      "files": [
+        {
+          "relativePath": "raw/google-ml-glossary/glossary.html",
+          "status": 200,
+          "bytes": 795093,
+          "sha256": "c18290daaf4bb4a6c529a896e841557918e0fa7ff1f3eadb6868bbd08d08c5e3",
+          "reusedExistingSnapshot": true
+        }
+      ]
+    },
+    {
+      "sourceId": "kaikki-en-tech-it",
+      "name": "Kaikki.org English Wiktionary Tech & IT Topic Extracts",
+      "domainScope": [
+        "tech_it"
+      ],
+      "url": "https://kaikki.org/dictionary/English/topics/index.html",
+      "license": "CC BY-SA 4.0 / GFDL (Wiktionary via Wiktextract / Kaikki.org)",
+      "licenseTier": "PUBLIC-COMPATIBLE",
+      "status": "acquired",
+      "acquiredAt": "2026-12-04T12:32:10Z",
+      "filesCount": 17,
+      "failedTopics": [],
+      "files": [
+        {
+          "topic": "computing",
+          "url": "https://kaikki.org/dictionary/English/topics/Ld/computing/kaikki.org-dictionary-English-topic-computing.jsonl",
+          "relativePath": "raw/kaikki-en-tech/computing.jsonl",
+          "status": 200,
+          "bytes": 61258298,
+          "sha256": "22dad3e2a7ab84eff5671ee36396afd87eb56769a77ceaa18eedbf849986e308",
+          "reusedExistingSnapshot": true
+        },
+        {
+          "topic": "computer-sciences",
+          "url": "https://kaikki.org/dictionary/English/topics/Vi/computer-sciences/kaikki.org-dictionary-English-topic-computer-sciences.jsonl",
+          "relativePath": "raw/kaikki-en-tech/computer-sciences.jsonl",
+          "status": 200,
+          "bytes": 10442,
+          "sha256": "d7ce744ff2d0f5797ed65af931396a4c6bedd2eb85aef3cc7519c51e49f41ad4",
+          "reusedExistingSnapshot": true
+        },
+        {
+          "topic": "computer-software",
+          "url": "https://kaikki.org/dictionary/English/topics/Gg/computer-software/kaikki.org-dictionary-English-topic-computer-software.jsonl",
+          "relativePath": "raw/kaikki-en-tech/computer-software.jsonl",
+          "status": 200,
+          "bytes": 792,
+          "sha256": "ae1870eb7ab6883454262fc5b9e8aa8527e0c69ba6cac35c06edd1596d51904f",
+          "reusedExistingSnapshot": true
+        },
+        {
+          "topic": "computer-hardware",
+          "url": "https://kaikki.org/dictionary/English/topics/Dt/computer-hardware/kaikki.org-dictionary-English-topic-computer-hardware.jsonl",
+          "relativePath": "raw/kaikki-en-tech/computer-hardware.jsonl",
+          "status": 200,
+          "bytes": 1040305,
+          "sha256": "4a53a5cd68e9faacadcacf450be2788671c1a5d1594b42ed4db8d87e48ac1147",
+          "reusedExistingSnapshot": true
+        },
+        {
+          "topic": "computer-languages",
+          "url": "https://kaikki.org/dictionary/English/topics/ZT/computer-languages/kaikki.org-dictionary-English-topic-computer-languages.jsonl",
+          "relativePath": "raw/kaikki-en-tech/computer-languages.jsonl",
+          "status": 200,
+          "bytes": 374920,
+          "sha256": "e5e50cd0b33a5019176d5e121dda949f34ed4998bfc1c32bd32234016d90997b",
+          "reusedExistingSnapshot": true
+        },
+        {
+          "topic": "computing-theory",
+          "url": "https://kaikki.org/dictionary/English/topics/2q/computing-theory/kaikki.org-dictionary-English-topic-computing-theory.jsonl",
+          "relativePath": "raw/kaikki-en-tech/computing-theory.jsonl",
+          "status": 200,
+          "bytes": 1517611,
+          "sha256": "305864f082bd55ebabc5784937f756931dc1146833a50ee80af34c7ec80f175e",
+          "reusedExistingSnapshot": true
+        },
+        {
+          "topic": "computational",
+          "url": "https://kaikki.org/dictionary/English/topics/2d/computational/kaikki.org-dictionary-English-topic-computational.jsonl",
+          "relativePath": "raw/kaikki-en-tech/computational.jsonl",
+          "status": 200,
+          "bytes": 177878,
+          "sha256": "f8ea61b4c457e18da04fa83986fb6d24f3d7e0917985c85672c17740960e999b",
+          "reusedExistingSnapshot": true
+        },
+        {
+          "topic": "programming",
+          "url": "https://kaikki.org/dictionary/English/topics/qy/programming/kaikki.org-dictionary-English-topic-programming.jsonl",
+          "relativePath": "raw/kaikki-en-tech/programming.jsonl",
+          "status": 200,
+          "bytes": 7606320,
+          "sha256": "85deedeae8737cdb0d557fbb39af1c64f48c8b851e22c7637b1033b2520a73d2",
+          "reusedExistingSnapshot": true
+        },
+        {
+          "topic": "software",
+          "url": "https://kaikki.org/dictionary/English/topics/NT/software/kaikki.org-dictionary-English-topic-software.jsonl",
+          "relativePath": "raw/kaikki-en-tech/software.jsonl",
+          "status": 200,
+          "bytes": 2811240,
+          "sha256": "9dd2075b39e4a71849ae25965567330ca3dbd35fdc1a259625a2c8ebdbe8dd69",
+          "reusedExistingSnapshot": true
+        },
+        {
+          "topic": "databases",
+          "url": "https://kaikki.org/dictionary/English/topics/HU/databases/kaikki.org-dictionary-English-topic-databases.jsonl",
+          "relativePath": "raw/kaikki-en-tech/databases.jsonl",
+          "status": 200,
+          "bytes": 1306695,
+          "sha256": "8479dba30c310b1202582cb896deb2e1a99bb935d965aa629c3a659fbd101da8",
+          "reusedExistingSnapshot": true
+        },
+        {
+          "topic": "cryptography",
+          "url": "https://kaikki.org/dictionary/English/topics/4G/cryptography/kaikki.org-dictionary-English-topic-cryptography.jsonl",
+          "relativePath": "raw/kaikki-en-tech/cryptography.jsonl",
+          "status": 200,
+          "bytes": 1324572,
+          "sha256": "c931774283574cede2d3cea919508de01faf1f9162d072d5b72c47d26d02437e",
+          "reusedExistingSnapshot": true
+        },
+        {
+          "topic": "encryption",
+          "url": "https://kaikki.org/dictionary/English/topics/v4/encryption/kaikki.org-dictionary-English-topic-encryption.jsonl",
+          "relativePath": "raw/kaikki-en-tech/encryption.jsonl",
+          "status": 200,
+          "bytes": 1608,
+          "sha256": "f62794de602d64cfdc4fce4fb7c2049846e339d200efd4b89d6de1f8c4c7c67c",
+          "reusedExistingSnapshot": true
+        },
+        {
+          "topic": "telecommunications",
+          "url": "https://kaikki.org/dictionary/English/topics/cX/telecommunications/kaikki.org-dictionary-English-topic-telecommunications.jsonl",
+          "relativePath": "raw/kaikki-en-tech/telecommunications.jsonl",
+          "status": 200,
+          "bytes": 3088970,
+          "sha256": "bf9d1eb4c0c7ae9e32767c8ceb1c4d788079daf014c1bf1a880a8fd0aae3ae0a",
+          "reusedExistingSnapshot": true
+        },
+        {
+          "topic": "web-design",
+          "url": "https://kaikki.org/dictionary/English/topics/xR/web-design/kaikki.org-dictionary-English-topic-web-design.jsonl",
+          "relativePath": "raw/kaikki-en-tech/web-design.jsonl",
+          "status": 200,
+          "bytes": 154132,
+          "sha256": "ce48960922b3bc464971992db71749404bc44dca40cd7a3b3d92a697e9859fa1",
+          "reusedExistingSnapshot": true
+        },
+        {
+          "topic": "information-theory",
+          "url": "https://kaikki.org/dictionary/English/topics/jY/information-theory/kaikki.org-dictionary-English-topic-information-theory.jsonl",
+          "relativePath": "raw/kaikki-en-tech/information-theory.jsonl",
+          "status": 200,
+          "bytes": 112250,
+          "sha256": "31975da3fb2b8750f64c3313915ca9e992ba23b5356fa091093c9c12fef30f8d",
+          "reusedExistingSnapshot": true
+        },
+        {
+          "topic": "Linux",
+          "url": "https://kaikki.org/dictionary/English/topics/SC/Linux/kaikki.org-dictionary-English-topic-Linux.jsonl",
+          "relativePath": "raw/kaikki-en-tech/Linux.jsonl",
+          "status": 200,
+          "bytes": 24448,
+          "sha256": "f7fae5da1e9d0924020b01cd63b89561fffa8c40923d641e19ff1f4fdbc68f15",
+          "reusedExistingSnapshot": true
+        },
+        {
+          "topic": "robotics",
+          "url": "https://kaikki.org/dictionary/English/topics/d5/robotics/kaikki.org-dictionary-English-topic-robotics.jsonl",
+          "relativePath": "raw/kaikki-en-tech/robotics.jsonl",
+          "status": 200,
+          "bytes": 116856,
+          "sha256": "542b38cb1b7dad71fa18149b2918ee3d918c884166834c305f8e571765333ef0",
+          "reusedExistingSnapshot": true
+        }
+      ]
+    },
+    {
+      "sourceId": "kaikki-vi-wiktionary",
+      "name": "Kaikki.org Vietnamese Wiktionary Extract (Bilingual Enrichment)",
+      "domainScope": [
+        "bilingual_vi"
+      ],
+      "url": "https://kaikki.org/dictionary/rawdata.html",
+      "downloadUrl": "https://kaikki.org/dictionary/downloads/vi/vi-extract.jsonl.gz",
+      "license": "CC BY-SA 4.0 / GFDL",
+      "licenseTier": "PUBLIC-COMPATIBLE",
+      "status": "acquired",
+      "acquiredAt": "2026-12-04T12:32:10Z",
+      "files": [
+        {
+          "relativePath": "raw/kaikki-vi/vi-extract.jsonl.gz",
+          "status": 200,
+          "bytes": 34424532,
+          "sha256": "f2139c262f45cbe32dbc8e7478369fbc936ff6640deec0d2b6e7ad647d58f273",
+          "reusedExistingSnapshot": true
+        }
+      ]
+    },
+    {
+      "sourceId": "iupac-goldbook-skos",
+      "name": "IUPAC Gold Book Chemical Terminology (nfdi4cat/goldbook-skos)",
+      "domainScope": [
+        "science_edu"
+      ],
+      "url": "https://goldbook.iupac.org/",
+      "downloadUrl": "https://codeload.github.com/nfdi4cat/goldbook-skos/tar.gz/refs/heads/main",
+      "directEndpointNote": "https://goldbook.iupac.org/terms/index/all/json -> HTTP Error 403: Forbidden",
+      "license": "CC BY-SA 4.0",
+      "licenseTier": "PUBLIC-COMPATIBLE",
+      "status": "acquired",
+      "acquiredAt": "2026-12-04T12:32:10Z",
+      "files": [
+        {
+          "relativePath": "raw/iupac-goldbook/goldbook-skos-main.tar.gz",
+          "status": 200,
+          "bytes": 1427327,
+          "sha256": "6d10d6f87753a8512779394438beb3fa1029ae0e42136cb2b2b01f2e9ad43988",
+          "reusedExistingSnapshot": true
+        }
+      ]
+    },
+    {
+      "sourceId": "eric-thesaurus-subset",
+      "url": "https://eric.ed.gov/?ti=all",
+      "licenseTier": "PUBLIC-COMPATIBLE",
+      "status": "failed",
+      "error": "<urlopen error _ssl.c:975: The handshake operation timed out>"
+    },
+    {
+      "sourceId": "kaikki-en-science-edu",
+      "name": "Kaikki.org English Wiktionary Science & Education Subset",
+      "domainScope": [
+        "science_edu"
+      ],
+      "url": "https://kaikki.org/dictionary/English/topics/index.html",
+      "license": "CC BY-SA 4.0 / GFDL (Wiktionary via Wiktextract / Kaikki.org)",
+      "licenseTier": "PUBLIC-COMPATIBLE",
+      "status": "acquired",
+      "acquiredAt": "2026-12-04T12:32:35Z",
+      "filesCount": 4,
+      "failedTopics": [],
+      "files": [
+        {
+          "topic": "education",
+          "url": "https://kaikki.org/dictionary/English/topics/aL/education/kaikki.org-dictionary-English-topic-education.jsonl",
+          "relativePath": "raw/kaikki-en-science-edu/education.jsonl",
+          "status": 200,
+          "bytes": 4562461,
+          "sha256": "ebe15f1ae2a444f8765824c9e3544a0a2bafca34b7e14c8330418034f205d15e",
+          "reusedExistingSnapshot": true
+        },
+        {
+          "topic": "science",
+          "url": "https://kaikki.org/dictionary/English/topics/eQ/science/kaikki.org-dictionary-English-topic-science.jsonl",
+          "relativePath": "raw/kaikki-en-science-edu/science.jsonl",
+          "status": 200,
+          "bytes": 2515215,
+          "sha256": "c798c42fa7c8f5f9c0663872d64e595c300f9e736619a4f904b3f84aff9b71f3",
+          "reusedExistingSnapshot": true
+        },
+        {
+          "topic": "physics",
+          "url": "https://kaikki.org/dictionary/English/topics/dC/physics/kaikki.org-dictionary-English-topic-physics.jsonl",
+          "relativePath": "raw/kaikki-en-science-edu/physics.jsonl",
+          "status": 200,
+          "bytes": 31362188,
+          "sha256": "178fec945af8b470ce6e7fb29b374ca87dcddabd68184fb02848b91116da5d5d",
+          "reusedExistingSnapshot": true
+        },
+        {
+          "topic": "biology",
+          "url": "https://kaikki.org/dictionary/English/topics/r4/biology/kaikki.org-dictionary-English-topic-biology.jsonl",
+          "relativePath": "raw/kaikki-en-science-edu/biology.jsonl",
+          "status": 200,
+          "bytes": 7840878,
+          "sha256": "9f25bb12d4262b84f652881d8758616aedd1847274f9f599e3779ec0ccf9d1db",
+          "reusedExistingSnapshot": true
+        }
+      ]
+    },
+    {
+      "sourceId": "unesco-thesaurus",
+      "url": "https://vocabularies.unesco.org/browser/rest/v1/thesaurus/data?format=text/turtle",
+      "licenseTier": "PUBLIC-COMPATIBLE",
+      "status": "failed",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "sourceId": "microsoft-terminology-en-vi",
+      "name": "Microsoft Terminology Collection (en-US / vi-VN)",
+      "domainScope": [
+        "tech_it",
+        "conditional_bilingual_vi"
+      ],
+      "url": "https://github.com/MicrosoftDocs/globalization/blob/main/globalization/reference/microsoft-terminology.md",
+      "downloadUrl": "https://download.microsoft.com/download/b/2/d/b2db7a7c-8d33-47f3-b2c1-ee5e6445cf45/MicrosoftTermCollection.zip",
+      "license": "Microsoft Terminology Collection License (free to download/reference for localization; public pack redistribution NOT verified -> ISOLATED IN CONDITIONAL)",
+      "licenseTier": "CONDITIONAL",
+      "isolatedFromPublicStaging": true,
+      "status": "acquired_conditional_isolated",
+      "acquiredAt": "2026-12-04T12:32:37Z",
+      "viMemberName": "VIETNAMESE.tbx",
+      "viTermEntriesCount": 28828,
+      "headerPreview": "<?xml version=\"1.0\" encoding=\"utf-8\"?><martif type=\"TBX\" xml:lang=\"en-US\"><martifHeader><fileDesc><titleStmt><title>Microsoft Terminology Collection Export</title></titleStmt><sourceDesc><p>Microsoft Terminology Collection</p></sourceDesc></fileDesc></martifHeader><text><body><termEntry id=\"10_1218391_1962923\"><langSet xml:lang=\"en-US\"><descripGrp><descrip type=\"definition\">An interface that is used to navigate the menus of a Unified Messaging (UM) system using DTMF or touchtone inputs.</descrip></descripGrp><ntig><termGrp><term id=\"1218391\">touchtone interface</term><termNote type=\"partOfSpee",
+      "files": [
+        {
+          "relativePath": "conditional/microsoft-terminology/MicrosoftTermCollection.zip",
+          "status": 200,
+          "bytes": 176156561,
+          "sha256": "fed7d16955fd4063731712704cbd6584869a9009acf8a9c3c3de31e0d4ebdfe6",
+          "reusedExistingSnapshot": true
+        },
+        {
+          "relativePath": "conditional/microsoft-terminology/VIETNAMESE.tbx",
+          "bytes": 22454657,
+          "sha256": "2affa5b8dab892d7f4abb8c84f86ef18fa831b61174e776dd45668e259057a90"
+        }
+      ]
+    }
+  ]
+}
