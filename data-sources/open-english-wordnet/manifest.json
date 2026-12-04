@@ -1,0 +1,27 @@
+{
+  "sourceId": "open-english-wordnet",
+  "sourceName": "Open English WordNet 2025+",
+  "edition": "2025+ (JSON)",
+  "projectUrl": "https://github.com/globalwordnet/english-wordnet",
+  "releasesUrl": "https://github.com/globalwordnet/english-wordnet/releases",
+  "downloadsPageUrl": "https://en-word.net/downloads",
+  "requestedDownloadUrl": "https://en-word.net/static/english-wordnet-2025-plus-json.zip",
+  "resolvedDownloadUrl": "https://en-word.net/downloads/english-wordnet-2025-plus-json.zip",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "upstreamOrigin": "Derived from Princeton WordNet (Princeton University, WordNet License)",
+  "attributionText": "Open English WordNet 2025+, Global WordNet Association (CC BY 4.0); derived from Princeton WordNet.",
+  "shortUiLabel": "Open English WordNet",
+  "rawArchive": {
+    "filename": "english-wordnet-2025-plus-json.zip",
+    "relativePath": "raw/english-wordnet-2025-plus-json.zip",
+    "bytes": 11298794,
+    "sha256": "8832b8fa26a14c0ba8c99bb1ef8db6f9e122a6d9193b65ca9e0ef572580fee7e",
+    "extractedJsonFiles": 73,
+    "immutable": true
+  },
+  "notes": [
+    "2025+ release only; standard 2025 release was NOT downloaded or merged.",
+    "Preserves WordNet synset IDs, sense IDs, ILI references, definitions, natural usage examples (synset.example & sense.sent; abstract subcat frames excluded), forms/variants, IPA pronunciations, and semantic relations."
+  ]
+}
