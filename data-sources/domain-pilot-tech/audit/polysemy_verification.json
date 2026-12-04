@@ -1,0 +1,223 @@
+{
+  "equity": {
+    "coreEntriesCount": 1,
+    "coreSensesTotal": 12,
+    "coreSampleGeneralDef": "Fairness, impartiality, or justice as determined in light of \"natural law\" or \"natural right\".",
+    "corePreservedUntouched": true,
+    "pilotStagedEntriesCount": 0,
+    "relatedCompoundHeadwords": [],
+    "pilotDomainSenses": []
+  },
+  "consideration": {
+    "coreEntriesCount": 1,
+    "coreSensesTotal": 15,
+    "coreSampleGeneralDef": "careful thought",
+    "corePreservedUntouched": true,
+    "pilotStagedEntriesCount": 0,
+    "relatedCompoundHeadwords": [],
+    "pilotDomainSenses": []
+  },
+  "conversion": {
+    "coreEntriesCount": 1,
+    "coreSensesTotal": 13,
+    "coreSampleGeneralDef": "successful free throw or try",
+    "corePreservedUntouched": true,
+    "pilotStagedEntriesCount": 1,
+    "relatedCompoundHeadwords": [
+      "type conversion"
+    ],
+    "pilotDomainSenses": [
+      {
+        "partOfSpeech": "noun",
+        "domain": "tech_it",
+        "subdomain": "software_engineering",
+        "definitionEn": "A software product converted from one platform to another.",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "append_new_sense"
+      }
+    ]
+  },
+  "container": {
+    "coreEntriesCount": 1,
+    "coreSensesTotal": 6,
+    "coreSampleGeneralDef": "A very large, typically metal, box used for transporting goods.",
+    "corePreservedUntouched": true,
+    "pilotStagedEntriesCount": 1,
+    "relatedCompoundHeadwords": [
+      "alignment container",
+      "container image",
+      "container orchestration",
+      "flex container",
+      "grid container",
+      "scroll container",
+      "sidecar container"
+    ],
+    "pilotDomainSenses": [
+      {
+        "partOfSpeech": "noun",
+        "domain": "tech_it",
+        "subdomain": "cloud_computing",
+        "definitionEn": "A file format that can hold various types of data.",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "append_new_sense"
+      },
+      {
+        "partOfSpeech": "noun",
+        "domain": "tech_it",
+        "subdomain": "cloud_computing",
+        "definitionEn": "An abstract data type whose instances are collections of other objects.",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "append_new_sense"
+      },
+      {
+        "partOfSpeech": "noun",
+        "domain": "tech_it",
+        "subdomain": "cloud_computing",
+        "definitionEn": "Any user interface component that can hold further (child) components.",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "append_new_sense"
+      },
+      {
+        "partOfSpeech": "noun",
+        "domain": "tech_it",
+        "subdomain": "cloud_computing",
+        "definitionEn": "A bundle consisting of operating system, application code and dependencies to be run sandboxed inside a virtualized environment; (by extension) the environment itself.",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "append_new_sense"
+      }
+    ]
+  },
+  "pipeline": {
+    "coreEntriesCount": 2,
+    "coreSensesTotal": 8,
+    "coreSampleGeneralDef": "gossip spread by spoken communication",
+    "corePreservedUntouched": true,
+    "pilotStagedEntriesCount": 1,
+    "relatedCompoundHeadwords": [
+      "continuous delivery pipeline"
+    ],
+    "pilotDomainSenses": [
+      {
+        "partOfSpeech": "noun",
+        "domain": "tech_it",
+        "subdomain": "ai_ml",
+        "definitionEn": "The infrastructure surrounding a machine learning algorithm. A pipeline includes gathering the data, putting the data into training data files, training one or more models, and exporting the models to production.",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "append_new_sense"
+      }
+    ]
+  },
+  "cache": {
+    "coreEntriesCount": 2,
+    "coreSensesTotal": 10,
+    "coreSampleGeneralDef": "A fast temporary storage where recently or frequently used information is stored to avoid having to reload it from a slower storage medium.",
+    "corePreservedUntouched": true,
+    "pilotStagedEntriesCount": 1,
+    "relatedCompoundHeadwords": [
+      "cache language model",
+      "rpki validation cache"
+    ],
+    "pilotDomainSenses": [
+      {
+        "partOfSpeech": "noun",
+        "domain": "tech_it",
+        "subdomain": "computer_networks",
+        "definitionEn": "A cache (web cache or HTTP cache) is a component that stores HTTP responses temporarily so that it can be used for subsequent HTTP requests as long as it meets certain conditions.",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "append_new_sense"
+      }
+    ]
+  },
+  "token": {
+    "coreEntriesCount": 2,
+    "coreSensesTotal": 13,
+    "coreSampleGeneralDef": "insignificantly small",
+    "corePreservedUntouched": true,
+    "pilotStagedEntriesCount": 1,
+    "relatedCompoundHeadwords": [
+      "json web token",
+      "non-fungible token",
+      "subword token"
+    ],
+    "pilotDomainSenses": [
+      {
+        "partOfSpeech": "noun",
+        "domain": "tech_it",
+        "subdomain": "ai_ml",
+        "definitionEn": "In a language model, the atomic unit that the model is training on and making predictions on. A token is typically one of the following: a word; a character; subwords.",
+        "meaningVi": "(tin học) từ tố.",
+        "isPendingTranslation": false,
+        "coreOverlapAction": "append_new_sense"
+      },
+      {
+        "partOfSpeech": "noun",
+        "domain": "tech_it",
+        "subdomain": "cybersecurity",
+        "definitionEn": "Something the claimant possesses and controls (typically a cryptographic module or password) that is used to authenticate the claimant's identity.",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "append_new_sense"
+      },
+      {
+        "partOfSpeech": "noun",
+        "domain": "tech_it",
+        "subdomain": "ai_ml",
+        "definitionEn": "The basic unit of data processed by generative AI models during training and inference, often used as a consumption metric.",
+        "meaningVi": "(tin học) từ tố.",
+        "isPendingTranslation": false,
+        "coreOverlapAction": "append_new_sense"
+      },
+      {
+        "partOfSpeech": "noun",
+        "domain": "tech_it",
+        "subdomain": "computer_networks",
+        "definitionEn": "A conceptual object that can be possessed by a computer, process, etc. in order to regulate a turn-taking system such as a token ring network.",
+        "meaningVi": "(tin học) từ tố.",
+        "isPendingTranslation": false,
+        "coreOverlapAction": "append_new_sense"
+      }
+    ]
+  },
+  "margin": {
+    "coreEntriesCount": 1,
+    "coreSensesTotal": 13,
+    "coreSampleGeneralDef": "amount beyond minimum",
+    "corePreservedUntouched": true,
+    "pilotStagedEntriesCount": 1,
+    "relatedCompoundHeadwords": [
+      "design margin",
+      "operational margin"
+    ],
+    "pilotDomainSenses": [
+      {
+        "partOfSpeech": "noun",
+        "domain": "tech_it",
+        "subdomain": "cybersecurity",
+        "definitionEn": "The margin allocated during design based on assessments of uncertainty and unknowns. This margin is often consumed as the design matures.",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "append_new_sense"
+      }
+    ]
+  },
+  "injection": {
+    "coreEntriesCount": 1,
+    "coreSensesTotal": 9,
+    "coreSampleGeneralDef": "The act of injecting, or something that is injected.",
+    "corePreservedUntouched": true,
+    "pilotStagedEntriesCount": 0,
+    "relatedCompoundHeadwords": [
+      "dependency injection",
+      "noise injection",
+      "sql injection"
+    ],
+    "pilotDomainSenses": []
+  }
+}

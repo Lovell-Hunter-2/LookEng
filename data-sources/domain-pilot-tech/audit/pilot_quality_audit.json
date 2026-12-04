@@ -1,0 +1,86 @@
+{
+  "auditVersion": "lookeng-phase6d2-audit.v1",
+  "generatedAt": "2026-12-04T12:43:12Z",
+  "core6cBaselinePreserved": {
+    "datasetVersion": "6C.1.0-personal-slanglane",
+    "entriesTotal": 260150,
+    "sensesTotal": 498966,
+    "overwrittenCoreSenses": 0,
+    "deletedCoreSenses": 0
+  },
+  "rawFilesVerified": 32,
+  "parsedRecordsTotal": 5295,
+  "rejectedRecordsTotal": 17819,
+  "rejectedReasons": {
+    "cross_reference_stub_only": 5312,
+    "empty_or_nonlexical_symbol": 46,
+    "pilot_cap_deferred_to_wave": 2291,
+    "missing_frontmatter": 1,
+    "missing_title": 3,
+    "empty_definition_after_clean": 15,
+    "short_gloss": 5723,
+    "alias_stub_gloss": 4428
+  },
+  "parsedRecordsBySource": {
+    "cncf-glossary": 87,
+    "mdn-web-docs-glossary": 634,
+    "google-ml-glossary": 724,
+    "nist-csrc-glossary": 1500,
+    "kaikki-en-tech-it": 1850,
+    "iupac-goldbook-skos": 250,
+    "kaikki-en-science-edu": 250
+  },
+  "stagedEntriesTotal": 4878,
+  "stagedUniqueHeadwords": 4799,
+  "stagedSensesTotal": 5292,
+  "stagedInflectionsTotal": 1908,
+  "domainCounts": {
+    "science_edu": 500,
+    "tech_it": 4792
+  },
+  "subdomainCounts": {
+    "science_edu:academic_research": 5,
+    "science_edu:biology": 187,
+    "science_edu:chemistry": 250,
+    "science_edu:educational_terminology": 14,
+    "science_edu:physics": 44,
+    "tech_it:ai_ml": 728,
+    "tech_it:cloud_computing": 129,
+    "tech_it:computer_networks": 627,
+    "tech_it:cybersecurity": 1505,
+    "tech_it:data_science": 343,
+    "tech_it:devops": 66,
+    "tech_it:programming": 938,
+    "tech_it:software_engineering": 456
+  },
+  "resolutionStats": {
+    "brandNewHeadwords": 3166,
+    "sensesPendingViTranslation": 5056,
+    "sensesAppendedNew": 5128,
+    "sensesWithExamples": 1334,
+    "matchedExistingCoreDifferentPos": 261,
+    "sensesWithViTranslation": 236,
+    "matchedExistingCoreExactPos": 1451,
+    "sensesMergedProvenanceWithCore": 164,
+    "intraPilotMergedSenses": 3
+  },
+  "vietnameseTranslationSources": {
+    "pending": 5056,
+    "kaikki-vi-wiktionary": 191,
+    "kaikki-en-science-edu": 27,
+    "kaikki-en-tech-it": 18
+  },
+  "kaikkiViEnglishEntriesIndexed": 133548,
+  "conditionalIsolationVerified": {
+    "leakedConditionalRecordsCount": 0,
+    "microsoftTerminologyBenchmark": {
+      "present": true,
+      "isolatedPath": "data-sources/domain-pilot-tech/conditional/microsoft-terminology/VIETNAMESE.tbx",
+      "licenseTier": "CONDITIONAL",
+      "mixedIntoPublicStaging": false,
+      "totalMicrosoftEnglishTerms": 28828,
+      "pilotTechHeadwordsMatchedInMicrosoftBenchmark": 1034,
+      "coverageRateOnPilotHeadwords": 0.2155
+    }
+  }
+}
