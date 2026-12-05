@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "lookeng-6d3-conditional-isolation.v1",
+  "generatedAt": "2026-12-04T15:28:20Z",
+  "policy": "STRICT ISOLATION — None of the sources below may ever be parsed into normalized/ or staging/.",
+  "isolatedSources": [
+    {
+      "sourceId": "sil-glossary",
+      "name": "SIL Glossary of Linguistic Terms",
+      "url": "https://glossary.sil.org/",
+      "status": "HOLD",
+      "reason": "Footer asserts 'SIL Global, all rights reserved © 2026'; no Creative Commons / open-reuse license.",
+      "targetDomains": [
+        "linguistics"
+      ]
+    },
+    {
+      "sourceId": "silva-rhetoricae",
+      "name": "Silva Rhetoricae (BYU)",
+      "url": "https://rhetoric.byu.edu/",
+      "status": "HOLD",
+      "reason": "Copyrighted academic website by Gideon Burton / BYU without verified open CC license.",
+      "targetDomains": [
+        "literature"
+      ]
+    },
+    {
+      "sourceId": "news-manual",
+      "name": "The News Manual",
+      "url": "https://www.thenewsmanual.net/",
+      "status": "HOLD",
+      "reason": "Explicitly marked HOLD pending copyright clearance.",
+      "targetDomains": [
+        "journalism_media"
+      ]
+    },
+    {
+      "sourceId": "wipo-pearl",
+      "name": "WIPO Pearl Terminology Database",
+      "url": "https://www.wipo.int/wipopearl/",
+      "status": "CONDITIONAL",
+      "reason": "Institutional database terms require explicit reuse verification before redistribution.",
+      "targetDomains": [
+        "law"
+      ]
+    },
+    {
+      "sourceId": "fasb-ifrs-taxonomy",
+      "name": "FASB / IFRS Foundation Glossaries",
+      "url": "https://www.ifrs.org/",
+      "status": "HOLD",
+      "reason": "Proprietary copyright notice on IFRS/FASB standards terminology.",
+      "targetDomains": [
+        "finance_banking"
+      ]
+    },
+    {
+      "sourceId": "oecd-glossary",
+      "name": "OECD Glossary of Statistical Terms",
+      "url": "https://stats.oecd.org/glossary/",
+      "status": "CONDITIONAL_UNAVAILABLE",
+      "reason": "Legacy endpoint returned HTTP 404 during Phase 6D.3 probe.",
+      "targetDomains": [
+        "business_econ"
+      ]
+    },
+    {
+      "sourceId": "microsoft-terminology-pilot-ref",
+      "name": "Microsoft Terminology Collection (EN-VI)",
+      "url": "https://github.com/microsoft/Localization",
+      "status": "CONDITIONAL_ISOLATED_6D2",
+      "reason": "Isolated in data-sources/domain-pilot-tech/conditional/ during Phase 6D.2; excluded from public staging.",
+      "targetDomains": [
+        "tech_it",
+        "business_econ"
+      ]
+    }
+  ]
+}

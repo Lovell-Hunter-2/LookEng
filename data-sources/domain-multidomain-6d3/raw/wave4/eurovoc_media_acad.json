@@ -1,0 +1,1430 @@
+[
+  {
+    "uri": "http://eurovoc.europa.eu/2894",
+    "microthesaurus": "100220",
+    "label": "activity report",
+    "definitionEn": "Report prepared by a delegated authorising officer outlining the performance of his duties, and financial and management information."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1978",
+    "microthesaurus": "100220",
+    "label": "monograph",
+    "definitionEn": "detailed work on a single subject or aspect of a subject, traditionally in written form"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4139",
+    "microthesaurus": "100220",
+    "label": "serial publication",
+    "definitionEn": "materials in any medium issued under the same title in a succession of discrete parts, usually numbered (or dated) and appearing at regular or irregular intervals with no predetermined conclusion"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/441",
+    "microthesaurus": "100220",
+    "label": "dissemination of information",
+    "definitionEn": "process of communicating information to a wide range of people in a systematic way"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/486",
+    "microthesaurus": "100220",
+    "label": "document",
+    "definitionEn": "any concrete or symbolic indication, preserved or recorded, for reconstructing or for proving a phenomenon, whether physical or mental"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5277",
+    "microthesaurus": "100220",
+    "label": "conference proceedings",
+    "definitionEn": "collection of scholarly works or abstracts published in the context of an academic conference"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6004",
+    "microthesaurus": "100220",
+    "label": "classification",
+    "definitionEn": "the act or process of dividing things into groups according to their type"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5274",
+    "microthesaurus": "100220",
+    "label": "catalogue",
+    "definitionEn": "list or bibliographic retrieval system allowing access to data and addresses of documents in one or several collections"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6190",
+    "microthesaurus": "100220",
+    "label": "optical character recognition",
+    "definitionEn": "The process of optical character recognition consists in the conversion, by means of a scanner or machine which recognises letters and characters through a mechanism of electronic conversion using a light source, of a numeric image into text, which can then subsequently be modified and processed by means of a word-processing programme."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6191",
+    "microthesaurus": "100220",
+    "label": "digitisation",
+    "definitionEn": "Conversion of analog data or signals into digital data or signals."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/494",
+    "microthesaurus": "100220",
+    "label": "documentation",
+    "definitionEn": "communicable material that is used to describe, explain or instruct regarding some attributes of an object, system or procedure"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4144",
+    "microthesaurus": "100220",
+    "label": "newspaper",
+    "definitionEn": "periodical that is usually published on a daily basis, that is not limited in its content to a specific field, and that contains current information and news"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4864",
+    "microthesaurus": "100220",
+    "label": "bibliography",
+    "definitionEn": "list or bibliographic retrieval system allowing access to data which describe and uniquely identify documents, independently of whether or not they are contained in a specific collection or a citation is made to them in a given document"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5109",
+    "microthesaurus": "100220",
+    "label": "document acquisition",
+    "definitionEn": "the process of selecting, ordering, and receiving materials for library or archival collections by purchase, exchange, or gift, which may include budgeting and negotiating with outside agencies, to obtain resources to meet the needs of the institution's clientele in the most economical and expeditious manner"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2492",
+    "microthesaurus": "100220",
+    "label": "archives",
+    "definitionEn": "agency or institution responsible for the preservation of predominantly primary source documents selected for permanent preservation and provision of access to them"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2918",
+    "microthesaurus": "100220",
+    "label": "document retrieval",
+    "definitionEn": "the process of retrieving specific documents or information from a database or a collection of documents"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4295",
+    "microthesaurus": "100220",
+    "label": "document storage",
+    "definitionEn": "process of storing documents in a secure and organised manner, which can be digital or physical"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6188",
+    "microthesaurus": "100220",
+    "label": "document management",
+    "definitionEn": "system or process used to capture, track and store documents"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6767",
+    "microthesaurus": "100220",
+    "label": "electronic document",
+    "definitionEn": "information or the representation of information, data, figures, symbols or other modes of written expression which is received, recorded, transmitted, stored, processed, retrieved or produced electronically"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6067",
+    "microthesaurus": "100220",
+    "label": "virtual library",
+    "definitionEn": "library which is only accessible remotely and collects digital documents, mostly catalogs and metadata"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3930",
+    "microthesaurus": "100220",
+    "label": "atlas",
+    "definitionEn": "bound or multimedia document consisting primarily of maps, often with descriptive text, statistics and indexes"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4456",
+    "microthesaurus": "100220",
+    "label": "thesis",
+    "definitionEn": "scholarly work on research presenting findings and conclusions, submitted by the author in support of their candidature for a professional qualification"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/444",
+    "microthesaurus": "100220",
+    "label": "selective dissemination of information",
+    "definitionEn": "service provided by libraries that informs users about specific resources and periodically notifies users of new publications, report literature or other data sources on topics in which users have indicated an interest"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4865",
+    "microthesaurus": "100220",
+    "label": "library",
+    "definitionEn": "ordered collection of documents intended for use according to a system, supported by trained staff who facilitate the use of such materials to meet the information, research, educational or recreational needs of its users"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5356",
+    "microthesaurus": "100220",
+    "label": "documentation centre",
+    "definitionEn": "place which collects literature, indexing and abstracting them, bringing them to the notice of the users and disseminating them quickly to the users"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5272",
+    "microthesaurus": "100220",
+    "label": "cataloguing",
+    "definitionEn": "process of creating metadata for information resources and classifying things according to certain criteria, to include in a catalog database"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4134",
+    "microthesaurus": "100220",
+    "label": "multilingual dictionary",
+    "definitionEn": "lists of words in a specific language paired with their equivalent translations in one or more other language(s)"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/438",
+    "microthesaurus": "100220",
+    "label": "dictionary",
+    "definitionEn": "work which interprets, examines and possibly explores the synonyms of the terms of a language in the same or a foreign language, and gives the most important rules of usage"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1350",
+    "microthesaurus": "100220",
+    "label": "document indexing",
+    "definitionEn": "systematic process of categorizing, tagging, and organizing documents or data to enhance retrieval efficiency, allowing users to quickly locate specific information within large collections by associating each document with relevant keywords, metadata, or other identifiable attributes"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4867",
+    "microthesaurus": "100220",
+    "label": "national library",
+    "definitionEn": "central library of a country, which is responsible for creating the national bibliography, collecting materials about the country and language, acquiring documents published in the country, and may collect and preserve legal deposit copies"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/487",
+    "microthesaurus": "100220",
+    "label": "audiovisual document",
+    "definitionEn": "document consisting of a combination of sound and image"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6189",
+    "microthesaurus": "100220",
+    "label": "electronic document management",
+    "definitionEn": "Refers to the complete range of equipment, software and technical means used in and for storing and archiving data in numerical form."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4138",
+    "microthesaurus": "100220",
+    "label": "thesaurus",
+    "definitionEn": "controlled list of semantically and generically related descriptors and non-descriptors"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/7369",
+    "microthesaurus": "100220",
+    "label": "manuscript",
+    "definitionEn": "any document written by hand, typewritten or word-processed"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/7398",
+    "microthesaurus": "100220",
+    "label": "video library",
+    "definitionEn": "library, that collects and loans videos"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6769",
+    "microthesaurus": "100220",
+    "label": "media library",
+    "definitionEn": "library with both traditional documents and multimedia (audiovisual) materials"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4868",
+    "microthesaurus": "100220",
+    "label": "public library",
+    "definitionEn": "library whose collection covers a certain range of knowledge and whose mission is to provide education and information free of charge to all citizens"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4135",
+    "microthesaurus": "100220",
+    "label": "dictionary of abbreviations",
+    "definitionEn": "dictionary or collection of words that contains grammatically shortened versions of words or phrases"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1681",
+    "microthesaurus": "100220",
+    "label": "grey literature",
+    "definitionEn": "literature published by organisations outside traditional channels that is not easily accessible"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4905",
+    "microthesaurus": "100220",
+    "label": "biography",
+    "definitionEn": "longer piece or genre of writing about the life and activities of a significant person"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4869",
+    "microthesaurus": "100220",
+    "label": "scientific library",
+    "definitionEn": "library, that collects scholarly and academic resources and primarily serves researchers"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_65366e84",
+    "microthesaurus": "100220",
+    "label": "EU study report",
+    "definitionEn": "Report financed by the EU budget to support EU institutions when shaping new legislation or policy."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/451",
+    "microthesaurus": "100220",
+    "label": "record library",
+    "definitionEn": "library, that collects records for an institution or individual which people can usually borrow without payment"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_40f54e0c",
+    "microthesaurus": "100220",
+    "label": "metadata",
+    "definitionEn": "data that provides structured information about other data, but not the content of the data itself"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4866",
+    "microthesaurus": "100220",
+    "label": "children's library",
+    "definitionEn": "library, which mainly collects documents for children according to their interests and needs, which they can read and borrow with the help of their parents"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6764",
+    "microthesaurus": "100220",
+    "label": "parliamentary library",
+    "definitionEn": "library, which mainly serves a legislature and its work"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1902",
+    "microthesaurus": "100220",
+    "label": "microform",
+    "definitionEn": "highly reduced reproductions of documents in transparent or opaque form made for the purposes of transmission, storage, reading, and printing"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4137",
+    "microthesaurus": "100220",
+    "label": "encyclopaedia",
+    "definitionEn": "alphabetical or systematically arranged listing of terms and names containing as much information as possible about the covered subject field"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4870",
+    "microthesaurus": "100220",
+    "label": "university library",
+    "definitionEn": "dedicated space within a university that provides students, faculty, and researchers with access to a wide range of resources"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_9a9e5627",
+    "microthesaurus": "100220",
+    "label": "monitoring report",
+    "definitionEn": "Regular report about programmes to identify and address any implementation problems and generates factual information for future evaluation and impact assessments."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/32657",
+    "microthesaurus": "100220",
+    "label": "commemorative document",
+    "definitionEn": "complimentary or memorial publication issued in honour of a person or an organization, usually on the occasion of an anniversary celebration"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_25ddd844",
+    "microthesaurus": "100220",
+    "label": "comic book",
+    "definitionEn": "A series of drawings published or done for publication and presenting a narrative, which may or may not be humorous."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1705",
+    "microthesaurus": "100220",
+    "label": "toy library",
+    "definitionEn": "library-like service that lends or hires out toys, puzzles and games, and offers programmes for families"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4424",
+    "microthesaurus": "100221",
+    "label": "telecommunications",
+    "definitionEn": "The transmission, broadcasting or reception of signals, sounds, messages or information of any nature by electric means, e.g. wire, radio or other electromagnetic systems."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2883",
+    "microthesaurus": "100221",
+    "label": "broadcasting",
+    "definitionEn": "distribution of audio or video content to a dispersed audience"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6771",
+    "microthesaurus": "100221",
+    "label": "Internet access provider",
+    "definitionEn": "An organisation or business offering public access to the Internet."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3021",
+    "microthesaurus": "100221",
+    "label": "pay television",
+    "definitionEn": "A special fee is required in order to receive programmes."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3012",
+    "microthesaurus": "100221",
+    "label": "commercial media",
+    "definitionEn": "Media which derive part of their income from advertising."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4428",
+    "microthesaurus": "100221",
+    "label": "cable distribution",
+    "definitionEn": "System using a network of cables to broadcast audio or visual programmes to a large number of users."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6110",
+    "microthesaurus": "100221",
+    "label": "electronic publishing",
+    "definitionEn": "The collection, organisation and distribution of all types of information on interactive magnetic and optical supports."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6770",
+    "microthesaurus": "100221",
+    "label": "disinformation",
+    "definitionEn": "information that is deliberately false or ambiguous with the intention of influencing the opinions of those who receive it"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_b1ac7db6",
+    "microthesaurus": "100221",
+    "label": "web development",
+    "definitionEn": "building, creating and maintaining websites"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6177",
+    "microthesaurus": "100221",
+    "label": "intranet",
+    "definitionEn": "Internal telecommunications and computer-network system designed to be used exclusively within a particular organisation. The protocols and technologies used are based on Internet technology."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6182",
+    "microthesaurus": "100221",
+    "label": "browser",
+    "definitionEn": "A client program which allows users to look for and read hypertext documents on the world wide web and navigate between them."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/29",
+    "microthesaurus": "100221",
+    "label": "mass communications",
+    "definitionEn": "Communication by means of press, radio, television etc."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/8413",
+    "microthesaurus": "100221",
+    "label": "blog",
+    "definitionEn": "An online diary or a personal chronological log of thoughts which is maintained and updated regularly by an Internet user."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6772",
+    "microthesaurus": "100221",
+    "label": "web surfer",
+    "definitionEn": "Internet user."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5180",
+    "microthesaurus": "100221",
+    "label": "Teletex",
+    "definitionEn": "Text transmission service enabling the various functions of text processing to be carried out remotely."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6104",
+    "microthesaurus": "100221",
+    "label": "legal deposit",
+    "definitionEn": "Handing over to the appropriate institutions of several free copies of a literary or audiovisual work on or after their publication."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3018",
+    "microthesaurus": "100221",
+    "label": "video conference",
+    "definitionEn": "Conference in which the speakers are situated in two or more places and connected with each other by facilities of telecommunications."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4698",
+    "microthesaurus": "100221",
+    "label": "broadcast videography",
+    "definitionEn": "Videography where messages are broadcast by a television network."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4699",
+    "microthesaurus": "100221",
+    "label": "interactive videotex",
+    "definitionEn": "Videography where a telecommunications network transmits the requests of users and the messages received in reply."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6178",
+    "microthesaurus": "100221",
+    "label": "extranet",
+    "definitionEn": "Telecommunications and computer network in the shape of an extended intranet system allowing communication with outside organisations, such as clients and suppliers."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_6a85e862",
+    "microthesaurus": "100221",
+    "label": "high-performance computing",
+    "definitionEn": "computing system with extremely high computational power"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_8c5cfba6",
+    "microthesaurus": "100221",
+    "label": "quantum technology",
+    "definitionEn": "field of physics and engineering, which transitions some of the properties of quantum mechanics, especially quantum entanglement, quantum superposition and quantum tunnelling, into practical applications such as quantum computing, quantum sensing, quantum cryptography, quantum simulation, quantum metrology and quantum imaging"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_83235c0f",
+    "microthesaurus": "100221",
+    "label": "5G",
+    "definitionEn": "Fifth generation of mobile network telecommunications technologies."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_18cee978",
+    "microthesaurus": "100221",
+    "label": "3G",
+    "definitionEn": "Mobile systems which provide access, by means of one or more radio links, to a wide range of telecommunications services supported by the fixed telecommunication networks and to other services which are specific to mobile users."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_9ffd3927",
+    "microthesaurus": "100221",
+    "label": "2G",
+    "definitionEn": "Digital cellular and PCS wireless system oriented to voice and low speed data services."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_ad1c90d4",
+    "microthesaurus": "100221",
+    "label": "4G",
+    "definitionEn": "Fourth generation of mobile communication technology providing mobile ultra-broadband internet access."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_12e208c8",
+    "microthesaurus": "100221",
+    "label": "wifi",
+    "definitionEn": "Technology allowing computers, smartphones, or other devices to connect to the Internet or communicate with one another wirelessly within a particular area."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_32e52346",
+    "microthesaurus": "100221",
+    "label": "geo-blocking",
+    "definitionEn": "Practice of preventing access to websites, applications and media based on user's geographical location."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_415bab24",
+    "microthesaurus": "100221",
+    "label": "language industry",
+    "definitionEn": "Sector comprising translation, interpreting, subtitling and dubbing, language technology tools development and linguistic consultancy."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_b12a760a",
+    "microthesaurus": "100221",
+    "label": "Internet of Things",
+    "definitionEn": "A global infrastructure for the information society, enabling advanced services by interconnecting (physical and virtual) objects based on existing and evolving interoperable information and communications technologies."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_ccac12ef",
+    "microthesaurus": "100221",
+    "label": "roaming",
+    "definitionEn": "Use by mobile telecommunications subscribers of a mobile telephone or other device to make or to receive calls or to send or receive SMS messages or packet switched data communications on a visited network (i.e. outside the territory covered by their own provider's network)."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_108551b1",
+    "microthesaurus": "100221",
+    "label": "conspiracy theory",
+    "definitionEn": "belief that certain events or situations are secretly manipulated behind the scenes by powerful forces with negative intent"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6140",
+    "microthesaurus": "100222",
+    "label": "information society",
+    "definitionEn": "A society where a significant degree of activity focuses on the creation, distribution, use and reuse of information. This activity takes place by means information and communication technologies (ICTs)."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5334",
+    "microthesaurus": "100222",
+    "label": "disclosure of information",
+    "definitionEn": "To be used for the transfer of information in a legal or ethical context."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/7939",
+    "microthesaurus": "100222",
+    "label": "digital divide",
+    "definitionEn": "Disparities between individuals, households, businesses and geographical areas at various socioeconomic levels with regard to access to information technology and use of the Internet for a wide range of activities."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1422",
+    "microthesaurus": "100222",
+    "label": "information",
+    "definitionEn": "meaning that a human being assigns to data by means of the conventions applied to that data"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2472",
+    "microthesaurus": "100222",
+    "label": "information policy",
+    "definitionEn": "set of guidelines, principles, regulations, and laws that determine how information can be stored, provided, and used"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3030",
+    "microthesaurus": "100222",
+    "label": "artificial intelligence",
+    "definitionEn": "ability of a digital computer or computer-controlled robot to perform tasks commonly associated with intelligent beings"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3422",
+    "microthesaurus": "100222",
+    "label": "information network",
+    "definitionEn": "system that connects different information flows and enables the delivery of information to the required destinations"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4441",
+    "microthesaurus": "100222",
+    "label": "terminology",
+    "definitionEn": "set of designations or concepts belonging to one specific language or field"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1367",
+    "microthesaurus": "100222",
+    "label": "information industry",
+    "definitionEn": "all activities related to information processing, including provision of information products and information services, dissemination of information, manufacturing of information devices, research industries and infrastructure services"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4330",
+    "microthesaurus": "100222",
+    "label": "information medium",
+    "definitionEn": "dynamical systems with additional macrostructure of information-carrying states and information-preserving transformations"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3585",
+    "microthesaurus": "100222",
+    "label": "information profession",
+    "definitionEn": "focusing on creating value, new products, and services in addition to increased opportunities and prospects for the customers"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/437655",
+    "microthesaurus": "100222",
+    "label": "digital literacy",
+    "definitionEn": "Ability to use digital technologies effectively and to understand the implications of the operations performed."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5422",
+    "microthesaurus": "100222",
+    "label": "display",
+    "definitionEn": "electronic output device that presents information in visual or tactile form, typically via a screen or similar interface"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1482",
+    "microthesaurus": "100222",
+    "label": "interpreting",
+    "definitionEn": "rendering spoken or signed information from a source language into a target language in spoken or signed form, conveying both the meaning and language register of the source language content"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3404",
+    "microthesaurus": "100222",
+    "label": "reprography",
+    "definitionEn": "set of copying and micro-copying processes using any form of radiation"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4220",
+    "microthesaurus": "100222",
+    "label": "source of information",
+    "definitionEn": "means through which data and knowledge are obtained, including primary, secondary and tertiary sources"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6120",
+    "microthesaurus": "100222",
+    "label": "economic intelligence",
+    "definitionEn": "All the actions aimed at stimulating, disseminating and exploiting the results of research, technological development and demonstration (RTD) for the benefit and information of companies and other economic agents."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6909",
+    "microthesaurus": "100222",
+    "label": "popularising science",
+    "definitionEn": "The adaptation of scientific and technical knowledge to make it accessible to non-specialists."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6176",
+    "microthesaurus": "100222",
+    "label": "information highway",
+    "definitionEn": "The entire spectrum of worldwide, interactive data transmission and reception, including internet, interactive television and similar networked media."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/437539",
+    "microthesaurus": "100222",
+    "label": "right of reply",
+    "definitionEn": "Right to reply to allegations."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_5ea6e5c4",
+    "microthesaurus": "100222",
+    "label": "open data",
+    "definitionEn": "Practice of publishing (raw) data in a way that is accessible, reusable, machine readable and licensed permissively. Can be generated by a wide range of parties, including public authorities, the semi-public sector, businesses and the public."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_4cd4362b",
+    "microthesaurus": "100222",
+    "label": "adequacy decision (EU)",
+    "definitionEn": "Decision which establishes that a non-EU country (third country or international organisation) ensures an adequate level of protection of personal data."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/54420",
+    "microthesaurus": "100222",
+    "label": "legal language",
+    "definitionEn": "specialised language used in the legal profession, documents and official proceedings, often characterised as a formal, precise and often complex form of communication designed to convey specific meanings and intentions in a clear and unambiguous manner"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_d02647e2",
+    "microthesaurus": "100222",
+    "label": "right to reuse information",
+    "definitionEn": "The use by persons or legal entities of documents held by public-sector bodies, for commercial or non-commercial purposes other than the initial purpose within the public task for which the documents were produced."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_3dfe52ca",
+    "microthesaurus": "100222",
+    "label": "machine learning",
+    "definitionEn": "Application of artificial intelligence (AI) that provides systems the ability to automatically learn and improve from experience without being explicitly programmed."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_65b9cd79",
+    "microthesaurus": "100222",
+    "label": "artificial neural network",
+    "definitionEn": "Deep learning computational data model from artificial intelligence capable of pattern recognition and machine learning, based on the structure and functions of biological neural network."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_67092197",
+    "microthesaurus": "100222",
+    "label": "natural language processing",
+    "definitionEn": "A field of computer science, artificial intelligence, and linguistics concerned with the interactions between computers and human (natural) languages."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_df93fd35",
+    "microthesaurus": "100222",
+    "label": "text and data mining",
+    "definitionEn": "Automated process of selecting and analyzing large amounts of text or data resources for purposes such as searching, finding patterns, discovering relationships, semantic analysis and learning how content relates to ideas and needs in a way that can provide valuable information needed for studies, research, etc."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_05f9c614",
+    "microthesaurus": "100222",
+    "label": "public data",
+    "definitionEn": "Data produced by public sector bodies of the Member States, including executive, legislative and judicial bodies."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_7e60137b",
+    "microthesaurus": "100222",
+    "label": "data governance",
+    "definitionEn": "set of processes, policies, standards, and guidelines that organizations use to manage, enhance and protect their data assets"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_b680e7cc",
+    "microthesaurus": "100222",
+    "label": "strategic intelligence",
+    "definitionEn": "collection, processing, analysis, and dissemination of intelligence that is required in a decision making process"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_eaccd9f4",
+    "microthesaurus": "100222",
+    "label": "data sharing",
+    "definitionEn": "collaboration in which an entity makes available its data"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5287",
+    "microthesaurus": "100224",
+    "label": "ionising radiation",
+    "definitionEn": "Energy transferred in the form of particles or electromagnetic waves of a wavelength of 100 nanometres or less capable of producing ions directly or indirectly."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1150",
+    "microthesaurus": "100224",
+    "label": "political geography",
+    "definitionEn": "Study of the distribution of political phenomena in geographical space."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6389",
+    "microthesaurus": "100224",
+    "label": "regional geography",
+    "definitionEn": "The study of the characteristics of a region and their economic, ecological or social implications."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/632",
+    "microthesaurus": "100224",
+    "label": "ecology",
+    "definitionEn": "Study of relations with the environment, mainly physical or geographical."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1892",
+    "microthesaurus": "100224",
+    "label": "meteorology",
+    "definitionEn": "The study of the earth's atmosphere, especially of weather-forming processes and weather forecasting."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/7410",
+    "microthesaurus": "100224",
+    "label": "biometrics",
+    "definitionEn": "The study of biological data by means of statistical analysis, used to positively determine a person's identity."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6386",
+    "microthesaurus": "100224",
+    "label": "soil chemistry",
+    "definitionEn": "Branch of soil science concerned with the chemical composition, properties and reactions of soils."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/8438",
+    "microthesaurus": "100224",
+    "label": "geodesy",
+    "definitionEn": "Science of determining the shape, size and field of gravity of the earth."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/7218",
+    "microthesaurus": "100224",
+    "label": "geographical information system",
+    "definitionEn": "Information system for use in decision-making in several domains, most of which relate to the human use of the physical environment."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/7955",
+    "microthesaurus": "100224",
+    "label": "stem cell",
+    "definitionEn": "Undifferentiated cell from an embryo, a foetus or adult tissues that is capable of dividing, differentiating into other cell types and multiplying in culture."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6744",
+    "microthesaurus": "100224",
+    "label": "eugenics",
+    "definitionEn": "The study of methods of improving the quality of the human race, especially by selective breeding."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_ff4dd793",
+    "microthesaurus": "100224",
+    "label": "molecular biology",
+    "definitionEn": "Study of the chemical structures and processes of biological phenomena at the molecular level."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6715",
+    "microthesaurus": "100224",
+    "label": "hazard science",
+    "definitionEn": "The science of danger, which studies natural, technological or domestic risks and their prevention."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6391",
+    "microthesaurus": "100224",
+    "label": "sedimentology",
+    "definitionEn": "The branch of geology concerned with sedimentary rocks and deposits."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1152",
+    "microthesaurus": "100224",
+    "label": "geophysics",
+    "definitionEn": "The study of the earth's physical properties and of the physical processes acting upon, above, and within the earth."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6390",
+    "microthesaurus": "100224",
+    "label": "geomorphology",
+    "definitionEn": "The branch of geology that is concerned with the structure, origin, and development of the topographical features of the earth's crust."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3293",
+    "microthesaurus": "100224",
+    "label": "cybernetics",
+    "definitionEn": "Study of systems of communications and control in machines and living beings."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5338",
+    "microthesaurus": "100224",
+    "label": "radiobiology",
+    "definitionEn": "Study of the effects of radiation on living tissue or organisms."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6385",
+    "microthesaurus": "100224",
+    "label": "bioclimatology",
+    "definitionEn": "The study of the influences exerted on living organisms by climate."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1147",
+    "microthesaurus": "100224",
+    "label": "geochemistry",
+    "definitionEn": "The chemistry of the earth's crust."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_a935cf3f",
+    "microthesaurus": "100224",
+    "label": "earth observation",
+    "definitionEn": "The gathering of information about planet Earth's physical, chemical and biological systems."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/81270",
+    "microthesaurus": "100224",
+    "label": "Anthropocene",
+    "definitionEn": "unit of geological time characterised by the period in which human activities have had a significant and tangible impact on the Earth's ecosystems and climate"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_f0a7cb51",
+    "microthesaurus": "100224",
+    "label": "bioinformatics",
+    "definitionEn": "interdisciplinary field that develops and applies computational methods to analyse large collections of biological data, such as genetic sequences, cell populations or protein samples, to make new predictions or discover new biology"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1149",
+    "microthesaurus": "100224",
+    "label": "economic geography",
+    "definitionEn": "The study of the geographical distribution of economic resources and their use."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6716",
+    "microthesaurus": "100224",
+    "label": "cosmology",
+    "definitionEn": "The branch of astronomy concerned with the evolution and structure of the universe."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_23740d84",
+    "microthesaurus": "100224",
+    "label": "food chain",
+    "definitionEn": "sequence of organisms in which each organism provides food for the next organism"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6388",
+    "microthesaurus": "100224",
+    "label": "human geography",
+    "definitionEn": "The study of man's geographical distribution and spatial organisation."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_2c5a05a0",
+    "microthesaurus": "100224",
+    "label": "genetic database",
+    "definitionEn": "Database devoted to knowledge about specific genes and gene products."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6387",
+    "microthesaurus": "100224",
+    "label": "cultural geography",
+    "definitionEn": "The study of the relationship between geography and cultural."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/75480",
+    "microthesaurus": "100224",
+    "label": "geological time",
+    "definitionEn": "period of time covering the physical formation and development of the Earth"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6383",
+    "microthesaurus": "100224",
+    "label": "astronautics",
+    "definitionEn": "The science and technology of space flight."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/68424",
+    "microthesaurus": "100224",
+    "label": "game theory",
+    "definitionEn": "branch of applied mathematics that provides tools for analysing situations in which parties, called players, make decisions that are interdependent. This interdependence causes each player to consider the other player's possible decisions, or strategies, in formulating strategy"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_590e8349",
+    "microthesaurus": "100224",
+    "label": "photonics",
+    "definitionEn": "The science of generating, controlling and detecting light."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_5db9ac34",
+    "microthesaurus": "100224",
+    "label": "substance of human origin",
+    "definitionEn": "umbrella term for blood and blood components, tissues and cells, organs and other therapeutic and diagnostic substances of human origin"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/435265",
+    "microthesaurus": "100225",
+    "label": "geopolitics",
+    "definitionEn": "The study of geographical influences on countries' domestic and foreign policies."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/7362",
+    "microthesaurus": "100225",
+    "label": "world history",
+    "definitionEn": "field of historical study examining the human past on a global scale, spanning all periods from prehistory to the present, marked by attention to cross‑cultural interactions, long‑term global processes, and the interconnected development of societies and civilisations worldwide"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5664",
+    "microthesaurus": "100225",
+    "label": "modern history",
+    "definitionEn": "period of history following the early modern history, commonly associated with events like the French revolution, the industrial revolution, and the major world wars"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/7941",
+    "microthesaurus": "100225",
+    "label": "language policy",
+    "definitionEn": "Administrative or legislative measures adopted to regulate or promote the use of one or more languages."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5663",
+    "microthesaurus": "100225",
+    "label": "medieval history",
+    "definitionEn": "period of history between antiquity and modern times, commonly associated with feudal societies, the dominance of the Latin Church in Europe, and the formation of early kingdoms and towns"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5662",
+    "microthesaurus": "100225",
+    "label": "contemporary history",
+    "definitionEn": "period of world history following modern history, spanning from the mid‑20th century to the present, marked by decolonisation, globalisation, rapid technological change, shifting power structures, and increasing economic, political, and cultural interdependence"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6395",
+    "microthesaurus": "100225",
+    "label": "industrial sociology",
+    "definitionEn": "Sociology applied to the world of work, e.g. the workplace as a social system, occupational status, racial and intergroup relations in the enterprise, etc."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6394",
+    "microthesaurus": "100225",
+    "label": "ethnography",
+    "definitionEn": "The branch of anthropology that deals with the scientific description of individual human societies."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_9a62e4bf",
+    "microthesaurus": "100225",
+    "label": "psychological resilience",
+    "definitionEn": "Capacity to cope with a hazardous event, trend or disturbance, responding or reorganising in ways that maintain their essential function, identity and structure while maintaining the capacity for adaptation, learning and transformation."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_e14565e5",
+    "microthesaurus": "100225",
+    "label": "non cognitive skills",
+    "definitionEn": "Critical set of skills that allow individuals to develop over the lifespan and achieve success through behaviour, perseverance, mindset, creativity, critical thinking, social skills, resilience and 'grit' as well as traits like conscientiousness."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5661",
+    "microthesaurus": "100225",
+    "label": "ancient history",
+    "definitionEn": "period of history following prehistory and preceding medieval times, spanning from the earliest written records to the fall of major classical empires, marked by the rise of cities, complex states, organised religions, and influential civilisations such as those of Greece and Rome"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5803",
+    "microthesaurus": "100225",
+    "label": "prehistory",
+    "definitionEn": "period of human past preceding the invention of writing, spanning from the emergence of early humans to the development of the first written records, marked by the use of stone tools, the rise of agriculture, and the formation of early settled communities"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_b8e8e06e",
+    "microthesaurus": "100225",
+    "label": "sign language",
+    "definitionEn": "Language which mainly uses signs made with the hands, the arms or the body and facial expressions."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/53879",
+    "microthesaurus": "100225",
+    "label": "early modern history",
+    "definitionEn": "period of history characterised by the transition from medieval to modern times, spanning from approximately the late 15th to the late 18th century, marked by significant social, political, and cultural developments, including the Renaissance, Reformation, Enlightenment, world exploration, and the rise of the nation-states"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2773",
+    "microthesaurus": "100215",
+    "label": "pharmaceutical product",
+    "definitionEn": "qualitative and quantitative composition of a medicinal product in the pharmaceutical form, approved for administration to the patient, in line with the regulated product information"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3813",
+    "microthesaurus": "100215",
+    "label": "medicinal product",
+    "definitionEn": "A substance or combination of substances that is intended to treat, prevent or diagnose a disease, or to restore, correct or modify physiological functions by exerting a pharmacological, immunological or metabolic action."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1759",
+    "microthesaurus": "100215",
+    "label": "infectious disease",
+    "definitionEn": "If necessary, combine with the descriptors used for the affected organ or for the tropical or endemic nature of the disease."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5734",
+    "microthesaurus": "100215",
+    "label": "veterinary drug",
+    "definitionEn": "For preference, use the generic term 'veterinary medicinal product'."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1415",
+    "microthesaurus": "100215",
+    "label": "pharmaceutical industry",
+    "definitionEn": "Consists of development, production, distribution and marketing of drugs and medications."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/192",
+    "microthesaurus": "100215",
+    "label": "health control",
+    "definitionEn": "examination or assessment carried out by health authorities or designated officials to ensure that public health standards, regulations and practices are maintained and respected in various environments"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2785",
+    "microthesaurus": "100215",
+    "label": "veterinary medicinal product",
+    "definitionEn": "Any substance or combination of substances presented for treating or preventing disease in animals. According to the World Organisation for Animal Health (OIE), veterinary products include vaccines, veterinary medicines such as antimicrobial agents, and diagnostic kits."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3594",
+    "microthesaurus": "100215",
+    "label": "physician",
+    "definitionEn": "person qualified to practise medicine, especially one who specialises in diagnosis and medical treatment as distinct from surgery"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6569",
+    "microthesaurus": "100215",
+    "label": "food safety",
+    "definitionEn": "Hygiene of food at all stages of the production process, from the primary production stage (mainly farming, hunting or fishing) to the final consumer."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1279",
+    "microthesaurus": "100215",
+    "label": "food hygiene",
+    "definitionEn": "Conditions and measures necessary to ensure the safety of food from production to consumption."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5719",
+    "microthesaurus": "100215",
+    "label": "disease of the nervous system",
+    "definitionEn": "When referring to the animal variant, use \"BSE\"."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6570",
+    "microthesaurus": "100215",
+    "label": "palliative care",
+    "definitionEn": "Nursing and medical care provided to terminally ill patients."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6152",
+    "microthesaurus": "100215",
+    "label": "zoonosis",
+    "definitionEn": "Infectious disease of animals which can be transmitted to humans."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1770",
+    "microthesaurus": "100215",
+    "label": "malnutrition",
+    "definitionEn": "lack of proper nutrition, caused by not having enough to eat, not eating enough of the right things, or being unable to use the food that one does eat"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/837",
+    "microthesaurus": "100215",
+    "label": "epidemic",
+    "definitionEn": "Intensive outbreaks or periods of unusually high incidence of disease in a community or area."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5733",
+    "microthesaurus": "100215",
+    "label": "over-the-counter drug",
+    "definitionEn": "Medicinal product not subject to medical prescription."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6929",
+    "microthesaurus": "100215",
+    "label": "telemedicine",
+    "definitionEn": "delivery of health-related services and clinical services remotely by means of electronic information and communication technologies"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5821",
+    "microthesaurus": "100215",
+    "label": "practitioner of alternative medicine",
+    "definitionEn": "Use for persons who treat patients by methods not recognised by conventional medicine."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5306",
+    "microthesaurus": "100215",
+    "label": "nuclear medicine",
+    "definitionEn": "The field of medicine in which radio nuclides are used for diagnosis or therapy."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_31da5694",
+    "microthesaurus": "100215",
+    "label": "e-Health",
+    "definitionEn": "Use of information and communication technologies for health and well-being."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1153",
+    "microthesaurus": "100215",
+    "label": "gerontology",
+    "definitionEn": "The study of the social, psychological and biological aspects of ageing."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_e307d2a8",
+    "microthesaurus": "100215",
+    "label": "clinical trial",
+    "definitionEn": "A research study conducted in human participants to evaluate the safety and efficacy of a medicine expected to improve patients health."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_7dda56e2",
+    "microthesaurus": "100215",
+    "label": "antimicrobial resistance",
+    "definitionEn": "AMR is the ability of microorganisms (e.g. bacteria, viruses or parasites, such as the malaria parasite) to resist antimicrobial treatments, especially antibiotics."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_46c93760",
+    "microthesaurus": "100215",
+    "label": "food systems",
+    "definitionEn": "interconnected systems and processes that influence nutrition, food, health, community development and agriculture"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_7951978e",
+    "microthesaurus": "100215",
+    "label": "drug residue",
+    "definitionEn": "Maximum permitted level of residues of certain substances - such as pesticides or veterinary medical products - in foodstuffs."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_1000336b",
+    "microthesaurus": "100215",
+    "label": "long-term care",
+    "definitionEn": "The activities undertaken by others to ensure that people with a significant ongoing loss of intrinsic capacity can maintain a level of functional ability consistent with their basic rights, fundamental freedoms and human dignity."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/7396",
+    "microthesaurus": "100215",
+    "label": "living will",
+    "definitionEn": "A health care directive that tells others how a person would like to be treated if they lose their capacity to make decisions about health care. The term living will is often used when a person is planning for their last illness, but a health care directive can be made in any circumstances."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_cbdf29ef",
+    "microthesaurus": "100215",
+    "label": "orphan disease",
+    "definitionEn": "A disease affecting a small patient population (defined in Europe as less than 1 in 2,000 citizens) for which it is not commercially viable to develop treatments."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_8c634c9b",
+    "microthesaurus": "100215",
+    "label": "EU reference laboratory",
+    "definitionEn": "A network of laboratories throughout the European Union that aims to ensure high-quality, uniform testing in the EU and support the European Commission's risk management and risk assessment activities in the area of animal health, food safety, public health and zootechnics."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_058697c2",
+    "microthesaurus": "100215",
+    "label": "health determinant",
+    "definitionEn": "Circumstances in which people are born, grow up, live, work, and age, as well as the systems put in place to deal with illness."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_c4afa011",
+    "microthesaurus": "100215",
+    "label": "healthcare industry",
+    "definitionEn": "Aggregation of healthcare sectors such as providers of health services, pharmaceutical manufacturers and health insurance firms."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_348000be",
+    "microthesaurus": "100215",
+    "label": "body mass index",
+    "definitionEn": "Measure of a person's weight relative to height."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_6741b0ee",
+    "microthesaurus": "100215",
+    "label": "musculoskeletal disorder",
+    "definitionEn": "Injuries or pain in the human musculoskeletal system, including the joints, ligaments, muscles, nerves, tendons, and structures that support limbs, neck and back."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_814bb9e4",
+    "microthesaurus": "100215",
+    "label": "coronavirus disease",
+    "definitionEn": "Disease caused by members of the coronavirus (CoV) family."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_b71ca500",
+    "microthesaurus": "100215",
+    "label": "public sanitation",
+    "definitionEn": "Facilities and services for the safe management of human and animal waste."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/69780",
+    "microthesaurus": "100215",
+    "label": "child development",
+    "definitionEn": "biological, psychological and emotional changes that occur in human beings between birth and the conclusion of adolescence"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/72687",
+    "microthesaurus": "100215",
+    "label": "One Health approach",
+    "definitionEn": "collaborative, inter- and transdisciplinary way of working that recognises the interconnectedness of human, animal, plant and environmental health and aims to achieve optimal health outcomes by addressing the complex relationships and interdependencies between these systems"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_1f023b72",
+    "microthesaurus": "100215",
+    "label": "patient",
+    "definitionEn": "person who is receiving medical care or treatment"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_60d3928d",
+    "microthesaurus": "100215",
+    "label": "patient safety",
+    "definitionEn": "Absence of preventable harm to a patient during the process of health care."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_aaa8331c",
+    "microthesaurus": "100215",
+    "label": "falsified medicine",
+    "definitionEn": "Medicinal product with a false representation of its identity, source or its history."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_ff1a6c36",
+    "microthesaurus": "100215",
+    "label": "European Health Union",
+    "definitionEn": "coordination among European countries to strengthen crisis preparedness and management of cross-border health threats"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_efec98c3",
+    "microthesaurus": "100215",
+    "label": "oncology",
+    "definitionEn": "branch of medicine that deals with the prevention, diagnosis, and treatment of cancer"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/64089",
+    "microthesaurus": "100215",
+    "label": "remote patient monitoring",
+    "definitionEn": "technology to enable monitoring of patients outside of conventional clinical settings"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_4523e1dd",
+    "microthesaurus": "100215",
+    "label": "food security",
+    "definitionEn": "Food security exists when all people have, at all times, physical, social and economic access to sufficient, safe and nutritious food that meets their dietary energy requirements and food preferences for an active and healthy life."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_41ef4cb8",
+    "microthesaurus": "100215",
+    "label": "pricing of medicines",
+    "definitionEn": "Act of setting a price for a medicine and covering the cost through a 3rd-party payer (such as social health insurance or the national health service)."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_1af36ac9",
+    "microthesaurus": "100215",
+    "label": "food fraud",
+    "definitionEn": "Violation of food law, which is committed intentionally to pursue an economic or financial gain through consumer deception."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_28750470",
+    "microthesaurus": "100215",
+    "label": "food-borne disease",
+    "definitionEn": "A disease caused by consuming food or drinking water contaminated by pathogenic (disease-causing) micro-organisms such as bacteria and their toxins, viruses and parasites."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_9b88f778",
+    "microthesaurus": "100215",
+    "label": "hospital infection",
+    "definitionEn": "Infection occurring in a patient during the process of care in a hospital."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_4ee83dea",
+    "microthesaurus": "100215",
+    "label": "health technology",
+    "definitionEn": "Technology applying knowledge and skills in the form of devices, medicines, vaccines, procedures and systems developed to solve health problems."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_abfaf2ea",
+    "microthesaurus": "100215",
+    "label": "disease surveillance",
+    "definitionEn": "Systematic collection and analysis of disease data and communication on emerging threats to human health posed by infectious diseases."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/35859",
+    "microthesaurus": "100215",
+    "label": "menopause",
+    "definitionEn": "period in a woman's life when menstruation ceases"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/73670",
+    "microthesaurus": "100215",
+    "label": "women's health",
+    "definitionEn": "broad subject that encompassess facets of health issues that are unique to women as well as conditions that affect both biological sexes, but that may affect women differently"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4618",
+    "microthesaurus": "100216",
+    "label": "urbanisation",
+    "definitionEn": "Use for the growth of cities, both in number of inhabitants and in territorial extent, and for the consequences of this growth on the way of life."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4619",
+    "microthesaurus": "100216",
+    "label": "town planning",
+    "definitionEn": "Science and policies concerning the construction and organisation of towns."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_f831f088",
+    "microthesaurus": "100216",
+    "label": "public space",
+    "definitionEn": "area of the geographical environment that are accessible to and shared by all members of the public"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_4b5a18f8",
+    "microthesaurus": "100216",
+    "label": "office space",
+    "definitionEn": "building or part of a building that can be used as an office"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_95f58142",
+    "microthesaurus": "100216",
+    "label": "digital infrastructure supply",
+    "definitionEn": "supply of physical resources that are necessary to enable the use of data, computerised devices, methods, systems and processes"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_d59e7560",
+    "microthesaurus": "100216",
+    "label": "smart city",
+    "definitionEn": "City using digital and telecommunication technologies to improve urban life through more sustainable integrated solutions."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4712",
+    "microthesaurus": "100216",
+    "label": "satellite town",
+    "definitionEn": "Town which is politically and economically dependent on another town."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/31724",
+    "microthesaurus": "100216",
+    "label": "housing crisis",
+    "definitionEn": "situation in which the demand for housing significantly exceeds the supply, leading to affordability issues, homelessness, and increased financial strain on individuals and families"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/92284",
+    "microthesaurus": "100217",
+    "label": "education admission requirements",
+    "definitionEn": "conditions of entrance to an educational institution, courses of study, further study, training"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6905",
+    "microthesaurus": "100217",
+    "label": "dropout",
+    "definitionEn": "Students and trainees who, for reasons of inaptitude, financial problems, etc., do not complete an organised period of training."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5177",
+    "microthesaurus": "100217",
+    "label": "Eurydice",
+    "definitionEn": "Information network on education in Europe."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/676",
+    "microthesaurus": "100217",
+    "label": "non-formal education",
+    "definitionEn": "Activities or programmes organised outside of the school system but directed towards precise educational objectives."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/671",
+    "microthesaurus": "100217",
+    "label": "comparative education",
+    "definitionEn": "Comparative study of educational theories and practices in various countries."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/781",
+    "microthesaurus": "100217",
+    "label": "programmed learning",
+    "definitionEn": "Method of teaching involving computers."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_74b0823c",
+    "microthesaurus": "100217",
+    "label": "cognitive skills",
+    "definitionEn": "brain-based skills we need to carry out any task from the simplest to the most complex which have more to do with the mechanisms of how we learn, remember, problem-solve, and pay attention"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/672",
+    "microthesaurus": "100218",
+    "label": "basic education",
+    "definitionEn": "The teaching of the elementary skills that pupils need to become productive citizens capable of civic engagement and sustaining competitive employment."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/680",
+    "microthesaurus": "100218",
+    "label": "health education",
+    "definitionEn": "Instructing the general public in the basic principles of health and hygiene."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/682",
+    "microthesaurus": "100218",
+    "label": "special education",
+    "definitionEn": "Form of education for pupils with special needs, such as the mentally or physically handicapped."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/631",
+    "microthesaurus": "100218",
+    "label": "national school",
+    "definitionEn": "Special school for the training of future police and fire officers, etc."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/45586",
+    "microthesaurus": "100219",
+    "label": "school building",
+    "definitionEn": "physical structure specifically designed and constructed to house educational activities and support the learning process for students, teachers, and staff. It contains various facilities essential for teaching, such as classrooms, laboratories, libraries, dining areas, and spaces for physical education, as well as supporting structures for administration, maintenance, and utilities"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_243b7be2",
+    "microthesaurus": "100219",
+    "label": "open educational resources",
+    "definitionEn": "Teaching, learning or research materials that are in the public domain or released with an intellectual property licence that allows for free use, adaptation and distribution."
+  }
+]

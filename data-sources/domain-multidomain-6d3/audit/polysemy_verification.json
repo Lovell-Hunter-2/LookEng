@@ -1,0 +1,990 @@
+{
+  "equity": {
+    "coreEntriesCount": 1,
+    "coreSensesTotal": 12,
+    "corePreservedUntouched": true,
+    "pilotEntriesCount": 0,
+    "staged6d3EntriesCount": 1,
+    "staged6d3SensesCount": 4,
+    "relatedCompoundHeadwords": [
+      "brand equity",
+      "guaranteed equity bond",
+      "home equity",
+      "negative equity",
+      "open trade equity",
+      "ownership equity",
+      "private equity"
+    ],
+    "staged6d3DomainSenses": [
+      {
+        "partOfSpeech": "noun",
+        "domain": "finance_banking",
+        "subdomain": "financial_markets",
+        "entryKind": "terminology",
+        "definitionEn": "As used on a trading account statement, refers to the residual dollar value of a futures or option trading account, assuming it was liquidated at current prices.",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "append_new_sense"
+      },
+      {
+        "partOfSpeech": "noun",
+        "domain": "law",
+        "subdomain": "commercial_law",
+        "entryKind": "terminology",
+        "definitionEn": "the ownership interest of shareholders in a corporation",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "merge_provenance_onto_core:le6b:sense:36c280dde14f2ffd"
+      },
+      {
+        "partOfSpeech": "noun",
+        "domain": "law",
+        "subdomain": "commercial_law",
+        "entryKind": "terminology",
+        "definitionEn": "the difference between the market value of a property and the claims held against it",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "merge_provenance_onto_core:le6b:sense:8d8a1bab9a77e04b"
+      },
+      {
+        "partOfSpeech": "noun",
+        "domain": "law",
+        "subdomain": "legal_procedure",
+        "entryKind": "terminology",
+        "definitionEn": "The value of a debtor's interest in property that remains after liens and other creditors' interests are considered. (Example: If a house valued at $100,000 is subject to a $80,000 mortgage, there is $20,000 of equity.)",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "append_new_sense"
+      }
+    ]
+  },
+  "consideration": {
+    "coreEntriesCount": 1,
+    "coreSensesTotal": 15,
+    "corePreservedUntouched": true,
+    "pilotEntriesCount": 0,
+    "staged6d3EntriesCount": 1,
+    "staged6d3SensesCount": 1,
+    "relatedCompoundHeadwords": [
+      "reduced relevance for children consideration",
+      "sexual content consideration"
+    ],
+    "staged6d3DomainSenses": [
+      {
+        "partOfSpeech": "noun",
+        "domain": "law",
+        "subdomain": "contract_law",
+        "entryKind": "terminology",
+        "definitionEn": "A matter of inducement for something promised; something valuable given as recompense for a promise, which causes the promise to become binding as a contract.",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "append_new_sense"
+      }
+    ]
+  },
+  "conversion": {
+    "coreEntriesCount": 1,
+    "coreSensesTotal": 13,
+    "corePreservedUntouched": true,
+    "pilotEntriesCount": 1,
+    "staged6d3EntriesCount": 1,
+    "staged6d3SensesCount": 7,
+    "relatedCompoundHeadwords": [
+      "conversion factors",
+      "conversion rate",
+      "conversion tracking",
+      "economic conversion",
+      "reverse conversion or reversal"
+    ],
+    "staged6d3DomainSenses": [
+      {
+        "partOfSpeech": "noun",
+        "domain": "finance_banking",
+        "subdomain": "investment",
+        "entryKind": "terminology",
+        "definitionEn": "A feature some funds offer that allows investors to automatically switch from one fund class to another, typically one with lower annual expenses, after a set period of time. The fund's prospectus or profile will state whether the fund has a conversion feature.",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "append_new_sense"
+      },
+      {
+        "partOfSpeech": "noun",
+        "domain": "finance_banking",
+        "subdomain": "financial_markets",
+        "entryKind": "terminology",
+        "definitionEn": "A position created by selling a call option, buying a put option, and buying the underlying instrument (for example, a futures contract), where the options have the same strike price and the same expiration. See Reverse Conversion.",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "append_new_sense"
+      },
+      {
+        "partOfSpeech": "noun",
+        "domain": "marketing_ecom",
+        "subdomain": "marketing_analytics",
+        "entryKind": "terminology",
+        "definitionEn": "An online advertising performance metric representing a visitor performing whatever the intended result of an ad is defined to be.",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "append_new_sense"
+      },
+      {
+        "partOfSpeech": "noun",
+        "domain": "law",
+        "subdomain": "commercial_law",
+        "entryKind": "terminology",
+        "definitionEn": "act of exchanging one type of money or security for another",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "merge_provenance_onto_core:le6b:sense:2f67deca78b747b5"
+      },
+      {
+        "partOfSpeech": "noun",
+        "domain": "law",
+        "subdomain": "contract_law",
+        "entryKind": "terminology",
+        "definitionEn": "Under the common law, the tort of the taking of someone's personal property with intent to permanently deprive them of it, or damaging property to the extent that the owner is deprived of the utility of that property, thus making the tortfeasor liable for the entire value of the property.",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "append_new_sense"
+      },
+      {
+        "partOfSpeech": "noun",
+        "domain": "linguistics",
+        "subdomain": "morphology",
+        "entryKind": "terminology",
+        "definitionEn": "The process whereby a new word is created without changing the form, often by allowing the word to function as a new part of speech.",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "append_new_sense"
+      },
+      {
+        "partOfSpeech": "noun",
+        "domain": "academic_english",
+        "subdomain": "argumentation",
+        "entryKind": "academic_vocabulary",
+        "definitionEn": "The act of interchanging the terms of a proposition, as by putting the subject in the place of the predicate, or vice versa.",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "append_new_sense"
+      }
+    ]
+  },
+  "margin": {
+    "coreEntriesCount": 1,
+    "coreSensesTotal": 13,
+    "corePreservedUntouched": true,
+    "pilotEntriesCount": 1,
+    "staged6d3EntriesCount": 2,
+    "staged6d3SensesCount": 6,
+    "relatedCompoundHeadwords": [
+      "fluctuation margin",
+      "gross processing margin (gpm)",
+      "initial margin",
+      "margin account",
+      "margin call",
+      "margin of error",
+      "margin of safety",
+      "original margin",
+      "solvency margin",
+      "variation margin"
+    ],
+    "staged6d3DomainSenses": [
+      {
+        "partOfSpeech": "noun",
+        "domain": "finance_banking",
+        "subdomain": "investment",
+        "entryKind": "terminology",
+        "definitionEn": "The yield or profit; the selling price minus the cost of production.",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "append_new_sense"
+      },
+      {
+        "partOfSpeech": "noun",
+        "domain": "finance_banking",
+        "subdomain": "risk_management",
+        "entryKind": "terminology",
+        "definitionEn": "Collateral security deposited with a broker, to compensate the broker in the event of loss in the speculative buying and selling of stocks, commodities, etc.",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "append_new_sense"
+      },
+      {
+        "partOfSpeech": "noun",
+        "domain": "finance_banking",
+        "subdomain": "risk_management",
+        "entryKind": "terminology",
+        "definitionEn": "The amount of money or collateral deposited by a customer with his broker, by a broker with a clearing member, or by a clearing member with a clearing organization. The margin is not partial payment on a purchase. Also called Performance Bond. (1) Initial margin is the amount of margin required by the broker when a futures position is opened; (2) Maintenance margin is an amount that must be maintained on deposit at all times. If the equity in...",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "append_new_sense"
+      },
+      {
+        "partOfSpeech": "noun",
+        "domain": "journalism_media",
+        "subdomain": "publishing",
+        "entryKind": "terminology",
+        "definitionEn": "The edge of the paper, typically left blank when printing but sometimes used for annotations etc.",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "append_new_sense"
+      },
+      {
+        "partOfSpeech": "noun",
+        "domain": "academic_english",
+        "subdomain": "academic_vocabulary",
+        "entryKind": "academic_vocabulary",
+        "definitionEn": "a permissible difference; allowing some freedom to move within limits",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "merge_provenance_onto_core:le6b:sense:dd6f0e16b2f7b3f1"
+      },
+      {
+        "partOfSpeech": "verb",
+        "domain": "finance_banking",
+        "subdomain": "risk_management",
+        "entryKind": "terminology",
+        "definitionEn": "To trade (securities etc.) on margin (collateral).",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "append_new_sense"
+      }
+    ]
+  },
+  "bond": {
+    "coreEntriesCount": 3,
+    "coreSensesTotal": 27,
+    "corePreservedUntouched": true,
+    "pilotEntriesCount": 1,
+    "staged6d3EntriesCount": 1,
+    "staged6d3SensesCount": 2,
+    "relatedCompoundHeadwords": [
+      "bearer bond",
+      "bond funds and income funds",
+      "bond girl",
+      "bond premium",
+      "bond swap",
+      "callable bond",
+      "catastrophe bond",
+      "commodity-linked bond",
+      "fixed-rate bond",
+      "floating-rate bond (or variable or adjustable rate bond)",
+      "general obligation bond",
+      "gold bond",
+      "guaranteed equity bond",
+      "high-yield bond (or junk bond)",
+      "investment-grade bond (or high-grade bond)"
+    ],
+    "staged6d3DomainSenses": [
+      {
+        "partOfSpeech": "noun",
+        "domain": "finance_banking",
+        "subdomain": "financial_markets",
+        "entryKind": "terminology",
+        "definitionEn": "A documentary obligation to pay a sum or to perform a contract; a debenture.",
+        "meaningVi": "trái phiếu",
+        "isPendingTranslation": false,
+        "coreOverlapAction": "merge_provenance_onto_core:le4a:sense:ff98230558e1f2ad"
+      },
+      {
+        "partOfSpeech": "noun",
+        "domain": "law",
+        "subdomain": "legal_procedure",
+        "entryKind": "terminology",
+        "definitionEn": "A document constituting evidence of a long-term debt, by which the bond issuer (the borrower) is obliged to pay interest when due, and repay the principal at maturity, as specified on the face of the bond certificate. The rights of the holder are specified in the bond indenture, which contains the legal terms and conditions under which the bond was issued. Bonds are available in two forms: registered bonds, and bearer bonds.",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "append_new_sense"
+      }
+    ]
+  },
+  "option": {
+    "coreEntriesCount": 1,
+    "coreSensesTotal": 7,
+    "corePreservedUntouched": true,
+    "pilotEntriesCount": 0,
+    "staged6d3EntriesCount": 1,
+    "staged6d3SensesCount": 5,
+    "relatedCompoundHeadwords": [
+      "american option",
+      "asian option",
+      "bermuda option",
+      "bermudan option",
+      "binary option",
+      "chooser option",
+      "commodity option",
+      "covered option",
+      "cox-ross-rubinstein option pricing model",
+      "credit default option",
+      "credit spread option",
+      "delivery option",
+      "employee stock option plans",
+      "european option",
+      "futures option"
+    ],
+    "staged6d3DomainSenses": [
+      {
+        "partOfSpeech": "noun",
+        "domain": "finance_banking",
+        "subdomain": "financial_markets",
+        "entryKind": "terminology",
+        "definitionEn": "A contract giving the holder the right to buy or sell an asset at a set strike price; can apply to financial market transactions, or to ordinary transactions for tangible assets such as a residence or automobile.",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "append_new_sense"
+      },
+      {
+        "partOfSpeech": "noun",
+        "domain": "finance_banking",
+        "subdomain": "financial_markets",
+        "entryKind": "terminology",
+        "definitionEn": "A contract that gives the buyer the right, but not the obligation, to buy or sell a specified quantity of a commodity or other instrument at a specific price within a specified period of time, regardless of the market price of that instrument. Also see Put and Call.",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "append_new_sense"
+      },
+      {
+        "partOfSpeech": "noun",
+        "domain": "law",
+        "subdomain": "contract_law",
+        "entryKind": "terminology",
+        "definitionEn": "A contract giving the holder the right to buy or sell an asset at a set strike price; can apply to financial market transactions, or to ordinary transactions for tangible assets such as a residence or automobile.",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "append_new_sense"
+      },
+      {
+        "partOfSpeech": "noun",
+        "domain": "law",
+        "subdomain": "commercial_law",
+        "entryKind": "terminology",
+        "definitionEn": "The acquiring or retention of a nationality through personal choice as a right, bypassing selective legal mechanisms for naturalization, especially in cases where a territory is transferred or passed on from one state to another.",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "append_new_sense"
+      },
+      {
+        "partOfSpeech": "noun",
+        "domain": "academic_english",
+        "subdomain": "academic_vocabulary",
+        "entryKind": "academic_vocabulary",
+        "definitionEn": "the act of choosing or selecting",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "merge_provenance_onto_core:le6b:sense:6c9fbfeed059d964"
+      }
+    ]
+  },
+  "trust": {
+    "coreEntriesCount": 2,
+    "coreSensesTotal": 33,
+    "corePreservedUntouched": true,
+    "pilotEntriesCount": 1,
+    "staged6d3EntriesCount": 2,
+    "staged6d3SensesCount": 4,
+    "relatedCompoundHeadwords": [
+      "collective investment trust (cit)",
+      "multi-academy trust",
+      "real estate investment trust (reit)",
+      "standard & poor's depositary receipts (spdr) trust",
+      "trust deed"
+    ],
+    "staged6d3DomainSenses": [
+      {
+        "partOfSpeech": "adjective",
+        "domain": "law",
+        "subdomain": "corporate_law",
+        "entryKind": "terminology",
+        "definitionEn": "of or relating to a trust.",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "append_new_sense"
+      },
+      {
+        "partOfSpeech": "noun",
+        "domain": "law",
+        "subdomain": "corporate_law",
+        "entryKind": "terminology",
+        "definitionEn": "a consortium of independent organizations formed to limit competition by controlling the production and distribution of a product or service",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "merge_provenance_onto_core:le6b:sense:9c05a1d856de3ded"
+      },
+      {
+        "partOfSpeech": "noun",
+        "domain": "law",
+        "subdomain": "corporate_law",
+        "entryKind": "terminology",
+        "definitionEn": "something (as property) held by one party (the trustee) for the benefit of another (the beneficiary)",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "merge_provenance_onto_core:le6b:sense:13e71f50abfc48b5"
+      },
+      {
+        "partOfSpeech": "noun",
+        "domain": "law",
+        "subdomain": "corporate_law",
+        "entryKind": "terminology",
+        "definitionEn": "The confidence vested in a person who has legal ownership of a property to manage for the benefit of another.",
+        "meaningVi": "tín thác",
+        "isPendingTranslation": false,
+        "coreOverlapAction": "merge_provenance_onto_core:le4a:sense:1295abc637bcc3cb"
+      }
+    ]
+  },
+  "default": {
+    "coreEntriesCount": 2,
+    "coreSensesTotal": 13,
+    "corePreservedUntouched": true,
+    "pilotEntriesCount": 0,
+    "staged6d3EntriesCount": 2,
+    "staged6d3SensesCount": 11,
+    "relatedCompoundHeadwords": [
+      "credit default option",
+      "credit default swap",
+      "default judgment"
+    ],
+    "staged6d3DomainSenses": [
+      {
+        "partOfSpeech": "noun",
+        "domain": "finance_banking",
+        "subdomain": "financial_markets",
+        "entryKind": "terminology",
+        "definitionEn": "The condition of failing to meet an obligation.",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "append_new_sense"
+      },
+      {
+        "partOfSpeech": "noun",
+        "domain": "finance_banking",
+        "subdomain": "financial_markets",
+        "entryKind": "terminology",
+        "definitionEn": "The condition of being an obligation that has not been met.",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "append_new_sense"
+      },
+      {
+        "partOfSpeech": "noun",
+        "domain": "finance_banking",
+        "subdomain": "corporate_finance",
+        "entryKind": "terminology",
+        "definitionEn": "The condition of failing to meet an obligation.",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "append_new_sense"
+      },
+      {
+        "partOfSpeech": "noun",
+        "domain": "finance_banking",
+        "subdomain": "corporate_finance",
+        "entryKind": "terminology",
+        "definitionEn": "The condition of being an obligation that has not been met.",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "append_new_sense"
+      },
+      {
+        "partOfSpeech": "noun",
+        "domain": "finance_banking",
+        "subdomain": "investment",
+        "entryKind": "terminology",
+        "definitionEn": "A failure by an issuer to pay principal or interest when due, or to fulfill other obligations, such as reporting requirements.",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "append_new_sense"
+      },
+      {
+        "partOfSpeech": "noun",
+        "domain": "finance_banking",
+        "subdomain": "risk_management",
+        "entryKind": "terminology",
+        "definitionEn": "Failure to perform on a futures contract as required by exchange rules, such as failure to meet a margin call, or to make or take delivery.",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "append_new_sense"
+      },
+      {
+        "partOfSpeech": "noun",
+        "domain": "law",
+        "subdomain": "contract_law",
+        "entryKind": "terminology",
+        "definitionEn": "act of failing to meet a financial obligation",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "merge_provenance_onto_core:le6b:sense:e4bdea6f20271a19"
+      },
+      {
+        "partOfSpeech": "noun",
+        "domain": "law",
+        "subdomain": "legal_procedure",
+        "entryKind": "terminology",
+        "definitionEn": "The failure of a defendant to appear and answer a summons and complaint.",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "append_new_sense"
+      },
+      {
+        "partOfSpeech": "verb",
+        "domain": "finance_banking",
+        "subdomain": "financial_markets",
+        "entryKind": "terminology",
+        "definitionEn": "To fail to meet an obligation.",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "append_new_sense"
+      },
+      {
+        "partOfSpeech": "verb",
+        "domain": "finance_banking",
+        "subdomain": "corporate_finance",
+        "entryKind": "terminology",
+        "definitionEn": "To fail to meet an obligation.",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "append_new_sense"
+      },
+      {
+        "partOfSpeech": "verb",
+        "domain": "law",
+        "subdomain": "commercial_law",
+        "entryKind": "terminology",
+        "definitionEn": "To fail to meet an obligation.",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "append_new_sense"
+      }
+    ]
+  },
+  "corpus": {
+    "coreEntriesCount": 1,
+    "coreSensesTotal": 6,
+    "corePreservedUntouched": true,
+    "pilotEntriesCount": 0,
+    "staged6d3EntriesCount": 1,
+    "staged6d3SensesCount": 2,
+    "relatedCompoundHeadwords": [
+      "habeas corpus"
+    ],
+    "staged6d3DomainSenses": [
+      {
+        "partOfSpeech": "noun",
+        "domain": "linguistics",
+        "subdomain": "morphology",
+        "entryKind": "terminology",
+        "definitionEn": "A collection of written or spoken texts.",
+        "meaningVi": "ngữ liệu",
+        "isPendingTranslation": false,
+        "coreOverlapAction": "merge_provenance_onto_core:le4a:sense:3ab6aa2e3614b9b2"
+      },
+      {
+        "partOfSpeech": "noun",
+        "domain": "linguistics",
+        "subdomain": "discourse_analysis",
+        "entryKind": "terminology",
+        "definitionEn": "a collection of writings",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "merge_provenance_onto_core:le6b:sense:9c3ac422719435ac"
+      }
+    ]
+  },
+  "syntax": {
+    "coreEntriesCount": 1,
+    "coreSensesTotal": 5,
+    "corePreservedUntouched": true,
+    "pilotEntriesCount": 1,
+    "staged6d3EntriesCount": 1,
+    "staged6d3SensesCount": 3,
+    "relatedCompoundHeadwords": [],
+    "staged6d3DomainSenses": [
+      {
+        "partOfSpeech": "noun",
+        "domain": "linguistics",
+        "subdomain": "syntax",
+        "entryKind": "terminology",
+        "definitionEn": "The study of the structure of phrases, sentences, and language.",
+        "meaningVi": "cú pháp học",
+        "isPendingTranslation": false,
+        "coreOverlapAction": "merge_provenance_onto_core:le4a:sense:7e94435614f0f149"
+      },
+      {
+        "partOfSpeech": "noun",
+        "domain": "linguistics",
+        "subdomain": "syntax",
+        "entryKind": "terminology",
+        "definitionEn": "the grammatical arrangement of words in sentences",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "merge_provenance_onto_core:le6b:sense:80796a676626db82"
+      },
+      {
+        "partOfSpeech": "noun",
+        "domain": "linguistics",
+        "subdomain": "syntax",
+        "entryKind": "terminology",
+        "definitionEn": "studies of the rules for forming admissible sentences",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "merge_provenance_onto_core:le6b:sense:072935332da93fba"
+      }
+    ]
+  },
+  "irony": {
+    "coreEntriesCount": 2,
+    "coreSensesTotal": 6,
+    "corePreservedUntouched": true,
+    "pilotEntriesCount": 0,
+    "staged6d3EntriesCount": 1,
+    "staged6d3SensesCount": 2,
+    "relatedCompoundHeadwords": [],
+    "staged6d3DomainSenses": [
+      {
+        "partOfSpeech": "noun",
+        "domain": "literature",
+        "subdomain": "literary_devices",
+        "entryKind": "terminology",
+        "definitionEn": "incongruity between what might be expected and what actually occurs",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "merge_provenance_onto_core:le6b:sense:4a609587e2d095a4"
+      },
+      {
+        "partOfSpeech": "noun",
+        "domain": "literature",
+        "subdomain": "literary_devices",
+        "entryKind": "terminology",
+        "definitionEn": "witty language used to convey insults or scorn",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "merge_provenance_onto_core:le6b:sense:5574d116ead3b4cd"
+      }
+    ]
+  },
+  "meter": {
+    "coreEntriesCount": 2,
+    "coreSensesTotal": 10,
+    "corePreservedUntouched": true,
+    "pilotEntriesCount": 1,
+    "staged6d3EntriesCount": 1,
+    "staged6d3SensesCount": 2,
+    "relatedCompoundHeadwords": [
+      "sloka meter"
+    ],
+    "staged6d3DomainSenses": [
+      {
+        "partOfSpeech": "noun",
+        "domain": "literature",
+        "subdomain": "poetry",
+        "entryKind": "terminology",
+        "definitionEn": "rhythm as given by division into parts of equal duration",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "merge_provenance_onto_core:le6b:sense:405afeaa54f39241"
+      },
+      {
+        "partOfSpeech": "noun",
+        "domain": "literature",
+        "subdomain": "poetry",
+        "entryKind": "terminology",
+        "definitionEn": "(prosody) the accent in a metrical foot of verse",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "merge_provenance_onto_core:le6b:sense:b61572eb110c68ee"
+      }
+    ]
+  },
+  "instrument": {
+    "coreEntriesCount": 2,
+    "coreSensesTotal": 22,
+    "corePreservedUntouched": true,
+    "pilotEntriesCount": 0,
+    "staged6d3EntriesCount": 2,
+    "staged6d3SensesCount": 5,
+    "relatedCompoundHeadwords": [
+      "cash instrument",
+      "debt instrument",
+      "delivery instrument",
+      "derivative instrument",
+      "financial instrument",
+      "hybrid instrument",
+      "inflation-indexed debt instrument",
+      "legal definition of hybrid instrument",
+      "negotiable instrument"
+    ],
+    "staged6d3DomainSenses": [
+      {
+        "partOfSpeech": "noun",
+        "domain": "business_econ",
+        "subdomain": "business_administration",
+        "entryKind": "terminology",
+        "definitionEn": "A tool, implement used for manipulation or measurement.",
+        "meaningVi": "nhạc cụ",
+        "isPendingTranslation": false,
+        "coreOverlapAction": "append_new_sense"
+      },
+      {
+        "partOfSpeech": "noun",
+        "domain": "finance_banking",
+        "subdomain": "financial_markets",
+        "entryKind": "terminology",
+        "definitionEn": "A tradable asset such as a commodity, security, or derivative, or an index or value that underlies a derivative or could underlie a derivative.",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "append_new_sense"
+      },
+      {
+        "partOfSpeech": "noun",
+        "domain": "law",
+        "subdomain": "commercial_law",
+        "entryKind": "terminology",
+        "definitionEn": "(law) a document that states some contractual relationship or grants some right",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "merge_provenance_onto_core:le6b:sense:2d5e97ff06de7cd2"
+      },
+      {
+        "partOfSpeech": "noun",
+        "domain": "law",
+        "subdomain": "contract_law",
+        "entryKind": "terminology",
+        "definitionEn": "A legal document, such as a contract, deed, trust, mortgage, power, indenture, or will, or any of a class of negotiable ones (which can be exchanged for value or money).",
+        "meaningVi": "nhạc cụ",
+        "isPendingTranslation": false,
+        "coreOverlapAction": "append_new_sense"
+      },
+      {
+        "partOfSpeech": "verb",
+        "domain": "law",
+        "subdomain": "commercial_law",
+        "entryKind": "terminology",
+        "definitionEn": "address a legal document to",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "merge_provenance_onto_core:le4a:sense:3f37bf3af4471d13"
+      }
+    ]
+  },
+  "remedy": {
+    "coreEntriesCount": 2,
+    "coreSensesTotal": 13,
+    "corePreservedUntouched": true,
+    "pilotEntriesCount": 0,
+    "staged6d3EntriesCount": 2,
+    "staged6d3SensesCount": 2,
+    "relatedCompoundHeadwords": [
+      "right to an effective remedy"
+    ],
+    "staged6d3DomainSenses": [
+      {
+        "partOfSpeech": "noun",
+        "domain": "law",
+        "subdomain": "contract_law",
+        "entryKind": "terminology",
+        "definitionEn": "The legal means to recover a right or to prevent or obtain redress for a wrong.",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "append_new_sense"
+      },
+      {
+        "partOfSpeech": "verb",
+        "domain": "law",
+        "subdomain": "legal_procedure",
+        "entryKind": "terminology",
+        "definitionEn": "set straight or right",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "merge_provenance_onto_core:le4a:sense:c891b87a762ff3ce"
+      }
+    ]
+  },
+  "appeal": {
+    "coreEntriesCount": 2,
+    "coreSensesTotal": 22,
+    "corePreservedUntouched": true,
+    "pilotEntriesCount": 0,
+    "staged6d3EntriesCount": 2,
+    "staged6d3SensesCount": 11,
+    "relatedCompoundHeadwords": [],
+    "staged6d3DomainSenses": [
+      {
+        "partOfSpeech": "noun",
+        "domain": "law",
+        "subdomain": "legal_procedure",
+        "entryKind": "terminology",
+        "definitionEn": "(law) a legal proceeding in which the appellant resorts to a higher court for the purpose of obtaining a review of a lower court decision and a reversal of the lower court's judgment or the granting of a new trial",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "merge_provenance_onto_core:le6b:sense:0866c41afaf4f41e"
+      },
+      {
+        "partOfSpeech": "noun",
+        "domain": "law",
+        "subdomain": "legal_procedure",
+        "entryKind": "terminology",
+        "definitionEn": "An application to a superior court or judge for a decision or order by an inferior court or judge to be reviewed and overturned.",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "append_new_sense"
+      },
+      {
+        "partOfSpeech": "noun",
+        "domain": "law",
+        "subdomain": "legal_procedure",
+        "entryKind": "terminology",
+        "definitionEn": "The legal document or form by which such an application is made; also, the court case in which the application is argued.",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "append_new_sense"
+      },
+      {
+        "partOfSpeech": "noun",
+        "domain": "law",
+        "subdomain": "legal_procedure",
+        "entryKind": "terminology",
+        "definitionEn": "A person's legal right to apply to court for such a review.",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "append_new_sense"
+      },
+      {
+        "partOfSpeech": "noun",
+        "domain": "law",
+        "subdomain": "legal_procedure",
+        "entryKind": "terminology",
+        "definitionEn": "An accusation or charge against someone for wrongdoing (especially treason).",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "append_new_sense"
+      },
+      {
+        "partOfSpeech": "noun",
+        "domain": "law",
+        "subdomain": "legal_procedure",
+        "entryKind": "terminology",
+        "definitionEn": "A request challenging the decision of a court by a party that has lost on one or more issues and seeks a higher court (appellate court) review of the decision to determine if it was correct. To make such a request is \"to appeal\" or \"to take an appeal.\" See \"appellant\" and \"appellee.\"",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "append_new_sense"
+      },
+      {
+        "partOfSpeech": "verb",
+        "domain": "law",
+        "subdomain": "legal_procedure",
+        "entryKind": "terminology",
+        "definitionEn": "take a court case to a higher court for review",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "merge_provenance_onto_core:le4a:sense:e145ee891518ddc2"
+      },
+      {
+        "partOfSpeech": "verb",
+        "domain": "law",
+        "subdomain": "legal_procedure",
+        "entryKind": "terminology",
+        "definitionEn": "Often followed by against (the inferior court's decision) or to (the superior court): to apply to a superior court or judge for a decision or order by an inferior court or judge to be reviewed and overturned.",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "append_new_sense"
+      },
+      {
+        "partOfSpeech": "verb",
+        "domain": "law",
+        "subdomain": "legal_procedure",
+        "entryKind": "terminology",
+        "definitionEn": "To apply to a superior court or judge to review and overturn (a decision or order by an inferior court or judge).",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "append_new_sense"
+      },
+      {
+        "partOfSpeech": "verb",
+        "domain": "law",
+        "subdomain": "legal_procedure",
+        "entryKind": "terminology",
+        "definitionEn": "To accuse or charge (someone) with wrongdoing (especially treason).",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "append_new_sense"
+      },
+      {
+        "partOfSpeech": "verb",
+        "domain": "law",
+        "subdomain": "legal_procedure",
+        "entryKind": "terminology",
+        "definitionEn": "Of a private person: to instituted legal proceedings (against another private person) for some heinous crime, demanding punishment for the particular injury suffered.",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "append_new_sense"
+      }
+    ]
+  },
+  "model": {
+    "coreEntriesCount": 3,
+    "coreSensesTotal": 30,
+    "corePreservedUntouched": true,
+    "pilotEntriesCount": 1,
+    "staged6d3EntriesCount": 1,
+    "staged6d3SensesCount": 4,
+    "relatedCompoundHeadwords": [
+      "abstract model",
+      "arbitrage pricing model",
+      "bertrand-edgeworth model",
+      "black-scholes model",
+      "business model",
+      "cobweb model",
+      "cox-ross-rubinstein option pricing model",
+      "dual-sector model",
+      "hidden markov model",
+      "kripke model",
+      "mark to model",
+      "part-whole model",
+      "product model",
+      "spaghetti model",
+      "utility model"
+    ],
+    "staged6d3DomainSenses": [
+      {
+        "partOfSpeech": "noun",
+        "domain": "marketing_ecom",
+        "subdomain": "ecommerce",
+        "entryKind": "terminology",
+        "definitionEn": "The model of the product. Use with the URL of a ProductModel or a textual representation of the model identifier. The URL of the ProductModel can be from an external source. It is recommended to additionally provide strong product identifiers via the gtin8/gtin13/gtin14 and mpn properties.",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "append_new_sense"
+      },
+      {
+        "partOfSpeech": "noun",
+        "domain": "academic_english",
+        "subdomain": "argumentation",
+        "entryKind": "academic_vocabulary",
+        "definitionEn": "An interpretation function which assigns a truth value to each atomic proposition.",
+        "meaningVi": "người mẫu",
+        "isPendingTranslation": false,
+        "coreOverlapAction": "append_new_sense"
+      },
+      {
+        "partOfSpeech": "noun",
+        "domain": "academic_english",
+        "subdomain": "argumentation",
+        "entryKind": "academic_vocabulary",
+        "definitionEn": "An interpretation which makes a set of sentences true, in which case that interpretation is called a model of that set.",
+        "meaningVi": "người mẫu",
+        "isPendingTranslation": false,
+        "coreOverlapAction": "append_new_sense"
+      },
+      {
+        "partOfSpeech": "noun",
+        "domain": "academic_english",
+        "subdomain": "academic_vocabulary",
+        "entryKind": "academic_vocabulary",
+        "definitionEn": "the act of representing something (usually on a smaller scale)",
+        "meaningVi": "",
+        "isPendingTranslation": true,
+        "coreOverlapAction": "merge_provenance_onto_core:le6b:sense:5b7ab4eb0675a694"
+      }
+    ]
+  }
+}

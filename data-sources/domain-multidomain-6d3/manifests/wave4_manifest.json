@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "lookeng-6d3-wave-manifest.v1",
+  "wave": 4,
+  "generatedAt": "2026-12-04T15:42:37Z",
+  "candidatesCount": 7346,
+  "rejectedCount": 1,
+  "domainCounts": {
+    "academic_english": 2633,
+    "journalism_media": 4713
+  },
+  "subdomainCounts": {
+    "academic_english:academic_vocabulary": 532,
+    "academic_english:academic_writing": 673,
+    "academic_english:argumentation": 636,
+    "academic_english:citation_referencing": 26,
+    "academic_english:critical_analysis": 48,
+    "academic_english:research_methodology": 603,
+    "academic_english:scientific_communication": 115,
+    "journalism_media:broadcasting": 1687,
+    "journalism_media:digital_media": 27,
+    "journalism_media:editing": 56,
+    "journalism_media:journalism": 601,
+    "journalism_media:media_studies": 814,
+    "journalism_media:news_writing": 41,
+    "journalism_media:newsroom_terminology": 60,
+    "journalism_media:public_relations": 24,
+    "journalism_media:publishing": 1403
+  },
+  "artifacts": {
+    "candidates": {
+      "relativePath": "normalized/wave4_candidates.jsonl",
+      "bytes": 7911094,
+      "sha256": "66ce55ff15fa40b1d77036b662ee165048ed8c9b149019b9387c73ba2eee3a5c"
+    },
+    "rejected": {
+      "relativePath": "normalized/wave4_rejected.jsonl",
+      "bytes": 98,
+      "sha256": "4a10688262794b58904562126aa321a210b58fbe0e25f4bb9e7802ec086c8e2d"
+    }
+  }
+}

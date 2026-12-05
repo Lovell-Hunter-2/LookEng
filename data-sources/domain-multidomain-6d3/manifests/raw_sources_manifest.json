@@ -1,0 +1,356 @@
+{
+  "schemaVersion": "lookeng-6d3-raw-manifest.v1",
+  "generatedAt": "2026-12-04T15:45:11Z",
+  "sources": [
+    {
+      "sourceId": "cftc-glossary",
+      "wave": 1,
+      "licenseTier": "PUBLIC-COMPATIBLE",
+      "license": "US Government Public Domain",
+      "files": [
+        {
+          "relativePath": "raw/wave1/cftc_glossary.html",
+          "bytes": 400523,
+          "sha256": "768d97535b9787c8c84e1591c35ad57cace24f5679076531bb7f02b9554b4c18",
+          "url": "https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/CFTCGlossary/index.htm"
+        }
+      ]
+    },
+    {
+      "sourceId": "codata-casrai-rdm",
+      "wave": 4,
+      "licenseTier": "PUBLIC-COMPATIBLE",
+      "license": "CC0 1.0 Universal / CC BY 4.0",
+      "files": [
+        {
+          "relativePath": "raw/wave4/CASRAI-RDM-Terminology.xlsx",
+          "bytes": 79788,
+          "sha256": "73dd9e364814fe5820ff4ef8e3eba2517088434bf1a4ea3f92029b654abda616",
+          "url": "https://raw.githubusercontent.com/CODATA/casrai-rdm/main/glossary/CASRAI-RDM-Terminology.xlsx"
+        }
+      ]
+    },
+    {
+      "sourceId": "dariah-tadirah",
+      "wave": "shared",
+      "licenseTier": "PUBLIC-COMPATIBLE",
+      "license": "CC0 1.0 / CC BY 4.0",
+      "files": [
+        {
+          "relativePath": "raw/shared/dariah_tadirah.ttl",
+          "bytes": 341198,
+          "sha256": "c70f09b824d9d532d65b27c2871d17d63cac24fa810d14bd2ebb38b842233718",
+          "url": "https://vocabs.dariah.eu/rest/v1/tadirah/data?format=text/turtle"
+        }
+      ]
+    },
+    {
+      "sourceId": "eurovoc-econ-biz-fin",
+      "wave": 1,
+      "licenseTier": "PUBLIC-COMPATIBLE",
+      "license": "CC BY 4.0 (European Union)",
+      "files": [
+        {
+          "relativePath": "raw/wave1/eurovoc_biz_fin.json",
+          "bytes": 131851,
+          "sha256": "b6151ec906cce59de548c10f801181dc4506f37a1a1bb89852c629fde6c65ac8",
+          "url": "https://publications.europa.eu/webapi/rdf/sparql"
+        }
+      ]
+    },
+    {
+      "sourceId": "eurovoc-media-academic",
+      "wave": 4,
+      "licenseTier": "PUBLIC-COMPATIBLE",
+      "license": "CC BY 4.0 (European Union)",
+      "files": [
+        {
+          "relativePath": "raw/wave4/eurovoc_media_acad.json",
+          "bytes": 64923,
+          "sha256": "5c187f5d7430bb797ba615ddbfc0c7f75f4153e44933486e94af6f5981c7ce6c",
+          "url": "https://publications.europa.eu/webapi/rdf/sparql"
+        }
+      ]
+    },
+    {
+      "sourceId": "eurovoc-mkt-law",
+      "wave": 2,
+      "licenseTier": "PUBLIC-COMPATIBLE",
+      "license": "CC BY 4.0 (European Union)",
+      "files": [
+        {
+          "relativePath": "raw/wave2/eurovoc_mkt_law.json",
+          "bytes": 53156,
+          "sha256": "fc3586386866a273340d5b5a6201a20c39a6b7482dfcfa1abb1e3f131af39ff2",
+          "url": "https://publications.europa.eu/webapi/rdf/sparql"
+        }
+      ]
+    },
+    {
+      "sourceId": "kaikki-en-academic",
+      "wave": 4,
+      "licenseTier": "PUBLIC-COMPATIBLE",
+      "license": "CC BY-SA 4.0",
+      "files": [
+        {
+          "relativePath": "raw/wave4/kaikki_academic.jsonl.gz",
+          "bytes": 201119,
+          "sha256": "0cfff094a8ceb996f5cb9fa489b40a7c1b162fbe5af31659b488f1067c38a648",
+          "url": "kaikki-topics:academia,higher-education,scientific,logic,statistics,bibliography,education"
+        }
+      ]
+    },
+    {
+      "sourceId": "kaikki-en-business-econ",
+      "wave": 1,
+      "licenseTier": "PUBLIC-COMPATIBLE",
+      "license": "CC BY-SA 4.0",
+      "files": [
+        {
+          "relativePath": "raw/wave1/kaikki_business_econ.jsonl.gz",
+          "bytes": 316122,
+          "sha256": "c7af362d6bf808bb02b34a96d8d6b1a92e923dc586024907d8fc58ed163e01cb",
+          "url": "kaikki-topics:economics,management,commerce,retail,business"
+        }
+      ]
+    },
+    {
+      "sourceId": "kaikki-en-finance-banking",
+      "wave": 1,
+      "licenseTier": "PUBLIC-COMPATIBLE",
+      "license": "CC BY-SA 4.0",
+      "files": [
+        {
+          "relativePath": "raw/wave1/kaikki_finance_banking.jsonl.gz",
+          "bytes": 209271,
+          "sha256": "696eecdae5bef3f05ce82582e466eedecbc714323d6e47e1e452f99fc69477f8",
+          "url": "kaikki-topics:finance,accounting,banking,investment,stock-market,insurance,taxation"
+        }
+      ]
+    },
+    {
+      "sourceId": "kaikki-en-journalism-media",
+      "wave": 4,
+      "licenseTier": "PUBLIC-COMPATIBLE",
+      "license": "CC BY-SA 4.0",
+      "files": [
+        {
+          "relativePath": "raw/wave4/kaikki_journalism_media.jsonl.gz",
+          "bytes": 505865,
+          "sha256": "b1c37cb8dedd5a18d40a1ba35338c4fdda4ed763668085467fb0d663d13359db",
+          "url": "kaikki-topics:journalism,newspapers,publishing,broadcasting,printing,television,radio,media"
+        }
+      ]
+    },
+    {
+      "sourceId": "kaikki-en-law",
+      "wave": 2,
+      "licenseTier": "PUBLIC-COMPATIBLE",
+      "license": "CC BY-SA 4.0",
+      "files": [
+        {
+          "relativePath": "raw/wave2/kaikki_law.jsonl.gz",
+          "bytes": 214283,
+          "sha256": "8cb567282f925173c240bd341134e2fb7a99f15627bd50ac97c33d418436207c",
+          "url": "kaikki-topics:court,copyright,patent-law,law"
+        }
+      ]
+    },
+    {
+      "sourceId": "kaikki-en-linguistics",
+      "wave": 3,
+      "licenseTier": "PUBLIC-COMPATIBLE",
+      "license": "CC BY-SA 4.0",
+      "files": [
+        {
+          "relativePath": "raw/wave3/kaikki_linguistics.jsonl.gz",
+          "bytes": 397243,
+          "sha256": "45f9c9ac2a218f9aec90d5d5adf052ddb7fa0f35ccfafaeecbc98f227b5e0b37",
+          "url": "kaikki-topics:phonetics,phonology,syntax,semantics,pragmatics,sociolinguistics,psycholinguistics,grammar,linguistic,linguistics"
+        }
+      ]
+    },
+    {
+      "sourceId": "kaikki-en-literature",
+      "wave": 3,
+      "licenseTier": "PUBLIC-COMPATIBLE",
+      "license": "CC BY-SA 4.0",
+      "files": [
+        {
+          "relativePath": "raw/wave3/kaikki_literature.jsonl.gz",
+          "bytes": 282568,
+          "sha256": "805cd179279f4cd06dd3d0afc7c3cd90aabe57517f00721e81a800bed507f802",
+          "url": "kaikki-topics:literature,poetry,drama,narratology,fiction,writing"
+        }
+      ]
+    },
+    {
+      "sourceId": "kaikki-en-marketing-ecom",
+      "wave": 2,
+      "licenseTier": "PUBLIC-COMPATIBLE",
+      "license": "CC BY-SA 4.0",
+      "files": [
+        {
+          "relativePath": "raw/wave2/kaikki_marketing_ecom.jsonl.gz",
+          "bytes": 70527,
+          "sha256": "b6ae8c47cd6f1830690a0d26b93a6f03bc0e0d83574e44c92722a81a0e03fc85",
+          "url": "kaikki-topics:marketing,advertising,commercial,retailing"
+        }
+      ]
+    },
+    {
+      "sourceId": "kaikki-vi-wiktionary-en-lookup",
+      "wave": "shared",
+      "licenseTier": "PUBLIC-COMPATIBLE",
+      "license": "CC BY-SA 4.0",
+      "files": [
+        {
+          "relativePath": "raw/shared/kaikki_vi_en.jsonl.gz",
+          "bytes": 2924278,
+          "sha256": "74e80eaca2d63d37fa3d20f45e0301e38ae6c1c3428116c9e9d29316039ac46f",
+          "url": "https://kaikki.org/dictionary/downloads/vi/vi-extract.jsonl.gz"
+        }
+      ]
+    },
+    {
+      "sourceId": "leipzig-glossing-rules",
+      "wave": 3,
+      "licenseTier": "PUBLIC-COMPATIBLE",
+      "license": "Open Academic Standard (Max Planck EVA)",
+      "files": [
+        {
+          "relativePath": "raw/wave3/leipzig_glossing_rules.html",
+          "bytes": 39311,
+          "sha256": "b145114042a5b2cf384cf7ae6df937d8a5c5ae2c510ed6c57f5d96ec0e129222",
+          "url": "https://www.eva.mpg.de/lingua/resources/glossing-rules.php"
+        }
+      ]
+    },
+    {
+      "sourceId": "oewn-academic-awl-filtered",
+      "wave": 4,
+      "licenseTier": "PUBLIC-COMPATIBLE",
+      "license": "CC BY 4.0 (Open English WordNet 2025+)",
+      "files": [
+        {
+          "relativePath": "raw/wave4/awl_priority_reference.json",
+          "bytes": 9042,
+          "sha256": "9dafd26ba0e672c738427d8b63e2dc66e297442ca1c604e5611e2f99b176b2bd",
+          "url": "https://en-word.net/"
+        }
+      ]
+    },
+    {
+      "sourceId": "schema-org-filtered",
+      "wave": "shared",
+      "licenseTier": "PUBLIC-COMPATIBLE",
+      "license": "CC BY-SA 3.0",
+      "files": [
+        {
+          "relativePath": "raw/shared/schemaorg_filtered.jsonl.gz",
+          "bytes": 59918,
+          "sha256": "36c212927cb101a903828f84c4962adbf737ec0f089fbbbd098ee7fc5c6848b0",
+          "url": "https://schema.org/version/latest/schemaorg-current-https.jsonld"
+        }
+      ]
+    },
+    {
+      "sourceId": "sec-investor-glossary",
+      "wave": 1,
+      "licenseTier": "PUBLIC-COMPATIBLE",
+      "license": "US Government Public Domain",
+      "files": [
+        {
+          "relativePath": "raw/wave1/sec_investor_glossary.jsonl.gz",
+          "bytes": 61577,
+          "sha256": "08bcde8586b6e650e17226077b61f9431631fec55ebec71d84507557b9946eac",
+          "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary"
+        }
+      ]
+    },
+    {
+      "sourceId": "uscourts-glossary",
+      "wave": 2,
+      "licenseTier": "PUBLIC-COMPATIBLE",
+      "license": "US Government Public Domain",
+      "files": [
+        {
+          "relativePath": "raw/wave2/uscourts_glossary.html",
+          "bytes": 281449,
+          "sha256": "222e9b71c9c69af0d33e50339984f92819ae732dfcd2d74f8271c086dde49cc9",
+          "url": "https://www.uscourts.gov/glossary"
+        }
+      ]
+    },
+    {
+      "sourceId": "wikidata-cc0-labels",
+      "wave": "shared",
+      "licenseTier": "PUBLIC-COMPATIBLE",
+      "license": "CC0 1.0 Universal",
+      "files": [
+        {
+          "relativePath": "raw/shared/wikidata_vi_labels.json",
+          "bytes": 3,
+          "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+          "url": "https://query.wikidata.org/sparql"
+        }
+      ]
+    },
+    {
+      "sourceId": "wiktionary-wikipedia-business",
+      "wave": 1,
+      "licenseTier": "PUBLIC-COMPATIBLE",
+      "license": "CC BY-SA 4.0",
+      "files": [
+        {
+          "relativePath": "raw/wave1/wikt_wiki_entrepreneurship.jsonl.gz",
+          "bytes": 2441,
+          "sha256": "c5d87eec8c2907ffc2fa99af0f12b3df73ee24b60a2d8259716930084cc409b8",
+          "url": "https://en.wiktionary.org/api/rest_v1/"
+        }
+      ]
+    },
+    {
+      "sourceId": "wiktionary-wikipedia-ling-lit",
+      "wave": 3,
+      "licenseTier": "PUBLIC-COMPATIBLE",
+      "license": "CC BY-SA 4.0",
+      "files": [
+        {
+          "relativePath": "raw/wave3/wikt_wiki_ling_rhetoric.jsonl.gz",
+          "bytes": 5115,
+          "sha256": "c73c915737af3f72a0babdb215a570a15ab1bd284683b0a2f4fba5a533c8e957",
+          "url": "https://en.wiktionary.org/api/rest_v1/"
+        }
+      ]
+    },
+    {
+      "sourceId": "wiktionary-wikipedia-marketing",
+      "wave": 2,
+      "licenseTier": "PUBLIC-COMPATIBLE",
+      "license": "CC BY-SA 4.0",
+      "files": [
+        {
+          "relativePath": "raw/wave2/wikt_wiki_digital_marketing.jsonl.gz",
+          "bytes": 6386,
+          "sha256": "7e4f07eeed17ebee1e04e1ae34a230ba44943cc09f6d8cc1b2bcabb21e866635",
+          "url": "https://en.wiktionary.org/api/rest_v1/"
+        }
+      ]
+    },
+    {
+      "sourceId": "wiktionary-wikipedia-media-acad",
+      "wave": 4,
+      "licenseTier": "PUBLIC-COMPATIBLE",
+      "license": "CC BY-SA 4.0",
+      "files": [
+        {
+          "relativePath": "raw/wave4/wikt_wiki_media_citation.jsonl.gz",
+          "bytes": 5201,
+          "sha256": "a7b91f186d849c36099b86a2d03b0655eca64ade55771059da28f4e031e5124a",
+          "url": "https://en.wiktionary.org/api/rest_v1/"
+        }
+      ]
+    }
+  ]
+}

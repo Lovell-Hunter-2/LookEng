@@ -1,0 +1,1124 @@
+[
+  {
+    "uri": "http://eurovoc.europa.eu/6369",
+    "microthesaurus": "100195",
+    "label": "services of general interest",
+    "definitionEn": "market and non-market services which the public authorities class as being of general interest and subject to specific public service obligations"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/7136",
+    "microthesaurus": "100195",
+    "label": "universal service",
+    "definitionEn": "A defined minimum service of a specified quality available to all users and consumers in the Union and, taking into account specific national conditions, at an affordable price."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4099",
+    "microthesaurus": "100195",
+    "label": "service",
+    "definitionEn": "activity provided by other people"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6216",
+    "microthesaurus": "100195",
+    "label": "consumer policy",
+    "definitionEn": "Policy aimed at defending the specific interests of consumers by recognising their fundamental rights and by aiming to reduce inequalities, fight against disloyal practices, promote health and safety and improve the standard of living in general."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_28f09d0a",
+    "microthesaurus": "100195",
+    "label": "prosumer",
+    "definitionEn": "individual who both consumes and produces the same product or service"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4198",
+    "microthesaurus": "100195",
+    "label": "consumer society",
+    "definitionEn": "A type of society where growth in production results in a proliferation of consumer goods and consequently in the creation of new needs and desires."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/08133",
+    "microthesaurus": "100195",
+    "label": "goods",
+    "definitionEn": "tangible or intangible thing, except a service, that satisfies human wants and provides utility"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_449d36c3",
+    "microthesaurus": "100195",
+    "label": "product recall",
+    "definitionEn": "request to return to the maker a batch or an entire production run of a product, usually due to the discovery of safety issues"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/145",
+    "microthesaurus": "100195",
+    "label": "final consumption",
+    "definitionEn": "Final consumption represents the value of the goods and services used for the direct satisfaction of human needs."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/27757",
+    "microthesaurus": "100195",
+    "label": "lifestyle industry",
+    "definitionEn": "business that focuses on personalisation, emotional connection, and the integration of products as apparel, accessories, and home goods into consumers' life to express their personal style, and enhance their well-being and daily living"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/81836",
+    "microthesaurus": "100195",
+    "label": "overconsumption",
+    "definitionEn": "acquisition of goods and services in ever-increasing amounts"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_a62dbeba",
+    "microthesaurus": "100195",
+    "label": "public goods",
+    "definitionEn": "In the context of the common agriculture policy, 'public goods' are goods and services which benefit the general public but for which the producer is not remunerated through the market."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/87",
+    "microthesaurus": "100196",
+    "label": "preparation for market",
+    "definitionEn": "making a product or service ready for a launch in the market in full compliance with industry regulations"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3205",
+    "microthesaurus": "100196",
+    "label": "theory of marketing",
+    "definitionEn": "The various measures taken to detect, forecast or stimulate the needs of consumers and subsequently adapt production and marketing."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2589",
+    "microthesaurus": "100196",
+    "label": "pre-packaging",
+    "definitionEn": "Wrapping of a product, in the absence of the purchaser, in such a way that the amount of product has a fixed value in volume or mass which is chosen in advance."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3204",
+    "microthesaurus": "100196",
+    "label": "merchandising",
+    "definitionEn": "The various techniques used to render a product or a service as attractive as possible to the consumer."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6370",
+    "microthesaurus": "100196",
+    "label": "electronic signature",
+    "definitionEn": "Data in electronic form which are attached to or logically associated with other electronic data and which serve as a method of authentication."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4669",
+    "microthesaurus": "100196",
+    "label": "direct selling",
+    "definitionEn": "Sales method where producers or manufacturers sell their products direct to private individuals without going through an intermediary (retailer or wholesale)."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5771",
+    "microthesaurus": "100196",
+    "label": "sponsorship",
+    "definitionEn": "The direct or indirect funding by persons or organisations of social, cultural, sporting or other activities or of their broadcasting."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/7947",
+    "microthesaurus": "100196",
+    "label": "unsolicited electronic advertising",
+    "definitionEn": "Unsolicited messages sent by electronic means for the purpose of direct marketing."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_8de0648a",
+    "microthesaurus": "100196",
+    "label": "green marketing",
+    "definitionEn": "practice of developing and advertising products based on their real or perceived environmental sustainability"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_ea7e9390",
+    "microthesaurus": "100196",
+    "label": "greenwashing",
+    "definitionEn": "disinformation disseminated by an organisation, etc., so as to present an environmentally responsible public image; or a public image of environmental responsibility promulgated by or for an organisation, etc., but perceived as being unfounded or intentionally misleading"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_1e7f033d",
+    "microthesaurus": "100196",
+    "label": "e-invoicing",
+    "definitionEn": "Any method by which an invoice is electronically presented to a customer for payment."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_8f56da2a",
+    "microthesaurus": "100196",
+    "label": "digital distribution",
+    "definitionEn": "Delivery of digital media content usually through the Internet."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6901",
+    "microthesaurus": "100197",
+    "label": "automatic vending machine",
+    "definitionEn": "Use for the sale of products from machines. For \"automatic teller machine\", use the descriptor \"electronic banking\"."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1090",
+    "microthesaurus": "100197",
+    "label": "franchising",
+    "definitionEn": "System whereby a company grants independent operators the right to market products or provide services using the franchiser's name and trademarks."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1055",
+    "microthesaurus": "100197",
+    "label": "goodwill",
+    "definitionEn": "An intangible asset taken into account in assessing the value of an enterprise and reflecting its reputation and customer loyalty."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3217",
+    "microthesaurus": "100197",
+    "label": "wholesale trading centre",
+    "definitionEn": "Centralised market which simplifies distribution channels by reducing the number of middlemen between producers and consumers."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1199",
+    "microthesaurus": "100197",
+    "label": "buying group",
+    "definitionEn": "A group of companies set up to obtain more favourable conditions from suppliers than would be possible if each acted individually."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/442884",
+    "microthesaurus": "100197",
+    "label": "pet shop",
+    "definitionEn": "Shop which sells pets."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3212",
+    "microthesaurus": "100197",
+    "label": "affiliated retailing",
+    "definitionEn": "Distribution system in which retailers, while remaining independent businesses, join groups or associations which pool the purchasing of goods and provide affiliates with certain other services."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_b9573656",
+    "microthesaurus": "100197",
+    "label": "mystery shopping",
+    "definitionEn": "technique used by retailers, market researchers and consumer watchdogs where trained individuals act as customers and report on their experiences to gather information about products and measure the quality of the customer service"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3866",
+    "microthesaurus": "100175",
+    "label": "sanction (EU)",
+    "definitionEn": "sanction applied by the European Union to a Member State which seriously and persistently breaches the principles on which the EU is founded"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4015",
+    "microthesaurus": "100175",
+    "label": "EC Directive",
+    "definitionEn": "Use in association with the institution concerned."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4479",
+    "microthesaurus": "100175",
+    "label": "European treaties",
+    "definitionEn": "Use the specific terms."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/449",
+    "microthesaurus": "100175",
+    "label": "directive (EU)",
+    "definitionEn": "Use in association with the institution concerned."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5129",
+    "microthesaurus": "100175",
+    "label": "ESC opinion",
+    "definitionEn": "The European Economic and Social Committee issues technical opinions on economic and social matters. It delivers mandatory opinions where the Treaty so provides. It may also be consulted whenever Parliament, the Commission or the Council deems it necessary, even when this is not provided for by the Treaty. Opinions are used to guide these institutions in their legislative activity and are not binding."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5739",
+    "microthesaurus": "100175",
+    "label": "national implementing measure",
+    "definitionEn": "This is one or more texts adopted officially by a Member State incorporating the provisions of a directive into its national law."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5812",
+    "microthesaurus": "100175",
+    "label": "principle of subsidiarity",
+    "definitionEn": "Principle according to which the European Union takes action only when the objectives in question can be better achieved at EU level than at the level of the Member States."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2618",
+    "microthesaurus": "100175",
+    "label": "primacy of EU law",
+    "definitionEn": "EU law takes precedence over any provision of the law of Member States which is contrary to it."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/440238",
+    "microthesaurus": "100175",
+    "label": "ordinary legislative procedure",
+    "definitionEn": "Normal procedure for adopting EU legislative acts, whereby the European Parliament and the Council, acting jointly, adopt a regulation, directive or decision on a proposal from the Commission."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3102",
+    "microthesaurus": "100175",
+    "label": "regulation (EU)",
+    "definitionEn": "Regulations are of general application. They are mandatory in their entirety and are directly applicable in all Member States."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2927",
+    "microthesaurus": "100175",
+    "label": "recommendation (EU)",
+    "definitionEn": "Recommendations are non-mandatory acts issued by the European Commission, the Council of the European Union, or the European Central Bank which suggest a certain form of conduct to those to whom they are addressed without imposing any legal obligations."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/349",
+    "microthesaurus": "100175",
+    "label": "decision (EU)",
+    "definitionEn": "Decisions are binding in their entirety. Decisions which specify those to whom they are addressed are binding only on them (Article 288 TFEU)."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6284",
+    "microthesaurus": "100175",
+    "label": "opinion (EU)",
+    "definitionEn": "Opinions are non-binding legal acts adopted by the European institutions which do not bind those to whom they are addressed."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/445178",
+    "microthesaurus": "100175",
+    "label": "consent procedure",
+    "definitionEn": "In certain legislative areas, the European Parliament is requested to give its consent, as a special legislative procedure under Article 289(2) of the Treaty on the Functioning of the European Union (TFEU). The consent procedure gives Parliament the right of veto. Parliament's role is thus to approve or reject the legislative proposal without further amendments and the Council cannot overrule Parliament's opinion. Consent is also required as..."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5115",
+    "microthesaurus": "100175",
+    "label": "consultation procedure",
+    "definitionEn": "Under Article 289 of the Treaty on the Functioning of the European Union (TFEU), consultation is a special legislative procedure, whereby Parliament is asked for its opinion on proposed legislation before the Council adopts it."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5498",
+    "microthesaurus": "100175",
+    "label": "codification of EU law",
+    "definitionEn": "Codification is the process of bringing together a legislative act and all its amendments in a single new act. The new act passes through the full legislative process and replaces the acts being codified."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5524",
+    "microthesaurus": "100175",
+    "label": "intergovernmental conference (EU)",
+    "definitionEn": "Negotiations held between the governments of the Member States with a view to amending the Treaties."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6133",
+    "microthesaurus": "100175",
+    "label": "principle of proportionality",
+    "definitionEn": "Principle in accordance with which the Commission, pursuant to the Amsterdam Protocol, proposes measures which are proportional to the aim pursued, allowing each Member State the largest possible margin for realising these measures on a national scale."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5411",
+    "microthesaurus": "100175",
+    "label": "Community acquis",
+    "definitionEn": "Common foundation of rights and obligations which binds together the Member States of the European Union."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5511",
+    "microthesaurus": "100175",
+    "label": "comitology",
+    "definitionEn": "The rules laid down in Regulation (EU) No 182/2011 defining how the Commission exercises the implementing powers conferred on it by the legislative authority (the European Parliament and the Council), with the help of committees which it chairs, comprising representatives of the Member States."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2227",
+    "microthesaurus": "100175",
+    "label": "direct applicability",
+    "definitionEn": "Applies to certain EU acts and means that they do not first need to be transposed into national law."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4018",
+    "microthesaurus": "100175",
+    "label": "secondary legislation",
+    "definitionEn": "All legislative acts adopted by the European institutions in accordance with the Treaties."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5258",
+    "microthesaurus": "100175",
+    "label": "EU act",
+    "definitionEn": "EU legal acts are legislative or non-legislative acts adopted by the European institutions (Article 288 TFEU)."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4031",
+    "microthesaurus": "100175",
+    "label": "Protocol (EU)",
+    "definitionEn": "Protocol on the privileges and immunities of the European Union."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5816",
+    "microthesaurus": "100175",
+    "label": "conciliation procedure (part of ordinary legislative procedure)",
+    "definitionEn": "stage of ordinary legislative procedure that consists of negotiations between Parliament and the Council in the framework of the Conciliation Committee (both institutions represented by an equal number of participants), with a view to reaching agreement in the form of a joint text"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/7127",
+    "microthesaurus": "100175",
+    "label": "European Constitution",
+    "definitionEn": "Draft Treaty establishing a Constitution for Europe (Not ratified)."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/10129",
+    "microthesaurus": "100175",
+    "label": "trilogue",
+    "definitionEn": "informal tripartite meeting between representatives of the European Parliament, the Council of the European Union, and the European Commission, to discuss a legislative proposal"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4023",
+    "microthesaurus": "100175",
+    "label": "implementing Regulation",
+    "definitionEn": "Regulation adopted by the Commission or by the Council under the implementing powers conferred upon them by a legislative act (Article 291 TFEU)."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/7930",
+    "microthesaurus": "100175",
+    "label": "open method of coordination",
+    "definitionEn": "Method of defining and adopting guidelines and common objectives, drawing up indicators and identifying best practice in areas where the EU has no powers, shares competence or has the power to undertake support measures."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/8489",
+    "microthesaurus": "100175",
+    "label": "CoR opinion",
+    "definitionEn": "The Committee of the Regions issues technical opinions on regional matters. The Committee delivers mandatory opinions where the Treaty so provides. It may also be consulted whenever Parliament, the Commission or the Council deems it necessary, even when this is not provided for by the Treaty. Opinions are used to guide these institutions in their legislative activity and are not binding."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6266",
+    "microthesaurus": "100175",
+    "label": "liability of the State",
+    "definitionEn": "Principle according to which a Member State is considered liable for damages caused to individuals as a result of the infringement of EU law and is required to make reparations."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/440523",
+    "microthesaurus": "100175",
+    "label": "legislative act (EU)",
+    "definitionEn": "Legal acts adopted by an ordinary or special legislative procedure."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/440265",
+    "microthesaurus": "100175",
+    "label": "special legislative procedure",
+    "definitionEn": "In the specific cases provided for in the Treaties, adoption of a regulation, directive or decision by the European Parliament with the participation of the Council or by the Council with the participation of the European Parliament."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/440631",
+    "microthesaurus": "100175",
+    "label": "implementing directive",
+    "definitionEn": "Directive adopted by the Commission or by the Council under the implementing powers conferred upon them by a legislative act (Article 291 TFEU)."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/440605",
+    "microthesaurus": "100175",
+    "label": "delegated decision",
+    "definitionEn": "Delegated acts supplement or modify certain non-essential provisions of a legislative act. Such acts are adopted by the Commission, under the supervision of the legislator - the European Parliament and/or the Council of the European Union - which may withdraw its delegation at any time (Article 290 TFEU)."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/440710",
+    "microthesaurus": "100175",
+    "label": "delegated regulation",
+    "definitionEn": "Delegated acts supplement or modify certain non-essential provisions of a legislative act. Such acts are adopted by the Commission, under the supervision of the legislator - the European Parliament and/or the Council of the European Union - which may withdraw its delegation at any time (Article 290 TFEU)."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6265",
+    "microthesaurus": "100175",
+    "label": "principle of communitisation",
+    "definitionEn": "Communitisation means transferring a matter which, in the institutional framework of the Union, is dealt with using the intergovernmental method (second and third pillars) to the Community method (first pillar)."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/445259",
+    "microthesaurus": "100175",
+    "label": "European Central Bank opinion",
+    "definitionEn": "The European Central Bank may submit opinions concerning matters within its competence to the relevant EU institutions, bodies or agencies or national authorities."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_ccc9fea1",
+    "microthesaurus": "100175",
+    "label": "conformity deficit",
+    "definitionEn": "Percentage of EU directives incorrectly transposed by the Member States. The conformity deficit measures the number of Directives against which infringement proceedings for non-conformity are opened."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/440579",
+    "microthesaurus": "100175",
+    "label": "implementing decision",
+    "definitionEn": "Decision adopted by the Commission or by the Council under the implementing powers conferred upon them by a legislative act (Article 291 TFEU)."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_70c441cc",
+    "microthesaurus": "100175",
+    "label": "transposition deficit",
+    "definitionEn": "Gap between EU directives adopted and effective implementation by the Member States."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_609c221b",
+    "microthesaurus": "100175",
+    "label": "country of origin principle",
+    "definitionEn": "principle according to which a service provider is subject only to the law of the country in which it is established and Member States may not restrict services from a provider established in another Member State"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/440657",
+    "microthesaurus": "100175",
+    "label": "delegated directive",
+    "definitionEn": "Delegated acts supplement or modify certain non-essential provisions of a legislative act. Such acts are adopted by the Commission, under the supervision of the legislator - the European Parliament and/or the Council of the European Union - which may withdraw its delegation at any time (Article 290 TFEU)."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_777eba81",
+    "microthesaurus": "100175",
+    "label": "Treaty on Stability, Coordination and Governance",
+    "definitionEn": "The treaty deals with three main issues: fiscal stability, economic coordination and convergence, and governance of the euro area. It requires euro area Member States to strengthen fiscal discipline through a balanced budget rule and an automatic correction mechanism. It also formalises the holding of Euro Summit meetings and the role of the President of the Euro Summit."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/440549",
+    "microthesaurus": "100175",
+    "label": "non-legislative act (EU)",
+    "definitionEn": "Legal acts adopted outside a legislative procedure."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/448",
+    "microthesaurus": "100178",
+    "label": "directive",
+    "definitionEn": "Order from a Head of State or Government."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6106",
+    "microthesaurus": "100178",
+    "label": "established right",
+    "definitionEn": "Right awarded under a former law."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3099",
+    "microthesaurus": "100178",
+    "label": "regulation",
+    "definitionEn": "Act of general significance issued by an authority other than parliament."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/364",
+    "microthesaurus": "100178",
+    "label": "decree",
+    "definitionEn": "Enforceable decision taken by a legislative body."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1699",
+    "microthesaurus": "100178",
+    "label": "outline law",
+    "definitionEn": "Law outlining general principles but allowing the government to use its parliamentary power to develop them further."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6609",
+    "microthesaurus": "100178",
+    "label": "self-regulation",
+    "definitionEn": "The practice of an organisation or group of like organisations voluntarily selecting, adopting and enforcing rules to produce compliance with a defined level of behaviour, without direct legislative interference by government."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/8427",
+    "microthesaurus": "100178",
+    "label": "European private law",
+    "definitionEn": "Europeanisation of the civil law of the EU Member States."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2669",
+    "microthesaurus": "100178",
+    "label": "administrative order",
+    "definitionEn": "An enforceable decision made by an authority belonging to the administrative hierarchy."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1339",
+    "microthesaurus": "100179",
+    "label": "indemnification",
+    "definitionEn": "payment or reparations made for harm or loss"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3938",
+    "microthesaurus": "100179",
+    "label": "easement",
+    "definitionEn": "Right attached to one piece of land entitling the owner thereof to some right over adjacent land but not to take any part or produce thereof."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/497",
+    "microthesaurus": "100179",
+    "label": "damage",
+    "definitionEn": "injury or harm impairing the function or condition of a person or thing"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1777",
+    "microthesaurus": "100179",
+    "label": "power of attorney",
+    "definitionEn": "The legal authority to act for another person in certain specified matters or the document conferring such authority."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5598",
+    "microthesaurus": "100179",
+    "label": "law of obligations",
+    "definitionEn": "Use for matters relating to the legal bond between two or more persons, whereby one of them may compel the other to fulfil an obligation."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/437483",
+    "microthesaurus": "100179",
+    "label": "Common Frame of Reference",
+    "definitionEn": "Long-term project, which aims at providing the European Legislators with a \"toolbox\" or a handbook to be used for the revision of existing and the preparation of new legislation in the area of contract law. This toolbox could contain fundamental principles of contract law, definitions of key concepts and model provisions."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_fd56c432",
+    "microthesaurus": "100179",
+    "label": "nepotism",
+    "definitionEn": "form of favouritism based on acquaintances and familiar relationships whereby someone in an official position exploits his or her power and authority to provide a job or favour to a family member or friend, even though he or she may not be qualified or deserving"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1549",
+    "microthesaurus": "100180",
+    "label": "fine",
+    "definitionEn": "In the context of a monetary penalty imposed by a Commission decision on an undertaking for a violation of EU competition rules, use \"sanction (EU)\"."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1095",
+    "microthesaurus": "100180",
+    "label": "tax evasion",
+    "definitionEn": "Reduction or minimisation of tax liability by unlawful means."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6727",
+    "microthesaurus": "100180",
+    "label": "help for victims",
+    "definitionEn": "The objective of help for victims is to inform victims and their families of their rights, advise them on procedures to be taken and offer them psychological support at all stages of the legal process."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/950",
+    "microthesaurus": "100180",
+    "label": "removal",
+    "definitionEn": "The enforcement of the obligation to return, namely the physical transportation out of the country."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6132",
+    "microthesaurus": "100180",
+    "label": "paedophilia",
+    "definitionEn": "Sexual desire directed towards children."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_a3ed5037",
+    "microthesaurus": "100180",
+    "label": "femicide",
+    "definitionEn": "gender-related killings of women and girls"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_c3185a19",
+    "microthesaurus": "100180",
+    "label": "freezing of assets",
+    "definitionEn": "temporarily prohibiting the transfer, conversion, disposition or movement of property or temporarily assuming custody or control of property on the basis of an order issued by a court or other competent authority"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_6926daf8",
+    "microthesaurus": "100180",
+    "label": "cyber-bullying",
+    "definitionEn": "form of bullying or harassment using electronic means"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_b499ede2",
+    "microthesaurus": "100180",
+    "label": "market abuse",
+    "definitionEn": "Insider dealing, unlawful disclosure of insider information or market manipulation"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2941",
+    "microthesaurus": "100181",
+    "label": "action for failure to act",
+    "definitionEn": "Proceeding carried out against the inaction of a Union institution, body, office or agency. If this inaction is illegal under European law, the Court shall confirm the failure to act and the institution, body, office or agency concerned must take appropriate measures."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2699",
+    "microthesaurus": "100181",
+    "label": "civil procedure",
+    "definitionEn": "In civil, commercial and social matters."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5835",
+    "microthesaurus": "100181",
+    "label": "action brought before an administrative court",
+    "definitionEn": "Use for an appeal to an administrative court. Not to be confused with an appeal to an administrative authority."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2942",
+    "microthesaurus": "100181",
+    "label": "action for failure to fulfil an obligation",
+    "definitionEn": "Action against States who do not respect the obligations imposed on them by the treaties."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3974",
+    "microthesaurus": "100181",
+    "label": "rights of the defence",
+    "definitionEn": "all the prerogatives guaranteed to the subjects of legal proceeding, to enable them to assert their interests and to effectively ensure their defence"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5837",
+    "microthesaurus": "100181",
+    "label": "action for annulment (EU)",
+    "definitionEn": "Legal remedy which allows the Court of Justice of the EU to review the legality of acts adopted by the European institutions, bodies, offices or agencies and to repeal them if they are deemed to be in breach of EU law."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2964",
+    "microthesaurus": "100181",
+    "label": "summary procedure",
+    "definitionEn": "An urgent court hearing to stop a situation which is against the law."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/7929",
+    "microthesaurus": "100181",
+    "label": "judicial review",
+    "definitionEn": "Investigation by a court of the legality of decisions taken by a subordinate body."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3969",
+    "microthesaurus": "100181",
+    "label": "legal aid",
+    "definitionEn": "Assistance granted to persons in need to enable them to exercise their legal rights."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6617",
+    "microthesaurus": "100181",
+    "label": "arbitration",
+    "definitionEn": "The hearing and determination of a dispute, especially an industrial dispute, by an impartial referee selected or agreed upon by the parties concerned."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5416",
+    "microthesaurus": "100181",
+    "label": "civil liability proceedings",
+    "definitionEn": "Not to be confused with action to establish liability on the part of an administration."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/8458",
+    "microthesaurus": "100181",
+    "label": "challenge",
+    "definitionEn": "Use with \"lay magistrate\" (challenge to a juror), \"evidence\" (challenge to a witness) or \"judge\" (challenge to a judge)."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5417",
+    "microthesaurus": "100181",
+    "label": "public prosecution",
+    "definitionEn": "Action brought before a criminal court by the public prosecutor's department with a view to passing an appropriate sentence on the perpetrator of a crime."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3980",
+    "microthesaurus": "100181",
+    "label": "preliminary ruling procedure",
+    "definitionEn": "Procedure exercised before the Court of Justice of the European Union that enables national courts of the EU countries to question the Court of Justice on the interpretation or validity of EU law."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5412",
+    "microthesaurus": "100181",
+    "label": "associated action for damages",
+    "definitionEn": "Action brought by a victim of crime in association with criminal proceedings."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_0f3b8370",
+    "microthesaurus": "100181",
+    "label": "collective redress",
+    "definitionEn": "Procedural mechanism which allows, for reasons of procedural economy and/or efficiency of enforcement, a number of individual claims relating to the same case to be bundled into a single court action. Collective redress is a broad concept that includes injunctive relief (lawsuits seeking to stop illegal behaviour) and compensatory relief (lawsuits seeking damages for harm caused)."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_6496f5ea",
+    "microthesaurus": "100181",
+    "label": "transitional justice",
+    "definitionEn": "Refers to the set of judicial and non-judicial measures that have been implemented by different countries in order to redress the legacies of massive human rights abuses."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_22f337dc",
+    "microthesaurus": "100181",
+    "label": "principle of double jeopardy",
+    "definitionEn": "right not to be tried or punished twice in criminal proceedings for the same criminal offence"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_db470d2e",
+    "microthesaurus": "100181",
+    "label": "right to an effective remedy",
+    "definitionEn": "general principle of European Union law which gives everyone whose rights and freedoms guaranteed by EU law are violated the right to an effective remedy before a national authority or tribunal notwithstanding that the violation has been committed by persons acting in an official capacity"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_3cd258a4",
+    "microthesaurus": "100181",
+    "label": "intimidation lawsuit",
+    "definitionEn": "lawsuits intended to censor, intimidate, and silence critics by burdening them with the cost of a legal defence until they abandon their criticism or opposition"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6621",
+    "microthesaurus": "100182",
+    "label": "repeal",
+    "definitionEn": "The official annulment or rescindment (as of a law or sentence) from operation or effect."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2034",
+    "microthesaurus": "100183",
+    "label": "nationality",
+    "definitionEn": "legal bond between a person and a state which does not indicate the person's ethnic origin"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3521",
+    "microthesaurus": "100183",
+    "label": "national",
+    "definitionEn": "person having a legal bond with a state"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5405",
+    "microthesaurus": "100183",
+    "label": "Schengen Agreement",
+    "definitionEn": "Agreement aimed at the gradual abolition of controls on persons at the internal frontiers of the EU."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5796",
+    "microthesaurus": "100183",
+    "label": "EU visa policy",
+    "definitionEn": "EU Member States' shared policy on visas."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/8457",
+    "microthesaurus": "100183",
+    "label": "recognition of a state",
+    "definitionEn": "Act by which one or more states or an international institution declare or tacitly admit that the following is a state with the rights and obligations which this entails: a political group which actually exists and considers itself to be a state or a collective body of people who did not previously constitute an independent political organisation. Source: UNTERM, United Nations Multilingual Terminology Database [online], http://unterm.un.org..."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/611",
+    "microthesaurus": "100183",
+    "label": "territorial waters",
+    "definitionEn": "Strip of water between coastline and open sea having a maximum width of 12 miles."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/8411",
+    "microthesaurus": "100183",
+    "label": "mutual assistance",
+    "definitionEn": "Principle of international law which means that two or more countries agree to cooperate in a specific field."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/58876",
+    "microthesaurus": "100183",
+    "label": "recognised non-citizen",
+    "definitionEn": "person who is not a citizen of the reporting country nor of any other country, but who has established links to that country which include some but not all rights and obligations of full citizenship"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3503",
+    "microthesaurus": "100183",
+    "label": "international responsibility",
+    "definitionEn": "International obligation to repair damages caused to foreigners as a result of acts contrary to international law."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4791",
+    "microthesaurus": "100183",
+    "label": "exclusive economic zone",
+    "definitionEn": "Zone extending beyond the territorial waters up to a distance of 200 miles from the coast."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/435196",
+    "microthesaurus": "100183",
+    "label": "EU law - international law",
+    "definitionEn": "Influence of the European Union law on the international law and vice versa."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_f5d6dbf6",
+    "microthesaurus": "100183",
+    "label": "international protection",
+    "definitionEn": "protection afforded to individuals under international law"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4009",
+    "microthesaurus": "100183",
+    "label": "international law - national law",
+    "definitionEn": "Effects of international law, particularly of treaties, on the national law of a State."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5143",
+    "microthesaurus": "100183",
+    "label": "contiguous zone",
+    "definitionEn": "Strip of water extending beyond the territorial waters at a distance of less than 24 miles from the coast."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/8456",
+    "microthesaurus": "100183",
+    "label": "succession of states",
+    "definitionEn": "Replacement of one state by the rights and obligations of another as a result of complete incorporation or partial annexation of the state, division of the state or the creation of a new state. Source: UNTERM, United Nations Multilingual Terminology Database [online], http://unterm.un.org (Consulted on 8 September 2011)."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/39362",
+    "microthesaurus": "100183",
+    "label": "non-EU national",
+    "definitionEn": "any person who is not a citizen of the European Union, thus not enjoying right of free movement"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3060",
+    "microthesaurus": "100228",
+    "label": "consortium",
+    "definitionEn": "Temporary grouping of independent businesses formed in order to carry out a financial or economic transaction."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1247",
+    "microthesaurus": "100228",
+    "label": "holding company",
+    "definitionEn": "A company which exists for the primary or sole purpose of holding controlling interests in other companies."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3896",
+    "microthesaurus": "100228",
+    "label": "private limited company",
+    "definitionEn": "Company with share capital and with legal personality possessing separate assets which alone serve to cover its debts."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4194",
+    "microthesaurus": "100228",
+    "label": "mixed-ownership company",
+    "definitionEn": "Company owned partly by the government or a public body and partly by private-sector investors."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/874",
+    "microthesaurus": "100228",
+    "label": "institution of public utility",
+    "definitionEn": "Private body whose activities are recognised as being in the public interest."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3007",
+    "microthesaurus": "100228",
+    "label": "partly nationalised undertaking",
+    "definitionEn": "Company competing in the production of goods and services, the object of which activity is to maintain or create employment."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4201",
+    "microthesaurus": "100228",
+    "label": "undisclosed partnership",
+    "definitionEn": "Unregistered company without corporate or legal personality which is not required to make itself public and which may remain secret."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4192",
+    "microthesaurus": "100228",
+    "label": "professional partnership",
+    "definitionEn": "Partnership established for the exercise of certain liberal professions."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1592",
+    "microthesaurus": "100231",
+    "label": "anti-trust legislation",
+    "definitionEn": "Use for national laws, especially American and British. Do not use in the context of Community competition policy; use control of restrictive practices instead."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/519",
+    "microthesaurus": "100231",
+    "label": "anti-dumping duty",
+    "definitionEn": "Countervailing duty imposed on imports to discourage dumping."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5267",
+    "microthesaurus": "100231",
+    "label": "cartel",
+    "definitionEn": "Association of independent companies with similar activities, formed for the purpose of limiting or eliminating competition in a particular market."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/588",
+    "microthesaurus": "100231",
+    "label": "dumping",
+    "definitionEn": "Act of selling goods abroad at prices lower than those on the domestic market."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2134",
+    "microthesaurus": "100231",
+    "label": "oligopoly",
+    "definitionEn": "Situation in which a market is effectively controlled by a limited number of sellers."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2998",
+    "microthesaurus": "100231",
+    "label": "refusal to sell",
+    "definitionEn": "The refusal of a producer or distributor to sell goods or services."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6134",
+    "microthesaurus": "100231",
+    "label": "comparative advertising",
+    "definitionEn": "Comparative advertising means any advertising which explicitly or by implication identifies a competitor or goods or services offered by a competitor."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2135",
+    "microthesaurus": "100231",
+    "label": "oligopsony",
+    "definitionEn": "Situation in which a market is effectively controlled by a limited number of buyers."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4887",
+    "microthesaurus": "100236",
+    "label": "social audit",
+    "definitionEn": "The systematic evaluation of an organisation's social impact in relation to standards and expectations."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3209",
+    "microthesaurus": "100236",
+    "label": "labour relations",
+    "definitionEn": "Collective relations between employers and employees. For individual relations, use \"personnel administration\"."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3575",
+    "microthesaurus": "100236",
+    "label": "trade union",
+    "definitionEn": "An association of employees, usually not limited to a single company, formed to protect or improve incomes and working conditions by collective bargaining with employers or employer organisations."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/194",
+    "microthesaurus": "100236",
+    "label": "collective agreement",
+    "definitionEn": "A written agreement on working conditions drawn up between one or more workers' organisations on the one side and one or more employers' organisations on the other."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3574",
+    "microthesaurus": "100236",
+    "label": "professional association",
+    "definitionEn": "Associations of certain professions which are not included in the trade union movement."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2082",
+    "microthesaurus": "100236",
+    "label": "labour standard",
+    "definitionEn": "Standards concerning employment and working conditions, which are set out in collective agreements or laid down under labour law and labour regulations."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2046",
+    "microthesaurus": "100236",
+    "label": "collective bargaining",
+    "definitionEn": "Process in which representatives of employers and employees negotiate with a view to establishing a collective agreement."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6084",
+    "microthesaurus": "100236",
+    "label": "European Works Council",
+    "definitionEn": "The European Works Council aims to improve the right to information and consultancy of employees working in EU-scale undertakings and groups of companies."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3417",
+    "microthesaurus": "100236",
+    "label": "requisitioning of workers",
+    "definitionEn": "Use for the requisitioning of staff in order to provide a minimum service in the event of disputes or strikes."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1689",
+    "microthesaurus": "100236",
+    "label": "lockout",
+    "definitionEn": "Closure of a factory by an employer in order to force workers to accept certain working conditions."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/72805",
+    "microthesaurus": "100236",
+    "label": "right to disconnect",
+    "definitionEn": "right to disconnect from work and primarily not to engage in work-related electronic communication such as emails, calls or messages during non-work hours"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3666",
+    "microthesaurus": "100262",
+    "label": "EU trade mark",
+    "definitionEn": "European Union Trademark recognised and protected in all the Member States of the EU and registered with the European Union Intellectual Property Office (EUIPO)."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1439",
+    "microthesaurus": "100262",
+    "label": "innovation",
+    "definitionEn": "action or process of making changes in something established, especially by introducing new methods, ideas, or products, and by extension, the new method, idea, or product itself"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2922",
+    "microthesaurus": "100262",
+    "label": "industrial research",
+    "definitionEn": "Research, the aim of which is to improve methods of production or to develop new products."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/167",
+    "microthesaurus": "100262",
+    "label": "industrial counterfeiting",
+    "definitionEn": "To be used in combination with the product or the sector affected by the counterfeiting."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_de4d6f2f",
+    "microthesaurus": "100262",
+    "label": "business cluster",
+    "definitionEn": "Geographical concentration of large and small companies, research laboratories and educational institutions, all working together in a specific region to develop synergies and cooperative efforts on innovative joint projects aimed at specific markets\"."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3668",
+    "microthesaurus": "100262",
+    "label": "experiment on humans",
+    "definitionEn": "The use of humans as investigational subjects."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6305",
+    "microthesaurus": "100262",
+    "label": "field research",
+    "definitionEn": "Academic or other investigative study undertaken in a natural setting, rather than in laboratories, classrooms, or other structured environments."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_7bc27da2",
+    "microthesaurus": "100262",
+    "label": "research infrastructure",
+    "definitionEn": "Facilities, resources and services used by the science community to conduct research and foster innovation."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_b35395c8",
+    "microthesaurus": "100262",
+    "label": "knowledge transfer",
+    "definitionEn": "The effective sharing of ideas, knowledge, or experience between people, companies, or organizations."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_18ac5876",
+    "microthesaurus": "100262",
+    "label": "citizen science",
+    "definitionEn": "Participation of the citizens in the scientific research process in different possible ways: as observers, as funders, in identifying images or analysing data, or providing data themselves."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_4254375b",
+    "microthesaurus": "100262",
+    "label": "think tank",
+    "definitionEn": "A group or an institution organised for intensive research and solving of problems, especially in the areas of technology, social or political strategy or armament."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/15670",
+    "microthesaurus": "100262",
+    "label": "academic writing",
+    "definitionEn": "non-fiction writing that is produced as part of academic work in accordance with the standards of a particular academic subject or discipline"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/70716",
+    "microthesaurus": "100262",
+    "label": "transhumanism",
+    "definitionEn": "belief or theory that the human race can progress beyond its current physical and mental limitations, especially by means of science and technology"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/71651",
+    "microthesaurus": "100262",
+    "label": "disruptive technology",
+    "definitionEn": "technology that causes a relevant change and abruptly interrupts the way in which industries, companies, and consumers operate constitutes a disruptive innovation"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_0b6b83e1",
+    "microthesaurus": "100262",
+    "label": "foresight",
+    "definitionEn": "examination of possible future scenarios"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_20f6ad03",
+    "microthesaurus": "100262",
+    "label": "open innovation",
+    "definitionEn": "Process in which companies, public research institutions, financial institutions interact through the exchange of skills, knowledge and ideas for creating new products."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_228bb032",
+    "microthesaurus": "100262",
+    "label": "alternatives to animal testing",
+    "definitionEn": "development and implementation of test methods that avoid the use of live animals"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_99a79cea",
+    "microthesaurus": "100262",
+    "label": "open science",
+    "definitionEn": "Scientific process based on cooperative work and new ways of knowledge distribution using digital technologies and new collaborative tools."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_fea6771b",
+    "microthesaurus": "100262",
+    "label": "research integrity",
+    "definitionEn": "Attitude of the researchers to conduct research according to appropriate ethical, legal and professional frameworks and standards"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_197f7398",
+    "microthesaurus": "100262",
+    "label": "public licence",
+    "definitionEn": "license by which a licensor can grant additional copyright permissions to all persons in the general public"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_c95f62c1",
+    "microthesaurus": "100262",
+    "label": "copyright exception",
+    "definitionEn": "Allows for copyrighted works to be used without a license from the copyright owner."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_99918a35",
+    "microthesaurus": "100262",
+    "label": "satellite data",
+    "definitionEn": "information and images collected by satellites"
+  }
+]

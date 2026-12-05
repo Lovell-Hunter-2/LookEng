@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "lookeng-6d3-preservation-audit.v1",
+  "generatedAt": "2026-12-04T15:45:47Z",
+  "core6cBaseline": {
+    "datasetVersion": "6C.1.0-personal-slanglane",
+    "entriesTotal": 260150,
+    "sensesTotal": 498966,
+    "overwrittenCoreSenses": 0,
+    "deletedCoreSenses": 0
+  },
+  "productionPublicDictPack": {
+    "datasetVersion": "6C.1.0-personal-slanglane",
+    "untouched": true
+  },
+  "pilot6d2Staging": {
+    "entriesTotal": 4878,
+    "sensesTotal": 5292,
+    "manifestMatchesDisk": true,
+    "overwrittenPilotSenses": 0,
+    "deletedPilotSenses": 0
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "lookeng-6d3-wave-manifest.v1",
+  "wave": 1,
+  "generatedAt": "2026-12-04T15:41:49Z",
+  "candidatesCount": 6376,
+  "rejectedCount": 125,
+  "domainCounts": {
+    "business_econ": 2606,
+    "finance_banking": 3770
+  },
+  "subdomainCounts": {
+    "business_econ:business_administration": 1216,
+    "business_econ:economics": 1043,
+    "business_econ:entrepreneurship": 32,
+    "business_econ:human_resources": 64,
+    "business_econ:international_trade": 64,
+    "business_econ:management": 107,
+    "business_econ:operations_management": 80,
+    "finance_banking:accounting": 407,
+    "finance_banking:banking": 412,
+    "finance_banking:corporate_finance": 657,
+    "finance_banking:financial_markets": 1542,
+    "finance_banking:financial_statements": 56,
+    "finance_banking:insurance": 206,
+    "finance_banking:investment": 379,
+    "finance_banking:risk_management": 111
+  },
+  "artifacts": {
+    "candidates": {
+      "relativePath": "normalized/wave1_candidates.jsonl",
+      "bytes": 6867728,
+      "sha256": "17fe847432d49ec9f818fd9f077f99b82c72d61cb8741616e0df283fa481db83"
+    },
+    "rejected": {
+      "relativePath": "normalized/wave1_rejected.jsonl",
+      "bytes": 12279,
+      "sha256": "78b42728d1d7f736b028b601b781a47523d6636579e4a6af02ad3c7cfe19365d"
+    }
+  }
+}

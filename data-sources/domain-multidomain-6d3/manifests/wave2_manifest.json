@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "lookeng-6d3-wave-manifest.v1",
+  "wave": 2,
+  "generatedAt": "2026-12-04T15:42:04Z",
+  "candidatesCount": 3526,
+  "rejectedCount": 4,
+  "domainCounts": {
+    "law": 2280,
+    "marketing_ecom": 1246
+  },
+  "subdomainCounts": {
+    "law:commercial_law": 1233,
+    "law:competition_law": 16,
+    "law:contract_law": 148,
+    "law:corporate_law": 73,
+    "law:intellectual_property": 125,
+    "law:international_law": 90,
+    "law:legal_procedure": 595,
+    "marketing_ecom:advertising": 157,
+    "marketing_ecom:branding": 67,
+    "marketing_ecom:consumer_behavior": 73,
+    "marketing_ecom:digital_marketing": 299,
+    "marketing_ecom:ecommerce": 554,
+    "marketing_ecom:marketing_analytics": 26,
+    "marketing_ecom:sem": 18,
+    "marketing_ecom:seo": 19,
+    "marketing_ecom:social_media_marketing": 33
+  },
+  "artifacts": {
+    "candidates": {
+      "relativePath": "normalized/wave2_candidates.jsonl",
+      "bytes": 3744607,
+      "sha256": "abc6ac582cbeca5c38e9874601e193976fd973f2d3bc5ecc38f0407bc74e2b94"
+    },
+    "rejected": {
+      "relativePath": "normalized/wave2_rejected.jsonl",
+      "bytes": 352,
+      "sha256": "9e4d8aa3b72a14dbd9247649e120930bd559a8adcafd2c21216d4f414505b72b"
+    }
+  }
+}

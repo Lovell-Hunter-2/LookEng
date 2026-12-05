@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "lookeng-6d3-wave-manifest.v1",
+  "wave": 3,
+  "generatedAt": "2026-12-04T15:45:11Z",
+  "candidatesCount": 6403,
+  "rejectedCount": 0,
+  "domainCounts": {
+    "linguistics": 3990,
+    "literature": 2413
+  },
+  "subdomainCounts": {
+    "linguistics:discourse_analysis": 26,
+    "linguistics:morphology": 1033,
+    "linguistics:phonetics": 910,
+    "linguistics:phonology": 633,
+    "linguistics:pragmatics": 27,
+    "linguistics:psycholinguistics": 24,
+    "linguistics:semantics": 168,
+    "linguistics:sociolinguistics": 68,
+    "linguistics:syntax": 1101,
+    "literature:archaic_classical_vocabulary": 76,
+    "literature:drama": 110,
+    "literature:literary_devices": 25,
+    "literature:literary_genres": 62,
+    "literature:literary_terminology": 924,
+    "literature:narrative_techniques": 92,
+    "literature:poetry": 564,
+    "literature:prose": 522,
+    "literature:rhetoric": 38
+  },
+  "artifacts": {
+    "candidates": {
+      "relativePath": "normalized/wave3_candidates.jsonl",
+      "bytes": 6757828,
+      "sha256": "f8a90fe120707cb0ca2bc3c6883de0e481b22539b5bdce4ee2336d3d12216df1"
+    },
+    "rejected": {
+      "relativePath": "normalized/wave3_rejected.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

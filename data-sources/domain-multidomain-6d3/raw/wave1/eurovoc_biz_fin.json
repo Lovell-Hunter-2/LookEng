@@ -1,0 +1,3032 @@
+[
+  {
+    "uri": "http://eurovoc.europa.eu/1409",
+    "microthesaurus": "100185",
+    "label": "allocation of resources",
+    "definitionEn": "In economics, assignment of available resources to various uses. In the context of an entire economy, resources can be allocated by various means, such as markets or central planning."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1463",
+    "microthesaurus": "100185",
+    "label": "economic integration",
+    "definitionEn": "All procedures taken by two or more nations to create a common economic area."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3194",
+    "microthesaurus": "100185",
+    "label": "reflation",
+    "definitionEn": "Policy designed to give new impetus to economic activity which is in a state of decline or stagnation."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5585",
+    "microthesaurus": "100185",
+    "label": "sustainable development",
+    "definitionEn": "Development which allows present needs to be satisfied without compromising the capacity of future generations to satisfy their needs too."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6061",
+    "microthesaurus": "100185",
+    "label": "structural adjustment",
+    "definitionEn": "Set of economic policy measures aimed at correcting a country's major imbalances by providing it with structures, operating mechanisms and a price system close to those currently in force in the world market, all aimed, in the long term, at re-orientating production and investment decisions."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2462",
+    "microthesaurus": "100185",
+    "label": "intervention policy",
+    "definitionEn": "Intervention of the State in certain economic or social matters."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6125",
+    "microthesaurus": "100185",
+    "label": "globalisation",
+    "definitionEn": "Progressive integration of the global economy."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3066",
+    "microthesaurus": "100185",
+    "label": "economic conversion",
+    "definitionEn": "Transformation or alteration in production rendered necessary by changes in economic conditions."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2461",
+    "microthesaurus": "100185",
+    "label": "austerity policy",
+    "definitionEn": "Cost control: reducing public spending, controlling incomes and prices."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6705",
+    "microthesaurus": "100185",
+    "label": "industrial integration",
+    "definitionEn": "Mechanisms which ensure that industries of different countries complement each other in an attempt to achieve economic integration."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_1138d9d2",
+    "microthesaurus": "100185",
+    "label": "circular economy",
+    "definitionEn": "Model of economy which minimises waste through reusing, repairing, refurbishing and recycling existing materials and products."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/369",
+    "microthesaurus": "100185",
+    "label": "deflation",
+    "definitionEn": "A decline in the general price level, e.g. in the consumer price index."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_b46c2b62",
+    "microthesaurus": "100185",
+    "label": "sustainable product",
+    "definitionEn": "products that provide environmental, social and economic benefits while protecting public health and environment over their whole life cycle, from the extraction of raw materials until the final disposal"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_c6be3d6d",
+    "microthesaurus": "100185",
+    "label": "silver economy",
+    "definitionEn": "The economic opportunities arising from public and consumer expenditure related to population ageing and the specific needs of older people."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_1137acd8",
+    "microthesaurus": "100185",
+    "label": "human development",
+    "definitionEn": "Process of expanding the richness of human life rather than simply the richness of the economy in which human beings live."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_f40562e9",
+    "microthesaurus": "100185",
+    "label": "capacity building",
+    "definitionEn": "Development and strengthening of human and institutional resources."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/274",
+    "microthesaurus": "100186",
+    "label": "cost of living",
+    "definitionEn": "The basic cost of the food, clothing, shelter, and fuel necessary to maintain life."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/427",
+    "microthesaurus": "100186",
+    "label": "economic development",
+    "definitionEn": "Involves structural changes in the economy; for increased output of goods and services alone, use \"Economic growth\""
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5146",
+    "microthesaurus": "100186",
+    "label": "economic situation",
+    "definitionEn": "Use to describe the state of the economy of a country, a group of countries or a region at a specific time."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3400",
+    "microthesaurus": "100186",
+    "label": "economic recovery",
+    "definitionEn": "Re-expansion of the economy after a period of recession."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4250",
+    "microthesaurus": "100186",
+    "label": "economic stabilisation",
+    "definitionEn": "return to a state of economic stability after a period of fluctuation, which may apply to a market or the economy as a whole"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4254",
+    "microthesaurus": "100186",
+    "label": "economic stagnation",
+    "definitionEn": "Stage of no growth."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/335",
+    "microthesaurus": "100186",
+    "label": "economic cycle",
+    "definitionEn": "Downward and upward movement of goods and services in an economy."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6781",
+    "microthesaurus": "100186",
+    "label": "basic needs",
+    "definitionEn": "The minimum food, clothing and housing needs of a human being."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6143",
+    "microthesaurus": "100186",
+    "label": "economic transition",
+    "definitionEn": "Reform of the political structures in a country or group of countries, resulting in the transition from a planned economy to a market economy."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/59020",
+    "microthesaurus": "100186",
+    "label": "economic shock",
+    "definitionEn": "unexpected or unpredictable event that affects an economy, either positively or negatively"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1792",
+    "microthesaurus": "100188",
+    "label": "common market",
+    "definitionEn": "A market common to two or more states."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_8bf65f26",
+    "microthesaurus": "100188",
+    "label": "digital economy",
+    "definitionEn": "Aspects or sectors of an economy that are producing or intensely using innovative or new technologies."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/7134",
+    "microthesaurus": "100188",
+    "label": "post-communism",
+    "definitionEn": "Use for the economies of countries which abandoned the communist system in 1989 in order to adopt an alternative system."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/7951",
+    "microthesaurus": "100188",
+    "label": "knowledge economy",
+    "definitionEn": "Economy based on knowledge and technological innovation leading to the creation of a network of expertise."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3082",
+    "microthesaurus": "100188",
+    "label": "social economy",
+    "definitionEn": "Economy of the voluntary sector covering cooperatives, associations, mutual benefit societies and foundations."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/661",
+    "microthesaurus": "100188",
+    "label": "underground economy",
+    "definitionEn": "Sector of the economy based on illicit working or illegal activities which do not appear in the national statistics."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/649",
+    "microthesaurus": "100188",
+    "label": "controlled economy",
+    "definitionEn": "An economy in which the State intervenes but does not impose centralised planning."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/640",
+    "microthesaurus": "100188",
+    "label": "concerted economic action",
+    "definitionEn": "Cooperation between the State and undertakings with a view to taking economic decisions jointly."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_68ddcc11",
+    "microthesaurus": "100188",
+    "label": "collaborative economy",
+    "definitionEn": "Economic system where activities and services are facilitated by collaborative online platforms that create an open marketplace for the temporary usage of goods or services often provided by private individuals."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4013",
+    "microthesaurus": "100188",
+    "label": "quaternary sector",
+    "definitionEn": "Sector of the economy regarding intellectual services, education, consultancy, information, research."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_87ccc7c3",
+    "microthesaurus": "100188",
+    "label": "economics profession",
+    "definitionEn": "Professionals, who conduct research, monitor data, analyse information and prepare reports and plans to resolve economic and business problems and develop models to analyse, explain and forecast economic behaviour and patterns."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2062",
+    "microthesaurus": "100189",
+    "label": "standard of living",
+    "definitionEn": "A level of subsistence or material welfare of a community, class, or person."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/56",
+    "microthesaurus": "100189",
+    "label": "national accounts",
+    "definitionEn": "System of accounting used to compile national accounts."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_525f45d9",
+    "microthesaurus": "100189",
+    "label": "energy poverty",
+    "definitionEn": "inability of households to ensure their energy needs, and it is linked to a combination of factors"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3659",
+    "microthesaurus": "100189",
+    "label": "income",
+    "definitionEn": "Use for income of individuals or undertakings, otherwise use national income."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2761",
+    "microthesaurus": "100189",
+    "label": "gross domestic product",
+    "definitionEn": "The total value of all goods and services produced domestically by a nation during a year. It is equivalent to gross national product minus net investment incomes from foreign nations."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2769",
+    "microthesaurus": "100189",
+    "label": "gross national product",
+    "definitionEn": "Total output of goods and services produced by a nation's economy before capital consumption."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4369",
+    "microthesaurus": "100189",
+    "label": "European accounting system",
+    "definitionEn": "Internationally compatible EU accounting framework for a systematic and detailed description of an economy."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3083",
+    "microthesaurus": "100189",
+    "label": "economic accounts for agriculture",
+    "definitionEn": "Supplies all data on aspects of agricultural activity, making comparisons possible and simplifying inclusion in economic statistics."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4362",
+    "microthesaurus": "100189",
+    "label": "accounting system",
+    "definitionEn": "The set of accounting procedures, internal mechanisms of control, books of account, and plan and chart of accounts that are used for administering, recording, and reporting on financial transactions."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2768",
+    "microthesaurus": "100189",
+    "label": "domestic product",
+    "definitionEn": "The total product of the various branches of the national economy over a fixed period, after deduction of capital consumption."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3686",
+    "microthesaurus": "100189",
+    "label": "national income",
+    "definitionEn": "The aggregate earnings of labour and property which arise from the current production of goods and services by the nation's economy."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6785",
+    "microthesaurus": "100189",
+    "label": "social transfers",
+    "definitionEn": "The transfer of income and public service provision to individuals and social groups without payment so that they can enjoy an improved standard of living."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2280",
+    "microthesaurus": "100189",
+    "label": "pauperisation",
+    "definitionEn": "The gradual impoverishment of the population of a region or of a social class as the result of major changes in the economy of a region or country."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_d0e30aa9",
+    "microthesaurus": "100190",
+    "label": "European Statistical System",
+    "definitionEn": "partnership between the Community statistical authority, which is the Commission (Eurostat), the national statistical institutes (NSIs) and other national authorities responsible in each Member State for the development, production and dissemination of European statistics"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1728",
+    "microthesaurus": "100190",
+    "label": "macroeconomics",
+    "definitionEn": "The branch of economics concerned with aggregates, such as national income, consumption, and investment."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6786",
+    "microthesaurus": "100190",
+    "label": "economic value",
+    "definitionEn": "The economic and measurable character of a good or service, taking into account its cost and offer and demand."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4267",
+    "microthesaurus": "100190",
+    "label": "official statistics",
+    "definitionEn": "Statistics describing phenomena of public interest to policy makers, the economic agents and the public at large. They are developed, produced and disseminated by the statistical authorities in compliance with the provisions of the Union and national law and the European statistics Code of Practice / National Codes of Practice."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4213",
+    "microthesaurus": "100190",
+    "label": "sample survey",
+    "definitionEn": "Study of a sample representative of a population so as to determine characteristics."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/634",
+    "microthesaurus": "100190",
+    "label": "econometrics",
+    "definitionEn": "The application of mathematical and statistical techniques to economic problems and theories."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1901",
+    "microthesaurus": "100190",
+    "label": "microeconomics",
+    "definitionEn": "The branch of economics concerned with particular commodities, firms, or individuals and the economic relationships between them."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1795",
+    "microthesaurus": "100191",
+    "label": "EU market",
+    "definitionEn": "Supply and demand of goods and services inside and the EU Member States."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1806",
+    "microthesaurus": "100191",
+    "label": "domestic market",
+    "definitionEn": "Use in association with country concerned."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1786",
+    "microthesaurus": "100191",
+    "label": "market",
+    "definitionEn": "Use specific terms."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1810",
+    "microthesaurus": "100191",
+    "label": "public contract",
+    "definitionEn": "Contract binding a public body and a third party with a view to supplying work or services."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2450",
+    "microthesaurus": "100191",
+    "label": "common commercial policy",
+    "definitionEn": "European Union policy by which the European Union seeks to contribute to the progressive abolition of restrictions on international trade."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2590",
+    "microthesaurus": "100191",
+    "label": "generalised preferences",
+    "definitionEn": "Preferential customs arrangements which the industrialised countries, including the European Union, apply to developing countries."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3568",
+    "microthesaurus": "100191",
+    "label": "export refund",
+    "definitionEn": "Subsidy, under the common agricultural policy, on exports of agricultural produce to provide producers with guaranteed prices."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3167",
+    "microthesaurus": "100191",
+    "label": "import levy",
+    "definitionEn": "A duty imposed on imports of products so as to bring prices to a level equal to those on the domestic market."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3171",
+    "microthesaurus": "100191",
+    "label": "Nimexe",
+    "definitionEn": "Nomenclature of Goods for the External Trade Statistics of the Community and Statistics of Trade between Member States."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1796",
+    "microthesaurus": "100191",
+    "label": "supplies contract",
+    "definitionEn": "Public contract having as their object the purchase, lease, rental, with or without option to buy, of products."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1798",
+    "microthesaurus": "100191",
+    "label": "works contract",
+    "definitionEn": "Having as its object either the execution the design or the execution of works related to construction of building"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_4c7717f3",
+    "microthesaurus": "100191",
+    "label": "public procurement",
+    "definitionEn": "Process whereby public authorities acquire works, supplies or services by one or more contracting authorities from economic operators chosen by those contracting authorities."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6366",
+    "microthesaurus": "100191",
+    "label": "commercial contract",
+    "definitionEn": "A contract which in terms of form, nature or type of signatory constitutes a commercial act."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1006",
+    "microthesaurus": "100191",
+    "label": "compensatory financing",
+    "definitionEn": "Financing of temporary export deficits."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1797",
+    "microthesaurus": "100191",
+    "label": "negotiated contract",
+    "definitionEn": "Contract awarded at the discretion of an administrative body after a preliminary competition among potential contractors."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5033",
+    "microthesaurus": "100191",
+    "label": "commodities exchange",
+    "definitionEn": "Market where the bulk sale and purchase of commodities (wool, coffee, cocoa) take place, often for future delivery."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3166",
+    "microthesaurus": "100191",
+    "label": "export levy",
+    "definitionEn": "Levy applied when the internal prices are lower than world prices in order to prevent shortages."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4605",
+    "microthesaurus": "100191",
+    "label": "preferential agreement",
+    "definitionEn": "An EU trade agreement containing tariff provisions more favourable than those regulated by the WTO."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/927",
+    "microthesaurus": "100191",
+    "label": "exclusion from treatment (EU)",
+    "definitionEn": "Authorisation granted by the Commission to Member States to derogate from EU standards with respect to the common commercial policy."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6365",
+    "microthesaurus": "100191",
+    "label": "service concession",
+    "definitionEn": "act attributable to the State whereby a public authority entrusts to a third party - by means of a contractual act or a unilateral act with the prior consent of the third party - the total or partial management of services for which that authority would normally be responsible and for which the third party assumes the risk"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_163e1e96",
+    "microthesaurus": "100191",
+    "label": "green public procurement",
+    "definitionEn": "Process whereby public authorities seek to procure goods, services and works with a reduced environmental impact throughout their life cycle."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_34465dac",
+    "microthesaurus": "100191",
+    "label": "e-procurement",
+    "definitionEn": "Use of electronic communications by public sector organisations when buying supplies and services or tendering public works."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/161",
+    "microthesaurus": "100192",
+    "label": "tariff quota",
+    "definitionEn": "Limit set on the quantity of goods which may be imported at a reduced or zero rate of duty."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2069",
+    "microthesaurus": "100192",
+    "label": "tariff nomenclature",
+    "definitionEn": "classification established under the legislation of a contracting party for the purposes of levying duties of customs on imported goods"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5751",
+    "microthesaurus": "100192",
+    "label": "Combined Nomenclature",
+    "definitionEn": "Tariff and statistical nomenclature applied to the external trade of the Europan Union and to the trade between Member States."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4600",
+    "microthesaurus": "100192",
+    "label": "customs union",
+    "definitionEn": "States which have established among themselves a single customs area with common external customs regulations and tariffs."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4499",
+    "microthesaurus": "100192",
+    "label": "Union transit",
+    "definitionEn": "Customs transit procedure which applies within the European Union."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1637",
+    "microthesaurus": "100192",
+    "label": "free circulation",
+    "definitionEn": "System under which goods produced outside the European Union circulate freely within its territory after payment of customs duties when they are first imported into a Member State."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2322",
+    "microthesaurus": "100192",
+    "label": "outward processing",
+    "definitionEn": "Temporary export of goods for further processing or repair under special customs arrangements."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4793",
+    "microthesaurus": "100192",
+    "label": "free zone",
+    "definitionEn": "Section of territory where customs duties are not applicable."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1091",
+    "microthesaurus": "100192",
+    "label": "exemption from customs duties",
+    "definitionEn": "The non-collection of duties under the Common Customs Tariff in the case of goods imported for personal use or by private individuals."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2321",
+    "microthesaurus": "100192",
+    "label": "inward processing",
+    "definitionEn": "Processing of imported goods on which no duty is paid provided the finished product is re-exported."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4500",
+    "microthesaurus": "100192",
+    "label": "customs transit",
+    "definitionEn": "Arrangements for moving goods through a territory without payment of customs duties."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/97",
+    "microthesaurus": "100192",
+    "label": "temporary admission",
+    "definitionEn": "Entry for a limited period, with suspension of customs duties, of goods intended for re-export."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4789",
+    "microthesaurus": "100192",
+    "label": "free-trade area",
+    "definitionEn": "States which have eliminated customs duties among themselves and established on their territories an area within which goods move freely."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/812",
+    "microthesaurus": "100192",
+    "label": "customs warehouse",
+    "definitionEn": "Place where imported goods or goods for export can be stored or processed without payment of customs duties."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6155",
+    "microthesaurus": "100192",
+    "label": "Taric",
+    "definitionEn": "Taric is used by the Commission and the Member States for the purpose of applying EU measures relating to imports and exports and to trade between Member States."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5935",
+    "microthesaurus": "100192",
+    "label": "processing under customs control",
+    "definitionEn": "Procedure which allows non-EU goods to be processed without being subject to import duties or to trade policy measures. Products resulting from this processing are put on the market but are subject to the usual import duties."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4748",
+    "microthesaurus": "100193",
+    "label": "trade volume",
+    "definitionEn": "If necessary, use in association with imports or exports."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3189",
+    "microthesaurus": "100193",
+    "label": "countertrade",
+    "definitionEn": "Form of international trade aimed at eliminating or reducing the transfer of currencies. Re-introduces bartering, counter-buying, and re-purchasing agreements."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4440",
+    "microthesaurus": "100193",
+    "label": "terms of trade",
+    "definitionEn": "A measure of a country's trading prospects based on the ratio of an index of export prices to an index of import prices."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4389",
+    "microthesaurus": "100193",
+    "label": "self-sufficiency rate",
+    "definitionEn": "Relationship between the production and consumption of a product within a given area."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1839",
+    "microthesaurus": "100194",
+    "label": "raw material",
+    "definitionEn": "natural, unprocessed materials or resources used in a production process, which are at a low level of completion compared to the final product or cost unit and which are converted by a manufacturer into a final product"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2771",
+    "microthesaurus": "100194",
+    "label": "originating product",
+    "definitionEn": "Product produced in a given country; where more than one country is involved in the manufacture of a product, it is an originating product of the country where processing last took place."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/811",
+    "microthesaurus": "100194",
+    "label": "technical barriers to trade",
+    "definitionEn": "obstacles to trade, such as technical regulations, standards, and conformity assessment procedures"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4403",
+    "microthesaurus": "100194",
+    "label": "charge having equivalent effect",
+    "definitionEn": "Having an effect equivalent to that of customs duties."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4290",
+    "microthesaurus": "100194",
+    "label": "buffer stock",
+    "definitionEn": "Stocks of commodities held to reduce fluctuations in world commodity prices."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4130",
+    "microthesaurus": "100194",
+    "label": "most favoured nation",
+    "definitionEn": "Clause appearing in certain bilateral agreements whereby the contracting States agree to extend to their reciprocal trade the customs advantages which they would grant to another party."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6081",
+    "microthesaurus": "100194",
+    "label": "social clause",
+    "definitionEn": "Incorporates those basic labour standards on which developed and developing countries agree. These standards apply to the right to organise trade unions, the right to collective bargaining, the banning of slavery and forced labour, non-discrimination and the minimum working age."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_8150867f",
+    "microthesaurus": "100194",
+    "label": "agreement on government procurement",
+    "definitionEn": "Plurilateral agreement of the World Trade Organization aiming to mutually open government procurement markets among its parties."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1881",
+    "microthesaurus": "100194",
+    "label": "measure having equivalent effect",
+    "definitionEn": "Having an effect equivalent to that of customs duties or quantitative import restrictions."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1337",
+    "microthesaurus": "100194",
+    "label": "incoterms",
+    "definitionEn": "Uniform trade terms formulated by the International Chamber of Commerce."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/115",
+    "microthesaurus": "100226",
+    "label": "board of directors",
+    "definitionEn": "Primary decision-making body of a company elected by the shareholders."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6749",
+    "microthesaurus": "100226",
+    "label": "entrepreneurship",
+    "definitionEn": "A readiness to embark on new social or business ventures."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6174",
+    "microthesaurus": "100226",
+    "label": "company in difficulties",
+    "definitionEn": "company that is unable to stem losses which, without outside intervention by public authorities, will almost certainly condemn it to go out of business in the short or medium term"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6751",
+    "microthesaurus": "100226",
+    "label": "corporate governance",
+    "definitionEn": "The organisation of power within a company or business so as to achieve a better balance between management, auditors and shareholders."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/7942",
+    "microthesaurus": "100226",
+    "label": "corporate social responsibility",
+    "definitionEn": "Voluntary efforts by businesses to incorporate social and environmental concerns into their corporate activities and their relations with interested parties."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/998",
+    "microthesaurus": "100226",
+    "label": "subsidiary",
+    "definitionEn": "A company controlled directly or indirectly by another company, known as the parent or holding company."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/23344",
+    "microthesaurus": "100226",
+    "label": "business-to-business",
+    "definitionEn": "transfers of products and services which occur between companies"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6752",
+    "microthesaurus": "100226",
+    "label": "social labelling",
+    "definitionEn": "Labels providing an assurance about the social and ethical impact of a business process on other stakeholders."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3542",
+    "microthesaurus": "100226",
+    "label": "entrepreneur",
+    "definitionEn": "One who organises, owns and manages a business, assuming the risks involved."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/447",
+    "microthesaurus": "100226",
+    "label": "board of management",
+    "definitionEn": "Committee of managers responsible for managing the company and answerable to the board."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/110",
+    "microthesaurus": "100226",
+    "label": "conglomerate",
+    "definitionEn": "A large corporation or group of companies, built up through mergers and takeovers, which has interests in a wide range of business activities."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/7948",
+    "microthesaurus": "100226",
+    "label": "organisational culture",
+    "definitionEn": "System of beliefs and values common to the members of a given organisation that guides their behaviour."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6753",
+    "microthesaurus": "100226",
+    "label": "company buyout",
+    "definitionEn": "The purchase of a company, especially by its former management or staff, sometimes with outside backing from a bank or other institution."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/999",
+    "microthesaurus": "100226",
+    "label": "joint subsidiary",
+    "definitionEn": "A company set up jointly by two or more parent companies which themselves remain legally and financially independent."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/42760",
+    "microthesaurus": "100226",
+    "label": "reshoring",
+    "definitionEn": "transfer of a business operation, especially manufacturing, back to its country of origin"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_c2e62947",
+    "microthesaurus": "100226",
+    "label": "business plan",
+    "definitionEn": "formal written document containing the goals of a business, the methods for attaining those goals, and the time-frame for the achievement of the goals"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/77057",
+    "microthesaurus": "100226",
+    "label": "business-to-consumer",
+    "definitionEn": "business or transactions conducted directly between a company and consumers who are the end-users of its products or services"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/95334",
+    "microthesaurus": "100226",
+    "label": "business-to-government",
+    "definitionEn": "business model where a business sells products, services, or information to a government body"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_5a7a0d82",
+    "microthesaurus": "100226",
+    "label": "business model",
+    "definitionEn": "Method or means by which a company tries to capture value from its business."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_5f90006e",
+    "microthesaurus": "100226",
+    "label": "social enterprise",
+    "definitionEn": "Operator in the social economy whose main objective is to have a social impact rather than make a profit for their owners or shareholders."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/820",
+    "microthesaurus": "100227",
+    "label": "European undertaking",
+    "definitionEn": "Contractual partnership between the European Commission and the private sector."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1178",
+    "microthesaurus": "100227",
+    "label": "large business",
+    "definitionEn": "Used for enterprises with 250 or more persons employed."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2358",
+    "microthesaurus": "100227",
+    "label": "small business",
+    "definitionEn": "Used for enterprises with 1-49 persons employed."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6755",
+    "microthesaurus": "100227",
+    "label": "start-up",
+    "definitionEn": "Company initiated by individual founders or entrepreneurs to search for a repeatable and scalable business model."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6756",
+    "microthesaurus": "100227",
+    "label": "micro-enterprise",
+    "definitionEn": "Enterprise with fewer than 10 employees."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2016",
+    "microthesaurus": "100227",
+    "label": "medium-sized business",
+    "definitionEn": "Used for enterprises with 50-249 persons employed."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6754",
+    "microthesaurus": "100227",
+    "label": "reintegration enterprise",
+    "definitionEn": "A manufacturing or service business set up specifically to facilitate the reintegration of unemployed people through the exercise of an economic activity."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/22808",
+    "microthesaurus": "100227",
+    "label": "scale-up company",
+    "definitionEn": "enterprise which has made the transition from start-up to growth stage"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_505c95bd",
+    "microthesaurus": "100229",
+    "label": "community resilience",
+    "definitionEn": "Capacity of a system, community or society potentially exposed to hazards to cope with external stress and disturbances from social, political or environmental change, by resisting or learning from past disasters for a better future protection and risk reduction in order to reach and maintain an acceptable level of functioning and structure."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/7926",
+    "microthesaurus": "100229",
+    "label": "intellectual capital",
+    "definitionEn": "totality of the intellectual resources and skills available for a business activity including worker competencies, intellectual property and customer satisfaction"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/174",
+    "microthesaurus": "100229",
+    "label": "management audit",
+    "definitionEn": "Systematic evaluation of management methods by teams from either within or outside the organisation."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4360",
+    "microthesaurus": "100229",
+    "label": "management information system",
+    "definitionEn": "System in which defined data are collected, processed and communicated to assist those responsible for the use of resources."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6064",
+    "microthesaurus": "100229",
+    "label": "audit",
+    "definitionEn": "A methodical examination and review carried out to ascertain the general situation of a company or to assess whether a particular activity conforms with legal provisions or the rules of good management."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4286",
+    "microthesaurus": "100229",
+    "label": "minimum stock",
+    "definitionEn": "Lowest level which stocks of any item should be allowed to reach in the course of normal business."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3443",
+    "microthesaurus": "100229",
+    "label": "reserves",
+    "definitionEn": "Amounts set aside by a business in anticipation of future liabilities."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_03f9a8ac",
+    "microthesaurus": "100229",
+    "label": "performance measurement",
+    "definitionEn": "Regular measurement of outcomes and results, which generates reliable data on the effectiveness and efficiency of an individual, a group, an organization, a system or a program."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6910",
+    "microthesaurus": "100229",
+    "label": "knowledge management",
+    "definitionEn": "Knowledge management involves the identification and analysis of available and required knowledge assets and knowledge asset related processes, and the subsequent planning and control of actions to develop both the assets and the processes so as to fulfil organisational objectives."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5480",
+    "microthesaurus": "100229",
+    "label": "quality control circle",
+    "definitionEn": "A group of workers, performing similar work and trained to identify and solve problems, who volunteer to make recommendations relating to the improvement of productivity, quality, work morale, etc. in an undertaking."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_406ad4cc",
+    "microthesaurus": "100229",
+    "label": "risk management",
+    "definitionEn": "Coordinated activity to direct and control an organisation with regard to risk."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/96965",
+    "microthesaurus": "100229",
+    "label": "holistic approach",
+    "definitionEn": "method which takes account of all relevant factors to produce the best possible result"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_5b447e3a",
+    "microthesaurus": "100229",
+    "label": "crisis management",
+    "definitionEn": "Discipline incorporating managerial, organisational and technical facilities to assist in managing the return to normal life in the case of a major incident as quickly and swiftly as possible."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_4b8a95a7",
+    "microthesaurus": "100229",
+    "label": "business continuity",
+    "definitionEn": "ability of an organisation to continue to function even after a disastrous event"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_0e4239f5",
+    "microthesaurus": "100229",
+    "label": "financial audit",
+    "definitionEn": "An independent assessment, resulting in a 'reasonable assurance' opinion, of whether an entity's reported financial condition, results and use of resources are presented fairly in accordance with the financial reporting framework."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_441fb0c4",
+    "microthesaurus": "100229",
+    "label": "compliance audit",
+    "definitionEn": "Compliance audit deals with the degree to which the audited entity follows rules, laws and regulation, policies, established codes or agreed terms and conditions, etc."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_b3d1a308",
+    "microthesaurus": "100229",
+    "label": "performance audit",
+    "definitionEn": "An independent examination of the efficiency and effectiveness of government undertakings, programmes or organisations, with due regard to economy and aimed at leading to improvements."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1634",
+    "microthesaurus": "100232",
+    "label": "free movement of workers",
+    "definitionEn": "A fundamental aspect of the free movement of persons within the European Union. This concept implies the abolition of discrimination based on nationality as regards employment, wages and other working conditions, as well as the right to social, economic and cultural integration of the migrant worker and his/her family in the host State."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/7212",
+    "microthesaurus": "100232",
+    "label": "writing skills",
+    "definitionEn": "Use for the drafting of administrative documents."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3552",
+    "microthesaurus": "100232",
+    "label": "teleworking",
+    "definitionEn": "Work carried out at a distance using telecommunication services or computers."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1074",
+    "microthesaurus": "100232",
+    "label": "vocational training",
+    "definitionEn": "Activities which aim at providing the skills, knowledge and aptitudes required for employment in a particular occupation (or a group of related occupations) in any field of economic activity."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3527",
+    "microthesaurus": "100232",
+    "label": "temporary employment",
+    "definitionEn": "Work which requires the recruitment of a person for a fixed length of time."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4029",
+    "microthesaurus": "100232",
+    "label": "job security",
+    "definitionEn": "A work contract which guarantees a long period of employment."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6099",
+    "microthesaurus": "100232",
+    "label": "recognition of vocational training qualifications",
+    "definitionEn": "Mutual recognition of certificates and other documents confirming completion of vocational training."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/8549",
+    "microthesaurus": "100232",
+    "label": "European Globalisation Adjustment Fund",
+    "definitionEn": "The EGF aims to help workers made redundant as a result of changing global trade patterns to find another job as quickly as possible."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1073",
+    "microthesaurus": "100232",
+    "label": "in-service training",
+    "definitionEn": "Training paid for and given during active work periods."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3520",
+    "microthesaurus": "100232",
+    "label": "job sharing",
+    "definitionEn": "System in which an employee agrees to work fewer hours, resulting in a reduction of salary, in order to permit an unemployed person to work."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4548",
+    "microthesaurus": "100232",
+    "label": "part-time employment",
+    "definitionEn": "Employment with monthly working hours which are shorter than those normally worked by full-time employees."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4549",
+    "microthesaurus": "100232",
+    "label": "moonlighting",
+    "definitionEn": "The holding of an employment over and above the basic job, usually in breach of rules laid down by law."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6345",
+    "microthesaurus": "100232",
+    "label": "continuing vocational training",
+    "definitionEn": "Term used in a general sense to designate any vocational training undertaken by a worker throughout his working life."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2904",
+    "microthesaurus": "100232",
+    "label": "vocational retraining",
+    "definitionEn": "Training aimed at providing the skills, knowledge and aptitudes required for carrying out a task which is different from the previous one."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3516",
+    "microthesaurus": "100232",
+    "label": "reintegration into working life",
+    "definitionEn": "Return to the job market after a long period of absence due to maternity leave, children's education, military service, imprisonment, etc."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5975",
+    "microthesaurus": "100232",
+    "label": "cyclical unemployment",
+    "definitionEn": "Unemployment due to variations in the business cycle."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3532",
+    "microthesaurus": "100232",
+    "label": "updating of skills",
+    "definitionEn": "Training provided for those workers no longer familiar with technical progress in order to update their skills."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5940",
+    "microthesaurus": "100232",
+    "label": "non-standard employment",
+    "definitionEn": "Work which is other than full-time and permanent, including part-time, evening and weekend work, fixed-term work, teleworking and outwork."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2284",
+    "microthesaurus": "100232",
+    "label": "apprenticeship",
+    "definitionEn": "A period of long-term training substantially carried out within an undertaking and regulated by statutory law or custom according to a contract which imposes mutual obligations on the trainee and the employer."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/731",
+    "microthesaurus": "100232",
+    "label": "designated employment",
+    "definitionEn": "Principle by which certain types of occupation are specially designated for the handicapped and must be reserved for them."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5941",
+    "microthesaurus": "100232",
+    "label": "seasonal employment",
+    "definitionEn": "Work that, because of its nature or of factors peculiar to the industry in which it is performed, is available, at approximately the same time or times every year, for part or parts only of the year. This situation occurs particularly in agriculture and tourism."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2427",
+    "microthesaurus": "100232",
+    "label": "full employment",
+    "definitionEn": "Characteristic of a country or region where all job-seekers are provided with work."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5981",
+    "microthesaurus": "100232",
+    "label": "structural unemployment",
+    "definitionEn": "Unemployment resulting from changes in the structure of the economy, technical progress, re-siting of industries or changes in the composition of the work force."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/7949",
+    "microthesaurus": "100232",
+    "label": "outplacement",
+    "definitionEn": "Measures taken by an employer to help employees threatened with redundancy to find new jobs in other companies."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6718",
+    "microthesaurus": "100232",
+    "label": "casual employment",
+    "definitionEn": "Occasional or irregular work during peak periods or when other employees are absent."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5976",
+    "microthesaurus": "100232",
+    "label": "hidden unemployment",
+    "definitionEn": "The situation of a person who cannot be considered as unemployed since he is not looking for work. He is therefore no longer counted as part of the labour force."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5980",
+    "microthesaurus": "100232",
+    "label": "seasonal unemployment",
+    "definitionEn": "Employment rate variations linked to the time of year."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_090e8e94",
+    "microthesaurus": "100232",
+    "label": "language skills",
+    "definitionEn": "Skills combining knowledge and understanding with practice in language use, generally consisting of listening, speaking, reading and writing."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_6659516b",
+    "microthesaurus": "100232",
+    "label": "micro-credential",
+    "definitionEn": "qualification evidencing learning outcomes acquired through a short, transparently-assessed course or module"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3540",
+    "microthesaurus": "100233",
+    "label": "expatriate worker",
+    "definitionEn": "Term solely concerning workers posted abroad in accordance with company policy."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3854",
+    "microthesaurus": "100233",
+    "label": "wage earner",
+    "definitionEn": "A person who works for a public or private employer and receives wages, salaries, room and board or other compensation for his/her efforts."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2552",
+    "microthesaurus": "100233",
+    "label": "persons in work",
+    "definitionEn": "All persons in active employment, discounting the unemployed."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2550",
+    "microthesaurus": "100233",
+    "label": "working population",
+    "definitionEn": "All persons already gainfully employed or who declare themselves to be seeking employment."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2868",
+    "microthesaurus": "100233",
+    "label": "professional qualifications",
+    "definitionEn": "The particular knowledge and skills required of a person in order to carry out his job."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6353",
+    "microthesaurus": "100233",
+    "label": "labour shortage",
+    "definitionEn": "Situation where the number of job-seekers is inferior to the demand."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4556",
+    "microthesaurus": "100233",
+    "label": "clandestine worker",
+    "definitionEn": "Worker who carries out a remunerated activity in violation of the law."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3325",
+    "microthesaurus": "100233",
+    "label": "job mobility",
+    "definitionEn": "Ability of an individual to change his/her position or rank within a profession or to change occupation."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1946",
+    "microthesaurus": "100233",
+    "label": "labour mobility",
+    "definitionEn": "Refers to the ability of individual workers to move around within the labour market. Not to be confused with free movement of workers."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_9eb9cbaa",
+    "microthesaurus": "100233",
+    "label": "posted worker",
+    "definitionEn": "An employee who is sent by their employer to carry out a service in another EU Member State on a temporary basis. Posted workers remain employed by the sending company and covered by the social security of their home country."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6350",
+    "microthesaurus": "100233",
+    "label": "labour flexibility",
+    "definitionEn": "The relaxation of labour regulations, which are considered to be one of the main impediments to growth and job creation. Includes flexibility regarding wages, working hours, the organisation of work and also the use of manpower through flexible job and location practices."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4851",
+    "microthesaurus": "100233",
+    "label": "manpower needs",
+    "definitionEn": "General demand for labour or demand in particular industries, sectors or economies."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6351",
+    "microthesaurus": "100233",
+    "label": "skill obsolescence",
+    "definitionEn": "Professional qualifications which no longer meet the demand or which are no longer valid, owing to technological change, for example. This situation can be remedied through vocational retraining."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6745",
+    "microthesaurus": "100233",
+    "label": "working poor",
+    "definitionEn": "The working poor are households with an income below the poverty line."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_a9a17fe5",
+    "microthesaurus": "100233",
+    "label": "labour economics",
+    "definitionEn": "The aspects of economics concerned with the supply and demand for labour."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6717",
+    "microthesaurus": "100233",
+    "label": "assisting spouse",
+    "definitionEn": "spouse of people who are engaged in work, usually of a self-employed or independent nature, but not necessarily receiving direct remuneration for it and often not entitled to social protection benefits"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5612",
+    "microthesaurus": "100234",
+    "label": "protective equipment",
+    "definitionEn": "Use for a worker's personal protective equipment and for safety devices on machines and equipment."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4543",
+    "microthesaurus": "100234",
+    "label": "work",
+    "definitionEn": "Only to be used for documents of a very general nature, otherwise choose a more specific descriptor."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1334",
+    "microthesaurus": "100234",
+    "label": "incapacity for work",
+    "definitionEn": "Disability due to an occupational accident or disease."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/82",
+    "microthesaurus": "100234",
+    "label": "working conditions",
+    "definitionEn": "Physical, social and managerial factors affecting a worker's job."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6273",
+    "microthesaurus": "100234",
+    "label": "special leave",
+    "definitionEn": "Leave, other than annual leave, granted for family reasons, change of residence, training, etc."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2857",
+    "microthesaurus": "100234",
+    "label": "occupational psychology",
+    "definitionEn": "The branch of psychology concerned with the working environment and personnel management."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/855",
+    "microthesaurus": "100234",
+    "label": "ergonomics",
+    "definitionEn": "The study of the relationship between workers and their environment, especially the equipment they use."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_e4f135ba",
+    "microthesaurus": "100234",
+    "label": "harassment at work",
+    "definitionEn": "Occurs when one or more worker or manager are repeatedly and deliberately abused, threatened and/or humiliated in circumstances relating to work."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6356",
+    "microthesaurus": "100235",
+    "label": "reassignment",
+    "definitionEn": "giving an employee a different job or position within the same company or organisation"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/166",
+    "microthesaurus": "100235",
+    "label": "work contract",
+    "definitionEn": "Contract between an employer and an individual employee."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6357",
+    "microthesaurus": "100235",
+    "label": "demotion",
+    "definitionEn": "The lowering in rank or position of a person, especially transferral to a poorer job."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/62714",
+    "microthesaurus": "100235",
+    "label": "coaching in the workplace",
+    "definitionEn": "continuous two-way feedback between the employee and the coach with the intention to work on areas for improvement and reinforce strengths to sustain the progress of the employee's performance"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/53220",
+    "microthesaurus": "100235",
+    "label": "staff relocation",
+    "definitionEn": "transfer of staff and their work activities to another office, building or site, usually involving the physical move of workplaces, equipment and records"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6355",
+    "microthesaurus": "100235",
+    "label": "head-hunting",
+    "definitionEn": "The recruitment by various methods of employees from one company to another, often rival, company."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6359",
+    "microthesaurus": "100198",
+    "label": "non-participating country (euro area)",
+    "definitionEn": "EU Member State which has not yet adopted euro as its single currency, either intentionally or because it does not yet meet the required convergence criteria"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/587",
+    "microthesaurus": "100198",
+    "label": "special drawing rights",
+    "definitionEn": "international reserve asset created by the IMF to supplement other reserve assets that are periodically allocated to IMF members in proportion to their respective quotas"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/665",
+    "microthesaurus": "100198",
+    "label": "euro",
+    "definitionEn": "Single European currency introduced in January 1999, the name of which was decided on at the Madrid European Council in December 1995. To be used instead of the generic term 'ecu' after 01.01.1999."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6151",
+    "microthesaurus": "100198",
+    "label": "euro area",
+    "definitionEn": "geographical area and currency union of EU Member States that have adopted the euro as their single currency"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3225",
+    "microthesaurus": "100198",
+    "label": "monetary crisis",
+    "definitionEn": "situation where a severe disruption in monetary stability occurs, leading to economic challenges"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4370",
+    "microthesaurus": "100198",
+    "label": "European Monetary System",
+    "definitionEn": "The European Monetary System, abbreviated as EMS, was an exchange rate regime set up in 1979 (and which ended in 1999) to foster closer monetary policy co-operation between the central banks of the Member States of the European Economic Community (EEC). The objective of the EMS was to promote monetary stability in Europe. The European Monetary System was built on the concept of stable but adjustable exchange rates defined according to the..."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4371",
+    "microthesaurus": "100198",
+    "label": "international monetary system",
+    "definitionEn": "framework for international exchange rates and financial stability"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4671",
+    "microthesaurus": "100198",
+    "label": "balance of payments",
+    "definitionEn": "statistical system through which economic transactions occurring during specific time periods between an economy and the rest of the world can be summarised in a systematic way"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6333",
+    "microthesaurus": "100198",
+    "label": "Ecu",
+    "definitionEn": "basket currency made up of the sum of fixed amounts of 12 of the then 15 currencies of EU Member States, with its value calculated as a weighted average of its component currencies"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/219",
+    "microthesaurus": "100198",
+    "label": "monetary cooperation",
+    "definitionEn": "collaboration between countries to align monetary policies and goals"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1466",
+    "microthesaurus": "100198",
+    "label": "monetary integration",
+    "definitionEn": "process of unifying monetary policies and currencies among different jurisdictions"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3186",
+    "microthesaurus": "100198",
+    "label": "financial agreement",
+    "definitionEn": "contract outlining terms and conditions of financial arrangements between parties"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3239",
+    "microthesaurus": "100198",
+    "label": "monetary relations",
+    "definitionEn": "interactions or connections involving financial systems and currency exchanges between countries or entities"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/973",
+    "microthesaurus": "100198",
+    "label": "European Monetary Cooperation Fund",
+    "definitionEn": "former european community which aims to increase cooperation between Member States working towards Economic and Monetary Union"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1016",
+    "microthesaurus": "100198",
+    "label": "international finance",
+    "definitionEn": "study and management of financial interactions among countries"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/423",
+    "microthesaurus": "100198",
+    "label": "external debt",
+    "definitionEn": "Public or private debt to foreign creditors."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6360",
+    "microthesaurus": "100198",
+    "label": "participating country (euro area)",
+    "definitionEn": "EU Member State that has adopted the euro as its single currency"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1300",
+    "microthesaurus": "100198",
+    "label": "debt reduction",
+    "definitionEn": "process of decreasing outstanding financial obligations"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/8429",
+    "microthesaurus": "100198",
+    "label": "Euro Group (euro area)",
+    "definitionEn": "informal gathering of the Ministers of Economic Affairs and Finance of the euro area EU Member States, at which they discuss issues connected with their shared responsibilities in respect of the single currency"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6334",
+    "microthesaurus": "100198",
+    "label": "Euribor",
+    "definitionEn": "Interbank interest rates calculated with the assistance of the European System Central Bank (ESCB)."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4798",
+    "microthesaurus": "100198",
+    "label": "currency area",
+    "definitionEn": "geographical area where a specific currency circulates and is legal tender"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1816",
+    "microthesaurus": "100198",
+    "label": "fluctuation margin",
+    "definitionEn": "The band within which the value of a currency may fluctuate on either side of the central rate."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1850",
+    "microthesaurus": "100198",
+    "label": "exchange-rate mechanism",
+    "definitionEn": "framework for exchange rate policy cooperation between the Eurosystem and EU Member States without the euro, involving voluntary participation, central exchange rates with fluctuation bands, automatic and unlimited foreign exchange intervention, and short-term financing, potential suspension if conflicting with price stability objectives"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6055",
+    "microthesaurus": "100198",
+    "label": "Monetary Committee (EU)",
+    "definitionEn": "committee set up by the EEC Treaty to promote coordination of the policies of Member States to the full extent needed for the functioning of the internal market"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1970",
+    "microthesaurus": "100198",
+    "label": "reserve currency",
+    "definitionEn": "Currency which countries are willing to hold as part of their foreign-exchange reserves."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1973",
+    "microthesaurus": "100198",
+    "label": "international currency",
+    "definitionEn": "monetary unit used for international trade and financial transactions"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4344",
+    "microthesaurus": "100198",
+    "label": "monetary agreement",
+    "definitionEn": "arrangement involving the regulation or management of currency exchange or financial transactions between entities or nations"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/882",
+    "microthesaurus": "100198",
+    "label": "gold standard",
+    "definitionEn": "International monetary system in which each unit of currency is worth a fixed amount of gold."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5729",
+    "microthesaurus": "100198",
+    "label": "EMS exchange-rate mechanism",
+    "definitionEn": "exchange rate and intervention mechanism of the European Monetary System defining participating currencies' central rates against the ECU establishing bilateral central rates with permitted fluctuations, adjustable by mutual agreement"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/10407",
+    "microthesaurus": "100198",
+    "label": "digital euro",
+    "definitionEn": "digital form of the single currency being developed by the European Central Bank and the national central banks of the euro area"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2225",
+    "microthesaurus": "100198",
+    "label": "basket of currencies",
+    "definitionEn": "group of selected currencies used to establish a value for some other unit of currency"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/300",
+    "microthesaurus": "100198",
+    "label": "international credit",
+    "definitionEn": "cross-border financial agreement allowing borrowing and lending of funds between countries"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/880",
+    "microthesaurus": "100198",
+    "label": "gold-exchange standard",
+    "definitionEn": "International monetary system, elaborating on the pure gold standard, in which gold is an international currency alongside one or more key currencies, convertibility into gold being limited to key currencies."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1677",
+    "microthesaurus": "100198",
+    "label": "international liquidity",
+    "definitionEn": "availability of liquid assets in global markets facilitating international transactions"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4394",
+    "microthesaurus": "100198",
+    "label": "central rate",
+    "definitionEn": "The official exchange rate of ERM II member currencies vis-à-vis the euro, around which the ERM II fluctuation margins are defined."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1351",
+    "microthesaurus": "100198",
+    "label": "divergence indicator",
+    "definitionEn": "Measure of the extent to which a currency in the EMS deviates from its central rate against the ECU."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_062f6587",
+    "microthesaurus": "100198",
+    "label": "European Stability Mechanism",
+    "definitionEn": "The European Stability Mechanism is the permanent crisis resolution mechanism for the countries of the euro area. The ESM issues debt instruments in order to finance loans and other forms of financial assistance to euro area Members States."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_42832883",
+    "microthesaurus": "100198",
+    "label": "cash changeover",
+    "definitionEn": "Change from one currency to another for cash payments."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_5673e35a",
+    "microthesaurus": "100198",
+    "label": "monetary income",
+    "definitionEn": "Income accruing to the National Central Banks in the performance of the monetary policy function."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5883",
+    "microthesaurus": "100199",
+    "label": "European System of Central Banks",
+    "definitionEn": "central banking system that comprises the ECB and the national central banks of all EU Member States"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5943",
+    "microthesaurus": "100199",
+    "label": "third stage of EMU",
+    "definitionEn": "irrevocable fixing of exchange rates, transfer of monetary competence to the ECB and the introduction of the euro"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6335",
+    "microthesaurus": "100199",
+    "label": "conversion rate",
+    "definitionEn": "Rate of parity between the euro and national currencies joining the euro zone. Fixed and irrevocable since 01.01.1999."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_9a1bc51d",
+    "microthesaurus": "100199",
+    "label": "European Semester",
+    "definitionEn": "A 6-month cycle of EU-wide economic policy coordination conducted by the European Commission, which reviews the budget and structural policies of the EU Member States and offers each a set of specific recommendations."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1969",
+    "microthesaurus": "100199",
+    "label": "money",
+    "definitionEn": "asset widely accepted as medium of exchange, existing in forms such as coins, banknotes, electronic units or short-term deposits, performing functions as unit of account, means of payment and store of value, with central banks ensuring optimal performance through price stability maintenance"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1971",
+    "microthesaurus": "100199",
+    "label": "electronic money",
+    "definitionEn": "monetary value, represented by a claim on the issuer, which is stored on an electronic device, issued upon receipt of funds in an amount not less in value than the monetary value received and accepted as a means of payment by undertakings other than the issuer"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1974",
+    "microthesaurus": "100199",
+    "label": "national currency",
+    "definitionEn": "legal tender issued by a nation's central bank or monetary authority"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2510",
+    "microthesaurus": "100199",
+    "label": "monetary policy",
+    "definitionEn": "action undertaken by a central bank using the instruments at its disposal in order to achieve its objectives"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/433",
+    "microthesaurus": "100199",
+    "label": "foreign currency",
+    "definitionEn": "currency other than the domestic currency"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4390",
+    "microthesaurus": "100199",
+    "label": "exchange rate",
+    "definitionEn": "relative value at which currencies of different countries are exchanged, determined by market supply and demand or official fixing"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4602",
+    "microthesaurus": "100199",
+    "label": "Economic and Monetary Union",
+    "definitionEn": "outcome of the process laid down in the Treaty establishing the European Community for harmonisation by EU Member States of economic and monetary policies and for introduction of the euro"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4763",
+    "microthesaurus": "100199",
+    "label": "central bank",
+    "definitionEn": "institution which - by way of a legal act - has been given responsibility for conducting the monetary policy for a specific area"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6212",
+    "microthesaurus": "100199",
+    "label": "stability pact",
+    "definitionEn": "set of EU regulations and resolutions governing budgetary and economic policy surveillance, including deficit limits and medium-term budgetary objectives for member states"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/178",
+    "microthesaurus": "100199",
+    "label": "liquidity control",
+    "definitionEn": "central bank management of money supply and short-term interest rates through open market operations, reserve requirements and standing facilities to maintain financial system stability and achieve monetary policy objectives"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2365",
+    "microthesaurus": "100199",
+    "label": "petrodollar",
+    "definitionEn": "US dollars earned by countries through the sale of oil"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4731",
+    "microthesaurus": "100199",
+    "label": "credit transfer",
+    "definitionEn": "set of procedures enabling transfer of value by crediting a payee's user account, carried out through one or more payment transactions from a payer's user account by the payment service provider holding or administering that account, on the payer's instruction"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5917",
+    "microthesaurus": "100199",
+    "label": "multilateral surveillance",
+    "definitionEn": "monitoring of economic developments in Member States and the EU as a whole carried out by the Council in order to ensure closer coordination of economic policies and sustained convergence of the economic performances of the Member States"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5963",
+    "microthesaurus": "100199",
+    "label": "cheque",
+    "definitionEn": "written order from one party (the drawer) to another (the drawee; normally a credit institution) requiring the drawee to pay a specified sum on demand to the drawer or a third party specified by the drawer"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1676",
+    "microthesaurus": "100199",
+    "label": "money-market liquidity",
+    "definitionEn": "Means of payment readily available without the need to move funds."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/426",
+    "microthesaurus": "100199",
+    "label": "devaluation",
+    "definitionEn": "deliberate reduction in the official exchange rate of a fixed-rate currency to address balance of payments deficit or improve export competitiveness"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1809",
+    "microthesaurus": "100199",
+    "label": "money market",
+    "definitionEn": "A market in short-term financial claims, e.g. bills of exchange, Treasury bills, interbank money and discount house deposits."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1799",
+    "microthesaurus": "100199",
+    "label": "foreign exchange market",
+    "definitionEn": "The place where national and foreign currencies are traded."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1808",
+    "microthesaurus": "100199",
+    "label": "open market",
+    "definitionEn": "central bank-initiated financial market operations categorised by purpose, regularity and procedure into main refinancing, longer-term refinancing, fine-tuning and structural operations, employing instruments such as reverse transactions, debt certificates, outright transactions, foreign exchange swaps and fixed-term deposits"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1825",
+    "microthesaurus": "100199",
+    "label": "money supply",
+    "definitionEn": "All means of payment which can be used in a given country."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1972",
+    "microthesaurus": "100199",
+    "label": "paper money",
+    "definitionEn": "legal tender in the form of banknotes"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4393",
+    "microthesaurus": "100199",
+    "label": "floating rate",
+    "definitionEn": "interest rate or exchange rate that varies with market conditions, an index, or a reference rate rather than being fixed by authorities"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4463",
+    "microthesaurus": "100199",
+    "label": "negotiable instrument",
+    "definitionEn": "written financial instrument representing an order or promise to pay a specified sum, transferable between parties and used for trade or credit purposes"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5584",
+    "microthesaurus": "100199",
+    "label": "second stage of EMU",
+    "definitionEn": "establishment of the European Monetary Institute (EMI) followed by preparations for introduction of the euro, avoidance of excessive deficits and enhanced convergence of policies (to ensure stable prices and sound public finances)"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5804",
+    "microthesaurus": "100199",
+    "label": "first stage of EMU",
+    "definitionEn": "removal of barriers to free movement of capital within the EU, better coordination of economic policies and closer cooperation between central banks"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1975",
+    "microthesaurus": "100199",
+    "label": "deposit money",
+    "definitionEn": "funds held in bank accounts, readily available for transactions"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/901",
+    "microthesaurus": "100199",
+    "label": "Eurocurrency",
+    "definitionEn": "National currency held by foreign companies or banks and traded on the international money market."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2960",
+    "microthesaurus": "100199",
+    "label": "revaluation",
+    "definitionEn": "deliberate upward adjustment of a fixed exchange rate currency's value to address balance of payments surplus"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_6cfce4be",
+    "microthesaurus": "100199",
+    "label": "economic governance (EU)",
+    "definitionEn": "A system of institutions and procedures established with a view to achieving Union objectives in the economic field, more specifically the coordination of economic policies to promote economic and social progress for the EU and its citizens."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_d1f03d01",
+    "microthesaurus": "100199",
+    "label": "Eurosystem",
+    "definitionEn": "The Eurosystem consists of the European Central Bank and the national central banks of the Member States whose common currency is the euro."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/902",
+    "microthesaurus": "100199",
+    "label": "Eurodollar",
+    "definitionEn": "Dollars which are held by banks or companies outside the United States and traded on the international money market."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_2d0e694e",
+    "microthesaurus": "100199",
+    "label": "Economic and Financial Committee",
+    "definitionEn": "Consultative body set up on 1 January 1998 under Article 134 of the Treaty on the Functioning of the European Union (TFEU), which contributes to the preparation of the work of the Ecofin Council."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_c565cff5",
+    "microthesaurus": "100199",
+    "label": "EU banking union",
+    "definitionEn": "EU-level banking supervision and resolution system that consists of an integrated financial framework with a single rulebook, a single supervisory mechanism, common deposit protection and a single bank resolution mechanism."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_2ffe4574",
+    "microthesaurus": "100199",
+    "label": "virtual currency",
+    "definitionEn": "Digital representation of value, not issued by a central bank, credit institution or e-money institution, which in some circumstances can be used as an alternative to money."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_20fde7af",
+    "microthesaurus": "100199",
+    "label": "interbank market",
+    "definitionEn": "The market for short-term lending between banks, usually involving the trading of funds with a maturity of between one day (overnight or even shorter) and one year."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1130",
+    "microthesaurus": "100200",
+    "label": "credit guarantee",
+    "definitionEn": "Arrangement insuring a creditor against default by a debtor."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1476",
+    "microthesaurus": "100200",
+    "label": "interest",
+    "definitionEn": "ratio, usually expressed as a percentage per annum, of the amount that a debtor has to pay to the creditor over a given period of time to the amount of the principal of the loan, deposit or debt security"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3248",
+    "microthesaurus": "100200",
+    "label": "electronic banking",
+    "definitionEn": "internet-based system allowing customers to conduct financial transactions on a secure website operated by their bank"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3263",
+    "microthesaurus": "100200",
+    "label": "redemption",
+    "definitionEn": "repayment of financial instruments such as shares, stocks, debentures or bonds, typically at maturity, with specified repayment amount and potentially unspecified redemption date(s)"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4738",
+    "microthesaurus": "100200",
+    "label": "bank",
+    "definitionEn": "financial institution accepting deposits and providing short-term loans, facilitating payments, and offering diversified financial services to individuals, companies and organisations"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/8469",
+    "microthesaurus": "100200",
+    "label": "financial services",
+    "definitionEn": "banking, credit, insurance, personal pension, investment or payment-related service"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3246",
+    "microthesaurus": "100200",
+    "label": "credit institution",
+    "definitionEn": "institution that is either an undertaking whose business is to receive deposits or other repayable funds from the public and to grant credit for its own account, or an undertaking or any other legal person, which issues means of payment in the form of electronic money"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2606",
+    "microthesaurus": "100200",
+    "label": "loan",
+    "definitionEn": "agreement in which a lender provides an agreed sum of money to a borrower for a specified period, with the borrower obliged to repay that amount within the agreed timeframe"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/285",
+    "microthesaurus": "100200",
+    "label": "credit",
+    "definitionEn": "commitment, made in advance by a given entity, to grant credit on demand to another entity subject to agreed terms"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4195",
+    "microthesaurus": "100200",
+    "label": "investment company",
+    "definitionEn": "An organisation formed for the purpose of pooling investors' funds to invest in a range of securities."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/521",
+    "microthesaurus": "100200",
+    "label": "law of banking",
+    "definitionEn": "legal framework governing institutions offering deposit, loan, and financial services"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/742",
+    "microthesaurus": "100200",
+    "label": "indebtedness",
+    "definitionEn": "state of owing money to lenders, characterised by the total amount of debt held"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4752",
+    "microthesaurus": "100200",
+    "label": "agricultural bank",
+    "definitionEn": "financial institution focused on providing financial services and support to the agricultural sector"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/289",
+    "microthesaurus": "100200",
+    "label": "consumer credit",
+    "definitionEn": "loans granted to households for personal use in the consumption of goods and services"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5089",
+    "microthesaurus": "100200",
+    "label": "savings bank",
+    "definitionEn": "financial institution specialising in accepting small-value deposits through savings accounts"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4815",
+    "microthesaurus": "100200",
+    "label": "public bank",
+    "definitionEn": "bank owned by a government entity, providing banking services to individuals and businesses"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/858",
+    "microthesaurus": "100200",
+    "label": "discounting",
+    "definitionEn": "Operation in which a negotiable instrument is purchased at a discount on its face value representing interest on the amount up to the maturity date."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4806",
+    "microthesaurus": "100200",
+    "label": "development bank",
+    "definitionEn": "financial institution dedicated to funding projects that promote economic development"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4774",
+    "microthesaurus": "100200",
+    "label": "commercial bank",
+    "definitionEn": "privately owned financial institution offering diverse services including current accounts, deposits, currency exchange, loans, securities trading, insurance, and pension schemes to both public and corporate clients"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4795",
+    "microthesaurus": "100200",
+    "label": "investment bank",
+    "definitionEn": "financial establishment that assists companies and governments in raising financial capital by underwriting or acting as the client's agent in the issuance of securities"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/736",
+    "microthesaurus": "100200",
+    "label": "borrowing",
+    "definitionEn": "act or process by which an entity obtains financial resources through loans or other credit instruments to fulfill specific needs or mandates"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_d6e0eb67",
+    "microthesaurus": "100200",
+    "label": "bank resolution",
+    "definitionEn": "Restructuring of a bank by a resolution authority through the use of resolution tools in order to safeguard public interests."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_dcc650ef",
+    "microthesaurus": "100200",
+    "label": "alternative investment",
+    "definitionEn": "Directive 2011/61/EU on Alternative Investment Fund Managers"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4814",
+    "microthesaurus": "100200",
+    "label": "private bank",
+    "definitionEn": "bank providing personalised financial and banking services to high-net-worth individuals"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4118",
+    "microthesaurus": "100200",
+    "label": "post office financial services",
+    "definitionEn": "banking and financial operations provided by an institution traditionally responsible for postal services"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/230",
+    "microthesaurus": "100200",
+    "label": "credit union",
+    "definitionEn": "cooperative financial institution owned and controlled by its members, offering banking services"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4784",
+    "microthesaurus": "100200",
+    "label": "cooperative bank",
+    "definitionEn": "financial institution governed by both banking and cooperative laws, operating as a universal bank to serve primarily its member-owners and clients with diverse financial products, specialising in savings collection and lending to private customers and small/medium enterprises"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5090",
+    "microthesaurus": "100200",
+    "label": "mortgage bank",
+    "definitionEn": "financial institution specialising in originating and/or servicing mortgage loans"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_7f2d2214",
+    "microthesaurus": "100200",
+    "label": "UCITS fund",
+    "definitionEn": "An investment fund regulated at European level in accordance with the UCITS Directive (85/611/EEC). Once registered in any EU Member State, a UCITS fund can be freely marketed across the EU."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3247",
+    "microthesaurus": "100200",
+    "label": "finance house",
+    "definitionEn": "institution specialising in providing loans and credit facilities"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_9ffe3bdc",
+    "microthesaurus": "100200",
+    "label": "hedge funds",
+    "definitionEn": "investment fund engaging in speculative market positions, including short-selling strategies, to profit from price movements in shares or currencies"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2959",
+    "microthesaurus": "100200",
+    "label": "rediscounting",
+    "definitionEn": "Operation in which a central bank discounts a bill presented by another bank which has already discounted it."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_dd52c1e9",
+    "microthesaurus": "100200",
+    "label": "pension fund",
+    "definitionEn": "A provision or similar funds set aside by non-financial corporations to pay for their employees' pensions."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2371",
+    "microthesaurus": "100200",
+    "label": "arbitrage",
+    "definitionEn": "Dealing in commodities, currencies or securities in two or more markets so as to take advantage of any differences in the prices quoted."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_14d71455",
+    "microthesaurus": "100200",
+    "label": "private equity",
+    "definitionEn": "Provision of equity capital by financial investors to non-quoted companies with high growth potential."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_ee45cd99",
+    "microthesaurus": "100200",
+    "label": "sovereign wealth fund",
+    "definitionEn": "State-owned investment vehicles, which manage a diversified portfolio of domestic and international financial assets."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/297",
+    "microthesaurus": "100200",
+    "label": "documentary credit",
+    "definitionEn": "Credit opened with a bank to guarantee payment for goods on presentation of certain documents."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5465",
+    "microthesaurus": "100201",
+    "label": "money laundering",
+    "definitionEn": "Use for assets derived from an illicit activity, such as drug trafficking."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3235",
+    "microthesaurus": "100201",
+    "label": "outflow of capital",
+    "definitionEn": "Flow of liquid assets abroad."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1459",
+    "microthesaurus": "100201",
+    "label": "financial instrument",
+    "definitionEn": "tradable security or contract representing a claim on an obligor, including shares, bonds, loans, and money market instruments"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1787",
+    "microthesaurus": "100201",
+    "label": "futures market",
+    "definitionEn": "Market in contracts to buy or sell goods or securities at a future date at a price agreed when the contract is made."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1804",
+    "microthesaurus": "100201",
+    "label": "financial market",
+    "definitionEn": "The place where transferable securities, mostly shares and bonds, are issued and traded."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2386",
+    "microthesaurus": "100201",
+    "label": "investment transaction",
+    "definitionEn": "process involving the purchase or sale of financial securities or other assets in a financial market"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4263",
+    "microthesaurus": "100201",
+    "label": "financial statistics",
+    "definitionEn": "statistics on direct financial market transactions and indirect intermediation activities performed by financial corporations"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4491",
+    "microthesaurus": "100201",
+    "label": "financial transaction",
+    "definitionEn": "exchange or transfer of financial assets, including the buying or selling of goods, services, or securities"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/560",
+    "microthesaurus": "100201",
+    "label": "financial legislation",
+    "definitionEn": "laws and regulations governing the financial industry"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1630",
+    "microthesaurus": "100201",
+    "label": "free movement of capital",
+    "definitionEn": "fundamental EU economic principle ensuring unrestricted capital transfers and investments across member states as one of the four pillars of the single market"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5156",
+    "microthesaurus": "100201",
+    "label": "capital market",
+    "definitionEn": "market facilitating long-term capital raising for industry, government and local authorities through private investors, institutional funds and banks, with stock exchanges providing secondary trading for issued securities"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5157",
+    "microthesaurus": "100201",
+    "label": "venture capital",
+    "definitionEn": "A subset of a private equity that refers to equity investments made for the launch, early development (seed and start-up), or expansion of a business."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1485",
+    "microthesaurus": "100201",
+    "label": "financial intervention",
+    "definitionEn": "actions taken by public authorities to influence financial markets or institutions to achieve economic stability"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4187",
+    "microthesaurus": "100201",
+    "label": "financial situation",
+    "definitionEn": "current state of financial affairs of an individual or organisation"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4642",
+    "microthesaurus": "100201",
+    "label": "market capitalisation",
+    "definitionEn": "Total value at current market prices of all the issued shares of a company or of the shares of all the companies listed on a market."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/262",
+    "microthesaurus": "100201",
+    "label": "price of securities",
+    "definitionEn": "monetary value for which a security can be bought or sold in the financial market"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3236",
+    "microthesaurus": "100201",
+    "label": "transfer pricing",
+    "definitionEn": "Method used by companies to export capital by charging their subsidiaries greatly increased prices for products supplied by the parent company."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2787",
+    "microthesaurus": "100201",
+    "label": "financial occupation",
+    "definitionEn": "professional roles and activities within the financial sector, encompassing various specialised fields"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/294",
+    "microthesaurus": "100201",
+    "label": "swap arrangement",
+    "definitionEn": "A swap is a derivatives contract for the exchange of assets (interest rates, foreign exchange, credit, equities and commodities) according to a prearranged formula."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4749",
+    "microthesaurus": "100201",
+    "label": "trading volume",
+    "definitionEn": "quantity of securities or contracts traded during a specific period"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_3e6af2e7",
+    "microthesaurus": "100201",
+    "label": "financial stability",
+    "definitionEn": "The condition in which the financial system - comprising financial intermediaries, markets and market infrastructures - is capable of withstanding shocks and the unravelling of financial imbalances, thereby mitigating the likelihood of disruptions in the financial intermediation process which are severe enough to significantly impair the allocation of savings to profitable investment opportunities."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_834b57c4",
+    "microthesaurus": "100201",
+    "label": "shadow banking",
+    "definitionEn": "A system of credit intermediation that involves entities and activities outside the regular banking system."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1790",
+    "microthesaurus": "100201",
+    "label": "spot market",
+    "definitionEn": "Market in which goods are sold for immediate delivery."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_a3b85311",
+    "microthesaurus": "100201",
+    "label": "European Systemic Risk Board",
+    "definitionEn": "The ESRB is part of the European System of Financial Supervision (ESFS) and is responsible for the macro-prudential oversight of the EU financial system in order to contribute to the prevention or mitigation of systemic risks to financial stability in the Union."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_dcf3f7c0",
+    "microthesaurus": "100201",
+    "label": "financial risk",
+    "definitionEn": "The risk that an organisation will not be able to meet its monetary commitments, notably any debt-related payments."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_8f89faac",
+    "microthesaurus": "100201",
+    "label": "financial supervision",
+    "definitionEn": "regulatory oversight aimed at ensuring stability, transparency, and integrity in financial markets and institutions"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_18180cde",
+    "microthesaurus": "100201",
+    "label": "option contract",
+    "definitionEn": "An option is a financial instrument that gives the owner the right, but not the obligation, to buy or sell specific assets (e.g. a bond or a stock) at a predetermined price (the strike or exercise price) at or up to a certain future date (the exercise or maturity date)."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_a18525ab",
+    "microthesaurus": "100201",
+    "label": "financial derivative",
+    "definitionEn": "A financial contract whose value depends on the value of one or more underlying reference assets, rates or indices, on a measure of economic value or on factual events."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_e749c083",
+    "microthesaurus": "100201",
+    "label": "payment system",
+    "definitionEn": "This term has two meanings. In some cases, it refers to the set of instruments, banking procedures and interbank funds transfer systems which facilitate the circulation of money in a country or in a currency area. In most cases the expression is used as a synonym of 'funds transfer system'."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/91023",
+    "microthesaurus": "100201",
+    "label": "financial incentive",
+    "definitionEn": "money or benefit that a person, company or organisation offers to encourage certain behaviours or actions that may not otherwise have occurred"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_6fb74d78",
+    "microthesaurus": "100201",
+    "label": "financial stress test",
+    "definitionEn": "risk management and supervisory tool used by financial institutions, micro-prudential and macro-prudential supervisors to explore vulnerabilities and assess the resilience of financial institutions (e.g. banks, insurers) and whole systems (e.g. the banking sector, the insurance sector) to severe but plausible external shocks"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_f007e95f",
+    "microthesaurus": "100201",
+    "label": "capital markets union",
+    "definitionEn": "EU action plan aimed at mobilising capital for supporting Europe's businesses."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1488",
+    "microthesaurus": "100202",
+    "label": "investment",
+    "definitionEn": "economic activity involving deferred consumption to enhance future output, encompassing tangible and intangible assets"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1495",
+    "microthesaurus": "100202",
+    "label": "private investment",
+    "definitionEn": "allocation of personal or corporate resources to achieve financial returns"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2798",
+    "microthesaurus": "100202",
+    "label": "investment project",
+    "definitionEn": "structured plan or initiative involving the allocation of resources to achieve specific investment objectives"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6025",
+    "microthesaurus": "100202",
+    "label": "co-financing",
+    "definitionEn": "investment or funding arrangement where multiple parties contribute financial resources to a single project"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1492",
+    "microthesaurus": "100202",
+    "label": "foreign investment",
+    "definitionEn": "Inward investment from another country."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2394",
+    "microthesaurus": "100202",
+    "label": "financing plan",
+    "definitionEn": "structured approach outlining the means and sources of financial resources allocation"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6902",
+    "microthesaurus": "100202",
+    "label": "early-stage capital",
+    "definitionEn": "Money used for the initial investment in a project or startup company, for proof-of-concept, market research, or initial product development."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1489",
+    "microthesaurus": "100202",
+    "label": "investment abroad",
+    "definitionEn": "Outward investment in another country."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1491",
+    "microthesaurus": "100202",
+    "label": "direct investment",
+    "definitionEn": "cross-border investment associated with a resident in one economy having control or a significant degree of influence on the management of an enterprise that is resident in another economy"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1496",
+    "microthesaurus": "100202",
+    "label": "public investment",
+    "definitionEn": "allocation of government resources to projects intended to generate public goods or economic growth"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1952",
+    "microthesaurus": "100202",
+    "label": "financing method",
+    "definitionEn": "strategies or approaches for securing monetary resources"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3674",
+    "microthesaurus": "100202",
+    "label": "investment income",
+    "definitionEn": "earnings or returns generated from investments, such as interest, dividends, or capital gains"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1497",
+    "microthesaurus": "100202",
+    "label": "regional investment",
+    "definitionEn": "allocation of resources focused on specific geographic areas to stimulate local economic development"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3148",
+    "microthesaurus": "100202",
+    "label": "regulation of investments",
+    "definitionEn": "legal frameworks or policies governing the management and operation of investments"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1002",
+    "microthesaurus": "100202",
+    "label": "long-term financing",
+    "definitionEn": "financial strategy involving funds obtained for a period usually exceeding one year"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1001",
+    "microthesaurus": "100202",
+    "label": "short-term financing",
+    "definitionEn": "financial strategy involving funds obtained for a period typically less than one year"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1007",
+    "microthesaurus": "100202",
+    "label": "supplementary financing",
+    "definitionEn": "additional financial resources beyond primary funding sources"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1003",
+    "microthesaurus": "100202",
+    "label": "medium-term financing",
+    "definitionEn": "financial strategy involving funds obtained for a period typically between one and five years"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1494",
+    "microthesaurus": "100202",
+    "label": "international investment",
+    "definitionEn": "allocation of funds across international borders with the aim of generating returns"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_f9c004eb",
+    "microthesaurus": "100202",
+    "label": "project funding",
+    "definitionEn": "means by which the funds required to undertake a project, programme or portfolio is secured and then made available as required"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4226",
+    "microthesaurus": "100202",
+    "label": "self-financing",
+    "definitionEn": "use of personal or internally generated funds to support financial needs"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_fd5273d6",
+    "microthesaurus": "100202",
+    "label": "call for proposals",
+    "definitionEn": "request for submission of proposals whereby a national or international entity announces to the public its intention to provide, under the conditions established in the relevant documentation of the request, financial contributions to projects submitted to it within a given deadline, in order to achieve clearly defined objectives"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_10aa91c7",
+    "microthesaurus": "100202",
+    "label": "Islamic finance",
+    "definitionEn": "A financial system managing money in accordance with the Islamic law."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_39d242fc",
+    "microthesaurus": "100202",
+    "label": "crowdfunding",
+    "definitionEn": "An emerging alternative form of financing that connects those who can give, lend or invest money directly with those who need financing for a specific project. It usually refers to public online calls to contribute finance to specific projects."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_537931f1",
+    "microthesaurus": "100202",
+    "label": "sustainable finance",
+    "definitionEn": "mobilisation of finance to integrate environmental, social and governance criteria into business or investment decisions, leading to sustainable growth and the transition to a climate-neutral economy"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_859ae4e1",
+    "microthesaurus": "100202",
+    "label": "financial literacy",
+    "definitionEn": "Financial literacy is the understanding of various financial areas including topics related to managing personal finance, money, borrowing, investing."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3244",
+    "microthesaurus": "100203",
+    "label": "co-insurance",
+    "definitionEn": "Joint coverage of a large risk by a number of insurers under a single contract, each insurer being liable for a portion of any claims."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3151",
+    "microthesaurus": "100203",
+    "label": "insurance",
+    "definitionEn": "financial arrangement providing compensation or protection against specified risks in exchange for regular premium payments"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/34",
+    "microthesaurus": "100203",
+    "label": "insurance company",
+    "definitionEn": "financial institution providing coverage against specific losses in exchange for premiums"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3590",
+    "microthesaurus": "100203",
+    "label": "insurance occupation",
+    "definitionEn": "party that has an obligation under an insurance contract to compensate a policyholder if an insured event occurs."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2906",
+    "microthesaurus": "100203",
+    "label": "reinsurance",
+    "definitionEn": "Arrangement under which an insurer passes on to other parties all or part of a risk he has assumed; this is not double insurance but a means of spreading large risks."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/58",
+    "microthesaurus": "100204",
+    "label": "public accounting",
+    "definitionEn": "The set of procedures governing the financial implementation and the recording of State and local-authority transactions."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1018",
+    "microthesaurus": "100204",
+    "label": "public finance",
+    "definitionEn": "study of government revenue generation (taxation), expenditure on goods/services, transfer payments, property income, borrowing, debt management, and intergovernmental financial relations"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/424",
+    "microthesaurus": "100204",
+    "label": "public debt",
+    "definitionEn": "Liabilities of central government and other public bodies to individual creditors."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5050",
+    "microthesaurus": "100204",
+    "label": "budget",
+    "definitionEn": "annual financial plan detailing projected expenditures and expected revenue, primarily tax income for governments"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2319",
+    "microthesaurus": "100204",
+    "label": "financial equalisation",
+    "definitionEn": "A systematic process of financial transfers directed towards the equalisation of the budget capacity or economic performance of different levels of federal governments."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3119",
+    "microthesaurus": "100204",
+    "label": "financial regulation",
+    "definitionEn": "legislative framework overseeing the operations of financial institutions and markets to ensure stability and compliance"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3254",
+    "microthesaurus": "100204",
+    "label": "general budget",
+    "definitionEn": "comprehensive financial statement outlining total expenditure and revenue for a governmental or organisational entity"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6340",
+    "microthesaurus": "100204",
+    "label": "stability programme",
+    "definitionEn": "medium-term government plans and assumptions provided by euro area countries regarding the development of key economic variables to achieve a budgetary position close to balance or in surplus as referred to in the Stability and Growth Pact, including measures for fiscal consolidation and underlying economic scenarios, updated annually and examined by the European Commission and the Economic and Financial Committee (EFC)"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4282",
+    "microthesaurus": "100204",
+    "label": "financial autonomy",
+    "definitionEn": "capacity of an entity to independently manage its financial resources without external control"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5021",
+    "microthesaurus": "100204",
+    "label": "treasury bill",
+    "definitionEn": "An exchequer bill payable at short notice."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5062",
+    "microthesaurus": "100204",
+    "label": "inclusion in the budget",
+    "definitionEn": "Incorporation into the budget of particular items of revenue and expenditure."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1682",
+    "microthesaurus": "100204",
+    "label": "redemption of public debt",
+    "definitionEn": "Repaying of a debt at a fixed rate or by annual instalments."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2403",
+    "microthesaurus": "100204",
+    "label": "financial planning",
+    "definitionEn": "The activity of making decisions about how a public organisation should manage their financial arrangements."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2067",
+    "microthesaurus": "100204",
+    "label": "budgetary classification",
+    "definitionEn": "systematic categorisation of budget components to facilitate financial planning, analysis, and reporting"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4241",
+    "microthesaurus": "100204",
+    "label": "budgetary specification",
+    "definitionEn": "Principle under which appropriations must be used for the specific purpose laid down in the budget."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3256",
+    "microthesaurus": "100204",
+    "label": "regional finances",
+    "definitionEn": "management of economic resources and expenditures within a defined geographical area or region"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/7384",
+    "microthesaurus": "100204",
+    "label": "regional budget",
+    "definitionEn": "fiscal plan covering projected financial activities for a specific administrative region within broader governmental systems"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1824",
+    "microthesaurus": "100204",
+    "label": "budget volume",
+    "definitionEn": "total amount of money encompassed within a financial plan or budget"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4132",
+    "microthesaurus": "100204",
+    "label": "subsidiary budget",
+    "definitionEn": "Budgets annexed to the general budget for certain public bodies (e.g. Post Office) which are not independent legal entities but have a degree of financial autonomy."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/173",
+    "microthesaurus": "100205",
+    "label": "budgetary control",
+    "definitionEn": "process of preparing budgets for the future period, comparing the standards set by the budget with the actual performance, looking out the reasons for the differences in performance, and taking corrective actions."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/189",
+    "microthesaurus": "100205",
+    "label": "financial control",
+    "definitionEn": "measures and practices employed to manage and safeguard organisational financial resources"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3253",
+    "microthesaurus": "100205",
+    "label": "budget appropriation",
+    "definitionEn": "designation of funds within a budget for specific purposes and departments"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/341",
+    "microthesaurus": "100205",
+    "label": "budgetary discharge",
+    "definitionEn": "formal release or approval of accounts, signifying the completion of budgetary obligations"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3558",
+    "microthesaurus": "100205",
+    "label": "budgetary resources",
+    "definitionEn": "financial allocations available for expenditure within a prescribed fiscal plan"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/403",
+    "microthesaurus": "100205",
+    "label": "public expenditure",
+    "definitionEn": "non-financial transactions of the general government sector that decrease net lending or increase net borrowing, as defined in the ESA 2010, thereby reducing the sector's net worth"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/929",
+    "microthesaurus": "100205",
+    "label": "implementation of the budget",
+    "definitionEn": "execution of financial plans and allocations as per budgetary stipulations"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2615",
+    "microthesaurus": "100205",
+    "label": "budget estimate",
+    "definitionEn": "calculated projection of anticipated revenue and spending within a budgeting period"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/296",
+    "microthesaurus": "100205",
+    "label": "payment appropriation",
+    "definitionEn": "allocation of funds intended for disbursement in line with authorised spending"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3350",
+    "microthesaurus": "100205",
+    "label": "carry-over of appropriations",
+    "definitionEn": "transfer of allocated funds from one fiscal period to another"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2698",
+    "microthesaurus": "100205",
+    "label": "budgetary procedure",
+    "definitionEn": "structured sequence of steps governing the creation, approval, and implementation of a budget"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/917",
+    "microthesaurus": "100205",
+    "label": "budgetary assessment",
+    "definitionEn": "evaluation of a budget's effectiveness, efficiency, and alignment with fiscal objectives"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5061",
+    "microthesaurus": "100205",
+    "label": "supplementary budget",
+    "definitionEn": "additional fiscal plan introduced to finance unforeseen expenses or augment existing allocations"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/875",
+    "microthesaurus": "100205",
+    "label": "drawing up of the budget",
+    "definitionEn": "process of preparing and assembling a detailed financial plan for a specific period"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/144",
+    "microthesaurus": "100205",
+    "label": "adoption of the budget",
+    "definitionEn": "formal approval of a proposed budget by a legislative body or governing authority"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1012",
+    "microthesaurus": "100205",
+    "label": "budget financing",
+    "definitionEn": "method or process of securing funds necessary to sustain budgetary activities"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2799",
+    "microthesaurus": "100205",
+    "label": "draft budget",
+    "definitionEn": "initial version of a financial plan outlining proposed revenues and expenditures for consideration"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4301",
+    "microthesaurus": "100205",
+    "label": "budget authorisation",
+    "definitionEn": "official consent granting permission to allocate and spend funds according to a budget plan"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3182",
+    "microthesaurus": "100205",
+    "label": "rejection of the budget",
+    "definitionEn": "formal refusal by a legislative body to approve or accept a proposed financial plan"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4391",
+    "microthesaurus": "100205",
+    "label": "preliminary draft budget",
+    "definitionEn": "early formulation of a budgetary proposal subject to further development and adjustment"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4383",
+    "microthesaurus": "100205",
+    "label": "advance",
+    "definitionEn": "provision of funds prior to the occurrence of the related expenditure or earnings"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/6028",
+    "microthesaurus": "100205",
+    "label": "budgetary cooperation",
+    "definitionEn": "collaborative efforts among stakeholders to manage, plan, and implement budgetary policies and decisions"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3554",
+    "microthesaurus": "100205",
+    "label": "additional resources",
+    "definitionEn": "supplementary funding or assets that augment existing allocations"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1015",
+    "microthesaurus": "100206",
+    "label": "excise duty",
+    "definitionEn": "Indirect tax imposed by the government on a product, principally those such as tobacco, petrol and alcoholic drinks."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1234",
+    "microthesaurus": "100206",
+    "label": "tax harmonisation",
+    "definitionEn": "process of aligning tax policies and rates across jurisdictions to reduce disparities"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1310",
+    "microthesaurus": "100206",
+    "label": "tax",
+    "definitionEn": "compulsory contribution to government revenue, levied on individuals or entities"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4585",
+    "microthesaurus": "100206",
+    "label": "VAT",
+    "definitionEn": "indirect tax applied as a percentage of value added on goods or services, collected from customers by sellers who remit the difference between collected VAT and VAT paid on inputs to the government"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1313",
+    "microthesaurus": "100206",
+    "label": "direct tax",
+    "definitionEn": "compulsory, unrequited payments levied periodically by general government or other institutional units on income and wealth, including some periodic taxes not assessed on income or wealth, as defined in ESA 2010, which are not consolidated in government finance statistics and thus as both revenue and expenditure when paid between government entities"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1331",
+    "microthesaurus": "100206",
+    "label": "corporation tax",
+    "definitionEn": "tax on the net profits of companies and corporate entities"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4399",
+    "microthesaurus": "100206",
+    "label": "export tax",
+    "definitionEn": "tax on goods sent out of a country to foreign markets"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/924",
+    "microthesaurus": "100206",
+    "label": "tax avoidance",
+    "definitionEn": "Reduction or minimisation of tax liability by lawful means."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1327",
+    "microthesaurus": "100206",
+    "label": "tax on profits of self-employment",
+    "definitionEn": "levy on earnings generated by individuals working independently or running their own businesses"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/504",
+    "microthesaurus": "100206",
+    "label": "double taxation",
+    "definitionEn": "scenario where the same income or profit is taxed at two different levels, such as corporate and personal"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/935",
+    "microthesaurus": "100206",
+    "label": "tax exemption",
+    "definitionEn": "status allowing certain income or entities to be free from taxation"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1316",
+    "microthesaurus": "100206",
+    "label": "indirect tax",
+    "definitionEn": "compulsory, unrequited payments levied by general government on production, imports, employment, or asset ownership, as defined in ESA 2010, which are not consolidated thus recorded as both revenue and expenditure when paid between government entities"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1328",
+    "microthesaurus": "100206",
+    "label": "tax on investment income",
+    "definitionEn": "tax on earnings received from dividends, interest, and other finance-related sources"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4407",
+    "microthesaurus": "100206",
+    "label": "fuel tax",
+    "definitionEn": "tax imposed on the sale of petrol, diesel, and other fuel types"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4400",
+    "microthesaurus": "100206",
+    "label": "import tax",
+    "definitionEn": "tax imposed on goods brought into a country from abroad"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4401",
+    "microthesaurus": "100206",
+    "label": "stamp duty",
+    "definitionEn": "Tax on legal documents etc., the payment of which is certified by the attaching or impressing of official stamps."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1321",
+    "microthesaurus": "100206",
+    "label": "tax on consumption",
+    "definitionEn": "Tax on purchases of goods and services."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4392",
+    "microthesaurus": "100206",
+    "label": "VAT rate",
+    "definitionEn": "percentage applied to the value-added tax levied on goods and services"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4409",
+    "microthesaurus": "100206",
+    "label": "vehicle tax",
+    "definitionEn": "tax on the ownership or operation of motor vehicles"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1330",
+    "microthesaurus": "100206",
+    "label": "tax on employment income",
+    "definitionEn": "Paid by the employer as a proportion of the wages paid."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1326",
+    "microthesaurus": "100206",
+    "label": "tax on income",
+    "definitionEn": "Tax owed by physical persons on their total income, calculated by adding earned income and investment income."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4406",
+    "microthesaurus": "100206",
+    "label": "business tax",
+    "definitionEn": "Tax on the income or capital of corporations or analogous legal entities."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1312",
+    "microthesaurus": "100206",
+    "label": "personal income tax",
+    "definitionEn": "direct tax imposed on individual earnings"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1325",
+    "microthesaurus": "100206",
+    "label": "tax on capital",
+    "definitionEn": "levy on the value of financial and physical assets held by individuals or entities"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1314",
+    "microthesaurus": "100206",
+    "label": "property tax",
+    "definitionEn": "real estate-based levy assessed on land and buildings, paid by property owners"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/530",
+    "microthesaurus": "100206",
+    "label": "registration tax",
+    "definitionEn": "fee imposed on the formal recording of ownership, usually of property or vehicles"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_c586f36c",
+    "microthesaurus": "100206",
+    "label": "digital economy taxation",
+    "definitionEn": "Tax levied on digital economy firms."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2639",
+    "microthesaurus": "100207",
+    "label": "farm prices",
+    "definitionEn": "Prices fixed within the framework of the Common Agricultural Policy."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1025",
+    "microthesaurus": "100207",
+    "label": "fixing of prices",
+    "definitionEn": "establishment of specific prices, often regulated by authorities"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1354",
+    "microthesaurus": "100207",
+    "label": "price index",
+    "definitionEn": "Instrument for measuring the movement of prices."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2642",
+    "microthesaurus": "100207",
+    "label": "purchase price",
+    "definitionEn": "amount paid to acquire a product or service"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2670",
+    "microthesaurus": "100207",
+    "label": "price fixed in advance",
+    "definitionEn": "predetermined pricing established before transaction or market change"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2679",
+    "microthesaurus": "100207",
+    "label": "maximum price",
+    "definitionEn": "highest allowable price set by regulation or agreement"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2681",
+    "microthesaurus": "100207",
+    "label": "minimum price",
+    "definitionEn": "lowest allowable price set to protect producers or ensure market stability"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4623",
+    "microthesaurus": "100207",
+    "label": "price reduction",
+    "definitionEn": "downward adjustment of product or service costs"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2636",
+    "microthesaurus": "100207",
+    "label": "consumer price",
+    "definitionEn": "cost paid by end-users for goods and services"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2638",
+    "microthesaurus": "100207",
+    "label": "producer price",
+    "definitionEn": "amount received by sellers or manufacturers for their goods"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2656",
+    "microthesaurus": "100207",
+    "label": "market prices",
+    "definitionEn": "price quoted for gold, foreign exchange or securities instruments, typically excluding accrued or rebate interest, on organised or-organised markets"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2674",
+    "microthesaurus": "100207",
+    "label": "guaranteed price",
+    "definitionEn": "assured pricing provided under specific agreement or contract terms"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4248",
+    "microthesaurus": "100207",
+    "label": "price stability",
+    "definitionEn": "Eurosystem's primary objective of maintaining 2% medium-term inflation, with equal undesirability of deviations above or below this symmetric target"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4818",
+    "microthesaurus": "100207",
+    "label": "price list",
+    "definitionEn": "catalogue of current prices for goods or services"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2632",
+    "microthesaurus": "100207",
+    "label": "prices",
+    "definitionEn": "monetary values assigned to goods or services"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1348",
+    "microthesaurus": "100207",
+    "label": "price indexing",
+    "definitionEn": "adjustment of prices in line with a reference index to account for inflation"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4146",
+    "microthesaurus": "100207",
+    "label": "price increase",
+    "definitionEn": "upward adjustment of product or service costs"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/460",
+    "microthesaurus": "100207",
+    "label": "price disparity",
+    "definitionEn": "difference in prices for similar goods or services across markets or regions"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2676",
+    "microthesaurus": "100207",
+    "label": "target price",
+    "definitionEn": "predetermined cost aimed to guide pricing strategies or achieve a specific financial goal within market operations"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4235",
+    "microthesaurus": "100207",
+    "label": "price support",
+    "definitionEn": "government measures to maintain prices at a desired level, often in agriculture"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3272",
+    "microthesaurus": "100207",
+    "label": "price of agricultural produce",
+    "definitionEn": "Use for national agricultural prices. Within the framework of the CAP use farm prices."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2652",
+    "microthesaurus": "100207",
+    "label": "retail price",
+    "definitionEn": "Use in opposition to wholesale price, otherwise use consumer price."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2685",
+    "microthesaurus": "100207",
+    "label": "reduced price",
+    "definitionEn": "lower cost offered, often temporarily or under special conditions"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2640",
+    "microthesaurus": "100207",
+    "label": "food price",
+    "definitionEn": "cost of consumable goods within grocery and retail markets"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1039",
+    "microthesaurus": "100207",
+    "label": "price fluctuation",
+    "definitionEn": "changes in prices over time due to varying market conditions"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/233",
+    "microthesaurus": "100207",
+    "label": "publishing of prices",
+    "definitionEn": "public dissemination of product or service costs"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2675",
+    "microthesaurus": "100207",
+    "label": "imposed price",
+    "definitionEn": "Price fixed by the State."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5155",
+    "microthesaurus": "100207",
+    "label": "harmonisation of prices",
+    "definitionEn": "aligning prices across different areas to reduce discrepancies"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4329",
+    "microthesaurus": "100207",
+    "label": "additional duty",
+    "definitionEn": "supplementary tax or levy applied on top of existing costs"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3268",
+    "microthesaurus": "100207",
+    "label": "unit price",
+    "definitionEn": "cost per individual item or unit of measure"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1072",
+    "microthesaurus": "100207",
+    "label": "price formation",
+    "definitionEn": "process of establishing prices based on factors like supply, demand, and cost"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/188",
+    "microthesaurus": "100207",
+    "label": "price control",
+    "definitionEn": "regulatory intervention to limit or adjust prices within an economy"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/2683",
+    "microthesaurus": "100207",
+    "label": "average price",
+    "definitionEn": "calculated mean of prices over a set period or across a market"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3152",
+    "microthesaurus": "100207",
+    "label": "price regulations",
+    "definitionEn": "rules governing how prices can be set, changed, and applied"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5011",
+    "microthesaurus": "100207",
+    "label": "price freeze",
+    "definitionEn": "temporary prohibition on price increases to stabilise markets"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4397",
+    "microthesaurus": "100207",
+    "label": "assessment of prices",
+    "definitionEn": "evaluation of price levels in relation to market, cost, or economic conditions"
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/4675",
+    "microthesaurus": "100230",
+    "label": "auditing",
+    "definitionEn": "The concept has been replaced by \"audit\" (4675)."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/3446",
+    "microthesaurus": "100230",
+    "label": "provision",
+    "definitionEn": "Sum set aside in the accounts to provide for certain anticipated losses or expenditure."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/62",
+    "microthesaurus": "100230",
+    "label": "consolidated account",
+    "definitionEn": "Financial statement combining the accounts of two or more companies in a group."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/55",
+    "microthesaurus": "100230",
+    "label": "financial accounting",
+    "definitionEn": "The annual financial statements shall constitute a composite whole and shall for all undertakings comprise, as a minimum, the balance sheet, the profit and loss account and the notes to the financial statements."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1083",
+    "microthesaurus": "100230",
+    "label": "overheads",
+    "definitionEn": "Expenses incurred by a business other than direct manufacturing costs."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/5270",
+    "microthesaurus": "100230",
+    "label": "cash flow",
+    "definitionEn": "A company's gross cash flow is its net profit before charging depreciation. The net cash flow consists of retained profits plus depreciation."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/1057",
+    "microthesaurus": "100230",
+    "label": "working capital",
+    "definitionEn": "The excess of current assets over current liabilities, representing the funds available for financing business activities."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_fa8f51b0",
+    "microthesaurus": "100230",
+    "label": "intangible asset",
+    "definitionEn": "Non-physical assets of an enterprise such as patents, trademarks, copyrights, establishment expenses and goodwill."
+  },
+  {
+    "uri": "http://eurovoc.europa.eu/c_6dcd8600",
+    "microthesaurus": "100230",
+    "label": "International Accounting Standards",
+    "definitionEn": "set of internationally-agreed principles and procedures relating to the way that companies present their accounts"
+  }
+]
