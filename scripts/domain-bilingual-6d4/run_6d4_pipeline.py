@@ -209,13 +209,11 @@ class DomainBilingualLookup:
 
 
 def load_model_batch_translations(domain_id: str) -> dict[str, dict[str, Any]]:
-    """Loads any completed LLM-translated TSV/JSONL batches for this domain (plus _shared polysemy overrides)."""
+    """Loads any completed LLM-translated TSV/JSONL batches for this domain, followed by _shared review resolutions and polysemy overrides."""
     out: dict[str, dict[str, Any]] = {}
-    dirs = [MODEL_BATCHES_DIR / "_shared", MODEL_BATCHES_DIR / domain_id]
-    for dom_dir in dirs:
-        if not dom_dir.exists():
-            continue
-        for p in sorted(dom_dir.glob("*.tsv")):
+
+    def ingest_file(p: Path, label_dir: str) -> None:
+        if p.suffix == ".tsv":
             for line in p.read_text(encoding="utf-8").splitlines():
                 if not line.strip() or line.startswith("#") or line.startswith("sense_id\t"):
                     continue
@@ -227,8 +225,8 @@ def load_model_batch_translations(domain_id: str) -> dict[str, dict[str, Any]]:
                 status = parts[2].strip() if len(parts) >= 3 and parts[2].strip() else "MODEL_TRANSLATED"
                 note = parts[3].strip() if len(parts) >= 4 else ""
                 if sid and vi:
-                    out[sid] = {"meaningVi": vi, "status": status, "note": note, "batchFile": f"{dom_dir.name}/{p.name}"}
-        for p in sorted(dom_dir.glob("*.jsonl")):
+                    out[sid] = {"meaningVi": vi, "status": status, "note": note, "batchFile": f"{label_dir}/{p.name}"}
+        elif p.suffix == ".jsonl":
             for obj in iter_jsonl(p):
                 sid = obj.get("senseId") or obj.get("id")
                 vi = clean_text(obj.get("meaningVi") or "")
@@ -237,8 +235,24 @@ def load_model_batch_translations(domain_id: str) -> dict[str, dict[str, Any]]:
                         "meaningVi": vi,
                         "status": obj.get("translationStatus") or "MODEL_TRANSLATED",
                         "note": obj.get("note") or "",
-                        "batchFile": f"{dom_dir.name}/{p.name}",
+                        "batchFile": f"{label_dir}/{p.name}",
                     }
+
+    shared_dir = MODEL_BATCHES_DIR / "_shared"
+    dom_dir = MODEL_BATCHES_DIR / domain_id
+    if shared_dir.exists():
+        for p in sorted(shared_dir.glob("*.jsonl")):
+            ingest_file(p, "_shared")
+        for p in sorted(shared_dir.glob("*.tsv")):
+            if p.name not in {"human_review_resolution.tsv", "polysemy_watch.tsv"}:
+                ingest_file(p, "_shared")
+    if dom_dir.exists():
+        for p in sorted(dom_dir.glob("*.tsv")) + sorted(dom_dir.glob("*.jsonl")):
+            ingest_file(p, domain_id)
+    for final_name in ("human_review_resolution.tsv", "polysemy_watch.tsv"):
+        fp = shared_dir / final_name
+        if fp.exists():
+            ingest_file(fp, "_shared")
     return out
 
 
@@ -283,6 +297,7 @@ def resolve_sense_translation(
                 "sourceRepo": "lookeng-6d4-context-llm",
                 "batchFile": m["batchFile"],
                 "qualityScore": 0.90 if st == "MODEL_TRANSLATED" else 0.72,
+                "reviewedFromHumanQueue": m["batchFile"].endswith("human_review_resolution.tsv"),
                 "reviewReasons": [m["note"]] if m["note"] else (["high_risk_domain_review"] if did in HIGH_RISK_DOMAINS and st == "HUMAN_REVIEW_REQUIRED" else []),
             }
             return vi, vm, False, st, prov
@@ -387,9 +402,13 @@ def resolve_sense_translation(
             continue
         if cpos != pos and not ({cpos, pos} <= {"noun", "proper_noun"}):
             continue
-        sim = 1.0 if normalize_cmp(cd_en) == d_cmp else jaccard(d_toks, tokenize(cd_en))
-        if sim < 0.55 or not is_valid_vi_translation(cm_vi, hw):
+        c_toks = tokenize(cd_en)
+        sim = 1.0 if normalize_cmp(cd_en) == d_cmp else jaccard(d_toks, c_toks)
+        ov = (len(d_toks & c_toks) / len(c_toks)) if len(c_toks) >= 3 else 0.0
+        aligned = sim >= 0.45 or (ov >= 0.78 and len(d_toks & c_toks) >= 3)
+        if not aligned or not is_valid_vi_translation(cm_vi, hw):
             continue
+        eff_sim = max(sim, round(ov, 3))
         if meth == "wiktionary":
             vm = [{
                 "text": cm_vi,
@@ -405,13 +424,13 @@ def resolve_sense_translation(
                 "sourceType": "core_definition_aligned_curated",
                 "sourceRepo": repo,
                 "sourceRecordId": rid,
-                "definitionSimilarity": round(sim, 3),
+                "definitionSimilarity": round(eff_sim, 3),
                 "license": "CC BY-SA 4.0",
                 "qualityScore": 0.94,
                 "reviewReasons": [],
             }
         elif meth == "llm" and best_llm_core is None:
-            best_llm_core = (sim, cm_vi, repo, rid, conf)
+            best_llm_core = (eff_sim, cm_vi, repo, rid, conf)
 
     # 4. Kaikki-VI strict domain-marker OR multiword POS-matched (never blindly apply to polysemy watch words!)
     dom_re = VI_MARKERS_BY_DOMAIN.get(did)

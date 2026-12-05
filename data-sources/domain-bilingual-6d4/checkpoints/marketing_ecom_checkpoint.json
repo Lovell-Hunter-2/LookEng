@@ -1,25 +1,25 @@
 {
   "domainId": "marketing_ecom",
-  "updatedAt": "2026-12-04T16:26:18Z",
+  "updatedAt": "2026-12-05T16:01:21Z",
   "lastBatchCompleted": 9,
   "entriesProcessed": 1074,
   "sensesProcessed": 1207,
   "statusCounts": {
-    "MODEL_TRANSLATED": 149,
+    "MODEL_TRANSLATED": 298,
     "SOURCE_VERIFIED": 95,
-    "HUMAN_REVIEW_REQUIRED": 5,
-    "PENDING": 958
+    "HUMAN_REVIEW_REQUIRED": 9,
+    "PENDING": 805
   },
   "sourceCounts": {
-    "llm_context_translation": 152,
+    "llm_context_translation": 302,
     "wikipedia_wikidata_verified": 49,
     "kaikki_vi_multiword_pos": 11,
     "upstream_6d2_6d3": 31,
     "core_definition_aligned_curated": 3,
-    "pending_translation": 958,
-    "core_definition_aligned_llm": 2,
+    "core_definition_aligned_llm": 5,
+    "pending_translation": 805,
     "skypedia_multiword_pos": 1
   },
-  "outputSha256": "f4081c079badc647baed17fcd4d70976fbfd1db196da2ca1b3c55369d5633193",
+  "outputSha256": "7bb7c91491243e197abdbabd0daf0aa1557477ef669aacf220d744be0479db2d",
   "completed": true
 }

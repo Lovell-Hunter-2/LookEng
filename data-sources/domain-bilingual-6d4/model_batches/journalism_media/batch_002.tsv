@@ -1,0 +1,151 @@
+sense_id	meaningVi	translationStatus	note
+6d3_sense:daec589f8f8c0f45	chất liệu thể hiện tác phẩm nghệ thuật / artMedium (vật liệu sáng tác như sơn dầu, màu nước, kỹ thuật số, tranh khắc gỗ)	MODEL_TRANSLATED	schema.org publishing/art
+6d3_sense:692bb89a9ed7bab9	loại hình nghệ thuật tạo hình / artform (như hội họa, vẽ, điêu khắc, nhiếp ảnh, nghệ thuật sắp đặt)	MODEL_TRANSLATED	schema.org publishing/art
+6d3_sense:c3dbbd9cfe17662f	bài báo / bài viết báo chí (tác phẩm báo chí như tin tức hoặc phóng sự điều tra đăng trên báo, tạp chí)	MODEL_TRANSLATED	schema.org news writing
+6d3_sense:6bc6c7010a1ec027	chuyên mục bài báo / articleSection (mục phân loại nội dung trên báo hoặc tạp chí như Thể thao, Đời sống)	MODEL_TRANSLATED	schema.org publishing
+6d3_sense:d1e7e448c3a8ebb2	mạng nơ-ron nhân tạo (mô hình tính toán học sâu mô phỏng cấu trúc mạng nơ-ron sinh học dùng nhận dạng mẫu)	MODEL_TRANSLATED	media studies/AI tech
+6d3_sense:8a6ffa46f9df8b2d	chuyển đổi ký tự sang chuẩn ASCII (lược giản văn bản Latinh mở rộng về bộ ký tự ASCII cơ bản)	MODEL_TRANSLATED	digital publishing verb
+6d3_sense:a137deeefe0db59b	thể thơ bốn âm bộ Asclepiad (câu thơ cổ điển gồm một spondee, hai choriambus và một iambus theo thi sĩ Asclepiades)	MODEL_TRANSLATED	classical prosody/journalism
+6d3_sense:3a360fe2a3d8fafc	bài kêu gọi công chúng cung cấp thông tin báo chí / AskPublicNewsArticle (bài báo mở lời kêu gọi bạn đọc đóng góp tư liệu, nhân chứng phục vụ điều tra)	MODEL_TRANSLATED	schema.org news writing
+6d3_sense:565c1e70c7505200	bài báo liên kết với đối tượng truyền thông / associatedArticle (bài viết tin tức gắn kèm với tệp ảnh, âm thanh hoặc video)	MODEL_TRANSLATED	schema.org publishing
+6d3_sense:7d37342987b40d9e	dòng tiêu đề phụ phía trên tít chính / kicker - astonisher (dòng chữ cỡ nhỏ đặt phía trên hoặc dưới tiêu đề chính bài báo, thường căn trái)	MODEL_TRANSLATED	newspaper editing
+6d3_sense:93496f103d6c7766	tít giật gân thu hút chú ý / đoạn mở đầu gây bất ngờ (tiêu đề hoặc đoạn sa-pô dùng phát biểu gây ngạc nhiên để lôi cuốn độc giả)	MODEL_TRANSLATED	journalism editing
+6d3_sense:24180e3ed2f59034	dấu chấm than trong nghề in báo / astonisher (ký hiệu dấu chấm cảm "!" trong thuật ngữ nhà in)	MODEL_TRANSLATED	printing/publishing slang
+6d3_sense:04936746007d316c	khoa học và công nghệ du hành vũ trụ (lạc miền hàng không vũ trụ trong media_studies)	HUMAN_REVIEW_REQUIRED	off_domain_aerospace_in_media_studies
+6d3_sense:2372d5638083e835	không chia thành khổ thơ (dạng thơ hoặc văn bản không tổ chức theo từng khổ stanza)	MODEL_TRANSLATED	textual form adj
+6d3_sense:3da50c3ce7bd33fa	tập bản đồ / át-lát đa phương tiện (ấn phẩm đóng tập hoặc tài liệu đa phương tiện chủ yếu gồm bản đồ kèm chú giải, số liệu và bảng tra)	MODEL_TRANSLATED	publishing/digital media
+6d3_sense:a29bffb5ce173f97	khúc ca chào bình minh / aubade (bài thơ hoặc bài hát gợi tả hoặc đón chào buổi sáng sớm)	MODEL_TRANSLATED	journalism/literary genre
+6d3_sense:0e91e280b187ca57	bài thơ hoặc ca khúc buổi bình minh / aubade (tác phẩm thơ nhạc về cảnh bình minh hoặc chia tay lúc rạng đông)	MODEL_TRANSLATED	publishing/literature
+6d3_sense:5c5b288e3a613a62	tài liệu nghe nhìn (tài liệu kết hợp đồng thời cả âm thanh và hình ảnh)	MODEL_TRANSLATED	media studies
+6d3_sense:a514a79fd75ae6c8	thuyết tác giả điện ảnh / auteurism (lý thuyết coi bộ phim hoặc tác phẩm truyền hình là sáng tác mang dấu ấn cá nhân của đạo diễn)	MODEL_TRANSLATED	film/broadcasting theory
+6d3_sense:1f0f501d3ac509dd	thuộc thuyết tác giả điện ảnh (liên quan đến hoặc mang đặc trưng của trường phái đề cao vai trò đạo diễn)	MODEL_TRANSLATED	film/broadcasting adj
+6d3_sense:a6914208821d1dec	người ủng hộ thuyết tác giả điện ảnh (người theo trường phái coi đạo diễn là tác giả chính của tác phẩm điện ảnh)	MODEL_TRANSLATED	film/broadcasting
+6d3_sense:9ced92fb30c1a187	người hoặc thiết bị xác thực (định nghĩa nguồn bị cắt cụt kết thúc bằng ", as.")	HUMAN_REVIEW_REQUIRED	incomplete truncated upstream definition
+6d3_sense:340c0cb9ae1737d2	giá trị pháp lý ấn bản chuẩn gốc / AuthoritativeLegalValue (trạng thái đặc biệt nhà xuất bản công vụ trao cho ấn bản luật chính thức gốc)	MODEL_TRANSLATED	schema.org legal publishing
+6d3_sense:1399a36607d07594	máy thu tín hiệu báo động tự động hàng hải (máy thu vô tuyến tự động trên tàu biển chuyên bắt tín hiệu cấp cứu)	MODEL_TRANSLATED	radio broadcasting
+6d3_sense:18eb3de2f38341a7	mạch thu vô tuyến tự dao động / autodyne (mạch điện tử cải thiện khuếch đại tín hiệu vô tuyến nhờ đèn audion)	MODEL_TRANSLATED	radio engineering
+6d3_sense:7c167f934b066106	bộ chuyển tiếp cuộc gọi vô tuyến - điện thoại / autopatch (thiết bị cho phép người dùng gọi điện thoại qua trạm lặp vô tuyến)	MODEL_TRANSLATED	radio broadcasting
+6d3_sense:79f8b40391bfe2c9	khung giờ hoặc gói quảng cáo còn trống / avail (vị trí hoặc gói thời lượng quảng cáo sẵn sàng bán trên sóng)	MODEL_TRANSLATED	broadcasting advertising
+6d3_sense:765ada8e99d7e091	thông báo tình trạng sẵn sàng nhận lịch quay / avail (thông báo không ràng buộc về thời gian rảnh của diễn viên hay nhân sự sản xuất)	MODEL_TRANSLATED	broadcasting production
+6d3_sense:0459e376f2c903a4	khoảng trống quảng cáo chào bán / avail (khung thời lượng hoặc gói vị trí quảng cáo còn trống)	MODEL_TRANSLATED	media studies advertising
+6d3_sense:1c3aaa621fc60819	lịch báo rảnh nhận việc sản xuất (thông báo không ràng buộc về khả năng sẵn sàng tham gia dự án truyền thông)	MODEL_TRANSLATED	media studies production
+6d3_sense:a7537f20e137c321	phim hạng B kinh phí thấp (tác phẩm điện ảnh ngân sách nhỏ, thường có chất lượng sản xuất hạn chế)	MODEL_TRANSLATED	cinema/broadcasting
+6d3_sense:b1d12063591fe247	tuyến truyện phụ / B-story (mạch cốt truyện phụ trong kịch bản phim hoặc chương trình truyền hình xoay quanh nhân vật phụ)	MODEL_TRANSLATED	broadcasting/screenwriting
+6d3_sense:dffb7032cd9165b9	vải lót thấm mực thừa trong máy in vải / back gray (tấm vải bông dày chạy lót dưới vải in để hứng phần mực thừa ngoài khổ in)	MODEL_TRANSLATED	printing/publishing
+6d3_sense:fc7cccddd26ba501	kỹ thuật phông chiếu hậu / back projection (kỹ thuật điện ảnh quay diễn viên trước màn chiếu phát sẵn bối cảnh chuyển động)	MODEL_TRANSLATED	cinematography/broadcasting
+6d3_sense:6b8034a273e3a30d	bài viết đăng trang bìa sau báo (bài báo được xuất bản ở trang cuối cùng của tờ báo)	MODEL_TRANSLATED	journalism
+6d3_sense:b0089b8adec73c85	kỹ thuật tính giờ đếm ngược kết thúc phát sóng / back-timing (cách tính ngược từ thời điểm kết thúc chương trình để bảo đảm phát sóng đúng giờ)	MODEL_TRANSLATED	broadcasting operations
+6d3_sense:1949384120f5e6a9	ban biên tập cấp cao tòa soạn / backbench (nhóm nhà báo chủ chốt cùng duyệt bài và quyết định bố cục, trọng tâm của tờ báo)	MODEL_TRANSLATED	newspaper editing
+6d3_sense:cb99ebbcd78a2708	thu thập và cung cấp thông tin bối cảnh (tìm hiểu và bổ sung tư liệu nền cho một bản tin hoặc chuyên đề báo chí)	MODEL_TRANSLATED	journalism verb
+6d3_sense:4e94ae5faa7878d7	bài báo giải thích bối cảnh chuyên sâu / BackgroundNewsArticle (bài viết cung cấp bối cảnh lịch sử, định nghĩa và chi tiết nền về một chủ đề thời sự)	MODEL_TRANSLATED	schema.org news writing
+6d3_sense:4eaddfce396c1717	đường truyền tín hiệu gốc về đài / backhaul (nội dung chương trình thô truyền điểm-điểm về đài phát thanh hoặc truyền hình để biên tập hoàn thiện)	MODEL_TRANSLATED	broadcasting engineering
+6d3_sense:d0c7a93d42030537	cú máy quay từ phía sau chủ thể (góc quay lấy hình từ đằng sau nhân vật hoặc đối tượng)	MODEL_TRANSLATED	camerawork/broadcasting
+6d3_sense:7fecebf9a6cfe174	hậu trường tác nghiệp bài báo / backstory (tóm tắt quá trình phóng sự, phương pháp phỏng vấn và nguồn dữ liệu tạo nên bài báo)	MODEL_TRANSLATED	schema.org journalism
+6d3_sense:a78b23994bfcb5ec	tục tĩu / thô bỉ / báng bổ (có nội dung dâm ô, khiếm nhã hoặc xúc phạm trong biên tập xuất bản)	MODEL_TRANSLATED	journalism/editorial adj
+6d3_sense:167c899eec74d2b2	thô tục / dung tục trong ấn phẩm (mang tính dâm ô, thô lỗ hoặc báng bổ)	MODEL_TRANSLATED	publishing adj
+6d3_sense:206b31e46b61d088	phản cảm / thô tục trong truyền thông (mang nội dung khiếm nhã, tục tĩu hoặc báng bổ)	MODEL_TRANSLATED	media studies adj
+6d3_sense:742382d77869061b	thể thơ ballade cổ điển (bài thơ gồm các khổ bảy hoặc tám dòng kết thúc bằng điệp khúc chung và đoạn kết ngắn)	MODEL_TRANSLATED	literary journalism/poetry
+6d3_sense:2b650d86e5a1c5c9	tay cầm con lăn bôi mực in thủ công (cán cầm của bóng thấm mực thợ in truyền thống)	MODEL_TRANSLATED	printing history
+6d3_sense:e958964afb2c68a3	núm tinh chỉnh trải rộng băng tần radio (cơ chế điều chỉnh trên máy thu sóng ngắn trải các đài của một băng tần rộng hết mặt số)	MODEL_TRANSLATED	radio broadcasting
+6d3_sense:9777a48490469235	bàn xếp chữ của thợ in (loại bàn chuyên dụng dùng trong xưởng in truyền thống)	MODEL_TRANSLATED	printing/publishing
+6d3_sense:716fb83e0aef3bf6	bàn nghiệp vụ của thợ in (bàn dùng trong công đoạn sắp chữ và in ấn)	MODEL_TRANSLATED	print media
+6d3_sense:b76ad7c18725ebc8	măng-sét / tên tờ báo trên trang nhất (tiêu đề chính thức của tờ báo in nổi bật trên trang nhất)	MODEL_TRANSLATED	publishing/newspaper design
+6d3_sense:4d53db7d716d0413	trình bày thành tít lớn chạy ngang trang / banner (đưa nội dung lên làm tiêu đề lớn băng ngang cột báo)	MODEL_TRANSLATED	editing verb
+6d3_sense:9864846e1a98380c	ký hiệu gạch đứng hoặc gạch ngang trong chế bản (các nét vạch dấu câu hoặc dấu phụ như dấu sổ dọc ⟨|⟩, gạch phân số hay gạch ngang chữ)	MODEL_TRANSLATED	typography/publishing
+6d3_sense:c52ca0b16bc1935d	dấu gạch chế bản trong ký tự in (các nét gạch như dấu sổ đứng, gạch phân số hoặc gạch xuyên chữ trong hệ thống ký hiệu in)	MODEL_TRANSLATED	typography/media studies
+6d3_sense:7f643e72da2228c6	dấu thanh huyền Hy Lạp cổ / baria (dấu phụ đặt trên nguyên âm Hy Lạp cổ biểu thị cao độ bình thường hoặc thấp)	MODEL_TRANSLATED	orthography/editing
+6d3_sense:7b091d6b674a8b90	cánh cửa chắn sáng đèn trường quay / barn doors (bốn lá kim loại gắn bản lề trước đèn điện ảnh dùng định hướng luồng sáng và kẹp tấm lọc màu)	MODEL_TRANSLATED	broadcast lighting
+6d3_sense:daaa8a687b7fdeee	trạm vô tuyến gốc cố định (trạm phát thu vô tuyến lắp đặt tại vị trí cố định trong hệ thống liên lạc hai chiều)	MODEL_TRANSLATED	radio communications
+6d3_sense:a85424a6f324246b	đường cơ sở căn chữ / baseline (đường chuẩn nằm ngang dùng làm mốc gióng hàng chân các ký tự trong thiết kế chữ)	MODEL_TRANSLATED	typography/publishing
+6d3_sense:b17d6adf970d3fc2	đèn pha nhỏ trường quay / basher (loại đèn chiếu sáng cỡ nhỏ dùng trong quay phim và truyền hình)	MODEL_TRANSLATED	broadcast lighting
+6d3_sense:5fe84b4250ded8f3	tử xà truyền thuyết / basilisk (sinh vật thần thoại — lạc miền thần thoại trong publishing)	HUMAN_REVIEW_REQUIRED	off_domain_mythology_in_publishing
+6d3_sense:e8cdc4d47b1c3d06	hiểm họa nhận thức tử xà basilisk (khái niệm giả tưởng — lạc miền sci-fi trong publishing)	HUMAN_REVIEW_REQUIRED	off_domain_scifi_in_publishing
+6d3_sense:9d1c3382205914c1	quái vật tử xà basilisk (lạc miền thần thoại trong media_studies)	HUMAN_REVIEW_REQUIRED	off_domain_mythology_in_media_studies
+6d3_sense:d8796e929d017f60	hiểm họa thông tin kiểu tử xà basilisk (lạc miền giả tưởng trong media_studies)	HUMAN_REVIEW_REQUIRED	off_domain_scifi_in_media_studies
+6d3_sense:08822bc8acc1edaa	gộp rổ bù trừ tiền ứng bản quyền nhiều tác phẩm (thanh toán bù trừ chéo tiền tạm ứng bản quyền giữa nhiều tác phẩm của cùng tác giả)	MODEL_TRANSLATED	publishing contracts
+6d3_sense:49113a07b5321d12	gộp rổ hạch toán bản quyền nhiều tác phẩm (liên kết doanh thu nhiều tác phẩm trước khi trả thêm tiền bản quyền cho tác giả)	MODEL_TRANSLATED	media contracts
+6d3_sense:8cba348dcaddf702	rút gọn nửa nhan đề / bastard (nhan đề rút gọn in ở trang phụ trước trang nhan đề chính của sách)	MODEL_TRANSLATED	book publishing/typography
+6d3_sense:2b51f4e05892adc6	dạng tiêu đề rút gọn trang phụ (chỉ phần tựa sách rút gọn đặt ở trang trước trang bìa trong của sách)	MODEL_TRANSLATED	book design/media studies
+6d3_sense:29f9592777bd3288	chữ đúc mặt không khớp thân chuẩn / bastard type (kiểu chữ chì có mặt chữ lớn hơn hoặc nhỏ hơn kích thước thân khối chữ tiêu chuẩn)	MODEL_TRANSLATED	typography/printing
+6d3_sense:08f0ca7e682af32c	phụ âm cuối âm tiết Hangul / batchim (phụ âm hoặc tổ hợp phụ âm cuối âm tiết tiếng Hàn)	MODEL_TRANSLATED	orthography/journalism
+6d3_sense:4b4cbeb1985218d1	vết dập móp trên bản in hoặc con chữ chì / batter (chỗ hư hỏng lõm xước trên bề mặt bản kẽm hoặc khuôn chữ in)	MODEL_TRANSLATED	printing/publishing
+6d3_sense:3a61064232ba979a	vết lỗi dập móp trên khuôn bản in (vết trầy móp làm hỏng mặt chữ hay bản kẽm trong quá trình in ấn)	MODEL_TRANSLATED	print media
+6d3_sense:ff17885feb40d8dc	chiến hạm vũ trụ hạng nặng (lạc miền khoa học viễn tưởng trong publishing)	HUMAN_REVIEW_REQUIRED	off_domain_scifi_in_publishing
+6d3_sense:3749fd82de30d62f	chiến hạm không gian chủ lực (lạc miền khoa học viễn tưởng trong media_studies)	HUMAN_REVIEW_REQUIRED	off_domain_scifi_in_media_studies
+6d3_sense:401982b10a45a65f	máy phóng tia giả tưởng / beamer (lạc miền khoa học viễn tưởng trong publishing)	HUMAN_REVIEW_REQUIRED	off_domain_scifi_in_publishing
+6d3_sense:da38a40926dfc499	phần vát chân chữ chì / beard (khoảng vát nghiêng trên thân con chữ kim loại nằm giữa vai thân và mặt chữ in)	MODEL_TRANSLATED	typography/printing
+6d3_sense:153932cb912904a0	vai vát con chữ đúc chì / beard (phần chuyển tiếp giữa thân chữ và mặt nổi của con chữ kim loại)	MODEL_TRANSLATED	typography/media studies
+6d3_sense:b5c54b60c391bb34	nhiễu lem vệt tối ngang hình truyền hình / bearding (lỗi tín hiệu video khiến vùng tối bị nhòe vệt ngang sang vùng sáng lân cận)	MODEL_TRANSLATED	broadcast engineering
+6d3_sense:228b7d18b7d3043c	thanh đệm chắn mực trang trống / bearer (nẹp gỗ hoặc kim loại đặt trong khuôn in để bảo vệ trang trắng khỏi bị ép mực)	MODEL_TRANSLATED	printing/publishing
+6d3_sense:ff2c132857fc67f1	miếng đệm cân khuôn đúc bản kẽm / bearer (con chữ hoặc miếng kim loại cao bằng mặt chữ chèn ở khoảng trống để giữ phẳng bản in khi bào sửa)	MODEL_TRANSLATED	printing/publishing
+6d3_sense:d6723bbe61cc8bae	nhịp ngưng trong lời thoại kịch bản / beat (quãng dừng ngắn tạo hiệu ứng tâm lý hay hài hước trong kịch bản)	MODEL_TRANSLATED	scriptwriting/newsroom
+6d3_sense:f2e63679b4f3789c	mảng phụ trách chuyên đề của phóng viên (định nghĩa nguồn bị cắt cụt kết thúc bằng "especially")	HUMAN_REVIEW_REQUIRED	incomplete truncated upstream definition
+6d3_sense:1b02d90e6d4d96f2	sau hậu trường / phía sau cánh gà (ở phía sau sân khấu, trong giới diễn viên hoặc trong quá trình sản xuất, diễn tập)	MODEL_TRANSLATED	broadcasting/stage
+6d3_sense:45d4601336bc729a	nằm dưới nếp gấp trang nhất / below the fold (vị trí in ở nửa dưới trang nhất tờ báo khổ lớn, không lộ ngay khi gấp đôi bày bán)	MODEL_TRANSLATED	newspaper layout
+6d3_sense:3a499876fd016e02	phần tin nằm dưới nếp gấp báo (vùng nửa dưới trang bìa tờ báo khổ rộng bị khuất khi gấp báo tại sạp)	MODEL_TRANSLATED	newsroom layout
+6d3_sense:39be5d94e625cc61	kỹ thuật chấm màu in Ben Day (kỹ thuật in và khắc kẽm cuối thế kỷ XIX dùng lưới chấm màu lặp lại để tạo sắc độ pha trộn)	MODEL_TRANSLATED	printing/comics publishing
+6d3_sense:894222c2a82b7b84	tô lưới chấm màu theo kỹ thuật Ben Day (áp dụng kỹ thuật in lưới chấm Ben Day vào bản in hoặc truyện tranh)	MODEL_TRANSLATED	publishing verb
+6d3_sense:e27c93b5ff572f8b	khổ báo Berliner (kích thước báo in khoảng 315 x 470 mm, lớn hơn khổ tabloid nhưng nhỏ hơn khổ rộng broadsheet)	MODEL_TRANSLATED	newspaper formats
+6d3_sense:35aba623c3912d17	tàu thăm dò hủy diệt sự sống / berserker (lạc miền khoa học viễn tưởng trong publishing)	HUMAN_REVIEW_REQUIRED	off_domain_scifi_in_publishing
+6d3_sense:1b69b84300bf67fc	tàu thăm dò tự hủy diệt berserker (lạc miền khoa học viễn tưởng trong media_studies)	HUMAN_REVIEW_REQUIRED	off_domain_scifi_in_media_studies
+6d3_sense:82a4763d089c8913	định luật Betteridge về tiêu đề báo chí (châm ngôn báo chí cho rằng mọi tít bài đặt ở dạng câu hỏi đều có đáp án đúng là "không")	MODEL_TRANSLATED	journalism editing
+6d3_sense:9024676cb6122fbe	tài liệu giới thiệu đề án phim / pitch bible (dạng gọi tắt của pitch bible trong sản xuất truyền hình)	MODEL_TRANSLATED	broadcasting development
+6d3_sense:7614c6b8b207ccb9	hồ sơ đề án chương trình truyền thông / bible (dạng rút gọn của pitch bible)	MODEL_TRANSLATED	media production
+6d3_sense:35a0bd4c1b09ddec	thư mục tài liệu / danh mục tra cứu thư tịch (hệ thống liệt kê hoặc tra cứu mô tả và định danh duy nhất các tài liệu xuất bản)	MODEL_TRANSLATED	information/media studies
+6d3_sense:439d2bed36a07781	có hai dạng chữ hoa và chữ thường / bicameral (thuộc về hệ chữ viết hoặc kiểu chữ phân biệt chữ in hoa và chữ in thường)	MODEL_TRANSLATED	typography adj
+6d3_sense:d700835af0cdc643	kiểu chữ hai bộ hoa-thường / bicameral (có cả bộ ký tự viết hoa và viết thường)	MODEL_TRANSLATED	typography/media studies adj
+6d3_sense:363cc1a34ba8c32c	gửi băng đĩa chương trình vật lý sang đài khác / bicycle (giao vận chuyển vật lý bản ghi chương trình phát sóng tới đơn vị phát sóng khác)	MODEL_TRANSLATED	broadcasting syndication verb
+6d3_sense:b5c8865de038daa3	luân chuyển băng phát sóng giữa các đài (chuyển phát bản thu chương trình vật lý đến một đài truyền thông khác)	MODEL_TRANSLATED	media distribution verb
+6d3_sense:b7014b91cc0ec914	quái vật Chân To / Bigfoot (lạc miền dân gian huyền bí trong publishing)	HUMAN_REVIEW_REQUIRED	off_domain_folklore_in_publishing
+6d3_sense:765eb58bb8ef3a99	quái vật Chân To / Bigfoot (lạc miền dân gian huyền bí trong media_studies)	HUMAN_REVIEW_REQUIRED	off_domain_folklore_in_media_studies
+6d3_sense:9e408feb3e1fa1b8	đoạn giới thiệu danh sách tài trợ đầu hoặc cuối chương trình / billboard (phần mở đầu hoặc kết thúc chương trình truyền hình nêu tên nhà tài trợ và danh đề)	MODEL_TRANSLATED	broadcasting
+6d3_sense:89e09ada70935821	thứ tự xuất hiện tên trên danh đề / billing (việc ghi nhận và xếp vị trí tên diễn viên, ê-kíp trong danh sách giới thiệu chương trình)	MODEL_TRANSLATED	broadcasting/credits
+6d3_sense:d8ac066f58fc06f1	câu thơ hai âm bộ / bimeter (dòng thơ gồm hai nhịp bàn chân thơ)	MODEL_TRANSLATED	prosody/journalism
+6d3_sense:2d3db48691a92b23	chữ rune ghép nét / bind rune (ký tự cổ ghép từ hai hay nhiều chữ rune chung nét thẳng đứng)	MODEL_TRANSLATED	epigraphy/journalism
+6d3_sense:0dd628d4916b164d	chữ cái Kirin cổ O hai mắt (ký tự Kirin cổ Ꙫ/ꙫ)	MODEL_TRANSLATED	paleography/journalism
+6d3_sense:f1467f8f229c814f	trò bới thùng rác săn tin đời tư / binology (thủ đoạn báo lá cải bới rác của người nổi tiếng để tìm tin giật gân)	MODEL_TRANSLATED	tabloid journalism
+6d3_sense:ffff585a9cb6e192	độ tương đồng thực thể sinh hóa / bioChemSimilarity (thuộc tính y sinh học schema.org lạc vào nhóm publishing)	HUMAN_REVIEW_REQUIRED	schema.org biomedical property in publishing
+6d3_sense:1edceff15b46fe5a	tiểu sử nhân vật (bài viết dài hoặc thể loại văn học - báo chí kể về cuộc đời và sự nghiệp của một nhân vật tiêu biểu)	MODEL_TRANSLATED	media studies/nonfiction
+6d3_sense:a0a820d0910523da	bài thơ sáu dòng thể biolet (thể thơ sáu câu theo vần ABbaBA)	MODEL_TRANSLATED	poetry/journalism
+6d3_sense:1c673c73cb198f1d	phim tiểu sử / biopic (tác phẩm điện ảnh hoặc truyền hình dựng lại cuộc đời nhân vật có thật)	MODEL_TRANSLATED	cinema/broadcasting
+6d3_sense:f1ec709044509c4c	người máy sinh học / biorobot (lạc miền khoa học viễn tưởng trong publishing)	HUMAN_REVIEW_REQUIRED	off_domain_scifi_in_publishing
+6d3_sense:83f86813f0a09f20	kỹ thuật lồng hai cuộn phim cùng lúc qua máy quay / bipack (kỹ thuật điện ảnh chạy hai cuộn phim qua cổng máy quay để tạo kỹ xảo hoặc màu trừ)	MODEL_TRANSLATED	film cinematography
+6d3_sense:106a9bd8896db70d	nạp hai cuộn phim chạy đồng thời trong máy quay (thao tác nạp hai cuộn phim theo kỹ thuật bipack)	MODEL_TRANSLATED	film production verb
+6d3_sense:9df1c55e4ab52e29	truyền phát tín hiệu qua vệ tinh (phát và truyền tải nội dung phát thanh truyền hình qua vệ tinh)	MODEL_TRANSLATED	broadcasting verb
+6d3_sense:b2338a4425abe832	phát dẫn qua vệ tinh truyền thông (truyền tín hiệu chương trình qua vệ tinh)	MODEL_TRANSLATED	media transmission verb
+6d3_sense:e749247022b11a6d	vai diễn phụ nhỏ không tên (vai diễn rất ngắn trong phim hoặc kịch, thường không có tên nhân vật)	MODEL_TRANSLATED	broadcasting/acting
+6d3_sense:c4e7d223d8f98a6e	diễn viên đóng vai phụ thoáng qua (diễn viên đảm nhận một vai diễn nhỏ trong tác phẩm phát sóng)	MODEL_TRANSLATED	broadcasting/acting
+6d3_sense:6e31c2fe94bb5c67	vết lem trắng mất chữ do kẹt mép khuôn in / bite (khoảng trắng trên góc trang in vì mép khung chắn giấy che lấp giữa mặt chữ và giấy)	MODEL_TRANSLATED	printing/publishing
+6d3_sense:e6a9de695160b168	đoạn trích âm thanh hoặc phát biểu ngắn / sound bite (dạng gọi tắt của sound bite trong phát thanh truyền hình)	MODEL_TRANSLATED	broadcast journalism
+6d3_sense:e2ac657ee8ac7dc7	lỗi trắng góc trang do bị khung in che / bite (vết khuyết mực ở rìa trang in do vật cản xen giữa khuôn chữ và giấy)	MODEL_TRANSLATED	print media
+6d3_sense:0ccb632e3386dbf3	trích đoạn âm thanh ngắn / bite (dạng rút gọn của sound bite)	MODEL_TRANSLATED	media studies
+6d3_sense:df5fba77cbb40bf7	thuộc dòng văn học kỳ dị bizarro (liên quan tới thể loại sách giả tưởng quái dị bizarro)	MODEL_TRANSLATED	publishing genre adj
+6d3_sense:ed7ca6a2f2a81528	thuộc thể loại văn hóa phẩm kỳ quái bizarro (liên quan đến dòng tiểu thuyết bizarro)	MODEL_TRANSLATED	media studies adj
+6d3_sense:aef197e2ebab6701	chữ hoặc ký hiệu nét đặc tô kín màu / black (mô tả ký hiệu hay con chữ in có thân nét đặc, đổ màu kín)	MODEL_TRANSLATED	typography adj
+6d3_sense:79eccdf600567579	ký tự in nét đặc tô kín (ký hiệu hoặc con chữ có phần ruột tô đặc màu)	MODEL_TRANSLATED	typography/media adj
+6d3_sense:5e04144b920b14aa	kiểu chữ gô-tích nét đậm cổ / black letter (lối viết thư pháp Tây Âu dùng từ khoảng năm 1150)	MODEL_TRANSLATED	typography/journalism
+6d3_sense:a6c03a46ebc07d56	in hoặc viết bằng kiểu chữ gô-tích cổ black-letter (sử dụng kiểu chữ thư pháp gô-tích đậm nét trong ấn bản)	MODEL_TRANSLATED	typography/publishing adj
+6d3_sense:e5ed70d25315dcd0	thơ bôi đen sáng tác từ văn bản sẵn / blackout poem (bài thơ tạo ra bằng cách che kín chọn lọc các từ trong một trang báo hoặc sách)	MODEL_TRANSLATED	creative writing/journalism
+6d3_sense:3bba026e9e07d575	thơ không vần giữ nhịp luật / blank verse (thể thơ có nhịp điệu đều như ngũ bộ y-am-bơ nhưng không vần cố định)	MODEL_TRANSLATED	literary journalism
+6d3_sense:b89eb74709f58bfa	thể thơ không vần có nhịp điệu đều (dạng thơ không ràng buộc vần cuối nhưng tuân thủ nhịp âm tiết)	MODEL_TRANSLATED	publishing/poetry
+6d3_sense:8e3c71ca243aca6f	thơ không vần có nhịp luật / blank verse (thể thơ giữ tiết tấu đều đặn nhưng không gieo vần)	MODEL_TRANSLATED	media studies/literature
+6d3_sense:d2c99fe7a8c7b31a	khoảng xóa tia quét truyền hình / blanking (sự giảm độ sáng tia điện tử về không khi tia quay lại đầu dòng hay đầu khung hình mới)	MODEL_TRANSLATED	television engineering
+6d3_sense:37f8fcce10595d2a	tiếng phì nổ tạp âm micro / blast (âm thanh rè vỡ ngoài ý muốn thu vào từ micro khi phát âm mạnh hoặc quá tải)	MODEL_TRANSLATED	broadcast audio
+6d3_sense:c5faebd7d2def965	tiếng nổ tạp âm thu vào micro (âm thanh nhiễu không mong muốn từ micro)	MODEL_TRANSLATED	audio media studies
+6d3_sense:24e0280b69f516a1	bắn vũ khí tia năng lượng (lạc miền khoa học viễn tưởng trong publishing)	HUMAN_REVIEW_REQUIRED	off_domain_scifi_in_publishing
+6d3_sense:f9150a3b5de81a93	bắn bằng súng tia năng lượng (lạc miền khoa học viễn tưởng trong media_studies)	HUMAN_REVIEW_REQUIRED	off_domain_scifi_in_media_studies
+6d3_sense:306e6266bcd0f995	dòng phim khai thác văn hóa da màu thập niên 1970 / blaxploitation (thể loại phim thương mại thập niên 1970 có dàn diễn viên chính người da đen)	MODEL_TRANSLATED	film/broadcasting history
+6d3_sense:765550e54e7633b3	khán đài bậc thang cho khán giả trường quay (hàng ghế xếp tầng bố trí cho khán giả tham dự buổi ghi hình truyền hình)	MODEL_TRANSLATED	television studio
+6d3_sense:a0c686dcf2326fda	phần tràn lề xén khi in / bleed (dải lề hẹp in dư ra ngoài đường cắt để bảo đảm hình ảnh tràn sát mép trang sau khi xén)	MODEL_TRANSLATED	print publishing/layout
+6d3_sense:39fb1ff588bd2cac	vùng lề an toàn tràn khung hình / bleed (phần biên dự phòng ở mép khung hình phòng trường hợp màn hình khán giả cắt bớt viền)	MODEL_TRANSLATED	broadcast video framing
+6d3_sense:1453f2c6d948c4dd	phần in tràn mép lề xén (khoảng dư ngoài khổ cắt bảo đảm ảnh in phủ kín mép giấy sau gia công)	MODEL_TRANSLATED	print design/media studies
+6d3_sense:0fed601fd669cccf	biên hình dự phòng bị cắt màn hình (lề hình để dư tránh mất nội dung khi truyền hình cắt viền hiển thị)	MODEL_TRANSLATED	video/media studies
+6d3_sense:50046298b4fd21fc	mép tràn lề in (cạnh trang nơi hình ảnh hoặc màu nền tràn vượt ra đường cắt thành phẩm)	MODEL_TRANSLATED	print publishing
+6d3_sense:74346ce09c97798d	hiện tượng thấm mực hoặc hằn nét xuyên giấy / bleeding (sự thấm mực in hoặc hằn vết ép sang mặt sau tờ giấy)	MODEL_TRANSLATED	printing/publishing
+6d3_sense:a3ffeb1ffaa9c39a	việc in tràn vượt ra ngoài mép xén trang sách (kỹ thuật in phủ vượt quá đường cắt thành phẩm của tờ in)	MODEL_TRANSLATED	printing/publishing
+6d3_sense:b748285a095c7959	tình trạng hình ảnh in tràn quá lề chuẩn / bleeding edge (trạng thái bố cục khi hình ảnh mở rộng ra ngoài vùng lề định mức)	MODEL_TRANSLATED	print layout
+6d3_sense:d1fd54211e16a017	hiện tượng ảnh tràn vượt lề quy chuẩn (trạng thái hình ảnh vượt ra khỏi giới hạn lề thông thường)	MODEL_TRANSLATED	layout/media studies
+6d3_sense:4c3519f856747b2c	vỏ bọc cách âm máy quay phim / blimp (hộp bọc tiêu âm gắn quanh máy quay nhằm triệt tiêu tiếng ồn cơ học khi thu tiếng trực tiếp)	MODEL_TRANSLATED	broadcast/film production
+6d3_sense:18e3384959fccf8f	hộp cách âm máy quay / blimp (vỏ bọc chống ồn cho máy quay phim hoặc máy quay truyền hình)	MODEL_TRANSLATED	media production
+6d3_sense:aae2357a60674ac5	số trang đếm ngầm không in ra giấy / blind folio (số trang được tính vào thứ tự đánh số nhưng không hiển thị in trên trang đó)	MODEL_TRANSLATED	book publishing
+6d3_sense:c4a45a57538acad5	bộ nâng dải tần truyền dẫn vệ tinh / BUC (thiết bị điện tử chuyển đổi dải tần thấp lên tần số cao dùng cho đường lên vệ tinh phát sóng)	MODEL_TRANSLATED	satellite broadcasting

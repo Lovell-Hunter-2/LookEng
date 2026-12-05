@@ -1,72 +1,75 @@
 {
   "schemaVersion": "lookeng-6d4-domain-progress.v1",
-  "generatedAt": "2026-12-04T16:26:20Z",
+  "generatedAt": "2026-12-05T16:01:23Z",
   "domainId": "journalism_media",
   "batchesProcessed": 25,
   "entriesTotal": 2640,
   "sensesTotal": 3671,
-  "translatedTotal": 835,
-  "translationCoverageRate": 0.2275,
+  "translatedTotal": 1011,
+  "translationCoverageRate": 0.2754,
   "statusCounts": {
-    "MODEL_TRANSLATED": 155,
-    "HUMAN_REVIEW_REQUIRED": 18,
+    "MODEL_TRANSLATED": 308,
+    "HUMAN_REVIEW_REQUIRED": 41,
     "SOURCE_VERIFIED": 662,
-    "PENDING": 2836
+    "PENDING": 2660
   },
   "sourceCounts": {
-    "llm_context_translation": 153,
+    "llm_context_translation": 303,
     "upstream_6d2_6d3": 438,
     "kaikki_vi_domain_marker": 37,
     "kaikki_vi_multiword_pos": 38,
-    "wikipedia_wikidata_verified": 104,
-    "pending_translation": 2836,
+    "wikipedia_wikidata_verified": 103,
+    "core_definition_aligned_llm": 46,
     "skypedia_multiword_pos": 40,
-    "core_definition_aligned_llm": 20,
-    "core_definition_aligned_curated": 5
+    "pending_translation": 2660,
+    "core_definition_aligned_curated": 6
   },
   "subdomainBreakdown": {
     "broadcasting": {
       "total": 979,
-      "HUMAN_REVIEW_REQUIRED": 2,
-      "MODEL_TRANSLATED": 34,
+      "HUMAN_REVIEW_REQUIRED": 3,
+      "MODEL_TRANSLATED": 75,
       "SOURCE_VERIFIED": 142,
-      "PENDING": 801
+      "PENDING": 759
     },
     "digital_media": {
       "total": 22,
-      "PENDING": 18,
+      "MODEL_TRANSLATED": 1,
+      "PENDING": 17,
       "SOURCE_VERIFIED": 4
     },
     "editing": {
       "total": 42,
-      "MODEL_TRANSLATED": 4,
-      "PENDING": 31,
+      "MODEL_TRANSLATED": 8,
+      "PENDING": 27,
       "SOURCE_VERIFIED": 7
     },
     "journalism": {
       "total": 589,
-      "MODEL_TRANSLATED": 45,
+      "MODEL_TRANSLATED": 67,
       "SOURCE_VERIFIED": 56,
-      "PENDING": 488
+      "HUMAN_REVIEW_REQUIRED": 1,
+      "PENDING": 465
     },
     "media_studies": {
       "total": 784,
-      "HUMAN_REVIEW_REQUIRED": 7,
-      "MODEL_TRANSLATED": 25,
+      "HUMAN_REVIEW_REQUIRED": 16,
+      "MODEL_TRANSLATED": 58,
       "SOURCE_VERIFIED": 207,
-      "PENDING": 545
+      "PENDING": 503
     },
     "news_writing": {
       "total": 34,
-      "MODEL_TRANSLATED": 2,
-      "PENDING": 29,
+      "MODEL_TRANSLATED": 5,
+      "PENDING": 26,
       "SOURCE_VERIFIED": 3
     },
     "newsroom_terminology": {
       "total": 46,
-      "MODEL_TRANSLATED": 2,
+      "MODEL_TRANSLATED": 7,
       "SOURCE_VERIFIED": 5,
-      "PENDING": 39
+      "HUMAN_REVIEW_REQUIRED": 1,
+      "PENDING": 33
     },
     "public_relations": {
       "total": 24,
@@ -76,16 +79,16 @@
     },
     "publishing": {
       "total": 1151,
-      "HUMAN_REVIEW_REQUIRED": 9,
-      "MODEL_TRANSLATED": 42,
+      "HUMAN_REVIEW_REQUIRED": 20,
+      "MODEL_TRANSLATED": 86,
       "SOURCE_VERIFIED": 230,
-      "PENDING": 870
+      "PENDING": 815
     }
   },
-  "pendingBatchesExported": 19,
+  "pendingBatchesExported": 18,
   "outputArtifact": {
     "relativePath": "data-sources/domain-bilingual-6d4/translated/journalism_media.jsonl",
-    "bytes": 14747729,
-    "sha256": "c38491c1cf28468b088c25758266cebe8b902e13f630301d408541b01682da7f"
+    "bytes": 14872339,
+    "sha256": "d02a4dbc3aae695fe7f867227c9a5495ca843dbc20c90696d3f0ace6a65fa56f"
   }
 }

@@ -1,0 +1,151 @@
+sense_id	meaningVi	translationStatus	note
+6d3_sense:acaf96221ea75e3e	luồng nhấp chuột / clickstream (hồ sơ ghi nhận chuỗi thao tác nhấp chuột của người dùng trên trình duyệt web hoặc phần mềm)	MODEL_TRANSLATED	digital marketing/analytics
+6d3_sense:5fb83a7c6d018871	số thứ tự đoạn trích video / clipNumber (vị trí thứ tự của đoạn clip trong một nhóm clip có sắp xếp)	MODEL_TRANSLATED	schema.org ecommerce
+6d3_sense:fb21b8128f71bafa	kỹ thuật che giấu nội dung với công cụ tìm kiếm / cloaking (hành vi trình bày nội dung khác nhau cho bọ tìm kiếm và người dùng thật trong SEO)	MODEL_TRANSLATED	SEO
+6d3_sense:fa1c2c0213aef53d	thanh toán tiền mặt khi giao hàng / COD (phương thức thanh toán khi nhận hàng tương ứng chuẩn GoodRelations)	MODEL_TRANSLATED	ecommerce payment
+6d3_sense:09074397f9ac4119	phân tích theo nhóm đồng hạng / cohort analysis (phương pháp phân tích hành vi chia tập dữ liệu thành các nhóm chia sẻ đặc điểm hoặc trải nghiệm chung theo thời gian)	MODEL_TRANSLATED	marketing analytics
+6d3_sense:1a33140afb8462f8	tên thương hiệu sáng tạo mới / coined name (từ mới đặt hoàn toàn để đặt tên thành phần, sản phẩm hoặc thương hiệu)	MODEL_TRANSLATED	branding
+6d3_sense:5071c67d33da67ee	gọi điện chào hàng ngẫu nhiên / cold calling (thực hành gọi điện hoặc gõ cửa tiếp cận khách hàng tiềm năng chưa từng liên hệ trước đó)	MODEL_TRANSLATED	sales/ecommerce
+6d3_sense:ce687a87ba8ab29d	thẻ quảng cáo cổ chai (tấm thẻ quảng cáo lồng vừa cổ chai sản phẩm tại điểm bán)	MODEL_TRANSLATED	POS marketing
+6d3_sense:2b9f59c42d2c5cb6	thẻ treo cổ chai quảng cáo (thẻ quảng cáo gắn quanh cổ chai để thu hút người mua)	MODEL_TRANSLATED	advertising
+6d3_sense:15832516019a9fe4	tài liệu hỗ trợ bán hàng và tiếp thị / collateral (ấn phẩm in hoặc nội dung điện tử dùng thúc đẩy doanh số sản phẩm)	MODEL_TRANSLATED	digital marketing
+6d3_sense:447c8159156f8acc	bộ tài liệu truyền thông thương hiệu (bất kỳ loại phương tiện nào truyền tải thông điệp doanh nghiệp để tăng nhận diện thương hiệu và doanh số)	MODEL_TRANSLATED	branding
+6d3_sense:5dd521c3b3edad49	bộ sưu tập sản phẩm hoặc tác phẩm / Collection (tập hợp các mặt hàng thương mại hoặc tác phẩm sáng tạo)	MODEL_TRANSLATED	schema.org ecommerce
+6d3_sense:92609269a6f26ab0	màu sắc sản phẩm / color (thuộc tính mô tả màu sắc của sản phẩm rao bán)	MODEL_TRANSLATED	schema.org ecommerce
+6d3_sense:094e0a30b1cf2afa	mẫu ô màu sản phẩm / colorSwatch (hình ảnh hiển thị trực quan mẫu màu sắc khớp với mô tả thuộc tính màu của sản phẩm)	MODEL_TRANSLATED	schema.org ecommerce
+6d3_sense:55ea63c77f06af02	thuộc về thương mại / quảng cáo thương mại (gắn liền với, phục vụ cho hoặc được tài trợ bởi hoạt động thương mại)	MODEL_TRANSLATED	advertising adj
+6d3_sense:530f269a04024e62	thái độ nôn nóng chốt đơn lộ liễu / commission breath (sự vồ vập bán hàng để hưởng hoa hồng khiến khách hàng tiềm năng khó chịu)	MODEL_TRANSLATED	sales slang/ecommerce
+6d3_sense:448162ee22a494de	hàng hóa phổ thông không khác biệt thương hiệu (hàng hóa đại trà biên lợi nhuận thấp, dễ thay thế lẫn nhau so với hàng có thương hiệu)	MODEL_TRANSLATED	marketing strategy
+6d3_sense:241e6303e5d5942e	tổ hợp phương thức truyền thông tiếp thị (tập hợp các cách tiếp cận và hình thức thể hiện ý tưởng tiếp thị tới các nhóm công chúng đa dạng)	MODEL_TRANSLATED	marketing communications
+6d3_sense:882d3dc7d0d68c1a	quản lý cộng đồng / quản trị nguồn lực chung (cách cộng đồng tình nguyện viên và bên liên quan cùng quản lý nguồn lực vật chất hoặc thông tin chung)	MODEL_TRANSLATED	community management
+6d3_sense:530b721310c44647	năng lực yêu cầu / competencyRequired (kiến thức, kỹ năng hoặc phẩm chất cần chứng minh để đạt chứng chỉ nghề nghiệp hoặc học liệu)	MODEL_TRANSLATED	schema.org educational offer
+6d3_sense:3ed93b35138179da	đặc tả giá gộp nhiều thành phần / CompoundPriceSpecification (đặc tả gộp nhiều mức giá áp dụng đồng thời cho các hạng mục tiêu dùng khác nhau)	MODEL_TRANSLATED	schema.org ecommerce
+6d3_sense:1a84bc05447d0cff	lên ý tưởng sáng tạo / concepting (quá trình phát sinh các ý tưởng tiếp thị mới)	MODEL_TRANSLATED	digital marketing
+6d3_sense:1c887c7b2e49f4c6	phát triển ý tưởng quảng cáo / concepting (quá trình hình thành các ý tưởng chiến dịch quảng cáo mới)	MODEL_TRANSLATED	advertising
+6d3_sense:868a1bb56c9e3bdb	mã xác nhận đơn hàng hoặc thanh toán / confirmationNumber (số tham chiếu xác nhận hệ thống đã tiếp nhận đơn hàng hay thanh toán)	MODEL_TRANSLATED	schema.org ecommerce
+6d3_sense:69b11f15d99a70af	đặt quảng cáo bám đuôi đối thủ / conquest (cạnh tranh trực diện bằng cách đặt quảng cáo cạnh nội dung về đối thủ hoặc nhắm từ khóa thương hiệu đối thủ)	MODEL_TRANSLATED	SEM/digital marketing
+6d3_sense:c3ecf967a6e3a7ad	đơn hàng giành được từ khách của đối thủ (giao dịch bán hàng cho khách hàng vốn thuộc về công ty cạnh tranh)	MODEL_TRANSLATED	sales/marketing
+6d3_sense:da842221f7b4024c	lựa chọn trả phí hoặc đồng ý chia sẻ dữ liệu / consent or pay (mô hình yêu cầu người dùng trả phí đầy đủ hoặc dùng miễn phí kèm chấp thuận xử lý dữ liệu)	MODEL_TRANSLATED	digital marketing/privacy
+6d3_sense:49d4427695606d7e	hợp nhất / sáp nhập viết tắt trong tên doanh nghiệp (dạng rút gọn của consolidated dùng trong tên công ty)	MODEL_TRANSLATED	corporate naming
+6d3_sense:dddc45b4a319721b	hợp nhất viết tắt trong tên tập đoàn (dạng rút gọn của consolidation chỉ dùng trong tên doanh nghiệp)	MODEL_TRANSLATED	corporate naming
+6d3_sense:cb66c0b3388bc535	thương hiệu hướng đến người tiêu dùng cuối (thương hiệu phục vụ người tiêu dùng cá nhân thay vì khách hàng doanh nghiệp)	MODEL_TRANSLATED	branding/B2C
+6d3_sense:d47b3a64f044bee0	hàng tiêu dùng (hàng hóa được sản xuất để bán trực tiếp cho người tiêu dùng cuối cùng)	MODEL_TRANSLATED	consumer behavior
+6d3_sense:fbc78ad1d22694cb	thông báo bắt buộc cho người tiêu dùng / consumerNotice (cảnh báo an toàn hoặc thông tin bắt buộc gắn với sản phẩm cho người tiêu dùng)	MODEL_TRANSLATED	schema.org consumer info
+6d3_sense:84f9e0dc72129270	chính sách bảo vệ người tiêu dùng (chính sách bảo vệ quyền cơ bản của người tiêu dùng, chống hành vi bất bình đẳng và nâng cao an toàn sức khỏe)	MODEL_TRANSLATED	consumer policy
+6d3_sense:b9645539a95cf2dd	sự kháng cự tiếp nhận sản phẩm của người tiêu dùng (tâm lý ngần ngại hoặc phản đối của người tiêu dùng đối với việc dùng thử sản phẩm mới)	MODEL_TRANSLATED	consumer behavior
+6d3_sense:62d5d8a7aa8e271f	xã hội tiêu dùng (mô hình xã hội nơi tăng trưởng sản xuất tạo ra vô số hàng hóa tiêu dùng và liên tục kích thích nhu cầu mới)	MODEL_TRANSLATED	consumer behavior
+6d3_sense:636c381704f82c80	thanh toán không tiếp xúc (phương thức thanh toán an toàn qua thẻ ghi nợ, thẻ tín dụng hoặc thẻ thông minh dùng công nghệ RFID hay NFC)	MODEL_TRANSLATED	ecommerce payments
+6d3_sense:2c8ab2a01fda082a	hiện đại hóa hình ảnh thương hiệu (cải biến, tái đóng gói hoặc làm mới sản phẩm truyền thống để thu hút người tiêu dùng đương đại)	MODEL_TRANSLATED	branding
+6d3_sense:48694689cb178718	bộ sản phẩm phát hành nối tiếp định kỳ (loạt ấn phẩm hoặc mặt hàng được bán và giao định kỳ theo nhiều tập liên tiếp)	MODEL_TRANSLATED	publishing/subscription marketing
+6d3_sense:40b67e8b15ade7df	tỷ lệ chuyển đổi / conversion rate (tỷ lệ phần trăm khách truy cập website hoặc cửa hàng ứng dụng thực hiện hành động mục tiêu như mua hàng hoặc đăng ký)	MODEL_TRANSLATED	marketing analytics
+6d3_sense:74e13b2bc93652ed	theo dõi chuyển đổi / conversion tracking (đo lường hiệu quả truyền thông theo KPI chiến dịch bằng mã theo dõi JavaScript hoặc pixel)	MODEL_TRANSLATED	SEM/analytics
+6d3_sense:d8c9410071fc6430	chuyển đổi thành hành động mục tiêu (thực hiện hành động mà quảng cáo trực tuyến hướng tới như mua hàng hay đăng ký)	MODEL_TRANSLATED	digital marketing verb
+6d3_sense:7c172cdc7e1c4ff4	người săn lùng xu hướng mới / cool hunter (người được thuê tìm kiếm các trào lưu mới nhất trong ngành thời trang hoặc truyền thông)	MODEL_TRANSLATED	trend marketing
+6d3_sense:5fe4a08373880f86	kiểm thử phân loại thông điệp quảng cáo / copy sort (kỹ thuật nghiên cứu đánh giá từng cụm từ trong quảng cáo theo mức độ chú ý, ghi nhớ và cảm xúc)	MODEL_TRANSLATED	advertising research
+6d3_sense:19f8c26475b059e8	kiểm thử nội dung quảng cáo trước khi phát sóng (phương pháp nghiên cứu thị trường dự báo hiệu quả quảng cáo trước khi chạy chính thức)	MODEL_TRANSLATED	marketing research
+6d3_sense:2ef85f3478787925	thử nghiệm hiệu quả mẫu quảng cáo / copy test (kỹ thuật đo lường dự báo mức độ thành công của mẫu quảng cáo trước khi phát hành)	MODEL_TRANSLATED	advertising research
+6d3_sense:02d8fe99f41df7e9	người viết lời quảng cáo / copywriter (người làm nghề sáng tác nội dung quảng cáo hoặc bài viết truyền thông thương hiệu)	MODEL_TRANSLATED	advertising
+6d3_sense:89fc44922cc7e5f3	nhóm phân loại chi phí / costCategory (loại chi phí áp dụng như giá bán buôn, giá bán lẻ hay mức trần hoàn trả)	MODEL_TRANSLATED	schema.org pricing
+6d3_sense:c416665036886e1c	giá mỗi hành động / CPA (mô hình định giá và đo lường quảng cáo trực tuyến tính tiền khi phát sinh một hành động cụ thể như mua hàng, điền biểu mẫu)	MODEL_TRANSLATED	SEM/performance marketing
+6d3_sense:d42a87c4913e8a79	giá mỗi lượt nhấp chuột / CPC - trả tiền theo lượt nhấp PPC (mô hình quảng cáo trực tuyến nơi nhà quảng cáo chỉ trả phí mỗi khi người dùng nhấp vào quảng cáo)	MODEL_TRANSLATED	SEM/PPC
+6d3_sense:d3e1254d89c9e7fa	giá mỗi khách hàng tiềm năng / CPL (mô hình quảng cáo chỉ tính phí khi thu được thông tin liên hệ đăng ký hợp lệ của người quan tâm sản phẩm)	MODEL_TRANSLATED	SEM/lead generation
+6d3_sense:56a37f194bb72af6	giá mỗi nghìn lượt hiển thị / CPM (mức chi phí nhà quảng cáo trả cho một nghìn lượt xem hoặc hiển thị quảng cáo)	MODEL_TRANSLATED	SEM/display ads
+6d3_sense:aad5ef317420f8c9	số lượng chiếc trong bao bì (chỉ số lượng sản phẩm cùng loại đóng gói trong một kiện/hộp)	MODEL_TRANSLATED	retail packaging adj
+6d3_sense:731a809549a7f091	quốc gia lắp ráp sản phẩm / countryOfAssembly (nơi sản phẩm được lắp ráp hoàn chỉnh)	MODEL_TRANSLATED	schema.org ecommerce
+6d3_sense:dfe4a11e76dc33f0	quốc gia gia công kiểm định cuối / countryOfLastProcessing (nơi mặt hàng được xử lý và kiểm tra lần cuối trước khi nhập khẩu)	MODEL_TRANSLATED	schema.org ecommerce
+6d3_sense:6f839d47bdb58568	quốc gia xuất xứ / countryOfOrigin (quốc gia xuất xứ của sản phẩm hoặc tác phẩm sáng tạo)	MODEL_TRANSLATED	schema.org ecommerce
+6d3_sense:bcb5711ae6274729	khóa học thương mại / Course (mô tả khóa đào tạo có thể mở nhiều đợt học với hình thức trực tiếp hoặc trực tuyến khác nhau)	MODEL_TRANSLATED	schema.org educational product
+6d3_sense:35debd27e77c1c7d	đợt mở lớp khóa học / CourseInstance (một phiên bản triển khai cụ thể của khóa học về thời gian, địa điểm hoặc hình thức giảng dạy)	MODEL_TRANSLATED	schema.org educational product
+6d3_sense:907df4c46c8151b8	hình thức đào tạo khóa học / courseMode (phương thức giảng dạy như trực tuyến, tại chỗ, kết hợp, đồng bộ hoặc toàn thời gian)	MODEL_TRANSLATED	schema.org educational product
+6d3_sense:f413fad7ada9b776	mẫu quảng cáo chèn đầu chương trình / cowcatcher (đoạn quảng cáo ngắn phát ngay trước khi chương trình chính bắt đầu)	MODEL_TRANSLATED	digital/broadcast marketing
+6d3_sense:18a590bd8134604b	quảng cáo mở đầu chương trình / cowcatcher (quảng cáo phát trước phần mở đầu của chương trình truyền hình hoặc phát thanh)	MODEL_TRANSLATED	advertising
+6d3_sense:7ecd1e9883573a0c	chuỗi ấn phẩm sáng tạo / CreativeWorkSeries (nhóm tác phẩm xuất bản liên quan nhau sắp theo thứ tự như sách bộ, tạp chí định kỳ)	MODEL_TRANSLATED	schema.org publishing/ecommerce
+6d3_sense:381bb2d0052b5f5a	tỷ giá hối đoái hiện hành / currentExchangeRate (mức giá hiện tại của một đồng tiền so với đồng tiền khác)	MODEL_TRANSLATED	schema.org ecommerce
+6d3_sense:5673fe35cb3227ab	khách hàng đặt hàng / customer (bên thực hiện đặt mua hàng hóa hoặc thanh toán hóa đơn)	MODEL_TRANSLATED	schema.org ecommerce
+6d3_sense:7ef394f99bf196d8	giá trị vòng đời khách hàng / CLV - LTV (ước tính tổng lợi nhuận ròng mà một khách hàng đóng góp trong suốt thời gian gắn bó với doanh nghiệp)	MODEL_TRANSLATED	marketing analytics
+6d3_sense:26d68d14d2bc45b4	quan hệ khách hàng (mối liên hệ tương tác và gắn kết giữa doanh nghiệp với khách hàng)	MODEL_TRANSLATED	CRM/marketing
+6d3_sense:6f23a61c842272a7	chính sách phí trả hàng do đổi ý / customerRemorseReturnFees (loại phí áp dụng khi khách trả lại hàng vì không còn muốn mua nữa)	MODEL_TRANSLATED	schema.org ecommerce
+6d3_sense:ca542be8eb88d33a	nguồn cấp nhãn vận chuyển trả hàng do đổi ý (cách thức khách hàng nhận nhãn gửi trả hàng khi trả hàng không do lỗi sản phẩm)	MODEL_TRANSLATED	schema.org ecommerce
+6d3_sense:2ae71fddc0d374fb	phí vận chuyển trả hàng do khách đổi ý (số tiền cước gửi trả hàng áp dụng khi khách hoàn trả sản phẩm vì đổi ý)	MODEL_TRANSLATED	schema.org ecommerce
+6d3_sense:2f025d834d5b9398	chuyên viên quản lý thành công khách hàng / CSM (người hỗ trợ khách hàng khai thác tối đa giá trị từ sản phẩm/dịch vụ sau khi mua)	MODEL_TRANSLATED	SaaS/digital marketing
+6d3_sense:8a184cdeb80488c5	giờ chốt đơn trong ngày / cutoffTime (mốc thời gian giới hạn xử lý đơn hàng trong ngày theo chuẩn ISO-8601; đơn sau giờ này sẽ tính lùi ngày giao)	MODEL_TRANSLATED	schema.org ecommerce
+6d3_sense:63f41d65a787aaa6	Thứ Hai Điện tử / Cyber Monday (ngày thứ Hai ngay sau Lễ Tạ ơn ở Mỹ nổi tiếng với các chương trình mua sắm trực tuyến giảm giá)	MODEL_TRANSLATED	ecommerce calendar
+6d3_sense:000834b7e99cc1c6	mô hình mục tiêu quảng cáo DAGMAR (chữ viết tắt của Defining Advertising Goals for Measured Advertising Results)	MODEL_TRANSLATED	marketing theory
+6d3_sense:347722c2bde29138	quảng cáo ẩn / dark advertising (dạng quảng cáo trực tuyến chỉ hiển thị riêng cho nhà xuất bản và đúng nhóm đối tượng mục tiêu nhắm chọn)	MODEL_TRANSLATED	digital marketing
+6d3_sense:2b2317cbe6928c3a	quảng cáo nhắm kín / dark advertising (quảng cáo số chỉ xuất hiện trước nhóm khách hàng mục tiêu chứ không công khai trên trang chính)	MODEL_TRANSLATED	advertising
+6d3_sense:dcf3f012924512a7	tương tác chia sẻ ẩn / dark social (lượt chia sẻ qua tin nhắn riêng, SMS, email không thể theo dõi nguồn giới thiệu công khai bằng công cụ phân tích)	MODEL_TRANSLATED	digital analytics
+6d3_sense:8e477d404406fa6b	kiểm thử mức độ ghi nhớ sau một ngày (phương pháp đo tỷ lệ khán giả nhớ quảng cáo một ngày sau khi phát sóng truyền hình)	MODEL_TRANSLATED	marketing research
+6d3_sense:6bf977056a2ad0b3	khảo sát ghi nhớ quảng cáo ngày hôm sau (kỹ thuật nghiên cứu quảng cáo đo lường mức ghi nhớ sau 24 giờ phát sóng)	MODEL_TRANSLATED	advertising research
+6d3_sense:be2eaed26f18badd	Tuyên bố hợp quy sản phẩm / DoC (văn bản chính thức của nhà sản xuất xác nhận sản phẩm đáp ứng các yêu cầu quy chuẩn kỹ thuật)	MODEL_TRANSLATED	schema.org ecommerce
+6d3_sense:2e195a04e61c05f3	hiệu ứng mồi nhử / decoy effect (hiện tượng người tiêu dùng đổi lựa chọn giữa hai phương án khi xuất hiện thêm phương án thứ ba lép vế bất đối xứng)	MODEL_TRANSLATED	behavioral economics/consumer
+6d3_sense:729b343ed3b4b2c1	vùng địa lý tùy chỉnh / DefinedRegion (khu vực giao hàng hoặc định giá khu vực xác định theo mã bưu chính hay tiêu chí thương mại tùy chọn)	MODEL_TRANSLATED	schema.org ecommerce
+6d3_sense:8c2010a4f3c18ce7	thuật ngữ định nghĩa chuẩn / DefinedTerm (từ, cụm từ hoặc mã thuật ngữ kèm định nghĩa hình thức dùng phân loại sản phẩm hoặc danh mục)	MODEL_TRANSLATED	schema.org taxonomy
+6d3_sense:720127ebea2d7759	phản tiếp thị / khuyến khích tiêu dùng ít đi (đăng tải nội dung khuyên người dùng hạn chế mua sắm, trái ngược với người có ảnh hưởng)	MODEL_TRANSLATED	social media marketing verb
+6d3_sense:8097ffb9db754c40	vạch trần hạn chế để khuyên không mua sản phẩm (đăng bài chỉ ra mặt trái của sản phẩm hoặc dịch vụ và gợi ý lựa chọn thay thế)	MODEL_TRANSLATED	digital marketing verb
+6d3_sense:e3e5c44b438316fd	người khuyến nghị ngừng mua / deinfluencer (người đăng nội dung khuyên công chúng tránh mua một sản phẩm nhất định hoặc giảm tiêu dùng)	MODEL_TRANSLATED	social media/creator economy
+6d3_sense:884546659b3ae4da	đặc tả phí giao hàng / DeliveryChargeSpecification (cấu trúc mô tả mức phí vận chuyển cho một chào bán theo phương thức giao hàng cụ thể)	MODEL_TRANSLATED	schema.org ecommerce
+6d3_sense:911c61547306ec78	sự kiện giao hàng / DeliveryEvent (sự kiện ghi nhận quá trình giao nhận một mặt hàng)	MODEL_TRANSLATED	schema.org ecommerce
+6d3_sense:7ce4d5f81a0f2647	thời gian xử lý chuẩn bị giao hàng / deliveryLeadTime (độ trễ thông thường từ khi nhận đơn đến khi hàng xuất kho hoặc sẵn sàng cho khách đến lấy)	MODEL_TRANSLATED	schema.org ecommerce
+6d3_sense:d42b857c4e5abde4	phương thức giao hàng chuẩn hóa / DeliveryMethod (quy trình tiêu chuẩn chuyển sản phẩm tới tay khách hàng như tải trực tiếp hoặc giao nhận vận tải)	MODEL_TRANSLATED	schema.org ecommerce
+6d3_sense:b962ac5b64e2b251	thuộc tính phương thức giao hàng / deliveryMethod (thuộc tính con xác định cách thức chuyển giao hàng hóa hoặc dịch vụ)	MODEL_TRANSLATED	schema.org ecommerce
+6d3_sense:e457596a8e505131	trạng thái vận chuyển giao hàng / deliveryStatus (trạng thái cập nhật theo từng chặng hành trình của kiện hàng từ lúc gửi đến khi giao xong)	MODEL_TRANSLATED	schema.org ecommerce
+6d3_sense:4d82c8591a6250da	thời gian giao hàng hoàn tất (tổng thời gian doanh nghiệp cần để hoàn thành sản xuất và bàn giao sản phẩm cho khách hàng)	MODEL_TRANSLATED	digital marketing/fulfillment
+6d3_sense:62015f2342986fc4	tổng thời gian giao nhận đơn hàng (khoảng thời gian từ lúc tiếp nhận đơn đến khi hàng hóa tới tay người mua cuối)	MODEL_TRANSLATED	ecommerce fulfillment
+6d3_sense:8ff012bf38d19f82	cấu hình thời gian giao hàng tái sử dụng / DeliveryTimeSettings (thông tin thời gian giao hàng tham chiếu qua URL để dùng chung cho nhiều chào bán)	MODEL_TRANSLATED	schema.org ecommerce
+6d3_sense:ec52109519b4b36a	yêu cầu tìm mua / Demand (thông báo công khai không bắt buộc của tổ chức hoặc cá nhân về nhu cầu tìm mua hàng hóa, dịch vụ)	MODEL_TRANSLATED	schema.org ecommerce
+6d3_sense:eb2c43ba9087b1a6	đối tác tạo nhu cầu quảng cáo (doanh nghiệp chuyên tạo nguồn cầu mua khoảng không quảng cáo cho doanh nghiệp xuất bản khác)	MODEL_TRANSLATED	adtech/marketing
+6d3_sense:1e92ed5f8b89ba6a	bộ phận trực thuộc tổ chức / department (liên kết giữa doanh nghiệp với đơn vị con như quầy thuốc trong siêu thị hay tiệm bánh trong hiệu sách)	MODEL_TRANSLATED	schema.org ecommerce
+6d3_sense:2ed3424a562ce80d	phòng xét nghiệm chẩn đoán y khoa / DiagnosticLab (thực thể y tế schema.org lạc vào nhóm ecommerce)	HUMAN_REVIEW_REQUIRED	schema.org medical entity in ecommerce
+6d3_sense:418fced5613f608e	sự lan tỏa chấp nhận sản phẩm trên thị trường (quá trình hàng hóa hoặc dịch vụ dần lan rộng và được thị trường tiếp nhận)	MODEL_TRANSLATED	marketing diffusion
+6d3_sense:036a79549cd23b14	tiếp thị trực tiếp qua thư điện tử (phương thức gửi quảng cáo và thông điệp tiếp thị trực tiếp tới email của khách hàng mục tiêu)	MODEL_TRANSLATED	digital direct marketing
+6d3_sense:eda973136b73c1b3	hộ chiếu sản phẩm số / DPP (hồ sơ điện tử lưu trữ thông tin vòng đời, tính bền vững và tuân thủ quy định của một sản phẩm)	MODEL_TRANSLATED	EU ecommerce/compliance
+6d3_sense:ce0cc16a9b0c980b	tiếp thị phản hồi trực tiếp (hoạt động tiếp thị kích thích phản hồi mua ngay từ người tiêu dùng để đo lường trực tiếp hiệu quả từng quảng cáo)	MODEL_TRANSLATED	direct response marketing
+6d3_sense:bd2ed670e11aeacf	bán hàng trực tiếp (phương thức nhà sản xuất bán sản phẩm thẳng cho người tiêu dùng cá nhân không qua khâu bán buôn hay bán lẻ trung gian)	MODEL_TRANSLATED	sales/D2C
+6d3_sense:ccdd21fb3606d84b	khoản chiết khấu đơn hàng / discount (bất kỳ khoản giảm giá nào được áp dụng cho một đơn hàng)	MODEL_TRANSLATED	schema.org ecommerce
+6d3_sense:ea376b543506e772	mã giảm giá / discountCode (mã khuyến mãi nhập vào để được áp dụng chiết khấu cho đơn hàng)	MODEL_TRANSLATED	schema.org ecommerce
+6d3_sense:fdab7131b08e5855	đơn vị tiền tệ của khoản giảm giá / discountCurrency (mã tiền tệ chuẩn ISO 4217 hoặc mã tiền mã hóa áp dụng cho khoản chiết khấu)	MODEL_TRANSLATED	schema.org ecommerce
+6d3_sense:7b346ec5ff838354	yếu tố khác biệt hóa sản phẩm (đặc điểm riêng có ở chào bán của người bán giúp phân biệt với đối thủ và có ý nghĩa với người mua)	MODEL_TRANSLATED	buyer behavior/marketing
+6d3_sense:de30789a4d90ee88	quảng cáo hiển thị trực tuyến (hình thức quảng cáo đồ họa dùng banner, chữ, ảnh, video đặt trên các trang web bên thứ ba)	MODEL_TRANSLATED	SEM/display advertising
+6d3_sense:a213b69c0784a325	phí tính theo quãng đường / DistanceFee (phần chi phí tính theo mỗi km hoặc dặm trong tổng giá dịch vụ như thuê xe)	MODEL_TRANSLATED	schema.org ecommerce
+6d3_sense:0e6b82ac58305507	mua sắm bắt buộc do cấp bách / distress purchase (giao dịch mua hàng phát sinh vì nhu cầu cấp thiết thay vì mua sắm hưởng thụ)	MODEL_TRANSLATED	consumer behavior
+6d3_sense:17ee57aa8771fab9	hoạt động phân phối hàng hóa (quá trình đưa hàng hóa tới người tiêu dùng cuối trên phạm vi địa lý gồm lưu kho, bán hàng, vận chuyển và quảng bá)	MODEL_TRANSLATED	marketing distribution
+6d3_sense:dc5c3e63939b394a	kênh phân phối (tuyến đường trung gian hoặc trực tiếp đưa hàng hóa và dịch vụ từ nhà sản xuất đến người sử dụng)	MODEL_TRANSLATED	marketing channels
+6d3_sense:4ea08dd159adff9f	chỉ báo không giao hàng tới khu vực / doesNotShip (thuộc tính đánh dấu địa điểm mà đơn vị bán không hỗ trợ vận chuyển tới)	MODEL_TRANSLATED	schema.org ecommerce
+6d3_sense:2fa3c6638c1da028	điểm uy tín tên miền / Domain Authority (chỉ số xếp hạng độ tin cậy và mức độ liên quan chuyên ngành của website do Moz phát triển)	MODEL_TRANSLATED	SEO
+6d3_sense:962b021da7de589b	xác nhận đăng ký hai bước / double opt-in (quy trình người đăng ký nhập email rồi phải bấm liên kết xác nhận trong hộp thư để kích hoạt đăng ký)	MODEL_TRANSLATED	email marketing
+6d3_sense:62bf310454aa3c6b	quảng cáo trải hai trang báo liền kề / double truck (mẫu quảng cáo in trải rộng trên cả hai trang đối diện nhau của ấn phẩm)	MODEL_TRANSLATED	print/digital marketing
+6d3_sense:d4f1348378f83b24	trang đôi quảng cáo liên hoàn (mẫu quảng cáo chiếm trọn hai trang mở đối diện nhau trên báo hoặc tạp chí)	MODEL_TRANSLATED	advertising
+6d3_sense:752bece5fdfd2d67	tuyến dưới trong bán hàng đa cấp / downline (thành viên được tuyến trên tuyển vào mạng lưới tiếp thị đa cấp và chia sẻ hoa hồng lên tuyến trên)	MODEL_TRANSLATED	MLM/network marketing
+6d3_sense:c2186129b44f4404	tiền đặt cọc trả trước (khoản thanh toán ban đầu chiếm một phần tổng giá trị khi mua hàng hóa hoặc dịch vụ giá trị lớn)	MODEL_TRANSLATED	ecommerce payment
+6d3_sense:bdf4199b9f2a759f	phiên bản thấp hơn / đời cũ hơn (có ít tính năng hơn hoặc mang số hiệu phiên bản thấp hơn)	MODEL_TRANSLATED	product versioning adj
+6d3_sense:4acf7cf1ec62e319	khoản trả trước ban đầu / Downpayment (thành phần tiền trả ngay ban đầu trong tổng giá sản phẩm có hỗ trợ trả góp phần còn lại)	MODEL_TRANSLATED	schema.org ecommerce
+6d3_sense:a62a6ab3bf888f34	cấu trúc kịch bản cảm xúc quảng cáo (một trong bốn khuôn mẫu dựng TVC tác động cảm xúc người xem gồm chuyển ngoặt, tích cực, tích tụ và duy trì cảm xúc)	MODEL_TRANSLATED	advertising craft
+6d3_sense:a04b52dfffe154d8	cấu trúc cảm xúc quảng cáo thương mại (bốn định dạng kể chuyện dùng trong phim quảng cáo nhằm khơi gợi phản ứng cảm xúc ở khán giả)	MODEL_TRANSLATED	advertising
+6d3_sense:bed4deec6d8ef196	tiếp thị nhỏ giọt / drip marketing (chiến lược truyền thông gửi chuỗi thông điệp soạn sẵn theo lịch định kỳ tới khách hàng tiềm năng)	MODEL_TRANSLATED	digital marketing
+6d3_sense:cef1ff64049e899d	thông điệp quảng cáo chèn xen (mẫu thông điệp hoặc quảng cáo được chèn xen vào giữa nội dung khác)	MODEL_TRANSLATED	digital marketing
+6d3_sense:b9cb523f54ca0db9	mẫu quảng cáo chèn xen (quảng cáo ngắn chèn vào giữa một ấn phẩm hoặc chương trình khác)	MODEL_TRANSLATED	advertising
+6d3_sense:cf04dda4a43ec6b2	chi phí đơn vị thuốc y tế / DrugCost (thực thể y tế schema.org lạc vào nhóm ecommerce)	HUMAN_REVIEW_REQUIRED	schema.org medical entity in ecommerce
+6d3_sense:6d3c375b556a93dc	thùng trưng bày hàng giảm giá / dump bin (kệ hoặc thùng trưng bày tạm chứa số lượng lớn cùng một mặt hàng tại điểm bán)	MODEL_TRANSLATED	retail merchandising
+6d3_sense:a3edd0bf9ad1b19d	kiểm toán tiêu dùng qua bao bì thu gom / dustbin check (phương pháp nghiên cứu phát thùng riêng cho hộ gia đình bỏ mọi vỏ bao bì sản phẩm đã tiêu thụ trong kỳ)	MODEL_TRANSLATED	market research
+6d3_sense:9886eda8955424f2	thời gian dừng đọc / thời lượng lưu lại / dwell time (khoảng thời gian người dùng nán lại trên một trang web hoặc trạng thái tương tác)	MODEL_TRANSLATED	SEO/UX analytics
+6d3_sense:87188ee72975779e	tiền tố e- chỉ phiên bản chạy điện (tiền tố gắn trước tên sản phẩm, đặc biệt ô tô, để chỉ dòng xe thuần điện hoặc điện hóa)	MODEL_TRANSLATED	product naming prefix
+6d3_sense:09dd06482abe3efa	chiến dịch gửi email hàng loạt / e-blast (phương pháp tiếp thị gửi thư điện tử đồng loạt tới toàn bộ danh sách nhận tin)	MODEL_TRANSLATED	email marketing
+6d3_sense:416a45bec68c4688	thông điệp email quảng bá hàng loạt (thư quảng cáo được gửi đồng loạt tới toàn bộ danh sách email khách hàng)	MODEL_TRANSLATED	advertising
+6d3_sense:7fdb7735fc40c020	xuất hóa đơn điện tử / e-invoicing (bất kỳ phương thức nào trình bày hóa đơn cho khách hàng thanh toán dưới dạng điện tử)	MODEL_TRANSLATED	ecommerce billing
+6d3_sense:11294c2e19c0b802	người dùng tiên phong / early adopter (người bắt đầu sử dụng sản phẩm hoặc dịch vụ mới ngay khi vừa ra mắt thị trường)	MODEL_TRANSLATED	product adoption
+6d3_sense:f16420cc5bc1ab38	phí phạt trả nợ trước hạn / earlyPrepaymentPenalty (số tiền phải trả làm phí phạt khi tất toán khoản vay mua hàng trước kỳ hạn)	MODEL_TRANSLATED	schema.org ecommerce
+6d3_sense:19e82cf765ba035c	tự nhiên không trả phí / earned (xuất hiện trên truyền thông nhờ giá trị tự thân chứ không phải mua vị trí quảng cáo)	MODEL_TRANSLATED	earned media adj
+6d3_sense:73f08634ce1e15a5	truyền thông lan tỏa tự nhiên / earned media (mức độ phủ sóng truyền thông đạt được qua báo chí, tin tức và dư luận mà không mất tiền mua quảng cáo)	MODEL_TRANSLATED	digital marketing/PR
+6d3_sense:044d507e2b2c3f2a	truyền thông thu hút tự nhiên (sự xuất hiện trên báo chí, truyền hình và trang tin nhờ hiệu ứng dư luận chứ không trả phí đăng quảng cáo)	MODEL_TRANSLATED	advertising/PR
+6d3_sense:89728df5e5cb21da	truyền thông lan truyền tự nhiên trên mạng xã hội (sự chú ý truyền thông tự nhiên thông qua bài viết, tin tức và chia sẻ công chúng)	MODEL_TRANSLATED	social media marketing
+6d3_sense:d910b3713036b764	táo bạo / phá cách tiên phong (có tính thử nghiệm sáng tạo táo bận, đi đầu xu hướng)	MODEL_TRANSLATED	creative marketing adj
+6d3_sense:fe58891e8b2cae66	đột phá táo bạo (mang phong cách sáng tạo thách thức khuôn mẫu và dẫn đầu xu hướng)	MODEL_TRANSLATED	advertising adj
+6d3_sense:c04c08c5ff5646c2	chương trình đào tạo nghề nghiệp giáo dục / EducationalOccupationalProgram (chương trình học dẫn tới bằng cấp hoặc chứng chỉ nghề nghiệp cụ thể)	MODEL_TRANSLATED	schema.org edtech offer
+6d3_sense:605349753d01a7c1	phương thức học tập toàn chương trình / educationalProgramMode (cách thức triển khai toàn chương trình đào tạo như trực tuyến, tại lớp hay kết hợp)	MODEL_TRANSLATED	schema.org edtech offer
+6d3_sense:46f8b1ad0460d632	kỹ sư tối ưu hiệu suất vận hành (chuyên gia cải tiến năng suất và hiệu quả làm việc của doanh nghiệp hoặc tổ chức)	MODEL_TRANSLATED	business efficiency
+6d3_sense:50195ce79d9578b8	giải thưởng tiếp thị hiệu quả Effie (giải thưởng thường niên vinh danh các chiến dịch tiếp thị đạt hiệu quả cao)	MODEL_TRANSLATED	marketing awards
+6d3_sense:de8dee79a506c8f2	bếp có chỗ ăn uống / eat-in kitchen EIK (thuật ngữ bất động sản lạc vào nhóm digital_marketing)	HUMAN_REVIEW_REQUIRED	off_domain_realestate_in_marketing
+6d3_sense:6dd07a6343c9478a	bếp kết hợp bàn ăn / EIK (thuật ngữ bất động sản lạc vào nhóm advertising)	HUMAN_REVIEW_REQUIRED	off_domain_realestate_in_advertising
+6d3_sense:f50bcd69d0dba46f	chữ ký điện tử (dữ liệu dạng điện tử gắn kèm hoặc liên kết lôgic với dữ liệu điện tử khác để xác thực chủ thể giao dịch)	MODEL_TRANSLATED	ecommerce/authentication
+6d3_sense:5e18992b9fd2b692	nhóm khách hàng đủ điều kiện áp dụng ưu đãi / eligibleCustomerType (các nhóm khách hàng mà chương trình chào bán có hiệu lực)	MODEL_TRANSLATED	schema.org ecommerce
+6d3_sense:775db6b95b723d5a	thời hạn hiệu lực ưu đãi / eligibleDuration (khoảng thời gian chương trình chào bán hoặc ưu đãi còn hiệu lực)	MODEL_TRANSLATED	schema.org ecommerce

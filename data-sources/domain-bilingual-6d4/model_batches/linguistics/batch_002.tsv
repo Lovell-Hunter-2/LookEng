@@ -1,0 +1,151 @@
+sense_id	meaningVi	translationStatus	note
+6d3_sense:3618712b7b6ddbf2	nhà ngôn ngữ học theo hệ thống ký âm Mỹ / Americanist (người ủng hộ hoặc sử dụng bộ ký hiệu phiên âm ngữ âm học Bắc Mỹ)	MODEL_TRANSLATED	phonetics
+6d3_sense:c62d8f8813345c97	thuộc giả thuyết ngữ hệ Amerind (liên quan đến siêu ngữ hệ giả thuyết gây tranh cãi gộp phần lớn ngôn ngữ bản địa châu Mỹ)	MODEL_TRANSLATED	historical/comparative linguistics
+6d3_sense:c55b012ee24f1ad9	tính mơ hồ cú pháp / cấu trúc câu lưỡng nghĩa (cách cấu tạo ngữ pháp gây hiểu nhầm thành nhiều nghĩa khác nhau)	MODEL_TRANSLATED	syntax
+6d3_sense:f0b10c440e79fb06	âm bộ hai ngắn kẹp một dài / amphibrach cổ điển (bước thơ Hy Lạp - La Mã cổ gồm một âm tiết dài ở giữa hai âm tiết ngắn)	MODEL_TRANSLATED	classical phonology/prosody
+6d3_sense:b716070aa9bc9735	âm bộ ba âm tiết trọng âm giữa / amphibrach hiện đại (bước nhịp ba âm tiết trong thi pháp hiện đại với trọng âm rơi vào âm tiết giữa)	MODEL_TRANSLATED	prosody/phonology
+6d3_sense:56206af2c6f7a1a9	bổ sung diễn giải khi dịch / amplify (thêm nội dung chưa có trong văn bản nguồn vào bản dịch để tăng độ trôi chảy tự nhiên)	MODEL_TRANSLATED	translation studies/morphology
+6d3_sense:2f923b068688291d	hiện tượng đứt gãy tương hợp cú pháp / anacoluthia (cấu trúc cú pháp trong đó thành phần đi sau không hòa hợp ngữ pháp với thành phần trước)	MODEL_TRANSLATED	syntax
+6d3_sense:2bdd1e0653fd1563	câu gãy cấu trúc ngữ pháp / anacoluthon (câu hoặc mệnh đề thiếu nhất quán ngữ pháp giữa phần mở đầu và thành phần bổ ngữ theo sau)	MODEL_TRANSLATED	syntax
+6d3_sense:c53089373bb8944f	theo phong cách hoặc thể nhịp Anacreon (liên quan đến thơ Anacreon Hy Lạp cổ, đặc biệt chỉ nhịp nhị bộ i-ô-níc biến thể)	MODEL_TRANSLATED	classical prosody adj
+6d3_sense:fa10c42c24f72299	âm tiết đệm không trọng âm đầu câu thơ / anacrusis (một hoặc vài âm tiết không nhấn đứng trước nhịp phách đầu tiên của dòng thơ)	MODEL_TRANSLATED	phonology/prosody
+6d3_sense:ef721bd3dd4dea7c	quy tắc loại suy ngữ pháp (sự tương ứng của từ hoặc cụm từ theo quy luật hình thành thông thường trong hệ thống ngôn ngữ)	MODEL_TRANSLATED	syntax/analogy
+6d3_sense:d1c9e9630fec033e	phép loại suy hình thái học (quá trình biến đổi hoặc tạo từ tương đồng theo mô thức cấu tạo từ và biến tố phổ biến của ngôn ngữ)	MODEL_TRANSLATED	morphology/analogy
+6d3_sense:bdfcb0002b83399c	mang tính mệnh lệnh điều kiện / anankastic (biểu thị điều kiện tất yếu hoặc mệnh lệnh như trong câu điều kiện anankastic)	MODEL_TRANSLATED	syntax/semantics adj
+6d3_sense:e103eec413953d83	phát ngôn hoặc cấu trúc mệnh lệnh điều kiện / anankastic (cụm từ hay câu biểu đạt điều kiện cần thiết theo kiểu mệnh lệnh)	MODEL_TRANSLATED	syntax noun
+6d3_sense:ba01eddb4836a028	âm bộ hai ngắn một dài / anapest (bước nhịp thơ ba âm tiết gồm hai âm tiết nhẹ hoặc ngắn theo sau bởi một âm tiết nhấn hoặc dài)	MODEL_TRANSLATED	phonology/prosody
+6d3_sense:f526b927cfedc6fe	phép điệp ngữ đầu câu / anaphora (biện pháp lặp lại cùng một từ hoặc cụm từ ở đầu các mệnh đề liên tiếp)	MODEL_TRANSLATED	discourse analysis/rhetoric
+6d3_sense:fe3741d851edbc8a	phép hồi chỉ / anaphora (việc dùng đại từ hoặc từ thay thế quy chiếu ngược lại từ ngữ đã xuất hiện trước đó trong diễn ngôn)	MODEL_TRANSLATED	discourse analysis
+6d3_sense:560d8563e4e62ed2	thuộc hiện tượng chêm nguyên âm / anaptyctic (có bản chất hoặc hình thành do chèn thêm một nguyên âm vào cụm phụ âm)	MODEL_TRANSLATED	phonetics adj
+6d3_sense:eb44ab3d5d0a0f8a	hiện tượng chêm nguyên âm / anaptyxis (quá trình chèn thêm một nguyên âm xen vào từ để dễ phát âm)	MODEL_TRANSLATED	phonetics/phonology
+6d3_sense:96372528f027b118	không đi kèm quán từ / không dùng mạo từ (theo cách sử dụng danh từ trần không có mạo từ đi trước)	MODEL_TRANSLATED	syntax adv
+6d3_sense:e4852f2070005116	từ gốc tổ tiên / từ nguyên thủy (từ hoặc cụm từ ở ngôn ngữ cổ hơn đóng vai trò nguồn gốc của một từ trong ngôn ngữ hậu duệ)	MODEL_TRANSLATED	historical morphology
+6d3_sense:aaad1797a0dff0fb	biến đổi đẩy trước nguyên âm Anglo-Frisia (biến âm lịch sử trong nhóm ngôn ngữ Anglo-Frisia chuyển nguyên âm /ɑ/ thành /æ/)	MODEL_TRANSLATED	historical phonetics
+6d3_sense:f9c7028c1ac27562	hữu sinh / chỉ vật sống (chỉ đối tượng quy chiếu được xem là có sự sống như con người, động vật, thần linh trong phạm trù ngữ pháp)	MODEL_TRANSLATED	syntax/animacy adj
+6d3_sense:031104e1a7406801	biến tố hòa hợp theo danh từ hữu sinh (được chia hình thái để phù hợp ngữ pháp với danh từ hoặc đại từ hữu sinh)	MODEL_TRANSLATED	syntax/agreement adj
+6d3_sense:1133ee1ecc44733a	quan hệ tiền vị quy chiếu (mối quan hệ ngữ pháp giữa đại từ và từ tiền vị mà nó quy chiếu tới)	MODEL_TRANSLATED	syntax
+6d3_sense:cadcb0f8b282a706	từ tiền vị / tiền ngữ quy chiếu (từ, cụm từ hoặc mệnh đề được đại từ hay từ thay thế quy chiếu tới)	MODEL_TRANSLATED	syntax
+6d3_sense:4c05285d048477bf	tiền ngạc cứng / trước vòm miệng (có vị trí cấu âm nằm ở phía trước vòm miệng cứng)	MODEL_TRANSLATED	phonetics adj
+6d3_sense:4507ac3fa694ec88	tiền ngạc / trước vòm cứng (thuộc vùng cấu âm phía trước vòm ngạc trong âm vị học)	MODEL_TRANSLATED	phonology adj
+6d3_sense:0008a4fc7778086e	âm tiết thứ ba tính từ cuối lên / antepenultimate (âm tiết đứng trước âm tiết áp chót hai vị trí trong một từ)	MODEL_TRANSLATED	phonology
+6d3_sense:08ba9707504e9dc6	trước / tiền bộ phận phát âm (nằm gần phía trước hơn của cơ thể hoặc bộ phận phát âm)	MODEL_TRANSLATED	phonetics/anatomical adj
+6d3_sense:fd1d677e916223a3	phía trước / đặc trưng cấu âm trước (nằm ở phần trước hơn của khoang phát âm trong phân loại âm vị)	MODEL_TRANSLATED	phonology adj
+6d3_sense:047cb53a92f37ae3	phía trước / tiền vị (ở gần phần đầu hoặc phía trước hơn)	MODEL_TRANSLATED	morphology/general adj
+6d3_sense:38be01b973f052e0	phi tác nhân gây khiến / phản khiến động (biểu thị hành động tác động lên chủ ngữ mà không nêu rõ nguyên nhân hay tác nhân gây ra)	MODEL_TRANSLATED	syntax/voice adj
+6d3_sense:d0a2a3ff4418e5e3	động từ hoặc cấu trúc phản khiến động / anticausative (động từ hay kết cấu ngữ pháp chỉ sự biến đổi tự thân của chủ ngữ không nêu tác nhân)	MODEL_TRANSLATED	syntax noun
+6d3_sense:df386a3df63b9af2	dải tần suy giảm cộng hưởng / antiformant (dải tần số trong phổ âm thanh bị suy yếu cường độ do khoang mũi hấp thụ năng lượng ở các âm mũi)	MODEL_TRANSLATED	acoustic phonetics
+6d3_sense:a445ee6326003701	ký hiệu chú giải hình thái đối bị động / ANTIP (chữ viết tắt chuẩn Leipzig chỉ dạng thức đối bị động antipassive trong phân tích liên dòng)	MODEL_TRANSLATED	morphology/Leipzig glossing
+6d3_sense:b94c62e8f57abbf9	phép hoán đổi cách ngữ pháp / antiptosis (sự thay thế một cách ngữ pháp này bằng một cách ngữ pháp khác trong câu)	MODEL_TRANSLATED	syntax/rhetoric
+6d3_sense:2a432688983cab54	âm bộ y-am-bơ ghép trô-kê / antispast (bước thơ bốn âm tiết gồm một âm bộ iamb theo sau bởi một trochee)	MODEL_TRANSLATED	classical phonology/prosody
+6d3_sense:49cbaddcaeb17990	phép biến âm đổi chữ tạo hiệu ứng hoặc vần / antisthecon (sự thay đổi âm trong từ để tạo hiệu ứng tu từ hoặc ép vần thơ)	MODEL_TRANSLATED	phonology/metaplasm
+6d3_sense:8fb7e19630f5a72d	thuộc về từ trái nghĩa / mang tính đối nghĩa (liên quan đến hoặc là từ trái nghĩa trong hệ thống từ vựng)	MODEL_TRANSLATED	semantics adj
+6d3_sense:e15f8d2d289e56e2	thuộc quan hệ trái nghĩa (liên quan đến cấu tạo hoặc đặc tính của các từ trái nghĩa)	MODEL_TRANSLATED	morphology/semantics adj
+6d3_sense:f566b057481240e4	một cách trái nghĩa / theo quan hệ đối nghĩa (theo cách biểu thị sự đối lập ý nghĩa giữa các từ)	MODEL_TRANSLATED	semantics adv
+6d3_sense:a6261d20b40bceaf	quan hệ trái nghĩa / hiện tượng đối nghĩa (quan hệ ngữ nghĩa đối lập giữa các từ trái nghĩa)	MODEL_TRANSLATED	semantics
+6d3_sense:8d6d0f1f038c2d25	thuộc thể hoàn thành bất định thời / aorist (liên quan đến động từ chia ở thể aorist trong tiếng Hy Lạp cổ và một số ngôn ngữ)	MODEL_TRANSLATED	syntax/aspect adj
+6d3_sense:8c91ac402617eb47	thể hoàn thành tổng thể / aorist aspect (phạm trù thể của động từ diễn tả sự tình nhìn từ bên ngoài như một chỉnh thể trọn vẹn)	MODEL_TRANSLATED	syntax/aspect
+6d3_sense:f40b2dd15ed36597	thuộc hiện tượng rụng âm đầu / aphaeretic (có tính chất lược bỏ âm hoặc âm tiết đầu từ)	MODEL_TRANSLATED	phonetics adj
+6d3_sense:a7b1253ea2b5388f	thuộc hiện tượng mất âm vị đầu từ (mang bản chất lược bỏ âm tiết đầu theo quy luật apheresis)	MODEL_TRANSLATED	phonology adj
+6d3_sense:33174cd9cd3179af	chứng mất ngôn ngữ / thất ngữ (tình trạng mất khả năng sử dụng hoặc hiểu ngôn ngữ nói, viết do tổn thương não)	MODEL_TRANSLATED	psycholinguistics/neurolinguistics
+6d3_sense:aa4e53789d251c79	hiện tượng rụng âm đầu từ / apheresis (sự lược bỏ hoàn toàn chữ cái hoặc âm tiết ở đầu từ, ví dụ especial thành special)	MODEL_TRANSLATED	phonology
+6d3_sense:f1e274d9ad148513	hiện tượng rụng nguyên âm không trọng âm đầu từ / aphesis (sự biến mất của nguyên âm đầu không nhấn ở vị trí mở đầu từ)	MODEL_TRANSLATED	phonetics
+6d3_sense:bf37a2e3e516c890	hình thành do rụng nguyên âm đầu / aphetic (liên quan đến hoặc được tạo ra qua hiện tượng rụng nguyên âm đầu từ)	MODEL_TRANSLATED	phonetics adj
+6d3_sense:3a7bf3fdd995db6b	bị lược nguyên âm đầu không trọng âm / aphetic (thuộc hiện tượng rụng nguyên âm đầu từ)	MODEL_TRANSLATED	phonology adj
+6d3_sense:f4ed3c97c0b059c4	do rụng nguyên âm đầu tạo thành / aphetic (liên quan đến biến đổi từ vựng do rụng nguyên âm đầu)	MODEL_TRANSLATED	morphology adj
+6d3_sense:6dbe22e06bb34c66	chữ cái câm không phát âm / aphthong (chữ cái hoặc tổ hợp chữ viết trong chính tả nhưng không được phát âm khi đọc)	MODEL_TRANSLATED	phonology/orthography
+6d3_sense:b263d7b08b00194d	liên quan đến chữ cái câm (thuộc về hoặc mang tính chất chữ viết không phát âm)	MODEL_TRANSLATED	phonology adj
+6d3_sense:083da85417ed024c	đầu lưỡi / âm đầu lưỡi (đối với âm thanh, được phát âm bằng phần chóp đầu lưỡi)	MODEL_TRANSLATED	phonetics adj
+6d3_sense:55ab8aad1e570f14	cấu âm bằng đầu lưỡi (thuộc nhóm âm vị được tạo ra nhờ đầu lưỡi)	MODEL_TRANSLATED	phonology adj
+6d3_sense:281ed7b9ff90f084	âm đầu lưỡi / apical (âm lời nói tạo ra bằng cách dùng đầu lưỡi cản luồng khí)	MODEL_TRANSLATED	phonetics noun
+6d3_sense:b21ecfb45f37b001	âm vị đầu lưỡi (âm thanh cấu âm bằng cách cản luồng hơi với chóp đầu lưỡi)	MODEL_TRANSLATED	phonology noun
+6d3_sense:098d17339470fcc0	đầu lưỡi - chân răng / apicoalveolar (cấu âm bằng cách đặt đầu lưỡi chạm gờ lợi chân răng trên)	MODEL_TRANSLATED	phonetics adj
+6d3_sense:2fb9aad04555a471	đầu lưỡi - răng / apicodental (phát âm với chóp đầu lưỡi chạm mặt trên hoặc sau răng cửa trên, như âm tắc đầu lưỡi-răng)	MODEL_TRANSLATED	phonetics adj
+6d3_sense:006484059bd6f376	thuộc âm vị đầu lưỡi - răng (cấu âm bằng đầu lưỡi tiếp xúc mặt răng trên)	MODEL_TRANSLATED	phonology adj
+6d3_sense:553e9286c264dbbc	đầu lưỡi - ngạc cứng / apicopalatal (cấu âm với đầu lưỡi uốn chạm vòm ngạc cứng)	MODEL_TRANSLATED	phonetics adj
+6d3_sense:5aca4fd479c5bccb	thuộc cấu âm đầu lưỡi - ngạc (tạo âm bằng đầu lưỡi tiếp xúc vòm miệng cứng)	MODEL_TRANSLATED	phonology adj
+6d3_sense:bbeaa1734575fd5c	đầu lưỡi - sau chân răng / apicopostalveolar (cấu âm bằng đầu lưỡi chạm vùng phía sau gờ lợi chân răng)	MODEL_TRANSLATED	phonetics adj
+6d3_sense:c6a400588f9d0eeb	đầu lưỡi - tiền ngạc / apicoprepalatal (cấu âm bằng đầu lưỡi chạm điểm ngay phía trước vòm ngạc cứng)	MODEL_TRANSLATED	phonetics adj
+6d3_sense:03b8513b244f25d5	thuộc âm đầu lưỡi - tiền ngạc (tạo âm bằng đầu lưỡi đặt ngay trước vòm cứng)	MODEL_TRANSLATED	phonology adj
+6d3_sense:ec1b4825d15b636e	hiện tượng rụng âm cuối từ / apocope (sự mất hoặc lược bỏ nguyên âm cuối cùng cùng các phụ âm theo sau ở cuối từ)	MODEL_TRANSLATED	phonetics
+6d3_sense:15d9179d17f7b5bb	mệnh đề chính chỉ hệ quả / apodosis (mệnh đề nêu kết quả tất yếu trong câu điều kiện, đối ứng với mệnh đề điều kiện protasis)	MODEL_TRANSLATED	syntax
+6d3_sense:268b1f2a496d56e4	thuộc mệnh đề hệ quả trong câu điều kiện (liên quan đến thành phần apodosis của câu điều kiện)	MODEL_TRANSLATED	syntax adj
+6d3_sense:28d997ed9a8ad4ee	dấu nháy đơn giả tỉnh lược tiếng Scots (dấu nháy đơn từng thêm vào từ tiếng Scots để làm như là dạng rút gọn của từ tiếng Anh)	MODEL_TRANSLATED	sociolinguistics/orthography
+6d3_sense:1830f372d6c0a16d	biến đổi nguyên âm nội tại / ablaut - apophony (sự biến đổi nguyên âm bên trong gốc từ để tạo phân biệt ngữ pháp hoặc từ vựng)	MODEL_TRANSLATED	historical phonetics/morphology
+6d3_sense:f32696ecb6ea68bc	hệ thống chú khảo dị bản văn bản / critical apparatus (hệ thống ký hiệu trong ấn bản khảo chứng ghi nhận các dị bản khác nhau của văn bản)	MODEL_TRANSLATED	textual criticism/morphology
+6d3_sense:bd07f82d1603ca89	thuộc danh từ chung / mang tính gọi tên chung / appellative (liên quan đến danh từ chung chỉ loại sự vật thay vì tên riêng)	MODEL_TRANSLATED	syntax/semantics adj
+6d3_sense:c248e62124f1ec7a	ký hiệu chú giải dạng ứng dụng / APPL (chữ viết tắt chuẩn Leipzig chỉ thức ứng dụng applicative trong phân tích hình thái liên dòng)	MODEL_TRANSLATED	morphology/Leipzig glossing
+6d3_sense:d720f1f0b651ab1e	cấu trúc ứng dụng chuyển thành tân ngữ trực tiếp / applicative (kết cấu ngữ pháp đưa cụm danh từ ngoại vi lên làm tân ngữ trực tiếp của động từ)	MODEL_TRANSLATED	syntax
+6d3_sense:13d74d003c8164d8	cách phát âm tắc không bật ra / applosion (quá trình tạo ra âm tắc không giải phóng luồng hơi ra ngoài)	MODEL_TRANSLATED	phonology
+6d3_sense:65ed05d158c4a777	âm tắc không bật hơi giải phóng / applosive (âm tắc giữ đóng thanh quản hoặc điểm tắc không bật ra, ký hiệu ◌̚ trong IPA)	MODEL_TRANSLATED	phonetics
+6d3_sense:f28becd035acb3f7	kết cấu đồng vị ngữ / apposition (cấu trúc đặt một danh ngữ ngay cạnh danh ngữ khác để giải thích tương đương và giữ cùng chức năng cú pháp)	MODEL_TRANSLATED	syntax
+6d3_sense:4d47937e3bc1aaf3	quan hệ đồng vị ngữ (mối quan hệ ngữ pháp giữa hai danh từ hoặc cụm danh từ đặt song song giải thích cho nhau)	MODEL_TRANSLATED	syntax
+6d3_sense:037a2e11adb085f3	quan hệ đồng vị giữa các danh ngữ (mối liên hệ đồng vị giữa các thành phần danh từ tương đương)	MODEL_TRANSLATED	morphology/syntax
+6d3_sense:8f941b123a114d5c	thức phòng tránh kết quả bất lợi / apprehensive mood (phạm trù thức động từ biểu thị kết quả không mong muốn cần đề phòng)	MODEL_TRANSLATED	syntax/mood
+6d3_sense:1029a234343b3e9b	thức biểu thị nguy cơ bất lợi / apprehensive (hình thái động từ diễn đạt kết cuộc không mong muốn)	MODEL_TRANSLATED	morphology/mood
+6d3_sense:33bcdeb7efdcde87	âm tiếp cận / âm trượt cận mở / approximant (phụ âm phát âm bằng cách thu hẹp nhẹ khoang phát âm mà không gây ma sát, gồm âm lỏng và âm lướt)	MODEL_TRANSLATED	phonetics
+6d3_sense:deb2e5051e929a3d	yếu tố phụ tố chỉ sở hữu / appurtenance (thành tố bổ nghĩa ghép vào đầu hoặc cuối từ gốc để tạo từ mới biểu thị sự thuộc về)	MODEL_TRANSLATED	syntax/morphology
+6d3_sense:6cda9e34546285d5	tính võ đoán của ký hiệu ngôn ngữ (không có mối liên hệ tự nhiên hay mô phỏng giữa hình thức âm thanh và ý nghĩa)	MODEL_TRANSLATED	semiotics/linguistics adj
+6d3_sense:e7d241c33d657781	vòng cung cốt truyện / đường cong diễn tiến truyện (dạng gọi tắt của story arc)	MODEL_TRANSLATED	discourse/narrative
+6d3_sense:c6316b523c308b4f	cổ ngữ / từ cổ không còn thông dụng (không còn dùng trong giao tiếp thường nhật nhưng vẫn gặp trong văn bản cổ và thỉnh thoảng dùng tạo sắc thái cổ kính)	MODEL_TRANSLATED	semantics/lexicology adj
+6d3_sense:4994476dd5cb0890	siêu âm vị / âm vị trung hòa / archiphoneme (đơn vị trừu tượng đại diện cho hai hay nhiều âm vị nền khi sự đối lập giữa chúng bị trung hòa hóa)	MODEL_TRANSLATED	phonology
+6d3_sense:8e6cc459453de0b1	thuộc về siêu âm vị (liên quan đến hoặc mang bản chất của archiphoneme)	MODEL_TRANSLATED	phonology adj
+6d3_sense:cdf5655bfb644100	ngôi trị vị ngữ / số lượng tham tố (số tham tố sumti được quy định trong định nghĩa một vị từ selbri trong ngôn ngữ Lojban)	MODEL_TRANSLATED	syntax/formal grammar
+6d3_sense:41e87c3f6fb9a586	ký hiệu chú giải quán từ / ART (chữ viết tắt chuẩn Leipzig chỉ quán từ hoặc mạo từ trong phân tích hình thái liên dòng)	MODEL_TRANSLATED	morphology/Leipzig glossing
+6d3_sense:0b39ceac56b13115	có đi kèm mạo từ ngữ pháp (thuộc về hoặc mang tính chất sử dụng thuật ngữ đi kèm với một quán từ)	MODEL_TRANSLATED	syntax adj
+6d3_sense:dc60c5edcd01ccfe	đứng sau hoặc kết hợp với mạo từ (dùng cụ thể cho từ hoặc cụm từ đi cùng quán từ)	MODEL_TRANSLATED	syntax adj
+6d3_sense:52baed1a343461c4	có thể phát âm rõ ràng được (có khả năng được cấu âm hoặc phát âm rành mạch trong lời nói)	MODEL_TRANSLATED	phonetics adj
+6d3_sense:7b9ec4d9b6e783a5	có khả năng cấu âm phát âm (có thể tạo ra rõ nét bằng bộ máy phát âm)	MODEL_TRANSLATED	phonology adj
+6d3_sense:81a8c83ae5886228	thuộc về quán từ / mạo từ (liên quan đến phạm trù mạo từ trong ngữ pháp)	MODEL_TRANSLATED	syntax adj
+6d3_sense:ffffb1227719cb29	được bổ nghĩa bằng quán từ (danh từ hoặc cụm từ có mạo từ đi kèm xác định)	MODEL_TRANSLATED	syntax adj
+6d3_sense:a1764429cc21854b	sự cấu âm (cơ chế tạo hình âm thanh lời nói bên trong bộ máy phát âm của thanh quản và khoang miệng)	MODEL_TRANSLATED	phonetics
+6d3_sense:b40fa620ef7edbce	bộ phận cấu âm / cơ quan phát âm (bất kỳ cơ quan nào trong đường thanh quản dùng để tạo âm lời nói)	MODEL_TRANSLATED	phonetics
+6d3_sense:f4e224ca61c3af30	cơ quan cấu âm lời nói (bộ phận trong khoang phát âm tham gia tạo lập âm vị)	MODEL_TRANSLATED	phonology
+6d3_sense:51faf0560f8beeaa	thuộc cấu âm / về mặt phát âm (liên quan đến hoạt động cấu âm hoặc ngữ âm học cấu âm)	MODEL_TRANSLATED	phonetics adj
+6d3_sense:3ce517019cf3b2b8	thuộc ngữ tộc Ấn-Iran / Aryan (liên quan đến các dân tộc, văn hóa và nhánh ngôn ngữ Ấn-Iran)	MODEL_TRANSLATED	historical linguistics adj
+6d3_sense:9470a69f44df95ee	phễu thanh quản - nắp thanh quản / aryepiglottal (phát âm bằng cách co nếp phễu thanh quản ép vào nắp thanh quản)	MODEL_TRANSLATED	phonetics adj
+6d3_sense:c4d7564092e74409	thuộc âm vị phễu - nắp thanh quản (cấu âm bằng sự tiếp xúc giữa nếp phễu thanh quản và nắp thanh quản)	MODEL_TRANSLATED	phonology adj
+6d3_sense:b7c3e2e18540ad2f	viết theo thể thơ Asclepiad (có hình thức nhịp điệu của câu thơ Asclepiad cổ điển)	MODEL_TRANSLATED	classical prosody adj
+6d3_sense:f41df9e5dd47601e	thuộc nhịp thơ Asclepiad (tuân theo mô thức nhịp thơ Asclepiad)	MODEL_TRANSLATED	classical prosody adj
+6d3_sense:b6986e0c3ef983aa	thể động từ / phạm trù thể / aspect (đặc tính ngữ pháp của động từ biểu thị cách người nói nhìn nhận diễn biến thời gian nội tại của hành động)	MODEL_TRANSLATED	syntax/aspect
+6d3_sense:396d710d8d493411	phạm trù thể hình thái của động từ (đặc trưng ngữ pháp phản ánh sự tình như một chỉnh thể hay quá trình đang diễn ra)	MODEL_TRANSLATED	morphology/aspect
+6d3_sense:928b43140572c3d7	thuộc phạm trù thể ngữ pháp (liên quan đến hoặc biểu thị thể của động từ)	MODEL_TRANSLATED	syntax adj
+6d3_sense:e761cc593aa6b9ff	dấu bật hơi mạnh / asper (dấu phụ chỉ âm bật hơi hoặc phát âm kèm âm /h/ đứng trước trong tiếng Hy Lạp cổ)	MODEL_TRANSLATED	phonetics/orthography
+6d3_sense:63b8a41c48a85e8f	dấu ký hiệu bật hơi / asper (dấu chỉ trạng thái bật hơi ở phần đầu từ)	MODEL_TRANSLATED	phonology/orthography
+6d3_sense:a7c99192a01de8e1	luồng hơi bật (luồng khí phụt mạnh đi kèm lúc buông tắc của phụ âm tắc hoặc âm xát)	MODEL_TRANSLATED	phonetics
+6d3_sense:5ff34a384e3e47db	âm bật hơi (âm lời nói được tạo ra kèm luồng hơi bật mạnh)	MODEL_TRANSLATED	morphology/phonetics
+6d3_sense:8e3d143525e09c3a	âm h bật hơi thanh hầu (sự bật hơi của phụ âm thanh hầu h)	MODEL_TRANSLATED	phonetics
+6d3_sense:cd0b385ed510f84e	chữ h câm ngăn nối âm trong tiếng Pháp / h aspiré (chữ h đầu từ tiếng Pháp không cho phép đọc nối phụ âm trước hoặc lược nguyên âm schwa trước nó)	MODEL_TRANSLATED	French phonetics
+6d3_sense:a73cb4a46ef2b026	sự bật hơi (luồng khí thoát ra mạnh sau khi giải phóng điểm tắc của một số phụ âm)	MODEL_TRANSLATED	phonetics
+6d3_sense:ee7e97b1d7f65917	hiện tượng bật hơi âm vị học (luồng hơi bật đi sau pha buông của phụ âm tắc vô thanh)	MODEL_TRANSLATED	phonology
+6d3_sense:4c866f7488df623b	tính chất bật hơi của phụ âm (luồng khí bật ra sau khi phát âm một số phụ âm)	MODEL_TRANSLATED	morphology/phonetics
+6d3_sense:1e59f86ce9bd5e28	chữ h câm đầu từ gốc Giéc-manh trong tiếng Pháp (chữ h đầu từ tiếng Pháp mang tính lịch sử có nguồn gốc Giéc-manh)	MODEL_TRANSLATED	French historical morphology
+6d3_sense:ca6d7636a0d58cdf	sự nhược hóa viết ghép chữ h (quá trình biến âm làm yếu phụ âm thể hiện bằng chữ ghép với h, nhất là ở đầu từ)	MODEL_TRANSLATED	historical phonology
+6d3_sense:2a858e9d617076b3	xát hóa thành âm xuýt / assibilate (biến đổi thành hoặc phát âm kèm âm xát xuýt sibilant)	MODEL_TRANSLATED	phonetics verb
+6d3_sense:f7cdce3e4624113d	biến âm thành phụ âm xuýt (chuyển hóa ngữ âm thông qua quá trình xát xuýt hóa)	MODEL_TRANSLATED	phonetics verb
+6d3_sense:06683a99befef56c	chuyển hóa phát âm kèm âm xuýt (làm biến đổi âm vị theo hướng mang sắc thái âm xuýt)	MODEL_TRANSLATED	phonology verb
+6d3_sense:fcbe0fc1595991e7	biến đổi theo quy luật xát xuýt hóa (chịu tác động của hiện tượng assibilation)	MODEL_TRANSLATED	phonology verb
+6d3_sense:2d9c6081cf53edaf	sự xát xuýt hóa / assibilation (biến đổi ngữ âm tạo ra phụ âm xuýt, thường là giai đoạn cuối của quá trình ngạc hóa)	MODEL_TRANSLATED	historical phonetics
+6d3_sense:faa82449eb0084e4	đồng hóa ngữ âm (trải qua quá trình đồng hóa âm thanh do ảnh hưởng của âm lân cận)	MODEL_TRANSLATED	phonetics verb
+6d3_sense:1cbdc0766ba1a81a	hòa âm nguyên âm / điệp nguyên âm / assonance (sự lặp lại các âm nguyên âm giống hoặc gần giống nhau giữa những phụ âm khác nhau trong thơ văn)	MODEL_TRANSLATED	phonetics/poetics
+6d3_sense:e12f395ca4cb487e	mang tính điệp nguyên âm (đặc trưng bởi sự lặp lại các âm nguyên âm tương đồng nối tiếp nhau)	MODEL_TRANSLATED	phonetics adj
+6d3_sense:46f6f7a6c71797b7	gồm hai thể nhịp khác nhau (chứa hai loại thước nhịp thơ khác biệt trong cùng dòng hoặc đoạn)	MODEL_TRANSLATED	classical phonology/prosody adj
+6d3_sense:2ea4a573e8cf12e0	tỉnh lược liên từ / asyndetic (lược bỏ liên từ giữa các vế câu nhằm tăng nhịp điệu hoặc hiệu quả tu từ)	MODEL_TRANSLATED	syntax/rhetoric adj
+6d3_sense:64a4da3d3151a392	phép tỉnh lược liên từ / asyndeton (biện pháp tu từ cố ý lược bỏ các từ nối liên từ giữa chuỗi từ hay mệnh đề)	MODEL_TRANSLATED	syntax/rhetoric
+6d3_sense:39e73fb2e3a7882b	vô đích / không có điểm kết thúc tự nhiên / atelic (biểu thị tình huống hay hành động không hướng tới điểm hoàn tất cố định)	MODEL_TRANSLATED	syntax/Aktionsart adj
+6d3_sense:3efcfc55f4362048	không thanh điệu / phi thanh điệu (không có hệ thống thanh điệu phân biệt nghĩa)	MODEL_TRANSLATED	morphology/tonology adj
+6d3_sense:3ca0b5df98abaff9	âm không nhấn trọng âm / phi thanh điệu (âm không mang thanh điệu hoặc không có trọng âm âm vực)	MODEL_TRANSLATED	phonology noun
+6d3_sense:c0fe77892a074463	bằng chứng chứng thực ngôn ngữ học (sự xuất hiện của từ hoặc hình thái được ghi nhận thực tế trong văn bản in hoặc tư liệu lưu trữ)	MODEL_TRANSLATED	historical linguistics/lexicography
+6d3_sense:9ac1937b93b8758c	lỗi hút hòa hợp ngữ pháp / attraction (lỗi sản sinh lời nói khi động từ bị hút chia theo một danh từ gần hơn thay vì đúng chủ ngữ)	MODEL_TRANSLATED	syntax/psycholinguistics
+6d3_sense:2bbc8752dd9627be	làm định ngữ bổ nghĩa trực tiếp (bổ nghĩa trực tiếp cho từ khác, thường là danh từ, ngay trong cùng cụm danh từ)	MODEL_TRANSLATED	syntax adj
+6d3_sense:d4c59b2ffa32002b	mang chức năng định ngữ nội cụm (bổ nghĩa cho thành tố khác trong cùng ngữ đoạn)	MODEL_TRANSLATED	morphology/syntax adj
+6d3_sense:610a59ec221bebba	thành phần định ngữ (từ hoặc cụm từ giữ vai trò định ngữ trong ngữ đoạn, đối lập với vị ngữ hay thực từ độc lập)	MODEL_TRANSLATED	syntax noun
+6d3_sense:abd2e3ef54ce0135	từ ngữ đóng vai trò định ngữ (thành phần bổ nghĩa trực tiếp trong cụm, phân biệt với vị ngữ)	MODEL_TRANSLATED	morphology noun
+6d3_sense:29775c539880c9f1	tính từ định ngữ (tính từ bổ nghĩa cho danh từ trung tâm ngay trong ngữ đoạn danh từ, thường đứng trước danh từ được bổ nghĩa)	MODEL_TRANSLATED	syntax
+6d3_sense:fc847c6ea1f75ea4	tính từ dùng làm định ngữ (tính từ đứng trực tiếp bổ nghĩa cho danh từ hạt nhân trong cụm danh từ)	MODEL_TRANSLATED	morphology/syntax
+6d3_sense:ed6d4877023e2745	danh từ định ngữ / danh từ bổ nghĩa danh từ (danh từ bổ nghĩa trực tiếp cho danh từ khác tương tự tính từ, có thể là từ đơn hay cụm danh từ)	MODEL_TRANSLATED	syntax
+6d3_sense:339b7bd80f583b38	danh từ chỉ thuộc tính phái sinh (danh từ biểu thị người hoặc vật mang một phẩm chất phát sinh từ hình vị gốc)	MODEL_TRANSLATED	morphology
+6d3_sense:0230e3f44e0a3729	thêm tiền tố quá khứ augment (gắn phụ tố tăng âm thời quá khứ vào thân động từ trong tiếng Hy Lạp cổ, Phạn...)	MODEL_TRANSLATED	historical syntax verb
+6d3_sense:fbd6c38e16449ea2	gắn phụ tố augment vào hình thái động từ (bổ sung tiền tố hoặc phụ tố tăng âm vào thân từ)	MODEL_TRANSLATED	historical morphology verb
+6d3_sense:4a992f9148817c3b	hình thái phóng đại / tăng cấp / augmentative (dạng từ biểu thị kích thước lớn, cường độ mạnh hoặc bậc tôn kính cao hơn)	MODEL_TRANSLATED	syntax/morphology
+6d3_sense:10f4afcddfe57de2	từ phái sinh tăng cấp phóng đại (hình thái từ vựng diễn tả quy mô lớn, mức độ tăng cường hoặc địa vị cao)	MODEL_TRANSLATED	morphology
+6d3_sense:bc100bc3c4eb287a	được chuẩn hóa thành ngôn ngữ tiêu chuẩn / ausbau (được định hình có chủ đích và có địa vị xã hội, chính trị, pháp lý như một ngôn ngữ chuẩn)	MODEL_TRANSLATED	sociolinguistics adj

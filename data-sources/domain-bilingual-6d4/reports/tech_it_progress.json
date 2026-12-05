@@ -1,86 +1,87 @@
 {
   "schemaVersion": "lookeng-6d4-domain-progress.v1",
-  "generatedAt": "2026-12-04T16:26:16Z",
+  "generatedAt": "2026-12-05T16:01:19Z",
   "domainId": "tech_it",
   "batchesProcessed": 32,
   "entriesTotal": 4425,
   "sensesTotal": 4792,
-  "translatedTotal": 750,
-  "translationCoverageRate": 0.1565,
+  "translatedTotal": 906,
+  "translationCoverageRate": 0.1891,
   "statusCounts": {
-    "MODEL_TRANSLATED": 163,
-    "HUMAN_REVIEW_REQUIRED": 2,
-    "SOURCE_VERIFIED": 585,
-    "PENDING": 4042
+    "MODEL_TRANSLATED": 315,
+    "HUMAN_REVIEW_REQUIRED": 5,
+    "SOURCE_VERIFIED": 586,
+    "PENDING": 3886
   },
   "sourceCounts": {
-    "llm_context_translation": 164,
+    "llm_context_translation": 314,
     "upstream_6d2_6d3": 97,
     "kaikki_vi_multiword_pos": 54,
     "wikipedia_wikidata_verified": 261,
-    "core_definition_aligned_curated": 111,
-    "pending_translation": 4042,
+    "core_definition_aligned_curated": 112,
+    "core_definition_aligned_llm": 6,
     "official_glossary_vi": 44,
+    "pending_translation": 3886,
     "skypedia_multiword_pos": 10,
-    "kaikki_vi_domain_marker": 8,
-    "core_definition_aligned_llm": 1
+    "kaikki_vi_domain_marker": 8
   },
   "subdomainBreakdown": {
     "ai_ml": {
       "total": 728,
-      "MODEL_TRANSLATED": 23,
+      "MODEL_TRANSLATED": 33,
       "SOURCE_VERIFIED": 80,
-      "PENDING": 625
+      "PENDING": 615
     },
     "cloud_computing": {
       "total": 129,
-      "MODEL_TRANSLATED": 1,
-      "PENDING": 104,
-      "SOURCE_VERIFIED": 24
+      "MODEL_TRANSLATED": 4,
+      "PENDING": 100,
+      "SOURCE_VERIFIED": 25
     },
     "computer_networks": {
       "total": 627,
-      "MODEL_TRANSLATED": 22,
+      "MODEL_TRANSLATED": 35,
       "SOURCE_VERIFIED": 78,
-      "PENDING": 527
+      "PENDING": 514
     },
     "cybersecurity": {
       "total": 1505,
-      "MODEL_TRANSLATED": 81,
-      "HUMAN_REVIEW_REQUIRED": 1,
+      "MODEL_TRANSLATED": 173,
+      "HUMAN_REVIEW_REQUIRED": 3,
       "SOURCE_VERIFIED": 121,
-      "PENDING": 1302
+      "PENDING": 1208
     },
     "data_science": {
       "total": 343,
-      "MODEL_TRANSLATED": 4,
+      "MODEL_TRANSLATED": 6,
       "SOURCE_VERIFIED": 50,
-      "PENDING": 289
+      "PENDING": 287
     },
     "devops": {
       "total": 66,
-      "MODEL_TRANSLATED": 2,
-      "PENDING": 47,
-      "SOURCE_VERIFIED": 17
+      "MODEL_TRANSLATED": 5,
+      "SOURCE_VERIFIED": 17,
+      "PENDING": 44
     },
     "programming": {
       "total": 938,
-      "MODEL_TRANSLATED": 18,
+      "MODEL_TRANSLATED": 32,
       "SOURCE_VERIFIED": 147,
-      "PENDING": 773
+      "PENDING": 758,
+      "HUMAN_REVIEW_REQUIRED": 1
     },
     "software_engineering": {
       "total": 456,
-      "MODEL_TRANSLATED": 12,
+      "MODEL_TRANSLATED": 27,
       "SOURCE_VERIFIED": 68,
       "HUMAN_REVIEW_REQUIRED": 1,
-      "PENDING": 375
+      "PENDING": 360
     }
   },
-  "pendingBatchesExported": 27,
+  "pendingBatchesExported": 26,
   "outputArtifact": {
     "relativePath": "data-sources/domain-bilingual-6d4/translated/tech_it.jsonl",
-    "bytes": 17664920,
-    "sha256": "fcdfeaa067dc91a10ee7fbef4ab8be92427bb455af2250859eab7203d62659de"
+    "bytes": 17789450,
+    "sha256": "c91a456982ab8c1d41c4530ab02ff9af41a6ada182efa079437f63e117be4364"
   }
 }

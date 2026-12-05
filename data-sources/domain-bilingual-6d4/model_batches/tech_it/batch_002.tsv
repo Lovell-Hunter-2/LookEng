@@ -1,0 +1,151 @@
+sense_id	meaningVi	translationStatus	note
+6d2_sense:c88bc03ef3232094	nhận dạng tài sản AI (việc sử dụng thuộc tính và phương thức để định danh duy nhất một tài sản)	MODEL_TRANSLATED	NIST cybersecurity asset identification
+6d2_sense:8e8c960e836069b5	nội dung rác do AI tạo / AI slop (nội dung chất lượng thấp do AI tạo sinh sản xuất hàng loạt thiên về số lượng)	MODEL_TRANSLATED	AI/ML generative output
+6d2_sense:ea18720873e78bd3	mã định danh ứng dụng thẻ / AID (định danh duy nhất toàn cầu của ứng dụng trên thẻ thông minh theo ISO/IEC 7816-4)	MODEL_TRANSLATED	NIST cybersecurity smartcard
+6d2_sense:d76ec1a367224a55	cách ly vật lý / khe hở không khí (giao diện giữa hai hệ thống không kết nối vật lý và không truyền dữ liệu tự động, chỉ chuyển thủ công)	MODEL_TRANSLATED	NIST cybersecurity
+6d2_sense:5d29b9419658026f	cách ly mạng vật lý (biện pháp bảo mật tách biệt hoàn toàn mạng máy tính an toàn khỏi các mạng không tin cậy như Internet)	MODEL_TRANSLATED	computer networks security
+6d2_sense:f87854500cc4a6fa	phê duyệt vận hành hệ thống / ATO (lỗi ghép mục từ nguồn NIST: định nghĩa của Authorization to Operate bị gắn nhầm cho Air Traffic Organization)	HUMAN_REVIEW_REQUIRED	NIST upstream def mismatch (ATO def attached to Air Traffic Organization)
+6d2_sense:531fc80435616bcc	phát tặng token / airdrop (phân phối các token kỹ thuật số đến danh sách địa chỉ blockchain)	MODEL_TRANSLATED	blockchain security
+6d2_sense:68b63fc4f9ecda8e	tường cách ly vật lý / airwall (phần cấu hình mạng tách biệt vật lý máy tính khỏi mạng rộng hơn như Internet)	MODEL_TRANSLATED	computer networks
+6d2_sense:ded9ab9c3cbf56cc	kỹ thuật Ajax (Asynchronous JavaScript and XML — kỹ thuật web gửi yêu cầu HTTP bất đồng bộ để cập nhật cục bộ trang web không cần tải lại toàn bộ)	MODEL_TRANSLATED	web development
+6d2_sense:b724388827360e26	Ajax hóa (việc áp dụng kỹ thuật Ajax trong mã nguồn JavaScript)	MODEL_TRANSLATED	software engineering
+6d2_sense:3c4c3ddfdff56bfe	độ dài bit dữ liệu liên kết Alen (số bit của phần dữ liệu liên kết trong mật mã xác thực)	MODEL_TRANSLATED	NIST cryptography
+6d2_sense:fc3175f3b89b36d6	thời hạn sử dụng thuật toán của bên khởi tạo (khoảng thời gian một thuật toán mật mã được phép dùng để mã hóa hoặc tạo chữ ký số)	MODEL_TRANSLATED	NIST cryptography
+6d2_sense:83abb0a04ff5c5d4	tuổi thọ an toàn của thuật toán (khoảng thời gian ước tính mà dữ liệu được bảo vệ bởi thuật toán mật mã còn duy trì tính bảo mật)	MODEL_TRANSLATED	NIST cryptography
+6d2_sense:3569ac0cab822fc3	tối ưu hóa bằng thuật toán (áp dụng công thức toán học để tính tổng chi phí - lợi ích doanh nghiệp theo cách cơ học dựa trên chi phí ước tính)	MODEL_TRANSLATED	NIST risk/security analysis
+6d2_sense:1bb8673165f9f4df	bí danh / tên thay thế (tên gọi thay thế gắn cho cột dữ liệu hoặc đối tượng nhằm tránh nhầm lẫn khi truy vấn)	MODEL_TRANSLATED	data science/databases
+6d2_sense:39ab59cc44d61f3e	khối chứa căn chỉnh / alignment container (hình chữ nhật bao ngoài dùng làm khung căn chỉnh đối tượng trong bố cục CSS)	MODEL_TRANSLATED	web layout/cloud UI
+6d2_sense:3399dc557f915b3c	đối tượng được căn chỉnh / alignment subject (phần tử hoặc nhóm phần tử được căn chỉnh bên trong khối chứa theo chế độ bố cục CSS)	MODEL_TRANSLATED	web layout/cloud UI
+6d2_sense:533ddfd11f93e5b6	số điện thoại toàn chữ số (số điện thoại chỉ gồm chữ số, thay thế mã tổng đài bằng chữ cái trước đây)	MODEL_TRANSLATED	telecom networks
+6d2_sense:f6f60c0f8d45fab3	độ lệch Allan (định nghĩa nguồn NIST bị khuyết: chỉ dẫn xem tài liệu gốc)	HUMAN_REVIEW_REQUIRED	incomplete upstream NIST placeholder definition
+6d2_sense:44533a21b07b5d32	cấp phát bộ nhớ (dành riêng một vùng bộ nhớ cho chương trình máy tính sử dụng)	MODEL_TRANSLATED	programming
+6d2_sense:8aa0d954efd7cbd3	bản alpha (phiên bản đầu tiên của phần mềm, thường chỉ lưu hành và kiểm thử nội bộ bởi nhà phát triển)	MODEL_TRANSLATED	programming
+6d2_sense:45c4f91a4b1e92f9	kênh alpha (kênh biểu diễn độ mờ đục hay độ trong suốt bên cạnh các kênh màu RGB trong ảnh số)	MODEL_TRANSLATED	graphics programming
+6d2_sense:7a8d68bdb412d2f3	bảng chữ cái / bộ ký hiệu (tập hợp hữu hạn gồm từ hai ký hiệu trở lên trong lý thuyết thông tin và mật mã)	MODEL_TRANSLATED	NIST cryptography
+6d2_sense:3acbe2a8e19dc43c	bộ ký tự / bảng chữ cái (tập hợp hữu hạn các ký hiệu phân biệt được trong ngôn ngữ hình thức)	MODEL_TRANSLATED	programming/formal languages
+6d2_sense:275d22aac2e0f3e6	kích thước bộ ký hiệu (số lượng ký hiệu phân biệt mà nguồn nhiễu sinh ra)	MODEL_TRANSLATED	NIST entropy source
+6d2_sense:dac806b8cdf5a4eb	tiện ích mở rộng ALPN (Application-Layer Protocol Negotiation — cơ chế trong TLS giúp đàm phán giao thức tầng ứng dụng không cần thêm lượt trao đổi)	MODEL_TRANSLATED	cybersecurity/TLS
+6d2_sense:0b4e82faf04e687a	quy tắc độ mơ hồ (p, q) (quy tắc bảo mật thống kê đánh giá mức lộ thông tin cá nhân qua tỷ lệ p/q sau khi công bố số liệu)	MODEL_TRANSLATED	NIST statistical disclosure control
+6d2_sense:4f2245326e87a51d	Cơ quan Đăng ký Số Internet Hoa Kỳ / ARIN (tổ chức cấp phát và đăng ký tài nguyên Internet cho Mỹ, Canada và vùng Caribe)	MODEL_TRANSLATED	internet registry/networking
+6d2_sense:df41c150c41cf7c7	học máy đối nghịch / AML (các cuộc tấn công khai thác bản chất thống kê dựa trên dữ liệu của hệ thống học máy)	MODEL_TRANSLATED	NIST adversarial ML
+6d2_sense:83ee671ce68dfa03	cách tiếp cận phân tích rủi ro (phương pháp xác định điểm xuất phát, mức độ chi tiết và cách xử lý các kịch bản đe dọa tương đồng trong đánh giá rủi ro)	MODEL_TRANSLATED	NIST risk assessment
+6d2_sense:f9a7cc2340b3c006	hệ thống phân tích (hệ thống CNTT xử lý dữ liệu đầu ra từ phần mềm trung gian, gồm cơ sở dữ liệu, phần mềm xử lý và dịch vụ web)	MODEL_TRANSLATED	NIST architecture
+6d2_sense:70c945950f4886fc	đầu nối lưỡng tính (đầu nối hoặc cổng ghép nối có thể kết nối trực tiếp với đầu nối cùng loại thay vì phân biệt đực/cái)	MODEL_TRANSLATED	hardware/interfaces
+6d2_sense:17da2e4b2eb5a054	quản lý ứng phó và khôi phục sự cố bất thường (năng lực ISCM bảo đảm phản hồi kịp thời sự cố thường nhật và bất thường để giảm thiểu tác động)	MODEL_TRANSLATED	NIST ISCM
+6d2_sense:6b856987fd6662ca	sự bất thường / dị thường (tình trạng sai lệch so với kỳ vọng dựa trên đặc tả yêu cầu, tài liệu thiết kế, tiêu chuẩn hoặc kinh nghiệm)	MODEL_TRANSLATED	NIST cybersecurity
+6d2_sense:ba3bd1914a3a4501	tính ẩn danh (trạng thái trong định danh cho phép nhận biết một thực thể tách biệt nhưng không đủ thông tin để liên kết tới danh tính đã biết)	MODEL_TRANSLATED	NIST privacy/identity
+6d2_sense:d1177c5357fe7597	ẩn danh hóa dữ liệu (quy trình loại bỏ mối liên kết giữa tập dữ liệu nhận dạng và chủ thể dữ liệu)	MODEL_TRANSLATED	data science privacy
+6d2_sense:174576367697099e	dữ liệu đã ẩn danh (dữ liệu mà bên nhận thông tin không thể xác định được danh tính bệnh nhân hoặc cá nhân liên quan)	MODEL_TRANSLATED	NIST privacy
+6d2_sense:fd87bab33535155a	thông tin đã ẩn danh vĩnh viễn (thông tin nhận dạng trước đây đã được khử định danh và không còn mã hay liên kết để tái định danh)	MODEL_TRANSLATED	NIST privacy
+6d2_sense:4c7784740027a08e	công cụ ẩn danh hóa truy cập (phần mềm đóng vai trò proxy giúp che giấu dấu vết hoạt động Internet của người dùng)	MODEL_TRANSLATED	computer networks privacy
+6d2_sense:8e6ce8bd373b6542	định danh ẩn danh (mã nhận dạng của một người nhưng không cho phép xác định rõ danh tính thể nhân)	MODEL_TRANSLATED	NIST privacy
+6d2_sense:7504e29a3db0afdd	kỹ thuật chống điều tra số / anti-forensic (kỹ thuật che giấu hoặc tiêu hủy dữ liệu nhằm ngăn cản người khác truy xuất, phân tích)	MODEL_TRANSLATED	cybersecurity forensics
+6d2_sense:5971bc467fee959c	khả năng chống gây nhiễu (kết quả của các biện pháp kháng lại nỗ lực làm gián đoạn thu nhận tín hiệu truyền thông)	MODEL_TRANSLATED	NIST comms security
+6d2_sense:1c3f81229fda85bc	khả năng chống nhận dạng dấu vết tín hiệu (kết quả của biện pháp ngăn chặn việc định danh duy nhất bộ phát qua tham số tín hiệu)	MODEL_TRANSLATED	NIST comms security
+6d2_sense:16198034ae1bfdb3	khả năng chống giả mạo tín hiệu (kết quả của biện pháp kháng lại hành vi đánh lừa hoặc thao túng truyền thông dựa trên tham số tín hiệu)	MODEL_TRANSLATED	NIST comms security
+6d2_sense:0537fd13f19e904d	tỷ lệ tái định danh dự kiến (tỷ lệ tái định danh mà dữ liệu khử định danh có khả năng đạt phải khi tổ chức xem xét tái định danh)	MODEL_TRANSLATED	NIST privacy
+6d2_sense:21a6fb7a61d0ea13	chống trình gỡ lỗi (có cơ chế ngăn cản hoặc gây khó khăn cho việc sử dụng trình gỡ lỗi)	MODEL_TRANSLATED	software engineering/reversing
+6d2_sense:d7562567c7caedb3	phản từ điển / antidictionary (tập hợp tất cả các từ có độ dài tối thiểu không bao giờ xuất hiện trong một chuỗi cho trước)	MODEL_TRANSLATED	stringology/AI
+6d2_sense:86d25703b18b04f1	gói tin xác nhận chống trùng lặp / antipacket (bản ghi báo gói dữ liệu đã nhận thành công và ngăn gửi lại cho cùng người nhận)	MODEL_TRANSLATED	computer networks
+6d2_sense:85db29e9696b70d8	phản mẫu thiết kế / antipattern (mẫu thiết kế được dùng phổ biến nhưng thực tế lại kém hiệu quả hoặc phản tác dụng)	MODEL_TRANSLATED	software engineering
+6d2_sense:f4b4f2f884d59ac4	Viên chức phê duyệt vận hành / AO (người có thẩm quyền chính thức chịu trách nhiệm vận hành hệ thống thông tin ở mức rủi ro chấp nhận được)	MODEL_TRANSLATED	NIST RMF
+6d2_sense:06c6dd4be26b0be4	Đại diện được ủy quyền của Viên chức phê duyệt / AODR (viên chức đại diện AO triển khai và điều phối các hoạt động cấp phép an toàn)	MODEL_TRANSLATED	NIST RMF
+6d2_sense:b636221e9b1d8361	đường ống bảo đảm / AP (tập hợp các tiến trình lọc sắp xếp tuyến tính dùng giao tiếp liên tiến trình một chiều có kiểm soát truy cập)	MODEL_TRANSLATED	NIST security architecture
+6d2_sense:d120b828dfcda65a	khoang phân tách luồng / apartment (không gian khái niệm trong kiến trúc đa luồng nơi đối tượng phải giao tiếp qua proxy)	MODEL_TRANSLATED	concurrency/networking architecture
+6d2_sense:20d61aeee0370d47	đơn vị dữ liệu giao thức ứng dụng / APDU (đơn vị giao tiếp tầng ứng dụng OSI giữa đầu đọc thẻ thông minh và thẻ thông minh theo ISO 7816-4)	MODEL_TRANSLATED	NIST smartcard/OSI
+6d2_sense:58878df61a117c9d	kiểm định mẫu không tuần hoàn (kiểm định thống kê nhằm loại bỏ chuỗi có quá nhiều lần xuất hiện một mẫu không tuần hoàn cho trước)	MODEL_TRANSLATED	NIST SP 800-22 randomness
+6d2_sense:32e2f8084292d0ed	giao diện lập trình ứng dụng / API (tập hợp tính năng và quy tắc trong phần mềm cho phép phần mềm khác tương tác lập trình với nó)	MODEL_TRANSLATED	software engineering/MDN
+6d2_sense:673739153c6c8fe7	giao diện lập trình ứng dụng / API (điểm truy cập hệ thống hoặc hàm thư viện có cú pháp xác định rõ để ứng dụng gọi chức năng)	MODEL_TRANSLATED	NIST/software engineering
+6d2_sense:217da873ca3cf2b2	cổng API / API gateway (công cụ tập hợp các API ứng dụng tại một điểm chung để quản lý xác thực, phân quyền và giới hạn lưu lượng tập trung)	MODEL_TRANSLATED	cybersecurity/architecture
+6d2_sense:b21542fbb66b433a	Trung tâm Thông tin Mạng châu Á - Thái Bình Dương / APNIC (tổ chức đăng ký Internet khu vực cấp phát và đăng ký tài nguyên Internet châu Á - TBD)	MODEL_TRANSLATED	internet governance/security
+6d2_sense:f9c47de0c44efa26	trình duyệt Apple Safari (trình duyệt web do Apple phát triển trên macOS, iOS, iPadOS và visionOS dựa trên engine WebKit)	MODEL_TRANSLATED	software engineering/MDN
+6d2_sense:b7fd9ec6fee3ab12	người đăng ký định danh / applicant (chủ thể đang trải qua quy trình xác minh danh tính và đăng ký cấp chứng thực)	MODEL_TRANSLATED	NIST digital identity
+6d2_sense:2618af43731101ba	ứng dụng (chương trình phần mềm được vận hành trên một hệ thống thông tin)	MODEL_TRANSLATED	NIST cybersecurity
+6d2_sense:4d5648b5f904ecaf	danh sách cho phép ứng dụng (danh sách các ứng dụng và thành phần phần mềm được phép hiện diện hoặc chạy trên máy chủ theo chuẩn cấu hình)	MODEL_TRANSLATED	NIST cybersecurity allowlisting
+6d2_sense:256e7b50c84cc0f6	ngữ cảnh ứng dụng (ngữ cảnh duyệt web cấp cao nhất xác định cách hiển thị và phạm vi URL của ứng dụng web trong file manifest)	MODEL_TRANSLATED	web programming/MDN
+6d2_sense:59766ffec0aa28b9	tường lửa tầng ứng dụng (tường lửa dùng phân tích giao thức có trạng thái để kiểm tra lưu lượng mạng cho một hoặc nhiều ứng dụng)	MODEL_TRANSLATED	NIST network security
+6d2_sense:c3f7bae30cc392b9	khả năng giao tiếp ứng dụng IoT (khả năng các thiết bị tính toán khác giao tiếp với thiết bị IoT thông qua ứng dụng của thiết bị đó)	MODEL_TRANSLATED	NIST IoT security
+6d2_sense:6b522c808193b3b6	tầng ứng dụng (tầng trong ngăn xếp giao thức TCP/IP đảm nhiệm gửi và nhận dữ liệu cho các ứng dụng cụ thể như DNS, HTTP, SMTP)	MODEL_TRANSLATED	computer networks
+6d2_sense:621332d8128a0f8b	cổng chuyển tiếp mức ứng dụng / ALG (tác nhân dịch giao thức chuyên biệt cho phép ứng dụng như VoIP hoạt động xuyên qua NAT và các vùng địa chỉ)	MODEL_TRANSLATED	NIST network security
+6d2_sense:e0000794e3989054	đơn vị dữ liệu giao thức ứng dụng (đơn vị giao tiếp tầng ứng dụng OSI giữa đầu đọc và thẻ thông minh theo chuẩn ISO 7816-4)	MODEL_TRANSLATED	computer networks/smartcard
+6d2_sense:caaddc6af8760b47	chuyển đổi giao thức ứng dụng (chức năng chuyển đổi thông tin từ giao thức này sang giao thức khác)	MODEL_TRANSLATED	computer networks
+6d2_sense:9fda02ecf4921031	ảo hóa ứng dụng (triển khai ảo giao diện lập trình ứng dụng API mà chương trình đang chạy kỳ vọng sử dụng)	MODEL_TRANSLATED	cloud computing/virtualization
+6d2_sense:e10b681a984a250f	cổng proxy ứng dụng (tường lửa kết hợp kiểm soát truy cập tầng thấp với chức năng tầng cao và dùng proxy làm trung gian giữa hai máy chủ)	MODEL_TRANSLATED	NIST firewall
+6d2_sense:31583d92fe4fc7a5	mạch tích hợp chuyên dụng / ASIC (vi mạch số hoặc tương tự được thiết kế riêng cho một chức năng cố định và không thể tái cấu hình)	MODEL_TRANSLATED	hardware security/NIST
+6d2_sense:bf91a7b7adb34345	áp dụng bảo vệ mật mã (tùy thuật toán, thực hiện mã hóa hoặc ký dữ liệu, tạo hàm băm, mã xác thực MAC hoặc thiết lập khóa)	MODEL_TRANSLATED	NIST cryptography
+6d2_sense:8990754498f234be	trạng thái phê duyệt sử dụng (chỉ báo tình trạng chấp thuận áp dụng của một chuẩn hoặc thuật toán đối với Chính phủ Liên bang Hoa Kỳ)	MODEL_TRANSLATED	NIST standards
+6d2_sense:0910c6abb4cf187c	phê duyệt đưa vào vận hành / ATO (quyết định quản lý chính thức cho phép vận hành hệ thống thông tin và chấp nhận rủi ro dựa trên các biện pháp kiểm soát)	MODEL_TRANSLATED	NIST RMF
+6d2_sense:98d750c4974ae38e	mật mã được phê duyệt (thuật toán hoặc kỹ thuật mật mã được tiêu chuẩn FIPS hoặc khuyến nghị của NIST chấp thuận)	MODEL_TRANSLATED	NIST cryptography
+6d2_sense:69cd2347d058e12b	nguồn entropy được phê duyệt (nguồn tạo ngẫu nhiên đã được thẩm định tuân thủ chuẩn NIST SP 800-90B)	MODEL_TRANSLATED	NIST cryptography
+6d2_sense:3a98e35aa4355309	thuật toán băm được phê duyệt (các thuật toán hàm băm mật mã được quy định trong tiêu chuẩn FIPS 180-4)	MODEL_TRANSLATED	NIST cryptography
+6d2_sense:4bc9012b2111e339	kiểm định entropy xấp xỉ (kiểm định so sánh tần suất các khối chồng lấp độ dài liên tiếp m và m+1 với kết quả kỳ vọng của chuỗi chuẩn)	MODEL_TRANSLATED	NIST SP 800-22
+6d2_sense:b6b562ab3ea382c9	mối đe dọa dai dẳng có chủ đích / APT (kẻ tấn công tinh vi có nguồn lực lớn dùng nhiều hướng tấn công nhằm xâm nhập lâu dài và đánh cắp hoặc phá hoại hạ tầng CNTT)	MODEL_TRANSLATED	NIST cybersecurity
+6d2_sense:0107a7a1fd0651cb	thực tế tăng cường / AR (viết tắt của augmented reality)	MODEL_TRANSLATED	AI/AR abbreviation
+6d2_sense:0e050ec184dd46e7	mẫu kiến trúc (thiết kế chuẩn trong kiến trúc phần mềm có phạm vi bao quát rộng hơn so với mẫu thiết kế thông thường)	MODEL_TRANSLATED	software engineering
+6d2_sense:69eaaf38e64a271b	kiến trúc hệ thống (các khái niệm hoặc đặc tính cốt lõi của hệ thống trong môi trường của nó, thể hiện qua thành phần, quan hệ và nguyên lý thiết kế)	MODEL_TRANSLATED	NIST systems engineering
+6d2_sense:9ce0d7b75c052420	cấu trúc kiến trúc cơ bản (các cấu trúc thiết kế làm khối xây dựng nền tảng cho một kiến trúc khái niệm)	MODEL_TRANSLATED	NIST architecture
+6d2_sense:3dd8f136dcbe0ca1	mô tả kiến trúc (sản phẩm tài liệu dùng để diễn đạt kiến trúc của một hệ thống)	MODEL_TRANSLATED	NIST architecture
+6d2_sense:33cf22b4f3ca462d	nguyên tắc thiết kế kiến trúc (thực hành tốt nhất từ các hệ thống chia sẻ thông tin quy mô lớn dùng định hướng bảo mật và quyền riêng tư)	MODEL_TRANSLATED	NIST HIE security
+6d2_sense:a98706cd91b9a4f4	khung kiến trúc (tập hợp quy ước, nguyên lý và thực hành để mô tả kiến trúc trong một lĩnh vực ứng dụng cụ thể)	MODEL_TRANSLATED	software engineering
+6d2_sense:a8f61a6be9b7a083	góc nhìn kiến trúc (sản phẩm diễn đạt kiến trúc hệ thống từ góc độ các mối quan tâm cụ thể của hệ thống)	MODEL_TRANSLATED	NIST architecture
+6d2_sense:1f7646168c6537ce	quan điểm kiến trúc (tài liệu quy định các quy ước xây dựng, diễn giải và sử dụng các góc nhìn kiến trúc)	MODEL_TRANSLATED	NIST architecture
+6d2_sense:c26810ba1915fb92	kho lưu trữ dài hạn / archive (nơi lưu trữ tách biệt về mặt vật lý cho dữ liệu dài hạn)	MODEL_TRANSLATED	NIST storage security
+6d2_sense:4690aa6a6b934f61	cơ sở lưu trữ dài hạn (nơi hoặc hạ tầng lưu trữ dài hạn được tách biệt vật lý)	MODEL_TRANSLATED	NIST storage security
+6d2_sense:bd6d5b3fcae7df80	diện tích dưới đường cong / AUC (thước đo khả năng phân biệt lớp của bộ phân loại học máy thông qua diện tích dưới đường cong ROC)	MODEL_TRANSLATED	machine learning evaluation
+6d2_sense:07b5178d7ead64d1	đối số (giá trị thực tế kiểu nguyên thủy hoặc đối tượng được truyền làm đầu vào khi gọi hàm, phân biệt với tham số trong định nghĩa hàm)	MODEL_TRANSLATED	programming/MDN
+6d2_sense:952d3cb9f98fb34f	đặc tả ARIA (Accessible Rich Internet Applications — chuẩn W3C giúp nội dung web động và điều khiển giao diện dễ tiếp cận hơn cho người khuyết tật)	MODEL_TRANSLATED	web accessibility/MDN
+6d2_sense:65965bf4e2b8d96d	ARIN (tổ chức đăng ký Internet khu vực quản lý phân bổ tài nguyên mạng cho Mỹ, Canada và nhiều đảo Caribe, Bắc Đại Tây Dương)	MODEL_TRANSLATED	internet registry
+6d2_sense:845e52e0551fd010	mật mã thay thế giữ dấu câu / aristocrat (loại mật mã thay thế trong đó dấu câu và khoảng trắng gốc được giữ nguyên)	MODEL_TRANSLATED	classical cryptography
+6d2_sense:7ebbf6cdd577766d	hệ tiên đề Armstrong (tập các quy tắc suy diễn dùng để suy ra toàn bộ phụ thuộc hàm trong cơ sở dữ liệu quan hệ)	MODEL_TRANSLATED	databases/data science
+6d2_sense:dd6433c01f19e54b	tên miền .arpa / ARPA (tên miền cấp cao nhất dùng cho hạ tầng Internet và tra cứu DNS ngược, bắt nguồn từ cơ quan ARPA/DARPA)	MODEL_TRANSLATED	internet infrastructure/MDN
+6d2_sense:eff3b030b34d6a4f	mảng / array (cấu trúc dữ liệu lưu trữ tập hợp có thứ tự nhiều giá trị dưới một tên biến duy nhất và truy cập qua chỉ số nguyên)	MODEL_TRANSLATED	programming/MDN
+6d2_sense:df0c83b1da3fd53b	mảng có độ dài cố định (cấu trúc dữ liệu lưu tập các phần tử theo chỉ số nguyên với kích thước xác định)	MODEL_TRANSLATED	NIST/data structures
+6d2_sense:0b75454130901ec8	nhiễu giả / artifact (biến dạng nhìn thấy hoặc nghe thấy trong tệp âm thanh, video, hình ảnh do nén mất dữ liệu hoặc nhiễu vật lý khi thu nhận)	MODEL_TRANSLATED	multimedia/signal processing
+6d2_sense:0f34554944acba0d	mô hình trí tuệ nhân tạo (thành phần của hệ thống thông tin triển khai công nghệ AI bằng kỹ thuật tính toán, thống kê hoặc học máy để tạo đầu ra từ đầu vào)	MODEL_TRANSLATED	NIST AI RMF
+6d2_sense:fe5af7aac1ef7927	kiểm thử thâm nhập đối kháng AI / AI red-teaming (hoạt động kiểm thử có cấu trúc nhằm phát hiện lỗi và lỗ hổng trong hệ thống AI trong môi trường kiểm soát)	MODEL_TRANSLATED	NIST AI security
+6d2_sense:c19a157510e8fa96	hệ thống trí tuệ nhân tạo (bất kỳ hệ thống dữ liệu, phần mềm, phần cứng hoặc ứng dụng nào vận hành toàn phần hoặc một phần bằng AI)	MODEL_TRANSLATED	NIST AI RMF
+6d2_sense:25ade1d8f0d9fd24	bằng trí tuệ nhân tạo / một cách thông minh nhân tạo (thực hiện thông qua hoặc nhờ vào trí tuệ nhân tạo)	MODEL_TRANSLATED	AI/ML adverb
+6d2_sense:3fb1b77102620978	hệ thống tự trị / AS (Autonomous System — mạng máy tính thuộc một tổ chức có quyền sở hữu và quảng bá dải địa chỉ IP trên Internet)	MODEL_TRANSLATED	computer networks
+6d2_sense:6512c39339917952	Trung tâm Thông tin Mạng châu Á - Thái Bình Dương (tổ chức đăng ký Internet khu vực cấp phát và đăng ký tài nguyên mạng tại châu Á - Thái Bình Dương)	MODEL_TRANSLATED	computer networks
+6d2_sense:8fcd9e4f5bda3e8e	khía cạnh đánh giá (các phần, tính năng và đặc trưng được dùng để mô tả, xem xét, diễn giải hoặc đánh giá một đối tượng)	MODEL_TRANSLATED	NIST assessment
+6d2_sense:73342c92c6b7b93a	ngôn ngữ lập trình hướng khía cạnh (ngôn ngữ lập trình tăng tính mô-đun bằng cách tách biệt các mối quan tâm cắt ngang)	MODEL_TRANSLATED	software engineering
+6d2_sense:fa6fff4e93dfedbe	trình hợp dịch / assembler (chương trình đọc mã nguồn hợp ngữ và tạo ra mã máy thực thi kèm thông tin cho trình liên kết và gỡ lỗi)	MODEL_TRANSLATED	software engineering
+6d2_sense:b4ce2639f70f6b1a	cụm lắp ráp (bộ phận cấu thành một phần thiết bị, có thể cấp phát và thay thế như một đơn vị độc lập)	MODEL_TRANSLATED	NIST hardware asset
+6d2_sense:6196a3132848b1f9	khẳng định điều kiện / assert (khai báo rằng một biểu thức hoặc điều kiện phải đúng tại điểm xác định trong mã nguồn, nếu sai sẽ báo lỗi để bảo vệ chương trình)	MODEL_TRANSLATED	software engineering
+6d2_sense:d2cebf1bfa849be9	câu lệnh khẳng định / assertion (lệnh trong chương trình khẳng định một điều kiện phải đúng tại thời điểm chạy, thường dùng khi gỡ lỗi)	MODEL_TRANSLATED	programming
+6d2_sense:2d0ed2d60db92d58	trình xuất xác nhận danh tính (phương thức mà xác nhận danh tính assertion được truyền tới bên tin cậy RP)	MODEL_TRANSLATED	NIST digital identity
+6d2_sense:744516275bf07683	hoạt động kiểm định đánh giá (đối tượng đánh giá gồm các công việc bảo vệ hệ thống có sự tham gia của con người như sao lưu dữ liệu, giám sát lưu lượng mạng)	MODEL_TRANSLATED	NIST RMF/DevSecOps
+6d2_sense:5c73904d4fe2b4fc	biên giới đánh giá (phạm vi các đối tượng thuộc chương trình giám sát liên tục ISCM, thường bao trùm toàn bộ mạng đến chu vi ngoài)	MODEL_TRANSLATED	NIST ISCM
+6d2_sense:5e24e945cee28422	mức độ đầy đủ của đánh giá (tỷ lệ thông tin an ninh giám sát liên tục thu thập được trên mọi đối tượng cho mọi kiểm tra lỗi trong kỳ)	MODEL_TRANSLATED	NIST ISCM
+6d2_sense:17b6636664b3f380	yếu tố đánh giá (một khái niệm ISCM cụ thể được thẩm định trong ngữ cảnh một bước quy trình ISCM nhất định)	MODEL_TRANSLATED	NIST ISCM
+6d2_sense:2a19a0ecda265d97	thuộc tính yếu tố đánh giá (mục thông tin gắn với một yếu tố đánh giá như nguồn gốc hoặc cấp độ quản trị rủi ro áp dụng)	MODEL_TRANSLATED	NIST ISCM
+6d2_sense:607f91923852180d	văn bản tiêu chí yếu tố đánh giá (phát biểu phải đúng đối với một chương trình ISCM triển khai tốt, đóng vai trò tiêu chí đánh giá)	MODEL_TRANSLATED	NIST ISCM
+6d2_sense:43843c7b045bb29a	phương pháp đánh giá (một trong ba loại hành động gồm kiểm tra tài liệu, phỏng vấn và thử nghiệm mà đánh giá viên dùng để thu thập bằng chứng)	MODEL_TRANSLATED	NIST RMF
+6d2_sense:34652b1c215a25aa	đối tượng đánh giá (hạng mục gồm đặc tả, cơ chế, hoạt động hoặc cá nhân mà phương pháp đánh giá tác động lên trong quá trình thẩm định)	MODEL_TRANSLATED	NIST RMF
+6d2_sense:13846805ad3597b1	mục tiêu đánh giá (tập hợp các phát biểu xác định kết quả mong muốn khi đánh giá một biện pháp kiểm soát an ninh hoặc quyền riêng tư)	MODEL_TRANSLATED	NIST RMF
+6d2_sense:376c6c32ca18c0dd	kế hoạch đánh giá (các mục tiêu kiểm định biện pháp kiểm soát an ninh/riêng tư và lộ trình chi tiết cách thức tiến hành đánh giá)	MODEL_TRANSLATED	NIST RMF
+6d2_sense:cbcaf572061efa87	quy trình đánh giá (tập hợp các mục tiêu đánh giá đi kèm bộ phương pháp và đối tượng đánh giá tương ứng)	MODEL_TRANSLATED	NIST RMF
+6d2_sense:2818544fef8e4758	kết quả đánh giá (đầu ra hoặc kết luận thu được sau một cuộc đánh giá)	MODEL_TRANSLATED	NIST RMF
+6d2_sense:2ecd866c3723c104	tính kịp thời của đánh giá (mức độ thông tin an ninh từ giám sát liên tục được thu thập đúng khoảng thời gian hoặc tần suất quy định)	MODEL_TRANSLATED	NIST ISCM
+6d2_sense:3ecbe9abe6548c3a	đánh giá viên / thẩm định viên (cá nhân, nhóm hoặc tổ chức chịu trách nhiệm thực hiện đánh giá các biện pháp kiểm soát an ninh)	MODEL_TRANSLATED	NIST RMF
+6d2_sense:c6d9035242f172b7	tài sản phần mềm / asset (bất kỳ thành phần, mô hình, quy trình hoặc khung nào có giá trị có thể khai thác hoặc tái sử dụng)	MODEL_TRANSLATED	software engineering
+6d2_sense:ef9aa54b15e59e4e	nhận dạng tài sản SCAP (các cấu trúc SCAP dùng định danh duy nhất tài sản dựa trên mã định danh hoặc thông tin đã biết)	MODEL_TRANSLATED	NIST SCAP
+6d2_sense:df4d701970970a40	phần tử nhận dạng tài sản (biểu thức ràng buộc hoàn chỉnh của thông tin định danh tài sản theo đặc tả kỹ thuật)	MODEL_TRANSLATED	software engineering/SCAP
+6d2_sense:15d68440388cd4bc	báo cáo tài sản (tập hợp nội dung hoặc liên kết nội dung mô tả về một tài sản CNTT)	MODEL_TRANSLATED	NIST SCAP/ARF
+6d2_sense:0892844954a1b204	định dạng báo cáo tài sản / ARF (định dạng truyền tải thông tin về tài sản cùng quan hệ giữa tài sản và các báo cáo)	MODEL_TRANSLATED	NIST SCAP/ARF
+6d2_sense:57ef0f1feb4afbf6	tệp báo cáo theo chuẩn ARF (tập hợp toàn bộ tài sản, yêu cầu báo cáo, báo cáo và quan hệ trong một phiên bản ARF)	MODEL_TRANSLATED	NIST SCAP/ARF
+6d2_sense:17a8a1ba2b849db3	thẻ tài sản / asset tag (thuộc tính khóa-giá trị đơn giản gắn với một nền tảng như vị trí, tên công ty, bộ phận hay phòng ban)	MODEL_TRANSLATED	NIST asset management
+6d2_sense:34a4e56d229dad05	gán giá trị (truyền hoặc đặt một giá trị vào cho một biến trong chương trình)	MODEL_TRANSLATED	programming
+6d2_sense:6762993d35a6daef	dữ liệu liên kết được xác thực / AAD (dữ liệu được xác thực tính toàn vẹn nhưng không bị mã hóa)	MODEL_TRANSLATED	NIST AEAD cryptography
+6d2_sense:b993a864d0791b54	sự gắn kết mục đích (mối liên kết vì một mục đích cụ thể, ví dụ khóa mật mã được gắn với ứng dụng hoặc quy trình sử dụng nó)	MODEL_TRANSLATED	NIST key management
+6d2_sense:96b4237f7c736e89	kết hợp theo khóa / mảng kết hợp (có thể truy cập địa chỉ bằng khóa phức tạp hơn chỉ số số nguyên)	MODEL_TRANSLATED	programming/data structures
+6d2_sense:2a98f0ba4066a316	giả định tiền đề (các điều kiện bắt buộc phải đúng khi thực thi một lược đồ thiết lập khóa được phê duyệt)	MODEL_TRANSLATED	NIST key establishment
+6d2_sense:20d182b04a288521	sự bảo đảm an ninh (cơ sở tạo độ tin cậy rằng tập các biện pháp kiểm soát an ninh dự kiến hoạt động hiệu quả khi áp dụng)	MODEL_TRANSLATED	NIST assurance
+6d2_sense:5b863b4845a4e06d	hồ sơ bảo đảm / assurance case (tập hợp lập luận có cấu trúc kèm bằng chứng cho thấy hệ thống thông tin đáp ứng các tuyên bố về thuộc tính chất lượng)	MODEL_TRANSLATED	NIST assurance
+6d2_sense:a296448325fd3970	bằng chứng bảo đảm (thông tin làm cơ sở chứng minh cho các quyết định về mức độ bảo đảm, độ tin cậy và rủi ro của giải pháp)	MODEL_TRANSLATED	NIST assurance
+6d2_sense:b11aeb089355c6c2	bảo đảm tính hợp lệ tham số miền (sự bảo đảm về tính hợp lệ số học của các tham số miền mật mã)	MODEL_TRANSLATED	NIST ECC/DH cryptography
+6d2_sense:bd93aaf1acde2723	bảo đảm tính toàn vẹn (bảo vệ chống sửa đổi hoặc phá hủy thông tin trái phép, bao gồm bảo đảm tính xác thực và chống chối bỏ)	MODEL_TRANSLATED	NIST cybersecurity
+6d2_sense:f7770cc744eb94a3	bảo đảm quyền sở hữu khóa riêng (độ tin cậy rằng một thực thể thực sự nắm giữ khóa riêng và dữ liệu khóa liên quan)	MODEL_TRANSLATED	NIST PKI
+6d2_sense:3454a9401367371a	bảo đảm tính hợp lệ khóa công khai (sự bảo đảm về tính hợp lệ số học của khóa công khai)	MODEL_TRANSLATED	NIST PKI/ECC
+6d2_sense:9f44dfb450386299	bảo đảm tính hợp lệ (độ tin cậy rằng khóa công khai hoặc tham số miền là chính xác về mặt số học)	MODEL_TRANSLATED	NIST cryptography
+6d2_sense:2876679d9671851a	chữ ký bảo đảm sở hữu khóa (chữ ký số ký trên thông điệp xác nhận quyền sở hữu khóa riêng)	MODEL_TRANSLATED	NIST cryptography

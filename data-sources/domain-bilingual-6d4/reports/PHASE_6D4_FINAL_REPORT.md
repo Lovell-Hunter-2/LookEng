@@ -1,7 +1,7 @@
 # LOOKENG — BÁO CÁO KẾT QUẢ QUICK MEMORY CHECK & PHASE 6D.4 (BILINGUAL EN–VI ENRICHMENT)
 
 > **Phạm vi dữ liệu:** `data-sources/domain-bilingual-6d4/` (tách biệt hoàn toàn với Core 6A–6C, Pilot 6D.2, Staging 6D.3, `public/dict-pack/` và `src/`).  
-> **Ngày hoàn tất kiểm toán:** 2026-12-04T16:26:23Z (`bilingual_6d4_manifest.json`).
+> **Ngày hoàn tất kiểm toán:** 2026-12-05T16:01:28Z (`bilingual_6d4_manifest.json`).
 
 ---
 
@@ -29,28 +29,28 @@
 | --- | ---: | ---: |
 | Tổng domain entries (theo domain shard) | `21,961` | `100.00%` |
 | Tổng domain senses (6D.2 `5,292` + 6D.3 `21,027`) | `26,319` | `100.00%` |
-| **`SOURCE_VERIFIED`** | **`4,121`** | **`15.66%`** |
-| **`MODEL_TRANSLATED`** | **`1,879`** | **`7.14%`** |
-| **`HUMAN_REVIEW_REQUIRED`** | **`187`** | **`0.71%`** |
-| **Tổng đã có nghĩa tiếng Việt (Non-Pending)** | **`6,187`** | **`23.51%`** |
-| **`PENDING`** (còn lại trong hàng đợi) | **`20,132`** | **`76.49%`** |
+| **`SOURCE_VERIFIED`** | **`4,131`** | **`15.70%`** |
+| **`MODEL_TRANSLATED`** | **`3,322`** | **`12.62%`** |
+| **`HUMAN_REVIEW_REQUIRED`** | **`251`** | **`0.95%`** |
+| **Tổng đã có nghĩa tiếng Việt (Non-Pending)** | **`7,704`** | **`29.27%`** |
+| **`PENDING`** (còn lại trong hàng đợi) | **`18,615`** | **`70.73%`** |
 
-> So với baseline đầu Phase 6D.4 (~`2,331` senses có nghĩa tiếng Việt, ~`8.86%`), Phase 6D.4 đã bổ sung ròng **`+3,856` senses** có nghĩa tiếng Việt chất lượng cao và gắn nhãn kiểm soát rủi ro rõ ràng, không đánh đổi độ chính xác để ép tỷ lệ lên 100%.
+> So với baseline đầu Phase 6D.4 (~`2,331` senses có nghĩa tiếng Việt, ~`8.86%`), Phase 6D.4 đã bổ sung ròng **`+5,373` senses** có nghĩa tiếng Việt chuyên ngành (trong đó đợt resume từ checkpoint đã giải quyết `+1,517` senses từ `PENDING` thông qua xử lý hàng đợi kiểm duyệt, hoàn tất `100%` `science_edu`, và bổ sung `batch_002.tsv` cho 9 domain còn lại = `1,350` senses), giữ nguyên độ chính xác, không làm phồng số liệu lên 100% khi vẫn còn `18,615` senses `PENDING` và `251` senses `HUMAN_REVIEW_REQUIRED`.
 
 ### Phân bổ theo `sourceType` (`bilingual_6d4_manifest.json`)
 
 | `sourceType` | Số senses | Trạng thái cho phép |
 | --- | ---: | --- |
+| `llm_context_translation` (`lookeng-6d4-context-llm`) | `3,201` | `MODEL_TRANSLATED` / `HUMAN_REVIEW_REQUIRED` |
 | `upstream_6d2_6d3` | `2,133` | `SOURCE_VERIFIED` |
-| `llm_context_translation` (`lookeng-6d4-context-llm`) | `1,838` | `MODEL_TRANSLATED` / `HUMAN_REVIEW_REQUIRED` |
-| `wikipedia_wikidata_verified` | `1,096` | `SOURCE_VERIFIED` |
-| `kaikki_vi_multiword_pos` | `407` | `SOURCE_VERIFIED` |
-| `core_definition_aligned_llm` (`thichhoc-dict:llm`) | `228` | `MODEL_TRANSLATED` / `HUMAN_REVIEW_REQUIRED` |
-| `core_definition_aligned_curated` | `181` | `SOURCE_VERIFIED` |
-| `kaikki_vi_domain_marker` | `152` | `SOURCE_VERIFIED` |
+| `wikipedia_wikidata_verified` | `1,094` | `SOURCE_VERIFIED` |
+| `kaikki_vi_multiword_pos` | `406` | `SOURCE_VERIFIED` |
+| `core_definition_aligned_llm` (`thichhoc-dict:llm`) | `372` | `MODEL_TRANSLATED` / `HUMAN_REVIEW_REQUIRED` |
+| `core_definition_aligned_curated` | `195` | `SOURCE_VERIFIED` |
+| `kaikki_vi_domain_marker` | `151` | `SOURCE_VERIFIED` |
 | `skypedia_multiword_pos` | `108` | `SOURCE_VERIFIED` |
 | `official_glossary_vi` (CNCF VI + Kubernetes VI) | `44` | `SOURCE_VERIFIED` |
-| `pending_translation` | `20,132` | `PENDING` |
+| `pending_translation` | `18,615` | `PENDING` |
 
 ---
 
@@ -58,17 +58,17 @@
 
 | Domain | Tổng senses | `SOURCE_VERIFIED` | `MODEL_TRANSLATED` | `HUMAN_REVIEW_REQUIRED` | `PENDING` | Tỷ lệ Non-Pending | Batch còn lại |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| `tech_it` | `4,792` | `585` | `163` | `2` | `4,042` | `15.65%` | `27` |
-| `science_edu` | `500` | `102` | `346` | `52` | `0` | **`100.00%`** | **`0`** |
-| `business_econ` | `2,525` | `578` | `110` | `48` | `1,789` | `29.15%` | `12` |
-| `finance_banking` | `3,459` | `551` | `168` | `5` | `2,735` | `20.93%` | `19` |
-| `marketing_ecom` | `1,207` | `95` | `149` | `5` | `958` | `20.63%` | `7` |
-| `law` | `2,212` | `367` | `176` | `25` | `1,644` | `25.68%` | `11` |
-| `literature` | `2,018` | `271` | `169` | `10` | `1,568` | `22.30%` | `11` |
-| `journalism_media` | `3,671` | `662` | `155` | `18` | `2,836` | `22.75%` | `19` |
-| `linguistics` | `3,323` | `619` | `168` | `9` | `2,527` | `23.95%` | `17` |
-| `academic_english` | `2,612` | `291` | `275` | `13` | `2,033` | `22.17%` | `14` |
-| **TỔNG** | **`26,319`** | **`4,121`** | **`1,879`** | **`187`** | **`20,132`** | **`23.51%`** | **`137`** |
+| `tech_it` | `4,792` | `586` | `315` | `5` | `3,886` | `18.91%` | `26` |
+| `science_edu` | `500` | `102` | `394` | `4` | `0` | **`100.00%`** | **`0`** |
+| `business_econ` | `2,525` | `578` | `189` | `125` | `1,633` | `35.33%` | `11` |
+| `finance_banking` | `3,459` | `552` | `332` | `12` | `2,563` | `25.90%` | `18` |
+| `marketing_ecom` | `1,207` | `95` | `298` | `9` | `805` | `33.31%` | `6` |
+| `law` | `2,212` | `368` | `363` | `10` | `1,471` | `33.50%` | `10` |
+| `literature` | `2,018` | `271` | `322` | `22` | `1,403` | `30.48%` | `10` |
+| `journalism_media` | `3,671` | `662` | `308` | `41` | `2,660` | `27.54%` | `18` |
+| `linguistics` | `3,323` | `619` | `344` | `6` | `2,354` | `29.16%` | `16` |
+| `academic_english` | `2,612` | `298` | `457` | `17` | `1,840` | `29.56%` | `13` |
+| **TỔNG** | **`26,319`** | **`4,131`** | **`3,322`** | **`251`** | **`18,615`** | **`29.27%`** | **`128`** |
 
 ---
 
@@ -97,14 +97,16 @@ Tất cả 20 từ trong `POLYSEMY_TEST_WORDS_6D4` (`equity`, `consideration`, `
 
 ---
 
-## F. DANH SÁCH LỖI NGUỒN THƯỢNG NGUỒN ĐƯỢC GẮN CỜ `HUMAN_REVIEW_REQUIRED` (187 SENSES)
+## F. DANH SÁCH LỖI NGUỒN THƯỢNG NGUỒN ĐƯỢC GẮN CỜ `HUMAN_REVIEW_REQUIRED` (251 SENSES)
 
-- **NIST CSRC (`tech_it`):** `2FA` (`6d2_sense:b82ba45f702de8f2`) gắn nhầm định nghĩa của *Abstraction*.
-- **SEC EDGAR (`finance_banking`):** `Anexos 13D y 13G` tiếng Tây Ban Nha; `account rendered` thiếu phần nghĩa chính.
-- **Schema.org / Wiktionary noise (`marketing_ecom`):** Các thực thể y tế (*Anatomical System*, *Audiology*, *available Test*) và *black hat* (nhân vật phản diện phim Viễn Tây lọt vào subdomain `seo`).
-- **`business_econ` (`business_administration`):** 48 senses nhiễu chuyên ngành từ Wiktionary (khai mỏ, hàng không, dệt, nông nghiệp như `abort`, `abreuvoir`, `bank`, `battle`, `bias`, `bar`) được dịch sát `definitionEn` và gắn cờ `HUMAN_REVIEW_REQUIRED` để rà soát phân loại domain.
-- **`academic_english` (`academic_vocabulary`):** Các sense WordNet nghĩa đời thường gán nhầm vào AWL (`appendix` = ruột thừa, `alter` = triệt sản buồng trứng, `analyse`/`analyze` = phân tâm học, `assume` = mặc quần áo, `assist` = pha kiến tạo thể thao).
-- **`science_edu`:** 52 senses có độ nhạy cao hoặc hậu tố sinh học/y học/hóa học cần hậu kiểm thuật ngữ.
+> Trong đợt rà soát `model_batches/_shared/human_review_resolution.tsv`, `86` mục hợp lệ từ hàng đợi `187` ban đầu đã được xác minh và nâng lên `MODEL_TRANSLATED`, `101` mục lỗi nguồn/nhiễu domain được giữ nguyên `HUMAN_REVIEW_REQUIRED`, đồng thời phát hiện & cách ly thêm `150` mục nhiễu mới trong các đợt dịch tiếp theo (tổng hàng đợi hiện tại: **`251` senses** trong `audit/review_and_low_confidence_queue.json`, `lowConfidenceCount = 594`).
+
+- **NIST CSRC (`tech_it`, `5` senses):** `2FA` (`6d2_sense:b82ba45f702de8f2`, gắn nhầm định nghĩa *Abstraction*), `Air Traffic Organization` (`6d2_sense:f87854500cc4a6fa`, gắn nhầm định nghĩa *Authorization to Operate*), `Allan deviation` (placeholder `[See source document...]`).
+- **SEC EDGAR (`finance_banking`, `12` senses):** Các mục tiếng Tây Ban Nha (*Anexos 13D y 13G*, *Bonos rescatables o redimibles*, *Bonos: venta antes de su vencimiento*), `account rendered`, `auditing` (chỉ dẫn xem mục khác).
+- **Schema.org / Wiktionary noise (`marketing_ecom`, `9` senses):** Thực thể y tế (*Anatomical System*, *Audiology*, *available Test*, *Diagnostic Lab*, *Drug Cost*), bất động sản (*EIK*), và *black hat* (nhân vật phim Viễn Tây lọt vào subdomain `seo`).
+- **`business_econ` (`business_administration`, `125` senses):** Nhiễu chuyên ngành từ Wiktionary (khai mỏ, hàng không, dệt, nông nghiệp, xây dựng, điện tử) được dịch sát `definitionEn` và gắn cờ `HUMAN_REVIEW_REQUIRED` để rà soát phân loại domain.
+- **`academic_english` (`academic_vocabulary`, `17` senses):** Các sense WordNet nghĩa đời thường gán nhầm vào AWL (`appendix`, `alter`, `analyse`/`analyze`, `assume`, `assist`, `challenge`, `channel`, `clarify`), cùng định nghĩa toán học bị cắt cụt (`Bonferroni`, `Cauchy distribution`, `Chebyshev's inequality`).
+- **`journalism_media` (`41` senses) & `literature` (`22` senses) & `law` (`10` senses) & `linguistics` (`6` senses) & `science_edu` (`4` senses):** Các mục định nghĩa bị cắt cụt, từ nhạy cảm/thô tục hoặc nhiễu khoa học viễn tưởng ngoài domain tiếp tục được giữ ở `HUMAN_REVIEW_REQUIRED`.
 
 ---
 
@@ -121,9 +123,9 @@ Tất cả 20 từ trong `POLYSEMY_TEST_WORDS_6D4` (`equity`, `consideration`, `
 
 ---
 
-## H. HƯỚNG DẪN TIẾP TỤC PHỦ ĐẦY `20,132` SENSES `PENDING` CÒN LẠI
+## H. HƯỚNG DẪN TIẾP TỤC PHỦ ĐẦY `18,615` SENSES `PENDING` CÒN LẠI
 
-Toàn bộ `20,132` senses còn lại đã được xuất sẵn thành `137` batch nhỏ (`150` senses/batch) tại `data-sources/domain-bilingual-6d4/cache/pending_batches/<domain>/batch_XXX.jsonl`. Để dịch nối tiếp từng đợt mà không chạy lại từ đầu:
+Toàn bộ `18,615` senses còn lại đã được xuất sẵn thành `128` batch nhỏ (`150` senses/batch) tại `data-sources/domain-bilingual-6d4/cache/pending_batches/<domain>/batch_XXX.jsonl`. Để dịch nối tiếp từng đợt mà không chạy lại từ đầu:
 
 1. Viết kết quả dịch dạng TSV 4 cột (`sense_id\tmeaningVi\ttranslationStatus\tnote`) vào `data-sources/domain-bilingual-6d4/model_batches/<domain>/batch_XXX.tsv`.
 2. Chạy lệnh hợp nhất + cập nhật checkpoint & pending queue:

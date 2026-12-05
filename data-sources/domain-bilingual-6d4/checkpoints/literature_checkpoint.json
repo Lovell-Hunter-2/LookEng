@@ -1,26 +1,26 @@
 {
   "domainId": "literature",
-  "updatedAt": "2026-12-04T16:26:19Z",
+  "updatedAt": "2026-12-05T16:01:22Z",
   "lastBatchCompleted": 14,
   "entriesProcessed": 1575,
   "sensesProcessed": 2018,
   "statusCounts": {
-    "HUMAN_REVIEW_REQUIRED": 10,
-    "MODEL_TRANSLATED": 169,
+    "HUMAN_REVIEW_REQUIRED": 22,
+    "MODEL_TRANSLATED": 322,
     "SOURCE_VERIFIED": 271,
-    "PENDING": 1568
+    "PENDING": 1403
   },
   "sourceCounts": {
-    "llm_context_translation": 154,
+    "llm_context_translation": 304,
     "kaikki_vi_domain_marker": 33,
     "upstream_6d2_6d3": 155,
     "wikipedia_wikidata_verified": 56,
     "core_definition_aligned_curated": 7,
-    "pending_translation": 1568,
-    "core_definition_aligned_llm": 25,
+    "core_definition_aligned_llm": 40,
     "kaikki_vi_multiword_pos": 13,
+    "pending_translation": 1403,
     "skypedia_multiword_pos": 7
   },
-  "outputSha256": "89a4c24feb603ec26af52a9a7713cd1e761b57d6a93723ae82cf1140a84f5873",
+  "outputSha256": "cf29c53c5a9733722040ad6540cb64d4dd8a3b53858c746a07d433e615ba5ab1",
   "completed": true
 }

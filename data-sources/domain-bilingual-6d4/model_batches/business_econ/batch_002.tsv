@@ -1,0 +1,151 @@
+sense_id	meaningVi	translationStatus	note
+6d3_sense:2a2585850bbdc3aa	kinh tế học thời kỳ ảm đạm / bleakonomics (nỗ lực duy trì mức sống hợp lý trong giai đoạn kinh tế khó khăn)	MODEL_TRANSLATED	economics
+6d3_sense:d6f7cd162e654344	hệ thống trích khí nén nóng từ động cơ tua-bin khí máy bay (lạc miền hàng không trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_aviation_in_business_admin
+6d3_sense:dbcdf372a35cedfd	khí cầu mềm không khung cứng / blimp (lạc miền hàng không trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_aviation_in_business_admin
+6d3_sense:e9a514ddfeb86c27	lắp mù từ một phía không cần tiếp cận mặt sau (lạc miền cơ khí/xây dựng trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_engineering_in_business_admin
+6d3_sense:43a5b9e51b107614	cây trồng lép không ra hoa kết trái (lạc miền thực vật/nông nghiệp trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_botany_in_business_admin
+6d3_sense:c86aa20907d1b1b5	hộp phát phiếu giảm giá nhấp nháy thu hút người mua (thiết bị gắn đèn nhấp nháy tại kệ bán lẻ để thu hút khách hàng)	MODEL_TRANSLATED	retail operations
+6d3_sense:c9934a36ccd117e6	thiết bị phát phiếu giảm giá có đèn nhấp nháy (hộp phân phát phiếu ưu đãi thu hút sự chú ý tại điểm bán)	MODEL_TRANSLATED	operations management/retail
+6d3_sense:fc89a987dad03efc	hết thời kỳ hoàng kim / đà tăng trưởng đã tàn (tình trạng doanh nghiệp, ngành nghề kinh doanh sa sút hoặc kinh tế suy giảm)	MODEL_TRANSLATED	economics idiom
+6d3_sense:dd85e72fd9a55736	khe nứt phun khí mỏ than (lạc miền khai khoáng trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_mining_in_business_admin
+6d3_sense:ed25261ca27de5f6	bị đục trắng bề mặt sơn bóng do ẩm (lạc miền hóa chất/sơn trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_coatings_in_business_admin
+6d3_sense:51cabd839fad5086	ban điều hành / hội đồng quản trị điều hành (ủy ban gồm các nhà quản lý chịu trách nhiệm điều hành công ty và báo cáo trước hội đồng quản trị)	MODEL_TRANSLATED	corporate governance
+6d3_sense:277f12842507f041	đẽo gọt đá thô bằng đục bản rộng (lạc miền xây dựng/điêu khắc trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_masonry_in_business_admin
+6d3_sense:fcc9630ac361f205	mũi đan nổi u tròn / bobble (lạc miền dệt may thủ công trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_textiles_in_business_admin
+6d3_sense:28956ad0cd3de782	đan mũi nổi u tròn (lạc miền dệt may thủ công trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_textiles_in_business_admin
+6d3_sense:e8c86298214505fe	phần thân trên của ma-nơ-canh trưng bày (lạc miền may mặc/trưng bày trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_apparel_in_business_admin
+6d3_sense:ac38753f17714e3f	mục tiêu bay chưa xác định nghi là địch trên radar (lạc miền hàng không/quân sự trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_aviation_in_business_admin
+6d3_sense:5c7b403862d7befa	cụm bánh đáp máy bay (lạc miền hàng không trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_aviation_in_business_admin
+6d3_sense:aa00d1e8e821706e	mô hình tàu vũ trụ thử nghiệm không chức năng (lạc miền hàng không vũ trụ trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_aerospace_in_business_admin
+6d3_sense:f21f76b755bb5ff8	mang tính chất giống trái phiếu (có đặc điểm tương tự công cụ trái phiếu)	MODEL_TRANSLATED	economics/finance adj
+6d3_sense:74e7b9245442ec48	ngắm thẳng hàng cân chỉnh độ phẳng vật thể (lạc miền xây dựng/đo đạc trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_carpentry_in_business_admin
+6d3_sense:33d202cd8bb7176c	sổ ghi vận đơn hàng hóa (sổ sách ghi chép chi tiết các lô hàng được vận chuyển)	MODEL_TRANSLATED	trade/logistics
+6d3_sense:b091c6b546f516e0	giai đoạn bùng nổ kinh tế (thời kỳ thịnh vượng, tăng trưởng mạnh mẽ hoặc hoạt động thị trường sôi động)	MODEL_TRANSLATED	economics
+6d3_sense:69fe090d822b25ae	đà bùng nổ phát triển (giai đoạn tăng trưởng mạnh, tiến triển nhanh hoặc thị trường sôi động)	MODEL_TRANSLATED	business administration
+6d3_sense:fa52dff7ca416ace	tiếng nổ siêu thanh (lạc miền hàng không/vật lý trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_aviation_in_business_admin
+6d3_sense:9223b7e8def443ae	gây ra tiếng nổ siêu thanh (lạc miền hàng không/vật lý trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_aviation_in_business_admin
+6d3_sense:3c38e7fb6b7a40e2	tự lực khởi nghiệp / tự cấp vốn vận hành (việc phát triển doanh nghiệp bằng nguồn lực tự thân mà không gọi vốn ngoài)	MODEL_TRANSLATED	entrepreneurship
+6d3_sense:edaa387af52de0c8	mua trực tuyến, nhận hàng tại cửa hàng / BOPUS (chữ viết tắt của buy online, pick up in store)	MODEL_TRANSLATED	omnichannel retail
+6d3_sense:88ab3216ecc91c4c	mô hình mua trực tuyến nhận tại cửa hàng / BOPUS (phương thức vận hành bán lẻ đa kênh cho phép đặt hàng online và lấy tại điểm bán)	MODEL_TRANSLATED	operations management
+6d3_sense:e5e08c8a6f95200b	vỉa than khai thác song song khe nứt tự nhiên (lạc miền khai khoáng trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_mining_in_business_admin
+6d3_sense:71c16388a23a6510	tắt nguồn rồi bật lại thiết bị / khởi động lại (lạc miền kỹ thuật/CNTT trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_hardware_in_business_admin
+6d3_sense:78efa32294442b4f	nảy lên khỏi đường băng khi máy bay hạ cánh mạnh (lạc miền hàng không trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_aviation_in_business_admin
+6d3_sense:546c7c39e7333156	định luật Bowley (quy luật thực nghiệm kinh tế học nêu rằng tỷ trọng tiền lương trong thu nhập quốc dân giữ ổn định theo thời gian)	MODEL_TRANSLATED	macroeconomics
+6d3_sense:03f6e9e488a56478	nhóm nghĩa liên quan đến vật thể hoặc không gian hai chiều (mục tiêu đề nhóm nghĩa tổng quát trong nguồn gốc)	HUMAN_REVIEW_REQUIRED	non-lexicalized group header definition
+6d3_sense:cbbc011eea822f50	khía rãnh thân cây để lấy nhựa (lạc miền lâm nghiệp trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_forestry_in_business_admin
+6d3_sense:97d9209a5d9ca6c2	ván khuôn / cốp pha đổ bê tông (lạc miền xây dựng trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_construction_in_business_admin
+6d3_sense:a0c6dd2c537a532d	bừa nặng phá vón đất sau khi cày (lạc miền nông nghiệp trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_agriculture_in_business_admin
+6d3_sense:347c82ccf158dc1e	dụng cụ đập tách sợi lanh hoặc gai dầu (lạc miền nông nghiệp/dệt trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_agriculture_in_business_admin
+6d3_sense:80c5301ba024bc3a	xây dựng thương hiệu / gắn nhãn thương hiệu (gắn kết sản phẩm hoặc dịch vụ với nhãn hiệu, tên gọi và hình ảnh nhận diện)	MODEL_TRANSLATED	business/branding
+6d3_sense:a08421f3888daef3	lớp than mỏng lẫn pyrit hoặc canxi cacbonat (lạc miền khai khoáng trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_mining_in_business_admin
+6d3_sense:95c2b35c02eef0d4	mức hòa vốn (mức doanh thu vừa đủ để bù đắp toàn bộ chi phí)	MODEL_TRANSLATED	management/accounting
+6d3_sense:43e362c7119f73c3	điểm hòa vốn (điểm mà tại đó tổng chi phí bằng tổng doanh thu, tổ chức không lãi cũng không lỗ)	MODEL_TRANSLATED	management/accounting
+6d3_sense:4c352b5681719e7d	bứt phá thành công vang dội (đạt được thành công nhanh chóng và phổ biến rộng rãi)	MODEL_TRANSLATED	business/economics adj
+6d3_sense:46d7e585c862fdc3	hệ thống tỷ giá cố định Bretton Woods (hệ thống tiền tệ quốc tế trong đó đồng đô la neo theo vàng và các đồng tiền khác neo theo đô la)	MODEL_TRANSLATED	international economics
+6d3_sense:59048e4549341ab0	nhóm nền kinh tế mới nổi BRICS (viết tắt của Brazil, Nga, Ấn Độ, Trung Quốc và Nam Phi — tổ chức kinh tế các nền kinh tế tăng trưởng nhanh)	MODEL_TRANSLATED	international economics
+6d3_sense:c94e0e11ea1ba9aa	đục bản rộng dùng đẽo đá (lạc miền xây dựng/điêu khắc trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_masonry_in_business_admin
+6d3_sense:af9c53a9c0df9d0f	cung tiền rộng (bộ phận của cung tiền bao gồm cả tiền hẹp có thanh khoản cao lẫn các dạng tài sản kém thanh khoản hơn)	MODEL_TRANSLATED	monetary economics
+6d3_sense:9d28496b6616743b	diện rộng / áp dụng phổ quát (chỉ sắc thuế áp dụng cho hầu hết hoặc mọi người nộp thuế và giao dịch thay vì nhóm hẹp)	MODEL_TRANSLATED	public economics/tax
+6d3_sense:0e92fea6de602c7d	bằng cách gieo vãi hạt trên diện rộng (lạc miền nông nghiệp trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_agriculture_in_business_admin
+6d3_sense:459644f6fdab2c27	việc gieo vãi hạt giống hoặc cây trồng gieo vãi (lạc miền nông nghiệp trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_agriculture_in_business_admin
+6d3_sense:c43aa073fae21558	gieo vãi hạt giống trên diện rộng (lạc miền nông nghiệp trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_agriculture_in_business_admin
+6d3_sense:437d66208cae6c5e	đất đá thải nặng trong quặng thiếc và đồng (lạc miền khai khoáng trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_mining_in_business_admin
+6d3_sense:78a664f4da6d7a2d	chải ép màng chống thấm mái bằng chổi hoặc bàn gạt (lạc miền xây dựng trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_construction_in_business_admin
+6d3_sense:764f7c4788fdc1a1	đường lò ngang chạy dọc gương than (lạc miền khai khoáng trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_mining_in_business_admin
+6d3_sense:7babe25b915b572d	bong bóng kinh tế / bong bóng đầu cơ (giai đoạn đầu cơ dữ dội khiến giá thị trường tăng vọt phi lý rồi lao dốc đột ngột khi vỡ bong bóng)	MODEL_TRANSLATED	economics
+6d3_sense:c0e3ea9d5b9ab593	liên quan đến bong bóng đầu cơ (mang tính chất của hiện tượng bong bóng tài sản)	MODEL_TRANSLATED	economics adj
+6d3_sense:4773818ff18a5842	mang dấu hiệu bong bóng kinh tế (giống hoặc đặc trưng cho một bong bóng giá)	MODEL_TRANSLATED	economics adj
+6d3_sense:7c7ba09baf6e54bd	có tính chất bong bóng kinh tế (mang các đặc điểm của bong bóng đầu cơ)	MODEL_TRANSLATED	economics adj
+6d3_sense:16909aa551525a65	tì thanh đỡ khi tán đinh rút (lạc miền cơ khí trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_metalworking_in_business_admin
+6d3_sense:bfac8549ff95f928	cắt khúc cây gỗ đã đốn hạ thành đoạn ngắn (lạc miền lâm nghiệp trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_forestry_in_business_admin
+6d3_sense:d98ad9fcb891e85b	hạ áp điện đầu ra thấp hơn điện áp đầu vào (lạc miền điện tử trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_electronics_in_business_admin
+6d3_sense:3ec321b789914a41	cánh tua-bin dẫn động bằng khí nóng hoặc hơi nước (lạc miền cơ khí trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_mechanical_in_business_admin
+6d3_sense:e4d30383cf6c6c8f	kho dự trữ bình ổn giá hàng hóa (lượng hàng hóa dự trữ nhằm giảm biến động giá cả hàng hóa thế giới)	MODEL_TRANSLATED	international trade
+6d3_sense:2722fa985f73cab4	rung lắc khí động học khi máy bay sắp thất tốc (lạc miền hàng không trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_aviation_in_business_admin
+6d3_sense:ec348aa6bd977241	vật có chỗ phình lồi (lạc miền kỹ thuật/chung chung trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_generic_in_business_admin
+6d3_sense:31acf7c6ec50f797	đến kỳ động dục ở bò cái (lạc miền chăn nuôi trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_livestock_in_business_admin
+6d3_sense:0fdb0d3e8aca5ffc	giao phối với bò cái (lạc miền chăn nuôi trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_livestock_in_business_admin
+6d3_sense:d14e2745147d8113	bẫy tăng giá giả / bull trap (nhịp đảo chiều tăng tạm thời trong xu hướng giảm khiến nhà đầu tư bị dụ mua vào)	MODEL_TRANSLATED	economics/markets
+6d3_sense:16f0ca5c52196b20	chủ nghĩa trọng kim / bullionism (học thuyết kinh tế đo lường sự giàu có bằng lượng kim loại quý sở hữu, tiền thân của chủ nghĩa trọng thương)	MODEL_TRANSLATED	economic history
+6d3_sense:dfe90d3e76431846	nửa sau vòng nhào lộn ngoài máy bay (lạc miền hàng không trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_aviation_in_business_admin
+6d3_sense:9d21b8daee26d244	thực hiện nửa vòng nhào lộn ngoài máy bay (lạc miền hàng không trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_aviation_in_business_admin
+6d3_sense:c5dd4c1a21373481	lớp đất đá phủ trên mạch quặng thiếc (lạc miền khai khoáng trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_mining_in_business_admin
+6d3_sense:524599cc259605d6	tốc độ đốt tiền / burn rate (tốc độ tiêu hao nguồn lực, đặc biệt là tiền mặt của doanh nghiệp khởi nghiệp)	MODEL_TRANSLATED	entrepreneurship
+6d3_sense:1310eafdbc84bec5	thanh dẫn chung / bus mạch điện (lạc miền kỹ thuật điện tử trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_electronics_in_business_admin
+6d3_sense:017b07ae474a5879	tính liên tục trong kinh doanh (khả năng của tổ chức tiếp tục duy trì hoạt động ngay cả sau một sự cố thảm họa)	MODEL_TRANSLATED	business continuity
+6d3_sense:6a021a7f938b0a7c	vườn ươm doanh nghiệp (tổ chức hỗ trợ startup và doanh nhân phát triển qua đào tạo quản trị, văn phòng và kết nối vốn mạo hiểm)	MODEL_TRANSLATED	entrepreneurship
+6d3_sense:bae4a7c5caffd3e8	chỉ số thuận lợi kinh doanh (dạng rút gọn của ease of doing business index)	MODEL_TRANSLATED	development economics
+6d3_sense:040643cf5e9483f1	đơn vị kinh doanh trực thuộc / BU (trung tâm lợi nhuận tập trung vào một dòng sản phẩm hoặc phân khúc thị trường có kế hoạch tiếp thị riêng)	MODEL_TRANSLATED	corporate management
+6d3_sense:1db3338cadee6db4	thân thiện với doanh nghiệp (tạo thuận lợi hoặc hỗ trợ cho hoạt động và lợi ích của giới kinh doanh)	MODEL_TRANSLATED	business administration adj
+6d3_sense:96f0c588ffa6c027	thuận lợi cho hoạt động kinh doanh (có tính chất hỗ trợ và khuyến khích các doanh nghiệp)	MODEL_TRANSLATED	operations/policy adj
+6d3_sense:f82b0be3e4ebdfd7	giao dịch giữa doanh nghiệp với doanh nghiệp / B2B (hoạt động trao đổi sản phẩm và dịch vụ diễn ra trực tiếp giữa các doanh nghiệp)	MODEL_TRANSLATED	economics/B2B
+6d3_sense:5b02b21cbecb1af8	giao dịch giữa doanh nghiệp với người tiêu dùng / B2C (hoạt động kinh doanh trực tiếp giữa công ty và người tiêu dùng cuối)	MODEL_TRANSLATED	business/B2C
+6d3_sense:02e04872097adce6	giai đoạn suy thoái / sụp đổ chu kỳ (nửa đi xuống của chu kỳ bùng nổ - suy thoái trong nền kinh tế)	MODEL_TRANSLATED	economics
+6d3_sense:7a0a6ac76934101f	móc tháo an toàn chống kéo quá tầm cũi mỏ (lạc miền khai khoáng trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_mining_in_business_admin
+6d3_sense:b1eb3ee419fb06b6	đầu cuối đường băng sân bay (lạc miền hàng không trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_aviation_in_business_admin
+6d3_sense:fb8af95e974783a9	chuyên viên thu mua hàng bán lẻ / buyer (người mua hàng hóa về để bán lại tại cơ sở bán lẻ)	MODEL_TRANSLATED	retail/merchandising
+6d3_sense:0e01dce792af7227	nhân viên thu mua hàng bán lẻ (người thực hiện mua sắm hàng hóa để phân phối lại trong hệ thống bán lẻ)	MODEL_TRANSLATED	operations/procurement
+6d3_sense:94074ebdc5b74331	chuyên viên thu mua nguyên vật liệu sản xuất (người mua hàng hóa hoặc linh kiện làm đầu vào sản xuất sản phẩm)	MODEL_TRANSLATED	procurement/manufacturing
+6d3_sense:b4dd7d572310ba25	ban điều hành cấp cao nhất / C-suite (nhóm các giám đốc điều hành chủ chốt có chức danh Chief trong doanh nghiệp)	MODEL_TRANSLATED	corporate management
+6d3_sense:21b52efcb2391f87	lãnh đạo trụ sở cấp cao / C-suite (các giám đốc cấp C và cấp phó trực tiếp tại trụ sở chính doanh nghiệp)	MODEL_TRANSLATED	corporate management
+6d3_sense:ba55aa985092d6a8	thành viên ban điều hành cấp C (người làm việc ở vị trí lãnh đạo cấp cao C-suite)	MODEL_TRANSLATED	corporate management
+6d3_sense:3f409b65caed916b	đan mũi dây xoắn cáp (lạc miền dệt may thủ công trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_textiles_in_business_admin
+6d3_sense:eea92c5d506dabe1	trống cuộn dây tời trục mỏ (lạc miền khai khoáng trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_mining_in_business_admin
+6d3_sense:3e6ad8bf734cec32	khóa cố định con quay chân trời nhân tạo (lạc miền hàng không trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_aviation_in_business_admin
+6d3_sense:4bb2c6e772e19eea	công nhân hoặc máy vận hành cũi giếng mỏ (lạc miền khai khoáng trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_mining_in_business_admin
+6d3_sense:6d101e18ae25fece	dịch vụ đặt qua điện thoại và đến cửa hàng nhận (dịch vụ cho phép khách đặt hàng qua điện thoại rồi tới chi nhánh gần nhất lấy hàng)	MODEL_TRANSLATED	retail operations
+6d3_sense:3d3380b67fd7575e	đặt hàng qua điện thoại nhận tại cửa hàng (quy trình vận hành bán lẻ nhận đơn qua điện thoại và giao tại điểm bán)	MODEL_TRANSLATED	operations management
+6d3_sense:35321fd7513e2e7d	lãi suất cho vay không kỳ hạn / lãi suất qua đêm (lãi suất áp dụng đối với khoản vay có thể thu hồi bất kỳ lúc nào)	MODEL_TRANSLATED	economics/banking
+6d3_sense:fe22acb5a28fd845	độ cong của cánh máy bay / airfoil camber (lạc miền hàng không trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_aviation_in_business_admin
+6d3_sense:64dd182328efb54a	nhà kinh tế học trọng trị quốc / cameralist (nhà kinh tế chú trọng vai trò quản trị chính trị và tài chính công khi đề xuất chính sách kinh tế)	MODEL_TRANSLATED	history of economic thought
+6d3_sense:afef0594154b81ef	biến thể lỗi chính tả của clamp chỉ ụ đất bảo quản nông sản (lạc miền nông nghiệp trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_agriculture_in_business_admin
+6d3_sense:7e506d5c3f8b7fdd	máy bay có cánh mũi phía trước / canard (lạc miền hàng không trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_aviation_in_business_admin
+6d3_sense:c8aded156910cbf9	cánh mũi điều khiển phía trước cánh chính máy bay (lạc miền hàng không trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_aviation_in_business_admin
+6d3_sense:3da46d2325dd81df	chồi non mùa xuân của cây thông (lạc miền lâm nghiệp/thực vật trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_botany_in_business_admin
+6d3_sense:41d153d457bd3b89	ống bắn phóng vật liệu (lạc miền cơ khí/kỹ thuật trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_engineering_in_business_admin
+6d3_sense:7e89f13d8ce676c6	tán rừng / tầng tán cây trồng (lạc miền sinh thái/lâm nghiệp trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_forestry_in_business_admin
+6d3_sense:27fa070a84c93d3b	vòm kính buồng lái máy bay (lạc miền hàng không trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_aviation_in_business_admin
+6d3_sense:b0ab63510d9e9a73	vòm vải dù hãm tốc (lạc miền hàng không trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_aviation_in_business_admin
+6d3_sense:ca2da4ac5c1b69a6	lô phần chia / khoảnh chia (nghĩa cổ hoặc kỹ thuật chia khoảnh)	HUMAN_REVIEW_REQUIRED	archaic/off_domain_in_business_admin
+6d3_sense:fb2bc1f2b566e055	xây dựng năng lực / nâng cao năng lực (quá trình phát triển và củng cố nguồn nhân lực và năng lực thể chế)	MODEL_TRANSLATED	development economics
+6d3_sense:98010f4972e9099c	mức độ tận dụng công suất (tỷ lệ phần trăm công suất thiết bị hoặc hệ thống đang được khai thác hiệu quả)	MODEL_TRANSLATED	operations management
+6d3_sense:809dbed04b63bcac	tỷ lệ sử dụng công suất (tỷ lệ phần trăm công suất thực tế được sử dụng sinh lợi trên tổng công suất thiết kế)	MODEL_TRANSLATED	operations management
+6d3_sense:12bb702fccde3b72	vỉa đá cứng kẹp vách mạch quặng thiếc và đồng (lạc miền địa chất/khai khoáng trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_mining_in_business_admin
+6d3_sense:938a277b8b5aa970	tư bản / vốn sản xuất (hàng hóa bền vững đã sản xuất như máy móc, nhà xưởng dùng làm yếu tố đầu vào sản xuất)	MODEL_TRANSLATED	economics
+6d3_sense:ae92b0bf4bf52e85	tư liệu sản xuất / hàng hóa vốn (tài sản bền vững dùng để sản xuất ra hàng hóa hoặc dịch vụ khác)	MODEL_TRANSLATED	economics
+6d3_sense:aa6dee879d5e1cc0	tỷ phần thu nhập từ vốn (phần thu nhập quốc dân hoặc thu nhập ngành kinh tế phân bổ cho yếu tố vốn)	MODEL_TRANSLATED	macroeconomics
+6d3_sense:669432def92204c4	cơ trưởng hàng không (cấp bậc phi công đủ điều kiện làm chỉ huy tổ bay hai phi công)	HUMAN_REVIEW_REQUIRED	off_domain_aviation_in_business_admin
+6d3_sense:f4d46e3f79f1efbd	ngân sách phát thải các-bon (hạn mức phát thải ấn định cho một quốc gia, tổ chức, ngành hoặc dự án theo lộ trình mục tiêu)	MODEL_TRANSLATED	environmental management
+6d3_sense:92c4ed6e3aa76316	bìa đục lỗ điều khiển máy dệt Jacquard (lạc miền dệt may trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_textiles_in_business_admin
+6d3_sense:0248613526d862ed	chải tơi sợi len trước khi kéo sợi (lạc miền dệt may trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_textiles_in_business_admin
+6d3_sense:a4048745dc9aada3	chuyển hóa thang đo thứ tự thành thang đo tỷ lệ/khoảng cách (biến đổi thước đo thứ tự chỉ xét xếp hạng thành thước đo định lượng khoảng cách)	MODEL_TRANSLATED	econometrics/utility theory
+6d3_sense:f32c195d63cac130	quần soóc túi hộp / cargo shorts (lạc miền may mặc/thời trang trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_apparel_in_business_admin
+6d3_sense:9c7ac8c77199e061	chất mang / môi chất (lạc miền hóa học/kỹ thuật trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_chemistry_in_business_admin
+6d3_sense:a72759ea19f80723	liên minh độc quyền / các-ten (nhóm doanh nghiệp hoặc quốc gia thông đồng hạn chế cạnh tranh trên thị trường hoặc ngành)	MODEL_TRANSLATED	economics
+6d3_sense:8b6107c382372d47	khe nứt nhỏ rò rỉ nước vào hầm lò (lạc miền khai khoáng trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_mining_in_business_admin
+6d3_sense:79656d021a56a366	rò rỉ tiền mặt khỏi hệ thống ngân hàng (lượng tiền chảy ra ngoài hệ thống ngân hàng để giữ dưới dạng tiền mặt thay vì gửi định chế tài chính)	MODEL_TRANSLATED	monetary economics
+6d3_sense:27296b3e0e94c2e4	không có nhân viên thu ngân (hoạt động tự động không cần thu ngân, đặc biệt đối với điểm thanh toán bán lẻ)	MODEL_TRANSLATED	retail technology/operations
+6d3_sense:6595774510014fc1	xu hướng thời vụ hóa việc làm (quá trình cơ cấu lao động chuyển dịch từ việc làm toàn thời gian ổn định sang hợp đồng thời vụ, bấp bênh)	MODEL_TRANSLATED	labor economics
+6d3_sense:4bc1ad15b9bf41e3	chuyển sang sử dụng lao động thời vụ (chuyển đổi từ lao động chính thức sang lao động không thường xuyên, thời vụ)	MODEL_TRANSLATED	human resources
+6d3_sense:f01ea73d2d4c2f15	phiếu giảm giá in theo hóa đơn tại quầy thu ngân (phiếu ưu đãi được in ngay sau khi thanh toán dựa trên các mặt hàng khách vừa mua)	MODEL_TRANSLATED	retail operations
+6d3_sense:8ba1beea2effe598	phiếu ưu đãi Catalina in tại máy tính tiền (phiếu giảm giá tự động in sau giao dịch dựa trên giỏ hàng thực tế)	MODEL_TRANSLATED	operations/retail
+6d3_sense:197935acddaf1488	khoa học về trao đổi kinh tế / catallactics (nhánh kinh tế học chính trị lấy lý thuyết trao đổi thị trường làm trung tâm)	MODEL_TRANSLATED	Austrian economics
+6d3_sense:e9349ac4c24448f9	vụ cây trồng mới nảy mầm mọc lên (lạc miền nông nghiệp trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_agriculture_in_business_admin
+6d3_sense:861271d183ef9471	hiệu ứng bắt kịp (giả thuyết tăng trưởng cho rằng các nền kinh tế nghèo có xu hướng tăng trưởng nhanh hơn các nền kinh tế giàu)	MODEL_TRANSLATED	growth economics
+6d3_sense:7b007567322cd472	sự sập hầm / sập lò khai thác (lạc miền khai khoáng trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_mining_in_business_admin
+6d3_sense:bdf1bb9a1deed2d0	phá trụ chống để khai thác khối quặng trong mỏ (lạc miền khai khoáng trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_mining_in_business_admin
+6d3_sense:32aba8b3c6dd73e8	tuyển lại quặng đuôi thu hồi mảnh quặng bán được (lạc miền khai khoáng trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_mining_in_business_admin
+6d3_sense:c27fa13cd72fb21d	nguyên tắc người mua tự chịu rủi ro / caveat emptor (quy định luật La Mã cho phép người bán nhà giữ im lặng về khuyết tật tài sản)	MODEL_TRANSLATED	commercial/legal history
+6d3_sense:543e39936bbe650f	điều kiện bay lý tưởng trần mây và tầm nhìn không hạn chế / CAVU (lạc miền hàng không trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_aviation_in_business_admin
+6d3_sense:544a7d16205b044a	trần bay tối đa an toàn của máy bay (lạc miền hàng không trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_aviation_in_business_admin
+6d3_sense:e69613b35d4008c5	Kỳ tích kinh tế Hổ Celtic (nền kinh tế Cộng hòa Ireland giai đoạn giữa thập niên 1990 đến cuối thập niên 2000 tăng trưởng thực tế nhanh nhờ FDI)	MODEL_TRANSLATED	economic history
+6d3_sense:d30b4afaf68d533e	kế hoạch hóa tập trung (cơ chế phân bổ nguồn lực do nhà nước điều hành tập trung thay vì để thị trường tự do vận hành)	MODEL_TRANSLATED	economic systems
+6d3_sense:961434521df4eac4	cưa bằng máy cưa xích (lạc miền lâm nghiệp/kỹ thuật trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_forestry_in_business_admin
+6d3_sense:68a4521c51511a92	lệnh điều chỉnh thay đổi công việc / change order (văn bản mô tả phần sửa đổi so với hợp đồng ban đầu kèm đơn giá điều chỉnh tương ứng)	MODEL_TRANSLATED	project/operations management
+6d3_sense:c5f9dd0d0652df2d	khoản thu có tác động tương đương thuế quan (khoản phí gây hiệu ứng bảo hộ hoặc hạn chế thương mại tương tự thuế nhập khẩu)	MODEL_TRANSLATED	EU/international trade
+6d3_sense:01d1dad9ea1e3912	thuyết tiền tệ pháp định nhà nước / chartalism (học thuyết xem tiền tệ là đơn vị kế toán do cơ quan công quyền ấn định và bảo chứng)	MODEL_TRANSLATED	monetary economics
+6d3_sense:312e2e99b02f3c03	mối ghép vát chuyển tiếp vỏ thuyền đóng ván chồng (lạc miền đóng tàu trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_shipbuilding_in_business_admin
+6d3_sense:2205e00b039f79ca	đá thải từ mỏ chì và kẽm (lạc miền khai khoáng trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_mining_in_business_admin
+6d3_sense:c496e72887565c74	họa tiết ca-rô ô vuông xen kẽ (lạc miền dệt may/thời trang trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_textiles_in_business_admin
+6d3_sense:52e64b43c994b04b	nhóm nhà kinh tế học Chicago Boys (nhóm nhà kinh tế Chile thập niên 1970-1980 đào tạo tại Đại học Chicago theo trường phái Milton Friedman)	MODEL_TRANSLATED	economic history
+6d3_sense:9ebbb2181a66ff6c	kinh tế học mặc đẹp tiết kiệm / chiconomics (nỗ lực giữ phong cách thời trang hợp mốt trong phạm vi ngân sách eo hẹp)	MODEL_TRANSLATED	economics neologism

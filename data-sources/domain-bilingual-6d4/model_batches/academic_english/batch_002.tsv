@@ -1,0 +1,151 @@
+sense_id	meaningVi	translationStatus	note
+6d3_sense:e2235aa5a4b89aff	tự động hóa (làm cho trở nên tự động hoặc điều khiển, vận hành một cách tự động)	MODEL_TRANSLATED	academic vocabulary verb
+6d3_sense:a688ec3aea63caab	tự hồi quy (sử dụng mô hình tự hồi quy lấy mẫu dữ liệu quá khứ có trọng số để dự báo kết quả tương lai)	MODEL_TRANSLATED	research methodology/statistics adj
+6d3_sense:42df0532eb64c876	giá trị trung bình / số đo xu hướng trung tâm (bất kỳ thước đo xu hướng trung tâm nào như trung bình cộng, trung vị hoặc yếu vị)	MODEL_TRANSLATED	research methodology/statistics
+6d3_sense:5e53f93cb0bd7262	khoản tài trợ nghiên cứu khoa học (nguồn kinh phí được cấp phát để triển khai một dự án nghiên cứu)	MODEL_TRANSLATED	scientific communication
+6d3_sense:0694e684c6681d43	chấm cho điểm bài thi (cho điểm đối với một câu trả lời đúng trong kỳ kiểm tra)	MODEL_TRANSLATED	academic assessment verb
+6d3_sense:56f299971d7a98a8	lược đồ tiên đề / axiom scheme (công thức trong ngôn ngữ của hệ tiên đề chứa biến lược đồ đại diện cho các biểu thức hay công thức con)	MODEL_TRANSLATED	formal logic/argumentation
+6d3_sense:b2fe0b06bdc201b1	hệ tiên đề (tập hợp các tiên đề làm nền tảng suy diễn ra các định lý)	MODEL_TRANSLATED	logic/argumentation
+6d3_sense:66054a72a09dfd05	buổi họp phụ huynh giới thiệu chương trình đầu năm học (sự kiện buổi tối nơi phụ huynh gặp giáo viên để tìm hiểu lịch học, giáo trình và nội quy)	MODEL_TRANSLATED	education/academic community
+6d3_sense:41f5fe4cbb6ed3c7	học sinh học kém ngồi bàn cuối (học sinh có kết quả học tập yếu, thường ngồi ở dãy bàn cuối lớp)	MODEL_TRANSLATED	education slang
+6d3_sense:8cd302480b962b77	cơ chế cấp ngân sách giáo dục gắn theo từng học sinh (hình thức phân bổ kinh phí trực tiếp theo từng học sinh thay vì cấp trọn gói cho cụm trường)	MODEL_TRANSLATED	education policy
+6d3_sense:f23a510f7220b9b0	toán tử trễ lùi thời gian / backshift (hàm trên quá trình ngẫu nhiên ánh xạ mỗi biến ngẫu nhiên sang biến liền trước nó trong chuỗi)	MODEL_TRANSLATED	time series/statistics
+6d3_sense:55314d4ae9824cc6	thiết kế chương trình dạy học ngược từ chuẩn đầu ra / backward design (phương pháp xây dựng giáo trình xác định mục tiêu trước khi chọn phương pháp giảng dạy và kiểm tra)	MODEL_TRANSLATED	pedagogy/curriculum design
+6d3_sense:ae1b7e584b4f7b8d	biểu đồ túi / bagplot (phương pháp trực quan hóa dữ liệu thống kê hai hoặc ba chiều tương tự biểu đồ hộp một chiều)	MODEL_TRANSLATED	statistical visualization
+6d3_sense:f269f4d2650d18f0	kiểu viết chữ rời nét thẳng và cung tròn cho học sinh (kiểu chữ viết tay không nối nét gồm đường thẳng và cung tròn)	MODEL_TRANSLATED	elementary education
+6d3_sense:717901dfb5a4e9d3	thức tam đoạn luận Bamalip (tam đoạn luận hình IV có hai tiền đề khẳng định toàn thể và kết luận khẳng định bộ phận)	MODEL_TRANSLATED	classical logic/syllogistics
+6d3_sense:9d069ee238ad0ceb	phân lớp học sinh theo năng lực (xếp nhóm học sinh dựa trên trình độ học lực nhận định)	MODEL_TRANSLATED	education verb
+6d3_sense:f689dfbc4cc9645f	trại tập huấn ban nhạc học đường (chương trình rèn luyện tập trung kéo dài nhiều tuần dành cho học sinh, sinh viên chơi nhạc cụ học đường)	MODEL_TRANSLATED	school extracurriculars
+6d3_sense:6ef291c40e5c6c2e	thức tam đoạn luận Barbara (tam đoạn luận kinh điển trong đó cả hai tiền đề và kết luận đều có dạng "Mọi X là Y")	MODEL_TRANSLATED	classical logic/syllogistics
+6d3_sense:a5eb12061e0e73aa	thức tam đoạn luận Barbari (tam đoạn luận hình I có hai tiền đề khẳng định toàn thể và kết luận khẳng định bộ phận)	MODEL_TRANSLATED	classical logic/syllogistics
+6d3_sense:42386167fa38762f	công thức Barcan trong lôgic tình thái vị từ (công thức ∀x□Fx → □∀xFx trong lôgic tình thái lượng từ)	MODEL_TRANSLATED	modal logic
+6d3_sense:0fbca617279b5e0c	thức tam đoạn luận Baroko (tam đoạn luận có tiền đề đầu khẳng định toàn thể và hai mệnh đề còn lại phủ định bộ phận)	MODEL_TRANSLATED	classical logic/syllogistics
+6d3_sense:e8610cd71bafe611	giáo dục cơ bản (giai đoạn giáo dục gồm cấp tiểu học và trung học cơ sở)	MODEL_TRANSLATED	education policy
+6d3_sense:7075cacb89a98fd3	giáo dục nền tảng kỹ năng cơ bản (việc giảng dạy các kỹ năng thiết yếu giúp học sinh đủ năng lực tham gia đời sống công dân và việc làm)	MODEL_TRANSLATED	education/scientific communication
+6d3_sense:6675563ab18d9893	kiểu chữ tập viết nét tròn và nét thẳng (kiểu chữ viết rời bằng vòng tròn và nét sổ thẳng dành cho trẻ mới tập viết)	MODEL_TRANSLATED	elementary writing
+6d3_sense:736381502d6e8c0d	thuộc định lý Bayes / theo trường phái Bayes (liên quan đến định lý Bayes và các ứng dụng suy luận xác suất)	MODEL_TRANSLATED	statistics adj
+6d3_sense:29056cc6ada2b32b	người theo trường phái thống kê Bayes (người ủng hộ hoặc áp dụng phương pháp suy luận Bayes)	MODEL_TRANSLATED	statistics noun
+6d3_sense:c2b5f1b3f0db85ab	thuyết xác suất Bayes / chủ nghĩa Bayes (cách tiếp cận xác suất lượng hóa kỳ vọng dựa trên dữ liệu quan sát theo định lý Bayes)	MODEL_TRANSLATED	research methodology/epistemology
+6d3_sense:2d1cc62df9fd3aca	trường học điểm xuất sắc / beacon school (trường tiểu học hoặc trung học được công nhận xuất sắc theo chương trình Anh giai đoạn 1998-2005)	MODEL_TRANSLATED	UK education history
+6d3_sense:2debce10aead73dc	ngụy biện lặp vòng giả định điều phải chứng minh (sa vào lỗi ngụy biện petitio principii lấy chính luận điểm cần chứng minh làm tiền đề)	MODEL_TRANSLATED	argumentation/fallacies
+6d3_sense:d9f770bd2e6d196a	bài toán Behrens-Fisher (bài toán ước lượng khoảng và kiểm định giả thuyết hiệu hai kỳ vọng của hai phân phối chuẩn có phương sai chưa biết và không bằng nhau)	MODEL_TRANSLATED	inferential statistics
+6d3_sense:03a3d1e17781f52b	bài tập khởi động đầu giờ học / bell ringer (bài tập ngắn làm đều đặn ngay lúc vào lớp trước các hoạt động học tập chính)	MODEL_TRANSLATED	pedagogy
+6d3_sense:0841963d62da9574	kỳ thi thực hành giải phẫu xoay vòng theo tiếng chuông (hình thức thi giải phẫu chạy trạm trả lời câu hỏi khi nghe hiệu lệnh chuông)	MODEL_TRANSLATED	medical education
+6d3_sense:55bae9b3eb98c83d	nghịch lý Berkson (kết quả phản trực giác trong kiểm định tỷ lệ thống kê do sai lệch chọn mẫu phát hiện có sẵn trong thiết kế nghiên cứu)	MODEL_TRANSLATED	statistics/critical analysis
+6d3_sense:caee42ec2d936823	quá trình Bernoulli (chuỗi các phép thử độc lập nhị phân tương tự tung đồng xu nhiều lần liên tiếp)	MODEL_TRANSLATED	probability/research methodology
+6d3_sense:cac07e0dbdc7f9d2	hiệu chỉnh Bessel (việc chia cho n−1 thay vì n trong công thức phương sai mẫu nhằm hiệu chỉnh độ chệch ước lượng phương sai tổng thể)	MODEL_TRANSLATED	statistics/critical analysis
+6d3_sense:aaf72c6ab0460e39	điểm hạng Bê-ta / điểm khá trong thang chấm Hy Lạp (bậc điểm học thuật cao hơn gamma và thấp hơn alpha)	MODEL_TRANSLATED	academic grading
+6d3_sense:b0e51854d3bf5bcd	phân phối xác suất Beta (họ phân phối xác suất liên tục xác định trên đoạn [0, 1] tham số hóa bởi hai tham số dương α và β)	MODEL_TRANSLATED	statistics
+6d3_sense:9ee46ae456e499ba	độ chệch của ước lượng / sai lệch hệ thống / bias (chênh lệch giữa kỳ vọng của thống kê ước lượng mẫu và giá trị thực của tổng thể)	MODEL_TRANSLATED	statistics/critical analysis
+6d3_sense:333e221e2b02ca7e	bền vững trước sai lệch / chống chệch (chỉ đại lượng thống kê ít bị chệch ngay cả khi một số giả định về dữ liệu hay mô hình không thỏa mãn)	MODEL_TRANSLATED	robust statistics adj
+6d3_sense:4f1367d4bbae1c30	bị chệch hệ thống / thiên lệch (thể hiện sự sai lệch có hệ thống trong kết quả do yếu tố chưa được tính tới khi suy dẫn)	MODEL_TRANSLATED	research methodology adj
+6d3_sense:d630410b37582ed4	mệnh đề điều kiện hai chiều / tương đương lôgic (liên từ "khi và chỉ khi" trong đó chân trị mỗi vế phụ thuộc lẫn nhau)	MODEL_TRANSLATED	formal logic
+6d3_sense:a4fa4ffaea70732a	tương quan hai tập biến / tương quan kép (mối tương quan thống kê giữa hai nhóm biến số)	MODEL_TRANSLATED	statistics/methodology
+6d3_sense:a5fd3ee3bc0a82c5	số bạn cộng tròn mười (số tự nhiên cộng với một số khác bằng đúng 10 trong dạy toán tiểu học)	MODEL_TRANSLATED	elementary math pedagogy
+6d3_sense:dbc7caec5128ed82	khoảng chia lớp dữ liệu / bin (một khoảng rời rạc dùng gom nhóm giá trị trong biểu đồ tần suất histogram)	MODEL_TRANSLATED	statistics
+6d3_sense:d2c87f24808514ea	chia giỏ / rời rạc hóa dữ liệu liên tục (chuyển đổi dữ liệu liên tục thành các nhóm khoảng rời rạc)	MODEL_TRANSLATED	data methodology verb
+6d3_sense:0d9133154123a4e3	nhị phân hóa biến số (chuyển đổi một biến số thành dạng nhị phân chỉ gồm hai giá trị)	MODEL_TRANSLATED	statistics/methodology verb
+6d3_sense:d0fb243169f45bba	nhị trị / nhị nguyên (liên quan đến hệ thống lôgic hai giá trị chân lý đúng và sai)	MODEL_TRANSLATED	logic/argumentation adj
+6d3_sense:f9c53bbb65aafd79	bảng đếm tần suất theo từng khoảng / bincount (số đếm phần tử rơi vào mỗi ô hoặc mỗi khoảng dữ liệu)	MODEL_TRANSLATED	statistics/computation
+6d3_sense:8b23ee37b177a3f0	kỹ thuật gom khoảng làm trơn dữ liệu / binning (kỹ thuật tiền xử lý thay thế giá trị gốc trong một khoảng hẹp bằng giá trị đại diện như trung bình)	MODEL_TRANSLATED	data preprocessing
+6d3_sense:1d8fd979f2ed8ec5	thuộc phân phối nhị thức (liên quan đến hoặc tuân theo phân phối xác suất nhị thức)	MODEL_TRANSLATED	statistics adj
+6d3_sense:8a4fc5cf17842c3c	biến ngẫu nhiên nhị thức (số lần thành công thu được trong n phép thử Bernoulli lặp lại độc lập)	MODEL_TRANSLATED	probability/statistics
+6d3_sense:7383f3809927db7b	kiểm định nhị thức (kiểm định thống kê xác định xem tỷ lệ của một biến nhị phân có khớp giá trị giả thuyết hay không)	MODEL_TRANSLATED	statistics
+6d3_sense:640dd162e7c852d6	kích thước khoảng đếm / số phần tử trong ô (số lượng phần tử nằm trong mỗi khoảng phân chia của mảng dữ liệu)	MODEL_TRANSLATED	statistics/data analysis
+6d3_sense:d113242366980074	độ rộng khoảng chia / binwidth (bề rộng giá trị số học của một khoảng trong biểu đồ phân bố)	MODEL_TRANSLATED	statistics
+6d3_sense:d2a9e853c2d1f995	biến sai tích lân cận / bipower variation (thước đo độ biến động thay thế phương sai bằng tổng tích các cặp điểm dữ liệu kế tiếp)	MODEL_TRANSLATED	statistics/econometrics
+6d3_sense:1f7826831bf531d3	hiệu ứng ngày sinh nhật trong thống kê tử vong (hiện tượng thống kê cho thấy nguy cơ tử vong có xu hướng tăng vào sát ngày sinh nhật)	MODEL_TRANSLATED	demography/statistics
+6d3_sense:cd29ccef95e7fd4c	tương quan nhị phân chuỗi / biserial (chỉ hệ số tương quan giữa một biến liên tục và một biến chia đôi nhị phân)	MODEL_TRANSLATED	psychometrics/statistics adj
+6d3_sense:32d1ab5802c28f61	quan hệ song mô phỏng / bisimulation (quan hệ tương đương giữa hai hệ chuyển trạng thái khi mỗi hệ mô phỏng được hành vi của hệ kia)	MODEL_TRANSLATED	formal methods/academic CS
+6d3_sense:9ed218a1bb6fb012	phân phối chuẩn hai biến (phân phối xác suất đồng thời của hai biến ngẫu nhiên đều có phân phối chuẩn riêng phần)	MODEL_TRANSLATED	multivariate statistics
+6d3_sense:9aec4fac554b956f	học tập kết hợp / blended learning (mô hình đào tạo phối hợp tài liệu, tương tác trực tuyến với giảng dạy trực tiếp trên lớp)	MODEL_TRANSLATED	pedagogy
+6d3_sense:a5913c3b0e34ae3a	biểu đồ khối xếp chồng (biểu đồ thanh hai chiều đơn giản biểu thị số lượng bằng các khối xếp thành cột)	MODEL_TRANSLATED	elementary math/data literacy
+6d3_sense:3d9a6483402863f4	bài thi viết tự luận dùng tập giấy bìa xanh / blue book exam (hình thức thi đại học gồm câu hỏi tự luận hoặc trả lời ngắn phổ biến ở Mỹ)	MODEL_TRANSLATED	higher education assessment
+6d3_sense:fe96cedd656f52f2	ước lượng tuyến tính không chệch tốt nhất / BLUP (chữ viết tắt của best linear unbiased prediction trong thống kê)	MODEL_TRANSLATED	statistics/regression
+6d3_sense:04cd28204b458077	thức tam đoạn luận Bokardo (tam đoạn luận có tiền đề đầu và kết luận là phán đoán phủ định bộ phận còn tiền đề thứ hai khẳng định toàn thể)	MODEL_TRANSLATED	classical logic/syllogistics
+6d3_sense:160f7a3f43cbc6f0	họ tên riêng tiếng Ý Bonferroni (mục họ người không có định nghĩa thuật ngữ thống kê/học thuật)	HUMAN_REVIEW_REQUIRED	surname-only non-academic Wiktionary sense
+6d3_sense:f013b4d8675eee2d	hiệu chỉnh Bonferroni (phương pháp kiểm soát sai lầm loại I khi kiểm định đa giả thuyết bằng cách thắt chặt ngưỡng ý nghĩa cho từng kiểm định)	MODEL_TRANSLATED	statistics
+6d3_sense:173baf7b636b8102	bất đẳng thức Bonferroni (các cận trên và cận dưới xác suất của hợp hữu hạn các biến cố, tổng quát hóa bất đẳng thức Boole)	MODEL_TRANSLATED	probability theory
+6d3_sense:0f959ddbfb94fb46	bài thu hoạch đọc sách (bài viết của học sinh, sinh viên tóm tắt và cảm nhận về cuốn sách đã đọc)	MODEL_TRANSLATED	academic writing
+6d3_sense:8f7636c749071d6d	biến lôgic Boole (biến chỉ có thể nhận một trong hai giá trị đúng/sai hoặc 1/0)	MODEL_TRANSLATED	formal logic
+6d3_sense:4c4311b0b6b37b4c	nguyên tử Boole / mệnh đề nguyên thủy Boole (mệnh đề lôgic không thể suy ra từ các mệnh đề khác bằng phép toán Boole)	MODEL_TRANSLATED	Boolean algebra/logic
+6d3_sense:45d44d487415493c	hàm Boole (bất kỳ hàm nào dựa trên các phép toán AND, OR, NOT với phần tử thuộc miền đại số Boole)	MODEL_TRANSLATED	formal logic
+6d3_sense:719a823a372487c3	lôgic Boole (hệ thống lôgic ký hiệu làm cơ sở cho đại số Boole)	MODEL_TRANSLATED	formal logic
+6d3_sense:1c3a0ccc810efaa5	biến Boole (bất kỳ biến nào thuộc đại số Boole chỉ nhận một trong hai giá trị)	MODEL_TRANSLATED	formal logic
+6d3_sense:f12dbb8c0fb37518	phương pháp lấy mẫu lặp lại có hoàn lại / bootstrap (kỹ thuật ước lượng tính chất của ước lượng như phương sai bằng cách tái lấy mẫu từ phân phối xấp xỉ)	MODEL_TRANSLATED	statistics/resampling
+6d3_sense:67af4aec3ec748f3	áp dụng phương pháp tái lấy mẫu bootstrap (sử dụng kỹ thuật ước lượng bootstrap trong phân tích thống kê)	MODEL_TRANSLATED	statistics verb
+6d3_sense:c09a43c5db49f2b5	nhà nghiên cứu sử dụng phương pháp bootstrap (người áp dụng các kỹ thuật thống kê tái lấy mẫu bootstrap)	MODEL_TRANSLATED	statistics/methodology
+6d3_sense:5d97653a009d434a	chữ cái r làm biến âm nguyên âm đứng trước / bossy r (thuật ngữ ngữ âm học tiểu học chỉ chữ r làm đổi cách đọc nguyên âm trước nó)	MODEL_TRANSLATED	phonics/reading pedagogy
+6d3_sense:5e65591d5d9dfb2d	giáo dục song hành tri thức hai chiều / bothways (kết hợp đồng thời hệ tri thức phương Tây và tri thức bản địa)	MODEL_TRANSLATED	indigenous pedagogy adj
+6d3_sense:ad10a1f8f19f7f10	bị ràng buộc bởi lượng từ (biến trong biểu thức lôgic chịu sự chi phối phạm vi của lượng từ ∀ hoặc ∃)	MODEL_TRANSLATED	predicate logic adj
+6d3_sense:a31fc0325692c0a1	biểu đồ hộp và râu / box-and-whiskers plot (tóm tắt đồ họa năm chỉ số phân bố dữ liệu gồm trung vị, tứ phân vị trên/dưới và hai cực trị)	MODEL_TRANSLATED	statistics visualization
+6d3_sense:fd209b0b43565f42	biểu đồ hộp / box plot (biểu đồ tóm tắt mẫu dữ liệu qua trung vị, tứ phân vị dưới, tứ phân vị trên và giá trị cực biên)	MODEL_TRANSLATED	statistics visualization
+6d3_sense:bf3ef2c13b2782ed	phân phối Box-Cox (phân phối của biến ngẫu nhiên X sao cho sau phép biến đổi Box-Cox tuân theo phân phối chuẩn cắt cụt)	MODEL_TRANSLATED	statistics
+6d3_sense:7c03ce1542400e13	lôgic Brazil / lôgic bán đầy đủ đối ngẫu trực giác (hệ thống lôgic cận đầy đủ là đối ngẫu của lôgic trực giác)	MODEL_TRANSLATED	non-classical logic
+6d3_sense:58fb6fe9ecf84fde	điểm gãy bền vững của ước lượng / breakdown point (tỷ lệ giá trị ngoại lai cực lớn hoặc cực nhỏ cần đưa vào mẫu để làm ước lượng sụp đổ sai lệch tùy ý)	MODEL_TRANSLATED	robust statistics
+6d3_sense:ccfe0888989a7f2b	hình thức phạt học sinh đến trường sớm trước giờ học (biện pháp kỷ luật bắt học sinh lên trường sớm trước giờ học để làm bài tập)	MODEL_TRANSLATED	school discipline
+6d3_sense:f8c1836265ced59a	câu lạc bộ bữa sáng tại trường học (cơ sở cung cấp bữa sáng cho học sinh tại trường trước giờ vào lớp)	MODEL_TRANSLATED	school welfare
+6d3_sense:d498dcda83fab6a0	phiếu tô trắc nghiệm máy đọc / bubble sheet (phiếu trả lời trắc nghiệm có các ô tròn rỗng để thí sinh tô kín đáp án cho máy chấm)	MODEL_TRANSLATED	educational testing
+6d3_sense:de9553e3a7b77375	ghế bạn bè chống cô lập ở sân trường / buddy bench (ghế đặt trong sân trường để học sinh cô đơn hoặc bị bắt nạt ngồi tìm bạn chơi cùng)	MODEL_TRANSLATED	school psychology/pedagogy
+6d3_sense:3274a4cdde8af3ca	cụm từ tần suất cao / lexical bundle (chuỗi hai hay nhiều từ xuất hiện thường xuyên cùng nhau trong ngôn ngữ học thuật nhưng không phải thành ngữ)	MODEL_TRANSLATED	corpus/academic writing
+6d3_sense:30596846649a58d3	công thức Buridan trong lôgic tình thái lượng từ (công thức ◇∀xFx → ∀x◇Fx trong lôgic tình thái vị từ)	MODEL_TRANSLATED	modal logic
+6d3_sense:4f58099fb54f1eaa	sinh viên nhận học bổng trợ cấp học tập / bursar (sinh viên được tài trợ học phí hoặc sinh hoạt phí bằng suất trợ cấp bursary)	MODEL_TRANSLATED	higher education
+6d3_sense:eb5b309ff78b51ec	bạn đồng hành trên xe buýt trường học (học sinh được ghép cặp ngồi cùng một bạn khác khi đi xe buýt đến trường)	MODEL_TRANSLATED	school safety/education
+6d3_sense:b386b16351c2b4a6	sơ đồ phép chia ngắn kiểu bến xe buýt (cách trình bày phép chia ngắn giảng dạy cho học sinh coi các chữ số như hành khách xếp hàng)	MODEL_TRANSLATED	UK math pedagogy
+6d3_sense:11a1217d7af5c853	suy rộng ra / nói rộng hơn (cụm chuyển tiếp dùng để liên kết mở rộng lôgic nội tại giữa hai phát biểu)	MODEL_TRANSLATED	argumentation/discourse marker
+6d3_sense:aee4ea46ebbc4fb9	thức tam đoạn luận Calemes (tam đoạn luận hình IV có tiền đề đầu khẳng định toàn thể, tiền đề hai và kết luận phủ định toàn thể)	MODEL_TRANSLATED	classical logic/syllogistics
+6d3_sense:26b537c26c56af6d	thức tam đoạn luận Calemos (tam đoạn luận hình IV có tiền đề đầu khẳng định toàn thể, tiền đề hai phủ định toàn thể, kết luận phủ định bộ phận)	MODEL_TRANSLATED	classical logic/syllogistics
+6d3_sense:fd57ef192fb8cf07	hô hết giờ làm bài (tuyên bố kết thúc thời gian thực hiện một hoạt động, đặc biệt là kết thúc giờ làm bài thi)	MODEL_TRANSLATED	testing/academic verb
+6d3_sense:c0341d7431df8518	thức tam đoạn luận Camestres (tam đoạn luận hình II có tiền đề đầu khẳng định toàn thể, tiền đề hai và kết luận phủ định toàn thể)	MODEL_TRANSLATED	classical logic/syllogistics
+6d3_sense:2788c81c6400e1dd	thức tam đoạn luận Camestros (tam đoạn luận hình II có tiền đề đầu khẳng định toàn thể, tiền đề hai phủ định toàn thể, kết luận phủ định bộ phận)	MODEL_TRANSLATED	classical logic/syllogistics
+6d3_sense:ffbe95aa870d9449	ràng buộc không được gom cùng cụm / cannot-link (tính chất các điểm dữ liệu bắt buộc không được xếp chung một cụm phân nhóm)	MODEL_TRANSLATED	constrained clustering/research adj
+6d3_sense:417b031fff2887c9	dạng chuẩn hội tắc chính tắc / canonical CNF (dạng chuẩn hội mà mọi hạng tử tuyển đều chứa đủ tất cả biến nguyên thủy chỉ khác nhau phép phủ định)	MODEL_TRANSLATED	propositional logic
+6d3_sense:e20874e4fb5b4b04	dạng chuẩn tuyển chính tắc / canonical DNF (dạng chuẩn tuyển mà mọi hạng tử hội đều chứa đủ tất cả biến nguyên thủy chỉ khác nhau phép phủ định)	MODEL_TRANSLATED	propositional logic
+6d3_sense:d5c85d89e7682767	có năng lực / đủ khả năng (có đầy đủ các phẩm chất hoặc điều kiện cần thiết để thực hiện)	MODEL_TRANSLATED	academic vocabulary adj
+6d3_sense:c22c7afb2bc45bd6	năng lực / công suất tối đa (mức sản xuất hoặc khả năng thực hiện tối đa có thể đạt được)	MODEL_TRANSLATED	academic vocabulary noun
+6d3_sense:f2113ef75b7381e4	học bạ / phiếu điểm học tập (dạng rút gọn của report card)	MODEL_TRANSLATED	education
+6d3_sense:3fbe86871a6fce84	đơn vị tín chỉ Carnegie (chuẩn đo khối lượng tín chỉ học thuật tại Mỹ dựa trên 120 giờ tiếp xúc giảng dạy trong một năm học)	MODEL_TRANSLATED	US higher education
+6d3_sense:39f42812b1a34bc8	thế giới khả dĩ khởi điểm suy luận / casus (tình huống hoặc thế giới khả hữu làm điểm xuất phát cho lập luận lôgic)	MODEL_TRANSLATED	modal/philosophical logic
+6d3_sense:642acae9ddd3b57d	khoa học giảng dạy theo phương pháp vấn đáp / catechetics (nghệ thuật hoặc thực hành giảng dạy thông qua hỏi và đáp)	MODEL_TRANSLATED	pedagogy/philosophy
+6d3_sense:72574a1a0be037ab	tự mang nghĩa thuật ngữ độc lập / categorematic (có khả năng đứng độc lập làm chủ từ hoặc vị từ trong phán đoán lôgic)	MODEL_TRANSLATED	philosophical logic adj
+6d3_sense:62d0ed30909e5a24	phán đoán phạm trù / mệnh đề nhất quyết (mệnh đề khẳng định hoặc phủ định các phần tử của lớp S thuộc về lớp P theo bốn dạng A, E, I, O)	MODEL_TRANSLATED	Aristotelian logic
+6d3_sense:ebc2f00d0db6bdbf	phạm trù khái niệm (khái niệm khái quát đánh dấu sự phân chia hoặc liên kết trong một hệ thống khái niệm)	MODEL_TRANSLATED	academic vocabulary
+6d3_sense:246d76c3b6a70c6a	phân phối xác suất Cauchy (định nghĩa nguồn bị cắt cụt kết thúc bằng "that is")	HUMAN_REVIEW_REQUIRED	incomplete truncated upstream formula definition
+6d3_sense:ad6b3e9d3be59f7e	hiệu ứng trần đo lường / ceiling effect (hiện tượng biến độc lập chạm ngưỡng không còn gây thay đổi lên biến phụ thuộc hoặc không đo thêm được biến thiên)	MODEL_TRANSLATED	research methodology/psychometrics
+6d3_sense:54e7656f6900730d	thức tam đoạn luận Celarent (tam đoạn luận hình I có tiền đề đầu phủ định toàn thể, tiền đề hai khẳng định toàn thể và kết luận phủ định toàn thể)	MODEL_TRANSLATED	classical logic/syllogistics
+6d3_sense:3238f181bc1c0aaa	thức tam đoạn luận Celaront (tam đoạn luận hình I có tiền đề đầu phủ định toàn thể, tiền đề hai khẳng định toàn thể và kết luận phủ định bộ phận)	MODEL_TRANSLATED	classical logic/syllogistics
+6d3_sense:bf8f0c58a4972344	chứng chỉ giảng dạy tiếng Anh cho người lớn CELTA (viết tắt của Certificate in English Language Teaching to Adults)	MODEL_TRANSLATED	ELT/higher education
+6d3_sense:ae56ddfdae550fef	viên chức giám quản trường đại học / censor (chức danh cán bộ học vụ hoặc quản lý tại một số trường đại học)	MODEL_TRANSLATED	university governance
+6d3_sense:5e414794ad6b40c0	kiểm duyệt cắt dữ liệu quan sát / censor (làm khuất một phần giá trị quan sát trong phân tích sống còn)	MODEL_TRANSLATED	survival analysis/statistics verb
+6d3_sense:f0186da2da60d592	hiện tượng kiểm duyệt dữ liệu / censoring (tình trạng giá trị quan sát bị che khuất một phần ngoài ngưỡng theo dõi trong thống kê sống còn)	MODEL_TRANSLATED	survival analysis/statistics
+6d3_sense:7e0a37e0395b2029	điểm trung tâm tổng quát / centerpoint (khái niệm tổng quát hóa trung vị cho tập dữ liệu trong không gian Euclid nhiều chiều)	MODEL_TRANSLATED	computational geometry/statistics
+6d3_sense:9737fd59a829260a	mô-men trung tâm (mô-men của phân phối xác suất của biến ngẫu nhiên tính quanh giá trị trung bình của nó)	MODEL_TRANSLATED	probability/statistics
+6d3_sense:7f49570d3f526f6e	giấy chứng nhận hoàn thành khóa học (văn bản xác nhận học viên đã hoàn tất khóa học, do cơ sở không cấp văn bằng chính quy cấp)	MODEL_TRANSLATED	higher education credentials
+6d3_sense:5b79e64d9693dc92	thức tam đoạn luận Cesare (tam đoạn luận hình II có tiền đề đầu phủ định toàn thể, tiền đề hai khẳng định toàn thể và kết luận phủ định toàn thể)	MODEL_TRANSLATED	classical logic/syllogistics
+6d3_sense:26254a7ac5fdc5fe	thức tam đoạn luận Cesaro (tam đoạn luận hình II có tiền đề đầu phủ định toàn thể, tiền đề hai khẳng định toàn thể và kết luận phủ định bộ phận)	MODEL_TRANSLATED	classical logic/syllogistics
+6d3_sense:267ef5e19f5cfc82	chức danh giáo sư đầu ngành / ghế giáo sư danh dự (vị trí giáo sư danh giá tại một trường đại học)	MODEL_TRANSLATED	academia/university title
+6d3_sense:10eee1d734bba913	bài giảng bảng phấn thân mật / chalk talk (bài thuyết trình học thuật không chính thức thường dùng bảng phấn trình bày trực tiếp)	MODEL_TRANSLATED	academic seminar
+6d3_sense:183fa835b1fe478a	bục giảng / môi trường trực tiếp đứng lớp (môi trường thực tế diễn ra hoạt động giảng dạy, đặc biệt là trường học)	MODEL_TRANSLATED	teaching profession
+6d3_sense:a535fabf12149338	lệnh hỏi mật khẩu của lính gác (nghĩa quân sự WordNet gắn nhầm vào mục AWL học thuật)	HUMAN_REVIEW_REQUIRED	WordNet AWL wrong military sense
+6d3_sense:fdfeefec5d91d018	hiệu trưởng danh dự / viện trưởng đại học / chancellor (người đứng đầu trường đại học, đôi khi mang tính nghi lễ)	MODEL_TRANSLATED	university governance
+6d3_sense:f147915ffae0bbca	điểm chuyển đổi cấu trúc chuỗi thời gian / changepoint (thời điểm phân phối xác suất của một quá trình ngẫu nhiên hoặc chuỗi thời gian thay đổi)	MODEL_TRANSLATED	statistics/time series
+6d3_sense:2b485d79ac920b3e	kênh phân phối bán hàng (nghĩa thương mại WordNet lạc vào mục từ vựng học thuật AWL)	HUMAN_REVIEW_REQUIRED	WordNet AWL off-domain commercial sense
+6d3_sense:d9a208cd118feb84	cận dưới Chapman-Robbins (cận dưới phương sai của ước lượng tham số tất định, tổng quát và chặt hơn cận Cramér-Rao)	MODEL_TRANSLATED	mathematical statistics
+6d3_sense:e9793e1884fb3a4f	chương sách / chương chuyên luận (phần phân chia chính của tác phẩm viết thường được đánh số và đặt tiêu đề)	MODEL_TRANSLATED	academic vocabulary
+6d3_sense:6df6e835704f136a	hệ thống tự học Chautauqua (mô hình tự học tại nhà gắn với các khóa hè ở Chautauqua, New York do Giám mục John Heyl Vincent sáng lập)	MODEL_TRANSLATED	US adult education history
+6d3_sense:3d0e010573cf5293	bất đẳng thức Chebyshev (định nghĩa nguồn bị cắt cụt vế công thức ở cuối)	HUMAN_REVIEW_REQUIRED	incomplete truncated upstream formula definition
+6d3_sense:0023a42d8e41d6b7	dấu tích trừ / điểm đạt mức tối thiểu (ký hiệu chấm bài mức đạt yêu cầu nhưng cần cải thiện thêm)	MODEL_TRANSLATED	US academic grading
+6d3_sense:72a9af1a05b7f2f8	dấu tích cộng / điểm vượt mức yêu cầu (ký hiệu chấm bài cho biết chất lượng bài làm tốt hơn mức đạt chuẩn)	MODEL_TRANSLATED	US academic grading
+6d3_sense:a1eed35e7c1df2ce	trường tiểu học Do Thái truyền thống / cheder (trường sơ học cho trẻ em Do Thái dạy kiến thức Do Thái giáo cơ bản và tiếng Do Thái)	MODEL_TRANSLATED	religious education history
+6d3_sense:4a7cecb47bfc8ddc	nhặt chọn thiên vị bằng chứng / cherry-pick (chỉ chọn lọc bằng chứng ủng hộ lập luận của mình và phớt lờ bằng chứng trái chiều)	MODEL_TRANSLATED	critical thinking/argumentation verb
+6d3_sense:9b65055b5fbea974	phân phối xác suất Chi (phân phối xác suất liên tục trên phần không âm của trục số thực)	MODEL_TRANSLATED	statistics
+6d3_sense:5e16696d908ed1f2	câu hỏi con gà hay quả trứng có trước (nghịch lý quy hồi vô tận về việc gà hay trứng gà xuất hiện trước)	MODEL_TRANSLATED	philosophical argumentation
+6d3_sense:117ca59f547b4b69	sự phát triển của trẻ em (những biến đổi sinh học, tâm lý và cảm xúc diễn ra ở con người từ lúc sinh ra đến hết tuổi vị thành niên)	MODEL_TRANSLATED	developmental psychology/education
+6d3_sense:e6688d0da2f0c788	mang tính thực dụng giáo dục / hữu ích thực tiễn (có giá trị ứng dụng thiết thực trong học tập và đời sống)	MODEL_TRANSLATED	pedagogy/philosophy adj
+6d3_sense:aada2bc7b74e94f1	phương pháp chia từng phần bằng phép trừ lặp lại / chunking (kỹ thuật tính phép chia đơn giản bằng cách trừ dần từng bội số thương số từng phần)	MODEL_TRANSLATED	math pedagogy
+6d3_sense:1233795ae8ad1c57	nhóm điểm dữ liệu cùng cụm ràng buộc / chunklet (tập hợp các điểm dữ liệu thuộc cùng một cụm ràng buộc trong phân cụm bán giám sát)	MODEL_TRANSLATED	machine learning/research methodology
+6d3_sense:09786ccb1a9cb480	tính chất Church-Rosser (tính chất hội tụ của hệ thống viết lại trong lôgic toán học và khoa học máy tính lý thuyết)	MODEL_TRANSLATED	formal logic/lambda calculus
+6d3_sense:1762a05f1a31518a	thể thơ năm dòng giáo dục tiểu học / cinquain (bài tập làm văn thơ năm dòng gồm danh từ, hai tính từ, ba động từ, bốn từ cảm xúc và danh từ đầu)	MODEL_TRANSLATED	elementary writing pedagogy
+6d3_sense:b3fa65eeb6cc1aab	giờ sinh hoạt vòng tròn trên lớp / circle time (khoảng thời gian cả nhóm học sinh ngồi quây quần cùng tham gia hoạt động thảo luận)	MODEL_TRANSLATED	early childhood pedagogy
+6d3_sense:2e88abd598c0c690	lập luận luẩn quẩn / vòng tròn ngụy biện (lập luận mắc lỗi ngụy biện lấy chính điều cần chứng minh làm tiền đề)	MODEL_TRANSLATED	logic/argumentation
+6d3_sense:13d809771d2070ac	làm trong dung dịch bằng cách đun loại tạp chất (nghĩa hóa học/ẩm thực WordNet gắn nhầm vào mục AWL học thuật)	HUMAN_REVIEW_REQUIRED	WordNet AWL off-domain sense (chemistry/cooking clarify)

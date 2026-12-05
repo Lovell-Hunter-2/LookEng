@@ -1,0 +1,151 @@
+sense_id	meaningVi	translationStatus	note
+6d3_sense:2a617e79676cd8c0	tính từ phái sinh từ tên tác giả (thuật ngữ phê bình chỉ tính từ hình thành dựa trên tên riêng của nhà văn)	MODEL_TRANSLATED	literary terminology
+6d3_sense:578685cfc30ff5a2	thuộc thời kỳ văn học Augustus La Mã (liên quan đến thơ ca La Mã cổ đại dưới triều đại Augustus)	MODEL_TRANSLATED	classical literature adj
+6d3_sense:c6110c993d5fdde2	thuộc thời kỳ Augustus trong văn học Anh (giai đoạn văn học Anh nửa đầu thế kỷ XVIII nổi bật với châm biếm và chủ đề chính trị)	MODEL_TRANSLATED	English literary history adj
+6d3_sense:1e3ed00d3dc45c16	máy nấu ăn tự động / autochef (cỗ máy hư cấu tự chế biến và phục vụ bữa ăn trong truyện khoa học viễn tưởng)	MODEL_TRANSLATED	sci-fi terminology
+6d3_sense:3bf2e94657d393a3	cơ chế tự hủy (tính năng khiến một hệ thống hoặc tàu vũ trụ tự phá hủy trong tác phẩm hư cấu)	MODEL_TRANSLATED	sci-fi terminology
+6d3_sense:cefae9f6a1a4f8fb	tự hủy theo thiết kế (tự phá hủy theo cơ chế lập trình sẵn, thường gặp ở thiết bị trong truyện giả tưởng)	MODEL_TRANSLATED	sci-fi verb
+6d3_sense:243be78b4e1182b6	sự tự hủy / cơ chế tự hủy diệt (hành động hoặc chức năng tự tiêu hủy của một hệ thống trong kịch bản, tác phẩm hư cấu)	MODEL_TRANSLATED	drama/sci-fi
+6d3_sense:17c07ee98bdcba70	chế độ tự động khai hỏa / autofire (tính năng cho phép vũ khí tự động bắn liên tục trong truyện khoa học viễn tưởng)	MODEL_TRANSLATED	sci-fi terminology
+6d3_sense:3ba2edb41c71c4ae	nghịch lý du hành thời gian tự giết mình lúc còn nhỏ (hành động quay ngược thời gian về quá khứ và giết chính bản thân mình khi còn sơ sinh)	MODEL_TRANSLATED	sci-fi trope/drama
+6d3_sense:9a71d22a0d624190	người máy tự hành / auton (cỗ máy hoặc robot thường mang hình dáng sinh vật sống hoạt động theo chuỗi chỉ thị chính xác)	MODEL_TRANSLATED	sci-fi terminology
+6d3_sense:6fb3641108907165	tuyến truyện phụ / B-story (mạch truyện phụ trong kịch bản phim hoặc truyền hình xoay quanh nhân vật phụ hay khía cạnh thứ yếu)	MODEL_TRANSLATED	screenwriting/prose
+6d3_sense:c2b9867f585f3420	kỹ thuật tiền ảnh phản chiếu / backshadowing (thủ pháp văn học cho thấy một biến cố đã xảy ra định hình tương lai ra sao)	MODEL_TRANSLATED	narrative technique
+6d3_sense:cc6dbd9832e0f7a7	tục tĩu / thô tục / báng bổ (mang tính chất dâm ô, thô bỉ hoặc xúc phạm tôn giáo trong phê bình văn bản)	MODEL_TRANSLATED	literary terminology adj
+6d3_sense:ac38f85c83b5ea68	thô tục / dung tục (có nội dung tục tĩu, khiếm nhã hoặc báng bổ)	MODEL_TRANSLATED	prose criticism adj
+6d3_sense:e660f20c0c09df86	tiểu phẩm nhẹ nhàng / bagatelle (đoạn văn ngắn hoặc tiểu phẩm âm nhạc mang tính nhẹ nhàng, hóm hỉnh)	MODEL_TRANSLATED	literary form
+6d3_sense:fcf16854230a1f55	thể loại bách hợp / yuri (tác phẩm tự sự hoặc thị giác khắc họa mối quan hệ tình cảm giữa các nhân vật nữ)	MODEL_TRANSLATED	literary/fandom genre
+6d3_sense:65fe96d48e305099	tình yêu đồng tính nữ bách hợp (mối quan hệ lãng mạn hoặc tình dục giữa phụ nữ — nghĩa mở rộng ngoài thể loại văn học)	HUMAN_REVIEW_REQUIRED	non-literary general sexuality sense in prose
+6d3_sense:2940a17db32d6642	kẻ ngốc / đồ ngớ ngẩn (lối gọi mượn tiếng Nhật chỉ nhân vật ngây ngô trong truyện, manga)	MODEL_TRANSLATED	fandom/literary slang
+6d3_sense:2d22a0f8012e23ca	thơ ballade cổ điển (thể thơ gồm các khổ bảy hoặc tám câu dùng chung câu điệp khúc cuối khổ kèm đoạn kết gửi gắm)	MODEL_TRANSLATED	poetry form
+6d3_sense:a4964b6f1464a9c2	thuộc dòng truyện tranh đồng tính nam cơ bắp / bara (mục nội dung người lớn cần kiểm duyệt ngữ cảnh từ điển học thuật)	HUMAN_REVIEW_REQUIRED	NSFW/adult manga genre flag
+6d3_sense:1bc4dde5f66bbf6f	dòng truyện tranh khiêu dâm đồng tính nam Nhật Bản / bara (mục nội dung khiêu dâm cần rà soát chính sách nội dung)	HUMAN_REVIEW_REQUIRED	NSFW/adult manga genre flag
+6d3_sense:8fa170b442f14360	thể loại truyện khiêu dâm theo phong cách bara (mục nội dung người lớn cần kiểm duyệt)	HUMAN_REVIEW_REQUIRED	NSFW/adult genre flag
+6d3_sense:58fae67c02c9446c	ấn phẩm khiêu dâm đồng tính nam đề cao vẻ nam tính (mục nội dung người lớn cần kiểm duyệt)	HUMAN_REVIEW_REQUIRED	NSFW/adult genre flag
+6d3_sense:91a9c6e0f6b2a572	truyện/tranh khiêu dâm đồng tính nam phong cách nam tính (mục nội dung người lớn cần kiểm duyệt)	HUMAN_REVIEW_REQUIRED	NSFW/adult genre flag
+6d3_sense:47370aaabd1a11e2	dấu thanh huyền Hy Lạp cổ / baria (dấu phụ đặt trên nguyên âm Hy Lạp cổ biểu thị cao độ thấp hoặc bình thường)	MODEL_TRANSLATED	orthography/classical text
+6d3_sense:864fc68e84e7d708	dấu trọng âm hạ giọng Hy Lạp / baria (dấu phụ ghi trên nguyên âm Hy Lạp cổ đánh dấu âm thấp)	MODEL_TRANSLATED	orthography/prose
+6d3_sense:465bc3c0c56a8e1d	tử xà truyền thuyết / basilisk (sinh vật thần thoại hình rắn lai rồng có ánh nhìn gây chết người)	MODEL_TRANSLATED	mythology/folklore
+6d3_sense:03cdabcf69a918da	hiểm họa nhận thức kiểu tử xà Roko / basilisk (khái niệm giả tưởng về thông tin gây hại chỉ bằng việc biết tới nó)	MODEL_TRANSLATED	speculative fiction
+6d3_sense:3deaaf1181dbfcb0	phụ âm cuối âm tiết tiếng Hàn / batchim (phụ âm hoặc cụm phụ âm đứng cuối một âm tiết Hangul)	MODEL_TRANSLATED	orthography/Korean script
+6d3_sense:38ac162099e824bb	tuần dương hạm thiết giáp hạng nặng (chiến hạm cỡ trung giữa tuần dương hạm nặng và thiết giáp hạm trong tiểu thuyết quân sự/giả tưởng)	MODEL_TRANSLATED	military/sci-fi terminology
+6d3_sense:9fe899d14529a9d2	tuần dương hạm chiến đấu (loại tàu chiến lớn giữa tuần dương hạm hạng nặng và thiết giáp hạm nhẹ)	MODEL_TRANSLATED	prose/military fiction
+6d3_sense:6d231044fb95a2e2	chiến hạm vũ trụ chủ lực (tàu không gian chiến đấu cỡ lớn giữ vai trò tương đương thiết giáp hạm trong truyện khoa học viễn tưởng)	MODEL_TRANSLATED	sci-fi terminology
+6d3_sense:b9611dd90c10871d	dịch chuyển truyền phát vật chất hoặc dữ liệu bằng chùm tia (truyền vật chất hay thông tin qua cơ chế không dây công nghệ cao trong truyện viễn tưởng)	MODEL_TRANSLATED	sci-fi verb
+6d3_sense:97cc08bdeb13abdf	dịch chuyển tức thời lên tàu vũ trụ (dùng thiết bị giả tưởng đưa người hoặc vật từ bề mặt hành tinh lên phi thuyền trên quỹ đạo)	MODEL_TRANSLATED	sci-fi verb
+6d3_sense:a90d7e168472103f	được dịch chuyển lên phi thuyền (tự dịch chuyển hoặc được đưa lên tàu không gian bằng chùm tia dịch chuyển)	MODEL_TRANSLATED	sci-fi verb
+6d3_sense:cc2d65f5a9527c57	máy phóng tia dịch chuyển vật chất hoặc năng lượng (thiết bị giả tưởng dùng phát truyền vật chất, thông tin hay năng lượng)	MODEL_TRANSLATED	sci-fi terminology
+6d3_sense:c8d4d083dcdade12	phù thủy hóa gấu trong truyền thuyết / bear walker (thầy phù thủy độc ác hóa hình gấu đi săn đêm trong truyện dân gian)	MODEL_TRANSLATED	folklore/fantasy
+6d3_sense:25dd6679781a50d6	nhịp ngưng kịch tính / beat (quãng dừng ngắn trong kịch bản sân khấu hoặc điện ảnh tạo hiệu ứng tâm lý hay hài hước)	MODEL_TRANSLATED	dramaturgy/scriptwriting
+6d3_sense:bec7af60143221be	khoảng lặng nhịp diễn / beat (điểm dừng ngắn trong thoại hoặc diễn xuất ở kịch bản)	MODEL_TRANSLATED	prose/scriptwriting
+6d3_sense:eafd140d0bb73395	mê hoặc / làm say đắm lòng người (thu hút, quyến rũ khiến đối phương say mê trong văn chương cổ điển)	MODEL_TRANSLATED	classical/archaic verb
+6d3_sense:36a33386d515d080	cư dân và thợ mỏ vành đai tiểu hành tinh / belter (nhân vật sống hoặc khai thác khoáng sản tại vành đai tiểu hành tinh trong truyện viễn tưởng)	MODEL_TRANSLATED	sci-fi terminology
+6d3_sense:ca97351694a4a8ef	quái vật ngoài hành tinh mắt lồi / BEM (nhân vật khuôn mẫu kinh dị khoa học viễn tưởng đe dọa nhân vật chính)	MODEL_TRANSLATED	sci-fi trope
+6d3_sense:ef54042bdce9e97f	tàu thăm dò tự hủy diệt sự sống / berserker (dạng tàu thăm dò tự nhân bản Von Neumann có nhiệm vụ tiêu diệt mọi dạng sống ngoài hành tinh)	MODEL_TRANSLATED	sci-fi trope
+6d3_sense:704089b1f3537eaa	khẩn cầu / tha thiết van nài (cầu xin hoặc nài nỉ ai đó một cách trang trọng trong văn học cổ điển)	MODEL_TRANSLATED	archaic/classical verb
+6d3_sense:1897d0d6c6a00fb9	ở giữa / vào khoảng giữa (từ cổ tương đương between — lưu ý nhãn POS noun gắn chưa chuẩn cho giới từ/trạng từ)	MODEL_TRANSLATED	archaic literary vocabulary
+6d3_sense:c6407788ddd5d199	quái vật Chân To / Bigfoot (sinh vật huyền bí dáng vượn người khổng lồ trong truyện dân gian Bắc Mỹ)	MODEL_TRANSLATED	folklore/cryptid
+6d3_sense:f5fefc58b134c48a	câu thơ nhị bộ / bimeter (dòng thơ có hai âm bộ trong thi pháp cổ điển)	MODEL_TRANSLATED	prosody/poetry
+6d3_sense:74beab14cfb902d1	chữ rune ghép nối nét / bind rune (ký tự ghép từ hai hay nhiều chữ rune dùng chung nét dọc trong văn khắc Bắc Âu cổ)	MODEL_TRANSLATED	runic paleography
+6d3_sense:bd9cb9372250ffb8	chữ O hai mắt trong chữ Kirin cổ (chữ cái Kirin cổ Ꙫ/ꙫ dùng trong bản thảo Slav cổ)	MODEL_TRANSLATED	paleography/orthography
+6d3_sense:6f7ea4dc9881bcb6	giường y tế gắn cảm biến sinh học (giường bệnh giả tưởng tích hợp cảm biến theo dõi chỉ số sinh tồn để chẩn đoán)	MODEL_TRANSLATED	sci-fi terminology
+6d3_sense:4b749774d8bbcb5b	năng lực ngoại cảm điều khiển sinh học / biokinesis (khả năng dùng ý niệm tác động lên vật chất hữu cơ và sinh lý cơ thể trong giả tưởng)	MODEL_TRANSLATED	sci-fi/fantasy trope
+6d3_sense:cca485e20958de01	thể thơ sáu câu biolet (bài thơ sáu dòng theo vần ABbaBA)	MODEL_TRANSLATED	poetry form
+6d3_sense:7c62369e76ace819	máy theo dõi sinh hiệu giả tưởng / biomonitor (thiết bị hiển thị chỉ số sinh tồn của nhân vật trong truyện viễn tưởng)	MODEL_TRANSLATED	sci-fi terminology
+6d3_sense:f47811330095f2ce	kỹ sư công nghệ sinh học kiến tạo sinh vật / bioneer (kỹ sư tạo tác sinh vật sống hoặc sinh vật bán cơ khí trong truyện giả tưởng)	MODEL_TRANSLATED	sci-fi terminology
+6d3_sense:f0a9919af400175f	dòng văn học biopunk (tiểu thể loại khoa học viễn tưởng xoay quanh công nghệ sinh học và những kẻ nổi loạn)	MODEL_TRANSLATED	literary genre
+6d3_sense:8128fecab621a514	người máy sinh học / biorobot (sinh vật nhân tạo được thiết kế và chế tạo bằng phương pháp kỹ thuật)	MODEL_TRANSLATED	sci-fi terminology
+6d3_sense:457b1eb46a3d6e8e	người nhân tạo sinh học - điều khiển học / bioroid (thực thể sinh học hoặc bán cơ khí tạo ra nhân tạo trong truyện viễn tưởng)	MODEL_TRANSLATED	sci-fi terminology
+6d3_sense:18f8e4a8837ae8d4	người nhân tạo biến đổi gen phục dịch / bioroid (sinh vật dạng người biến đổi gen được tạo ra để làm nô lệ trong giả tưởng)	MODEL_TRANSLATED	sci-fi terminology
+6d3_sense:21f8565fb50c84f8	người máy cấu tạo từ mô sống / biot (robot được cấu thành từ các bộ phận sinh học sống)	MODEL_TRANSLATED	sci-fi terminology
+6d3_sense:8fe0302d5536293f	thuộc dòng văn học quái dị phi lý / bizarro (liên quan đến thể loại tiểu thuyết kỳ quặc bizarro fiction)	MODEL_TRANSLATED	literary genre adj
+6d3_sense:787fd6dd43957422	hiệp sĩ đen / black knight (nhân vật phản diện che giấu thân phận và chủ tướng bằng cách không đeo gia huy trên giáp)	MODEL_TRANSLATED	literary archetype
+6d3_sense:04c1ac9cae6ed7ee	nhân vật hiệp sĩ giấu mặt phản diện (kẻ phản diện ẩn danh tính và phe phái khi không mang huy hiệu gia tộc)	MODEL_TRANSLATED	prose/medieval romance
+6d3_sense:66e39660773a33d0	kiểu chữ gô-tích nét đậm cổ / black letter (lối viết thư pháp Tây Âu đặc trưng từ khoảng năm 1150)	MODEL_TRANSLATED	paleography/book history
+6d3_sense:89d269d3b0e3a996	kiểu chữ cổ Tây Âu black letter (kiểu chữ viết tay và in ấn thư pháp dày nét dùng từ thế kỷ XII)	MODEL_TRANSLATED	prose/textual scholarship
+6d3_sense:3e8c5c77257f605e	vết chấm đen kết án hải tặc / black spot (tín hiệu phán quyết tử hình hoặc phế truất bằng mảnh giấy chấm tròn đen trong truyện cướp biển)	MODEL_TRANSLATED	literary motif
+6d3_sense:1a1953edd942563d	tín hiệu chấm đen xét xử của cướp biển (môtíp văn học về dấu hiệu kết tội giữa băng hải tặc)	MODEL_TRANSLATED	prose motif
+6d3_sense:054d3139f63c9860	thơ bôi đen từ văn bản sẵn có / blackout poem (bài thơ sáng tác bằng cách gạch che chọn lọc các từ trên một trang văn bản có sẵn)	MODEL_TRANSLATED	poetry technique
+6d3_sense:946b6cbabc32a48f	thơ không vần theo nhịp luật / blank verse (thể thơ có nhịp điệu đều đặn, đặc biệt là ngũ bộ y-am-bơ, nhưng không gieo vần cố định)	MODEL_TRANSLATED	poetry/prosody
+6d3_sense:7b97e48383bfef75	bắn tia năng lượng (bắn bằng vũ khí năng lượng giả tưởng khác với vũ khí đạn thông thường)	MODEL_TRANSLATED	sci-fi verb
+6d3_sense:fa77af03edc04055	súng bắn tia năng lượng / blaster (vũ khí cầm tay giả tưởng phóng xung hoặc chùm tia năng lượng mạnh)	MODEL_TRANSLATED	sci-fi terminology
+6d3_sense:fba5e6d04c03168c	mang phong cách nhà văn Robert Bloch (thuộc về hoặc mang đặc trưng sáng tác trinh thám, kinh dị, viễn tưởng của Robert Bloch)	MODEL_TRANSLATED	literary criticism adj
+6d3_sense:d8ec16b98ebdd963	kịch tính bạo liệt và giật gân (vừa bạo lực bi tráng kiểu kịch tình cảm vừa gay gắt quyết liệt trong lối viết)	MODEL_TRANSLATED	prose style adj
+6d3_sense:85668d60434d330b	hồn ma Bloody Mary trong gương (bóng ma hoặc ác linh truyền thuyết hiện ra trong gương khi gọi tên nhiều lần)	MODEL_TRANSLATED	folklore/urban legend
+6d3_sense:f61679d8bd57623b	từ tượng thanh thô tục chỉ tiếng đại tiện (nội dung thô tục không phù hợp từ điển văn học chuẩn)	HUMAN_REVIEW_REQUIRED	vulgar/NSFW interjection in literary_terminology
+6d3_sense:296fc875b9517214	nhân vật nữ tóc xanh dương / bluette (nhân vật có mái tóc xanh lam trong truyện hoặc phim hoạt hình)	MODEL_TRANSLATED	fandom/character trope
+6d3_sense:89d022a42cc466b1	cô gái tóc xanh trong truyện tranh / tiểu thuyết đại chúng (người có mái tóc màu xanh dương, thường dùng cho nhân vật nữ)	MODEL_TRANSLATED	prose/fandom trope
+6d3_sense:ff07ad9bc9ecd4ac	mạng thiết bị đeo tích hợp cơ thể / bodynet (hệ thống công nghệ gắn kết trên cơ thể trong truyện khoa học viễn tưởng)	MODEL_TRANSLATED	sci-fi terminology
+6d3_sense:96000e30f50f74de	môtíp hoán đổi thân xác / bodyswap (sự kiện hai nhân vật đổi tâm trí cho nhau khiến mỗi người ở trong cơ thể người kia)	MODEL_TRANSLATED	drama/fantasy trope
+6d3_sense:9490f313a15e2848	đạo Bokonon trong tiểu thuyết Cat's Cradle (tôn giáo hư cấu trong tác phẩm của Kurt Vonnegut lấy nghi lễ chạm lòng bàn chân làm cốt lõi)	MODEL_TRANSLATED	literary allusion
+6d3_sense:dfd5c66c1e4e074f	mỹ nhân đồng hành của James Bond / Bond girl (kiểu nhân vật nữ quyến rũ xuất hiện bên cạnh điệp viên James Bond)	MODEL_TRANSLATED	pop culture trope
+6d3_sense:e2359fd569be3dac	nhân vật nữ chính bên cạnh James Bond (nhân vật nữ quyến rũ đặc trưng trong loạt tác phẩm điệp viên 007)	MODEL_TRANSLATED	prose/film trope
+6d3_sense:fdf12233d48bfcb9	buổi ký tặng sách của tác giả (sự kiện nhà văn ký tên vào sách cho độc giả hâm mộ)	MODEL_TRANSLATED	literary events
+6d3_sense:ffb7dd228f9306d7	sự kiện giao lưu ký tặng sách (buổi tác giả trực tiếp ký sách tặng bạn đọc)	MODEL_TRANSLATED	publishing/prose
+6d3_sense:8cdd7772f7dca3d3	chuyến lưu diễn quảng bá sách mới / book tour (chuỗi sự kiện giao lưu, ký tặng và phỏng vấn của tác giả để giới thiệu tác phẩm mới)	MODEL_TRANSLATED	publishing/prose
+6d3_sense:c74a59e906896c4b	quá trình viết sách (công việc sáng tác và biên soạn một cuốn sách)	MODEL_TRANSLATED	authorship/prose
+6d3_sense:7c1dd1220d99d2e2	vương quốc hư cấu Borduria trong truyện Tintin (quốc gia giả tưởng vùng Balkan đối địch với Syldavia trong Những cuộc phiêu lưu của Tintin)	MODEL_TRANSLATED	literary geography
+6d3_sense:c5eeff5fde51c579	một số hình thái chính quyền trong truyện giả tưởng (định nghĩa nguồn quá mơ hồ và rời rạc cần rà soát)	HUMAN_REVIEW_REQUIRED	vague incomplete upstream definition
+6d3_sense:87565ed79bc486ad	tấm lòng bao dung che chở / vòng tay yêu thương (sự đón nhận ân cần, trìu mến và che chở trong văn chương cổ điển)	MODEL_TRANSLATED	archaic/literary vocabulary
+6d3_sense:460db9dc559eb5b4	lối viết luân phiên chiều trái-phải theo luống cày / boustrophedon (kiểu văn bản đổi chiều đọc viết qua lại trên từng dòng kế tiếp)	MODEL_TRANSLATED	epigraphy/literary terminology
+6d3_sense:0bc1f9124ba55116	viết theo kiểu đổi chiều từng dòng / boustrophedonic (có chiều chữ viết đảo ngược qua lại ở mỗi dòng liên tiếp)	MODEL_TRANSLATED	epigraphy adj
+6d3_sense:d8d633f3f484647a	dấu âm ngắn / brachy (dấu trăng khuyết đặt trên nguyên âm biểu thị âm ngắn trong Hy Lạp cổ)	MODEL_TRANSLATED	classical prosody/orthography
+6d3_sense:4a8c1ec1e8ca09cc	câu thơ khuyết hai âm tiết ở cuối / brachycatalectic (dòng thơ thiếu hai âm tiết so với khuôn nhịp chuẩn)	MODEL_TRANSLATED	classical poetry/prosody
+6d3_sense:3818f226d65bf714	phá vỡ bức tường thứ tư (thủ pháp nhân vật trực tiếp trò chuyện với khán giả hoặc độc giả như nhận thức mình đang trong tác phẩm)	MODEL_TRANSLATED	dramaturgy/metafiction
+6d3_sense:dd968d0f6a30577a	phá bức tường thứ tư trong tự sự (lối viết nhân vật phá ranh giới hư cấu để tương tác trực tiếp với người đọc)	MODEL_TRANSLATED	prose/metafiction
+6d3_sense:3f402124b3163bac	nhân vật bứt phá nổi bật nhất (nhân vật phụ hoặc nhân vật trở nên nổi tiếng và được bàn tán nhiều nhất, tạo sức hút cho tác phẩm)	MODEL_TRANSLATED	narrative/media trope
+6d3_sense:80a2bddb3b97d645	quy tắc âm tiết ngắn cuối dòng tính như âm tiết dài / brevis in longo (hiện tượng thi pháp cổ điển coi âm tiết ngắn ở cuối câu thơ tương đương âm tiết dài)	MODEL_TRANSLATED	classical prosody
+6d3_sense:c664c040c10a3382	luật kéo dài âm tiết cuối câu thơ cổ điển (quy ước âm tiết ngắn cuối dòng được tính trường độ như âm tiết dài)	MODEL_TRANSLATED	prose/prosody
+6d3_sense:de46e8fb768a98d5	tình cảm quyến luyến quá mức với anh em trai / brocon (mục nhạy cảm từ truyện manga Nhật cần kiểm duyệt)	HUMAN_REVIEW_REQUIRED	sensitive anime/manga incest trope
+6d3_sense:20d441e02fbae459	người có sự gắn bó tình cảm quá mức với anh em trai (mục nhạy cảm từ manga Nhật cần kiểm duyệt)	HUMAN_REVIEW_REQUIRED	sensitive anime/manga incest trope
+6d3_sense:8bdf11f8ee4759bb	vần gãy ngang từ cuối dòng / broken rhyme (thủ pháp ngắt đôi từ cuối câu thơ sang dòng sau để gieo vần ở âm tiết không phải âm cuối)	MODEL_TRANSLATED	poetry/prosody
+6d3_sense:2af767e2cd3e4edd	tiểu yêu giúp việc nhà / brownie (sinh vật thần thoại Scotland và Anh hay lén giúp làm việc nhà ban đêm)	MODEL_TRANSLATED	folklore
+6d3_sense:156176b16bf2646a	tên gọi nhân vật Gấu Bruno trong ngụ ngôn (tên riêng truyền thống đặt cho loài gấu trong truyện ngụ ngôn châu Âu)	MODEL_TRANSLATED	literary folklore
+6d3_sense:3164909f6451892a	ông kẹ / yêu quái dọa trẻ con / bugbear (quái vật hư cấu thường mô tả như yêu tinh lớn dùng để dọa trẻ nhỏ)	MODEL_TRANSLATED	folklore
+6d3_sense:27ddca20da5b1a42	hiệu ứng cánh bướm trong truyện du hành thời gian (ý niệm những thay đổi nhỏ trong quá khứ gây ra hệ quả khôn lường ở hiện tại)	MODEL_TRANSLATED	sci-fi trope
+6d3_sense:f43972db6953df93	cư dân giả tưởng sống trên vệ tinh Callisto (người sinh sống trên mặt trăng Callisto của sao Mộc trong truyện viễn tưởng)	MODEL_TRANSLATED	sci-fi demonym
+6d3_sense:a58817345594bdb1	người dân hành tinh Callisto trong khoa học viễn tưởng (cư dân hư cấu của mặt trăng Callisto)	MODEL_TRANSLATED	sci-fi demonym
+6d3_sense:854380d3feb3eab1	đối xứng xuôi ngược đọc giống nhau / cancrine (có tính chất thuận nghịch đọc xuôi hay ngược đều y hệt nhau)	MODEL_TRANSLATED	literary device adj
+6d3_sense:baa3836addfbc349	thơ thuận nghịch đọc xuôi ngược như nhau (câu thơ hoặc đoạn văn giữ nguyên nghĩa chữ cái khi đọc đảo chiều)	MODEL_TRANSLATED	poetry device adj
+6d3_sense:0179ffcc48235ed0	văn thuận nghịch đọc xuôi hay ngược đều giống nhau (có cấu trúc chữ cái đối xứng hoàn toàn)	MODEL_TRANSLATED	prose device adj
+6d3_sense:2131fe16901884d1	kiểu chữ viết thường Carolingian (hệ chữ viết chuẩn hóa bảng chữ cái Latinh dưới Đế chế La Mã Thần thánh khoảng 800-1200 CN)	MODEL_TRANSLATED	paleography
+6d3_sense:36072c2d68b13346	ký tự viết theo lối chữ Carolingian (chữ cái được viết bằng kiểu chữ Carolingian minuscule)	MODEL_TRANSLATED	paleography
+6d3_sense:d0b4f0d26660fed9	xe hơi bay giả tưởng / carplane (phương tiện vừa chạy trên đường bộ vừa bay trên không như máy bay trong truyện viễn tưởng)	MODEL_TRANSLATED	sci-fi terminology
+6d3_sense:ecdbc04ed788cdcc	vật chủ mang mầm bệnh hoặc vật chuyên chở trong truyện viễn tưởng (người hoặc vật mang theo chủ thể hay tác nhân khác)	MODEL_TRANSLATED	literary/sci-fi
+6d3_sense:d04438c79c2454bf	tranh biếm họa / truyện tranh hài ngắn (bức vẽ hài hước thường kèm lời chú thích hoặc chuỗi tranh ngắn)	MODEL_TRANSLATED	graphic literature
+6d3_sense:b02ec376bf7a9309	vẽ tranh biếm họa / minh họa hài hước (vẽ tranh châm biếm hoặc tranh vui ngắn)	MODEL_TRANSLATED	graphic art verb
+6d3_sense:1d25bae8308ae1ab	họa sĩ biếm họa / người vẽ tranh vui (người sáng tác tranh biếm họa hoặc dải truyện tranh ngắn)	MODEL_TRANSLATED	graphic literature
+6d3_sense:e6b94587928254a4	tác giả kiêm họa sĩ truyện tranh / tiểu thuyết đồ họa (người vừa viết kịch bản vừa vẽ minh họa truyện tranh dài tập)	MODEL_TRANSLATED	graphic novel authorship
+6d3_sense:2b7634c173f5fb13	câu thơ khuyết âm tiết cuối / catalectic (dòng thơ có nhịp không trọn vẹn, thiếu một âm tiết ở cuối dòng hoặc kết thúc bằng âm bộ dở dang)	MODEL_TRANSLATED	poetry/prosody
+6d3_sense:941c7d0f31e52338	sự kiện châm ngòi xung đột / catalyst (biến cố khơi mào đưa mạch mâu thuẫn chính của tác phẩm vào chuyển động)	MODEL_TRANSLATED	narrative structure
+6d3_sense:d909b33f33da58e1	bước ngoặt kết cục / thảm họa mở nút bi kịch / catastrophe (biến cố kịch tính dẫn tới phần mở nút kết thúc cốt truyện trong bi kịch cổ điển)	MODEL_TRANSLATED	narrative techniques/Aristotelian drama
+6d3_sense:c3ecaf5d996f8882	nhân vật nam tai mèo / catboy (nhân vật nam hư cấu mang tai, đuôi mèo trên thân thể dạng người)	MODEL_TRANSLATED	fandom/prose trope
+6d3_sense:ffb2ac2d0a1b9ee9	nhịp lấy hơi ngắt thoại trên sân khấu (khoảng ngừng ngắn để diễn viên lấy hơi khi đọc thoại kịch)	MODEL_TRANSLATED	drama performance
+6d3_sense:58cf81b065406ab3	nhân vật nữ tai mèo / catgirl (nhân vật nữ hư cấu có tai mèo, đuôi mèo trên cơ thể hình người)	MODEL_TRANSLATED	fandom/literary trope
+6d3_sense:e3a41d371f6a61be	cô gái tai mèo trong truyện giả tưởng / catgirl (nhân vật nữ mang đặc điểm tai và đuôi mèo)	MODEL_TRANSLATED	fandom/prose trope
+6d3_sense:9b367b93e1901f1b	sự thanh lọc cảm xúc / catharsis (trạng thái giải tỏa căng thẳng tình cảm sau trải nghiệm nghệ thuật bi kịch mãnh liệt theo mỹ học Aristotle)	MODEL_TRANSLATED	drama theory
+6d3_sense:e8a7f666e0b2eb02	nhân vật người mèo / catperson (sinh vật nửa người nửa mèo hoặc nhân vật mang tai và đuôi mèo trong truyện giả tưởng)	MODEL_TRANSLATED	fantasy/prose trope
+6d3_sense:d5c99e67a39e8e28	thuộc về thi sĩ La Mã Catullus (liên quan đến hoặc mang phong cách thơ của Catullus)	MODEL_TRANSLATED	classical poetry adj
+6d3_sense:799328d659aac6bc	liên quan tới nhà thơ Catullus (mang ảnh hưởng hay thuộc về tác phẩm của Catullus)	MODEL_TRANSLATED	classical prose/criticism adj
+6d3_sense:2750605ab1e950df	ác quỷ bóng đè trong dân gian Pháp / cauchemar (ma quỷ hoặc phù thủy hút sinh lực người đang ngủ trong truyện dân gian Pháp)	MODEL_TRANSLATED	folklore
+6d3_sense:13595aa062eec7b9	dấu móc đuôi chữ e cổ / cauda (dấu phụ gắn dưới chữ e biểu thị dạng viết tắt cổ của cặp chữ ae hoặc oe trong bản thảo Latinh)	MODEL_TRANSLATED	paleography
+6d3_sense:2bc4364ca00a679e	phần đuôi nối thêm vào từ, câu hoặc bài thơ / caudation (đoạn phụ thêm vào cuối dòng thơ hoặc cuối bài thơ)	MODEL_TRANSLATED	poetry/prosody
+6d3_sense:3efad0d57d4a13d9	việc gắn thêm phần đuôi kéo dài cuối câu (sự bổ sung thành phần caudation ở cuối đoạn)	MODEL_TRANSLATED	prose/rhetoric
+6d3_sense:5a09ba9c61ac7083	chất phản trọng lực giả tưởng Cavorite (vật chất hư cấu triệt tiêu trọng lực trong tiểu thuyết của H. G. Wells)	MODEL_TRANSLATED	sci-fi terminology
+6d3_sense:93c33edc376867d0	dấu móc chữ c / cedilla (dấu phụ ⟨¸⟩ đặt dưới chữ cái để đổi cách phát âm như ç trong tiếng Pháp, Catalan, Bồ Đào Nha)	MODEL_TRANSLATED	orthography
+6d3_sense:f0b371e63a0d200b	dấu phụ móc dưới chữ cái / cedilla (ký hiệu ⟨¸⟩ đặt dưới chữ c hoặc chữ khác làm thay đổi âm đọc trong nhiều hệ chính tả)	MODEL_TRANSLATED	orthography/prose
+6d3_sense:19b4154990ff9ef4	Thiên Quốc trong ngụ ngôn Thiên lộ lịch trình / Celestial City (hình ảnh Thiên Đàng biểu tượng ở đích hành trình trong tác phẩm The Pilgrim's Progress)	MODEL_TRANSLATED	literary symbolism
+6d3_sense:9f4ae29db5f201f7	quỷ hành xác Cenobite trong loạt tác phẩm Hellraiser (sinh vật ma quỷ tra tấn nổi tiếng từ loạt truyện và phim kinh dị Hellraiser)	MODEL_TRANSLATED	horror fiction
+6d3_sense:cc54f3eb57619095	ác quỷ Cenobite (nhân vật quái vật tra tấn siêu nhiên trong dòng kinh dị Hellraiser)	MODEL_TRANSLATED	horror prose
+6d3_sense:352daa691fe758b6	sinh vật dạng nhân mã (sinh vật thần thoại hoặc giả tưởng có hình dáng giống nhân mã)	MODEL_TRANSLATED	fantasy/mythology
+6d3_sense:eef0619a8b48ac34	lối chữ viết tay văn khố cổ / chancery (dạng rút gọn của chancery hand)	MODEL_TRANSLATED	paleography
+6d3_sense:2fb8e14a306a6226	kiểu chữ thư lại cổ / chancery (dạng gọi tắt của lối chữ viết tay chancery hand)	MODEL_TRANSLATED	paleography/prose
+6d3_sense:4b2f22fe0cb9dec2	kiểu chữ viết tay chancery hand (hai phong cách thư pháp cổ từ chữ gô-tích văn khố thế kỷ XIV đến chữ nghiêng Phục hưng thế kỷ XV)	MODEL_TRANSLATED	paleography/typography
+6d3_sense:0910501d3a56a11e	đứa trẻ bị đánh tráo bởi tiên hoặc yêu tinh / changeling (môtíp dân gian châu Âu về trẻ sơ sinh của sinh vật huyền bí bị tráo đổi lấy trẻ loài người)	MODEL_TRANSLATED	folklore motif
+6d3_sense:7e4a49b664a40c0b	sinh vật biến hình giả dạng / changeling (sinh vật hư cấu có khả năng biến đổi hình dạng để bắt chước kẻ khác)	MODEL_TRANSLATED	sci-fi/fantasy trope
+6d3_sense:fd601fdec27198cf	thế lực Hỗn Mang / Chaos trong vũ trụ Warhammer (thực thể phản diện ác quỷ gây chiến tranh trong loạt tác phẩm giả tưởng Warhammer)	MODEL_TRANSLATED	fantasy/gaming lore
+6d3_sense:82bdba392fd11771	sách truyện chia chương cho thiếu nhi (truyện có minh họa chia theo từng chương dành cho độc giả nhỏ khoảng 7-10 tuổi)	MODEL_TRANSLATED	children's literature
+6d3_sense:b1266fd21b5e46b2	câu đố ghép âm tiết / charade (thể loại văn học đố chữ dùng gợi ý theo từng âm tiết trước khi giải toàn bộ từ)	MODEL_TRANSLATED	literary genre
+6d3_sense:acd7a5c08e6b4a39	cư dân giả tưởng trên vệ tinh Charon (người sinh sống hư cấu trên mặt trăng Charon của sao Diêm Vương)	MODEL_TRANSLATED	sci-fi demonym
+6d3_sense:d569b0c4a7ded4c2	truy thủ trong môn Quidditch / chaser (cầu thủ chuyền bóng quaffle ghi điểm trong thế giới Harry Potter)	MODEL_TRANSLATED	fantasy fiction
+6d3_sense:dc112aa5f3cd0350	cầu thủ truy thủ môn Quidditch (vị trí cầu thủ giữ và ném bóng quaffle ghi bàn trong truyện Harry Potter)	MODEL_TRANSLATED	fantasy prose

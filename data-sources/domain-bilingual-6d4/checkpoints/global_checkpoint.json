@@ -1,6 +1,6 @@
 {
   "schemaVersion": "lookeng-6d4-global-checkpoint.v1",
-  "updatedAt": "2026-12-04T16:26:23Z",
+  "updatedAt": "2026-12-05T16:01:28Z",
   "domainsCompleted": [
     "tech_it",
     "science_edu",
@@ -15,10 +15,10 @@
   ],
   "totalSenses": 26319,
   "statusCounts": {
-    "MODEL_TRANSLATED": 1879,
-    "HUMAN_REVIEW_REQUIRED": 187,
-    "SOURCE_VERIFIED": 4121,
-    "PENDING": 20132
+    "MODEL_TRANSLATED": 3322,
+    "HUMAN_REVIEW_REQUIRED": 251,
+    "SOURCE_VERIFIED": 4131,
+    "PENDING": 18615
   },
   "allDomainsCompleted": true
 }

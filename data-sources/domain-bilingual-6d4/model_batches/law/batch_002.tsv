@@ -1,0 +1,151 @@
+sense_id	meaningVi	translationStatus	note
+6d3_sense:a5d89f9918ac0bff	chống độc quyền (chống lại việc thiết lập hoặc tồn tại các tập đoàn độc quyền tín thác, thường chỉ các đạo luật cạnh tranh)	MODEL_TRANSLATED	competition law
+6d3_sense:2282bfd02d4610df	lệnh khám xét và thu giữ khẩn cấp Anton Piller (lệnh tòa án dân sự cho phép nguyên đơn tiếp cận trụ sở bị đơn để thu giữ tài liệu, chứng cứ điện tử tránh bị tiêu hủy)	MODEL_TRANSLATED	civil procedure/common law
+6d3_sense:a1ca2354aec61469	bản tóm tắt hồ sơ kháng cáo (văn bản gửi tòa phúc thẩm trình bày tóm lược nội dung kháng cáo)	MODEL_TRANSLATED	legal procedure
+6d3_sense:bc3f30d48f299760	hồ sơ vụ án cấp sơ thẩm chuyển lên phúc thẩm (tập hồ sơ xét xử sơ thẩm gửi tòa án cấp trên phục vụ xét xử phúc thẩm)	MODEL_TRANSLATED	legal procedure
+6d3_sense:1a7830a491693831	sự hầu tòa / sự hiện diện tố tụng (việc một đương sự trực tiếp hoặc thông qua luật sư trình diện trước tòa trong phiên xét xử hoặc thủ tục tố tụng)	MODEL_TRANSLATED	legal procedure
+6d3_sense:26755ec7b5fedc4f	bên bị kháng cáo (đương sự phản đối đơn kháng cáo của bên kháng cáo và đề nghị tòa phúc thẩm giữ nguyên phán quyết của tòa cấp dưới)	MODEL_TRANSLATED	appellate procedure
+6d3_sense:bdfd50ac1f6cc0b4	người nộp đơn / bên yêu cầu (người nộp đơn đề nghị giải quyết yêu cầu hoặc đơn thỉnh cầu trước cơ quan pháp lý)	MODEL_TRANSLATED	legal procedure/commercial
+6d3_sense:d12b4bfcb0b212d1	đơn yêu cầu / đơn đề nghị (văn bản thỉnh cầu hoặc yêu cầu chính thức gửi cơ quan có thẩm quyền)	MODEL_TRANSLATED	commercial law
+6d3_sense:1a990d1a5a384fdc	chỉ định người thụ hưởng tài sản (ấn định việc định đoạt tài sản bằng cách chỉ định người được hưởng quyền sử dụng tài sản đó)	MODEL_TRANSLATED	property/trust law
+6d3_sense:0cd70be325a58fd5	quyền chỉ định người hưởng di sản / văn bản chỉ định (việc thực thi quyền chỉ định người hưởng bất động sản hoặc tài sản cụ thể, cũng như văn kiện thực hiện việc chỉ định)	MODEL_TRANSLATED	property/estate law
+6d3_sense:266b9f31e7ade8ee	sự chiếm giữ / sự bắt giữ tài sản hoặc người (hành vi thu giữ hoặc bắt giữ theo pháp luật)	MODEL_TRANSLATED	legal terminology
+6d3_sense:796ee03e3441afa5	sáp nhập tài sản giáo hội (sáp nhập vĩnh viễn hoa lợi giáo xứ vào một pháp nhân giáo hội làm tài sản riêng)	MODEL_TRANSLATED	ecclesiastical/property law
+6d3_sense:3adc6ddee39218c6	khai thác thu lợi từ đất công / rào chiếm đất hoang (chuyển hóa đất hoang hoặc đất công của thái ấp thành đất sinh lợi riêng cho lãnh chúa)	MODEL_TRANSLATED	English feudal property law
+6d3_sense:e42b82f4877395e5	quyền lợi phụ thuộc gắn liền bất động sản (quyền địa dịch hoặc lợi ích phụ thuộc gắn với đất chính mà không thể tách rời khỏi bất động sản đó)	MODEL_TRANSLATED	property law
+6d3_sense:4acde2b75748897b	trọng tài giải quyết tranh chấp (việc xét xử và phán quyết tranh chấp bởi trọng tài viên vô tư do hai bên thỏa thuận lựa chọn)	MODEL_TRANSLATED	ADR/commercial law
+6d3_sense:b3d64c10fd5ef96b	phân xử bằng trọng tài (phương thức giải quyết tranh chấp ngoài tòa án trong đó trọng tài viên trung lập ra phán quyết ràng buộc hoặc không ràng buộc sau khi nghe các bên trình bày)	MODEL_TRANSLATED	US legal/ADR
+6d3_sense:716fb4fbf5136aa2	thủ tục trọng tài (việc nghe và phân xử tranh chấp, đặc biệt tranh chấp lao động hoặc thương mại, bởi hội đồng trọng tài do các bên chọn)	MODEL_TRANSLATED	commercial arbitration
+6d3_sense:fc51b95ee240beeb	giả sử vì mục đích tranh luận / arguendo (tạm thừa nhận một giả thiết trong lập luận pháp lý mà tòa chưa kết luận thực tế đúng sai)	MODEL_TRANSLATED	legal Latin
+6d3_sense:1682b298c19ab630	nhằm mục đích lập luận pháp lý (dùng để tách các tình tiết giả định nêu ra trong lập luận về điểm luật khỏi các tình tiết đang tranh chấp của vụ án)	MODEL_TRANSLATED	legal Latin
+6d3_sense:d4281e6f51afb214	luận cứ / phép suy luận pháp lý (lập luận hoặc viện dẫn, đặc biệt trong các thuật ngữ pháp lý tiếng Latinh)	MODEL_TRANSLATED	legal procedure
+6d3_sense:a84b6c83a1ff888d	danh sách bồi thẩm đoàn / hội đồng bồi thẩm (việc sắp xếp thứ tự hoặc toàn bộ danh sách bồi thẩm viên được triệu tập xét xử vụ án)	MODEL_TRANSLATED	jury procedure
+6d3_sense:23b1aea64cb990a3	điểm danh sắp xếp bồi thẩm đoàn (gọi tên lần lượt từng bồi thẩm viên và lập thứ tự hội đồng xét xử vụ án)	MODEL_TRANSLATED	jury procedure
+6d3_sense:c1be068bd48271c2	sự chiếm đoạt trái phép quyền lợi (hành vi tự nhận hoặc chiếm giữ bất công quyền hay đặc quyền không thuộc về mình)	MODEL_TRANSLATED	law
+6d3_sense:5cb19e14d166c2aa	tuyên bố Arrow (lệnh tuyên bố của tòa án xác nhận sản phẩm/quy trình đã cũ hoặc hiển nhiên tại một mốc thời gian nhằm ngăn nguy cơ bị bằng sáng chế cấp sau kiện xâm phạm)	MODEL_TRANSLATED	UK patent law
+6d3_sense:166c1263c88fdf06	thẩm phán liên bang theo Điều III Hiến pháp Hoa Kỳ (thẩm phán liên bang do Tổng thống bổ nhiệm, Thượng viện phê chuẩn và giữ chức suốt đời khi hành xử đúng mực)	MODEL_TRANSLATED	US federal courts
+6d3_sense:7512dab3e2bcf769	với nghĩa cụ thể là / giới hạn bởi (dùng trước giới từ trong văn bản luật để làm rõ cụm giới từ thu hẹp phạm vi câu)	MODEL_TRANSLATED	legislative drafting
+6d3_sense:3e3b2cc28312ba7e	đương nhiên theo luật định / theo quyền hợp pháp (nhờ quyền lợi hoặc thẩm quyền phát sinh trực tiếp từ quy định pháp luật mà không cần xin phép)	MODEL_TRANSLATED	legal doctrine
+6d3_sense:7a157c4e9e7e5ebe	mang tính định hướng nguyện vọng / không ràng buộc pháp lý (bày tỏ hy vọng hoặc chủ trương nhưng không tạo ra nghĩa vụ pháp lý bắt buộc)	MODEL_TRANSLATED	contract/statutory interpretation
+6d3_sense:2df263be0983a69e	tội phát quang rừng trái phép / assart (hành vi vi phạm chặt phá cây bụi, rễ cây làm biến mất lớp phủ rừng bảo vệ trong luật rừng cổ)	MODEL_TRANSLATED	English forest law
+6d3_sense:61b2c6add772be5c	tội hành hung / đe dọa xâm phạm thân thể (hành vi phạm tội nhằm thực hiện sự tấn công hoặc đe dọa gây thương tích tức thì)	MODEL_TRANSLATED	criminal law
+6d3_sense:e3c63bf4f9d960dd	hành vi dân sự đe dọa xâm phạm thân thể (vi phạm dân sự ngoài hợp đồng cố ý khiến người khác lo sợ bị tiếp xúc thân thể trái phép tức thì)	MODEL_TRANSLATED	tort law
+6d3_sense:5b338b053a41ae78	văn bản chấp thuận chuyển giao di sản (văn kiện pháp lý do người thi hành di chúc lập để chuyển quyền sở hữu bất động sản cho người thừa kế theo di chúc)	MODEL_TRANSLATED	probate/property law
+6d3_sense:eaf0712df5093208	tài sản đủ trả nợ di sản (tài sản trong tay người thi hành di chúc hoặc người thừa kế đủ để thanh toán các khoản nợ và di tặng)	MODEL_TRANSLATED	probate law
+6d3_sense:68b84055185c4279	tài sản mọi loại (bao gồm động sản và bất động sản, tài sản hữu hình và tài sản vô hình của đương sự hoặc con nợ)	MODEL_TRANSLATED	bankruptcy/civil procedure
+6d3_sense:a89f396bc263febf	chuyển nhượng quyền hoặc tài sản (chuyển giao hợp pháp tài sản, quyền lợi hoặc nghĩa vụ hợp đồng từ người này sang người khác)	MODEL_TRANSLATED	contract/property law
+6d3_sense:f84ad24531602e6d	bên nhận chuyển nhượng (người được chuyển giao quyền lợi hoặc tài sản từ bên chuyển nhượng)	MODEL_TRANSLATED	commercial law
+6d3_sense:a31544c71f4d0f7a	sự chuyển nhượng quyền / tài sản (việc chuyển giao quyền hoặc lợi ích hợp đồng từ người này sang người khác)	MODEL_TRANSLATED	commercial law
+6d3_sense:aff6d4f52ad1f544	văn bản chuyển nhượng (tài liệu pháp lý thực hiện việc chuyển giao quyền hoặc lợi ích)	MODEL_TRANSLATED	commercial law
+6d3_sense:0f20cf665e06aa23	yêu cầu bồi thường dân sự trong vụ án hình sự (khởi kiện đòi bồi thường thiệt hại do nạn nhân tội phạm tiến hành gắn liền với tố tụng hình sự)	MODEL_TRANSLATED	criminal-civil procedure
+6d3_sense:83070b0297f46c0b	tiếp nhận thực hiện hợp đồng / gánh chịu nghĩa vụ (nhận trách nhiệm theo hợp đồng; trong phá sản là thỏa thuận tiếp tục thực hiện hợp đồng đang có hiệu lực với sự phê chuẩn của tòa)	MODEL_TRANSLATED	US bankruptcy/contract law
+6d3_sense:38676882c5072e5e	chứng thư chuyển nhượng bất động sản (bất kỳ văn bản hay bằng chứng pháp lý nào xác nhận việc chuyển nhượng quyền sở hữu tài sản)	MODEL_TRANSLATED	conveyancing law
+6d3_sense:18bcbc0d37923550	viết tắt tiếng Ukraina của công ty cổ phần (AT = акціонерне товариство - mục ngoại ngữ không thuộc chuẩn từ vựng tiếng Anh)	HUMAN_REVIEW_REQUIRED	non-English Ukrainian initialism
+6d3_sense:1ed6b4355d7b155e	đặc quyền lấy củi gai và cây gãy đổ (quyền cổ xưa cho kiểm lâm được thu lấy gai góc, cành khô và cây đổ trong phạm vi quản lý)	MODEL_TRANSLATED	English forest law history
+6d3_sense:e7f8306db19de334	kê biên / sai áp tài sản thi hành án (biện pháp thu giữ tài sản của đương sự nhằm bảo đảm thanh toán khoản nợ theo lệnh tòa án)	MODEL_TRANSLATED	civil procedure
+6d3_sense:7ba80ea1f6c8b245	tình trạng tước toàn bộ quyền công dân và tài sản / attainder (trạng thái của tử tù sau bản án phản quốc trong thông luật cổ bị tước mọi quyền dân sự)	MODEL_TRANSLATED	English legal history
+6d3_sense:8139f765a2af95e0	tố cáo phán quyết sai của bồi thẩm đoàn / attaint (thủ tục cổ xưa kết tội bồi thẩm đoàn ra phán quyết sai lệch và hủy bỏ phán quyết đó)	MODEL_TRANSLATED	English legal history
+6d3_sense:235d8ad74e14b194	phụ thuộc hoặc mang nghĩa vụ phục vụ (phụ thuộc vào hoặc có nghĩa vụ thi hành đối với người khác)	MODEL_TRANSLATED	property/feudal law adj
+6d3_sense:475884bec5f90ed1	người có nghĩa vụ phụng sự / bên phục vụ (người chịu nghĩa vụ hoặc dịch vụ đối với người khác theo quan hệ pháp lý)	MODEL_TRANSLATED	feudal/legal noun
+6d3_sense:f7fc48fb4cea585e	hành động vượt thẩm quyền của tòa cấp dưới khi đang kháng cáo (bất kỳ phán quyết hay động thái nào của thẩm phán cấp dưới về vụ việc đang chờ xét xử phúc thẩm)	MODEL_TRANSLATED	appellate procedure
+6d3_sense:1658063b23bd2700	bước tiến hành trái thẩm quyền của thẩm phán cấp dưới (bất kỳ hành vi tự ý thay đổi hoặc xâm lấn nào của thẩm phán cấp dưới trong một vụ kiện)	MODEL_TRANSLATED	legal procedure
+6d3_sense:a7a4cc325d715b1c	chuyển giao nghĩa vụ cho chủ thể mới (chuyển nghĩa vụ pháp lý của mình từ người này sang người khác)	MODEL_TRANSLATED	property/contract law
+6d3_sense:a427195a91450878	chấp nhận chuyển chủ thuê bất động sản / attorn (đồng ý chuyển giao nghĩa vụ của người thuê theo hợp đồng thuê sang cho chủ sở hữu mới)	MODEL_TRANSLATED	real property/landlord-tenant
+6d3_sense:ff0136e802c7b25b	chấp nhận thẩm quyền xét xử của tòa án (công nhận thẩm quyền tài phán của một tòa án cụ thể đối với tranh chấp của mình)	MODEL_TRANSLATED	jurisdiction/conflict of laws
+6d3_sense:284d1feedbb257b4	thù lao luật sư (khoản phí do luật sư tính cho công việc liên quan đến vụ kiện hoặc dịch vụ pháp lý)	MODEL_TRANSLATED	legal practice
+6d3_sense:55afcb22ef7453e3	án phí luật sư được tòa tuyên bồi hoàn (khoản thù lao hợp lý tòa ấn định buộc bên thua kiện trả cho bên thắng kiện dựa trên thời lượng và độ phức tạp vụ án)	MODEL_TRANSLATED	US litigation procedure
+6d3_sense:2847c3e10eccedfd	hồ sơ nghiên cứu nghiệp vụ của luật sư (tài liệu thể hiện tư duy phân tích chuẩn bị tranh tụng của luật sư được miễn cung cấp trong thủ tục thu thập chứng cứ)	MODEL_TRANSLATED	US civil procedure/privilege
+6d3_sense:a94991bef7e3b729	đặc quyền bảo mật luật sư - thân chủ (học thuyết pháp lý bảo vệ các trao đổi mật giữa luật sư và khách hàng không bị buộc tiết lộ)	MODEL_TRANSLATED	evidence/legal ethics
+6d3_sense:1ed2fedb66008cc8	quy kết trách nhiệm pháp lý (học thuyết mở rộng trách nhiệm cho bị đơn dù người đó không trực tiếp thực hiện hành vi vi phạm dân sự hay hình sự)	MODEL_TRANSLATED	liability/criminal law
+6d3_sense:fe67de7862f0f366	tác giả pháp lý / chủ sở hữu bản quyền gốc (chủ sở hữu đầu tiên của quyền tác giả đối với tác phẩm, kể cả tác phẩm làm theo hợp đồng thuê hoặc của pháp nhân)	MODEL_TRANSLATED	copyright law
+6d3_sense:2d87d315860f75d6	lệnh tự động đình chỉ đòi nợ / automatic stay (lệnh cấm tự động có hiệu lực ngay khi nộp đơn phá sản, tạm dừng các vụ kiện, tịch biên và đòi nợ)	MODEL_TRANSLATED	US bankruptcy law
+6d3_sense:a122255869bd0378	tiền tô nộp bằng yến mạch (lượng yến mạch tá điền nộp cho địa chủ thay thế tiền thuê đất trong luật cổ)	MODEL_TRANSLATED	feudal property law
+6d3_sense:545cd2f9cd381f51	khẳng định chứng minh tình tiết tố tụng (chứng minh hoặc xác nhận lời khai, luận điểm đã nêu trước tòa)	MODEL_TRANSLATED	pleading/legal verb
+6d3_sense:3e0f3e65bfda6598	tổn thất hàng hải chung/riêng và tiền bồi thường (tổn thất tài chính do hư hỏng hàng hóa vận chuyển hoặc khoản bồi thường cho thiệt hại đó)	MODEL_TRANSLATED	maritime/commercial law
+6d3_sense:63460f5611c1936b	tiền nộp thay nghĩa vụ vận chuyển cho lãnh chúa (tiền tá điền đóng để miễn nghĩa vụ chuyên chở bằng xe ngựa cho chủ đất)	MODEL_TRANSLATED	English feudal law
+6d3_sense:a14d546456a19809	hủy bỏ / tuyên bố vô hiệu hợp đồng (làm cho hợp đồng mất hiệu lực hoặc bác bỏ giá trị pháp lý của hợp đồng)	MODEL_TRANSLATED	contract law
+6d3_sense:9bb7be5c07de1a31	làm vô hiệu / làm mất hiệu lực pháp lý (đánh đổ hoặc vô hiệu hóa một văn bản hay giao dịch)	MODEL_TRANSLATED	commercial law
+6d3_sense:1e089c5675730635	sự hủy bỏ hiệu lực / tuyên vô hiệu (hành vi làm cho giao dịch hoặc văn kiện trở nên vô hiệu)	MODEL_TRANSLATED	commercial law
+6d3_sense:39658bb8363cb979	vùng xám né thuế / avoision (hành vi không nộp thuế khó xếp rạch ròi vào tránh thuế hợp pháp hay trốn thuế trái pháp luật)	MODEL_TRANSLATED	tax law
+6d3_sense:c9044bb1e0afcfb7	thừa nhận và biện minh hành vi thu giữ (xác nhận đã thực hiện hành vi kê biên/thu giữ và chứng minh tính hợp pháp của hành vi đó)	MODEL_TRANSLATED	common law pleading
+6d3_sense:b5a9f3def70e4127	phán quyết trọng tài / quyết định tài phán cuối cùng (bản án hoặc quyết định chung thẩm của trọng tài viên đối với vụ tranh chấp được đệ trình)	MODEL_TRANSLATED	arbitration law
+6d3_sense:efdaeed3a69452be	văn bản phán quyết trọng tài (tài liệu chính thức ghi nhận quyết định của hội đồng trọng tài)	MODEL_TRANSLATED	arbitration law
+6d3_sense:0dc0ef04bbd4a6db	ký xác nhận cho thi hành lệnh bắt tại địa hạt khác (ký chuẩn y mặt sau lệnh bắt được ban hành từ hạt khác để thi hành bắt giữ nghi phạm)	MODEL_TRANSLATED	criminal procedure
+6d3_sense:99167e3edc40eaa2	ác ý / dụng ý xấu trong tố tụng (động cơ thiếu thiện chí của đương sự trong vụ kiện làm ảnh hưởng đến quyền khởi kiện hoặc hưởng chế tài pháp lý)	MODEL_TRANSLATED	civil law/bad faith
+6d3_sense:841d35dcfcd55720	bảo lãnh tại ngoại (cho phép bị can, bị cáo được tại ngoại dưới sự bảo đảm bằng tiền hoặc người bảo lãnh)	MODEL_TRANSLATED	criminal procedure
+6d3_sense:41d12516520021eb	giao tài sản ký gửi tạm giữ (chuyển giao động sản cho người khác tạm giữ theo quan hệ gửi giữ hợp pháp)	MODEL_TRANSLATED	bailment law
+6d3_sense:fc9f4687e968a036	thương nhân vỡ nợ có hành vi trốn tránh chủ nợ (người buôn bán lẩn trốn hoặc có hành vi gian dối nhằm trốn tránh nghĩa vụ trả nợ)	MODEL_TRANSLATED	historic bankruptcy law
+6d3_sense:619e7148001976d7	quản trị viên giám sát phá sản liên bang (viên chức tư pháp liên bang tại Alabama và Bắc Carolina thực hiện giám sát vụ việc phá sản tương tự U.S. Trustee)	MODEL_TRANSLATED	US bankruptcy system
+6d3_sense:f1c4c726729a68ff	Bộ luật Phá sản Hoa Kỳ (tên gọi thông dụng của Đề mục 11 Bộ luật Hoa Kỳ 11 U.S.C. §§ 101-1532 điều chỉnh luật phá sản liên bang)	MODEL_TRANSLATED	US bankruptcy code
+6d3_sense:f123d682e2eecacf	tòa án phá sản (các thẩm phán phá sản tại mỗi địa hạt tư pháp, là một đơn vị trực thuộc tòa án quận liên bang Hoa Kỳ)	MODEL_TRANSLATED	US federal courts
+6d3_sense:788792f93e86da11	khối tài sản phá sản (toàn bộ quyền lợi pháp lý và công bằng của con nợ tại thời điểm nộp đơn phá sản, kể cả tài sản do người khác nắm giữ)	MODEL_TRANSLATED	US bankruptcy law
+6d3_sense:892d61658caa52a4	thẩm phán phá sản (viên chức tư pháp thuộc tòa án quận liên bang chủ tọa các vụ việc và thủ tục phá sản)	MODEL_TRANSLATED	US federal courts
+6d3_sense:ea885aea79d65832	đơn yêu cầu mở thủ tục phá sản (văn bản do con nợ tự nguyện nộp hoặc do chủ nợ nộp để khởi phát vụ việc phá sản)	MODEL_TRANSLATED	US bankruptcy law
+6d3_sense:7b77816cae6e4e6d	vành móng ngựa / rào ngăn khu xét xử (thanh chắn ngăn khu vực xét xử nơi thẩm phán, luật sư, bị cáo và nhân chứng làm việc trong phòng xử án)	MODEL_TRANSLATED	courtroom/common law
+6d3_sense:216c957cb0b3b492	kỳ thi sát hạch hành nghề luật sư (kỳ thi cấp giấy phép hành nghề luật sư — lưu ý nhãn subdomain gắn nhầm intellectual_property)	MODEL_TRANSLATED	legal profession
+6d3_sense:339d421e2e769c03	giới luật sư / đoàn luật sư (tập thể các luật sư hoặc nghề luật sư, bao gồm luật sư tranh tụng hoặc toàn bộ luật sư tùy quốc gia)	MODEL_TRANSLATED	legal profession
+6d3_sense:c9d51d4739fe21b2	quyền sở hữu đất phong nam tước (hình thức nắm giữ đất đai gắn với nghĩa vụ quân sự của tước vị nam tước thời phong kiến)	MODEL_TRANSLATED	English feudal property law
+6d3_sense:e86a1a8e46e7d3b0	thuộc chế độ tô dịch hạ đẳng (liên quan đến quyền giữ đất phong kiến đổi lấy lao dịch chân tay không dành cho quý tộc)	MODEL_TRANSLATED	English feudal property law
+6d3_sense:f46fe61c70b269a1	tình trạng con ngoài giá thú (tình trạng pháp lý của người con sinh ra bởi cha mẹ không kết hôn hợp pháp)	MODEL_TRANSLATED	family law history
+6d3_sense:3d74df3f015e70f6	xin tòa chỉ định người giám hộ (yêu cầu được bổ nhiệm làm người giám hộ hoặc xin chỉ định người giám hộ cho người khác)	MODEL_TRANSLATED	guardianship/historic law
+6d3_sense:3f97cabe1723f032	ngụy biện lặp vòng giả định điều cần chứng minh (sa vào lỗi lập luận ngụy biện petitio principii khi lấy kết luận làm tiền đề)	MODEL_TRANSLATED	legal argumentation/fallacy
+6d3_sense:006afee7717752e1	bản ghi nhớ nghiên cứu cho thẩm phán / bench memo (tài liệu nghiên cứu pháp lý do thư ký tòa soạn thảo giúp thẩm phán cân nhắc ra phán quyết)	MODEL_TRANSLATED	US judicial procedure
+6d3_sense:914b4150ca5c9032	phiên tòa xét xử không có bồi thẩm đoàn (phiên xử do thẩm phán trực tiếp xét xử và phán quyết thay vì bồi thẩm đoàn)	MODEL_TRANSLATED	trial procedure
+6d3_sense:6976ff07825cf732	xét xử bởi thẩm phán không qua bồi thẩm đoàn (hình thức xét xử chỉ có thẩm phán chủ tọa quyết định không có bồi thẩm đoàn)	MODEL_TRANSLATED	trial procedure
+6d3_sense:16710fb454b47627	nghĩa vụ hành động vì lợi ích tốt nhất cho đối tượng bảo hộ (trách nhiệm pháp lý hoặc đạo đức phải hành xử vì lợi ích tối đa của bệnh nhân hoặc người thụ hưởng)	MODEL_TRANSLATED	fiduciary/medical law
+6d3_sense:fbdf8d91b2f73fe2	chủ sở hữu hưởng lợi thực sự (người thực tế thụ hưởng toàn bộ hoặc phần lớn lợi ích vốn chủ sở hữu hay thu nhập từ tài sản)	MODEL_TRANSLATED	trust/corporate law
+6d3_sense:a700d36aae5a3582	để lại di sản động sản theo di chúc (tặng cho hoặc để lại tài sản cho người thừa kế thông qua di chúc hợp pháp)	MODEL_TRANSLATED	wills/probate law
+6d3_sense:7aedeb1e2862c472	tập hồ sơ tổng hợp văn kiện chủ chốt vụ việc (tập bìa chứa bản sao các tài liệu quan trọng nhất của một vụ giao dịch hoặc vụ kiện)	MODEL_TRANSLATED	UK legal practice
+6d3_sense:c06302006b888054	tái hôn sau khi vợ hoặc chồng qua đời (nghi thức kết hôn lần thứ hai sau khi người bạn đời trước đã mất trong nghĩa cổ)	MODEL_TRANSLATED	archaic canon/family law
+6d3_sense:4ac60e511920c559	đơn khiếu kiện hoặc bản cáo trạng bằng văn bản (văn bản trình bày hành vi xâm hại hoặc sai phạm chống lại pháp luật của bị đơn)	MODEL_TRANSLATED	common law pleading
+6d3_sense:c6441c4f5f0c8cc2	đạo luật kết tội không qua xét xử / bill of attainder (văn bản lập pháp áp đặt hình phạt lên cá nhân hoặc nhóm người mà không qua xét xử tư pháp)	MODEL_TRANSLATED	constitutional law
+6d3_sense:c95600212fb0a2c0	ràng buộc bằng nghĩa vụ pháp lý (đặt ai đó dưới các nghĩa vụ pháp lý xác định, đặc biệt theo trái phiếu hoặc giao ước hợp đồng)	MODEL_TRANSLATED	contract law
+6d3_sense:7cca4ce64c0a1b92	ràng buộc nghĩa vụ phục vụ theo khế ước (đặt ai đó vào nghĩa vụ pháp lý phải phục vụ hoặc làm việc theo giao ước)	MODEL_TRANSLATED	contract/apprenticeship law
+6d3_sense:68e96b6c6e3f92f5	tiền đặt cọc giữ quyền mua bất động sản / biên bản thỏa thuận tạm thời (khoản trả trước giữ quyền mua bất động sản theo thỏa thuận các điều khoản)	MODEL_TRANSLATED	real property law
+6d3_sense:7d5ecb7c4a93b53d	tiêu chuẩn bộc lộ đầy đủ Biogen (nguyên tắc luật sáng chế Anh cho rằng bằng sáng chế có thể bị hủy nếu phạm vi độc quyền yêu cầu vượt quá đóng góp kỹ thuật mô tả trong bản mô tả)	MODEL_TRANSLATED	UK patent law
+6d3_sense:b6eeea97c116cc75	hai lần / lặp lại (ký hiệu trong văn bản luật hoặc sổ sách cho biết một điều khoản hoặc mục được lặp lại hai lần)	MODEL_TRANSLATED	legislative/Latin adverb
+6d3_sense:b0b450497ece8365	tô nộp bằng ngũ cốc, thịt hoặc tiền đồng (tiền thuê đất nộp bằng hiện vật hoặc tiền xu giá trị thấp thời cổ, trái ngược với tiền tô bạc trắng)	MODEL_TRANSLATED	English legal history
+6d3_sense:b07d59bc986d0356	luật Bầu trời Xanh cấp bang (luật điều chỉnh việc chào bán chứng khoán cấp bang nhằm phòng chống gian lận và yêu cầu đăng ký phát hành, môi giới)	MODEL_TRANSLATED	US securities law
+6d3_sense:2213f64e92b4e282	trích dẫn án lệ và văn bản luật theo chuẩn Bluebook (định dạng tài liệu pháp lý và trích dẫn theo quy tắc hướng dẫn Bluebook của Hoa Kỳ)	MODEL_TRANSLATED	US legal citation
+6d3_sense:a47f8921027e644a	làm mờ nhạt tính phân biệt nhãn hiệu (sử dụng dấu hiệu tương tự nhãn hiệu đã bảo hộ gây nhầm lẫn hoặc suy giảm giá trị nhận diện)	MODEL_TRANSLATED	trademark law
+6d3_sense:6b5b0bbb4a3de6f6	làm lu mờ nhãn hiệu (sử dụng dấu hiệu hay biểu đạt gần giống với nhãn hiệu được bảo hộ gây nhầm lẫn cho công chúng)	MODEL_TRANSLATED	commercial/IP law
+6d3_sense:674b6e4a697e2ea1	tranh luận án giả định để luyện tập (thảo luận và biện luận riêng về các tình huống pháp lý nhằm mục đích thực hành)	MODEL_TRANSLATED	English legal education history
+6d3_sense:b2c0f73a74405d95	buổi thực tập tranh luận án của sinh viên luật (hoạt động tranh biện giả định riêng giữa các học viên luật tại các hội luật sư Inns of Court)	MODEL_TRANSLATED	English legal education history
+6d3_sense:3ef209263bdc8816	giải thưởng thủ khoa môn học ở trường luật (danh hiệu book award ghi nhận sinh viên đạt điểm cao nhất lớp luật)	MODEL_TRANSLATED	legal education
+6d3_sense:ba372abd4ba48b4b	thủ tục lập hồ sơ nhận dạng sau khi bắt giữ (quá trình chụp ảnh, lấy dấu vân tay và ghi nhận thông tin nhận dạng nghi phạm sau khi bị bắt)	MODEL_TRANSLATED	criminal procedure
+6d3_sense:664a1238ac09ea01	nhóm bảo lãnh giữ trị an / frankpledge (hiệp hội dân cư liên đới cam kết bảo lãnh trước nhà vua về hành vi tốt của nhau thời trung cổ)	MODEL_TRANSLATED	English legal history
+6d3_sense:267df737d38849ed	tiền chuộc mạng / tiền bồi thường thiệt hại cổ (khoản đền bù chuộc lỗi hoặc bồi thường nhân mạng theo luật Anglo-Saxon cổ)	MODEL_TRANSLATED	Anglo-Saxon legal history
+6d3_sense:d8614a76212c420a	quyền hưởng lâm sản hoặc nhu yếu phẩm thiết yếu (đặc quyền được lấy gỗ hoặc vật dụng thiết yếu trong thời phong kiến)	MODEL_TRANSLATED	English feudal law
+6d3_sense:7a20ddda7dde4db5	quyền khai thác gỗ trên đất người khác (quyền hợp pháp được lấy gỗ từ bất động sản không thuộc sở hữu của mình)	MODEL_TRANSLATED	English property law
+6d3_sense:bafcde1ecc5e030b	sự vi phạm hợp đồng hoặc nghĩa vụ pháp lý (hành vi phá vỡ, xâm phạm pháp luật hoặc không thực hiện nghĩa vụ cam kết)	MODEL_TRANSLATED	contract law
+6d3_sense:c97f4bcfbf7aa499	tội đột nhập trái phép vào tài sản người khác (hành vi phạm tội xâm nhập trái phép tài sản người khác bằng cách phá khóa, cửa hoặc cửa sổ)	MODEL_TRANSLATED	criminal law
+6d3_sense:78b5b9e5658b937c	trát tòa hoặc lệnh niêm phong chính thức (bất kỳ trát đòi hay mệnh lệnh đóng dấu chính thức nào do tòa án ban hành)	MODEL_TRANSLATED	legal procedure
+6d3_sense:7d08a8ee85b60460	trát triệu tập trả lời trước tòa (văn lệnh chính thức triệu tập đương sự đến hầu tòa và trình bày phản hồi)	MODEL_TRANSLATED	common law writs
+6d3_sense:b0be90b706e29bf6	bản tự khai phản hồi đơn kiện (văn bản trả lời đối với bất kỳ vụ kiện nào)	MODEL_TRANSLATED	common law pleading
+6d3_sense:eaaf160fbf44735b	bản tóm tắt tình tiết và điểm luật phục vụ tranh tụng (bản ghi nhớ hệ thống hóa sự kiện và lập luận pháp lý để luật sư dùng điều hành vụ án)	MODEL_TRANSLATED	UK/common law litigation
+6d3_sense:87f9662b392ec0fb	bản luận cứ pháp lý nộp tòa (văn bản trình bày lập luận pháp lý và tình tiết của một bên nộp trong phiên xét xử sơ thẩm hoặc phúc thẩm)	MODEL_TRANSLATED	US litigation procedure
+6d3_sense:6ba5145e94c2a8cd	soạn thảo và nộp bản luận cứ pháp lý (viết lập luận pháp lý và đệ trình lên tòa án)	MODEL_TRANSLATED	litigation verb
+6d3_sense:9c24b326b62468bb	châm ngôn pháp lý / nguyên tắc luật Latinh ngắn gọn (nguyên tắc pháp luật thường viết bằng tiếng Latinh nhằm diễn đạt súc tích một quy tắc pháp lý rộng)	MODEL_TRANSLATED	jurisprudence
+6d3_sense:bab80104a39fe467	giấy phép phần mềm mã nguồn mở BSD (dạng rút gọn của BSD license)	MODEL_TRANSLATED	IP/open-source licensing
+6d3_sense:abce0e8a762142d9	văn phòng dịch vụ pháp lý giá rẻ hàng loạt (công ty cung cấp tài liệu và dịch vụ pháp lý chiết khấu cao từ mẫu có sẵn theo số lượng lớn)	MODEL_TRANSLATED	legal services
+6d3_sense:a954be0c0526db22	tội phạm kê gian / người thực hiện hành vi kê gian (thuật ngữ tội danh cổ mang tính miệt thị trong luật hình sự cũ)	HUMAN_REVIEW_REQUIRED	sensitive/archaic offensive criminal term
+6d3_sense:9a8d093a95e1f2b5	bộ hồ sơ chứng từ xét xử tại tòa / court bundle (tập hợp tài liệu chuẩn bị sẵn để các bên và thẩm phán tham chiếu trong phiên tòa)	MODEL_TRANSLATED	UK civil procedure
+6d3_sense:cf7e9698c33414e7	nghĩa vụ thuyết phục người phán xử sự kiện (trách nhiệm của đương sự phải thuyết phục hội đồng xét xử tin vào sự thật của tình tiết nêu ra)	MODEL_TRANSLATED	evidence law
+6d3_sense:99947d53413be3a9	nghĩa vụ xuất trình chứng cứ ban đầu (trách nhiệm đưa ra đủ chứng cứ về một tình tiết để vấn đề được xem xét thay vì bị bác bỏ ngay)	MODEL_TRANSLATED	evidence law
+6d3_sense:cc28ba031cdcaedd	nghĩa vụ chứng minh (trách nhiệm của đương sự phải chứng minh tình tiết nêu ra, bao gồm cả nghĩa vụ xuất trình chứng cứ và nghĩa vụ thuyết phục)	MODEL_TRANSLATED	evidence law
+6d3_sense:9320d2bb150660c4	nghĩa vụ chứng minh các tình tiết tranh chấp (trách nhiệm thuộc về nguyên đơn trong vụ án dân sự hoặc công tố viên trong vụ án hình sự phải chứng minh)	MODEL_TRANSLATED	US legal procedure
+6d3_sense:f2457edd8b8726b8	tội trộm cắp đột nhập (tội đột nhập trái phép vào nhà cửa, xe cộ hoặc không gian khép kín với ý định trộm cắp)	MODEL_TRANSLATED	criminal law
+6d3_sense:6a18614f802f6a3d	phá sản doanh nghiệp (vụ việc phá sản trong đó con nợ là doanh nghiệp hoặc cá nhân kinh doanh và các khoản nợ chủ yếu phát sinh từ hoạt động kinh doanh)	MODEL_TRANSLATED	US bankruptcy law
+6d3_sense:bb61375d9b828550	cụm liên kết doanh nghiệp - nghiên cứu đổi mới sáng tạo (sự tập trung địa lý của doanh nghiệp, phòng thí nghiệm và trường đại học cùng hợp tác phát triển dự án sáng tạo)	MODEL_TRANSLATED	IP/innovation policy
+6d3_sense:d63b567005f034df	quyền vận tải nội địa / cabotage (quyền thực hiện hoạt động vận tải hành khách hoặc hàng hóa giữa hai điểm trong lãnh thổ một quốc gia)	MODEL_TRANSLATED	trade/transport law
+6d3_sense:ee089d35faca19c1	xếp lịch phiên tòa (ấn định ngày tiến hành thủ tục xét xử tại tòa, thường do thẩm phán thực hiện trong phiên gọi lịch)	MODEL_TRANSLATED	court procedure
+6d3_sense:e5e857f8d9a6d533	phiên họp xếp lịch xét xử / calendar call (phiên tòa yêu cầu luật sư các vụ án chờ xử có mặt để tòa ấn định lịch điều trần và xét xử)	MODEL_TRANSLATED	US court procedure
+6d3_sense:582f1f2fe7b4fd2f	mốc chỉ giới khảo sát địa chính / call (tham chiếu đến vật mốc, hướng, khoảng cách trong văn bản cấp đất hoặc đo đạc địa chính)	MODEL_TRANSLATED	real property/surveying law
+6d3_sense:4fdda741d1825507	niên khóa gia nhập đoàn luật sư tranh tụng (luật sư được công nhận tư cách hành nghề tại tòa vào một năm cụ thể)	MODEL_TRANSLATED	UK/Commonwealth legal profession
+6d3_sense:1741075540a18e85	thủ tục yêu cầu hủy bỏ hiệu lực đăng ký nhãn hiệu hoặc sáng chế (thủ tục hành chính/tư pháp tại Hoa Kỳ cho phép bên có quyền lợi liên quan đề nghị hủy đăng ký nhãn hiệu hoặc bằng sáng chế)	MODEL_TRANSLATED	US IP law
+6d3_sense:84123a230edbf28a	khoản địa tô định kỳ / canon (tiền thuê đất hoặc trợ cấp phải nộp định kỳ hằng năm hoặc theo kỳ hạn quy định)	MODEL_TRANSLATED	civil/ecclesiastical property law
+6d3_sense:dc0ac63e9966bd37	phần tiêu đề xác nhận thực thi lệnh / caption (mục trên văn bản chính thức mô tả thời gian, địa điểm, đối tượng bị thu giữ hoặc thực thi và người phê chuẩn)	MODEL_TRANSLATED	legal procedure
+6d3_sense:92e23f368cc937a8	hành vi kê biên / bắt giữ động sản hữu hình (sự thu giữ hoặc chiếm giữ hợp pháp đối với tài sản hữu hình)	MODEL_TRANSLATED	property/enforcement law
+6d3_sense:68947aac71e57369	liên minh độc quyền / cartel (liên hiệp các tổ chức độc lập lập ra nhằm hạn chế cạnh tranh bằng cách kiểm soát sản lượng và phân phối)	MODEL_TRANSLATED	competition law
+6d3_sense:ac2719dd2ade7a04	hiệp ước trao đổi tù binh chiến tranh / cartel (thỏa thuận chính thức giữa các bên tham chiến về việc trao đổi tù binh)	MODEL_TRANSLATED	international humanitarian law
+6d3_sense:0ad2e81adca9bfd4	thỏa thuận hạn chế cạnh tranh / cartel (liên kết giữa các công ty độc lập cùng ngành nhằm hạn chế hoặc triệt tiêu cạnh tranh trên thị trường)	MODEL_TRANSLATED	antitrust/competition law
