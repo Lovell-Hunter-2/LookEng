@@ -1,0 +1,4977 @@
+{
+  "generatedAt": "2026-12-04T16:26:23Z",
+  "humanReviewRequiredCount": 187,
+  "lowConfidenceCount": 401,
+  "humanReviewItemsSample": [
+    {
+      "senseId": "6d2_sense:b82ba45f702de8f2",
+      "headword": "2FA",
+      "pos": "abbreviation",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "meaningVi": "xác thực hai yếu tố / 2FA (lưu ý định nghĩa nguồn NIST khớp nhầm với Abstraction - cần kiểm tra)",
+      "definitionEn": "View of an object that focuses on the information relevant to a particular purpose and ignores the remainder of the information.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "NIST upstream def mismatch (Abstraction def attached to 2FA)"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:9b3097a4a80b45bc",
+      "headword": "addressable",
+      "pos": "verb",
+      "domain": "tech_it",
+      "subdomain": "software_engineering",
+      "meaningVi": "có thể xử lý linh hoạt / đặc tả tùy biến theo bối cảnh (addressable trong tuân thủ bảo mật HIPAA)",
+      "definitionEn": "To meet the addressable implementation specifications, a covered entity or business associate must (i) assess whether each implementation sp",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "NIST HIPAA spec verb tagging"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:ac2bec135e6c029b",
+      "headword": "'A' value",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "chemistry",
+      "meaningVi": "giá trị A (tham số ưu tiên cấu dạng xích đạo so với trục của nhóm thế trên vòng cyclohexane)",
+      "definitionEn": "The conformational preference of an equatorial compared to an axial substituent in a monosubstituted cyclohexane. This steric substituent pa",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "IUPAC conformational steric parameter"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:54e2692e38d21261",
+      "headword": "-gonium",
+      "pos": "suffix",
+      "domain": "science_edu",
+      "subdomain": "biology",
+      "meaningVi": "hậu tố chỉ cơ quan sinh sản của một số sinh vật (-gonium)",
+      "definitionEn": "A reproductive structure of some organisms",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "biology suffix"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:ab606b77413ba33a",
+      "headword": "-gonium",
+      "pos": "suffix",
+      "domain": "science_edu",
+      "subdomain": "biology",
+      "meaningVi": "hậu tố chỉ tế bào non phát triển thành tế bào sinh sản (-gonium)",
+      "definitionEn": "An immature cell that will develop into a reproductive one",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "biology suffix"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:fd465b783e160c88",
+      "headword": "-or",
+      "pos": "suffix",
+      "domain": "science_edu",
+      "subdomain": "physics",
+      "meaningVi": "hậu tố chỉ thành phần mạch hoặc linh kiện tương ứng với đại lượng mở rộng đuôi -ance (-or)",
+      "definitionEn": "Appended to the names of members of classes of components, especially those that have an extensive property name of the same root suffixed w",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "physics suffix"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:fb8f2b99dbd89f27",
+      "headword": "-ose",
+      "pos": "suffix",
+      "domain": "science_edu",
+      "subdomain": "biology",
+      "meaningVi": "hậu tố động từ biểu thị việc trải qua quá trình bệnh lý hoặc sinh học bắt nguồn từ danh từ đuôi -osis",
+      "definitionEn": "Occurs in some verbs derived from nouns in -osis, with an inchoative meaning \"to undergo [a process]\".",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "biology verb suffix"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:7405640bb2939f6f",
+      "headword": "abactinal",
+      "pos": "adjective",
+      "domain": "science_edu",
+      "subdomain": "biology",
+      "meaningVi": "(thuộc) phần mặt lưng không mang chân ống chứa tấm sàng ở động vật da gai",
+      "definitionEn": "Pertaining specifically to the echinoderm body, that part not bearing tube feet, in which appears the madreporite.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "echinoderm anatomy"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:31faa969eefd0133",
+      "headword": "abeo-",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "chemistry",
+      "meaningVi": "tiền tố abeo- (chỉ sự dịch chuyển một đầu liên kết khung sang vị trí khác kèm chuyển dịch nguyên tử hydro bù trừ)",
+      "definitionEn": "Bond migration, i.e. the formal transfer of one end of a skeletal bond to another position, with a compensating transfer of a hydrogen atom,",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "IUPAC nomenclature prefix"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:9102098e2d323311",
+      "headword": "absolute photopeak efficiency",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "chemistry",
+      "meaningVi": "hiệu suất đỉnh quang điện tuyệt đối (hiệu suất đếm của phổ kế tia gamma khi chỉ xét các sự kiện ghi nhận tại đỉnh quang điện)",
+      "definitionEn": "Of a γ-ray spectrometer, the counting efficiency when only the events recorded in the photopeak are considered.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "nuclear spectroscopy"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:0f552509b244bd39",
+      "headword": "absorptivity",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "chemistry",
+      "meaningVi": "độ hấp thụ đơn vị chiều dài / hệ số hấp thụ (hệ số hấp thụ chia cho chiều dài đường quang)",
+      "definitionEn": "Absorptance divided by the optical path length. For very low attenuance it approximates the absorption coefficient [within the approximation",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "IUPAC deprecated term note"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:ae2905ffdde0ae6e",
+      "headword": "abundance sensitivity",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "chemistry",
+      "meaningVi": "độ nhạy khối lượng lân cận / độ nhạy phong độ (tỉ số dòng ion cực đại tại khối lượng m với dòng ion nhiễu ở khối lượng m±1)",
+      "definitionEn": "The ratio of the maximum ion current recorded at a mass m to the ion current arising from the same species recorded at an adjacent mass (m\\\\",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "mass spectrometry"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:ff9a960c2143702b",
+      "headword": "acceptor number",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "chemistry",
+      "meaningVi": "chỉ số nhận electron / số acceptor (thước đo định lượng tính axit Lewis của dung môi)",
+      "definitionEn": "A quantitative measure of Lewis acidity.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "IUPAC physical organic chemistry"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:0b31a23abfc6ae6e",
+      "headword": "accommodation coefficient",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "chemistry",
+      "meaningVi": "hệ số bắt giữ va chạm (tỉ lệ phân tử/nguyên tử va chạm vào hạt khí dung hoặc giọt mây bị giữ lại thay vì phản xạ)",
+      "definitionEn": "A measure of the efficiency of capture of molecules or atoms which collide with aerosol particles, cloud droplets, etc. The accommodation co",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "atmospheric chemistry"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:4b2e3a40c1f7923c",
+      "headword": "accumulator",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "educational_terminology",
+      "meaningVi": "người học song bằng đồng thời (người theo học hai bằng đại học/sau đại học cùng lúc để rút ngắn thời gian)",
+      "definitionEn": "One who takes two higher degrees simultaneously, to reduce their length of study.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "academic jargon"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:287bd297306efb2d",
+      "headword": "aci-nitro compounds",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "chemistry",
+      "meaningVi": "hợp chất aci-nitro (tên nhóm cũ cho axit hydrocarbylideneazinic R2C=N+(O-)OH)",
+      "definitionEn": "A class name for hydrocarbylideneazinic acids, $\\\\ce{R2C=N^{+}(-O^{−})OH}$. The use of aci-nitro as a prefix in systematic nomenclature to n",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "IUPAC organic chemistry"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:c5060a74afabeb7b",
+      "headword": "additive name",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "chemistry",
+      "meaningVi": "tên cộng hợp (cách gọi tên ghép các thành phần của hợp chất mà không làm mất nguyên tử nào)",
+      "definitionEn": "The formal assembly of names for the components of a compound without loss of atoms or groups of atoms from any componentThe addition or att",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "IUPAC nomenclature"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:49aa85654505dd92",
+      "headword": "adenine",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "biology",
+      "meaningVi": "adenin",
+      "definitionEn": "A base, C₅H₅N₅, found in certain glands and tissues, which pairs with thymine in DNA and uracil in RNA.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.6,
+      "reviewReasons": [
+        "high_risk_domain_medium_or_low_confidence"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:2ec12c55829f8e99",
+      "headword": "adjacent re-entry model",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "chemistry",
+      "meaningVi": "mô hình gập mạch lân cận (mô hình kết tinh polymer trong đó các nếp gấp mạch nối đều đặn các đoạn mạch cạnh nhau)",
+      "definitionEn": "A model of crystallinity in which chain folds regularly connect adjacent stems.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "polymer chemistry"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:0167a81f9ad73df4",
+      "headword": "after mass analysis",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "chemistry",
+      "meaningVi": "tổng dòng ion sau phân tích khối lượng (tổng mọi dòng ion riêng rẽ đóng góp vào phổ khối)",
+      "definitionEn": "The sum of all the separate ion currents carried by the different ions contributing to the spectrum.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "mass spectrometry IUPAC"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:461b938f6070fcba",
+      "headword": "agostic",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "chemistry",
+      "meaningVi": "tương tác agostic (tương tác trong đó nguyên tử hydro liên kết đồng thời với cả nguyên tử cacbon và tâm kim loại chuyển tiếp)",
+      "definitionEn": "The term designates structures in which a hydrogen atom is bonded to both a carbon atom and a metal atom. The term is also used to character",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "organometallic chemistry"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:33322f0a42334025",
+      "headword": "Aitken particles",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "chemistry",
+      "meaningVi": "hạt Aitken (các hạt khí dung có đường kính nhỏ hơn 0,1 micromet chiếm số lượng nhiều nhất trong khí quyển)",
+      "definitionEn": "Aerosol particles below 0.1\\\\ \\\\unicode[Times]{x3BC}\\\\rm{m} in diameter. These generally are the most numerous among all particles in the ai",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "atmospheric aerosol chemistry"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:dd60145756a6cc6f",
+      "headword": "aldoketoses",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "chemistry",
+      "meaningVi": "aldoketose (tên đồng nghĩa ít dùng hơn của ketoaldose)",
+      "definitionEn": "A now less preferred synonym for ketoaldoses.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "IUPAC carbohydrate term"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:db4446582c3d047c",
+      "headword": "alimurgy",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "biology",
+      "meaningVi": "ngành nghiên cứu thực vật hoang dã ăn được (nghiên cứu cây dại làm thực phẩm đặc biệt trong thời kỳ khan hiếm lương thực)",
+      "definitionEn": "The study of wild edible plants for use as food, especially in times of famine or food scarcity.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "specialized botany term"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:e7153ba123b67ad4",
+      "headword": "alkylenes",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "chemistry",
+      "meaningVi": "ankylen (thuật ngữ cũ không khuyến nghị chỉ anken hoặc nhóm alkanediyl)",
+      "definitionEn": "An old term, which is not recommended, for alkenes, especially those of low molecular weight.An old term for alkanediyl groups commonly but ",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "IUPAC deprecated term"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:aa9b8957c50f1cba",
+      "headword": "alkylidynes",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "chemistry",
+      "meaningVi": "ankylidyn (tiểu phân cacben/cacbyn chứa nguyên tử cacbon hóa trị một)",
+      "definitionEn": "Carbenes $\\\\ce{R2C…}$ containing a univalent carbon atom, atom, e.g. $\\\\ce{CH3CH2C…}$ propylidyne",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "IUPAC reactive intermediate"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:35894a75de9fb69e",
+      "headword": "allo-",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "chemistry",
+      "meaningVi": "tiền tố allo- (tiền tố danh pháp cũ dùng phân biệt đồng phân không đối quang thứ hai của axit amin có hai tâm bất đối)",
+      "definitionEn": "Amino acids with two chiral centres were named in the past by allotting a name to the first diastereoisomer to be discovered. The second dia",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "IUPAC amino acid nomenclature"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:dcba9f51657026b0",
+      "headword": "ambident",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "chemistry",
+      "meaningVi": "tiểu phân lưỡng tâm phản ứng (tiểu phân có hai tâm phản ứng phân biệt tương tác mạnh có thể tạo liên kết tại một trong hai vị trí)",
+      "definitionEn": "A description applied to a chemical species whose molecular entities each possess two alternative and strongly interacting distinguishable r",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "organic chemistry"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:b50efbc2ed0f5016",
+      "headword": "ambo",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "chemistry",
+      "meaningVi": "tiền tố ambo- (ký hiệu phân tử có hai tâm bất đối trở lên tồn tại ở dạng hỗn hợp hai đồng phân raxemic không xác định tỉ lệ)",
+      "definitionEn": "A prefix used to indicate that a molecule with two (or more) chiral elements is present as a mixture of the two racemic diastereoisomers in ",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "IUPAC stereochemistry"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:1dd52228260c8f3f",
+      "headword": "amine imides",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "chemistry",
+      "meaningVi": "imin amin / amin imit (hợp chất lưỡng cực 1,2 tạo thành từ amin bậc ba gắn với nitren)",
+      "definitionEn": "Compounds formally derived from the attachment of an amine $\\\\ce{R3N}$ to a nitrene $\\\\ce{RN{:}}$. The structure $\\\\ce{R3N^{+}-N−R}$ express",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "IUPAC nomenclature"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:a9070830c2af91e1",
+      "headword": "amphigastrium",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "biology",
+      "meaningVi": "lá bụng nhỏ (lá vảy nhỏ nằm ở mặt dưới thân của một số loài rêu tản)",
+      "definitionEn": "A small scale-like leaf on the underside of stems of certain liverworts.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "bryophyte botany"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:c2f376f2c826c7d7",
+      "headword": "analogue metabolism",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "chemistry",
+      "meaningVi": "chuyển hóa đồng chất tương đồng (quá trình phân hủy sinh học chất khó phân hủy khi có mặt chất tương tự về cấu trúc cảm ứng enzyme)",
+      "definitionEn": "Process by which a normally non-biodegradable compound is biodegraded in the presence of a structurally similar compound which can induce th",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "environmental biochemistry"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:b1b57b88028901bd",
+      "headword": "anastate",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "biology",
+      "meaningVi": "chất tạo thành đồng hóa (chất sinh ra trong tế bào chế tiết qua quá trình đồng hóa tạo nguyên sinh chất)",
+      "definitionEn": "One of a series of substances formed, in secreting cells, by constructive or anabolic processes, in the production of protoplasm.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "archaic cell biology"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:1ae0c41f67c18e44",
+      "headword": "animalcule",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "biology",
+      "meaningVi": "vi sinh vật thủy sinh cổ điển / động vật cực nhỏ (sinh vật thủy sinh hiển vi như động vật nguyên sinh và luân trùng)",
+      "definitionEn": "A microscopic aquatic animal, including protozoa and rotifers.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "historical biology term"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:991416a45c4cbece",
+      "headword": "apotome",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "biology",
+      "meaningVi": "đốt tách biệt của côn trùng (phần thân côn trùng phân tách với các phần khác bởi chỗ thắt hẹp)",
+      "definitionEn": "A distinct division of an insect which is divided from the other divisions by a pinch point.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "entomology"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:4bcb36cd97b4b826",
+      "headword": "arch",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "physics",
+      "meaningVi": "kiến trúc (viết tắt của architecture; kiến trúc máy tính hoặc kiến trúc tập lệnh)",
+      "definitionEn": "An architecture; a computer architecture or instruction set architecture.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "abbreviation in physics/computing"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:4428a8d143935aa5",
+      "headword": "arrow",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "biology",
+      "meaningVi": "cụm hoa cờ mía (cụm hoa ở ngọn cây mía trưởng thành)",
+      "definitionEn": "The inflorescence or tassel of a mature sugar cane plant.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "botany specialized sense"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:c2f82357ea5d7d6c",
+      "headword": "ascendancy",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "biology",
+      "meaningVi": "năng lực tự duy trì hệ sinh thái (đại lượng định lượng phản ánh khả năng của mạng lưới dinh dưỡng chống chịu nhiễu động)",
+      "definitionEn": "A quantitative attribute of an ecosystem, defined as a function of the ecosystem's trophic network, and intended to indicate its ability to ",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "systems ecology"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:4fff4ae48e095c7f",
+      "headword": "autonym",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "biology",
+      "meaningVi": "tên tự danh (tên phân loại dưới loài lặp lại tính ngữ định danh loài)",
+      "definitionEn": "An infraspecific name in which the specific epithet is repeated.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "botanical/zoological nomenclature"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:a56af99ab38b2986",
+      "headword": "bacule",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "biology",
+      "meaningVi": "que nhỏ bề mặt hạt phấn (cấu trúc dạng que trên bề mặt một số loại hạt phấn)",
+      "definitionEn": "A rod-like element on the surface of some pollen.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "palynology"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:90570382dfe1f26c",
+      "headword": "basihyal",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "biology",
+      "meaningVi": "xương móng nền (một trong hai xương nhỏ tạo nên phần thân của cung móng)",
+      "definitionEn": "Either of two small bones that form the body of the inverted hyoid arch.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "comparative anatomy"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:69a29430a2bfacc9",
+      "headword": "bayhead",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "biology",
+      "meaningVi": "vùng đầm lầy cây nguyệt quế (sinh cảnh đầm lầy ưu thế bởi cây họ nguyệt quế)",
+      "definitionEn": "A swamp habitat dominated by bay laurels.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "ecology regional term"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:8aff24e9c990b937",
+      "headword": "bicycle",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "biology",
+      "meaningVi": "chu trình kép liên kết (hai chu trình chuyển hóa kết nối với nhau)",
+      "definitionEn": "Two interconnected metabolic cycles.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "biochemistry specialized sense"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:ed30afc62b652d28",
+      "headword": "Bigfoot",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "biology",
+      "meaningVi": "người tuyết Bigfoot (cá thể sinh vật bí ẩn thuộc loại này)",
+      "definitionEn": "An individual creature of this type.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "cryptozoology/Wiktionary tag"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:383640778dbe017f",
+      "headword": "binary",
+      "pos": "adjective",
+      "domain": "science_edu",
+      "subdomain": "biology",
+      "meaningVi": "nhị nguyên giới (liên quan đến bản dạng giới nhị phân nam hoặc nữ)",
+      "definitionEn": "Having or pertaining to a gender identity represented by the gender binary; either male or female.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "biology/gender sense"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:92b8641f51e515b3",
+      "headword": "bioplastic",
+      "pos": "adjective",
+      "domain": "science_edu",
+      "subdomain": "biology",
+      "meaningVi": "thuộc nguyên sinh chất tạo hình / bioplast (liên quan đến bioplast và bioplasm)",
+      "definitionEn": "Of or relating to bioplasts and bioplasm.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "historical cytology"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:1dbebb65760fa70b",
+      "headword": "black",
+      "pos": "adjective",
+      "domain": "science_edu",
+      "subdomain": "biology",
+      "meaningVi": "màu sẫm / đen (chỉ màu lông/da sẫm hơn so với loài khác cùng tên gốc)",
+      "definitionEn": "Dark in comparison to another species with the same base name.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "taxonomy modifier"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:b9ddcaf629477c8d",
+      "headword": "bothrenchyma",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "biology",
+      "meaningVi": "mạch gỗ có lỗ chấm (các ống dẫn có chấm hoặc rỗ tạo lỗ xốp trong nhiều loại gỗ)",
+      "definitionEn": "Dotted or pitted ducts or vessels forming the pores seen in many kinds of wood.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "plant anatomy"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:624fea5dd198c3ad",
+      "headword": "bucket list",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "academic_research",
+      "meaningVi": "danh sách xô / cấu trúc dữ liệu bucket list (cấu trúc chứa các ngăn băm dùng trong thuật toán băm)",
+      "definitionEn": "A data structure containing buckets used in a hashing algorithm.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "CS/academic_research cross-domain"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:89f88e68e7dfbd89",
+      "headword": "bulla",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "biology",
+      "meaningVi": "bóng xương / hốc xương rỗng (cấu trúc rỗng trên xương như bóng nhĩ)",
+      "definitionEn": "Any of several hollow structures as features of bones.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "anatomy"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:0be38ff0fd00ca5f",
+      "headword": "caeoma",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "biology",
+      "meaningVi": "ổ bào tử gỉ không vỏ bao (ổ bào tử của một số nấm gỉ không có màng bao ngoài)",
+      "definitionEn": "An aecium of some rust fungi that has no peridium or outer membrane.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "mycology"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:f11078760db5c996",
+      "headword": "carnification",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "biology",
+      "meaningVi": "sự hóa sợi đặc / nhục hóa mô (biến đổi bệnh lý làm mô trở nên xơ cứng và đặc chắc)",
+      "definitionEn": "A similar pathological transformation to other types of tissue so that it becomes fibrous and dense.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "pathology/biology"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:d23f9e878fc81c39",
+      "headword": "coenobium",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "biology",
+      "meaningVi": "quả phân buồng nhỏ (quả của một số loài họ Boraginaceae hay Lamiaceae chia thành các ô nhỏ)",
+      "definitionEn": "A fruit of a plant from either of the families Boraginaceae (the borages) or Lamiaceae which has small loculi or compartments, reminiscent o",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "botany specialized term"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:c5b01f0378ede568",
+      "headword": "competent",
+      "pos": "adjective",
+      "domain": "science_edu",
+      "subdomain": "biology",
+      "meaningVi": "đủ năng lực chức năng / khả biến (hoạt động bình thường hoặc có khả năng tiếp nhận DNA ngoại lai ở tế bào)",
+      "definitionEn": "Functionally in order; functioning adequately.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "biology sense"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:65c079fc4b7cb9ec",
+      "headword": "ablative",
+      "pos": "adjective",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "(tính chất) hy sinh bảo vệ bề mặt, mòn dần hoặc tự phân hủy để bảo vệ vật liệu bên dưới (như sơn chống hà mòn dần hoặc tấm chắn nhiệt tàu vũ trụ)",
+      "definitionEn": "Sacrificial, wearing away or being destroyed in order to protect the underlying material, as in ablative paints used for antifouling, or abl",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_engineering_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:76ae82a1ecf92172",
+      "headword": "abort",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "sự hủy bỏ sớm (nhiệm vụ, hành động hoặc quy trình liên quan đến tên lửa hoặc tàu vũ trụ; phương tiện thực hiện nhiệm vụ đó)",
+      "definitionEn": "An early termination of a mission, action, or procedure in relation to missiles or spacecraft; the craft making such a mission.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_aerospace_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:ae0b2a853a1fb93d",
+      "headword": "abort",
+      "pos": "verb",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "hủy bỏ sớm nhiệm vụ liên quan đến tên lửa hoặc tàu vũ trụ; phá hủy tên lửa hoặc tàu vũ trụ trước thời hạn",
+      "definitionEn": "To terminate a mission involving a missile or rocket; to destroy a missile or rocket prematurely.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_aerospace_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:c64f97cfa795a2dc",
+      "headword": "abreuvoir",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "mạch vữa; khe hở giữa hai viên đá xây để trát vữa lấp đầy",
+      "definitionEn": "The joint or interstice between stones, to be filled with mortar.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_construction_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:a10554a67958a718",
+      "headword": "absorption",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "sự lưu giữ điện năng trong thời gian ngắn sau khi đưa vào chất điện môi",
+      "definitionEn": "The retaining of electrical energy for a short time after it has been introduced to the dielectric.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_physics_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:05802953d1391d8c",
+      "headword": "ac",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "dạng viết thường của AC (dòng điện xoay chiều - alternating current)",
+      "definitionEn": "Alternative letter-case form of AC (\"alternating current\").",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_electrical_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:669cfe01a262dadb",
+      "headword": "ACAS",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "hệ thống tránh va chạm trên không (từ viết tắt của airborne collision avoidance system)",
+      "definitionEn": "Acronym of airborne collision avoidance system.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_aviation_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:e2c6aa13b484b250",
+      "headword": "accumulator",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "bình tích áp hơi nước (bình chứa nước nóng chịu áp suất cao sẵn sàng xả thành hơi nước)",
+      "definitionEn": "A vessel containing pressurized hot water ready for release as steam.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_mechanical_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:c06de88844109306",
+      "headword": "active",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "linh kiện chủ động (bất kỳ thành phần nào không phải thụ động trong kỹ thuật)",
+      "definitionEn": "Any component that is not passive. See Passivity (engineering).",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_electronics_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:2627523a5b9e3b5b",
+      "headword": "adjunct",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "ngũ cốc phụ gia chưa nảy mầm (nguyên liệu bổ sung cùng mạch nha chính trong nấu bia)",
+      "definitionEn": "An unmalted grain or grain product that supplements the main mash ingredient.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_brewing_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:6431e730b7014caa",
+      "headword": "aerial",
+      "pos": "adjective",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "trên không; thuộc về máy bay hoặc thực hiện bằng phương tiện hàng không",
+      "definitionEn": "Pertaining to a vehicle which travels through the air; airborne; relating to or conducted by means of aircraft.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_aviation_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:8fe2a5acff0f18e8",
+      "headword": "ag",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "dạng rút gọn của aggregate (cốt liệu đá nhỏ trộn vào bê tông)",
+      "definitionEn": "Clipping of aggregate (\"small rocks mixed into concrete\").",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_construction_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:6fb46c7324c151b6",
+      "headword": "against the grain",
+      "pos": "phrase",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "ngược thớ gỗ (gây xước xơ bề mặt hoặc làm mẻ dăm gỗ phía trước lưỡi cắt)",
+      "definitionEn": "Preventing a smooth, level surface from being formed by raising the nap of the wood or causing larger splinters to form ahead of the cutting",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_woodworking_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:0e4c0ceee726f333",
+      "headword": "aggregate",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "đá dăm, xỉ nghiền hoặc sỏi sông dùng phủ bề mặt hệ thống mái phẳng chống thấm nhiều lớp",
+      "definitionEn": "Crushed stone, crushed slag or water-worn gravel used for surfacing a built-up roof system.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_construction_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:a838859934a773a3",
+      "headword": "alligator",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "máy kẹp hàm cá sấu (một trong nhiều loại máy có hàm kẹp khỏe với một hàm mở giống hàm cá sấu)",
+      "definitionEn": "Any of various machines with strong jaws, one of which opens like the movable jaw of an alligator.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_machinery_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:f226967d5662295b",
+      "headword": "AMPS",
+      "pos": "proper_noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "hệ thống điện thoại di động tiên tiến / tương tự của Mỹ (viết tắt của Advanced/American/Analog Mobile Phone System)",
+      "definitionEn": "Advanced Mobile Phone System, American Mobile Phone System, Analog Mobile Phone System.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_telecom_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:fab7d38d7e9ee92f",
+      "headword": "analog-to-digital converter",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "bộ chuyển đổi tín hiệu tương tự sang số (ADC)",
+      "definitionEn": "A device that converts an infinite resolution analog signal to a finite resolution digital signal.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_electronics_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:cce2afdfe9e6cf41",
+      "headword": "apex",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "đỉnh cao nhất; phần chóp nhọn hoặc bộ phận cao nhất của một sự vật",
+      "definitionEn": "The highest or the greatest part of something, especially forming a point.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "general_sense_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:9ff4c68115fe2662",
+      "headword": "approach",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "đường tiếp cận hạ cánh (hướng và quỹ đạo máy bay tiến vào hạ cánh tại sân bay)",
+      "definitionEn": "The way an aircraft comes in to land at an airport.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_aviation_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:a1a6b1ad4d74b3d5",
+      "headword": "apron",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "sân đỗ / bề mặt cứng tiếp giáp công trình hoặc khu vực (như sân đỗ máy bay)",
+      "definitionEn": "A hard surface bordering a structure or area.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_construction_aviation_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:eeb075aee2ce4c42",
+      "headword": "arch",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "kiến trúc máy tính hoặc kiến trúc tập lệnh (viết tắt của architecture)",
+      "definitionEn": "An architecture; a computer architecture or instruction set architecture.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_computing_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:d893570722610c80",
+      "headword": "balk",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "dải đất bờ chưa cày (dải đất hẹp nhô lên giữa các luống trong hệ thống canh tác ruộng mở)",
+      "definitionEn": "An uncultivated ridge formed in the open field system, caused by the action of ploughing.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_agriculture_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:b73898be4f55da81",
+      "headword": "balloon",
+      "pos": "verb",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "(máy bay) nhấp nhô lên xuống thất thường",
+      "definitionEn": "Of an aircraft: to plunge alternately up and down.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_aviation_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:3cac4167213b03a4",
+      "headword": "banjo",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "xẻng mũi tròn của thợ mỏ",
+      "definitionEn": "A miner's round-nosed shovel.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_mining_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:be726439b4326a5b",
+      "headword": "bank",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "độ nghiêng cánh của máy bay, đặc biệt khi bay vòng",
+      "definitionEn": "The incline of an aircraft, especially during a turn.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_aviation_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:4a2de593a8b4154d",
+      "headword": "bank",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "gương lò than nơi thợ mỏ đang khai thác",
+      "definitionEn": "The face of the coal at which miners are working.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_mining_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:762d5a94d09d7ac0",
+      "headword": "bank",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "vỉa quặng hoặc vỉa than được khai thác lộ thiên trên mực nước",
+      "definitionEn": "A deposit of ore or coal, worked by excavations above water level.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_mining_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:3dc3761bdc03c5a4",
+      "headword": "bank",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "mặt bằng miệng giếng mỏ",
+      "definitionEn": "The ground at the top of a shaft.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_mining_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:8c137c832bc1151c",
+      "headword": "bar",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "vạch biểu thị mức độ (như vạch sóng không dây hoặc mức pin còn lại)",
+      "definitionEn": "One of an array of bar-shaped symbols that display the level of something, such as wireless signal strength or battery life remaining.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_ui_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:afa49444f998cfd8",
+      "headword": "bar",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "cần khoan hoặc que đầm thuốc nổ",
+      "definitionEn": "A drilling or tamping rod.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_mining_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:11884e38738e2b9a",
+      "headword": "bar",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "mạch đá hoặc mạch xâm nhập cắt ngang thân quặng",
+      "definitionEn": "A vein or dike crossing a lode.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_geology_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:cc9694577e6cf15d",
+      "headword": "barrow",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "bãi thải đất đá (đống đất đá phế thải từ khai thác mỏ)",
+      "definitionEn": "A heap of rubbish, attle, or other such refuse.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_mining_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:bb8ad3cc0c60664d",
+      "headword": "bat",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "đá phiến sét hoặc đá phiến bitum",
+      "definitionEn": "Shale or bituminous shale.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_geology_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:4ffaeb8a8b7c3920",
+      "headword": "batsman",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "sĩ quan ra hiệu hạ cánh trên tàu sân bay dùng cặp vợt cầm tay",
+      "definitionEn": "An officer who used a pair of hand-held bats to signal to aircraft as they came in to land on the flight deck.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_aviation_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:e4ee9fb0c1c5698b",
+      "headword": "battle",
+      "pos": "adjective",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "(cỏ hoặc đồng cỏ) giàu dinh dưỡng cho gia súc, giúp vỗ béo vật nuôi",
+      "definitionEn": "Of grass or pasture: nutritious to cattle or sheep; fattening, nourishing.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_agriculture_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:cba8acca9b90a00c",
+      "headword": "battle",
+      "pos": "adjective",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "(đất đai) phì nhiêu, màu mỡ, sinh lợi",
+      "definitionEn": "Of land (originally pastureland) or soil: fertile, fruitful.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_agriculture_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:6783168160bc5665",
+      "headword": "battle",
+      "pos": "verb",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "nuôi dưỡng, vỗ béo (người hoặc vật nuôi)",
+      "definitionEn": "To feed or nourish (someone or something).",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_agriculture_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:9e58373d01f84b25",
+      "headword": "battle",
+      "pos": "verb",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "làm cho đất đai trở nên phì nhiêu, màu mỡ",
+      "definitionEn": "To render (land, soil, etc.) fertile or fruitful.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_agriculture_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:dc52a19a7d7f6eaa",
+      "headword": "bead",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "đường gờ trang trí lồi hình bán nguyệt bào trên cạnh gỗ",
+      "definitionEn": "A decorative, convex, rounded profile (often a half-circle) cut into an edge or surface of wood, typically defined by a narrow, deep channel",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_woodworking_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:5eeefa598412fef0",
+      "headword": "beard",
+      "pos": "verb",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "(ong) tụ tập thành chùm giống bộ râu",
+      "definitionEn": "Of bees, to accumulate together in a beard-like shape.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_apiculture_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:56f455c909d49945",
+      "headword": "beater",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "lược dập sợi ngang trên khung cửi dệt vải",
+      "definitionEn": "A weaving tool designed to push the weft yarn securely into place. It contains the comb-like insert reed and is sometimes a part of the loom",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_textiles_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:d2ef8b8a222b66e0",
+      "headword": "bend",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "lớp đất sét cứng nén chặt",
+      "definitionEn": "Hard, indurated clay; bind.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_geology_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:f00461def9a719b8",
+      "headword": "bent",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "khung ngang chịu lực của kết cấu khung công trình",
+      "definitionEn": "A transverse frame of a framed structure; a subunit of framing.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_construction_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:48440133b23aa7e8",
+      "headword": "beta",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "chế độ beta (dải công suất động cơ máy bay trong đó góc bước cánh quạt được điều khiển trực tiếp qua cần ga để tạo lực cản lớn giúp giảm tốc nhanh)",
+      "definitionEn": "The range of engine power settings in which the blade pitch angle of a constant-speed propeller is controlled directly by the angle of the e",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_aviation_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:3239c3814a01c644",
+      "headword": "bias",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "đường canh xéo (đường chéo giữa sợi dọc và sợi ngang trong vải dệt)",
+      "definitionEn": "The diagonal line between warp and weft in a woven fabric.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_textiles_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:d0a25291d619b9c0",
+      "headword": "bias",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "miếng vải cắt xéo hình nêm chiết eo trang phục",
+      "definitionEn": "A wedge-shaped piece of cloth taken out of a garment (such as the waist of a dress) to diminish its circumference.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_tailoring_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:83e6a7d0c75cfdca",
+      "headword": "bias",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "điện áp hoặc dòng điện phân cực đặt vào linh kiện điện tử như transistor để đưa điểm làm việc vào vùng mong muốn",
+      "definitionEn": "A voltage or current applied to an electronic device, such as a transistor electrode, to move its operating point to a desired part of its t",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_electronics_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:e9b2f11cffca2414",
+      "headword": "blabbermouth",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "loại vòi phun bọt chữa cháy dùng tại sân bay",
+      "definitionEn": "A kind of foam-dispensing nozzle used in firefighting at airports.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_aviation_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:3e3336441722241c",
+      "headword": "account rendered",
+      "pos": "noun",
+      "domain": "finance_banking",
+      "subdomain": "accounting",
+      "meaningVi": "bảng kê tài khoản đã quyết toán / công nợ đã xuất trình",
+      "definitionEn": "(accounting, usually in the plural)",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "incomplete upstream gloss"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:7cf7b5668f3ac8d9",
+      "headword": "accumulator",
+      "pos": "noun",
+      "domain": "finance_banking",
+      "subdomain": "financial_markets",
+      "meaningVi": "hợp đồng tích lũy chứng khoán (accumulator - công cụ phái sinh cam kết mua/bán cổ phiếu định kỳ tại giá thực hiện cố định)",
+      "definitionEn": "A derivative contract under which the seller commits to sell shares of an underlying security at a certain strike price, which the buyer is ",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "structured derivative product"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:88497be5d355320f",
+      "headword": "accumulator",
+      "pos": "noun",
+      "domain": "finance_banking",
+      "subdomain": "financial_markets",
+      "meaningVi": "hợp đồng giao nhận tích lũy có ngưỡng hủy (knock-out accumulator)",
+      "definitionEn": "A contract in which the seller agrees to deliver a specified quantity of a commodity or other asset to the buyer at a pre-determined price o",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "structured derivative product"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:55c4426cdb77945f",
+      "headword": "Active Fund",
+      "pos": "noun",
+      "domain": "finance_banking",
+      "subdomain": "investment",
+      "meaningVi": "quỹ chủ động giao dịch hoán đổi lớn (quỹ tư nhân thực hiện từ 200 giao dịch hoán đổi/tháng theo định nghĩa SEC/CFTC)",
+      "definitionEn": "A private fund as defined in section 202(a) of the Investment Advisers Act of 1940, that is not a third-party subaccount and that executes 2",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "US regulatory definition"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:c2217bec5f1c1875",
+      "headword": "Anexos 13D y 13G",
+      "pos": "noun",
+      "domain": "finance_banking",
+      "subdomain": "financial_markets",
+      "meaningVi": "mẫu báo cáo sở hữu cổ đông lớn 13D và 13G nộp cho SEC (tài liệu tiếng Tây Ban Nha về ngưỡng sở hữu trên 5%)",
+      "definitionEn": "Los Anexos 13D y 13G comúnmente se denominan \"informes de beneficiarios activos.\" El término \"beneficiario activo\" se define bajo las reglas",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "Spanish source title in SEC glossary"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:85c4aaa71e5c7154",
+      "headword": "additional Variable",
+      "pos": "noun",
+      "domain": "marketing_ecom",
+      "subdomain": "ecommerce",
+      "meaningVi": "biến số bổ sung (thành phần hướng dẫn bổ sung kèm theo như thứ tự, số lần lặp hay tiến độ)",
+      "definitionEn": "Any additional component of the exercise prescription that may need to be articulated to the patient. This may include the order of exercise",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "schema.org mixed health property"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:877172b75638f628",
+      "headword": "Anatomical System",
+      "pos": "noun",
+      "domain": "marketing_ecom",
+      "subdomain": "ecommerce",
+      "meaningVi": "hệ cơ quan giải phẫu (nhóm cấu trúc giải phẫu phối hợp thực hiện một chức năng sinh học)",
+      "definitionEn": "An anatomical system is a group of anatomical structures that work together to perform a certain task. Anatomical systems, such as organ sys",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "schema.org medical entity in ecom"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:c017322f638d6a9b",
+      "headword": "Audiology",
+      "pos": "noun",
+      "domain": "marketing_ecom",
+      "subdomain": "ecommerce",
+      "meaningVi": "thính học (chuyên ngành y khoa chẩn đoán và điều trị không phẫu thuật các rối loạn thính giác và thăng bằng)",
+      "definitionEn": "A specific branch of medical science concerned with the diagnosis, management, and non-surgical treatment of hearing, balance, and related a",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "schema.org health term in ecom"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:86a34a3592ffd7b2",
+      "headword": "available Test",
+      "pos": "noun",
+      "domain": "marketing_ecom",
+      "subdomain": "ecommerce",
+      "meaningVi": "xét nghiệm chẩn đoán cung cấp tại cơ sở (availableTest)",
+      "definitionEn": "A diagnostic test or procedure offered by this lab.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "schema.org lab term in ecom"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:8c2a8cb7f2933130",
+      "headword": "black hat",
+      "pos": "noun",
+      "domain": "marketing_ecom",
+      "subdomain": "seo",
+      "meaningVi": "nhân vật phản diện mũ đen (vai ác trong phim cao bồi hoặc tác phẩm nghệ thuật)",
+      "definitionEn": "A villain in a story, especially in a Western (a film or other work of the Western genre).",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "non-SEO Wiktionary sense in SEO subdomain"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:1d9a31ae039743d1",
+      "headword": "-er",
+      "pos": "suffix",
+      "domain": "law",
+      "subdomain": "commercial_law",
+      "meaningVi": "hậu tố tạo danh từ chỉ hành vi pháp lý hoặc hành động từ động từ (-er)",
+      "definitionEn": "Instance of (the verbal action); used to form nouns from verbs.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "legal Old French/English suffix"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:b780d1d40263b841",
+      "headword": "abaction",
+      "pos": "noun",
+      "domain": "law",
+      "subdomain": "commercial_law",
+      "meaningVi": "hành vi xua đuổi hoặc cướp đoạt gia súc bằng vũ lực",
+      "definitionEn": "Carrying away by force, especially of animals.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "archaic criminal/property law"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:05d5f336a8fdbb17",
+      "headword": "abactor",
+      "pos": "noun",
+      "domain": "law",
+      "subdomain": "commercial_law",
+      "meaningVi": "kẻ trộm gia súc thành đàn",
+      "definitionEn": "One who steals and drives away cattle or beasts by herds or droves; a cattle rustler.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "archaic law term"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:e7ecf7d88387327d",
+      "headword": "abator",
+      "pos": "noun",
+      "domain": "law",
+      "subdomain": "commercial_law",
+      "meaningVi": "người xâm chiếm trái phép đất thừa kế trước khi người thừa kế kịp nhận tài sản",
+      "definitionEn": "a person who, without right, enters into a freehold on the death of the last possessor, before the heir or devisee",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "common law property"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:a3d3432d40df1660",
+      "headword": "abigeus",
+      "pos": "noun",
+      "domain": "law",
+      "subdomain": "commercial_law",
+      "meaningVi": "kẻ trộm cắp gia súc số lượng lớn (luật La Mã)",
+      "definitionEn": "A thief who steals livestock in large quantities.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "Roman law"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:c20e0383cadea120",
+      "headword": "abjure",
+      "pos": "verb",
+      "domain": "law",
+      "subdomain": "commercial_law",
+      "meaningVi": "tuyên thệ rời bỏ vương quốc vĩnh viễn (tránh bị xét xử trong thông luật cổ)",
+      "definitionEn": "Especially in abjure the realm: to swear an oath to leave (a place) forever.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "historical common law"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:ac1635de1149f284",
+      "headword": "abridgment",
+      "pos": "noun",
+      "domain": "law",
+      "subdomain": "commercial_law",
+      "meaningVi": "tuyển tập tóm tắt án lệ thời kỳ đầu trước khi có hệ thống báo cáo án lệ hiện đại",
+      "definitionEn": "Any of various brief statements of case law made before modern reporting of legal cases.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "common law history"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:65ebd755342e4fc4",
+      "headword": "absque hoc",
+      "pos": "phrase",
+      "domain": "law",
+      "subdomain": "commercial_law",
+      "meaningVi": "cụm từ phủ định chuyên môn trong bản bào chữa thông luật (\"ngoài điều đó ra thì không...\")",
+      "definitionEn": "The technical words of denial used in denying what has been alleged.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "common law pleading Latin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:de850e7b403136b4",
+      "headword": "abuse of distress",
+      "pos": "noun",
+      "domain": "law",
+      "subdomain": "commercial_law",
+      "meaningVi": "hành vi lạm dụng tài sản bị kê biên giữ nợ (người giữ tài sản thế chấp sử dụng trái phép động sản đã thu giữ)",
+      "definitionEn": "a wrongful using of an animal or chattel distrained, by the distrainer",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "common law tort"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:97141cda9ab341b5",
+      "headword": "accumulation",
+      "pos": "noun",
+      "domain": "law",
+      "subdomain": "commercial_law",
+      "meaningVi": "sự đồng quy chứng cứ (nhiều căn cứ pháp lý cùng chứng minh cho một sự kiện)",
+      "definitionEn": "The concurrence of several titles to the same proof.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "evidence/civil law"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:3f4c7c056d09de6f",
+      "headword": "acquis",
+      "pos": "noun",
+      "domain": "law",
+      "subdomain": "commercial_law",
+      "meaningVi": "hệ thống pháp luật tích lũy của Liên minh châu Âu (dạng rút gọn của acquis communautaire)",
+      "definitionEn": "Ellipsis of acquis communautaire.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "EU law French loanword"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:47d54d913ea74c05",
+      "headword": "acting",
+      "pos": "noun",
+      "domain": "law",
+      "subdomain": "contract_law",
+      "meaningVi": "hành vi thực hiện của một bên (dùng phân biệt với chứng thư deed và vụ kiện action)",
+      "definitionEn": "Something done by a party-so called to avoid confusion with the legal senses of deed and action.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "legal drafting distinction"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:dc3b5f7b4d56df87",
+      "headword": "admission",
+      "pos": "noun",
+      "domain": "law",
+      "subdomain": "commercial_law",
+      "meaningVi": "sự chuẩn y bổ nhiệm chức sắc giáo hội",
+      "definitionEn": "Declaration of the bishop that he approves of the presentee as a fit person to serve the cure of the church to which he is presented.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "ecclesiastical law"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:b63107f241646e4f",
+      "headword": "admittance",
+      "pos": "noun",
+      "domain": "law",
+      "subdomain": "commercial_law",
+      "meaningVi": "hành vi trao quyền chiếm hữu đất phong copyhold",
+      "definitionEn": "The act of giving possession of a copyhold estate.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "English feudal property law"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:43184a862f2aaa9f",
+      "headword": "aid",
+      "pos": "noun",
+      "domain": "law",
+      "subdomain": "commercial_law",
+      "meaningVi": "khoản cống nạp tài chính thời phong kiến (tiền chư hầu nộp cho lãnh chúa trong dịp đặc biệt)",
+      "definitionEn": "A pecuniary tribute paid by a vassal to his feudal lord on special occasions.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "feudal law history"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:7ef8c1bc65ac88a5",
+      "headword": "aliunde",
+      "pos": "adverb",
+      "domain": "law",
+      "subdomain": "commercial_law",
+      "meaningVi": "từ nguồn ngoài hồ sơ / từ chứng cứ bên ngoài (aliunde)",
+      "definitionEn": "From another source; from elsewhere.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "Latin legal evidence term"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:76884edb5c8925af",
+      "headword": "altercation",
+      "pos": "noun",
+      "domain": "law",
+      "subdomain": "legal_procedure",
+      "meaningVi": "việc thẩm vấn lấy lời khai nhân chứng tại tòa (nghĩa cổ)",
+      "definitionEn": "An act of posing questions to, and obtaining answers from, a witness in a court of law.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "archaic legal sense"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:d6f95adf10b51254",
+      "headword": "amortize",
+      "pos": "verb",
+      "domain": "law",
+      "subdomain": "commercial_law",
+      "meaningVi": "chuyển nhượng tài sản cho pháp nhân bất khả chuyển nhượng (quyền sở hữu vĩnh viễn thời phong kiến)",
+      "definitionEn": "To alienate (property) in mortmain.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "feudal law mortmain"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:cf48b4a9e95864e2",
+      "headword": "ancient",
+      "pos": "noun",
+      "domain": "law",
+      "subdomain": "legal_procedure",
+      "meaningVi": "thành viên cao cấp tại Viện Luật sư Anh (Inns of Court hoặc Chancery)",
+      "definitionEn": "One of the senior members of the Inns of Court or of Chancery.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "UK legal history"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:2541723813e385af",
+      "headword": "articles of incorporation",
+      "pos": "noun",
+      "domain": "law",
+      "subdomain": "corporate_law",
+      "meaningVi": "điều lệ thành lập công ty",
+      "definitionEn": "a legal document that creates a corporation; it is filed with a state by the founders of a corporation and is governed by the laws of the st",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.6,
+      "reviewReasons": [
+        "high_risk_domain_medium_or_low_confidence"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:bd7ca8d7994bc781",
+      "headword": "decree nisi",
+      "pos": "noun",
+      "domain": "law",
+      "subdomain": "commercial_law",
+      "meaningVi": "lệnh ly hôn tạm thời (sẽ có hiệu lực sau)",
+      "definitionEn": "a decree issued on a first petition for divorce; it becomes absolute at some later date unless cause is shown why it should not.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.6,
+      "reviewReasons": [
+        "high_risk_domain_medium_or_low_confidence"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:2f7c3df3575351e3",
+      "headword": "plaintiff in error",
+      "pos": "noun",
+      "domain": "law",
+      "subdomain": "legal_procedure",
+      "meaningVi": "người kháng cáo (phía kháng cáo quyết định của tòa cấp dưới)",
+      "definitionEn": "A party who appeals the decision of a lower court.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.6,
+      "reviewReasons": [
+        "high_risk_domain_medium_or_low_confidence"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:a06324e832c18c42",
+      "headword": "plunderage",
+      "pos": "noun",
+      "domain": "law",
+      "subdomain": "commercial_law",
+      "meaningVi": "hành vi cướp bóc; (hàng hải) biển thủ",
+      "definitionEn": "The embezzlement of goods on shipboard.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.6,
+      "reviewReasons": [
+        "high_risk_domain_medium_or_low_confidence"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:0bbd914744c4a27e",
+      "headword": "prima facie",
+      "pos": "adverb",
+      "domain": "law",
+      "subdomain": "commercial_law",
+      "meaningVi": "thoạt nhìn; sơ bộ",
+      "definitionEn": "At first sight; on the face of it.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.6,
+      "reviewReasons": [
+        "high_risk_domain_medium_or_low_confidence"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:b32b4e6c75833a50",
+      "headword": "probative",
+      "pos": "adjective",
+      "domain": "law",
+      "subdomain": "commercial_law",
+      "meaningVi": "có tính chứng minh; để thuyết phục",
+      "definitionEn": "Tending to prove a particular proposition or to persuade someone of the truth of an allegation.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.6,
+      "reviewReasons": [
+        "high_risk_domain_medium_or_low_confidence"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:7c1f16caf614701f",
+      "headword": "-er",
+      "pos": "suffix",
+      "domain": "literature",
+      "subdomain": "literary_terminology",
+      "meaningVi": "(hậu tố) -er: con, người trẻ hơn (gắn vào tên gọi, thường vào một âm tiết của tên riêng)",
+      "definitionEn": "Junior, child, younger person. (Attached to a name, usually one syllable of the given name.)",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "general_suffix_in_literature"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:eaf5f26cc6ed9027",
+      "headword": "-ette",
+      "pos": "suffix",
+      "domain": "literature",
+      "subdomain": "literary_terminology",
+      "meaningVi": "(hậu tố) -ette: dùng tạo danh từ và tính từ chỉ người, nhất là phụ nữ, có màu tóc được nêu",
+      "definitionEn": "Used to form nouns and adjectives signifying a person, especially a woman, with the specified hair color.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "general_suffix_in_literature"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:a7b71a1e425fa909",
+      "headword": "-ette",
+      "pos": "suffix",
+      "domain": "literature",
+      "subdomain": "prose",
+      "meaningVi": "(hậu tố) -ette: dùng tạo danh từ và tính từ chỉ người, nhất là phụ nữ, có màu tóc được nêu",
+      "definitionEn": "Used to form nouns and adjectives signifying a person, especially a woman, with the specified hair color.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "general_suffix_in_literature"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:5e0560a5ae85ef87",
+      "headword": "3D",
+      "pos": "noun",
+      "domain": "literature",
+      "subdomain": "literary_terminology",
+      "meaningVi": "hệ thống 3D (hệ thống có khả năng ghi hoặc hiển thị video ba chiều)",
+      "definitionEn": "A system capable of recording or displaying three-dimensional video.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "general_tech_sense_in_literature"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:e6655a018e6b4f84",
+      "headword": "ahegao",
+      "pos": "noun",
+      "domain": "literature",
+      "subdomain": "literary_terminology",
+      "meaningVi": "biểu cảm ahegao (nét mặt cường điệu gồm má ửng đỏ, mắt trợn ngược và lè lưỡi trong truyện tranh người lớn Nhật Bản)",
+      "definitionEn": "An exaggerated facial expression consisting of flushed cheeks, rolled-back eyes, and the tongue hanging out, intended to depict a person hav",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "nsfw_manga_trope_review"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:d0848259ea54f259",
+      "headword": "ahegao",
+      "pos": "noun",
+      "domain": "literature",
+      "subdomain": "prose",
+      "meaningVi": "biểu cảm ahegao (nét mặt cường điệu gồm má ửng đỏ, mắt trợn ngược và lè lưỡi trong truyện tranh người lớn Nhật Bản)",
+      "definitionEn": "An exaggerated facial expression consisting of flushed cheeks, rolled-back eyes, and the tongue hanging out, intended to depict a person hav",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "nsfw_manga_trope_review"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:31b07b0fd0514b73",
+      "headword": "Antarctican",
+      "pos": "noun",
+      "domain": "literature",
+      "subdomain": "literary_terminology",
+      "meaningVi": "người sống tại hoặc sinh ra ở Nam Cực (thường gặp trong bối cảnh hư cấu)",
+      "definitionEn": "A native of Antarctica.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "minor_domain_drift_in_literature"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:66d2cc8d40edfd4c",
+      "headword": "Antarctican",
+      "pos": "noun",
+      "domain": "literature",
+      "subdomain": "prose",
+      "meaningVi": "người sinh sống hoặc xuất thân từ Nam Cực",
+      "definitionEn": "A native of Antarctica.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "minor_domain_drift_in_literature"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:a478dc423e8a0244",
+      "headword": "ASCIIfy",
+      "pos": "verb",
+      "domain": "literature",
+      "subdomain": "prose",
+      "meaningVi": "ASCII hóa (rút gọn văn bản Latinh mở rộng về các ký tự thuộc bộ mã ASCII)",
+      "definitionEn": "To reduce extended Latin text to characters of the ASCII character set.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "tech_leak_in_literature"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:f83b9ce7844d1656",
+      "headword": "astroscope",
+      "pos": "noun",
+      "domain": "literature",
+      "subdomain": "literary_terminology",
+      "meaningVi": "kính thiên văn công suất lớn đủ quan sát các thiên thể",
+      "definitionEn": "A telescope powerful enough to see astronomical bodies.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "astronomy_term_in_literature"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:88fc41061a40fcad",
+      "headword": "-er",
+      "pos": "suffix",
+      "domain": "journalism_media",
+      "subdomain": "publishing",
+      "meaningVi": "(hậu tố) -er: con, người trẻ hơn (gắn vào tên gọi, thường vào một âm tiết của tên riêng)",
+      "definitionEn": "Junior, child, younger person. (Attached to a name, usually one syllable of the given name.)",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "general_suffix_in_media"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:47c6793ba2f5aafc",
+      "headword": "-er",
+      "pos": "suffix",
+      "domain": "journalism_media",
+      "subdomain": "media_studies",
+      "meaningVi": "(hậu tố) -er: con, người trẻ hơn (gắn vào tên gọi, thường vào một âm tiết của tên riêng)",
+      "definitionEn": "Junior, child, younger person. (Attached to a name, usually one syllable of the given name.)",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "general_suffix_in_media"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:d1ceadb34b9fb3ac",
+      "headword": "-ette",
+      "pos": "suffix",
+      "domain": "journalism_media",
+      "subdomain": "publishing",
+      "meaningVi": "(hậu tố) -ette: dùng tạo danh từ và tính từ chỉ người, nhất là phụ nữ, có màu tóc được nêu",
+      "definitionEn": "Used to form nouns and adjectives signifying a person, especially a woman, with the specified hair color.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "general_suffix_in_media"
+      ]
+    }
+  ],
+  "lowConfidenceItemsSample": [
+    {
+      "senseId": "6d2_sense:b82ba45f702de8f2",
+      "headword": "2FA",
+      "pos": "abbreviation",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "meaningVi": "xác thực hai yếu tố / 2FA (lưu ý định nghĩa nguồn NIST khớp nhầm với Abstraction - cần kiểm tra)",
+      "definitionEn": "View of an object that focuses on the information relevant to a particular purpose and ignores the remainder of the information.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "NIST upstream def mismatch (Abstraction def attached to 2FA)"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:9b3097a4a80b45bc",
+      "headword": "addressable",
+      "pos": "verb",
+      "domain": "tech_it",
+      "subdomain": "software_engineering",
+      "meaningVi": "có thể xử lý linh hoạt / đặc tả tùy biến theo bối cảnh (addressable trong tuân thủ bảo mật HIPAA)",
+      "definitionEn": "To meet the addressable implementation specifications, a covered entity or business associate must (i) assess whether each implementation sp",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "NIST HIPAA spec verb tagging"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:a329734cd7a459fe",
+      "headword": "partition",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "programming",
+      "meaningVi": "phân vùng (máy tính)",
+      "definitionEn": "A section of a hard disk separately formatted.",
+      "status": "MODEL_TRANSLATED",
+      "qualityScore": 0.78,
+      "reviewReasons": []
+    },
+    {
+      "senseId": "6d2_sense:ac2bec135e6c029b",
+      "headword": "'A' value",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "chemistry",
+      "meaningVi": "giá trị A (tham số ưu tiên cấu dạng xích đạo so với trục của nhóm thế trên vòng cyclohexane)",
+      "definitionEn": "The conformational preference of an equatorial compared to an axial substituent in a monosubstituted cyclohexane. This steric substituent pa",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "IUPAC conformational steric parameter"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:54e2692e38d21261",
+      "headword": "-gonium",
+      "pos": "suffix",
+      "domain": "science_edu",
+      "subdomain": "biology",
+      "meaningVi": "hậu tố chỉ cơ quan sinh sản của một số sinh vật (-gonium)",
+      "definitionEn": "A reproductive structure of some organisms",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "biology suffix"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:ab606b77413ba33a",
+      "headword": "-gonium",
+      "pos": "suffix",
+      "domain": "science_edu",
+      "subdomain": "biology",
+      "meaningVi": "hậu tố chỉ tế bào non phát triển thành tế bào sinh sản (-gonium)",
+      "definitionEn": "An immature cell that will develop into a reproductive one",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "biology suffix"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:fd465b783e160c88",
+      "headword": "-or",
+      "pos": "suffix",
+      "domain": "science_edu",
+      "subdomain": "physics",
+      "meaningVi": "hậu tố chỉ thành phần mạch hoặc linh kiện tương ứng với đại lượng mở rộng đuôi -ance (-or)",
+      "definitionEn": "Appended to the names of members of classes of components, especially those that have an extensive property name of the same root suffixed w",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "physics suffix"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:fb8f2b99dbd89f27",
+      "headword": "-ose",
+      "pos": "suffix",
+      "domain": "science_edu",
+      "subdomain": "biology",
+      "meaningVi": "hậu tố động từ biểu thị việc trải qua quá trình bệnh lý hoặc sinh học bắt nguồn từ danh từ đuôi -osis",
+      "definitionEn": "Occurs in some verbs derived from nouns in -osis, with an inchoative meaning \"to undergo [a process]\".",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "biology verb suffix"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:7405640bb2939f6f",
+      "headword": "abactinal",
+      "pos": "adjective",
+      "domain": "science_edu",
+      "subdomain": "biology",
+      "meaningVi": "(thuộc) phần mặt lưng không mang chân ống chứa tấm sàng ở động vật da gai",
+      "definitionEn": "Pertaining specifically to the echinoderm body, that part not bearing tube feet, in which appears the madreporite.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "echinoderm anatomy"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:31faa969eefd0133",
+      "headword": "abeo-",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "chemistry",
+      "meaningVi": "tiền tố abeo- (chỉ sự dịch chuyển một đầu liên kết khung sang vị trí khác kèm chuyển dịch nguyên tử hydro bù trừ)",
+      "definitionEn": "Bond migration, i.e. the formal transfer of one end of a skeletal bond to another position, with a compensating transfer of a hydrogen atom,",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "IUPAC nomenclature prefix"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:9102098e2d323311",
+      "headword": "absolute photopeak efficiency",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "chemistry",
+      "meaningVi": "hiệu suất đỉnh quang điện tuyệt đối (hiệu suất đếm của phổ kế tia gamma khi chỉ xét các sự kiện ghi nhận tại đỉnh quang điện)",
+      "definitionEn": "Of a γ-ray spectrometer, the counting efficiency when only the events recorded in the photopeak are considered.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "nuclear spectroscopy"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:0f552509b244bd39",
+      "headword": "absorptivity",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "chemistry",
+      "meaningVi": "độ hấp thụ đơn vị chiều dài / hệ số hấp thụ (hệ số hấp thụ chia cho chiều dài đường quang)",
+      "definitionEn": "Absorptance divided by the optical path length. For very low attenuance it approximates the absorption coefficient [within the approximation",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "IUPAC deprecated term note"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:ae2905ffdde0ae6e",
+      "headword": "abundance sensitivity",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "chemistry",
+      "meaningVi": "độ nhạy khối lượng lân cận / độ nhạy phong độ (tỉ số dòng ion cực đại tại khối lượng m với dòng ion nhiễu ở khối lượng m±1)",
+      "definitionEn": "The ratio of the maximum ion current recorded at a mass m to the ion current arising from the same species recorded at an adjacent mass (m\\\\",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "mass spectrometry"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:ff9a960c2143702b",
+      "headword": "acceptor number",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "chemistry",
+      "meaningVi": "chỉ số nhận electron / số acceptor (thước đo định lượng tính axit Lewis của dung môi)",
+      "definitionEn": "A quantitative measure of Lewis acidity.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "IUPAC physical organic chemistry"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:0b31a23abfc6ae6e",
+      "headword": "accommodation coefficient",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "chemistry",
+      "meaningVi": "hệ số bắt giữ va chạm (tỉ lệ phân tử/nguyên tử va chạm vào hạt khí dung hoặc giọt mây bị giữ lại thay vì phản xạ)",
+      "definitionEn": "A measure of the efficiency of capture of molecules or atoms which collide with aerosol particles, cloud droplets, etc. The accommodation co",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "atmospheric chemistry"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:4b2e3a40c1f7923c",
+      "headword": "accumulator",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "educational_terminology",
+      "meaningVi": "người học song bằng đồng thời (người theo học hai bằng đại học/sau đại học cùng lúc để rút ngắn thời gian)",
+      "definitionEn": "One who takes two higher degrees simultaneously, to reduce their length of study.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "academic jargon"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:287bd297306efb2d",
+      "headword": "aci-nitro compounds",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "chemistry",
+      "meaningVi": "hợp chất aci-nitro (tên nhóm cũ cho axit hydrocarbylideneazinic R2C=N+(O-)OH)",
+      "definitionEn": "A class name for hydrocarbylideneazinic acids, $\\\\ce{R2C=N^{+}(-O^{−})OH}$. The use of aci-nitro as a prefix in systematic nomenclature to n",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "IUPAC organic chemistry"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:c5060a74afabeb7b",
+      "headword": "additive name",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "chemistry",
+      "meaningVi": "tên cộng hợp (cách gọi tên ghép các thành phần của hợp chất mà không làm mất nguyên tử nào)",
+      "definitionEn": "The formal assembly of names for the components of a compound without loss of atoms or groups of atoms from any componentThe addition or att",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "IUPAC nomenclature"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:49aa85654505dd92",
+      "headword": "adenine",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "biology",
+      "meaningVi": "adenin",
+      "definitionEn": "A base, C₅H₅N₅, found in certain glands and tissues, which pairs with thymine in DNA and uracil in RNA.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.6,
+      "reviewReasons": [
+        "high_risk_domain_medium_or_low_confidence"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:2ec12c55829f8e99",
+      "headword": "adjacent re-entry model",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "chemistry",
+      "meaningVi": "mô hình gập mạch lân cận (mô hình kết tinh polymer trong đó các nếp gấp mạch nối đều đặn các đoạn mạch cạnh nhau)",
+      "definitionEn": "A model of crystallinity in which chain folds regularly connect adjacent stems.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "polymer chemistry"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:0167a81f9ad73df4",
+      "headword": "after mass analysis",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "chemistry",
+      "meaningVi": "tổng dòng ion sau phân tích khối lượng (tổng mọi dòng ion riêng rẽ đóng góp vào phổ khối)",
+      "definitionEn": "The sum of all the separate ion currents carried by the different ions contributing to the spectrum.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "mass spectrometry IUPAC"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:461b938f6070fcba",
+      "headword": "agostic",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "chemistry",
+      "meaningVi": "tương tác agostic (tương tác trong đó nguyên tử hydro liên kết đồng thời với cả nguyên tử cacbon và tâm kim loại chuyển tiếp)",
+      "definitionEn": "The term designates structures in which a hydrogen atom is bonded to both a carbon atom and a metal atom. The term is also used to character",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "organometallic chemistry"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:33322f0a42334025",
+      "headword": "Aitken particles",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "chemistry",
+      "meaningVi": "hạt Aitken (các hạt khí dung có đường kính nhỏ hơn 0,1 micromet chiếm số lượng nhiều nhất trong khí quyển)",
+      "definitionEn": "Aerosol particles below 0.1\\\\ \\\\unicode[Times]{x3BC}\\\\rm{m} in diameter. These generally are the most numerous among all particles in the ai",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "atmospheric aerosol chemistry"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:dd60145756a6cc6f",
+      "headword": "aldoketoses",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "chemistry",
+      "meaningVi": "aldoketose (tên đồng nghĩa ít dùng hơn của ketoaldose)",
+      "definitionEn": "A now less preferred synonym for ketoaldoses.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "IUPAC carbohydrate term"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:db4446582c3d047c",
+      "headword": "alimurgy",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "biology",
+      "meaningVi": "ngành nghiên cứu thực vật hoang dã ăn được (nghiên cứu cây dại làm thực phẩm đặc biệt trong thời kỳ khan hiếm lương thực)",
+      "definitionEn": "The study of wild edible plants for use as food, especially in times of famine or food scarcity.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "specialized botany term"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:e7153ba123b67ad4",
+      "headword": "alkylenes",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "chemistry",
+      "meaningVi": "ankylen (thuật ngữ cũ không khuyến nghị chỉ anken hoặc nhóm alkanediyl)",
+      "definitionEn": "An old term, which is not recommended, for alkenes, especially those of low molecular weight.An old term for alkanediyl groups commonly but ",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "IUPAC deprecated term"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:aa9b8957c50f1cba",
+      "headword": "alkylidynes",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "chemistry",
+      "meaningVi": "ankylidyn (tiểu phân cacben/cacbyn chứa nguyên tử cacbon hóa trị một)",
+      "definitionEn": "Carbenes $\\\\ce{R2C…}$ containing a univalent carbon atom, atom, e.g. $\\\\ce{CH3CH2C…}$ propylidyne",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "IUPAC reactive intermediate"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:35894a75de9fb69e",
+      "headword": "allo-",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "chemistry",
+      "meaningVi": "tiền tố allo- (tiền tố danh pháp cũ dùng phân biệt đồng phân không đối quang thứ hai của axit amin có hai tâm bất đối)",
+      "definitionEn": "Amino acids with two chiral centres were named in the past by allotting a name to the first diastereoisomer to be discovered. The second dia",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "IUPAC amino acid nomenclature"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:dcba9f51657026b0",
+      "headword": "ambident",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "chemistry",
+      "meaningVi": "tiểu phân lưỡng tâm phản ứng (tiểu phân có hai tâm phản ứng phân biệt tương tác mạnh có thể tạo liên kết tại một trong hai vị trí)",
+      "definitionEn": "A description applied to a chemical species whose molecular entities each possess two alternative and strongly interacting distinguishable r",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "organic chemistry"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:b50efbc2ed0f5016",
+      "headword": "ambo",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "chemistry",
+      "meaningVi": "tiền tố ambo- (ký hiệu phân tử có hai tâm bất đối trở lên tồn tại ở dạng hỗn hợp hai đồng phân raxemic không xác định tỉ lệ)",
+      "definitionEn": "A prefix used to indicate that a molecule with two (or more) chiral elements is present as a mixture of the two racemic diastereoisomers in ",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "IUPAC stereochemistry"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:1dd52228260c8f3f",
+      "headword": "amine imides",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "chemistry",
+      "meaningVi": "imin amin / amin imit (hợp chất lưỡng cực 1,2 tạo thành từ amin bậc ba gắn với nitren)",
+      "definitionEn": "Compounds formally derived from the attachment of an amine $\\\\ce{R3N}$ to a nitrene $\\\\ce{RN{:}}$. The structure $\\\\ce{R3N^{+}-N−R}$ express",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "IUPAC nomenclature"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:a9070830c2af91e1",
+      "headword": "amphigastrium",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "biology",
+      "meaningVi": "lá bụng nhỏ (lá vảy nhỏ nằm ở mặt dưới thân của một số loài rêu tản)",
+      "definitionEn": "A small scale-like leaf on the underside of stems of certain liverworts.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "bryophyte botany"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:c2f376f2c826c7d7",
+      "headword": "analogue metabolism",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "chemistry",
+      "meaningVi": "chuyển hóa đồng chất tương đồng (quá trình phân hủy sinh học chất khó phân hủy khi có mặt chất tương tự về cấu trúc cảm ứng enzyme)",
+      "definitionEn": "Process by which a normally non-biodegradable compound is biodegraded in the presence of a structurally similar compound which can induce th",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "environmental biochemistry"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:b1b57b88028901bd",
+      "headword": "anastate",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "biology",
+      "meaningVi": "chất tạo thành đồng hóa (chất sinh ra trong tế bào chế tiết qua quá trình đồng hóa tạo nguyên sinh chất)",
+      "definitionEn": "One of a series of substances formed, in secreting cells, by constructive or anabolic processes, in the production of protoplasm.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "archaic cell biology"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:1ae0c41f67c18e44",
+      "headword": "animalcule",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "biology",
+      "meaningVi": "vi sinh vật thủy sinh cổ điển / động vật cực nhỏ (sinh vật thủy sinh hiển vi như động vật nguyên sinh và luân trùng)",
+      "definitionEn": "A microscopic aquatic animal, including protozoa and rotifers.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "historical biology term"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:991416a45c4cbece",
+      "headword": "apotome",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "biology",
+      "meaningVi": "đốt tách biệt của côn trùng (phần thân côn trùng phân tách với các phần khác bởi chỗ thắt hẹp)",
+      "definitionEn": "A distinct division of an insect which is divided from the other divisions by a pinch point.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "entomology"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:4bcb36cd97b4b826",
+      "headword": "arch",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "physics",
+      "meaningVi": "kiến trúc (viết tắt của architecture; kiến trúc máy tính hoặc kiến trúc tập lệnh)",
+      "definitionEn": "An architecture; a computer architecture or instruction set architecture.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "abbreviation in physics/computing"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:4428a8d143935aa5",
+      "headword": "arrow",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "biology",
+      "meaningVi": "cụm hoa cờ mía (cụm hoa ở ngọn cây mía trưởng thành)",
+      "definitionEn": "The inflorescence or tassel of a mature sugar cane plant.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "botany specialized sense"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:c2f82357ea5d7d6c",
+      "headword": "ascendancy",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "biology",
+      "meaningVi": "năng lực tự duy trì hệ sinh thái (đại lượng định lượng phản ánh khả năng của mạng lưới dinh dưỡng chống chịu nhiễu động)",
+      "definitionEn": "A quantitative attribute of an ecosystem, defined as a function of the ecosystem's trophic network, and intended to indicate its ability to ",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "systems ecology"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:4fff4ae48e095c7f",
+      "headword": "autonym",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "biology",
+      "meaningVi": "tên tự danh (tên phân loại dưới loài lặp lại tính ngữ định danh loài)",
+      "definitionEn": "An infraspecific name in which the specific epithet is repeated.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "botanical/zoological nomenclature"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:8a2fcf101cbe15b4",
+      "headword": "bacterial",
+      "pos": "adjective",
+      "domain": "science_edu",
+      "subdomain": "biology",
+      "meaningVi": "vi khuẩn; do vi khuẩn",
+      "definitionEn": "Of, relating to, or caused by bacteria.",
+      "status": "MODEL_TRANSLATED",
+      "qualityScore": 0.78,
+      "reviewReasons": []
+    },
+    {
+      "senseId": "6d2_sense:a56af99ab38b2986",
+      "headword": "bacule",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "biology",
+      "meaningVi": "que nhỏ bề mặt hạt phấn (cấu trúc dạng que trên bề mặt một số loại hạt phấn)",
+      "definitionEn": "A rod-like element on the surface of some pollen.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "palynology"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:90570382dfe1f26c",
+      "headword": "basihyal",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "biology",
+      "meaningVi": "xương móng nền (một trong hai xương nhỏ tạo nên phần thân của cung móng)",
+      "definitionEn": "Either of two small bones that form the body of the inverted hyoid arch.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "comparative anatomy"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:69a29430a2bfacc9",
+      "headword": "bayhead",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "biology",
+      "meaningVi": "vùng đầm lầy cây nguyệt quế (sinh cảnh đầm lầy ưu thế bởi cây họ nguyệt quế)",
+      "definitionEn": "A swamp habitat dominated by bay laurels.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "ecology regional term"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:8aff24e9c990b937",
+      "headword": "bicycle",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "biology",
+      "meaningVi": "chu trình kép liên kết (hai chu trình chuyển hóa kết nối với nhau)",
+      "definitionEn": "Two interconnected metabolic cycles.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "biochemistry specialized sense"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:ed30afc62b652d28",
+      "headword": "Bigfoot",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "biology",
+      "meaningVi": "người tuyết Bigfoot (cá thể sinh vật bí ẩn thuộc loại này)",
+      "definitionEn": "An individual creature of this type.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "cryptozoology/Wiktionary tag"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:383640778dbe017f",
+      "headword": "binary",
+      "pos": "adjective",
+      "domain": "science_edu",
+      "subdomain": "biology",
+      "meaningVi": "nhị nguyên giới (liên quan đến bản dạng giới nhị phân nam hoặc nữ)",
+      "definitionEn": "Having or pertaining to a gender identity represented by the gender binary; either male or female.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "biology/gender sense"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:92b8641f51e515b3",
+      "headword": "bioplastic",
+      "pos": "adjective",
+      "domain": "science_edu",
+      "subdomain": "biology",
+      "meaningVi": "thuộc nguyên sinh chất tạo hình / bioplast (liên quan đến bioplast và bioplasm)",
+      "definitionEn": "Of or relating to bioplasts and bioplasm.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "historical cytology"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:1dbebb65760fa70b",
+      "headword": "black",
+      "pos": "adjective",
+      "domain": "science_edu",
+      "subdomain": "biology",
+      "meaningVi": "màu sẫm / đen (chỉ màu lông/da sẫm hơn so với loài khác cùng tên gốc)",
+      "definitionEn": "Dark in comparison to another species with the same base name.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "taxonomy modifier"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:b9ddcaf629477c8d",
+      "headword": "bothrenchyma",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "biology",
+      "meaningVi": "mạch gỗ có lỗ chấm (các ống dẫn có chấm hoặc rỗ tạo lỗ xốp trong nhiều loại gỗ)",
+      "definitionEn": "Dotted or pitted ducts or vessels forming the pores seen in many kinds of wood.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "plant anatomy"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:624fea5dd198c3ad",
+      "headword": "bucket list",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "academic_research",
+      "meaningVi": "danh sách xô / cấu trúc dữ liệu bucket list (cấu trúc chứa các ngăn băm dùng trong thuật toán băm)",
+      "definitionEn": "A data structure containing buckets used in a hashing algorithm.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "CS/academic_research cross-domain"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:89f88e68e7dfbd89",
+      "headword": "bulla",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "biology",
+      "meaningVi": "bóng xương / hốc xương rỗng (cấu trúc rỗng trên xương như bóng nhĩ)",
+      "definitionEn": "Any of several hollow structures as features of bones.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "anatomy"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:0be38ff0fd00ca5f",
+      "headword": "caeoma",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "biology",
+      "meaningVi": "ổ bào tử gỉ không vỏ bao (ổ bào tử của một số nấm gỉ không có màng bao ngoài)",
+      "definitionEn": "An aecium of some rust fungi that has no peridium or outer membrane.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "mycology"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:f11078760db5c996",
+      "headword": "carnification",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "biology",
+      "meaningVi": "sự hóa sợi đặc / nhục hóa mô (biến đổi bệnh lý làm mô trở nên xơ cứng và đặc chắc)",
+      "definitionEn": "A similar pathological transformation to other types of tissue so that it becomes fibrous and dense.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "pathology/biology"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:d23f9e878fc81c39",
+      "headword": "coenobium",
+      "pos": "noun",
+      "domain": "science_edu",
+      "subdomain": "biology",
+      "meaningVi": "quả phân buồng nhỏ (quả của một số loài họ Boraginaceae hay Lamiaceae chia thành các ô nhỏ)",
+      "definitionEn": "A fruit of a plant from either of the families Boraginaceae (the borages) or Lamiaceae which has small loculi or compartments, reminiscent o",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "botany specialized term"
+      ]
+    },
+    {
+      "senseId": "6d2_sense:c5b01f0378ede568",
+      "headword": "competent",
+      "pos": "adjective",
+      "domain": "science_edu",
+      "subdomain": "biology",
+      "meaningVi": "đủ năng lực chức năng / khả biến (hoạt động bình thường hoặc có khả năng tiếp nhận DNA ngoại lai ở tế bào)",
+      "definitionEn": "Functionally in order; functioning adequately.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "biology sense"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:65c079fc4b7cb9ec",
+      "headword": "ablative",
+      "pos": "adjective",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "(tính chất) hy sinh bảo vệ bề mặt, mòn dần hoặc tự phân hủy để bảo vệ vật liệu bên dưới (như sơn chống hà mòn dần hoặc tấm chắn nhiệt tàu vũ trụ)",
+      "definitionEn": "Sacrificial, wearing away or being destroyed in order to protect the underlying material, as in ablative paints used for antifouling, or abl",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_engineering_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:76ae82a1ecf92172",
+      "headword": "abort",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "sự hủy bỏ sớm (nhiệm vụ, hành động hoặc quy trình liên quan đến tên lửa hoặc tàu vũ trụ; phương tiện thực hiện nhiệm vụ đó)",
+      "definitionEn": "An early termination of a mission, action, or procedure in relation to missiles or spacecraft; the craft making such a mission.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_aerospace_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:ae0b2a853a1fb93d",
+      "headword": "abort",
+      "pos": "verb",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "hủy bỏ sớm nhiệm vụ liên quan đến tên lửa hoặc tàu vũ trụ; phá hủy tên lửa hoặc tàu vũ trụ trước thời hạn",
+      "definitionEn": "To terminate a mission involving a missile or rocket; to destroy a missile or rocket prematurely.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_aerospace_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:c64f97cfa795a2dc",
+      "headword": "abreuvoir",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "mạch vữa; khe hở giữa hai viên đá xây để trát vữa lấp đầy",
+      "definitionEn": "The joint or interstice between stones, to be filled with mortar.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_construction_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:a10554a67958a718",
+      "headword": "absorption",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "sự lưu giữ điện năng trong thời gian ngắn sau khi đưa vào chất điện môi",
+      "definitionEn": "The retaining of electrical energy for a short time after it has been introduced to the dielectric.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_physics_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:05802953d1391d8c",
+      "headword": "ac",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "dạng viết thường của AC (dòng điện xoay chiều - alternating current)",
+      "definitionEn": "Alternative letter-case form of AC (\"alternating current\").",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_electrical_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:669cfe01a262dadb",
+      "headword": "ACAS",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "hệ thống tránh va chạm trên không (từ viết tắt của airborne collision avoidance system)",
+      "definitionEn": "Acronym of airborne collision avoidance system.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_aviation_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:e2c6aa13b484b250",
+      "headword": "accumulator",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "bình tích áp hơi nước (bình chứa nước nóng chịu áp suất cao sẵn sàng xả thành hơi nước)",
+      "definitionEn": "A vessel containing pressurized hot water ready for release as steam.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_mechanical_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:c06de88844109306",
+      "headword": "active",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "linh kiện chủ động (bất kỳ thành phần nào không phải thụ động trong kỹ thuật)",
+      "definitionEn": "Any component that is not passive. See Passivity (engineering).",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_electronics_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:2627523a5b9e3b5b",
+      "headword": "adjunct",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "ngũ cốc phụ gia chưa nảy mầm (nguyên liệu bổ sung cùng mạch nha chính trong nấu bia)",
+      "definitionEn": "An unmalted grain or grain product that supplements the main mash ingredient.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_brewing_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:6431e730b7014caa",
+      "headword": "aerial",
+      "pos": "adjective",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "trên không; thuộc về máy bay hoặc thực hiện bằng phương tiện hàng không",
+      "definitionEn": "Pertaining to a vehicle which travels through the air; airborne; relating to or conducted by means of aircraft.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_aviation_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:8fe2a5acff0f18e8",
+      "headword": "ag",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "dạng rút gọn của aggregate (cốt liệu đá nhỏ trộn vào bê tông)",
+      "definitionEn": "Clipping of aggregate (\"small rocks mixed into concrete\").",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_construction_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:6fb46c7324c151b6",
+      "headword": "against the grain",
+      "pos": "phrase",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "ngược thớ gỗ (gây xước xơ bề mặt hoặc làm mẻ dăm gỗ phía trước lưỡi cắt)",
+      "definitionEn": "Preventing a smooth, level surface from being formed by raising the nap of the wood or causing larger splinters to form ahead of the cutting",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_woodworking_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:0e4c0ceee726f333",
+      "headword": "aggregate",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "đá dăm, xỉ nghiền hoặc sỏi sông dùng phủ bề mặt hệ thống mái phẳng chống thấm nhiều lớp",
+      "definitionEn": "Crushed stone, crushed slag or water-worn gravel used for surfacing a built-up roof system.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_construction_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:a838859934a773a3",
+      "headword": "alligator",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "máy kẹp hàm cá sấu (một trong nhiều loại máy có hàm kẹp khỏe với một hàm mở giống hàm cá sấu)",
+      "definitionEn": "Any of various machines with strong jaws, one of which opens like the movable jaw of an alligator.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_machinery_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:f226967d5662295b",
+      "headword": "AMPS",
+      "pos": "proper_noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "hệ thống điện thoại di động tiên tiến / tương tự của Mỹ (viết tắt của Advanced/American/Analog Mobile Phone System)",
+      "definitionEn": "Advanced Mobile Phone System, American Mobile Phone System, Analog Mobile Phone System.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_telecom_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:fab7d38d7e9ee92f",
+      "headword": "analog-to-digital converter",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "bộ chuyển đổi tín hiệu tương tự sang số (ADC)",
+      "definitionEn": "A device that converts an infinite resolution analog signal to a finite resolution digital signal.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_electronics_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:cce2afdfe9e6cf41",
+      "headword": "apex",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "đỉnh cao nhất; phần chóp nhọn hoặc bộ phận cao nhất của một sự vật",
+      "definitionEn": "The highest or the greatest part of something, especially forming a point.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "general_sense_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:9ff4c68115fe2662",
+      "headword": "approach",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "đường tiếp cận hạ cánh (hướng và quỹ đạo máy bay tiến vào hạ cánh tại sân bay)",
+      "definitionEn": "The way an aircraft comes in to land at an airport.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_aviation_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:a1a6b1ad4d74b3d5",
+      "headword": "apron",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "sân đỗ / bề mặt cứng tiếp giáp công trình hoặc khu vực (như sân đỗ máy bay)",
+      "definitionEn": "A hard surface bordering a structure or area.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_construction_aviation_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:eeb075aee2ce4c42",
+      "headword": "arch",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "kiến trúc máy tính hoặc kiến trúc tập lệnh (viết tắt của architecture)",
+      "definitionEn": "An architecture; a computer architecture or instruction set architecture.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_computing_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:d893570722610c80",
+      "headword": "balk",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "dải đất bờ chưa cày (dải đất hẹp nhô lên giữa các luống trong hệ thống canh tác ruộng mở)",
+      "definitionEn": "An uncultivated ridge formed in the open field system, caused by the action of ploughing.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_agriculture_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:b73898be4f55da81",
+      "headword": "balloon",
+      "pos": "verb",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "(máy bay) nhấp nhô lên xuống thất thường",
+      "definitionEn": "Of an aircraft: to plunge alternately up and down.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_aviation_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:3cac4167213b03a4",
+      "headword": "banjo",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "xẻng mũi tròn của thợ mỏ",
+      "definitionEn": "A miner's round-nosed shovel.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_mining_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:be726439b4326a5b",
+      "headword": "bank",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "độ nghiêng cánh của máy bay, đặc biệt khi bay vòng",
+      "definitionEn": "The incline of an aircraft, especially during a turn.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_aviation_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:4a2de593a8b4154d",
+      "headword": "bank",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "gương lò than nơi thợ mỏ đang khai thác",
+      "definitionEn": "The face of the coal at which miners are working.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_mining_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:762d5a94d09d7ac0",
+      "headword": "bank",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "vỉa quặng hoặc vỉa than được khai thác lộ thiên trên mực nước",
+      "definitionEn": "A deposit of ore or coal, worked by excavations above water level.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_mining_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:3dc3761bdc03c5a4",
+      "headword": "bank",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "mặt bằng miệng giếng mỏ",
+      "definitionEn": "The ground at the top of a shaft.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_mining_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:8c137c832bc1151c",
+      "headword": "bar",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "vạch biểu thị mức độ (như vạch sóng không dây hoặc mức pin còn lại)",
+      "definitionEn": "One of an array of bar-shaped symbols that display the level of something, such as wireless signal strength or battery life remaining.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_ui_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:afa49444f998cfd8",
+      "headword": "bar",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "cần khoan hoặc que đầm thuốc nổ",
+      "definitionEn": "A drilling or tamping rod.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_mining_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:11884e38738e2b9a",
+      "headword": "bar",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "mạch đá hoặc mạch xâm nhập cắt ngang thân quặng",
+      "definitionEn": "A vein or dike crossing a lode.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_geology_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:cc9694577e6cf15d",
+      "headword": "barrow",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "bãi thải đất đá (đống đất đá phế thải từ khai thác mỏ)",
+      "definitionEn": "A heap of rubbish, attle, or other such refuse.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_mining_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:bb8ad3cc0c60664d",
+      "headword": "bat",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "đá phiến sét hoặc đá phiến bitum",
+      "definitionEn": "Shale or bituminous shale.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_geology_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:4ffaeb8a8b7c3920",
+      "headword": "batsman",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "sĩ quan ra hiệu hạ cánh trên tàu sân bay dùng cặp vợt cầm tay",
+      "definitionEn": "An officer who used a pair of hand-held bats to signal to aircraft as they came in to land on the flight deck.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_aviation_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:e4ee9fb0c1c5698b",
+      "headword": "battle",
+      "pos": "adjective",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "(cỏ hoặc đồng cỏ) giàu dinh dưỡng cho gia súc, giúp vỗ béo vật nuôi",
+      "definitionEn": "Of grass or pasture: nutritious to cattle or sheep; fattening, nourishing.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_agriculture_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:cba8acca9b90a00c",
+      "headword": "battle",
+      "pos": "adjective",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "(đất đai) phì nhiêu, màu mỡ, sinh lợi",
+      "definitionEn": "Of land (originally pastureland) or soil: fertile, fruitful.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_agriculture_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:6783168160bc5665",
+      "headword": "battle",
+      "pos": "verb",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "nuôi dưỡng, vỗ béo (người hoặc vật nuôi)",
+      "definitionEn": "To feed or nourish (someone or something).",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_agriculture_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:9e58373d01f84b25",
+      "headword": "battle",
+      "pos": "verb",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "làm cho đất đai trở nên phì nhiêu, màu mỡ",
+      "definitionEn": "To render (land, soil, etc.) fertile or fruitful.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_agriculture_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:dc52a19a7d7f6eaa",
+      "headword": "bead",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "đường gờ trang trí lồi hình bán nguyệt bào trên cạnh gỗ",
+      "definitionEn": "A decorative, convex, rounded profile (often a half-circle) cut into an edge or surface of wood, typically defined by a narrow, deep channel",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_woodworking_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:5eeefa598412fef0",
+      "headword": "beard",
+      "pos": "verb",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "(ong) tụ tập thành chùm giống bộ râu",
+      "definitionEn": "Of bees, to accumulate together in a beard-like shape.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_apiculture_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:56f455c909d49945",
+      "headword": "beater",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "lược dập sợi ngang trên khung cửi dệt vải",
+      "definitionEn": "A weaving tool designed to push the weft yarn securely into place. It contains the comb-like insert reed and is sometimes a part of the loom",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_textiles_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:d2ef8b8a222b66e0",
+      "headword": "bend",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "lớp đất sét cứng nén chặt",
+      "definitionEn": "Hard, indurated clay; bind.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_geology_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:f00461def9a719b8",
+      "headword": "bent",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "khung ngang chịu lực của kết cấu khung công trình",
+      "definitionEn": "A transverse frame of a framed structure; a subunit of framing.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_construction_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:48440133b23aa7e8",
+      "headword": "beta",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "chế độ beta (dải công suất động cơ máy bay trong đó góc bước cánh quạt được điều khiển trực tiếp qua cần ga để tạo lực cản lớn giúp giảm tốc nhanh)",
+      "definitionEn": "The range of engine power settings in which the blade pitch angle of a constant-speed propeller is controlled directly by the angle of the e",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_aviation_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:3239c3814a01c644",
+      "headword": "bias",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "đường canh xéo (đường chéo giữa sợi dọc và sợi ngang trong vải dệt)",
+      "definitionEn": "The diagonal line between warp and weft in a woven fabric.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_textiles_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:d0a25291d619b9c0",
+      "headword": "bias",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "miếng vải cắt xéo hình nêm chiết eo trang phục",
+      "definitionEn": "A wedge-shaped piece of cloth taken out of a garment (such as the waist of a dress) to diminish its circumference.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_tailoring_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:83e6a7d0c75cfdca",
+      "headword": "bias",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "điện áp hoặc dòng điện phân cực đặt vào linh kiện điện tử như transistor để đưa điểm làm việc vào vùng mong muốn",
+      "definitionEn": "A voltage or current applied to an electronic device, such as a transistor electrode, to move its operating point to a desired part of its t",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_electronics_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:e9b2f11cffca2414",
+      "headword": "blabbermouth",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "loại vòi phun bọt chữa cháy dùng tại sân bay",
+      "definitionEn": "A kind of foam-dispensing nozzle used in firefighting at airports.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "off_domain_aviation_in_business_admin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:0d8c03082b8e7c3e",
+      "headword": "downmarket",
+      "pos": "adjective",
+      "domain": "business_econ",
+      "subdomain": "economics",
+      "meaningVi": "bình dân (dành cho người thu nhập thấp)",
+      "definitionEn": "Designed for low-income consumers.",
+      "status": "MODEL_TRANSLATED",
+      "qualityScore": 0.78,
+      "reviewReasons": []
+    },
+    {
+      "senseId": "6d3_sense:e20fd3ce8c27e671",
+      "headword": "ROM",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "business_administration",
+      "meaningVi": "ROM; bộ nhớ chỉ đọc",
+      "definitionEn": "Acronym of read-only memory.",
+      "status": "MODEL_TRANSLATED",
+      "qualityScore": 0.78,
+      "reviewReasons": []
+    },
+    {
+      "senseId": "6d3_sense:8cda41ccd96648f7",
+      "headword": "venture capitalism",
+      "pos": "noun",
+      "domain": "business_econ",
+      "subdomain": "entrepreneurship",
+      "meaningVi": "chủ nghĩa tư bản đầu tư mạo hiểm",
+      "definitionEn": "A form of capitalism which invests in innovative enterprises, particularly high technology, and where both the risks and the potential profi",
+      "status": "MODEL_TRANSLATED",
+      "qualityScore": 0.78,
+      "reviewReasons": []
+    },
+    {
+      "senseId": "6d3_sense:3e3336441722241c",
+      "headword": "account rendered",
+      "pos": "noun",
+      "domain": "finance_banking",
+      "subdomain": "accounting",
+      "meaningVi": "bảng kê tài khoản đã quyết toán / công nợ đã xuất trình",
+      "definitionEn": "(accounting, usually in the plural)",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "incomplete upstream gloss"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:7cf7b5668f3ac8d9",
+      "headword": "accumulator",
+      "pos": "noun",
+      "domain": "finance_banking",
+      "subdomain": "financial_markets",
+      "meaningVi": "hợp đồng tích lũy chứng khoán (accumulator - công cụ phái sinh cam kết mua/bán cổ phiếu định kỳ tại giá thực hiện cố định)",
+      "definitionEn": "A derivative contract under which the seller commits to sell shares of an underlying security at a certain strike price, which the buyer is ",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "structured derivative product"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:88497be5d355320f",
+      "headword": "accumulator",
+      "pos": "noun",
+      "domain": "finance_banking",
+      "subdomain": "financial_markets",
+      "meaningVi": "hợp đồng giao nhận tích lũy có ngưỡng hủy (knock-out accumulator)",
+      "definitionEn": "A contract in which the seller agrees to deliver a specified quantity of a commodity or other asset to the buyer at a pre-determined price o",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "structured derivative product"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:55c4426cdb77945f",
+      "headword": "Active Fund",
+      "pos": "noun",
+      "domain": "finance_banking",
+      "subdomain": "investment",
+      "meaningVi": "quỹ chủ động giao dịch hoán đổi lớn (quỹ tư nhân thực hiện từ 200 giao dịch hoán đổi/tháng theo định nghĩa SEC/CFTC)",
+      "definitionEn": "A private fund as defined in section 202(a) of the Investment Advisers Act of 1940, that is not a third-party subaccount and that executes 2",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "US regulatory definition"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:c2217bec5f1c1875",
+      "headword": "Anexos 13D y 13G",
+      "pos": "noun",
+      "domain": "finance_banking",
+      "subdomain": "financial_markets",
+      "meaningVi": "mẫu báo cáo sở hữu cổ đông lớn 13D và 13G nộp cho SEC (tài liệu tiếng Tây Ban Nha về ngưỡng sở hữu trên 5%)",
+      "definitionEn": "Los Anexos 13D y 13G comúnmente se denominan \"informes de beneficiarios activos.\" El término \"beneficiario activo\" se define bajo las reglas",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "Spanish source title in SEC glossary"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:231f0c85c21f7869",
+      "headword": "creditworthy",
+      "pos": "adjective",
+      "domain": "finance_banking",
+      "subdomain": "corporate_finance",
+      "meaningVi": "có uy tín tín dụng",
+      "definitionEn": "Having an acceptable credit rating.",
+      "status": "MODEL_TRANSLATED",
+      "qualityScore": 0.78,
+      "reviewReasons": []
+    },
+    {
+      "senseId": "6d3_sense:63b7fb3a66842501",
+      "headword": "demand deposit",
+      "pos": "noun",
+      "domain": "finance_banking",
+      "subdomain": "banking",
+      "meaningVi": "tiền gửi không kỳ hạn",
+      "definitionEn": "A bank deposit that may be withdrawn without notice.",
+      "status": "MODEL_TRANSLATED",
+      "qualityScore": 0.78,
+      "reviewReasons": []
+    },
+    {
+      "senseId": "6d3_sense:0f48bec5b8d6e6c8",
+      "headword": "downtick",
+      "pos": "noun",
+      "domain": "finance_banking",
+      "subdomain": "financial_markets",
+      "meaningVi": "(chứng khoán) giao dịch giá thấp hơn",
+      "definitionEn": "A stock market transaction or quote at a price below a preceding one.",
+      "status": "MODEL_TRANSLATED",
+      "qualityScore": 0.78,
+      "reviewReasons": []
+    },
+    {
+      "senseId": "6d3_sense:85c4aaa71e5c7154",
+      "headword": "additional Variable",
+      "pos": "noun",
+      "domain": "marketing_ecom",
+      "subdomain": "ecommerce",
+      "meaningVi": "biến số bổ sung (thành phần hướng dẫn bổ sung kèm theo như thứ tự, số lần lặp hay tiến độ)",
+      "definitionEn": "Any additional component of the exercise prescription that may need to be articulated to the patient. This may include the order of exercise",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "schema.org mixed health property"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:877172b75638f628",
+      "headword": "Anatomical System",
+      "pos": "noun",
+      "domain": "marketing_ecom",
+      "subdomain": "ecommerce",
+      "meaningVi": "hệ cơ quan giải phẫu (nhóm cấu trúc giải phẫu phối hợp thực hiện một chức năng sinh học)",
+      "definitionEn": "An anatomical system is a group of anatomical structures that work together to perform a certain task. Anatomical systems, such as organ sys",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "schema.org medical entity in ecom"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:c017322f638d6a9b",
+      "headword": "Audiology",
+      "pos": "noun",
+      "domain": "marketing_ecom",
+      "subdomain": "ecommerce",
+      "meaningVi": "thính học (chuyên ngành y khoa chẩn đoán và điều trị không phẫu thuật các rối loạn thính giác và thăng bằng)",
+      "definitionEn": "A specific branch of medical science concerned with the diagnosis, management, and non-surgical treatment of hearing, balance, and related a",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "schema.org health term in ecom"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:86a34a3592ffd7b2",
+      "headword": "available Test",
+      "pos": "noun",
+      "domain": "marketing_ecom",
+      "subdomain": "ecommerce",
+      "meaningVi": "xét nghiệm chẩn đoán cung cấp tại cơ sở (availableTest)",
+      "definitionEn": "A diagnostic test or procedure offered by this lab.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "schema.org lab term in ecom"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:8c2a8cb7f2933130",
+      "headword": "black hat",
+      "pos": "noun",
+      "domain": "marketing_ecom",
+      "subdomain": "seo",
+      "meaningVi": "nhân vật phản diện mũ đen (vai ác trong phim cao bồi hoặc tác phẩm nghệ thuật)",
+      "definitionEn": "A villain in a story, especially in a Western (a film or other work of the Western genre).",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "non-SEO Wiktionary sense in SEO subdomain"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:8dd7e3c37a5b230e",
+      "headword": "copywriter",
+      "pos": "noun",
+      "domain": "marketing_ecom",
+      "subdomain": "digital_marketing",
+      "meaningVi": "người viết quảng cáo",
+      "definitionEn": "A person who writes advertising copy (the text used in advertisements).",
+      "status": "MODEL_TRANSLATED",
+      "qualityScore": 0.78,
+      "reviewReasons": []
+    },
+    {
+      "senseId": "6d3_sense:e57e6d592733581b",
+      "headword": "copywriter",
+      "pos": "noun",
+      "domain": "marketing_ecom",
+      "subdomain": "advertising",
+      "meaningVi": "người viết quảng cáo",
+      "definitionEn": "A person who writes advertising copy (the text used in advertisements).",
+      "status": "MODEL_TRANSLATED",
+      "qualityScore": 0.78,
+      "reviewReasons": []
+    },
+    {
+      "senseId": "6d3_sense:1d9a31ae039743d1",
+      "headword": "-er",
+      "pos": "suffix",
+      "domain": "law",
+      "subdomain": "commercial_law",
+      "meaningVi": "hậu tố tạo danh từ chỉ hành vi pháp lý hoặc hành động từ động từ (-er)",
+      "definitionEn": "Instance of (the verbal action); used to form nouns from verbs.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "legal Old French/English suffix"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:b780d1d40263b841",
+      "headword": "abaction",
+      "pos": "noun",
+      "domain": "law",
+      "subdomain": "commercial_law",
+      "meaningVi": "hành vi xua đuổi hoặc cướp đoạt gia súc bằng vũ lực",
+      "definitionEn": "Carrying away by force, especially of animals.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "archaic criminal/property law"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:05d5f336a8fdbb17",
+      "headword": "abactor",
+      "pos": "noun",
+      "domain": "law",
+      "subdomain": "commercial_law",
+      "meaningVi": "kẻ trộm gia súc thành đàn",
+      "definitionEn": "One who steals and drives away cattle or beasts by herds or droves; a cattle rustler.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "archaic law term"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:e7ecf7d88387327d",
+      "headword": "abator",
+      "pos": "noun",
+      "domain": "law",
+      "subdomain": "commercial_law",
+      "meaningVi": "người xâm chiếm trái phép đất thừa kế trước khi người thừa kế kịp nhận tài sản",
+      "definitionEn": "a person who, without right, enters into a freehold on the death of the last possessor, before the heir or devisee",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "common law property"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:a3d3432d40df1660",
+      "headword": "abigeus",
+      "pos": "noun",
+      "domain": "law",
+      "subdomain": "commercial_law",
+      "meaningVi": "kẻ trộm cắp gia súc số lượng lớn (luật La Mã)",
+      "definitionEn": "A thief who steals livestock in large quantities.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "Roman law"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:c20e0383cadea120",
+      "headword": "abjure",
+      "pos": "verb",
+      "domain": "law",
+      "subdomain": "commercial_law",
+      "meaningVi": "tuyên thệ rời bỏ vương quốc vĩnh viễn (tránh bị xét xử trong thông luật cổ)",
+      "definitionEn": "Especially in abjure the realm: to swear an oath to leave (a place) forever.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "historical common law"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:ac1635de1149f284",
+      "headword": "abridgment",
+      "pos": "noun",
+      "domain": "law",
+      "subdomain": "commercial_law",
+      "meaningVi": "tuyển tập tóm tắt án lệ thời kỳ đầu trước khi có hệ thống báo cáo án lệ hiện đại",
+      "definitionEn": "Any of various brief statements of case law made before modern reporting of legal cases.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "common law history"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:65ebd755342e4fc4",
+      "headword": "absque hoc",
+      "pos": "phrase",
+      "domain": "law",
+      "subdomain": "commercial_law",
+      "meaningVi": "cụm từ phủ định chuyên môn trong bản bào chữa thông luật (\"ngoài điều đó ra thì không...\")",
+      "definitionEn": "The technical words of denial used in denying what has been alleged.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "common law pleading Latin"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:de850e7b403136b4",
+      "headword": "abuse of distress",
+      "pos": "noun",
+      "domain": "law",
+      "subdomain": "commercial_law",
+      "meaningVi": "hành vi lạm dụng tài sản bị kê biên giữ nợ (người giữ tài sản thế chấp sử dụng trái phép động sản đã thu giữ)",
+      "definitionEn": "a wrongful using of an animal or chattel distrained, by the distrainer",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "common law tort"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:97141cda9ab341b5",
+      "headword": "accumulation",
+      "pos": "noun",
+      "domain": "law",
+      "subdomain": "commercial_law",
+      "meaningVi": "sự đồng quy chứng cứ (nhiều căn cứ pháp lý cùng chứng minh cho một sự kiện)",
+      "definitionEn": "The concurrence of several titles to the same proof.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "evidence/civil law"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:3f4c7c056d09de6f",
+      "headword": "acquis",
+      "pos": "noun",
+      "domain": "law",
+      "subdomain": "commercial_law",
+      "meaningVi": "hệ thống pháp luật tích lũy của Liên minh châu Âu (dạng rút gọn của acquis communautaire)",
+      "definitionEn": "Ellipsis of acquis communautaire.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "EU law French loanword"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:47d54d913ea74c05",
+      "headword": "acting",
+      "pos": "noun",
+      "domain": "law",
+      "subdomain": "contract_law",
+      "meaningVi": "hành vi thực hiện của một bên (dùng phân biệt với chứng thư deed và vụ kiện action)",
+      "definitionEn": "Something done by a party-so called to avoid confusion with the legal senses of deed and action.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "legal drafting distinction"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:0950d403048496ae",
+      "headword": "actionable",
+      "pos": "adjective",
+      "domain": "law",
+      "subdomain": "commercial_law",
+      "meaningVi": "có thể kiện; có căn cứ pháp lý",
+      "definitionEn": "Affording grounds for legal action.",
+      "status": "MODEL_TRANSLATED",
+      "qualityScore": 0.78,
+      "reviewReasons": []
+    },
+    {
+      "senseId": "6d3_sense:dc3b5f7b4d56df87",
+      "headword": "admission",
+      "pos": "noun",
+      "domain": "law",
+      "subdomain": "commercial_law",
+      "meaningVi": "sự chuẩn y bổ nhiệm chức sắc giáo hội",
+      "definitionEn": "Declaration of the bishop that he approves of the presentee as a fit person to serve the cure of the church to which he is presented.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "ecclesiastical law"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:b63107f241646e4f",
+      "headword": "admittance",
+      "pos": "noun",
+      "domain": "law",
+      "subdomain": "commercial_law",
+      "meaningVi": "hành vi trao quyền chiếm hữu đất phong copyhold",
+      "definitionEn": "The act of giving possession of a copyhold estate.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "English feudal property law"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:9e81448477bd51f7",
+      "headword": "adulterer",
+      "pos": "noun",
+      "domain": "law",
+      "subdomain": "commercial_law",
+      "meaningVi": "kẻ ngoại tình",
+      "definitionEn": "One who commits adultery.",
+      "status": "MODEL_TRANSLATED",
+      "qualityScore": 0.78,
+      "reviewReasons": []
+    },
+    {
+      "senseId": "6d3_sense:43184a862f2aaa9f",
+      "headword": "aid",
+      "pos": "noun",
+      "domain": "law",
+      "subdomain": "commercial_law",
+      "meaningVi": "khoản cống nạp tài chính thời phong kiến (tiền chư hầu nộp cho lãnh chúa trong dịp đặc biệt)",
+      "definitionEn": "A pecuniary tribute paid by a vassal to his feudal lord on special occasions.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "feudal law history"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:7ef8c1bc65ac88a5",
+      "headword": "aliunde",
+      "pos": "adverb",
+      "domain": "law",
+      "subdomain": "commercial_law",
+      "meaningVi": "từ nguồn ngoài hồ sơ / từ chứng cứ bên ngoài (aliunde)",
+      "definitionEn": "From another source; from elsewhere.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "Latin legal evidence term"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:76884edb5c8925af",
+      "headword": "altercation",
+      "pos": "noun",
+      "domain": "law",
+      "subdomain": "legal_procedure",
+      "meaningVi": "việc thẩm vấn lấy lời khai nhân chứng tại tòa (nghĩa cổ)",
+      "definitionEn": "An act of posing questions to, and obtaining answers from, a witness in a court of law.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "archaic legal sense"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:d6f95adf10b51254",
+      "headword": "amortize",
+      "pos": "verb",
+      "domain": "law",
+      "subdomain": "commercial_law",
+      "meaningVi": "chuyển nhượng tài sản cho pháp nhân bất khả chuyển nhượng (quyền sở hữu vĩnh viễn thời phong kiến)",
+      "definitionEn": "To alienate (property) in mortmain.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "feudal law mortmain"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:cf48b4a9e95864e2",
+      "headword": "ancient",
+      "pos": "noun",
+      "domain": "law",
+      "subdomain": "legal_procedure",
+      "meaningVi": "thành viên cao cấp tại Viện Luật sư Anh (Inns of Court hoặc Chancery)",
+      "definitionEn": "One of the senior members of the Inns of Court or of Chancery.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.72,
+      "reviewReasons": [
+        "UK legal history"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:2541723813e385af",
+      "headword": "articles of incorporation",
+      "pos": "noun",
+      "domain": "law",
+      "subdomain": "corporate_law",
+      "meaningVi": "điều lệ thành lập công ty",
+      "definitionEn": "a legal document that creates a corporation; it is filed with a state by the founders of a corporation and is governed by the laws of the st",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.6,
+      "reviewReasons": [
+        "high_risk_domain_medium_or_low_confidence"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:867d3b523cfd1c4d",
+      "headword": "breach of contract",
+      "pos": "noun",
+      "domain": "law",
+      "subdomain": "contract_law",
+      "meaningVi": "vi phạm hợp đồng",
+      "definitionEn": "a breach of a legal duty; failure to do something that is required in a contract",
+      "status": "MODEL_TRANSLATED",
+      "qualityScore": 0.78,
+      "reviewReasons": []
+    },
+    {
+      "senseId": "6d3_sense:77e228ec20f560fb",
+      "headword": "Capital offense",
+      "pos": "noun",
+      "domain": "law",
+      "subdomain": "legal_procedure",
+      "meaningVi": "tội phạm hình sự; tội có thể bị tử hình",
+      "definitionEn": "A crime punishable by death.",
+      "status": "MODEL_TRANSLATED",
+      "qualityScore": 0.78,
+      "reviewReasons": []
+    },
+    {
+      "senseId": "6d3_sense:085a1c390b472d7b",
+      "headword": "condemn",
+      "pos": "verb",
+      "domain": "law",
+      "subdomain": "commercial_law",
+      "meaningVi": "tuyên bố không thể sử dụng; kết án (tòa nhà)",
+      "definitionEn": "To declare something to be unfit for use, or further use.",
+      "status": "MODEL_TRANSLATED",
+      "qualityScore": 0.78,
+      "reviewReasons": []
+    },
+    {
+      "senseId": "6d3_sense:a7345b9d88561460",
+      "headword": "copyright",
+      "pos": "verb",
+      "domain": "law",
+      "subdomain": "intellectual_property",
+      "meaningVi": "đăng ký bản quyền",
+      "definitionEn": "secure a copyright on a written work",
+      "status": "MODEL_TRANSLATED",
+      "qualityScore": 0.78,
+      "reviewReasons": []
+    },
+    {
+      "senseId": "6d3_sense:bd7ca8d7994bc781",
+      "headword": "decree nisi",
+      "pos": "noun",
+      "domain": "law",
+      "subdomain": "commercial_law",
+      "meaningVi": "lệnh ly hôn tạm thời (sẽ có hiệu lực sau)",
+      "definitionEn": "a decree issued on a first petition for divorce; it becomes absolute at some later date unless cause is shown why it should not.",
+      "status": "HUMAN_REVIEW_REQUIRED",
+      "qualityScore": 0.6,
+      "reviewReasons": [
+        "high_risk_domain_medium_or_low_confidence"
+      ]
+    },
+    {
+      "senseId": "6d3_sense:12ab919ea8f2ebc6",
+      "headword": "fiduciary",
+      "pos": "noun",
+      "domain": "law",
+      "subdomain": "corporate_law",
+      "meaningVi": "người được ủy thác, người quản lý tín thác",
+      "definitionEn": "a person who holds assets in trust for a beneficiary",
+      "status": "MODEL_TRANSLATED",
+      "qualityScore": 0.78,
+      "reviewReasons": []
+    }
+  ],
+  "pendingSample": [
+    {
+      "senseId": "6d2_sense:c88bc03ef3232094",
+      "headword": "AI",
+      "pos": "abbreviation",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "definitionEn": "The use of attributes and methods to uniquely identify an asset."
+    },
+    {
+      "senseId": "6d2_sense:8e8c960e836069b5",
+      "headword": "AI slop",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "ai_ml",
+      "definitionEn": "Output from a generative AI system that favors quantity over quality. For example, a web page with AI slop is filled with cheaply produced, "
+    },
+    {
+      "senseId": "6d2_sense:ea18720873e78bd3",
+      "headword": "AID",
+      "pos": "abbreviation",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "definitionEn": "A globally unique identifier of a card application as defined in ISO/IEC 7816-4."
+    },
+    {
+      "senseId": "6d2_sense:d76ec1a367224a55",
+      "headword": "air gap",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "definitionEn": "An interface between two systems at which (a) they are not connected physically and (b) any logical connection is not automated (i.e., data "
+    },
+    {
+      "senseId": "6d2_sense:5d29b9419658026f",
+      "headword": "air gap",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "computer_networks",
+      "definitionEn": "A network security measure that consists of ensuring that a secure computer network is physically isolated from unsecured networks, such as "
+    },
+    {
+      "senseId": "6d2_sense:f87854500cc4a6fa",
+      "headword": "Air Traffic Organization",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "definitionEn": "Authorization to Operate; One of three possible decisions concerning an issuer made by a Designated Authorizing Official after all assessmen"
+    },
+    {
+      "senseId": "6d2_sense:531fc80435616bcc",
+      "headword": "Airdrop",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "definitionEn": "A distribution of digital tokens to a list of blockchain addresses."
+    },
+    {
+      "senseId": "6d2_sense:68b63fc4f9ecda8e",
+      "headword": "airwall",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "computer_networks",
+      "definitionEn": "The notional part of a network configuration which isolates computers physically from connection to a wider network such as the Internet."
+    },
+    {
+      "senseId": "6d2_sense:ded9ab9c3cbf56cc",
+      "headword": "Ajax",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "computer_networks",
+      "definitionEn": "Asynchronous JavaScript and XML (Ajax, or AJAX) is a web development technique in which a web app fetches content from the server by making "
+    },
+    {
+      "senseId": "6d2_sense:b724388827360e26",
+      "headword": "ajaxification",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "software_engineering",
+      "definitionEn": "The use of Ajax in JavaScript source code."
+    },
+    {
+      "senseId": "6d2_sense:3c4c3ddfdff56bfe",
+      "headword": "Alen",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "definitionEn": "The bit length of the associated data."
+    },
+    {
+      "senseId": "6d2_sense:fc3175f3b89b36d6",
+      "headword": "Algorithm originator-usage period",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "definitionEn": "The period of time during which a specific cryptographic algorithm may be used by originators to apply protection to data (e.g., encrypt or "
+    },
+    {
+      "senseId": "6d2_sense:83abb0a04ff5c5d4",
+      "headword": "Algorithm security lifetime",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "definitionEn": "The estimated time period during which data protected by a specific cryptographic algorithm remains secure."
+    },
+    {
+      "senseId": "6d2_sense:02cee740501e4e40",
+      "headword": "algorithmic",
+      "pos": "adjective",
+      "domain": "tech_it",
+      "subdomain": "programming",
+      "definitionEn": "Of, relating to, or being an algorithm."
+    },
+    {
+      "senseId": "6d2_sense:3569ac0cab822fc3",
+      "headword": "algorithmic optimization",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "definitionEn": "The application of mathematical formulae to calculate the aggregate cost-benefit to the enterprise, given the estimated costs, in a purely m"
+    },
+    {
+      "senseId": "6d2_sense:1bb8673165f9f4df",
+      "headword": "alias",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "data_science",
+      "definitionEn": "An alternate name assigned to something, e.g. a database column to avoid ambiguity in a query."
+    },
+    {
+      "senseId": "6d2_sense:39ab59cc44d61f3e",
+      "headword": "Alignment container",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "cloud_computing",
+      "definitionEn": "The alignment container is the rectangle that the alignment subject is aligned within. This is defined by the layout mode; it is usually the"
+    },
+    {
+      "senseId": "6d2_sense:3399dc557f915b3c",
+      "headword": "Alignment subject",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "cloud_computing",
+      "definitionEn": "In CSS box alignment the alignment subject is the thing (or things) being aligned within the alignment container by the property. For justif"
+    },
+    {
+      "senseId": "6d2_sense:533ddfd11f93e5b6",
+      "headword": "all-figure number",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "computer_networks",
+      "definitionEn": "A telephone number consisting purely of digits, introduced in the 1960s to replace numbers that began with an alphabetic code for the exchan"
+    },
+    {
+      "senseId": "6d2_sense:f6f60c0f8d45fab3",
+      "headword": "Allan deviation",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "definitionEn": "[See source document for the complete definition.]"
+    },
+    {
+      "senseId": "6d2_sense:44533a21b07b5d32",
+      "headword": "allocate",
+      "pos": "verb",
+      "domain": "tech_it",
+      "subdomain": "programming",
+      "definitionEn": "To reserve a portion of memory for use by a computer program."
+    },
+    {
+      "senseId": "6d2_sense:8aa0d954efd7cbd3",
+      "headword": "alpha",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "programming",
+      "definitionEn": "The first versions of a program, usually only available to the developer, and only tested by the developer."
+    },
+    {
+      "senseId": "6d2_sense:45c4f91a4b1e92f9",
+      "headword": "Alpha (alpha channel)",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "programming",
+      "definitionEn": "The alpha channel specifies the opacity of a. Colors are represented in digital form as a collection of numbers, each representing the stren"
+    },
+    {
+      "senseId": "6d2_sense:7a8d68bdb412d2f3",
+      "headword": "Alphabet",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "definitionEn": "A finite set of two or more symbols."
+    },
+    {
+      "senseId": "6d2_sense:3acbe2a8e19dc43c",
+      "headword": "Alphabet",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "programming",
+      "definitionEn": "A typically finite set of distinguishable symbols."
+    },
+    {
+      "senseId": "6d2_sense:275d22aac2e0f3e6",
+      "headword": "Alphabet size",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "definitionEn": "The number of distinct symbols that the noise source produces."
+    },
+    {
+      "senseId": "6d2_sense:dac806b8cdf5a4eb",
+      "headword": "ALPN",
+      "pos": "abbreviation",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "definitionEn": "Application-Layer Protocol Negotiation (ALPN) is a TLS extension (defined in RFC 7301) for identifying what application-layer protocol is ne"
+    },
+    {
+      "senseId": "6d2_sense:0b4e82faf04e687a",
+      "headword": "ambiguity rule",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "definitionEn": "It is assumed that out of publicly available information the contribution of one individual to the cell total can be estimated to within q p"
+    },
+    {
+      "senseId": "6d2_sense:4f2245326e87a51d",
+      "headword": "American Registry for Internet Numbers",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "definitionEn": "The American Registry for Internet Numbers for Canada, the United States of America, and many Caribbean and North Atlantic Islands."
+    },
+    {
+      "senseId": "6d2_sense:df41c150c41cf7c7",
+      "headword": "AML",
+      "pos": "abbreviation",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "definitionEn": "Attacks that exploit the statistical, data-based nature of ma­chine learning systems."
+    },
+    {
+      "senseId": "6d2_sense:83ee671ce68dfa03",
+      "headword": "Analysis Approach",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "definitionEn": "The approach used to define the orientation or starting point of the risk assessment, the level of detail in the assessment, and how risks d"
+    },
+    {
+      "senseId": "6d2_sense:f9a7cc2340b3c006",
+      "headword": "Analytic Systems",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "definitionEn": "IT systems that process the information outputs produced by middleware. Analytic systems may be comprised of databases, data processing soft"
+    },
+    {
+      "senseId": "6d2_sense:70c945950f4886fc",
+      "headword": "androgynous",
+      "pos": "adjective",
+      "domain": "tech_it",
+      "subdomain": "programming",
+      "definitionEn": "Of a connector or docking port, able to connect to another connector or port of the same type, rather than being restricted to connecting to"
+    },
+    {
+      "senseId": "6d2_sense:17da2e4b2eb5a054",
+      "headword": "Anomalous Event Response and Recovery Management",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "definitionEn": "An ISCM capability that ensures that both routine and unexpected events that require a response to maintain functionality and security are r"
+    },
+    {
+      "senseId": "6d2_sense:6b856987fd6662ca",
+      "headword": "anomaly",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "definitionEn": "Condition that deviates from expectations based on requirements specifications, design documents, user documents, or standards, or from some"
+    },
+    {
+      "senseId": "6d2_sense:ba3bd1914a3a4501",
+      "headword": "anonymity",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "definitionEn": "condition in identification whereby an entity can be recognized as distinct, without sufficient identity information to establish a link to "
+    },
+    {
+      "senseId": "6d2_sense:d1177c5357fe7597",
+      "headword": "anonymization",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "data_science",
+      "definitionEn": "process that removes the association between the identifying dataset and the data subject"
+    },
+    {
+      "senseId": "6d2_sense:174576367697099e",
+      "headword": "anonymized data",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "definitionEn": "data from which the patient cannot be identified by the recipient of the information"
+    },
+    {
+      "senseId": "6d2_sense:fd87bab33535155a",
+      "headword": "Anonymized Information",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "definitionEn": "Previously identifiable information that has been de-identified and for which a code or other association for re-identification no longer ex"
+    },
+    {
+      "senseId": "6d2_sense:4c7784740027a08e",
+      "headword": "anonymizer",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "computer_networks",
+      "definitionEn": "A software tool that attempts to make a user's Internet activity untraceable by acting as a proxy."
+    },
+    {
+      "senseId": "6d2_sense:8e6ce8bd373b6542",
+      "headword": "anonymous identifier",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "definitionEn": "identifier of a person which does not allow the unambiguous identification of the natural person"
+    },
+    {
+      "senseId": "6d2_sense:7504e29a3db0afdd",
+      "headword": "Anti-Forensic",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "definitionEn": "A technique for concealing or destroying data so that others cannot access it."
+    },
+    {
+      "senseId": "6d2_sense:5971bc467fee959c",
+      "headword": "anti-jam",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "definitionEn": "The result of measures to resist attempts to interfere with communications reception."
+    },
+    {
+      "senseId": "6d2_sense:1c3f81229fda85bc",
+      "headword": "anti-signal fingerprint",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "definitionEn": "Result of measures used to resist attempts to uniquely identify a particular transmitter based on its signal parameters."
+    },
+    {
+      "senseId": "6d2_sense:16198034ae1bfdb3",
+      "headword": "anti-signal spoof",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "definitionEn": "Result of measures used to resist attempts to achieve imitative or manipulative communications deception based on signal parameters."
+    },
+    {
+      "senseId": "6d2_sense:0537fd13f19e904d",
+      "headword": "anticipated re-identification rate",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "definitionEn": "When an organization contemplates performing re-identification, the re-identification rate that the resulting de-identified data are likely "
+    },
+    {
+      "senseId": "6d2_sense:21a6fb7a61d0ea13",
+      "headword": "antidebugger",
+      "pos": "adjective",
+      "domain": "tech_it",
+      "subdomain": "software_engineering",
+      "definitionEn": "Preventing or inhibiting the use of a debugger."
+    },
+    {
+      "senseId": "6d2_sense:d7562567c7caedb3",
+      "headword": "antidictionary",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "ai_ml",
+      "definitionEn": "The set of all words of minimal length that never appear in a particular string."
+    },
+    {
+      "senseId": "6d2_sense:86d25703b18b04f1",
+      "headword": "antipacket",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "computer_networks",
+      "definitionEn": "A record indicating that a previously transmitted packet of data was successfully received, and preventing it from being sent again to the s"
+    },
+    {
+      "senseId": "6d2_sense:85db29e9696b70d8",
+      "headword": "antipattern",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "software_engineering",
+      "definitionEn": "A design pattern that may be commonly used, but is ineffective or counterproductive in practice."
+    },
+    {
+      "senseId": "6d2_sense:f4b4f2f884d59ac4",
+      "headword": "AO",
+      "pos": "abbreviation",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "definitionEn": "Official with the authority to formally assume responsibility for operating an information system at an acceptable level of risk to agency o"
+    },
+    {
+      "senseId": "6d2_sense:06c6dd4be26b0be4",
+      "headword": "AODR",
+      "pos": "abbreviation",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "definitionEn": "An organizational official acting on behalf of an authorizing official in carrying out and coordinating the required activities associated w"
+    },
+    {
+      "senseId": "6d2_sense:b636221e9b1d8361",
+      "headword": "AP",
+      "pos": "abbreviation",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "definitionEn": "A set of filter processes that are arranged in a linear order using one-way inter-process communications to transfer data between processes."
+    },
+    {
+      "senseId": "6d2_sense:d120b828dfcda65a",
+      "headword": "apartment",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "computer_networks",
+      "definitionEn": "A conceptual space used for separation in the threading architecture. Objects in one apartment cannot directly access those in another, but "
+    },
+    {
+      "senseId": "6d2_sense:20d61aeee0370d47",
+      "headword": "APDU",
+      "pos": "abbreviation",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "definitionEn": "A part of the application layer in the Open Systems Interconnection Reference model that is used for communication between two separate devi"
+    },
+    {
+      "senseId": "6d2_sense:58878df61a117c9d",
+      "headword": "Aperiodic Templates Test",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "definitionEn": "The purpose of this test is to reject sequences that exhibit too many occurrences of a given non-periodic (aperiodic) pattern."
+    },
+    {
+      "senseId": "6d2_sense:32e2f8084292d0ed",
+      "headword": "API",
+      "pos": "abbreviation",
+      "domain": "tech_it",
+      "subdomain": "software_engineering",
+      "definitionEn": "An API (Application Programming Interface) is a set of features and rules that exist inside a software program (the application) enabling in"
+    },
+    {
+      "senseId": "6d2_sense:673739153c6c8fe7",
+      "headword": "API",
+      "pos": "abbreviation",
+      "domain": "tech_it",
+      "subdomain": "software_engineering",
+      "definitionEn": "A system access point or library function that has a well-defined syntax and is accessible from application programs or user code to provide"
+    },
+    {
+      "senseId": "6d2_sense:217da873ca3cf2b2",
+      "headword": "API Gateway",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "definitionEn": "An API gateway is a tool that aggregates unique application APIs, making them all available in one place. It allows organizations to move ke"
+    },
+    {
+      "senseId": "6d2_sense:b21542fbb66b433a",
+      "headword": "APNIC",
+      "pos": "abbreviation",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "definitionEn": "The Regional Internet Registry for the Asia Pacific region that allocates and registers Internet resources in its region."
+    },
+    {
+      "senseId": "6d2_sense:f9c47de0c44efa26",
+      "headword": "Apple Safari",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "software_engineering",
+      "definitionEn": "Safari is a web browser developed by Apple and is built into Apple's operating systems, including macOS (for Mac computers), iPadOS (for iPa"
+    },
+    {
+      "senseId": "6d2_sense:b7fd9ec6fee3ab12",
+      "headword": "applicant",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "definitionEn": "A subject undergoing the processes of identity proofing and enrollment."
+    },
+    {
+      "senseId": "6d2_sense:2618af43731101ba",
+      "headword": "application",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "definitionEn": "A software program hosted by an information system."
+    },
+    {
+      "senseId": "6d2_sense:4d5648b5f904ecaf",
+      "headword": "application allowlisting",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "definitionEn": "A list of applications and application components (libraries, configuration files, etc.) that are authorized to be present or active on a ho"
+    },
+    {
+      "senseId": "6d2_sense:256e7b50c84cc0f6",
+      "headword": "Application context",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "programming",
+      "definitionEn": "Application context refers to the top-level browsing context of a web application. It determines how an app's browsing context, such as a ta"
+    },
+    {
+      "senseId": "6d2_sense:59766ffec0aa28b9",
+      "headword": "Application Firewall",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "definitionEn": "A firewall that uses stateful protocol analysis to analyze network traffic for one or more applications."
+    },
+    {
+      "senseId": "6d2_sense:c3f7bae30cc392b9",
+      "headword": "Application Interface Capability",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "definitionEn": "The ability for other computing devices to communicate with an IoT device through an IoT device application."
+    },
+    {
+      "senseId": "6d2_sense:6b522c808193b3b6",
+      "headword": "Application Layer",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "computer_networks",
+      "definitionEn": "Layer of the TCP/IP protocol stack that sends and receives data for particular applications such as DNS, HTTP, and SMTP."
+    },
+    {
+      "senseId": "6d2_sense:621332d8128a0f8b",
+      "headword": "Application Level Gateway",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "definitionEn": "Application Level Gateways (ALGs) are application specific translation agents that allow an application (like VOIP) on a host in one address"
+    },
+    {
+      "senseId": "6d2_sense:e0000794e3989054",
+      "headword": "Application Protocol Data Unit",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "computer_networks",
+      "definitionEn": "A part of the application layer in the Open Systems Interconnection Reference model that is used for communication between two separate devi"
+    },
+    {
+      "senseId": "6d2_sense:caaddc6af8760b47",
+      "headword": "Application Translation",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "computer_networks",
+      "definitionEn": "A function that converts information from one protocol to another."
+    },
+    {
+      "senseId": "6d2_sense:9fda02ecf4921031",
+      "headword": "Application virtualization",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "cloud_computing",
+      "definitionEn": "A virtual implementation of the application programming interface (API) that a running application expects to use."
+    },
+    {
+      "senseId": "6d2_sense:e10b681a984a250f",
+      "headword": "Application-Proxy Gateway",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "definitionEn": "A firewall capability that combines lower-layer access control with upper layer-functionality, and includes a proxy agent that acts as an in"
+    },
+    {
+      "senseId": "6d2_sense:31583d92fe4fc7a5",
+      "headword": "application-specific integrated circuits",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "definitionEn": "A digital or analog circuit, custom-designed and/or custom-manufactured to perform a specific function. An ASIC is not reconfigurable and ca"
+    },
+    {
+      "senseId": "6d2_sense:bf91a7b7adb34345",
+      "headword": "apply cryptographic protection",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "definitionEn": "Depending on the algorithm, to encrypt or sign data, generate a hash function or Message Authentication Code (MAC), or establish keys (inclu"
+    },
+    {
+      "senseId": "6d2_sense:8990754498f234be",
+      "headword": "approval status",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "definitionEn": "Used to designate usage by the U.S. Federal Government."
+    },
+    {
+      "senseId": "6d2_sense:0910c6abb4cf187c",
+      "headword": "approval to operate",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "definitionEn": "Official management decision given by a senior Federal official or officials to authorize operation of an information system and to explicit"
+    },
+    {
+      "senseId": "6d2_sense:98d750c4974ae38e",
+      "headword": "approved cryptography",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "definitionEn": "Federal Information Processing Standard (FIPS)-approved or NIST recommended. An algorithm or technique that is either 1) specified in a FIPS"
+    },
+    {
+      "senseId": "6d2_sense:69cd2347d058e12b",
+      "headword": "Approved entropy source",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "definitionEn": "An entropy source that has been validated as conforming to [NIST SP 800-90B]."
+    },
+    {
+      "senseId": "6d2_sense:3a98e35aa4355309",
+      "headword": "Approved hash algorithms",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "definitionEn": "Hash algorithms specified in FIPS 180-4."
+    },
+    {
+      "senseId": "6d2_sense:4bc9012b2111e339",
+      "headword": "Approximate Entropy Test",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "definitionEn": "The purpose of the test is to compare the frequency of overlapping blocks of two consecutive/adjacent lengths (m and m+1) against the expect"
+    },
+    {
+      "senseId": "6d2_sense:b6b562ab3ea382c9",
+      "headword": "APT",
+      "pos": "abbreviation",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "definitionEn": "An adversary that possesses sophisticated levels of expertise and significant resources which allow it to create opportunities to achieve it"
+    },
+    {
+      "senseId": "6d2_sense:0107a7a1fd0651cb",
+      "headword": "AR",
+      "pos": "abbreviation",
+      "domain": "tech_it",
+      "subdomain": "ai_ml",
+      "definitionEn": "Abbreviation for augmented reality."
+    },
+    {
+      "senseId": "6d2_sense:0e050ec184dd46e7",
+      "headword": "architectural pattern",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "software_engineering",
+      "definitionEn": "A standard design used in software architecture with a broader scope than design patterns."
+    },
+    {
+      "senseId": "6d2_sense:69eaaf38e64a271b",
+      "headword": "architecture",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "definitionEn": "Fundamental concepts or properties of a system in its environment embodied in its elements, relationships, and in the principles of its desi"
+    },
+    {
+      "senseId": "6d2_sense:9ce0d7b75c052420",
+      "headword": "Architecture Constructs",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "definitionEn": "Design structures that can serve as the basic building blocks for a Notional Architecture."
+    },
+    {
+      "senseId": "6d2_sense:3dd8f136dcbe0ca1",
+      "headword": "architecture description",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "definitionEn": "A work product used to express an architecture."
+    },
+    {
+      "senseId": "6d2_sense:33cf22b4f3ca462d",
+      "headword": "Architecture Design Principles",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "definitionEn": "Best practices derived from large-scale information-sharing implementations that serve as the overall guidance for building security and pri"
+    },
+    {
+      "senseId": "6d2_sense:a98706cd91b9a4f4",
+      "headword": "architecture framework",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "software_engineering",
+      "definitionEn": "Conventions, principles, and practices for the description of architectures established within a specific domain of application and/or commu"
+    },
+    {
+      "senseId": "6d2_sense:a8f61a6be9b7a083",
+      "headword": "architecture view",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "definitionEn": "A work product expressing the architecture of a system from the perspective of specific system concerns."
+    },
+    {
+      "senseId": "6d2_sense:1f7646168c6537ce",
+      "headword": "architecture viewpoint",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "definitionEn": "A work product establishing the conventions for the construction, interpretation, and use of architecture views to frame specific system con"
+    },
+    {
+      "senseId": "6d2_sense:c26810ba1915fb92",
+      "headword": "Archive",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "definitionEn": "Long-term, physically separate storage."
+    },
+    {
+      "senseId": "6d2_sense:4690aa6a6b934f61",
+      "headword": "Archive facility",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "definitionEn": "Long-term, physically separate storage."
+    },
+    {
+      "senseId": "6d2_sense:bd6d5b3fcae7df80",
+      "headword": "area under the curve",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "ai_ml",
+      "definitionEn": "A measure of the ability of a classifier to distinguish between classes in machine learning. A higher AUC means that a model performs better"
+    },
+    {
+      "senseId": "6d2_sense:07b5178d7ead64d1",
+      "headword": "Argument",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "programming",
+      "definitionEn": "Arguments are values (primitive or object) passed as input to a function. Do not confuse arguments with parameters, which are the names used"
+    },
+    {
+      "senseId": "6d2_sense:952d3cb9f98fb34f",
+      "headword": "ARIA",
+      "pos": "abbreviation",
+      "domain": "tech_it",
+      "subdomain": "software_engineering",
+      "definitionEn": "ARIA (Accessible Rich Internet Applications) is a W3C specification developed by WAI to make Web content and Web applications more accessibl"
+    },
+    {
+      "senseId": "6d2_sense:65965bf4e2b8d96d",
+      "headword": "ARIN",
+      "pos": "abbreviation",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "definitionEn": "The American Registry for Internet Numbers for Canada, the United States of America, and many Caribbean and North Atlantic Islands."
+    },
+    {
+      "senseId": "6d2_sense:845e52e0551fd010",
+      "headword": "aristocrat",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "cybersecurity",
+      "definitionEn": "A cipher in which the original punctuation and spacing are retained."
+    },
+    {
+      "senseId": "6d2_sense:7ebbf6cdd577766d",
+      "headword": "Armstrong's axioms",
+      "pos": "noun",
+      "domain": "tech_it",
+      "subdomain": "ai_ml",
+      "definitionEn": "A set of references (or, more precisely, inference rules) used to infer all the functional dependencies on a relational database."
+    },
+    {
+      "senseId": "6d2_sense:dd6433c01f19e54b",
+      "headword": "ARPA",
+      "pos": "abbreviation",
+      "domain": "tech_it",
+      "subdomain": "ai_ml",
+      "definitionEn": ".arpa (address and routing parameter area) is a top-level domain in the Domain Name System (DNS) used for Internet infrastructure purposes, "
+    }
+  ]
+}

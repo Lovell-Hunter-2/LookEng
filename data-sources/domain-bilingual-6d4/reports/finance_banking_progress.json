@@ -1,0 +1,85 @@
+{
+  "schemaVersion": "lookeng-6d4-domain-progress.v1",
+  "generatedAt": "2026-12-04T16:26:18Z",
+  "domainId": "finance_banking",
+  "batchesProcessed": 24,
+  "entriesTotal": 2777,
+  "sensesTotal": 3459,
+  "translatedTotal": 724,
+  "translationCoverageRate": 0.2093,
+  "statusCounts": {
+    "MODEL_TRANSLATED": 168,
+    "SOURCE_VERIFIED": 551,
+    "HUMAN_REVIEW_REQUIRED": 5,
+    "PENDING": 2735
+  },
+  "sourceCounts": {
+    "llm_context_translation": 170,
+    "upstream_6d2_6d3": 208,
+    "wikipedia_wikidata_verified": 171,
+    "kaikki_vi_multiword_pos": 125,
+    "kaikki_vi_domain_marker": 21,
+    "pending_translation": 2735,
+    "skypedia_multiword_pos": 26,
+    "core_definition_aligned_llm": 3
+  },
+  "subdomainBreakdown": {
+    "accounting": {
+      "total": 351,
+      "MODEL_TRANSLATED": 29,
+      "SOURCE_VERIFIED": 64,
+      "HUMAN_REVIEW_REQUIRED": 1,
+      "PENDING": 257
+    },
+    "banking": {
+      "total": 357,
+      "MODEL_TRANSLATED": 9,
+      "SOURCE_VERIFIED": 70,
+      "PENDING": 278
+    },
+    "corporate_finance": {
+      "total": 644,
+      "MODEL_TRANSLATED": 27,
+      "SOURCE_VERIFIED": 123,
+      "PENDING": 494
+    },
+    "financial_markets": {
+      "total": 1421,
+      "MODEL_TRANSLATED": 58,
+      "SOURCE_VERIFIED": 207,
+      "HUMAN_REVIEW_REQUIRED": 3,
+      "PENDING": 1153
+    },
+    "financial_statements": {
+      "total": 37,
+      "SOURCE_VERIFIED": 13,
+      "MODEL_TRANSLATED": 2,
+      "PENDING": 22
+    },
+    "insurance": {
+      "total": 193,
+      "MODEL_TRANSLATED": 9,
+      "SOURCE_VERIFIED": 21,
+      "PENDING": 163
+    },
+    "investment": {
+      "total": 357,
+      "MODEL_TRANSLATED": 29,
+      "HUMAN_REVIEW_REQUIRED": 1,
+      "PENDING": 284,
+      "SOURCE_VERIFIED": 43
+    },
+    "risk_management": {
+      "total": 99,
+      "MODEL_TRANSLATED": 5,
+      "PENDING": 84,
+      "SOURCE_VERIFIED": 10
+    }
+  },
+  "pendingBatchesExported": 19,
+  "outputArtifact": {
+    "relativePath": "data-sources/domain-bilingual-6d4/translated/finance_banking.jsonl",
+    "bytes": 12938625,
+    "sha256": "0fbf86782b651544b41af6230962acf24b1ee7e4d82f36db420a7893c6e34561"
+  }
+}

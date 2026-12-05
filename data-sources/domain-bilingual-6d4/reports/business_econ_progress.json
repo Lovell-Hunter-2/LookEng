@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "lookeng-6d4-domain-progress.v1",
+  "generatedAt": "2026-12-04T16:26:17Z",
+  "domainId": "business_econ",
+  "batchesProcessed": 17,
+  "entriesTotal": 2229,
+  "sensesTotal": 2525,
+  "translatedTotal": 736,
+  "translationCoverageRate": 0.2915,
+  "statusCounts": {
+    "MODEL_TRANSLATED": 110,
+    "SOURCE_VERIFIED": 578,
+    "HUMAN_REVIEW_REQUIRED": 48,
+    "PENDING": 1789
+  },
+  "sourceCounts": {
+    "llm_context_translation": 155,
+    "upstream_6d2_6d3": 328,
+    "kaikki_vi_multiword_pos": 89,
+    "wikipedia_wikidata_verified": 145,
+    "pending_translation": 1789,
+    "kaikki_vi_domain_marker": 2,
+    "core_definition_aligned_curated": 4,
+    "core_definition_aligned_llm": 3,
+    "skypedia_multiword_pos": 10
+  },
+  "subdomainBreakdown": {
+    "business_administration": {
+      "total": 1143,
+      "MODEL_TRANSLATED": 21,
+      "SOURCE_VERIFIED": 242,
+      "HUMAN_REVIEW_REQUIRED": 48,
+      "PENDING": 832
+    },
+    "economics": {
+      "total": 1037,
+      "MODEL_TRANSLATED": 73,
+      "SOURCE_VERIFIED": 265,
+      "PENDING": 699
+    },
+    "entrepreneurship": {
+      "total": 32,
+      "MODEL_TRANSLATED": 2,
+      "SOURCE_VERIFIED": 13,
+      "PENDING": 17
+    },
+    "human_resources": {
+      "total": 64,
+      "MODEL_TRANSLATED": 2,
+      "PENDING": 46,
+      "SOURCE_VERIFIED": 16
+    },
+    "international_trade": {
+      "total": 63,
+      "SOURCE_VERIFIED": 12,
+      "PENDING": 51
+    },
+    "management": {
+      "total": 106,
+      "MODEL_TRANSLATED": 8,
+      "SOURCE_VERIFIED": 22,
+      "PENDING": 76
+    },
+    "operations_management": {
+      "total": 80,
+      "MODEL_TRANSLATED": 4,
+      "SOURCE_VERIFIED": 8,
+      "PENDING": 68
+    }
+  },
+  "pendingBatchesExported": 12,
+  "outputArtifact": {
+    "relativePath": "data-sources/domain-bilingual-6d4/translated/business_econ.jsonl",
+    "bytes": 9670035,
+    "sha256": "96936eec7fcf297e0b03c792765f97f94a533b84f8df04f623a5ba861f5d902e"
+  }
+}

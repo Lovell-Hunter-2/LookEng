@@ -1,0 +1,150 @@
+sense_id	meaningVi	translationStatus	note
+6d3_sense:81d25909ea73ef5d	(hậu tố) -ile: chỉ các giá trị phân vị chia một tập dữ liệu đã sắp xếp thành một số lượng nhóm bằng nhau (như tứ phân vị, thập phân vị, bách phân vị)	MODEL_TRANSLATED	statistics_quantile_suffix
+6d3_sense:be1bf8d09c8271f4	quy tắc thực nghiệm 68–95–99,7 (trong phân phối chuẩn, 68% quan sát nằm trong 1 độ lệch chuẩn quanh trung bình, 95% trong 2 độ lệch chuẩn và 99,7% trong 3 độ lệch chuẩn)	MODEL_TRANSLATED	statistics_normal_rule
+6d3_sense:755926a15a9991ee	huống hồ; càng có lý do hơn thế (suy luận tất yếu từ một mệnh đề mạnh hơn)	MODEL_TRANSLATED	academic_argumentation_latin
+6d3_sense:ffc5d24e219beff7	điểm A trừ (A−: bậc điểm thấp hơn A và cao hơn B+)	MODEL_TRANSLATED	academic_grading
+6d3_sense:a1011c39278d77d0	điểm A++ (điểm học phần vượt mức 100%, thường nhờ điểm thưởng, cao hơn cả A+)	MODEL_TRANSLATED	academic_grading
+6d3_sense:932b5c6228541dff	lập luận suy từ phủ định	MODEL_TRANSLATED	logic_argumentation
+6d3_sense:20ad6b15ee67dea8	tam đoạn luận giả định (dạng lập luận trong đó tiền đề lớn hiển nhiên còn tiền đề nhỏ chỉ có tính khả dĩ)	MODEL_TRANSLATED	logic_abduction
+6d3_sense:487d6b24dd76095e	thuộc suy luận giả định / quy nạp giải thích tốt nhất (abductive)	MODEL_TRANSLATED	logic_abductive
+6d3_sense:7c94e1527e368b2a	chữ A đứng độc lập trong từ (thuật ngữ cổ chỉ chữ cái A không ghép thành nguyên âm đôi)	MODEL_TRANSLATED	orthography_academic
+6d3_sense:d0baf74b5553c582	(chấm điểm) tuyệt đối theo chuẩn cá nhân (dựa trên mức đạt kiến thức của từng người học thay vì so sánh phân vị với cả lớp)	MODEL_TRANSLATED	academic_grading
+6d3_sense:4cfd3268b86ff733	độ lệch tuyệt đối (giá trị tuyệt đối của hiệu số giữa một giá trị cho trước như trung bình hay kỳ vọng với một giá trị quan sát)	MODEL_TRANSLATED	statistics_deviation
+6d3_sense:71d3270ac4644cf8	tần số tuyệt đối (số lượng điểm dữ liệu thỏa mãn một điều kiện nhất định)	MODEL_TRANSLATED	statistics_frequency
+6d3_sense:8fadbb1fe0c4c9d3	(trạng thái) hấp thụ (trong xích Markov/quy trình ngẫu nhiên: cho phép quá trình đi vào nhưng không thể thoát ra ngoài)	MODEL_TRANSLATED	stochastic_methodology
+6d3_sense:a075e91428089a0e	trừu tượng (chỉ tồn tại trong tư duy, tách rời khỏi vật thể cụ thể)	MODEL_TRANSLATED	scientific_communication
+6d3_sense:84cfb1094d7b2109	mô hình trừu tượng (mô hình chứa đựng sự trừu tượng hóa từ thực tế)	MODEL_TRANSLATED	scientific_modeling
+6d3_sense:e8fb2b878773b624	năm học (chu kỳ hằng năm mà học sinh, sinh viên theo học tại trường phổ thông, cao đẳng hoặc đại học)	MODEL_TRANSLATED	academic_year
+6d3_sense:c8a9654de482b778	chuyển đổi trường học thành trường học viện công lập tự chủ (theo mô hình Anh)	MODEL_TRANSLATED	education_policy_uk
+6d3_sense:a3bb7a10074c7129	trường học viện công lập tự chủ (loại trường được nhà nước Anh tài trợ nhưng độc lập với chính quyền địa phương và có chương trình chuyên sâu)	MODEL_TRANSLATED	education_policy_uk
+6d3_sense:9c769a75b2fbf058	học vượt / rút ngắn tiến độ học tập (tạo điều kiện cho sinh viên hoàn thành chương trình nhanh hơn thời gian thông thường)	MODEL_TRANSLATED	higher_education
+6d3_sense:97f1eb82239e07c6	lỗi mơ hồ do trọng âm câu (accentus: sự nhập nhằng nghĩa khi thay đổi nhấn giọng khác thường hoặc trong văn viết không rõ từ nào cần nhấn mạnh)	MODEL_TRANSLATED	logic_fallacy
+6d3_sense:75955e47c705ca7a	quyền truy cập và khả năng sử dụng bền vững đối với tài nguyên dữ liệu số nghiên cứu (bảo toàn tính xác thực, chính xác và khả dụng)	MODEL_TRANSLATED	research_data_management
+6d3_sense:773b5a72a72645fc	danh sách kiểm soát truy cập dữ liệu nghiên cứu (ACL: danh sách đối chiếu thông tin xác thực để cấp quyền truy cập)	MODEL_TRANSLATED	research_data_management
+6d3_sense:60619af3e06c58dd	cơ chế kiểm soát truy cập dữ liệu (quy định quan hệ quyền hạn giữa đối tượng dữ liệu, người dùng/nhóm/vai trò và quyền thao tác)	MODEL_TRANSLATED	research_data_management
+6d3_sense:320a0eaf775240a0	ngày hội tham quan tìm hiểu trường đại học hoặc cơ sở nghiên cứu	MODEL_TRANSLATED	academic_outreach
+6d3_sense:698963d829c210cb	kiểm định chất lượng giáo dục đại học (việc hội đồng thẩm định chính thức công nhận cơ sở giáo dục đáp ứng các tiêu chuẩn quy định)	MODEL_TRANSLATED	academic_accreditation
+6d3_sense:0bea211a72a9b780	lấy song bằng sau đại học cùng lúc hoặc rút ngắn khoảng thời gian giữa các bậc học	MODEL_TRANSLATED	academic_degree
+6d3_sense:ad65c736d8e55a47	hình thức theo học đồng thời hai bằng sau đại học để rút ngắn thời gian đào tạo	MODEL_TRANSLATED	academic_degree
+6d3_sense:eedc793d48752370	người theo học đồng thời hai bằng sau đại học để rút ngắn thời gian đào tạo	MODEL_TRANSLATED	academic_degree
+6d3_sense:88f7972eb756c90a	chính xác, chuẩn xác (phù hợp hoàn toàn hoặc gần như hoàn toàn với sự thật hay chuẩn mực)	MODEL_TRANSLATED	academic_vocabulary_awl
+6d3_sense:b4e1b6704510b77d	chỉ số thành tích học tập (tỷ lệ giữa điểm thi thực tế của một cá nhân và điểm tiềm năng theo năng lực)	MODEL_TRANSLATED	educational_measurement
+6d3_sense:1f0c4f950175141d	thừa nhận, công nhận (chấp nhận vị thế, tư cách hoặc thẩm quyền của ai đó)	MODEL_TRANSLATED	academic_vocabulary_awl
+6d3_sense:3aa57b8f9d87d4f2	tiếp thu, hình thành hoặc trải qua sự biến đổi về đặc điểm, thuộc tính	HUMAN_REVIEW_REQUIRED	wordnet_awl_sense_mismatch
+6d3_sense:9b79514d828f8563	chủ nghĩa tiếp thu kiến thức cá nhân (cách tiếp cận giáo dục tập trung vào việc người học tự lĩnh hội tri thức)	MODEL_TRANSLATED	pedagogy_theory
+6d3_sense:31320025ed3e41be	người ủng hộ quan điểm giáo dục tập trung vào tiếp thu tri thức cá nhân	MODEL_TRANSLATED	pedagogy_theory
+6d3_sense:6d5f0e429a9f5011	dựa trên bài giảng thuyết trình một chiều (chỉ lối truyền đạt tri thức bằng độc thoại của giảng viên)	MODEL_TRANSLATED	classical_pedagogy
+6d3_sense:89a4886675a5ef05	thích nghi, tự điều chỉnh cho phù hợp với điều kiện mới hoặc khác biệt	MODEL_TRANSLATED	academic_vocabulary_awl
+6d3_sense:ee19bb9d351ef9f4	mô hình thiết kế giảng dạy ADDIE (Phân tích – Thiết kế – Phát triển – Triển khai – Đánh giá)	MODEL_TRANSLATED	instructional_design
+6d3_sense:ec0908d86ee45293	đầy đủ, đáp ứng yêu cầu (có đủ phẩm chất hoặc nguồn lực cần thiết cho một nhiệm vụ)	MODEL_TRANSLATED	academic_vocabulary_awl
+6d3_sense:25e74253a49dcfac	tác phẩm khuyết danh (tác phẩm văn học không ghi tên hoặc chưa xác định được tác giả, ban đầu chỉ các tuyển tập thơ Hy Lạp khuyết danh)	MODEL_TRANSLATED	philology_academic
+6d3_sense:14c5545109e833ec	số ngôi / bậc toán tử (số lượng đối số hoặc toán hạng mà một hàm hay phép toán nhận vào)	MODEL_TRANSLATED	formal_logic_arity
+6d3_sense:cbd727ca87c8d23c	liền kề, kế cận (ở gần hoặc sát bên nhưng không nhất thiết tiếp xúc trực tiếp)	MODEL_TRANSLATED	academic_vocabulary_awl
+6d3_sense:f5051c6bcf1373ae	giảng viên thỉnh giảng / trợ giảng bán thời gian (dạng tỉnh lược của adjunct professor)	MODEL_TRANSLATED	academic_title
+6d3_sense:9fb5ec1d968f17db	tính chất hấp thụ kép giữa hai phép toán đại số x và y sao cho a x (a y b) = a và a y (a x b) = a	MODEL_TRANSLATED	lattice_logic
+6d3_sense:3f0ecb1bc73d8fe1	điều chỉnh, tự thích nghi với hoàn cảnh mới hoặc khác trước	MODEL_TRANSLATED	academic_vocabulary_awl
+6d3_sense:70692b8a1a55bcdf	cho dùng thuốc, chỉ định và cấp phát thuốc	HUMAN_REVIEW_REQUIRED	wordnet_awl_sense_mismatch
+6d3_sense:93fb531dfc5c8df1	giáo dục người trưởng thành (hoạt động tự học có hệ thống của người lớn nhằm bổ túc kiến thức hoặc học tập suốt đời)	MODEL_TRANSLATED	adult_education
+6d3_sense:b9c3f8f8f4e7b62e	học viên trưởng thành (sinh viên trên 25 tuổi theo học tại cơ sở giáo dục đại học)	MODEL_TRANSLATED	higher_education
+6d3_sense:56ac23e4ccebe3e2	bằng cấp sau đại học (bằng cấp như thạc sĩ MSc hoặc tiến sĩ PhD được cấp sau bậc cử nhân khi hoàn tất chương trình nghiên cứu nâng cao)	MODEL_TRANSLATED	higher_education
+6d3_sense:d3819a7dc27c70b5	cố vấn học tập của lớp (dạng rút gọn của class adviser)	MODEL_TRANSLATED	academic_advising
+6d3_sense:83685b24361b2a49	(mệnh đề) khẳng định (biểu thị sự thống nhất giữa hai thuật ngữ của một mệnh đề logic)	MODEL_TRANSLATED	formal_logic
+6d3_sense:d50c7184d205c9b0	ngụy biện khẳng định hậu đề (một lỗi suy luận hình thức)	MODEL_TRANSLATED	logic_fallacy
+6d3_sense:57acb20bf4441a76	ngụy biện khẳng định hậu đề (lỗi suy luận hình thức theo dạng: Nếu P thì Q; có Q nên suy ra P)	MODEL_TRANSLATED	logic_fallacy
+6d3_sense:746450562a1e76c2	phân bố độ tuổi (số lượng cá thể phân theo từng nhóm tuổi xác định trong nghiên cứu)	MODEL_TRANSLATED	demography_statistics
+6d3_sense:8c5407804cef8e95	tổng hợp, gộp chung (hình thành từ các đơn vị tách rời tập hợp lại thành một khối hoặc tổng thể)	MODEL_TRANSLATED	academic_vocabulary_awl
+6d3_sense:75fd346e8b81afc7	trắc lượng nông nghiệp (việc đo đạc đồng ruộng hoặc thống kê số liệu nông nghiệp)	MODEL_TRANSLATED	research_agrimetrics
+6d3_sense:be950d561dbe3102	(logic) thuộc chân lý tình thái (alethic: liên quan đến các phương thức chân trị như tính tất yếu, tính khả hữu hay tính bất khả của mệnh đề)	MODEL_TRANSLATED	modal_logic
+6d3_sense:8da39afba4eb11a1	chân lý học (nhánh logic học nghiên cứu về chân lý và sai lầm)	MODEL_TRANSLATED	logic_philosophy
+6d3_sense:f42eac4292197fbd	dạng chuẩn đại số (dạng chuẩn tổng vòng trong logic Boole)	MODEL_TRANSLATED	boolean_logic
+6d3_sense:2623da3ee8e89f5b	thống kê đại số (ngành thống kê toán học vận dụng đại số, đặc biệt là hình học đại số và đại số giao hoán, để mô tả và phân tích bài toán)	MODEL_TRANSLATED	upstream_duplicate_sense_id_collision_algebraic_statistics
+6d3_sense:1bdc58ae9a6fb170	(trường học) chỉ dành cho nam sinh	MODEL_TRANSLATED	school_type
+6d3_sense:8e52a08f0c5b3541	(trường học) chỉ dành cho nữ sinh	MODEL_TRANSLATED	school_type
+6d3_sense:6b0761a88dc76be4	trường liên cấp tiểu học và trung học	MODEL_TRANSLATED	school_type
+6d3_sense:e936e2b97048ec26	(phân phối thống kê) bất đối xứng; bị lệch (skewed)	MODEL_TRANSLATED	statistics_distribution
+6d3_sense:7c0ea875fb1fe6a0	mức ý nghĩa thống kê alpha (xác suất sai lầm loại I trong kiểm định giả thuyết)	MODEL_TRANSLATED	statistics_alpha
+6d3_sense:479d8ae4dd471640	mức ý nghĩa alpha của một kiểm định thống kê	MODEL_TRANSLATED	statistics_alpha
+6d3_sense:e9d547df8a13ec89	triệt sản buồng trứng (cắt bỏ buồng trứng của vật nuôi)	HUMAN_REVIEW_REQUIRED	wordnet_awl_sense_mismatch
+6d3_sense:79721b543979ad08	phép tuyển không loại trừ (hàm chân trị "HOẶC bao hàm")	MODEL_TRANSLATED	propositional_logic
+6d3_sense:ffdd5f90d0d54829	thay thế lẫn nhau / đòi hỏi chọn một trong các khả năng loại trừ nhau	MODEL_TRANSLATED	academic_vocabulary_awl
+6d3_sense:196bb5da0a6a84d5	giáo dục thay thế (việc bố trí chương trình học toàn thời gian cho học sinh bị đình chỉ hoặc buộc thôi học khỏi trường chính quy)	MODEL_TRANSLATED	education_policy_uk
+6d3_sense:1f264ba1d7329701	mơ hồ, đa nghĩa (có nhiều hơn một cách hiểu khả dĩ)	MODEL_TRANSLATED	academic_vocabulary_awl
+6d3_sense:43d420d94aa8cf62	sửa đổi, chỉnh lý cho đúng hoặc hoàn thiện hơn	MODEL_TRANSLATED	academic_vocabulary_awl
+6d3_sense:9303d95d82a9a868	suy luận từ nguyên nhân đến kết quả; lập luận tiên nghiệm (a priori)	MODEL_TRANSLATED	logic_argumentation
+6d3_sense:26e5ffd6fdf5b3a9	tiến hành phân tâm học (đưa vào điều trị theo phân tâm học)	HUMAN_REVIEW_REQUIRED	wordnet_awl_sense_mismatch
+6d3_sense:773f8f92ab437d4c	chứng minh phân tích (chứng minh bằng suy diễn từ những chân lý đã biết)	MODEL_TRANSLATED	logic_proof
+6d3_sense:0646c30348fb6ef5	sự phân tích (quá trình khảo sát các bộ phận cấu thành của một tổng thể và mối quan hệ giữa chúng)	MODEL_TRANSLATED	academic_vocabulary_awl
+6d3_sense:efc85a52dbd59197	mang tính phân tích / tất yếu theo định nghĩa (mệnh đề đúng hiển nhiên do định nghĩa)	MODEL_TRANSLATED	analytic_logic
+6d3_sense:60e9ebc44760de23	tiến hành phân tâm học (đưa vào điều trị phân tâm học)	HUMAN_REVIEW_REQUIRED	wordnet_awl_sense_mismatch
+6d3_sense:2c6377997c45525c	phân tích hiệp phương sai (viết tắt của analysis of covariance - ANCOVA)	MODEL_TRANSLATED	statistics_ancova
+6d3_sense:ecec0da64bbf525d	toán tử logic VÀ (AND: toán tử nhị ngôi chỉ đúng khi cả hai đầu vào đều đúng)	MODEL_TRANSLATED	logic_operator
+6d3_sense:fcc8cc0bd0a532c6	kết hợp một giá trị với giá trị khác bằng toán tử logic AND	MODEL_TRANSLATED	logic_operator
+6d3_sense:20e02ccd9506f7c2	kiểm định Anderson–Darling (kiểm định thống kê xem một mẫu dữ liệu có tuân theo phân phối xác suất cho trước hay không)	MODEL_TRANSLATED	statistics_goodness_of_fit
+6d3_sense:d5088fe49ece5470	thuộc về nhà logic học Mỹ Alan Ross Anderson (1925–1973) hoặc công trình của ông về logic liên quan và logic nghĩa vụ	MODEL_TRANSLATED	formal_logic
+6d3_sense:96eb5e1c034af51c	độ thuần khiết phân phối / anentropy (thước đo mức độ đơn giản hoặc thuần nhất của một phân phối xác suất)	MODEL_TRANSLATED	information_statistics
+6d3_sense:814fbb23c35e725f	thư mục tài liệu tham khảo có chú giải (annotated bibliography: danh mục tài liệu trong đó mỗi nguồn đều có đoạn tóm tắt ngắn nêu giá trị đóng góp cho lập luận bài nghiên cứu)	MODEL_TRANSLATED	academic_citation
+6d3_sense:293e228b234c3592	phân tích phương sai (viết tắt của analysis of variance - ANOVA)	MODEL_TRANSLATED	statistics_anova
+6d3_sense:0eb851ba331602cd	phiếu trả lời bài thi (tờ giấy đi kèm đề kiểm tra để thí sinh ghi câu trả lời)	MODEL_TRANSLATED	academic_assessment
+6d3_sense:bbd907e612a0a1cf	tiền kiện (trong mệnh đề điều kiện p → q, p là tiền kiện còn q là hậu kiện)	MODEL_TRANSLATED	logic_antecedent
+6d3_sense:7a1b3ae00b153b75	tiền kiện của mệnh đề tiếp nối (tập con thứ nhất gồm các công thức được định giá đúng trong một sequent)	MODEL_TRANSLATED	proof_theory_sequent
+6d3_sense:4f33cb5446f77e54	tiền phạm trù (khái niệm dẫn nhập hoặc định nghĩa sơ khởi cần biết trước khi học các phạm trù logic)	MODEL_TRANSLATED	aristotelian_logic
+6d3_sense:c8b5421f0c5e830b	đi trước, báo trước hoặc xảy ra sớm hơn	MODEL_TRANSLATED	academic_vocabulary_awl
+6d3_sense:560a2d1ffa548d41	tương quan nghịch (mối quan hệ thống kê trong đó một đại lượng tăng khi đại lượng kia giảm)	MODEL_TRANSLATED	statistics_correlation
+6d3_sense:60cd1359559bbfca	chống lại hoặc cản trở việc học tập	MODEL_TRANSLATED	education_terminology
+6d3_sense:c68c3436e6c146a4	phản tam đoạn luận / tam đoạn luận mâu thuẫn (antilogism: tam đoạn luận sai trong đó hai tiền đề mâu thuẫn với mệnh đề thứ ba)	MODEL_TRANSLATED	formal_logic
+6d3_sense:9efa23e0a3ff0f02	tình trạng kháng thuốc kháng sinh / kháng vi sinh vật (AMR: khả năng vi khuẩn, virus hoặc ký sinh trùng kháng lại thuốc điều trị, đặc biệt là kháng sinh)	MODEL_TRANSLATED	scientific_communication_amr
+6d3_sense:090a6f50ead89e49	nghịch lý mâu thuẫn (antinomy: mâu thuẫn nội tại giữa hai định luật hoặc nguyên lý đều có vẻ hợp lý)	MODEL_TRANSLATED	logic_paradox
+6d3_sense:9628ec38d42fd659	học phần loại trừ trùng lặp (môn học đã học trước có nội dung trùng lặp khiến sinh viên không được đăng ký học phần mới để tính thêm tín chỉ)	MODEL_TRANSLATED	academic_curriculum
+6d3_sense:04255a4b0eb1a801	phản định lý (biểu thức hợp cú pháp mà phủ định của nó là một định lý)	MODEL_TRANSLATED	mathematical_logic
+6d3_sense:0a729446fcd218ac	biến đối ngẫu giảm phương sai (dạng tỉnh lược của antithetic variate trong mô phỏng thống kê)	MODEL_TRANSLATED	monte_carlo_statistics
+6d3_sense:f7843e86ddebe115	tính phản bắc cầu (tính chất của quan hệ nhị ngôi: nếu có Rxy và Ryz thì không có Rxz)	MODEL_TRANSLATED	relation_logic
+6d3_sense:83b8b5e97c6d1385	chống trốn học (nhằm ngăn chặn tình trạng học sinh bỏ học không phép)	MODEL_TRANSLATED	education_policy
+6d3_sense:930a31ff95a50789	phản đối chế độ phiếu hỗ trợ học phí trường tư (school voucher)	MODEL_TRANSLATED	education_policy
+6d3_sense:641bcd0d368fae4d	chương trình Xếp lớp Nâng cao bậc trung học Mỹ (Advanced Placement - AP)	MODEL_TRANSLATED	academic_program_ap
+6d3_sense:7599751396311737	chuẩn trích dẫn APA (quy chuẩn trình bày và trích dẫn tài liệu học thuật phổ biến trong khoa học xã hội và hành vi)	MODEL_TRANSLATED	academic_citation_apa
+6d3_sense:53a7cfb1be8b5d70	phép chứng minh phản chứng (apagoge: chứng minh một mệnh đề bằng cách chỉ ra điều ngược lại là vô lý hoặc bất khả)	MODEL_TRANSLATED	logic_reductio
+6d3_sense:984717786c20926f	tất yếu hiển nhiên (apodeictic: đặc tính của mệnh đề chắc chắn tuyệt đối hoặc tất yếu đúng/sai không thể bác bỏ)	MODEL_TRANSLATED	modal_logic
+6d3_sense:86b954eb951440f9	một cách tất yếu hiển nhiên, không thể chối cãi	MODEL_TRANSLATED	modal_logic
+6d3_sense:b6920142b1df0640	tính tất yếu hiển nhiên (trạng thái của mệnh đề mang tính tất yếu tuyệt đối)	MODEL_TRANSLATED	modal_logic
+6d3_sense:746fa1dfa79450c6	mệnh đề kết quả (apodosis: vế chỉ hệ quả trong một câu điều kiện)	MODEL_TRANSLATED	logic_conditional
+6d3_sense:bbe0bbb15e3516ee	rõ ràng, hiển nhiên (bộc lộ rõ nét trước nhận thức, giác quan hoặc phán đoán)	MODEL_TRANSLATED	academic_vocabulary_awl
+6d3_sense:ce74ce436d63ed53	ruột thừa (mấu phụ thoái hóa hình túi nhỏ nối từ phần dưới manh tràng)	HUMAN_REVIEW_REQUIRED	wordnet_awl_sense_mismatch
+6d3_sense:4cd52cee95582261	tăng giá trị (làm tăng lên về mặt giá trị)	HUMAN_REVIEW_REQUIRED	wordnet_awl_sense_mismatch_finance_sense
+6d3_sense:c1cbc201c56ddf36	sự tiến lại gần về mặt không gian tới một vật hoặc vị trí	HUMAN_REVIEW_REQUIRED	wordnet_awl_sense_mismatch
+6d3_sense:200f742810e37d13	phù hợp, thích đáng (thích hợp với một cá nhân, địa điểm hoặc điều kiện cụ thể)	MODEL_TRANSLATED	academic_vocabulary_awl
+6d3_sense:2d1738de349951db	gần đúng, xấp xỉ (rất sát với giá trị hoặc hình dáng chuẩn)	MODEL_TRANSLATED	academic_vocabulary_awl
+6d3_sense:a6bb198ad4168c19	môn Lịch sử Hoa Kỳ chương trình Xếp lớp Nâng cao (APUSH)	MODEL_TRANSLATED	academic_curriculum
+6d3_sense:83263cba58bd3fe1	tùy ý, võ đoán (dựa trên hoặc phụ thuộc vào ý chí cá nhân, sở thích hay sự ngẫu hứng)	MODEL_TRANSLATED	academic_vocabulary_awl
+6d3_sense:6f4d140a59f2d946	dạng thức lập luận (cấu trúc logic thu được khi thay các vế nội dung bằng chữ cái đại diện, chỉ giữ lại các từ logic như "nếu", "với mọi")	MODEL_TRANSLATED	formal_logic
+6d3_sense:9b3c3a76aada79f3	lập luận cụ thể hóa (lập luận hình thành khi điền các thuật ngữ hoặc phát biểu cụ thể vào chỗ trống của một dạng thức lập luận)	MODEL_TRANSLATED	formal_logic
+6d3_sense:8fb8e15dc2254f41	luận cứ / cách viện dẫn lập luận (thường gặp trong các cụm thuật ngữ Latinh về ngụy biện và lập luận)	MODEL_TRANSLATED	logic_argumentum
+6d3_sense:9adba8eacd14c458	nguyên lý Aristotle (nguyên tắc mọi điều được khẳng định hay phủ định về một lớp tổng quát đều đúng hay sai tương ứng với mọi phân lớp thuộc nó)	MODEL_TRANSLATED	aristotelian_logic
+6d3_sense:6d543e43a2f83800	mật độ dân số số học (mật độ dân số tính bằng tổng số dân chia cho đơn vị diện tích đất)	MODEL_TRANSLATED	quantitative_research
+6d3_sense:05bd47c295420283	hệ phân cấp số học (hệ thống phân loại độ phức tạp của công thức logic bậc nhất dựa trên số lần luân phiên lượng từ tồn tại và lượng từ phổ quát)	MODEL_TRANSLATED	mathematical_logic
+6d3_sense:f56e2e28c2f9d7f8	tập hợp số học (tập hợp số tự nhiên có thể định nghĩa bằng một công thức của số học Peano bậc nhất)	MODEL_TRANSLATED	mathematical_logic
+6d3_sense:8a8943b8c814cf9f	số ngôi / bậc toán tử (arity: số lượng đối số hoặc toán hạng mà một hàm hay phép toán nhận vào)	MODEL_TRANSLATED	formal_logic_arity
+6d3_sense:900501f55e81e896	sự tiếp nhận chuyển tiếp bậc học (việc kết nạp học sinh vào một trường phổ thông hoặc cao đẳng mới)	MODEL_TRANSLATED	academic_admissions
+6d3_sense:54a816160cceaafe	Ngày Hỏi Câu Ngớ Ngẩn (ngày lễ học đường tại Mỹ thường vào 28/9 hoặc ngày học cuối tháng 9 nhằm khuyến khích học sinh mạnh dạn đặt câu hỏi trong lớp)	MODEL_TRANSLATED	education_culture
+6d3_sense:fece2f11ebffe85f	vẻ mặt, nét biểu cảm lộ trên khuôn mặt một người	HUMAN_REVIEW_REQUIRED	wordnet_awl_sense_mismatch
+6d3_sense:0e9ba9480a0e3793	lắp ráp, tập hợp (tạo thành bằng cách ghép các bộ phận hoặc thành phần lại với nhau)	MODEL_TRANSLATED	academic_vocabulary_awl
+6d3_sense:0c2184843257ffaa	(mệnh đề) khẳng định thực tế (assertoric: phát biểu điều đang thực sự diễn ra, đối lập với mệnh đề tình thái)	MODEL_TRANSLATED	formal_logic
+6d3_sense:6dc7e14f224a0154	đánh giá, thẩm định (ước lượng bản chất, chất lượng, năng lực, mức độ hoặc tầm quan trọng của sự việc)	MODEL_TRANSLATED	critical_analysis_awl
+6d3_sense:b6e1cc6b69e59d57	phân công, chỉ định (chọn một người hoặc một đối tượng cho mục đích cụ thể)	MODEL_TRANSLATED	academic_vocabulary_awl
+6d3_sense:de9b9628d8cc8778	bài tập được giao (nhiệm vụ giao cho sinh viên như bài tập về nhà hoặc đồ án môn học)	MODEL_TRANSLATED	academic_assignment
+6d3_sense:7f60c348463b4e16	pha kiến tạo (trong thể thao: hành động tạo điều kiện cho đồng đội ghi điểm hoặc thực hiện pha bóng tốt)	HUMAN_REVIEW_REQUIRED	wordnet_awl_sense_mismatch
+6d3_sense:3b6d93c091063b22	mối liên hệ thống kê (sự phụ thuộc thống kê giữa hai đại lượng đo được, nhưng chưa nhất thiết là tương quan tuyến tính hay quan hệ nhân quả)	MODEL_TRANSLATED	statistics_association
+6d3_sense:24bcd54b4d5f0b01	ngụy biện quy chụp theo nhóm (ngụy biện hình thức khẳng định tính chất của một đối tượng tất yếu thuộc về đối tượng khác chỉ vì cùng nằm trong một nhóm)	MODEL_TRANSLATED	logic_fallacy
+6d3_sense:1b3cdea321127e5c	mặc vào người (khoác quần áo lên cơ thể)	HUMAN_REVIEW_REQUIRED	wordnet_awl_sense_mismatch
+6d3_sense:d238ae6faf302616	tiền đề thứ / tiền đề phụ (mệnh đề thứ hai trong một tam đoạn luận phạm trù)	MODEL_TRANSLATED	syllogistic_logic
+6d3_sense:b6b453016c14090e	bảo đảm, làm cho chắc chắn (cẩn trọng hoặc xác tín để thực hiện hay làm rõ điều gì)	MODEL_TRANSLATED	academic_vocabulary_awl
+6d3_sense:2be82881b5ff1e1e	nguyên tử / bất khả phân chia (không thể tách nhỏ hơn nữa trong phân tích logic)	MODEL_TRANSLATED	formal_logic
+6d3_sense:0ec4b20d90597a50	công thức nguyên tử (công thức logic không chứa các công thức con nhỏ hơn)	MODEL_TRANSLATED	formal_logic
+6d3_sense:9dfb2de13c119033	không có nguyên tử xác suất (không gán xác suất dương chặt cho bất kỳ kết cục đơn lẻ nào)	MODEL_TRANSLATED	measure_probability
+6d3_sense:5d9069e3a6cd9c7e	thuộc tính vị từ (điều được khẳng định hoặc quy gán cho một chủ thể trong logic)	MODEL_TRANSLATED	formal_logic
+6d3_sense:366619c354b54c46	thuộc tính (khái niệm trừu tượng thuộc về hoặc đặc trưng cho một thực thể)	MODEL_TRANSLATED	academic_vocabulary_awl
+6d3_sense:bf62e4a414fb7a52	định lý đồng thuận Aumann (định lý chứng minh hai tác nhân Bayes có cùng niềm tin tiên nghiệm không thể giữ bất đồng về xác suất một sự kiện nếu niềm tin của họ là tri thức chung)	MODEL_TRANSLATED	bayesian_epistemology
+6d3_sense:4926f28788817aa7	siêu dữ liệu xác thực (loại metadata cung cấp thông tin để truy vết đối tượng dữ liệu về nguồn gốc ban đầu)	MODEL_TRANSLATED	research_data_management
+6d3_sense:9a816de7cf24c99a	tác giả / người khởi xướng (người khởi tạo hoặc sáng tác ra một tác phẩm hay ý tưởng)	MODEL_TRANSLATED	academic_vocabulary_awl
+6d3_sense:d35dd3288fa39ab3	thẩm quyền phê duyệt (sự cho phép hoặc chuẩn y chính thức)	MODEL_TRANSLATED	academic_vocabulary_awl
+6d3_sense:d8b2f4b4e829a21f	tự tương quan (autocorrelation: tương quan chéo của một chuỗi/tín hiệu với chính nó qua các khoảng thời gian kế tiếp)	MODEL_TRANSLATED	time_series_statistics
+6d3_sense:16c6201549307334	tự hiệp phương sai (autocovariance: hiệp phương sai của một chuỗi/tín hiệu với một phần khác của chính chuỗi đó)	MODEL_TRANSLATED	time_series_statistics

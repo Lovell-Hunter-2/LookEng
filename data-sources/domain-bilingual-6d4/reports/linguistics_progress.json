@@ -1,0 +1,93 @@
+{
+  "schemaVersion": "lookeng-6d4-domain-progress.v1",
+  "generatedAt": "2026-12-04T16:26:20Z",
+  "domainId": "linguistics",
+  "batchesProcessed": 23,
+  "entriesTotal": 2433,
+  "sensesTotal": 3323,
+  "translatedTotal": 796,
+  "translationCoverageRate": 0.2395,
+  "statusCounts": {
+    "MODEL_TRANSLATED": 168,
+    "SOURCE_VERIFIED": 619,
+    "HUMAN_REVIEW_REQUIRED": 9,
+    "PENDING": 2527
+  },
+  "sourceCounts": {
+    "llm_context_translation": 156,
+    "kaikki_vi_multiword_pos": 13,
+    "upstream_6d2_6d3": 508,
+    "wikipedia_wikidata_verified": 77,
+    "kaikki_vi_domain_marker": 15,
+    "core_definition_aligned_llm": 21,
+    "pending_translation": 2527,
+    "core_definition_aligned_curated": 5,
+    "skypedia_multiword_pos": 1
+  },
+  "subdomainBreakdown": {
+    "discourse_analysis": {
+      "total": 23,
+      "MODEL_TRANSLATED": 4,
+      "PENDING": 15,
+      "SOURCE_VERIFIED": 4
+    },
+    "morphology": {
+      "total": 931,
+      "MODEL_TRANSLATED": 59,
+      "SOURCE_VERIFIED": 234,
+      "HUMAN_REVIEW_REQUIRED": 1,
+      "PENDING": 637
+    },
+    "phonetics": {
+      "total": 591,
+      "MODEL_TRANSLATED": 23,
+      "SOURCE_VERIFIED": 70,
+      "HUMAN_REVIEW_REQUIRED": 1,
+      "PENDING": 497
+    },
+    "phonology": {
+      "total": 547,
+      "HUMAN_REVIEW_REQUIRED": 3,
+      "MODEL_TRANSLATED": 16,
+      "SOURCE_VERIFIED": 55,
+      "PENDING": 473
+    },
+    "pragmatics": {
+      "total": 26,
+      "PENDING": 25,
+      "SOURCE_VERIFIED": 1
+    },
+    "psycholinguistics": {
+      "total": 24,
+      "PENDING": 14,
+      "SOURCE_VERIFIED": 8,
+      "MODEL_TRANSLATED": 2
+    },
+    "semantics": {
+      "total": 148,
+      "MODEL_TRANSLATED": 6,
+      "SOURCE_VERIFIED": 30,
+      "PENDING": 111,
+      "HUMAN_REVIEW_REQUIRED": 1
+    },
+    "sociolinguistics": {
+      "total": 63,
+      "MODEL_TRANSLATED": 2,
+      "PENDING": 47,
+      "SOURCE_VERIFIED": 14
+    },
+    "syntax": {
+      "total": 970,
+      "MODEL_TRANSLATED": 56,
+      "SOURCE_VERIFIED": 203,
+      "HUMAN_REVIEW_REQUIRED": 3,
+      "PENDING": 708
+    }
+  },
+  "pendingBatchesExported": 17,
+  "outputArtifact": {
+    "relativePath": "data-sources/domain-bilingual-6d4/translated/linguistics.jsonl",
+    "bytes": 12398534,
+    "sha256": "31aa95a39108b983df5bb032b0d0eadd584453fdbfdb244a2aa5ce7aa640584f"
+  }
+}

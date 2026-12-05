@@ -1,0 +1,151 @@
+sense_id	meaningVi	translationStatus	note
+6d3_sense:14849ebbd5bd8f8f	ký hiệu "-30-" (ký hiệu báo kết thúc tin bài, phóng sự hoặc thông cáo báo chí gửi biên tập và sắp chữ)	MODEL_TRANSLATED	newsroom_end_mark
+6d3_sense:88fc41061a40fcad	(hậu tố) -er: con, người trẻ hơn (gắn vào tên gọi, thường vào một âm tiết của tên riêng)	HUMAN_REVIEW_REQUIRED	general_suffix_in_media
+6d3_sense:47c6793ba2f5aafc	(hậu tố) -er: con, người trẻ hơn (gắn vào tên gọi, thường vào một âm tiết của tên riêng)	HUMAN_REVIEW_REQUIRED	general_suffix_in_media
+6d3_sense:d1ceadb34b9fb3ac	(hậu tố) -ette: dùng tạo danh từ và tính từ chỉ người, nhất là phụ nữ, có màu tóc được nêu	HUMAN_REVIEW_REQUIRED	general_suffix_in_media
+6d3_sense:ceb43668da46fd78	(hậu tố) -ette: dùng tạo danh từ và tính từ chỉ người, nhất là phụ nữ, có màu tóc được nêu	HUMAN_REVIEW_REQUIRED	general_suffix_in_media
+6d3_sense:27128d8b84a6c42c	(hậu tố) -id: dùng đặt tên các trường ca sử thi	MODEL_TRANSLATED	publishing_poetry_suffix
+6d3_sense:95f6b7a3917269e0	(hậu tố) -id: dùng đặt tên các trường ca sử thi	MODEL_TRANSLATED	media_studies_suffix
+6d3_sense:0ce838c4ce35127e	(hậu tố) -mo: dùng đặt tên các khổ trang và khổ sách (như 8vo, 12mo)	MODEL_TRANSLATED	book_printing_format
+6d3_sense:7358cc31ffeb576d	(hậu tố) -pody: đơn vị hoặc dòng gồm một số lượng âm bộ xác định	MODEL_TRANSLATED	prosody_suffix
+6d3_sense:47955648ec260899	khổ sách gấp mười hai (12mo / duodecimo: mỗi tờ in gấp thành 12 lá trang)	MODEL_TRANSLATED	book_format
+6d3_sense:ee985c6e8054de26	khổ sách gấp mười tám (18mo / octodecimo: mỗi tờ in gấp thành 18 lá trang)	MODEL_TRANSLATED	book_format
+6d3_sense:f69b0655b60ad8fd	mạng di động thế hệ thứ hai (2G: hệ thống vô tuyến tế bào số và PCS hướng tới thoại và truyền dữ liệu tốc độ thấp)	HUMAN_REVIEW_REQUIRED	off_domain_telecom_in_publishing
+6d3_sense:a31cd61d32409c1c	khổ sách gấp ba mươi hai (32mo: khổ sách bỏ túi tương đương cỡ bìa mềm phổ thông hiện đại)	MODEL_TRANSLATED	book_format
+6d3_sense:bb103d92ecd6b55e	in 3D (dùng máy in 3D tạo vật thể rắn ba chiều từ mô hình số)	HUMAN_REVIEW_REQUIRED	off_domain_manufacturing_in_publishing
+6d3_sense:ac46babef41d7715	máy in 3D (thiết bị tạo vật thể rắn ba chiều từ mô hình số)	HUMAN_REVIEW_REQUIRED	off_domain_manufacturing_in_publishing
+6d3_sense:b65eb158cb0343e0	mô hình 3D (thực thể dữ liệu schema.org 3DModel biểu diễn nội dung 3D cùng một hoặc nhiều định dạng mã hóa MediaObject)	MODEL_TRANSLATED	schema_org_media
+6d3_sense:4f7a7c9bb56e9960	mạng di động thế hệ thứ ba (3G: hệ thống di động cung cấp truy cập qua liên kết vô tuyến tới dịch vụ viễn thông cố định và dịch vụ di động chuyên biệt)	HUMAN_REVIEW_REQUIRED	off_domain_telecom_in_broadcasting
+6d3_sense:587ee4985fff7b82	mạng di động thế hệ thứ tư (4G: công nghệ thông tin di động thế hệ bốn cung cấp truy cập internet băng thông siêu rộng di động)	HUMAN_REVIEW_REQUIRED	off_domain_telecom_in_publishing
+6d3_sense:328f14c3340c176f	mạng di động thế hệ thứ năm (5G: công nghệ viễn thông mạng di động thế hệ năm)	HUMAN_REVIEW_REQUIRED	off_domain_telecom_in_publishing
+6d3_sense:ab62f46184731c28	khổ sách/giấy 64mo (kích thước khoảng 1,87–2,5 × 2,5–3,125 inch)	MODEL_TRANSLATED	book_format
+6d3_sense:91262a959bb3badd	khổ sách bát phân (8vo / octavo: mỗi tờ in gấp thành 8 lá trang)	MODEL_TRANSLATED	book_format
+6d3_sense:e3af9240b97e248b	tư liệu hình chính (A-roll: đoạn phim quay chính trong phóng sự/phim tài liệu, thường là cảnh nhân vật trả lời phỏng vấn hoặc hình ảnh trực tiếp tại hiện trường)	MODEL_TRANSLATED	broadcast_a_roll
+6d3_sense:31e4f067ae6d6b09	tuyến truyện chính (câu chuyện chủ đạo trong một tập phim truyền hình hoặc tác phẩm)	MODEL_TRANSLATED	broadcast_storytelling
+6d3_sense:50c232a14db0f183	thơ mẫu tự ABC (thể thơ có các dòng bắt đầu theo thứ tự bảng chữ cái)	MODEL_TRANSLATED	poetry_abc
+6d3_sense:5de457fe54ee3289	thơ mẫu tự ABC (thể thơ có các dòng bắt đầu theo thứ tự bảng chữ cái)	MODEL_TRANSLATED	poetry_abc
+6d3_sense:6a26f6d656ba30b0	thơ mẫu tự ABC (thể thơ có các dòng bắt đầu theo thứ tự bảng chữ cái)	MODEL_TRANSLATED	poetry_abc
+6d3_sense:edee0b34842073bf	thơ mẫu tự ABCs (thể thơ có các dòng bắt đầu theo thứ tự bảng chữ cái)	MODEL_TRANSLATED	poetry_abc
+6d3_sense:cf839254eec6a78a	điệp ngữ cuối câu / phần kết Abgesang (lặp lại từ hoặc cụm từ để nhấn mạnh, đặc biệt ở đoạn kết)	MODEL_TRANSLATED	journalism_rhetoric
+6d3_sense:2df1f424efdaed8f	phía trên nếp gấp báo (vị trí nửa trên trang nhất của báo khổ lớn, dễ thấy nhất khi bày bán trước quầy)	MODEL_TRANSLATED	journalism_layout
+6d3_sense:389bf954b95a1067	phía trên nếp gấp báo (vị trí nổi bật ở nửa trên trang nhất của báo khổ lớn khi gấp đôi bày bán)	MODEL_TRANSLATED	newsroom_layout
+6d3_sense:6a9a129010457a2e	thuộc ê-kíp sáng tạo chủ chốt "trên vạch" (những người định hướng sáng tạo và tiếng nói tác phẩm như biên kịch, nhà sản xuất, đạo diễn và diễn viên chính)	MODEL_TRANSLATED	film_broadcast_above_the_line
+6d3_sense:0bfdced6e21752f1	(chi phí) "trên vạch" (khoản chi theo dự án trả cho đội ngũ sáng tạo chủ chốt như biên kịch và diễn viên)	MODEL_TRANSLATED	film_broadcast_budget
+6d3_sense:dfa676149559bb5f	chủ nghĩa hàn lâm; lối viết khuôn sáo theo quy chuẩn truyền thống	MODEL_TRANSLATED	publishing_criticism
+6d3_sense:c651602db8ba1c54	chủ nghĩa hàn lâm; lối viết khuôn sáo theo quy chuẩn truyền thống	MODEL_TRANSLATED	media_studies
+6d3_sense:363e659032427205	đủ âm tiết cuối (chỉ dòng thơ có đủ số âm tiết theo quy định ở âm bộ cuối)	MODEL_TRANSLATED	prosody_acatalectic
+6d3_sense:bb4adea7f8d921f4	đủ âm tiết cuối (chỉ dòng thơ có đủ số âm tiết ở âm bộ cuối)	MODEL_TRANSLATED	prosody_acatalectic
+6d3_sense:89626b0c91848a10	đủ âm tiết cuối (chỉ dòng thơ có đủ số âm tiết ở âm bộ cuối)	MODEL_TRANSLATED	prosody_acatalectic
+6d3_sense:4ea04372d707a00d	câu thơ đủ nhịp (câu thơ có đủ số âm bộ và số âm tiết theo luật)	MODEL_TRANSLATED	prosody_acatalectic
+6d3_sense:330812ad1635fdbc	câu thơ đủ nhịp (câu thơ có đủ số âm bộ và số âm tiết)	MODEL_TRANSLATED	prosody_acatalectic
+6d3_sense:2dd340d61cb28a70	câu thơ đủ nhịp (câu thơ có đủ số âm bộ và số âm tiết)	MODEL_TRANSLATED	prosody_acatalectic
+6d3_sense:525e3c0d96087a46	báo chí đổi chác quyền tiếp cận (lối làm báo ưu tiên giữ quan hệ phỏng vấn nhân vật quyền lực hoặc nổi tiếng hơn tính khách quan và liêm chính báo chí)	MODEL_TRANSLATED	access_journalism
+6d3_sense:5c57e26f4a40ff5c	tóm tắt khả năng tiếp cận (thuộc tính metadata accessibilitySummary mô tả dễ hiểu về tính năng hoặc hạn chế hỗ trợ tiếp cận nội dung cho người khuyết tật)	MODEL_TRANSLATED	schema_org_publishing
+6d3_sense:9577fd8b4fd9bd68	dễ tiếp cận, dễ hiểu hoặc dễ tiếp thu	MODEL_TRANSLATED	publishing_style
+6d3_sense:e09693dc19b43fff	dễ tiếp cận, dễ hiểu hoặc dễ cảm thụ	MODEL_TRANSLATED	media_studies
+6d3_sense:8821f37aa3b6bd1b	thành viên Hiệp hội Dựng phim Điện ảnh Hoa Kỳ (ACE)	MODEL_TRANSLATED	film_editing_guild
+6d3_sense:779047f59418c946	phi tuyến tính thời gian (kể chuyện không theo trình tự thời gian)	MODEL_TRANSLATED	broadcast_narrative
+6d3_sense:85a5b71dc257b373	thơ nối chữ đầu-cuối (mỗi dòng bắt đầu bằng chữ cái cuối của dòng trước)	MODEL_TRANSLATED	prosody_form
+6d3_sense:8f9973b02e013e72	phát sóng cố định khung giờ hằng ngày (lên sóng cùng một khung giờ mỗi ngày, ít nhất từ thứ Hai đến thứ Sáu)	MODEL_TRANSLATED	broadcast_scheduling
+6d3_sense:5c10995479fefec7	nghề diễn xuất (công việc của diễn viên)	MODEL_TRANSLATED	broadcast_acting
+6d3_sense:d4232f85842ea245	nghề diễn xuất (công việc của diễn viên)	MODEL_TRANSLATED	media_acting
+6d3_sense:1da016e493a9f5d6	mạch hành động / cốt truyện diễn tiến (chuỗi sự kiện có thật hoặc hư cấu tạo nên nội dung chính của vở kịch, bài thơ hay tác phẩm)	MODEL_TRANSLATED	publishing_narrative
+6d3_sense:437655d057b35612	mạch hành động / diễn biến kịch (chuỗi sự kiện tạo nên cốt truyện trong vở kịch hay tác phẩm truyền thông)	MODEL_TRANSLATED	media_narrative
+6d3_sense:d44a34dabf7f5bb6	chính sách phản hồi tương tác công chúng (thuộc tính schema.org actionableFeedbackPolicy nêu cách tòa soạn tiếp nhận và huy động công chúng tham gia góp ý đưa tin)	MODEL_TRANSLATED	schema_org_newsmedia
+6d3_sense:8dd0441864779346	báo cáo hoạt động (báo cáo do viên chức được ủy quyền lập nhằm tổng kết việc thực thi nhiệm vụ cùng thông tin tài chính và quản lý)	HUMAN_REVIEW_REQUIRED	eu_admin_term_in_media
+6d3_sense:f60de9c466c6174b	diễn viên tham gia (thuộc tính schema.org actors chỉ diễn viên trong truyền hình, phát thanh, điện ảnh hoặc trò chơi điện tử)	MODEL_TRANSLATED	schema_org_broadcast
+6d3_sense:8938a46d70fb6cb2	tin thời sự truyền hình trực tiếp tại hiện trường (actuality)	MODEL_TRANSLATED	broadcast_actuality
+6d3_sense:a14091e612c4a31c	phim thời sự ngắn thời kỳ đầu điện ảnh (ghi lại cảnh đời thực trước khi phim truyện phát triển)	MODEL_TRANSLATED	cinema_history
+6d3_sense:77f02446fb3b4425	dấu sắc (ký hiệu dấu phụ ´)	MODEL_TRANSLATED	typography_orthography
+6d3_sense:ee5ae671b7be02ef	dấu sắc (ký hiệu dấu phụ ´)	MODEL_TRANSLATED	typography_orthography
+6d3_sense:3b89aacfce826676	dấu sắc (ký hiệu dấu phụ ´)	MODEL_TRANSLATED	typography_orthography
+6d3_sense:9af0d4fc8023a2e5	lời ứng tác / thoại ngẫu hứng ngoài kịch bản (ad lib)	MODEL_TRANSLATED	broadcast_ad_lib
+6d3_sense:e375d0df4a160e12	lời thoại ứng biến ngẫu hứng ngoài kịch bản (ad lib)	MODEL_TRANSLATED	media_ad_lib
+6d3_sense:8557a9bdbdb54b50	tác phẩm chuyển thể (tác phẩm được chuyển thể từ một loại hình truyền thông khác)	MODEL_TRANSLATED	journalism_adaptation
+6d3_sense:c9f4f4f235ae0e6b	tác phẩm chuyển thể (tác phẩm phát thanh/truyền hình chuyển thể từ một loại hình khác)	MODEL_TRANSLATED	broadcast_adaptation
+6d3_sense:03d1b2a8d7f216b7	bài hát mới bổ sung vào danh sách phát sóng của đài phát thanh/truyền hình	MODEL_TRANSLATED	radio_playlist_add
+6d3_sense:ff8d38ca8ced7c55	ca khúc mới được đưa vào danh sách phát sóng của đài	MODEL_TRANSLATED	radio_playlist_add
+6d3_sense:5faebb7ab8ec8e09	thuộc tính bổ sung (schema.org additionalProperty: cặp thuộc tính-giá trị biểu diễn đặc điểm bổ sung chưa có trường chuyên biệt trong schema.org)	MODEL_TRANSLATED	schema_org_property
+6d3_sense:5a8ae6521e11047a	quyết định tương xứng của EU (quyết định xác nhận một quốc gia ngoài EU hoặc tổ chức quốc tế bảo đảm mức độ bảo vệ dữ liệu cá nhân tương đương)	HUMAN_REVIEW_REQUIRED	eu_privacy_law_in_media
+6d3_sense:7e1cad546e0b5e23	chương trình kề cận quảng cáo (phần nội dung phát sóng ngay trước hoặc ngay sau một đoạn quảng cáo)	MODEL_TRANSLATED	broadcast_adjacency
+6d3_sense:a3dabd0eb40138cb	ký tự phụ bổ nghĩa đồ họa (như trong chữ Linear B, âm tiết nhỏ gắn kèm chữ biểu ý để rút gọn tính từ bổ nghĩa)	MODEL_TRANSLATED	epigraphy_publishing
+6d3_sense:4d2ef5a78b3bfa40	ký tự phụ bổ nghĩa đồ họa trong văn tự cổ	MODEL_TRANSLATED	epigraphy_media
+6d3_sense:e147427b86a129c8	câu thơ Adonic (dòng thơ cổ điển gồm một âm bộ dactyl và một âm bộ spondee)	MODEL_TRANSLATED	classical_prosody
+6d3_sense:c393266b5b67dd35	chăm sóc tâm lý hậu chương trình (hỗ trợ cảm xúc do ê-kíp sản xuất truyền hình cung cấp cho người chơi/khách mời sau show có áp lực cao)	MODEL_TRANSLATED	tv_production_aftercare
+6d3_sense:1845101d54deee00	chương trình bình luận hậu tập phim (talk show phát ngay sau nhằm bàn luận về một chương trình truyền hình vừa lên sóng)	MODEL_TRANSLATED	tv_aftershow
+6d3_sense:898628cc843961ae	cỡ chữ agate (cỡ chữ in nằm giữa pearl và nonpareil, được chuẩn hóa ở mức 5,5 point)	MODEL_TRANSLATED	typography_agate
+6d3_sense:b5ea899d272f97d6	đơn vị dòng quảng cáo agate (bằng 1/14 inch chiều cao cột báo)	MODEL_TRANSLATED	print_advertising_agate
+6d3_sense:ececf1861f114ac5	cỡ chữ agate (cỡ chữ in 5,5 point trong ngành in báo)	MODEL_TRANSLATED	typography_agate
+6d3_sense:975ef148c9cd6e59	đơn vị chiều cao dòng agate (1/14 inch)	MODEL_TRANSLATED	print_advertising_agate
+6d3_sense:7d34f02ecd0c02fe	hành động đồng thuận (schema.org AgreeAction: hành vi bày tỏ sự đồng tình với một mệnh đề, chủ đề hoặc luận điểm cùng các bên liên quan)	MODEL_TRANSLATED	schema_org_action
+6d3_sense:2559cdb8eb05282e	đài phát thanh trên máy bay (trạm vô tuyến phát sóng từ một tàu bay)	MODEL_TRANSLATED	broadcast_station
+6d3_sense:d44cf66851400a4b	ca trực phát sóng (khối thời lượng lên sóng liên tục của phát thanh viên, thường kéo dài 4 hoặc 6 giờ)	MODEL_TRANSLATED	radio_airshift
+6d3_sense:9d10c2e36ee80d03	khoảng phổ phát sóng (không gian gồm một số tần số lân cận khả dụng cho phát thanh/truyền hình trong một băng tần)	MODEL_TRANSLATED	broadcast_spectrum
+6d3_sense:600a516aa7d74b76	(tiếng lóng khiêu dâm) bị xâm nhập đồng thời cả ba đường (âm đạo, hậu môn và miệng)	HUMAN_REVIEW_REQUIRED	nsfw_off_domain_in_media_studies
+6d3_sense:0d7e86ac34590e7c	thơ chia ly lúc bình minh (alba: thể thơ trữ tình truyền thống vùng Provence)	MODEL_TRANSLATED	poetry_alba
+6d3_sense:8e814e142f2722f6	thơ chia ly lúc bình minh (alba: thể thơ trữ tình truyền thống vùng Provence)	MODEL_TRANSLATED	poetry_alba
+6d3_sense:6beaea3b17458a42	thơ chia ly lúc bình minh (alba: thể thơ trữ tình truyền thống vùng Provence)	MODEL_TRANSLATED	poetry_alba
+6d3_sense:f88eaa69ab0cb435	thơ nhịp Alcaeus (thể thơ Hy Lạp cổ gồm các âm bộ spondee, iamb và dactyl)	MODEL_TRANSLATED	classical_prosody
+6d3_sense:3124c584d4b5b318	thơ nhịp Alcaeus (thể thơ Hy Lạp cổ gồm các âm bộ spondee, iamb và dactyl)	MODEL_TRANSLATED	classical_prosody
+6d3_sense:277cb8d1aa178f00	(thơ) nhịp Alcman (câu thơ tứ bộ dactyl)	MODEL_TRANSLATED	classical_prosody
+6d3_sense:93e8d2736e793114	câu thơ mười hai âm tiết / thể alexandrine	MODEL_TRANSLATED	prosody_alexandrine
+6d3_sense:bf6a3724ee39b859	bản lưu chứng cứ phóng viên (alibi copy: bản sao tin bài đã đăng kèm ghi chép của phóng viên được lưu kho phòng trường hợp kiện tụng pháp lý)	MODEL_TRANSLATED	newsroom_alibi_copy
+6d3_sense:6d115da8d3b13643	đối tượng liên kết chuẩn giáo dục (schema.org AlignmentObject mô tả sự tương ứng giữa tài nguyên học tập và một nút trong khung chương trình giáo dục)	MODEL_TRANSLATED	schema_org_education
+6d3_sense:5764b5a2dee87b9f	máy kẹp hàm cá sấu (máy có cặp hàm kẹp khỏe với một hàm mở giống hàm cá sấu)	HUMAN_REVIEW_REQUIRED	off_domain_machinery_in_publishing
+6d3_sense:897011259c1c00b7	máy kẹp hàm cá sấu (máy có hàm mở giống hàm cá sấu)	HUMAN_REVIEW_REQUIRED	off_domain_machinery_in_media_studies
+6d3_sense:68f221896871d33f	tít phụ / tiêu đề thay thế (thuộc tính schema.org alternativeHeadline chỉ nhan đề thứ cấp của tác phẩm)	MODEL_TRANSLATED	schema_org_editing
+6d3_sense:2b846157ad2a0c25	mang phong cách điện ảnh Robert Altman (đậm tính tự nhiên nhưng có góc nhìn cách điệu và cú ngoặt mang tính giải cấu trúc)	MODEL_TRANSLATED	cinema_style
+6d3_sense:725401848a6f454c	tính lưỡng thuộc âm tiết (phụ âm vừa đóng vai trò âm cuối âm tiết trước vừa là âm đầu âm tiết sau)	MODEL_TRANSLATED	prosody_phonology
+6d3_sense:7644c733bddf114c	báo chí mai phục (chiến thuật phóng viên bất ngờ chặn hỏi nhân vật bất hợp tác ở nơi công cộng để thu phản ứng tức thì)	MODEL_TRANSLATED	ambush_journalism
+6d3_sense:0d5e922f356feadb	thơ đối đáp luân phiên (amoebaeum)	MODEL_TRANSLATED	classical_poetry
+6d3_sense:bf812d698944bf0e	kênh phát thanh sóng trung (schema.org AMRadioChannel chỉ kênh phát thanh sử dụng điều chế biên độ AM)	MODEL_TRANSLATED	schema_org_radio
+6d3_sense:1e520d5af8beb1e8	thơ ngắn ca ngợi tình yêu và rượu vang (theo phong cách Anacreon)	MODEL_TRANSLATED	classical_poetry
+6d3_sense:d980d82bf7535048	bài báo phân tích chuyên sâu (schema.org AnalysisNewsArticle: bài báo dựa trên sự kiện thực tế nhưng kết hợp chuyên môn của tác giả để đưa ra diễn giải và kết luận)	MODEL_TRANSLATED	schema_org_news_writing
+6d3_sense:0c3559fc322e2a46	dựng cảnh cắt cận phân tích (analytical editing: cắt sang cỡ cảnh cận hơn ngay trong cùng cảnh quay để nhấn mạnh chi tiết)	MODEL_TRANSLATED	film_editing
+6d3_sense:1cf7b7b3b6290364	thuộc kỹ thuật in bản kẽm nổi (anastatic: quy trình in bản sao hình vẽ từ bản in nổi tạo trên tấm kẽm)	MODEL_TRANSLATED	print_technology
+6d3_sense:867eb7ca52bc1a65	âm tiết lưỡng trị / anceps (âm tiết có thể là ngắn hoặc dài)	MODEL_TRANSLATED	classical_prosody
+6d3_sense:84766254d9eac867	ký hiệu hiệu đính cổ học ⟨⸔⟩ hoặc ⟨⸕⟩ ghi ở lề để đánh dấu chữ bị thiếu	MODEL_TRANSLATED	textual_criticism
+6d3_sense:fb4ba3ce453b0a4a	ký hiệu hiệu đính cổ học ⟨⸔⟩ hoặc ⟨⸕⟩ ghi ở lề đánh dấu đoạn văn bản thiếu	MODEL_TRANSLATED	textual_criticism
+6d3_sense:cf2a38439b1f98a7	tin nhẹ kết bản tin ("and finally": tin hài hước, nhẹ nhàng về động vật hoặc chuyện thú vị đặt ở cuối bản tin khi thiếu tin lớn)	MODEL_TRANSLATED	broadcast_news_format
+6d3_sense:68758cde7c1d3f5d	độ phân giải góc (khoảng cách góc nhỏ nhất giữa hai vật thể mà thiết bị như radar hay kính thiên văn còn phân biệt được riêng rẽ)	HUMAN_REVIEW_REQUIRED	off_domain_optics_radar_in_broadcasting
+6d3_sense:c64a6baeea6918da	trục định lượng mực anilox (phương pháp cấp lượng mực chuẩn xác cho bản in flexo nhờ trục cứng phủ hàng triệu ô li ti giữ mực)	MODEL_TRANSLATED	flexo_printing
+6d3_sense:670a969028e614a4	dị đẳng âm tiết (hệ thống thi luật có các âm tiết khác nhau về trường độ)	MODEL_TRANSLATED	prosody
+6d3_sense:21adbdf967c1cc02	lối viết thơ dị đẳng âm tiết	MODEL_TRANSLATED	prosody
+6d3_sense:e6c32e5f6723bba8	lãi suất phần trăm hằng năm thực tế (APR: tỷ lệ chi phí vay hoặc lợi suất đầu tư hằng năm biểu thị bằng một con số phần trăm gồm cả phí giao dịch)	HUMAN_REVIEW_REQUIRED	off_domain_finance_in_publishing
+6d3_sense:c587abb4a45f567d	máy liên lạc siêu tốc giả tưởng (ansible trong tiểu thuyết khoa học viễn tưởng)	MODEL_TRANSLATED	sci_fi_publishing
+6d3_sense:77c0ca38090b06a8	bản in duyệt mẫu đầu tiên (answer print: bản phim hoàn chỉnh đầu tiên đã chỉnh màu và ghép âm thanh gửi khách hàng duyệt trước khi nhân bản hàng loạt)	MODEL_TRANSLATED	film_post_production
+6d3_sense:285a23b3fbb34cd2	bộ chuyển mạch ăng-ten (công tắc cho phép chọn ăng-ten kết nối với máy phát, máy thu hoặc máy thu phát)	MODEL_TRANSLATED	broadcast_engineering
+6d3_sense:b5004e31906dbfe9	âm tiết thứ ba tính từ cuối từ (antepenultima)	MODEL_TRANSLATED	prosody
+6d3_sense:6a165ea5b14cf4b5	Kỷ Nhân Sinh (Anthropocene: đơn vị thời gian địa chất đặc trưng bởi giai đoạn hoạt động của con người tác động rõ rệt đến khí hậu và hệ sinh thái Trái Đất)	HUMAN_REVIEW_REQUIRED	off_domain_geology_in_media_studies
+6d3_sense:b057c84e5dea8d21	đối xứng Pindar đảo ngược (khổ strophe của hệ thống này ứng với hệ thống kia)	MODEL_TRANSLATED	classical_prosody
+6d3_sense:f5482b650dbbd71d	phản đối thuyết tác giả điện ảnh (chống lại quan điểm coi đạo diễn là tác giả duy nhất của bộ phim)	MODEL_TRANSLATED	film_theory
+6d3_sense:e3d89ca86d8d4ca1	âm bộ antibacchius (hai âm tiết nhấn theo sau bởi một âm tiết không nhấn)	MODEL_TRANSLATED	prosody_foot
+6d3_sense:33eb461e1881ac06	phim phản tài liệu (tác phẩm tài liệu phá vỡ hoặc đối lập với chuẩn mực thông thường của phim tài liệu)	MODEL_TRANSLATED	film_genre
+6d3_sense:771cbaea8a20376c	phim phản điện ảnh (bộ phim cố tình tránh né hoặc lật đổ các đặc trưng thông thường của điện ảnh)	MODEL_TRANSLATED	film_genre
+6d3_sense:c872231b45d08a73	phản kịch (vở kịch cố tình né tránh các quy ước thông thường như cốt truyện mạch lạc và cách giải quyết)	MODEL_TRANSLATED	drama_genre
+6d3_sense:949c3a851054bab4	tác phẩm phản thơ	MODEL_TRANSLATED	poetry_movement
+6d3_sense:290a856fed15a739	tác giả viết phản thơ	MODEL_TRANSLATED	poetry_movement
+6d3_sense:96e6a03861e7f2c5	trào lưu phản thơ	MODEL_TRANSLATED	poetry_movement
+6d3_sense:6f19dce5bc3ff3d3	(kiểu chữ) nét đậm đều cổ điển (chỉ phong cách chữ in kiểu antique)	MODEL_TRANSLATED	typography_antique
+6d3_sense:87cdc60b3301f32a	(kiểu chữ) nét đậm đều cổ điển (antique)	MODEL_TRANSLATED	typography_antique
+6d3_sense:337debd29a75fb5d	kiểu chữ nét đậm đều (antique: bộ chữ có nét dày đậm, độ rộng các nét gần như bằng nhau)	MODEL_TRANSLATED	typography_antique
+6d3_sense:7900e5459e278ff9	kiểu chữ nét đậm đều (antique)	MODEL_TRANSLATED	typography_antique
+6d3_sense:48392b223933a2ba	thuộc âm bộ antispast	MODEL_TRANSLATED	classical_prosody
+6d3_sense:30313f7eb22040e1	thuộc khổ đối ca (antistrophe)	MODEL_TRANSLATED	classical_prosody
+6d3_sense:c1d985ba634c5492	chuyển thành khổ đối ca (antistrophe)	MODEL_TRANSLATED	classical_prosody
+6d3_sense:2cdc2ab53dc57776	sân khấu phản quy ước (các tác phẩm sân khấu đi ngược lại chuẩn mực kịch truyền thống)	MODEL_TRANSLATED	drama_movement
+6d3_sense:9a85768bf2544f66	dấu nháy đơn biện minh (dấu nháy đơn thêm vào từ tiếng Scotland để tạo dáng giống dạng rút gọn tiếng Anh)	MODEL_TRANSLATED	orthography_editing
+6d3_sense:9efc44a29ad6d6c6	thuộc phép dùng dấu nháy đơn (')	MODEL_TRANSLATED	orthography_editing
+6d3_sense:d277c4c55d4a2507	mang vẻ mục đồng lý tưởng hóa; thơ mộng đồng quê	MODEL_TRANSLATED	literary_style
+6d3_sense:b5e9af97bfb40b8b	mang vẻ mục đồng lý tưởng hóa; thơ mộng đồng quê	MODEL_TRANSLATED	literary_style
+6d3_sense:237aa563d72d43f5	quỷ vương tối cao	MODEL_TRANSLATED	fantasy_fiction
+6d3_sense:f7e0fb3355aa3c12	nguyên mẫu (nhân vật, vật thể hoặc câu chuyện dựa trên một hình mẫu đã biết)	MODEL_TRANSLATED	publishing_archetype
+6d3_sense:22e718d3aae776ad	thuộc phong cách nhà thơ trào phúng Hy Lạp cổ Archilochus	MODEL_TRANSLATED	classical_literature
+6d3_sense:5a1774dab9613235	vùng phủ sóng phát thanh/truyền hình (phạm vi khu vực mà người dùng có thể thu nhận dịch vụ phát sóng)	MODEL_TRANSLATED	broadcast_coverage_area
+6d3_sense:2b3a2e43ff489a9d	mang phong cách đặc trưng của nhà thơ Ý Ludovico Ariosto (1474–1533)	MODEL_TRANSLATED	literary_style
+6d3_sense:83ebc3106d04993c	thuộc về nhà soạn kịch Aristophanes, các vở kịch hoặc thơ của ông	MODEL_TRANSLATED	classical_drama
+6d3_sense:1e60fe8c4ad489d4	thuộc về nhà soạn kịch Aristophanes, các vở kịch hoặc thơ của ông	MODEL_TRANSLATED	classical_drama
+6d3_sense:45f8bd840c7c8474	thuộc cao độ nâng giọng khi phát âm âm tiết mang trọng âm	MODEL_TRANSLATED	prosody_arsis
+6d3_sense:2a6e98f8d7242e2c	thuộc phần phách mạnh (arsis) trong một âm bộ thơ	MODEL_TRANSLATED	prosody_arsis
+6d3_sense:7e8d528929ea2aa1	phách mạnh (arsis: phần mạnh hơn của một âm bộ thơ, chứa âm tiết dài hoặc âm tiết mang trọng âm)	MODEL_TRANSLATED	prosody_arsis
+6d3_sense:9670b992abd60942	số lượng bản in giới hạn của tác phẩm nghệ thuật (thuộc tính schema.org artEdition chỉ tổng số bản được in ra)	MODEL_TRANSLATED	schema_org_publishing

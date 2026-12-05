@@ -1,0 +1,27 @@
+{
+  "domainId": "tech_it",
+  "updatedAt": "2026-12-04T16:26:16Z",
+  "lastBatchCompleted": 32,
+  "entriesProcessed": 4425,
+  "sensesProcessed": 4792,
+  "statusCounts": {
+    "MODEL_TRANSLATED": 163,
+    "HUMAN_REVIEW_REQUIRED": 2,
+    "SOURCE_VERIFIED": 585,
+    "PENDING": 4042
+  },
+  "sourceCounts": {
+    "llm_context_translation": 164,
+    "upstream_6d2_6d3": 97,
+    "kaikki_vi_multiword_pos": 54,
+    "wikipedia_wikidata_verified": 261,
+    "core_definition_aligned_curated": 111,
+    "pending_translation": 4042,
+    "official_glossary_vi": 44,
+    "skypedia_multiword_pos": 10,
+    "kaikki_vi_domain_marker": 8,
+    "core_definition_aligned_llm": 1
+  },
+  "outputSha256": "fcdfeaa067dc91a10ee7fbef4ab8be92427bb455af2250859eab7203d62659de",
+  "completed": true
+}

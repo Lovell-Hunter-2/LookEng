@@ -1,0 +1,150 @@
+sense_id	meaningVi	translationStatus	note
+6d3_sense:036c4e15bf9bee74	hậu tố chỉ phụ tố cấu tạo từ (-fix, như tiền tố prefix, hậu tố suffix)	MODEL_TRANSLATED	linguistics morphology
+6d3_sense:d8874111664b8bc4	hậu tố tạo động từ chỉ việc gắn kết theo cách xác định (-fix)	MODEL_TRANSLATED	linguistics syntax
+6d3_sense:4a6c0b9af905c650	ký hiệu chú giải hình thái ngôi thứ nhất theo chuẩn Leipzig (1)	MODEL_TRANSLATED	Leipzig glossing rules
+6d3_sense:4bfd6c6f01b4da09	ký hiệu chú giải hình thái ngôi thứ hai theo chuẩn Leipzig (2)	MODEL_TRANSLATED	Leipzig glossing rules
+6d3_sense:6c8ea74b1dd8599e	ký hiệu chú giải hình thái ngôi thứ ba theo chuẩn Leipzig (3)	MODEL_TRANSLATED	Leipzig glossing rules
+6d3_sense:f6a37bf5b73fe0ce	ký hiệu chú giải tham tố chủ thể động từ ngoại động chuẩn theo Leipzig (A)	MODEL_TRANSLATED	Leipzig glossing rules
+6d3_sense:f3462d8c9abbef16	ngôn ngữ nhân tạo sáng tạo hoàn toàn mới (không vay mượn từ ngôn ngữ tự nhiên có sẵn)	MODEL_TRANSLATED	conlang/morphology
+6d3_sense:c413539133ff4d7d	thuộc cách vắng mặt / cách thiếu vắng (abessive)	MODEL_TRANSLATED	grammatical case
+6d3_sense:b96adfd3da2829fd	cách vắng mặt / từ ở cách abessive (biểu thị sự thiếu vắng hoặc không có)	MODEL_TRANSLATED	grammatical case
+6d3_sense:4116a9f4035f1d0b	cách vắng mặt (abessive case - biến cách biểu thị nghĩa "không có" hay "thiếu")	MODEL_TRANSLATED	morphology
+6d3_sense:f26cc2aa69fddbf7	điệp ngữ cuối đoạn / phần kết đoạn đối ứng (Abgesang)	HUMAN_REVIEW_REQUIRED	prosody/German metrical term
+6d3_sense:27b9729e80c34c79	ký hiệu chú giải cách ly khai / cách xuất xứ theo chuẩn Leipzig (ABL)	MODEL_TRANSLATED	Leipzig glossing rules
+6d3_sense:d21adcf3b0968e29	thuộc cách ly khai (ablative)	MODEL_TRANSLATED	morphology
+6d3_sense:775527c618e25cd9	mang nghĩa cách ly khai / cách tách rời (biểu thị sự rời khỏi, công cụ hoặc xuất xứ)	MODEL_TRANSLATED	morphology
+6d3_sense:32648be16137c54e	cấu trúc cách ly khai độc lập (cụm phân từ/danh từ ở cách ly khai đứng tách biệt ngữ pháp với mệnh đề chính trong tiếng Latinh)	MODEL_TRANSLATED	classical syntax/morphology
+6d3_sense:dd9caba73af9d7fe	tính chất cách ly khai	MODEL_TRANSLATED	morphology
+6d3_sense:0e9a49b2115fb06d	biến âm nguyên âm gốc / ablaut (hiện tượng biến đổi nguyên âm căn tố để đánh dấu biến đổi ngữ pháp hoặc ngữ nghĩa)	MODEL_TRANSLATED	phonology/morphology
+6d3_sense:4db43b4f8bac2b90	ký hiệu chú giải cách tuyệt đối theo chuẩn Leipzig (ABS)	MODEL_TRANSLATED	Leipzig glossing rules
+6d3_sense:e080b037de01c39e	sở chỉ vắng mặt (trạng thái ký hiệu ngôn ngữ có vật quy chiếu rỗng, hư vô hoặc không tồn tại)	MODEL_TRANSLATED	semantics
+6d3_sense:43386e23d65a5e0a	độc lập cú pháp / tuyệt đối (cụm từ không phụ thuộc trực tiếp về cú pháp vào phần còn lại của câu)	MODEL_TRANSLATED	syntax
+6d3_sense:7f06ad46d6258cfe	so sánh cực cấp tuyệt đối trong nhóm ngôn ngữ Rô-man (dạng hậu tố -issimo diễn tả mức độ tột bậc không cần đối chiếu)	MODEL_TRANSLATED	linguistics
+6d3_sense:30720feb0359332d	so sánh cực cấp tuyệt đối trong tiếng Hy Lạp (nhấn mạnh tính chất vượt trội mà không so sánh trực tiếp)	MODEL_TRANSLATED	linguistics
+6d3_sense:1d19ee0df0c23d54	cấp so sánh tuyệt đối trong tiếng Romania (dùng phó từ foarte/tare trước tính từ)	MODEL_TRANSLATED	linguistics syntax
+6d3_sense:dd8580544da0ab04	hình thái so sánh tuyệt đối trong tiếng Romania	MODEL_TRANSLATED	linguistics morphology
+6d3_sense:d198db62be9d4d2d	thuộc cách tuyệt đối / cách bị tác (absolutive - đánh dấu tham tố duy nhất của nội động từ và bị thể của ngoại động từ)	MODEL_TRANSLATED	ergative-absolutive morphology
+6d3_sense:b87801ebeb5eadf1	cách tuyệt đối / cụm từ ở cách tuyệt đối (absolutive)	MODEL_TRANSLATED	morphology
+6d3_sense:7890661981c4e6ec	động từ phân từ tuyệt đối không biến ngôi (diễn tả hành động phụ cùng chủ ngữ với động từ chính)	MODEL_TRANSLATED	morphology
+6d3_sense:3a157fe017cf50aa	khác biệt nội tại về cấu trúc ngôn ngữ / ngôn ngữ cách biệt (abstand - khác biệt bản thân hệ thống ngôn ngữ học)	MODEL_TRANSLATED	sociolinguistics
+6d3_sense:7290f86b177979d0	trừu tượng (mang tính khái niệm, phi cụ thể trong cú pháp học)	MODEL_TRANSLATED	syntax
+6d3_sense:05397d77ab4e7707	trừu tượng (mang tính khái niệm trong hình thái học)	MODEL_TRANSLATED	morphology
+6d3_sense:8397556edd1d22f3	động từ chuyển động đa hướng / lặp lại (trong nhóm ngôn ngữ Slav, luôn mang thể chưa hoàn thành)	MODEL_TRANSLATED	Slavic linguistics
+6d3_sense:7ca13774f01a631b	chữ viết abugida (hệ thống chữ âm tiết mà ký tự phụ âm mang nguyên âm mặc định và biến đổi bằng dấu phụ)	MODEL_TRANSLATED	phonetics/writing systems
+6d3_sense:d5f711f7998f5024	đầy đủ âm tiết (câu thơ có đủ số lượng âm tiết quy định ở âm bộ cuối)	MODEL_TRANSLATED	prosody/phonology
+6d3_sense:27ee8d5c4b58939a	thuộc câu thơ đủ âm tiết ở âm bộ cuối	MODEL_TRANSLATED	prosody
+6d3_sense:8c8db62cc621c5c3	câu thơ trọn vẹn âm bộ (có đầy đủ số âm bộ và âm tiết)	MODEL_TRANSLATED	prosody/phonology
+6d3_sense:a2146abc246a04bc	câu thơ đủ nhịp đầy âm tiết	MODEL_TRANSLATED	prosody
+6d3_sense:ce2ef094c1dca4c2	ký hiệu chú giải đối cách theo chuẩn Leipzig (ACC)	MODEL_TRANSLATED	Leipzig glossing rules
+6d3_sense:9296f9b8020449d5	hình thái biến cách từ / từ pháp biến đổi (sự biến hình của từ)	MODEL_TRANSLATED	morphology
+6d3_sense:00f49ce5d37652e8	sự điều tiết thích ứng giao tiếp (điều chỉnh lối nói cho tương đồng với người đối thoại trong diễn ngôn)	MODEL_TRANSLATED	discourse analysis
+6d3_sense:7fd7b0e25da37440	thể từ vựng hoàn tất dần (accomplishment - tình huống có quá trình biến đổi theo thời gian tới điểm kết thúc tự nhiên)	MODEL_TRANSLATED	semantics/aktionsart
+6d3_sense:1e6db0ac00b47c06	tình huống hoàn tất có quá trình (accomplishment trong cú pháp)	MODEL_TRANSLATED	syntax/aktionsart
+6d3_sense:b6ef92f1edd5a158	thể hành động hoàn tất có đích (accomplishment trong hình thái)	MODEL_TRANSLATED	morphology/aktionsart
+6d3_sense:bf023b4b2c30cc76	khuyết đầu (câu thơ bị thiếu âm tiết mở đầu theo quy chuẩn nhịp)	MODEL_TRANSLATED	phonology/prosody
+6d3_sense:f1ef4036f55368e9	thiếu âm tiết đầu câu thơ (acephalous)	MODEL_TRANSLATED	prosody
+6d3_sense:e32641318ac3d8c9	thể từ vựng thành tựu tức thời (achievement - sự biến đổi trạng thái diễn ra trong khoảnh khắc)	MODEL_TRANSLATED	semantics/aktionsart
+6d3_sense:5e87f763aa7f8ba1	tình huống đạt đích tức thời (achievement trong cú pháp)	MODEL_TRANSLATED	syntax/aktionsart
+6d3_sense:1f7632b0abe730db	thể hành động tức thời (achievement trong hình thái)	MODEL_TRANSLATED	morphology/aktionsart
+6d3_sense:5862cb8ad777dfcd	biến thể ngôn ngữ thượng tầng / chuẩn mực (acrolect - biến thể được xem là trang trọng và chuẩn tắc nhất)	MODEL_TRANSLATED	sociolinguistics
+6d3_sense:6c662e4f6a66dd95	chỉ hành động có chủ thể và bị thể (actional)	MODEL_TRANSLATED	syntax
+6d3_sense:c93abbf3ac9f3e0c	ở dạng chủ động (không phải dạng bị động)	MODEL_TRANSLATED	syntax
+6d3_sense:fa94f29afcf1e1a3	theo hình thái chủ động	MODEL_TRANSLATED	morphology
+6d3_sense:a2d3e717fd2abcfb	thể từ vựng hoạt động (activity - hành động diễn ra theo thời gian không có điểm kết thúc tự nhiên)	MODEL_TRANSLATED	semantics/aktionsart
+6d3_sense:a2119cd554206b1d	tình huống hoạt động vô đích (activity trong cú pháp)	MODEL_TRANSLATED	syntax/aktionsart
+6d3_sense:609e8fd415e55252	thể hoạt động kéo dài không đích (activity trong hình thái)	MODEL_TRANSLATED	morphology/aktionsart
+6d3_sense:23272ef8bd56639d	tác thể / chủ thể thực hiện hành động của động từ	MODEL_TRANSLATED	syntax
+6d3_sense:5d2f698408ca4f72	chủ thể hành động của động từ	MODEL_TRANSLATED	morphology
+6d3_sense:59f86443da5f525e	bén sắc / phát âm ở phần trước khoang miệng	MODEL_TRANSLATED	phonetics/phonology
+6d3_sense:2ffb006eeeae9c46	thanh điệu cao sắc (trọng âm hoặc thanh điệu cao hơn các thanh khác)	MODEL_TRANSLATED	phonology
+6d3_sense:9322c1339e7e429a	phát âm sắc / ở phần trước khoang miệng	MODEL_TRANSLATED	morphology/phonology
+6d3_sense:22e0c8163e76f7a7	dấu sắc / thanh điệu cao (dấu trọng âm cao hơn các âm khác)	MODEL_TRANSLATED	phonology
+6d3_sense:efd914ae66f27b66	tạo âm sắc cao / đặt trọng âm sắc	MODEL_TRANSLATED	phonetics
+6d3_sense:4993dc0a71ce6e52	phát âm với thanh điệu cao sắc	MODEL_TRANSLATED	phonology
+6d3_sense:e308d03e9ab45631	gắn dấu sắc hoặc âm sắc cao	MODEL_TRANSLATED	morphology
+6d3_sense:06838cee652bf1b0	từ hoặc cụm từ bổ sung ý nghĩa (như also, even, nor)	MODEL_TRANSLATED	syntax
+6d3_sense:fdf1f9a74ff8e34c	từ chức năng bổ sung (như also, even, nor)	MODEL_TRANSLATED	morphology
+6d3_sense:bcb5b385b6e01095	người tiếp nhận diễn ngôn / đối tượng hướng tới của phát ngôn	MODEL_TRANSLATED	discourse analysis
+6d3_sense:78b1f7ecf9079450	từ xưng hô / từ ngữ dùng để gọi ai đó	MODEL_TRANSLATED	pragmatics/syntax
+6d3_sense:9174d0dd3d164405	thuộc cách kề cận / cách lân cận (adessive - chỉ vị trí sát bên)	MODEL_TRANSLATED	syntax
+6d3_sense:0063d81293785d76	cách kề cận / từ ở cách adessive	MODEL_TRANSLATED	syntax
+6d3_sense:262e32581baf62f0	cách kề cận (adessive case - biến cách danh từ chỉ vị trí ở gần, tại hoặc bên cạnh)	MODEL_TRANSLATED	case grammar
+6d3_sense:64e594fb09784509	ký hiệu chú giải tính từ theo chuẩn Leipzig (ADJ)	MODEL_TRANSLATED	Leipzig glossing rules
+6d3_sense:a4e5cb537661dd66	cặp thoại liền kề (adjacency pair - cặp hai lượt phát ngôn kế tiếp nhau trong hội thoại)	MODEL_TRANSLATED	discourse analysis
+6d3_sense:007297788bb3d800	có tính chất tính từ / hoạt động như tính từ	MODEL_TRANSLATED	syntax
+6d3_sense:fcc3ba4266357840	thuộc phạm trù tính từ	MODEL_TRANSLATED	morphology
+6d3_sense:3a4f6cf636be79f7	tính từ hóa (chuyển hóa một từ loại khác thành tính từ)	MODEL_TRANSLATED	syntax/morphology
+6d3_sense:9664b107deda22a1	thành tố phụ thuộc cấu trúc X-bar (adjunct - thành tố vừa là nút con vừa là nút chị em của X-bar)	MODEL_TRANSLATED	generative syntax
+6d3_sense:db40fc07336ecfb6	bổ ngữ tùy chọn / thành phần phụ trạng ngữ (có thể lược bỏ về ngữ pháp nhưng bổ sung nghĩa cho câu)	MODEL_TRANSLATED	syntax
+6d3_sense:b64595fbcb37bb02	định ngữ danh từ / thuộc bổ nghĩa cho danh từ (adnominal)	MODEL_TRANSLATED	syntax
+6d3_sense:492e20aa1a538494	cách định danh / ngữ đoạn bổ nghĩa danh từ (như tính từ hoặc mệnh đề quan hệ)	MODEL_TRANSLATED	syntax
+6d3_sense:45cd0fb8de12e474	theo chức năng định ngữ bổ nghĩa cho danh từ	MODEL_TRANSLATED	syntax
+6d3_sense:c1232d93e68203bc	tính từ danh hóa (tính từ được dùng như danh từ)	MODEL_TRANSLATED	syntax
+6d3_sense:a2aa8051405a08ee	giới-hậu từ / adposition (hư từ kết hợp với ngữ đoạn gồm cả giới từ đứng trước và hậu từ đứng sau)	MODEL_TRANSLATED	syntax
+6d3_sense:a8baf42514786654	thuộc về hoặc mang tính chất giới-hậu từ	MODEL_TRANSLATED	syntax
+6d3_sense:37ade3718ae28bf8	theo kiểu giới-hậu từ	MODEL_TRANSLATED	syntax
+6d3_sense:11fb30adba6d535c	ký hiệu chú giải trạng từ theo chuẩn Leipzig (ADV)	MODEL_TRANSLATED	Leipzig glossing rules
+6d3_sense:70bc0219ddce232e	phát âm dịch về phía trước khoang miệng (advanced)	MODEL_TRANSLATED	phonetics
+6d3_sense:c9da8088e0433099	âm vị dịch về phía trước bộ máy phát âm	MODEL_TRANSLATED	phonology
+6d3_sense:ede420e2a9d225eb	có vị trí cấu âm hướng ra trước	MODEL_TRANSLATED	phonology/morphology
+6d3_sense:95a2dd32aa1d5af1	đẩy gốc lưỡi ra trước (ATR - kiểu cấu âm mở rộng khoang hầu khi phát âm nguyên âm)	MODEL_TRANSLATED	articulatory phonetics
+6d3_sense:eea2766118c37354	hoạt động như trạng từ / mang tính phó từ	MODEL_TRANSLATED	syntax
+6d3_sense:d3e5501771fdd557	trạng ngữ / cụm từ có chức năng trạng từ	MODEL_TRANSLATED	syntax
+6d3_sense:8d9d352f62a6102c	từ hoặc ngữ đóng vai trò trạng ngữ	MODEL_TRANSLATED	morphology
+6d3_sense:34ab717f07599d16	sinh cách dùng làm trạng ngữ (danh từ chia ở sở hữu cách nhưng giữ chức năng trạng từ)	MODEL_TRANSLATED	syntax
+6d3_sense:f3596c62fc87b417	số từ chỉ số lần (từ biểu thị số lần đếm được như "hai lần")	MODEL_TRANSLATED	syntax
+6d3_sense:3370384f2ebcd5a1	phân từ trạng ngữ (phân từ bổ nghĩa cho động từ tương đương một mệnh đề trạng ngữ)	MODEL_TRANSLATED	syntax
+6d3_sense:3dea7fce17966516	cách đồng đẳng / cách so sánh ngang bằng ("giống như" trong các ngôn ngữ như Inuktitut)	MODEL_TRANSLATED	syntax/case grammar
+6d3_sense:a305a97bd3ff748b	lời khẳng định / câu trả lời đồng thuận	MODEL_TRANSLATED	syntax/pragmatics
+6d3_sense:61f52401b68c9aab	câu khẳng định (câu xác nhận một mệnh đề thay vì phủ định)	MODEL_TRANSLATED	syntax
+6d3_sense:b8f81ce1b9e90676	thuộc về phép gắn phụ tố (affixation)	MODEL_TRANSLATED	syntax/morphology
+6d3_sense:a7fff5fc08e9bcd8	âm tắc xát (affricate - âm tố kết hợp pha tắc và pha xát)	MODEL_TRANSLATED	phonetics
+6d3_sense:d722a05f76bed0ee	sự biến đổi thành âm tắc xát (affrication)	MODEL_TRANSLATED	phonetics
+6d3_sense:b0706ddaf576bf84	quá trình tắc xát hóa âm vị	MODEL_TRANSLATED	phonology
+6d3_sense:c0cd98d679090bab	âm trượt yếu đi sau (yếu tố nguyên âm yếu hơn nối ngay sau nguyên âm chính trong nguyên âm đôi giảm dần)	MODEL_TRANSLATED	phonetics
+6d3_sense:302b2a0b97100873	tác thể / vai nghĩa người hành động (agent - thực thể thực hiện hành động trong tình huống)	MODEL_TRANSLATED	semantic roles/syntax
+6d3_sense:02ee35a41a18409c	tác thể thực hiện hành động trong cấu trúc ngữ nghĩa	MODEL_TRANSLATED	morphology/semantics
+6d3_sense:129657fc02b7ba41	danh từ chỉ tác thể / danh từ chỉ người hành động (như teacher từ teach)	MODEL_TRANSLATED	syntax/word formation
+6d3_sense:21611bc3abcc9f8c	danh từ phái sinh chỉ người hay vật thực hiện hành động	MODEL_TRANSLATED	morphology
+6d3_sense:0ee8069228bf378b	phân từ đối tượng tác động (dạng động từ đóng vai trò định ngữ chỉ đối tượng bị tác động trong nhóm ngôn ngữ Phần-Ugric)	HUMAN_REVIEW_REQUIRED	Finno-Ugric linguistics
+6d3_sense:f872e73c59587d80	cấu tạo danh từ chỉ tác thể (agential)	MODEL_TRANSLATED	morphology
+6d3_sense:ea0ece600152c437	phụ tố tạo danh từ chỉ tác thể	MODEL_TRANSLATED	morphology
+6d3_sense:7fc4219feb2e89cd	biểu thị tác thể hoặc người thực hiện (như hậu tố -er)	MODEL_TRANSLATED	syntax
+6d3_sense:ea5f23555bd318eb	thuộc về tác thể ngữ pháp thực hiện hành động của động từ	MODEL_TRANSLATED	syntax
+6d3_sense:adec5e484df61f3f	sự danh hóa chỉ tác thể (biến động từ hành động thành danh từ chỉ người thực hiện)	MODEL_TRANSLATED	syntax
+6d3_sense:8821c50804c2325e	theo kiểu chỉ tác thể	MODEL_TRANSLATED	syntax
+6d3_sense:4210380f8796f857	tính tác thể / mức độ chủ động thực hiện hành vi	MODEL_TRANSLATED	syntax/semantics
+6d3_sense:8bf13a9de75f6450	chắp dính (kết hợp các căn tố với nhau mà không làm biến dạng hình thức hay nghĩa gốc)	MODEL_TRANSLATED	morphology
+6d3_sense:9a3269975598e735	cấu tạo từ theo phương thức chắp dính	MODEL_TRANSLATED	morphology
+6d3_sense:1ff068e05e0385be	sự chắp dính hình thái (phương thức ghép căn tố và phụ tố giữ nguyên ranh giới, ít biến đổi âm)	MODEL_TRANSLATED	morphology
+6d3_sense:f1c93f0b20f03579	bước hợp nhất cú pháp (trong sinh ngôn ngữ tự nhiên, gộp các thành tố cú pháp lại với nhau)	MODEL_TRANSLATED	computational linguistics
+6d3_sense:82ebbfdefe1e2b6b	tương đương ngữ nghĩa / đồng nghĩa cấu trúc khác nhau	MODEL_TRANSLATED	semantics
+6d3_sense:2bcf8a0890560eff	câu chuyển hóa đồng nghĩa (câu cùng nghĩa nhưng khác cấu trúc cú pháp so với câu khác)	MODEL_TRANSLATED	systemic linguistics
+6d3_sense:773654d009d05171	ký hiệu chú giải sự hòa hợp ngữ pháp theo chuẩn Leipzig (AGR)	MODEL_TRANSLATED	Leipzig glossing rules
+6d3_sense:9e4b3bb44470867d	hòa hợp ngữ pháp (tương ứng với từ khác về giống, số, cách hoặc ngôi)	MODEL_TRANSLATED	syntax
+6d3_sense:5452ff417285f78f	hiện tượng trung hòa nguyên âm akanye trong nhóm ngôn ngữ Slav (nhập các nguyên âm /o/, /e/, /a/ không mang trọng âm)	HUMAN_REVIEW_REQUIRED	Slavic historical phonology
+6d3_sense:0808c49f9b782ee1	ký hiệu chú giải cách hướng tới theo chuẩn Leipzig (ALL)	MODEL_TRANSLATED	Leipzig glossing rules
+6d3_sense:1298df43f3387248	thuộc cách hướng tới (allative - chỉ sự chuyển động hướng về một địa điểm)	MODEL_TRANSLATED	syntax
+6d3_sense:fb7cd4e5af7c4441	cách hướng tới / từ ở cách allative	MODEL_TRANSLATED	syntax
+6d3_sense:11828828e281b8ca	tha âm vị / biến thể âm vị (allophone - các biến thể phát âm khác nhau về mặt âm học của cùng một âm vị)	MODEL_TRANSLATED	phonology
+6d3_sense:6a44b2da2b45edc8	hiện tượng biến thể tha âm vị (allophony - trạng thái một âm vị có nhiều thể hiện âm học khác nhau)	MODEL_TRANSLATED	phonetics
+6d3_sense:348eddee1bcda762	biến thể thanh điệu (allotone - các biến thể cao độ của một thanh vị)	MODEL_TRANSLATED	phonology
+6d3_sense:b1a997c92a03e726	biến thể hình thức của cùng đơn vị từ vựng (allotrope ngôn ngữ học)	HUMAN_REVIEW_REQUIRED	specialized lexicology sense
+6d3_sense:1a1b690ca714cedd	tiền tố phủ định Hy Lạp alpha privative (tiền tố a-/an- biểu thị sự thiếu vắng hoặc phủ định)	MODEL_TRANSLATED	historical morphology
+6d3_sense:fa6986e7390270b6	tiền tố phủ định a- / α- có nguồn gốc Hy Lạp	MODEL_TRANSLATED	syntax/morphology
+6d3_sense:4d04c27039310074	từ cấu tạo bằng tiền tố phủ định alpha privative	MODEL_TRANSLATED	syntax/morphology
+6d3_sense:46b84f7b1d6d8c9f	tiền tố phủ định alpha privativum (a-)	MODEL_TRANSLATED	morphology
+6d3_sense:8467d3075b050fbd	từ mang tiền tố phủ định alpha privativum	MODEL_TRANSLATED	morphology
+6d3_sense:cec417fb9136b4c3	sự luân phiên cấu trúc cú pháp (hai cách diễn đạt song song cho cùng quan hệ ngữ pháp như chuyển đổi tân ngữ gián tiếp)	MODEL_TRANSLATED	syntax/morphology
+6d3_sense:c4040d017fbc49b1	lựa chọn thay thế giữa hai hay nhiều khả năng	MODEL_TRANSLATED	morphology
+6d3_sense:4d924055b825481e	âm lợi (phát âm bằng cách đầu lưỡi chạm hoặc tiến sát gờ lợi hàm trên)	MODEL_TRANSLATED	articulatory phonetics
+6d3_sense:e9084cc8f9a7ff3c	tính chất cấu âm lợi (alveolarity)	MODEL_TRANSLATED	phonetics
+6d3_sense:9a8eafe25bece4ec	sự lợi hóa âm thanh (biến đổi lịch đại chuyển các âm khác về vị trí cấu âm lợi)	MODEL_TRANSLATED	historical phonetics
+6d3_sense:06533b632543b5e6	thuộc âm lợi-ngạc cứng (phụ âm có vị trí cấu âm trung gian giữa âm vành lưỡi và âm mặt lưỡi)	MODEL_TRANSLATED	phonetics
+6d3_sense:70b383ffe0b80542	phụ âm lợi-ngạc cứng (alveolo-palatal)	MODEL_TRANSLATED	phonetics
+6d3_sense:86f089410145c654	lợi-ngạc cứng (phát âm ở vùng sau lợi kết hợp ngạc hóa mạnh)	MODEL_TRANSLATED	phonetics
+6d3_sense:e28cde2eeebbe514	âm lợi-ngạc cứng có ngạc hóa mạnh	MODEL_TRANSLATED	phonology
+6d3_sense:3fd08ba89057b367	lưỡng âm tiết / đồng thời làm âm cuối và âm đầu (ambisyllabic)	MODEL_TRANSLATED	phonology
+6d3_sense:3a58a5a52b8e397e	tính chất phụ âm kép liên âm tiết (một phụ âm đóng vai trò cả âm cuối âm tiết trước lẫn âm đầu âm tiết sau)	MODEL_TRANSLATED	phonetics/phonology
+6d3_sense:0b98774754665a06	sự nâng cấp sắc thái nghĩa (quá trình một từ dần mang hàm nghĩa tích cực hơn theo thời gian)	MODEL_TRANSLATED	historical semantics
+6d3_sense:fc8973e0acf0ec41	thuộc hệ thống phiên âm ngữ âm Mỹ (ký hiệu phiên âm dành cho các ngôn ngữ bản địa châu Mỹ và châu Âu)	MODEL_TRANSLATED	phonetics

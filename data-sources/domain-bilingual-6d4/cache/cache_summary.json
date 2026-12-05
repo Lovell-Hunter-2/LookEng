@@ -1,0 +1,14 @@
+{
+  "generatedAt": "2026-12-04T16:05:29Z",
+  "sqlitePath": "data-sources/domain-bilingual-6d4/cache/bilingual_sources.sqlite",
+  "sqliteBytes": 8110080,
+  "targetHeadwords": 18581,
+  "pendingHeadwords": 17560,
+  "cncfViTerms": 33,
+  "k8sViTerms": 155,
+  "core_aligned_rows": 21338,
+  "skypedia_mw_rows": 547,
+  "kaikki_vi_rows": 22022,
+  "wiki_cached_total": 17560,
+  "wiki_with_vi": 5507
+}

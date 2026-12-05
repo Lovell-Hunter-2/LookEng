@@ -1,0 +1,151 @@
+sense_id	meaningVi	translationStatus	note
+6d2_sense:7bbb025a76c1d9f8	bản mã KEM (chuỗi bit tạo ra bởi thuật toán đóng gói khóa dùng làm đầu vào cho bước giải đóng gói)	MODEL_TRANSLATED	NIST post-quantum cryptography
+6d2_sense:9983528268f787ab	độ bao phủ tổ hợp (p, t) (tỉ lệ các tổ hợp C(n, t) đạt mức phủ cấu hình tối thiểu p)	MODEL_TRANSLATED	NIST combinatorial testing
+6d2_sense:e8400ffb283c6e66	chuỗi bit 0 độ dài s (chuỗi gồm s bit mang giá trị '0')	MODEL_TRANSLATED	NIST cryptography notation
+6d2_sense:e5534f4b4a841816	chuỗi x bit 0 (ví dụ 0^5 = 00000 trong ký hiệu mật mã học)	MODEL_TRANSLATED	NIST cryptography notation
+6d2_sense:01a0eeabb040c6a8	octet toàn số 0 (0x00 dùng làm dấu kết thúc trường dữ liệu ASCII có độ dài biến đổi)	MODEL_TRANSLATED	NIST/ITU security
+6d2_sense:6f4af0b66560cb4f	biểu diễn nhị phân 8 bit của số thập lục phân X (ví dụ 0x02 = 00000010)	MODEL_TRANSLATED	NIST cryptography notation
+6d2_sense:e0b332481865c4ca	số điện thoại tính cước phụ thu 1-976 (đầu số Bắc Mỹ thu thêm phí người gọi và chia lại cho chủ số)	MODEL_TRANSLATED	telecom
+6d2_sense:b2ffdf417e952d64	chuẩn cáp mạng Ethernet đồng trục mảnh 10BASE2	MODEL_TRANSLATED	computer networks
+6d2_sense:4496b36718a6a50c	chuẩn cáp mạng Ethernet đồng trục dày 10BASE5	MODEL_TRANSLATED	computer networks
+6d2_sense:d9c94a148c715ecb	điểm điều khiển mạng số 1A (1ANCP trong viễn thông)	MODEL_TRANSLATED	telecom networks
+6d2_sense:64cc5475f4ee3ba7	điểm điều khiển mạng số 1 (1NCP)	MODEL_TRANSLATED	telecom networks
+6d2_sense:e47ee0e68a10ce29	công nghệ di động thế hệ 2.5G (các chuẩn trước thế hệ 2.75G)	MODEL_TRANSLATED	mobile networks
+6d2_sense:6879c32d16e13561	công nghệ di động thế hệ 2.75G (các chuẩn chuyển tiếp trước 3G)	MODEL_TRANSLATED	mobile networks
+6d2_sense:b82ba45f702de8f2	xác thực hai yếu tố / 2FA (lưu ý định nghĩa nguồn NIST khớp nhầm với Abstraction - cần kiểm tra)	HUMAN_REVIEW_REQUIRED	NIST upstream def mismatch (Abstraction def attached to 2FA)
+6d2_sense:96778cb8c96b1314	công nghệ di động thế hệ 2G (gồm GSM, TDMA, iDEN và PDC)	MODEL_TRANSLATED	mobile networks
+6d2_sense:e4caf80a4e99e27d	thuật toán mã hóa dữ liệu ba lần dùng hai khóa (2TDEA theo NIST SP 800-67)	MODEL_TRANSLATED	NIST cryptography
+6d2_sense:729545587111ebec	thuật toán mã hóa dữ liệu ba lần dùng ba khóa (3TDEA theo NIST SP 800-67)	MODEL_TRANSLATED	NIST cryptography
+6d2_sense:2813f8f48237e5e2	trả về mã lỗi 404 (báo hiệu trang web hoặc tài nguyên không tìm thấy)	MODEL_TRANSLATED	web programming
+6d2_sense:9ce7b43bd8b80b7f	đoạn số nguyên [a, b] (tập hợp các số nguyên x thỏa mãn a ≤ x ≤ b)	MODEL_TRANSLATED	NIST cryptography notation
+6d2_sense:76e0fb56f97e0071	biểu diễn nhị phân [T]2 của số nguyên T theo độ dài và thứ tự bit thỏa thuận	MODEL_TRANSLATED	NIST cryptography notation
+6d2_sense:2a954b560649186c	biểu diễn nhị phân m bit [x]m của số nguyên không âm x (với x < 2^m)	MODEL_TRANSLATED	NIST cryptography notation
+6d2_sense:1a8453c013c20716	biểu diễn nhị phân s bit [x]s của số nguyên không âm x (với x < 2^s)	MODEL_TRANSLATED	NIST cryptography notation
+6d2_sense:59d961571435d1e2	phép chia lấy dư a mod b (trả về phần dư khi chia số nguyên a cho b)	MODEL_TRANSLATED	NIST cryptography/math
+6d2_sense:4c2004d404d6c0ac	đầu ra A(i) của lần lặp thứ i trong đường ống thứ nhất ở chế độ lặp song song kép	MODEL_TRANSLATED	NIST cryptography
+6d2_sense:aebce16d730d8fb4	thử nghiệm A/B (phương pháp thống kê so sánh hai kỹ thuật A và B để kiểm chứng hiệu quả và ý nghĩa thống kê)	MODEL_TRANSLATED	Google ML glossary
+6d2_sense:73558bf13f5d9f1e	cơ quan thẩm định thuộc tính / AA (tổ chức được công nhận quyền xác thực liên kết thuộc tính với danh tính PKI)	MODEL_TRANSLATED	NIST PKI
+6d2_sense:0609c219cc43f624	dữ liệu xác thực bổ sung / AAD (dữ liệu đầu vào của hàm mã hóa xác thực chỉ được xác thực chứ không mã hóa)	MODEL_TRANSLATED	NIST cryptography
+6d2_sense:f27fe1ad71c205dc	cấp độ đảm bảo xác thực / AAL (phân hạng đánh giá độ mạnh của quy trình xác thực)	MODEL_TRANSLATED	NIST digital identity
+6d2_sense:4020845478b3970d	báo cáo đánh giá sau diễn tập / AAR (tài liệu tổng hợp phát hiện và khuyến nghị sau bài kiểm thử)	MODEL_TRANSLATED	NIST cybersecurity
+6d2_sense:936e2031232787f0	kiểm soát truy cập dựa trên thuộc tính / ABAC (tập quy tắc xác định điều kiện cho phép truy cập)	MODEL_TRANSLATED	NIST access control
+6d2_sense:a5ce5dd43c9c1476	phần mềm bị bỏ rơi / abandonware (phần mềm không còn được cập nhật, bảo trì hay bảo hộ thương mại)	MODEL_TRANSLATED	software engineering
+6d2_sense:4249cb24f4266420	danh bạ quay số rút gọn lưu trên thẻ SIM (ADN)	MODEL_TRANSLATED	mobile security
+6d2_sense:ec6325d1f8c91713	thuộc suy luận hồi tố / suy diễn giả thuyết (abductive inference)	MODEL_TRANSLATED	AI/logic
+6d2_sense:c85a353d6bbee694	nghiên cứu loại bỏ thành phần / ablation (kỹ thuật tạm bỏ một đặc trưng hoặc thành phần khỏi mô hình để đánh giá tầm quan trọng)	MODEL_TRANSLATED	Google ML/data science
+6d2_sense:58a0952b71f6bf62	gỡ bỏ cơ chế từ chối của mô hình ngôn ngữ lớn (chỉnh sửa tham số nội bộ để xóa hành vi từ chối trả lời)	MODEL_TRANSLATED	AI/ML
+6d2_sense:8e54ea6c4b39bc33	quá trình gỡ bỏ rào cản từ chối trên mô hình ngôn ngữ lớn (abliteration)	MODEL_TRANSLATED	AI/ML
+6d2_sense:71c39bef64afd031	trừu tượng hóa mã nguồn (tái cấu trúc mã để tách phần xử lý chi tiết thành lớp trừu tượng)	MODEL_TRANSLATED	software engineering
+6d2_sense:06b3da3de7a16dee	mẫu thiết kế nhà máy trừu tượng (Abstract Factory - mẫu khởi tạo tách biệt việc tạo họ đối tượng qua lớp factory trừu tượng)	MODEL_TRANSLATED	software design patterns
+6d2_sense:d3bd381ce68eddf3	sự trừu tượng hóa hệ thống (ẩn giấu chi tiết phần cứng và cài đặt phức tạp phía sau lớp giao diện đơn giản cho người dùng)	MODEL_TRANSLATED	CNCF cloud computing
+6d2_sense:5c19b2498d7187e6	tính trừu tượng trong lập trình (giảm độ phức tạp hệ thống phần mềm bằng cách che giấu chi tiết cài đặt sau API đơn giản)	MODEL_TRANSLATED	MDN/programming
+6d2_sense:b45dfa283fb86060	góc nhìn trừu tượng hóa (chế độ biểu diễn đối tượng chỉ giữ thông tin liên quan mục tiêu và bỏ qua chi tiết thừa)	MODEL_TRANSLATED	NIST cybersecurity
+6d2_sense:8ae3da7a18947cdd	tính trừu tượng hóa mô-đun (ẩn chi tiết thực thi khỏi giao diện thành phần để giảm phụ thuộc và tăng tính mô-đun)	MODEL_TRANSLATED	software engineering
+6d2_sense:319136a225e12b7f	kiểm soát truy cập / AC (quy trình cấp phép hoặc từ chối yêu cầu truy cập hệ thống thông tin và cơ sở vật chất)	MODEL_TRANSLATED	NIST access control
+6d2_sense:51af569e75f4bf2a	chip tăng tốc tính toán AI (phần cứng chuyên dụng thực hiện các phép tính cốt lõi của học sâu)	MODEL_TRANSLATED	Google ML glossary
+6d2_sense:7751513a918e668f	màu nhấn / màu accent (màu nổi bật tương phản với nền để làm rõ phần đang kích hoạt trên giao diện web)	MODEL_TRANSLATED	MDN web UI
+6d2_sense:017fde233c59ef67	mức chấp thuận sử dụng (thuật toán và độ dài khóa được phê chuẩn sử dụng theo chuẩn FIPS hoặc NIST SP)	MODEL_TRANSLATED	NIST cryptography
+6d2_sense:b05b23970f19107e	truy xuất bộ nhớ (quá trình định vị và đọc ghi dữ liệu trong bộ nhớ)	MODEL_TRANSLATED	programming
+6d2_sense:91b1e45071a1ee7e	cơ quan cấp quyền truy cập (thực thể giám sát và cấp đặc quyền truy cập cho các thực thể được ủy quyền)	MODEL_TRANSLATED	NIST/DevOps
+6d2_sense:f8049ebe571ae805	độ phức tạp tấn công truy cập (mức độ phức tạp của cuộc tấn công cần thiết để khai thác lỗ hổng phần mềm)	MODEL_TRANSLATED	NIST CVSS/security
+6d2_sense:5d10a554d36446c8	ma trận kiểm soát truy cập (bảng có hàng là chủ thể, cột là đối tượng và ô là tập quyền truy cập)	MODEL_TRANSLATED	NIST cybersecurity
+6d2_sense:428a908ac028d50b	mô hình kiểm soát truy cập (biểu diễn hình thức các chính sách bảo mật để chứng minh giới hạn lý thuyết của hệ thống)	MODEL_TRANSLATED	NIST cybersecurity
+6d2_sense:8b0805c79b6a54ca	chính sách kiểm soát truy cập (tập hợp quy tắc xác định điều kiện cho phép truy cập tài nguyên)	MODEL_TRANSLATED	NIST cybersecurity
+6d2_sense:c6a29cb6833f4e06	hệ thống kiểm soát truy cập (tập hợp quy trình thường được tự động hóa để kiểm soát quyền truy cập vào khu vực hoặc thông tin)	MODEL_TRANSLATED	NIST cybersecurity
+6d2_sense:7411b70050d02afa	hồ sơ quyền truy cập (bảng liên kết người dùng với danh sách đối tượng được bảo vệ mà người đó có quyền truy cập)	MODEL_TRANSLATED	NIST cybersecurity
+6d2_sense:b6da34d00b2d167b	vector tấn công truy cập (yêu cầu tiếp cận cục bộ hay từ xa cần thiết để khai thác lỗ hổng bảo mật)	MODEL_TRANSLATED	NIST CVSS/security
+6d2_sense:8566194d624911cb	cây trợ năng / Accessibility tree (cấu trúc cây do trình duyệt tạo từ DOM để cung cấp thông tin cho công cụ đọc màn hình)	MODEL_TRANSLATED	MDN web accessibility
+6d2_sense:ce55faa11a5923dd	mô tả trợ năng / accessible description (văn bản bổ sung ngữ cảnh giúp người dùng công nghệ hỗ trợ hiểu rõ thành phần UI)	MODEL_TRANSLATED	MDN web accessibility
+6d2_sense:bd57067c15b9c05d	tên gọi trợ năng / accessible name (nhãn văn bản gắn với phần tử HTML cho trình đọc màn hình nhận biết mục đích)	MODEL_TRANSLATED	MDN web accessibility
+6d2_sense:8f973b8c78df2c76	mã số đăng ký trình tự sinh học (mã định danh duy nhất gán cho trình tự DNA hoặc protein trong cơ sở dữ liệu)	MODEL_TRANSLATED	bioinformatics/data science
+6d2_sense:5e61c88d49304611	tài khoản blockchain (thực thể trên chuỗi khối được định danh bằng địa chỉ và có thể gửi giao dịch)	MODEL_TRANSLATED	NIST blockchain
+6d2_sense:f7fc21f90bff41ae	liên kết tài khoản định danh liên hợp (gắn nhiều mã định danh liên hợp với một tài khoản người dùng)	MODEL_TRANSLATED	NIST digital identity
+6d2_sense:c0f46a3c33ea3621	khôi phục tài khoản (khả năng lấy lại quyền sở hữu tài khoản thuê bao cùng dữ liệu và quyền hạn kèm theo)	MODEL_TRANSLATED	NIST digital identity
+6d2_sense:af86e2fbfbf95d4a	phân giải đối khớp tài khoản (gắn tài khoản liên hợp với thông tin người dùng đã lưu sẵn tại bên tin cậy)	MODEL_TRANSLATED	NIST digital identity
+6d2_sense:6b3f44ad5af39cb6	tính giải trình / truy vết trách nhiệm (thuộc tính bảo đảm mọi hành động của một thực thể đều truy vết duy nhất về thực thể đó)	MODEL_TRANSLATED	NIST cybersecurity
+6d2_sense:39fc802b2129d844	mã quy chuẩn kế toán vật tư mật mã (mã số quy định mức kiểm soát tối thiểu đối với thiết bị bảo mật COMSEC)	MODEL_TRANSLATED	NIST COMSEC
+6d2_sense:bb18e6953058afb3	số hiệu kế toán vật tư mật mã (mã số cấp cho từng thiết bị hoặc tài liệu mật mã tại nơi xuất xưởng để theo dõi)	MODEL_TRANSLATED	NIST COMSEC
+6d2_sense:f45faa8a2fc561e0	sự công nhận năng lực phòng thử nghiệm (xác nhận chính thức phòng thí nghiệm đủ năng lực thực hiện phép thử hoặc hiệu chuẩn)	MODEL_TRANSLATED	NIST standards
+6d2_sense:931467434bbc275d	thanh ghi tích lũy / biến tích lũy (thanh ghi hoặc biến lưu kết quả trung gian của phép tính hoặc truyền dữ liệu)	MODEL_TRANSLATED	computer architecture/programming
+6d2_sense:1138dee784e4edc3	độ chính xác phân loại / accuracy (số dự đoán phân lớp đúng chia cho tổng số dự đoán)	MODEL_TRANSLATED	Google ML glossary
+6d2_sense:3fc3b65bad9925d3	độ chính xác đồng bộ dữ liệu PNT (mức độ thống nhất giữa các giá trị vị trí, dẫn đường, thời gian đo được tại một thời điểm)	MODEL_TRANSLATED	NIST PNT security
+6d2_sense:5d3e92c97836ca77	độ chính xác so với hệ quy chiếu chuẩn (mức độ phù hợp của giá trị đo được so với chuẩn toàn cầu như UTC hoặc WGS-84)	MODEL_TRANSLATED	NIST PNT security
+6d2_sense:a682cada091abdd4	độ chính xác bảo toàn riêng tư vi phân (mức độ sai khác giữa kết quả truy vấn có nhiễu và kết quả gốc không nhiễu)	MODEL_TRANSLATED	NIST differential privacy
+6d2_sense:68d9ae83a173c670	gửi xác nhận đã nhận gói tin (ACK)	MODEL_TRANSLATED	computer networks
+6d2_sense:aa24c255ce04a902	danh sách kiểm soát truy cập / ACL (danh sách các thực thể kèm quyền hạn được phép truy cập vào tài nguyên)	MODEL_TRANSLATED	NIST cybersecurity
+6d2_sense:ed08721703b108cd	cơ chế kiểm soát truy cập / ACM (cài đặt cụ thể chính sách và mô hình kiểm soát truy cập bằng giao thức hoặc mã chương trình)	MODEL_TRANSLATED	NIST cybersecurity
+6d2_sense:46b07b408b90f7ca	giao thức ACME (giao thức RFC 8555 tự động hóa việc cấp và gia hạn chứng thư số)	MODEL_TRANSLATED	IETF/NIST network security
+6d2_sense:7d81006e4107f459	chính sách kiểm soát truy cập / ACP (viết tắt của Access Control Policy)	MODEL_TRANSLATED	NIST cybersecurity
+6d2_sense:fc297679a6fec775	bên mua sắm / bên thu nhận (bên liên quan mua hoặc tiếp nhận sản phẩm, dịch vụ công nghệ)	MODEL_TRANSLATED	NIST cybersecurity
+6d2_sense:c194f46b1ba59f0c	thời gian bắt tín hiệu vệ tinh ban đầu (thời gian bộ thu GPS cần để khóa tín hiệu vệ tinh và xác định vị trí đầu tiên)	MODEL_TRANSLATED	PNT/networking
+6d2_sense:6a6ee6d9882aa290	giai đoạn thực thi hành động / Act (bước trong vòng lặp tác tử AI nơi agent thực hiện hành động đã chọn như gọi API)	MODEL_TRANSLATED	AI agents
+6d2_sense:75ff617da9cfecdb	hành động / action (trong học tăng cường, cơ chế giúp tác tử chuyển trạng thái môi trường theo chính sách)	MODEL_TRANSLATED	Google ML glossary
+6d2_sense:fa1589c2c642962c	không gian hành động / action space (tập hợp công cụ, API và quyền hạn mà tác tử AI có thể sử dụng để hoàn thành nhiệm vụ)	MODEL_TRANSLATED	Google ML glossary
+6d2_sense:eaa1d6c846929c7f	quá trình kích hoạt bộ xác thực đa yếu tố (nhập yếu tố kích hoạt để mở khóa khả năng xác thực của thiết bị)	MODEL_TRANSLATED	NIST digital identity
+6d2_sense:a8326229102b436d	yếu tố kích hoạt (yếu tố xác thực bổ sung dùng để kích hoạt bộ xác thực đa yếu tố)	MODEL_TRANSLATED	NIST digital identity
+6d2_sense:972d97346d7f2fa2	mã bí mật kích hoạt (mật khẩu cục bộ dùng để kích hoạt bộ xác thực đa yếu tố)	MODEL_TRANSLATED	NIST digital identity
+6d2_sense:152935f0aebd76e0	đang kích hoạt / hợp lệ để biên dịch (đủ điều kiện được trình biên dịch hoặc thông dịch xử lý)	MODEL_TRANSLATED	programming
+6d2_sense:9547ebd8004d581c	phòng thủ mạng chủ động (năng lực đồng bộ theo thời gian thực để phát hiện, phân tích và giảm thiểu mối đe dọa)	MODEL_TRANSLATED	NIST cybersecurity
+6d2_sense:d87b1d498c36807c	dịch vụ thư mục Active Directory (dịch vụ quản lý danh tính và tài nguyên trong mạng miền Windows của Microsoft)	MODEL_TRANSLATED	NIST/IT security
+6d2_sense:c1e645f0d64e974a	học chủ động / active learning (phương pháp huấn luyện trong đó thuật toán chủ động chọn lọc dữ liệu cần gán nhãn để học)	MODEL_TRANSLATED	Google ML glossary
+6d2_sense:beaaef783078a05c	kiểm thử bảo mật chủ động (kiểm thử tương tác trực tiếp với mục tiêu như gửi gói tin thăm dò)	MODEL_TRANSLATED	NIST cybersecurity
+6d2_sense:59aa02bd4ebad164	thẻ định danh chủ động / thẻ RFID dùng pin (thẻ phát tín hiệu nhờ nguồn pin tích hợp)	MODEL_TRANSLATED	NIST IoT/hardware security
+6d2_sense:3bc689d1036bfc0d	các hoạt động vận hành bảo mật (đối tượng đánh giá gồm các tác vụ bảo vệ hệ thống có con người tham gia như sao lưu, giám sát mạng)	MODEL_TRANSLATED	NIST/DevOps
+6d2_sense:f7807b167f07a1bc	hoạt động quy trình (tập hợp các tác vụ gắn kết thuộc một quy trình bảo mật)	MODEL_TRANSLATED	NIST cybersecurity
+6d2_sense:e57517c832646cf4	tác nhân đe dọa / nguồn gây rủi ro (nguồn phát sinh rủi ro có thể dẫn đến tác động gây hại)	MODEL_TRANSLATED	NIST risk management
+6d2_sense:bce398faa5275c61	rủi ro tồn dư thực tế (mức rủi ro còn lại sau khi ban quản trị đã áp dụng biện pháp giảm thiểu)	MODEL_TRANSLATED	NIST risk management
+6d2_sense:23ef796eaba8d9b9	năng lực tác động vật lý (khả năng điều khiển làm thay đổi trạng thái trong thế giới thực của thiết bị IoT/CPS)	MODEL_TRANSLATED	NIST IoT/CPS
+6d2_sense:f43986adf69ba0a5	AD (viết tắt của Active Directory - dịch vụ quản lý danh tính miền Windows)	MODEL_TRANSLATED	NIST cybersecurity
+6d2_sense:c773f7305a761aca	tùy biến trực tiếp không hạ tầng cố định / ad hoc (kết nối mạng trực tiếp giữa các nút không cần router hay điểm truy cập)	MODEL_TRANSLATED	computer networks
+6d2_sense:536b4df45433d3ae	mạng không dây ngang hàng tức thời / mạng Ad Hoc (kết nối trực tiếp thiết bị không dây không qua trạm gốc)	MODEL_TRANSLATED	computer networks
+6d2_sense:00b1b75c5a0fd562	thuật toán tối ưu AdaGrad (biến thể hạ gradient tự động điều chỉnh tốc độ học riêng cho từng tham số)	MODEL_TRANSLATED	Google ML glossary
+6d2_sense:0e3371b114df3749	khả năng thích ứng kiến trúc (thuộc tính hệ thống cho phép điều chỉnh trước thay đổi mô hình đe dọa mà không tốn chi phí lớn)	MODEL_TRANSLATED	NIST cyber resiliency
+6d2_sense:6b62babf6f7d2c67	thích nghi mô hình (từ đồng nghĩa với tinh chỉnh mô hình / fine-tuning)	MODEL_TRANSLATED	Google ML glossary
+6d2_sense:d89bd3cd05dc2634	mẫu thiết kế bộ chuyển đổi / Adapter Pattern (mẫu cấu trúc chuyển đổi giao diện một lớp thành giao diện tương thích)	MODEL_TRANSLATED	software engineering
+6d2_sense:28c7741b8a8389c1	dữ liệu xác thực bổ sung / AAD (dữ liệu đầu vào chỉ được kiểm tra toàn vẹn chứ không mã hóa)	MODEL_TRANSLATED	NIST cryptography
+6d2_sense:584dcfa5c49a2529	dữ liệu đầu vào bổ sung (thông tin hai bên cùng biết được gắn kết mật mã với khóa đang được bảo vệ)	MODEL_TRANSLATED	NIST cryptography
+6d2_sense:a0e67e94e23c4013	địa chỉ ví chuỗi khối (chuỗi ký tự rút gọn dẫn xuất từ khóa công khai bằng hàm băm dùng nhận và gửi tài sản số)	MODEL_TRANSLATED	NIST blockchain
+6d2_sense:99b7221bae0f1c49	địa chỉ mạng (chuỗi ký tự định danh nút mạng như địa chỉ IP, email hoặc URL)	MODEL_TRANSLATED	computer networks
+6d2_sense:b00e3e9f61ddc08f	địa chỉ định danh SIP công khai / Address of Record (URI trỏ tới miền dịch vụ định vị người dùng)	MODEL_TRANSLATED	VoIP/computer networks
+6d2_sense:8508706acf35011f	giao thức phân giải địa chỉ / ARP (giao thức ánh xạ địa chỉ IP sang địa chỉ vật lý MAC trong mạng cục bộ)	MODEL_TRANSLATED	computer networks
+6d2_sense:9b3097a4a80b45bc	có thể xử lý linh hoạt / đặc tả tùy biến theo bối cảnh (addressable trong tuân thủ bảo mật HIPAA)	HUMAN_REVIEW_REQUIRED	NIST HIPAA spec verb tagging
+6d2_sense:cd912278d028bdad	bảo mật tương xứng / an ninh phù hợp mức độ rủi ro (biện pháp bảo vệ cân xứng với mức thiệt hại tiềm tàng)	MODEL_TRANSLATED	NIST cybersecurity
+6d2_sense:76a4acf1834ae1bb	số ngôi / bậc tham số của hàm hoặc phép toán (adicity)	MODEL_TRANSLATED	programming/logic
+6d2_sense:c8ff8d399e417002	bảng định tuyến nhận vào adj-RIB-In (các tuyến đường học được từ thông điệp cập nhật BGP của router láng giềng)	MODEL_TRANSLATED	BGP networking
+6d2_sense:fed5a764686b9da3	bảng định tuyến quảng bá ra adj-RIB-Out (các tuyến đường router BGP sẽ công bố cho đối tác theo chính sách cục bộ)	MODEL_TRANSLATED	BGP networking
+6d2_sense:f2c31c338a0ce46b	quản trị viên hệ thống (viết gọn của admin - người vận hành và bảo trì hệ thống máy tính hoặc mạng)	MODEL_TRANSLATED	computer networks
+6d2_sense:6abd3d0e241e358b	quản trị hệ thống (thực hiện bảo trì và vận hành tổng thể cho máy tính, mạng và thiết bị ngoại vi)	MODEL_TRANSLATED	IT operations
+6d2_sense:f9e43f540296a6f7	miền quản trị (tập hợp logic các máy chủ và tài nguyên mạng chịu sự quản lý bởi cùng bộ chính sách)	MODEL_TRANSLATED	computer networks
+6d2_sense:72f875184c5203a2	sự cố vi phạm hành chính về bảo mật (vi phạm quy trình chưa làm lộ khóa mật mã nhưng cần khắc phục ngay)	MODEL_TRANSLATED	NIST COMSEC
+6d2_sense:d62923a233b25e60	người quản trị hệ thống mạng (người chịu trách nhiệm cài đặt phần mềm, quản lý thông tin và bảo trì mạng)	MODEL_TRANSLATED	computer networks
+6d2_sense:37ae787fae58b221	nền tảng Adobe Flash (công nghệ đa phương tiện web cũ của Adobe đã ngừng hỗ trợ từ năm 2021)	MODEL_TRANSLATED	MDN web tech
+6d2_sense:feb833bf9a1548b4	khoảng tiến con trỏ ký tự / advance measure (tổng chiều rộng hoặc chiều cao chiếm chỗ của glyph dùng định nghĩa đơn vị CSS như ch)	MODEL_TRANSLATED	MDN CSS typography
+6d2_sense:c39c6d7e0af583c2	Chuẩn Mã hóa Tiên tiến / AES (thuật toán mã hóa khối đối xứng do chính phủ Hoa Kỳ phê chuẩn bảo vệ dữ liệu điện tử)	MODEL_TRANSLATED	NIST cryptography
+6d2_sense:d16ac41c4124b3b8	mối đe dọa dai dẳng có chủ đích / APT (tác nhân tấn công trình độ cao, nguồn lực lớn nhắm xâm nhập dài hạn để đánh cắp dữ liệu)	MODEL_TRANSLATED	NIST cybersecurity
+6d2_sense:75ef50d10a47e666	chuẩn giao tiếp ổ đĩa ATA / IDE (đặc tả giao diện truyền dữ liệu thiết bị lưu trữ từ tính)	MODEL_TRANSLATED	hardware/storage
+6d2_sense:f4c1c357b3b7e2e8	mẫu đối kháng / adversarial example (mẫu kiểm thử được chỉnh sửa tinh vi nhằm đánh lừa mô hình học máy phân loại sai)	MODEL_TRANSLATED	NIST adversarial ML
+6d2_sense:66f5ec598c410fcd	học máy đối kháng (các kỹ thuật tấn công khai thác bản chất thống kê dựa trên dữ liệu của hệ thống học máy)	MODEL_TRANSLATED	NIST adversarial ML
+6d2_sense:bc4b270bddbe3270	hệ quả bất lợi (tác động không mong muốn gắn liền với một tổn thất an ninh)	MODEL_TRANSLATED	NIST risk management
+6d2_sense:02ef89234b356fcd	sự cố an ninh mạng bất lợi (mọi sự kiện có nguy cơ tác động tiêu cực tới an ninh mạng)	MODEL_TRANSLATED	NIST cybersecurity
+6d2_sense:164dd2bfaccf1af3	tình huống bất lợi / áp lực tấn công (điều kiện khắc nghiệt, cuộc tấn công hoặc xâm phạm nhắm vào hệ thống)	MODEL_TRANSLATED	NIST cyber resiliency
+6d2_sense:74a3ef9677f24c2a	hàm mã hóa xác thực AE trong chế độ GCM (mã hóa bản rõ thành bản mã và sinh thẻ xác thực trên AAD và bản mã)	MODEL_TRANSLATED	NIST GCM cryptography
+6d2_sense:0719827fe2da3591	AES (viết tắt của Chuẩn Mã hóa Tiên tiến theo FIPS 197)	MODEL_TRANSLATED	NIST cryptography
+6d2_sense:ce02552c82ceeb66	phép toán mã hóa đơn khối AES(k, input) (mã hóa một khối 128-bit bằng khóa k theo chuẩn FIPS 197)	MODEL_TRANSLATED	NIST cryptography
+6d2_sense:4e2704e2505d0b43	Báo cáo sau diễn tập / After Action Report (tài liệu tổng hợp kết quả và khuyến nghị sau kiểm thử ứng phó)	MODEL_TRANSLATED	NIST cybersecurity
+6d2_sense:1382bbe44870168c	nhật ký ảnh sau cập nhật (nhật ký giao dịch lưu trạng thái bản ghi cơ sở dữ liệu ngay sau khi ghi đè)	MODEL_TRANSLATED	database engineering
+6d2_sense:eb048fa359268638	bảng điều khiển giám sát bảo mật cấp cơ quan (dashboard thu thập và hiển thị lỗi mức đối tượng đánh giá cho nhân sự có thẩm quyền)	MODEL_TRANSLATED	NIST security monitoring
+6d2_sense:44d2acd7c9797728	tác tử AI / agent (phần mềm có khả năng suy luận đầu vào để lập kế hoạch và thực thi hành động thay mặt người dùng)	MODEL_TRANSLATED	Google ML/AI agents
+6d2_sense:11f43cb1550b1a14	tác tử phần mềm / chương trình đại diện (chương trình thực thi công việc thay mặt cá nhân hoặc tổ chức)	MODEL_TRANSLATED	NIST cybersecurity
+6d2_sense:592503434a06aeb4	điều phối đa tác tử / agent orchestration (quản lý và định tuyến tập trung các tác vụ con cho nhiều sub-agent hoặc LLM)	MODEL_TRANSLATED	AI agents
+6d2_sense:4d6e51b39b405a12	có tính tác tử tự chủ / agentic (hành động tự chủ thay mặt người dùng, đặc biệt trong AI tác tử)	MODEL_TRANSLATED	AI/ML
+6d2_sense:7b647bf90e35998e	tính chất tác tử (agentic - phẩm chất tự chủ và khả năng tự hành động của tác tử AI)	MODEL_TRANSLATED	Google ML glossary
+6d2_sense:1ab359273f209452	vòng lặp tác tử / agentic loop (chu trình Quan sát - Suy luận - Hành động - Phản hồi lặp lại đến khi đạt điều kiện dừng)	MODEL_TRANSLATED	Google ML glossary
+6d2_sense:8e38ae395ef55b9a	quy trình làm việc tác tử / agentic workflow (quy trình động trong đó tác tử tự lập kế hoạch, gọi công cụ và tự hiệu chỉnh)	MODEL_TRANSLATED	Google ML glossary
+6d2_sense:ab9d6676c717ac61	gộp tiền tố định tuyến (kết hợp nhiều tiền tố IP cụ thể hơn thành một tiền tố tổng quát hơn)	MODEL_TRANSLATED	network routing/security
+6d2_sense:3a318c1e713c7f87	thông tin tổng hợp (dữ liệu gộp từ nhiều cá nhân phục vụ đối chiếu thống kê hoặc nhận diện mẫu hình)	MODEL_TRANSLATED	NIST privacy
+6d2_sense:031796d4c4be78f5	sự tổng hợp dữ liệu (hợp nhất các thông tin tương đồng hoặc có liên quan)	MODEL_TRANSLATED	NIST cybersecurity
+6d2_sense:8c1ae3efa5ebff65	tối ưu hóa triệt để / tích cực (tận dụng mọi cơ hội có thể để áp dụng phép biến đổi tối ưu trình biên dịch)	MODEL_TRANSLATED	compiler/programming
+6d2_sense:37901b8ac8b029b6	thuộc phương pháp phát triển phần mềm linh hoạt Agile (phát triển lặp tăng trưởng dựa trên phối hợp liên nhóm)	MODEL_TRANSLATED	software engineering
+6d2_sense:fc61838702e87e32	người thực hành phương pháp Agile	MODEL_TRANSLATED	software engineering
+6d2_sense:04880c378b626b79	độc lập nền tảng / không phụ thuộc thành phần cụ thể (agnostic - không ràng buộc chi tiết đầu vào hay hạ tầng)	MODEL_TRANSLATED	software architecture
+6d2_sense:c8177986ffe614e9	thỏa thuận hợp tác (sự xác nhận chung các điều khoản và điều kiện trong quan hệ công tác bảo mật)	MODEL_TRANSLATED	NIST cybersecurity

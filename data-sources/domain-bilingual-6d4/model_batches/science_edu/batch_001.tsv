@@ -1,0 +1,151 @@
+sense_id	meaningVi	translationStatus	note
+6d2_sense:ac2bec135e6c029b	giá trị A (tham số ưu tiên cấu dạng xích đạo so với trục của nhóm thế trên vòng cyclohexane)	HUMAN_REVIEW_REQUIRED	IUPAC conformational steric parameter
+6d2_sense:54e2692e38d21261	hậu tố chỉ cơ quan sinh sản của một số sinh vật (-gonium)	HUMAN_REVIEW_REQUIRED	biology suffix
+6d2_sense:ab606b77413ba33a	hậu tố chỉ tế bào non phát triển thành tế bào sinh sản (-gonium)	HUMAN_REVIEW_REQUIRED	biology suffix
+6d2_sense:fd465b783e160c88	hậu tố chỉ thành phần mạch hoặc linh kiện tương ứng với đại lượng mở rộng đuôi -ance (-or)	HUMAN_REVIEW_REQUIRED	physics suffix
+6d2_sense:fb8f2b99dbd89f27	hậu tố động từ biểu thị việc trải qua quá trình bệnh lý hoặc sinh học bắt nguồn từ danh từ đuôi -osis	HUMAN_REVIEW_REQUIRED	biology verb suffix
+6d2_sense:9abf15672d655a37	(thuộc) mặt đối miệng (phía hoặc đầu đối diện với miệng ở động vật đối xứng tỏa tròn)	MODEL_TRANSLATED	biology
+6d2_sense:7405640bb2939f6f	(thuộc) phần mặt lưng không mang chân ống chứa tấm sàng ở động vật da gai	HUMAN_REVIEW_REQUIRED	echinoderm anatomy
+6d2_sense:9b89e809d714eb81	biện pháp giảm thiểu ô nhiễm không khí (sử dụng thiết bị kiểm soát hoặc quy trình mới để giảm phát thải)	MODEL_TRANSLATED	environmental chemistry
+6d2_sense:3833f94e2e23c53a	xa trục (nằm ở mặt hướng ra xa trục chính, như mặt dưới của lá hoặc lưng động vật)	MODEL_TRANSLATED	biology
+6d2_sense:31faa969eefd0133	tiền tố abeo- (chỉ sự dịch chuyển một đầu liên kết khung sang vị trí khác kèm chuyển dịch nguyên tử hydro bù trừ)	HUMAN_REVIEW_REQUIRED	IUPAC nomenclature prefix
+6d2_sense:818de9082d10c9aa	thể lệch chuẩn / cá thể dị thường (nhóm, cá thể hoặc cấu trúc lệch khỏi dạng bình thường, nhất là bất thường số lượng nhiễm sắc thể)	MODEL_TRANSLATED	biology
+6d2_sense:10bb0cd5cae4532e	biến đổi phi sinh học (quá trình chất trong môi trường bị biến đổi bởi cơ chế không sinh học)	MODEL_TRANSLATED	chemistry
+6d2_sense:abfa152d7e8e2d93	tuyệt đối (độc lập với đơn vị đo tùy ý, chuẩn so sánh hay thuộc tính tương đối)	MODEL_TRANSLATED	physics
+6d2_sense:6cdccbbb54f5cd39	phép phân tích kích hoạt tuyệt đối (tính nồng độ nguyên tố từ hằng số hạt nhân và thông số chiếu xạ thay vì so với mẫu chuẩn)	MODEL_TRANSLATED	analytical chemistry
+6d2_sense:39d4e175b3c26367	cấu hình tuyệt đối (sự sắp xếp không gian của các nguyên tử trong thực thể phân tử bất đối, ký hiệu R hoặc S)	MODEL_TRANSLATED	stereochemistry
+6d2_sense:fbe6caf8e5fcda1d	điện thế điện cực tuyệt đối (điện thế của kim loại đo so với hệ quy chiếu phổ quát)	MODEL_TRANSLATED	electrochemistry
+6d2_sense:e6e9cee54b41469f	nồng độ gây chết tuyệt đối (nồng độ thấp nhất của chất trong môi trường làm chết 100% sinh vật thử nghiệm)	MODEL_TRANSLATED	toxicology/chemistry
+6d2_sense:9102098e2d323311	hiệu suất đỉnh quang điện tuyệt đối (hiệu suất đếm của phổ kế tia gamma khi chỉ xét các sự kiện ghi nhận tại đỉnh quang điện)	HUMAN_REVIEW_REQUIRED	nuclear spectroscopy
+6d2_sense:8e303c1108bfd788	sự tiền cô đặc tuyệt đối (chuyển vi lượng từ mẫu khối lượng lớn sang mẫu khối lượng nhỏ hơn để tăng nồng độ)	MODEL_TRANSLATED	analytical chemistry
+6d2_sense:a7ff95ddc0a5c9fd	hấp thụ (thu nhận năng lượng và chuyển hóa năng lượng đó)	MODEL_TRANSLATED	physics
+6d2_sense:a5f87ed585821226	độ hấp thụ quang (logarit của tỉ số công suất bức xạ tới và công suất truyền qua mẫu)	MODEL_TRANSLATED	spectroscopy
+6d2_sense:a106b092fe3e22b2	phương pháp so khớp độ hấp thụ (pha loãng mẫu cho đến khi độ hấp thụ bằng với dung dịch chuẩn đối chiếu)	MODEL_TRANSLATED	analytical chemistry
+6d2_sense:493bf0957b0a8dc8	hệ số electron bị hấp thụ (số electron bị hấp thụ trên mỗi electron sơ cấp)	MODEL_TRANSLATED	chemistry/physics
+6d2_sense:61da5ea4d8eead49	electron bị hấp thụ (các electron dư trong mẫu khi bị bắn phá electron được dẫn nối đất và đo thành dòng mẫu)	MODEL_TRANSLATED	electron microscopy
+6d2_sense:1e8637ed959bfc54	độ hấp thụ tương đối (tỉ số giữa độ hấp thụ hoặc mật độ quang của một chất với dung môi tinh khiết tương ứng)	MODEL_TRANSLATED	physics
+6d2_sense:2b0c6d004882618e	hệ số hấp thụ bức xạ (tỉ số giữa công suất bức xạ bị hấp thụ và công suất bức xạ tới)	MODEL_TRANSLATED	photochemistry
+6d2_sense:db35370ca3e0ffac	sự hấp thụ (sự thu nhận năng lượng bức xạ ở mức phân tử/hóa học hoặc quá trình hạt nhân hấp thụ neutron)	MODEL_TRANSLATED	physics
+6d2_sense:aa069787d0571e68	tiết diện hấp thụ (hệ số hấp thụ Naperian mol chia cho hằng số Avogadro)	MODEL_TRANSLATED	chemistry
+6d2_sense:27ed36557cb92d81	cường độ hấp thụ (các đại lượng vật lý mô tả mức độ hấp thụ bức xạ của một mẫu)	MODEL_TRANSLATED	chemistry
+6d2_sense:8cad378ac4b41732	vạch hấp thụ (dải bước sóng hẹp mà tại đó một chất hấp thụ ánh sáng, dùng để nhận diện chất hóa học)	MODEL_TRANSLATED	spectroscopy
+6d2_sense:bab7fc2a6c49985b	chiều dài đường truyền hấp thụ (quãng đường bức xạ đi qua môi trường hấp thụ)	MODEL_TRANSLATED	spectroscopy
+6d2_sense:0f552509b244bd39	độ hấp thụ đơn vị chiều dài / hệ số hấp thụ (hệ số hấp thụ chia cho chiều dài đường quang)	HUMAN_REVIEW_REQUIRED	IUPAC deprecated term note
+6d2_sense:2a7be185c45a68cb	phản ứng tách lấy nguyên tử (phản ứng lưỡng phân tử tách một nguyên tử trung hòa hoặc mang điện khỏi thực thể phân tử)	MODEL_TRANSLATED	chemical kinetics
+6d2_sense:3d66cc2b1b30ace8	quá trình tách chiết bề mặt (tác nhân bị hấp phụ hoặc chất hấp phụ tách lấy nguyên tử bị hấp phụ hay nguyên tử mạng tinh thể)	MODEL_TRANSLATED	surface chemistry
+6d2_sense:ae2905ffdde0ae6e	độ nhạy khối lượng lân cận / độ nhạy phong độ (tỉ số dòng ion cực đại tại khối lượng m với dòng ion nhiễu ở khối lượng m±1)	HUMAN_REVIEW_REQUIRED	mass spectrometry
+6d2_sense:2dfdf0b8ff104986	năm học (khoảng thời gian hằng năm học sinh, sinh viên theo học tại trường học hoặc đại học)	MODEL_TRANSLATED	education
+6d2_sense:42300b0298884db6	ve / bọ ve thuộc phân lớp Acari (nhất là loài thuộc chi Acarus)	MODEL_TRANSLATED	biology
+6d2_sense:4f78a1bd4b246c4d	quét điện áp gia tốc (phương pháp tạo phổ khối lượng hoặc phổ động năng ion bằng cách thay đổi điện áp gia tốc)	MODEL_TRANSLATED	mass spectrometry
+6d2_sense:0282b377a5d26970	gia tốc rơi tự do (gia tốc do trọng lực tác dụng trong chân không; gia tốc trọng trường)	MODEL_TRANSLATED	physics/chemistry
+6d2_sense:ff9a960c2143702b	chỉ số nhận electron / số acceptor (thước đo định lượng tính axit Lewis của dung môi)	HUMAN_REVIEW_REQUIRED	IUPAC physical organic chemistry
+6d2_sense:0b31a23abfc6ae6e	hệ số bắt giữ va chạm (tỉ lệ phân tử/nguyên tử va chạm vào hạt khí dung hoặc giọt mây bị giữ lại thay vì phản xạ)	HUMAN_REVIEW_REQUIRED	atmospheric chemistry
+6d2_sense:a186c00f08ffaeba	tiếp tục sinh trưởng sau thời kỳ héo rũ bình thường (tính chất ở bộ phận thực vật)	MODEL_TRANSLATED	botany
+6d2_sense:2f50e0a5e5c6f2e1	sự kết tụ / bồi tụ hạt khí dung (quá trình hạt khí dung lớn dần nhờ gắn kết thêm các chất hóa học từ bên ngoài)	MODEL_TRANSLATED	atmospheric chemistry
+6d2_sense:f9cc5b2856826f0e	áp sát / tựa vào bộ phận khác (như một phần lá tựa sát vào lá khác)	MODEL_TRANSLATED	botany
+6d2_sense:4b2e3a40c1f7923c	người học song bằng đồng thời (người theo học hai bằng đại học/sau đại học cùng lúc để rút ngắn thời gian)	HUMAN_REVIEW_REQUIRED	academic jargon
+6d2_sense:7bb3b283d6862334	độ chính xác (khả năng của thiết bị đo cho kết quả gần với giá trị thực)	MODEL_TRANSLATED	metrology
+6d2_sense:2f892dac55054223	độ chính xác (mức độ sát gần giữa kết quả đo và giá trị thực của đại lượng đo)	MODEL_TRANSLATED	metrology
+6d2_sense:d4eb23b9f82b657f	hợp chất acen (hydrocarbon thơm đa vòng gồm các vòng benzen ngưng tụ thẳng hàng)	MODEL_TRANSLATED	organic chemistry
+6d2_sense:5358947f9fd95cf5	axetal (hợp chất diete của gem-diol có cấu trúc R2C(OR')2, dẫn xuất từ aldehyde hoặc ketone)	MODEL_TRANSLATED	organic chemistry
+6d2_sense:89a653487ce11064	axetonit (axetal vòng tạo thành từ axeton và diol hoặc hợp chất polyhydroxy)	MODEL_TRANSLATED	organic chemistry
+6d2_sense:d9178936b953050f	muội axetilen (loại muội than đặc biệt tạo ra từ sự phân hủy tỏa nhiệt axetilen, có độ kết tụ và định hướng tinh thể cao)	MODEL_TRANSLATED	materials chemistry
+6d2_sense:3ce56f423efe7282	axetilen / ankin (hydrocarbon mạch hở hoặc mạch vòng có một hay nhiều liên kết ba C≡C)	MODEL_TRANSLATED	organic chemistry
+6d2_sense:22e90787f66d066d	axetilua (hợp chất tạo thành khi thay nguyên tử hydro của axetilen bằng kim loại hoặc nhóm cation)	MODEL_TRANSLATED	organic chemistry
+6d2_sense:41ca4c0b4024b30e	quả bế (loại quả khô nhỏ không tự mở, chứa một hạt duy nhất)	MODEL_TRANSLATED	botany
+6d2_sense:9117f3bfa5605f41	than chì Acheson (than chì tổng hợp chế tạo theo quy trình Acheson)	MODEL_TRANSLATED	materials chemistry
+6d2_sense:bea025899586d91f	tiêu sắc (không có màu; truyền ánh sáng không gây tán sắc sai lệch màu)	MODEL_TRANSLATED	optics
+6d2_sense:287bd297306efb2d	hợp chất aci-nitro (tên nhóm cũ cho axit hydrocarbylideneazinic R2C=N+(O-)OH)	HUMAN_REVIEW_REQUIRED	IUPAC organic chemistry
+6d2_sense:fd419be7f623ae28	hình kim (thuộc về lá mảnh, thuôn nhọn như mũi kim)	MODEL_TRANSLATED	botany
+6d2_sense:00466a1d855143be	axit (thực thể phân tử hoặc tiểu phân hóa học có khả năng cho proton hoặc nhận cặp electron tạo liên kết cộng hóa trị)	MODEL_TRANSLATED	chemistry
+6d2_sense:18870708baf56f64	anhidrit axit (hợp chất gồm hai nhóm axyl cùng liên kết với một nguyên tử oxy)	MODEL_TRANSLATED	organic chemistry
+6d2_sense:ae223a46fd1a290c	sự lắng đọng axit (axit từ khí quyển lắng xuống bề mặt Trái Đất qua mưa/sương axit hoặc lắng đọng khô)	MODEL_TRANSLATED	environmental chemistry
+6d2_sense:533f92ca97523b6e	chất chỉ thị axit-bazơ (axit hoặc bazơ đổi màu khi trung hòa tại hoặc gần điểm tương đương chuẩn độ)	MODEL_TRANSLATED	analytical chemistry
+6d2_sense:4b1427a6070442e3	tính axit / độ axit (xu hướng cho proton của axit Brønsted hoặc khả năng tạo phức cộng của axit Lewis)	MODEL_TRANSLATED	chemistry
+6d2_sense:02ee86daa57aca94	hằng số axit (hằng số cân bằng Ka của phản ứng phân ly proton khỏi axit)	MODEL_TRANSLATED	chemistry
+6d2_sense:6ba576139dcf1109	hàm độ axit (hàm nhiệt động đo khả năng cho hoặc nhận proton của một hệ dung môi)	MODEL_TRANSLATED	physical chemistry
+6d2_sense:f85848aeca52e828	bào tử đỉnh (bào tử nấm sinh ra ở đầu sợi nấm chuyên biệt)	MODEL_TRANSLATED	mycology
+6d2_sense:1e76fe8f2a1a24d4	thông lượng quang hóa (lượng ánh sáng khả dụng từ mọi hướng tác động lên phân tử khí quyển thúc đẩy phản ứng quang hóa)	MODEL_TRANSLATED	atmospheric chemistry
+6d2_sense:5ccbfaecda8869dc	quang hóa kế / máy đo quang thông lượng (hệ hóa học hoặc thiết bị đo số photon trong chùm tia)	MODEL_TRANSLATED	photochemistry
+6d2_sense:7eb0186e9cfc7e67	quá trình hấp phụ hoạt hóa (quá trình hấp phụ có năng lượng hoạt hóa đáng kể với tốc độ phụ thuộc mạnh vào nhiệt độ)	MODEL_TRANSLATED	surface chemistry
+6d2_sense:d36cda3c0c7c8bc2	than hoạt tính (thuật ngữ truyền thống chỉ cacbon hoạt tính)	MODEL_TRANSLATED	chemistry
+6d2_sense:af69ad76e2b1f2cb	phức chất hoạt hóa (tập hợp nguyên tử tại vùng lân cận điểm yên ngựa trên bề mặt thế năng)	MODEL_TRANSLATED	chemical kinetics
+6d2_sense:584b6a997182a1f6	sự hoạt hóa (quá trình cung cấp năng lượng hoặc thêm chất hoạt hóa làm tăng tốc độ phản ứng xúc tác)	MODEL_TRANSLATED	chemistry
+6d2_sense:61ad903df4465abd	sự hoạt hóa điện cực (quá trình chuyển từ trạng thái thụ động sang hoạt động do loại bỏ màng thụ động hóa)	MODEL_TRANSLATED	electrochemistry
+6d2_sense:d74a4c5670223550	sự kích hoạt phóng xạ (quá trình gây ra tính phóng xạ bằng cách chiếu xạ hạt nhân, neutron hoặc photon)	MODEL_TRANSLATED	nuclear chemistry
+6d2_sense:52e33edff8549876	phân tích kích hoạt (phương pháp phân tích nguyên tố hoặc đồng vị dựa trên bức xạ đặc trưng từ hạt nhân được tạo ra khi chiếu xạ)	MODEL_TRANSLATED	analytical chemistry
+6d2_sense:d2729988a4957e77	tiết diện kích hoạt (tiết diện hiệu dụng để tạo ra một hạt nhân phóng xạ qua phản ứng xác định)	MODEL_TRANSLATED	nuclear chemistry
+6d2_sense:c9ed0bbb036252b5	chất hoạt hóa (chất làm tăng tốc độ phản ứng xúc tác mà bản thân không bị tiêu thụ)	MODEL_TRANSLATED	chemistry
+6d2_sense:b733ede0bf04ce38	chất rắn hoạt tính (chất rắn xốp có tính hấp phụ dùng trong tách sắc ký)	MODEL_TRANSLATED	chromatography
+6d2_sense:8baad39903aceef3	trạng thái hoạt động (trạng thái ăn mòn kim loại xảy ra qua sự chuyển trực tiếp ion kim loại sang chất điện ly)	MODEL_TRANSLATED	electrochemistry
+6d2_sense:754e73dc62590da8	độ phóng xạ (số phân rã hạt nhân xảy ra trong một lượng vật chất trong một đơn vị thời gian)	MODEL_TRANSLATED	nuclear chemistry
+6d2_sense:6917a8235a44c20a	hoạt độ nhiệt động (đại lượng biểu diễn thế hóa học thực của cấu tử trong hỗn hợp theo phương trình a = exp((μ-μ°)/RT))	MODEL_TRANSLATED	physical chemistry
+6d2_sense:7681e494ed2690e1	nhọn góc (có các cạnh gặp nhau trực tiếp tạo thành góc nhọn ở đỉnh hoặc gốc lá)	MODEL_TRANSLATED	botany
+6d2_sense:8754d896cc6365c3	axylal (este kép của gem-diol)	MODEL_TRANSLATED	organic chemistry
+6d2_sense:daabd69ee63b0b18	axyloin (alpha-hydroxy xeton có công thức RCH(OH)C(=O)R)	MODEL_TRANSLATED	organic chemistry
+6d2_sense:fd83b580df5aa72e	gốc axyloxyl (gốc tự do tâm oxy gồm một gốc axyl liên kết với nguyên tử oxy)	MODEL_TRANSLATED	organic chemistry
+6d2_sense:2805a64746373c63	phản ứng cộng / sự cộng hợp (phản ứng gắn thêm nguyên tử hoặc nhóm nguyên tử tạo sản phẩm cộng)	MODEL_TRANSLATED	chemistry
+6d2_sense:b41261c5d8cc4da7	chất phụ gia (chất được thêm vào mẫu cho mục đích phân tích hoặc xử lý)	MODEL_TRANSLATED	chemistry
+6d2_sense:c5060a74afabeb7b	tên cộng hợp (cách gọi tên ghép các thành phần của hợp chất mà không làm mất nguyên tử nào)	HUMAN_REVIEW_REQUIRED	IUPAC nomenclature
+6d2_sense:cd4aeab392140808	tính cộng tính phổ khối (nguyên lý đóng góp độc lập của từng thành phần hóa học trong nguồn ion vào tổng phổ khối)	MODEL_TRANSLATED	mass spectrometry
+6d2_sense:9790737836f4016e	nguyên lý cộng tính (giả thuyết mỗi đặc điểm cấu trúc hoặc nhóm thế đóng góp riêng rẽ và cộng gộp vào tính chất phân tử)	MODEL_TRANSLATED	physical organic chemistry
+6d2_sense:383cfa208ee30692	sản phẩm cộng (tiểu phân hóa học AB tạo thành từ sự kết hợp trực tiếp hai phân tử A và B mà không mất nguyên tử)	MODEL_TRANSLATED	chemistry
+6d2_sense:5de17f3e1a2dc0ed	ion cộng hợp (ion tạo thành do tương tác giữa ion và phân tử, chứa toàn bộ nguyên tử của hai tiểu phân)	MODEL_TRANSLATED	mass spectrometry
+6d2_sense:a8109d5be77aefb1	sự thấm ướt kết dính (quá trình hình thành mối nối kết dính giữa hai pha)	MODEL_TRANSLATED	surface chemistry
+6d2_sense:1fb6332fad77579a	đoạn nhiệt (liên quan đến sự biến đổi chậm của toán tử Hamilton từ trạng thái đầu đến trạng thái cuối)	MODEL_TRANSLATED	quantum physics
+6d2_sense:1570576f0b29889c	sự truyền electron đoạn nhiệt (quá trình truyền electron trong đó hệ phản ứng giữ nguyên trên một bề mặt thế năng điện tử duy nhất)	MODEL_TRANSLATED	physical chemistry
+6d2_sense:20516d08ecf0802b	sự ion hóa đoạn nhiệt (quá trình tách hoặc thêm electron vào nguyên tử hay phân tử tạo ra ion ở trạng thái cơ bản)	MODEL_TRANSLATED	physical chemistry
+6d2_sense:e2c774bec8354898	tốc độ giảm nhiệt đoạn nhiệt (tốc độ giảm nhiệt độ theo độ cao của khối khí giãn nở đoạn nhiệt trong khí quyển)	MODEL_TRANSLATED	atmospheric chemistry
+6d2_sense:fa5e398dca315687	quang phản ứng đoạn nhiệt (phản ứng của tiểu phân ở trạng thái kích thích diễn ra trên một bề mặt thế năng duy nhất)	MODEL_TRANSLATED	photochemistry
+6d2_sense:fd6950af406b7150	lý thuyết trạng thái chuyển tiếp đoạn nhiệt (dạng lý thuyết trạng thái chuyển tiếp giả định hệ bảo toàn trạng thái lượng tử nội tại)	MODEL_TRANSLATED	chemical kinetics
+6d2_sense:48d9b314a7e1c038	phương pháp đoạn nhiệt cho tốc độ phản ứng (cách tính tốc độ phản ứng giả định hệ luôn nằm trên một bề mặt thế năng hoặc trạng thái bảo toàn)	MODEL_TRANSLATED	chemical kinetics
+6d2_sense:1b6ddaeb8f70ebe5	số ngôi / bậc tham số (số đối số hoặc toán hạng mà một hàm hay phép toán nhận)	MODEL_TRANSLATED	mathematics/logic
+6d2_sense:2ec12c55829f8e99	mô hình gập mạch lân cận (mô hình kết tinh polymer trong đó các nếp gấp mạch nối đều đặn các đoạn mạch cạnh nhau)	HUMAN_REVIEW_REQUIRED	polymer chemistry
+6d2_sense:f2bfda2754a79955	giảng viên thỉnh giảng / phó giáo sư phụ tá (dạng viết gọn của adjunct professor)	MODEL_TRANSLATED	education
+6d2_sense:726570033244ffee	già đẫy / chim già đẫy (loài chim thuộc chi Leptoptilos phân bố ở Ấn Độ và Đông Nam Á)	MODEL_TRANSLATED	zoology
+6d2_sense:e82f909ee5d246dd	tá dược / chất bổ trợ miễn dịch (chất thêm vào để tăng cường tác dụng dược lý hoặc đáp ứng miễn dịch với kháng nguyên)	MODEL_TRANSLATED	biochemistry/pharmacology
+6d2_sense:d8ec7c04090456cb	chất bị hấp phụ (tiểu phân khí, chất tan hoặc chất lỏng bám giữ trên lớp bề mặt mỏng của chất rắn)	MODEL_TRANSLATED	surface chemistry
+6d2_sense:3d1068fbcfb4ef06	chất hấp phụ (pha ngưng tụ mà trên bề mặt của nó xảy ra quá trình hấp phụ)	MODEL_TRANSLATED	surface chemistry
+6d2_sense:e0c96a8fe774b4ca	vật liệu hấp phụ / thiết bị hấp phụ (vật liệu rắn như than hoạt tính dùng để giữ khí hoặc chất lỏng)	MODEL_TRANSLATED	chemistry
+6d2_sense:8bad9b6ccd91c14b	dung lượng hấp phụ (lượng chất bị hấp phụ đạt được trong dung dịch bão hòa của chất hấp phụ)	MODEL_TRANSLATED	surface chemistry
+6d2_sense:c1f346a7b8d50b4b	sắc ký hấp phụ (phương pháp sắc ký tách chất dựa trên khác biệt ái lực hấp phụ lên bề mặt chất rắn hoạt tính)	MODEL_TRANSLATED	analytical chemistry
+6d2_sense:5ee93e54322c2c45	phức hợp hấp phụ (thực thể gồm chất bị hấp phụ và phần bề mặt chất hấp phụ liên kết với nó)	MODEL_TRANSLATED	surface chemistry
+6d2_sense:3845bb6b7e67a129	dòng hấp phụ (dòng Faraday có cường độ phụ thuộc điện thế áp đặt và mức độ hấp phụ chất hoạt điện lên điện cực)	MODEL_TRANSLATED	electrochemistry
+6d2_sense:765c67547342f82e	hiện tượng trễ hấp phụ (hiện tượng giá trị hấp phụ và giải hấp phụ sai lệch nhau)	MODEL_TRANSLATED	surface chemistry
+6d2_sense:aa2c9b0fc587aa63	chất chỉ thị hấp phụ (chất bị hấp phụ hoặc giải hấp kèm đổi màu tại điểm tương đương chuẩn độ)	MODEL_TRANSLATED	analytical chemistry
+6d2_sense:dee0fb1e979ab8df	đường đẳng áp hấp phụ (hàm biểu diễn lượng chất bị hấp phụ theo nhiệt độ ở áp suất không đổi)	MODEL_TRANSLATED	physical chemistry
+6d2_sense:8809e82464e95d55	đường đẳng lượng hấp phụ (hàm liên hệ áp suất cân bằng với nhiệt độ khi lượng chất bị hấp phụ không đổi)	MODEL_TRANSLATED	physical chemistry
+6d2_sense:472bbbe6ea69356b	chất có khả năng bị hấp phụ (vật chất trong pha khối có thể tham gia quá trình hấp phụ)	MODEL_TRANSLATED	surface chemistry
+6d2_sense:d4448fad8a1d7bcc	bất định / mọc ở vị trí bất thường (phát triển từ vị trí hoặc nguồn gốc không bình thường trên cơ thể sinh vật)	MODEL_TRANSLATED	biology/botany
+6d2_sense:e8656a089151b476	sự sục khí / thoáng khí (quá trình đưa không khí hoặc khí khác thấm vào thể tích chất lỏng)	MODEL_TRANSLATED	chemistry
+6d2_sense:26c391f5bc3f5c21	sinh vật hiếu khí (sinh vật cần oxy cho hô hấp và sinh trưởng)	MODEL_TRANSLATED	biology/chemistry
+6d2_sense:b9753fb2de602eed	điều kiện hiếu khí (điều kiện sinh trưởng hoặc trao đổi chất được cung cấp đủ oxy)	MODEL_TRANSLATED	biochemistry
+6d2_sense:da807cd82c4297fc	gel khí / aerogel (gel gồm khung chất rắn vi xốp có pha phân tán là chất khí)	MODEL_TRANSLATED	materials chemistry
+6d2_sense:b387e35379deaa3a	khí tỷ trọng kế (dụng cụ dùng để đo khối lượng riêng của chất khí)	MODEL_TRANSLATED	chemistry
+6d2_sense:95543487b4e1f522	phép đo khí tượng học không khí (đo nhiệt độ, áp suất, vận tốc gió để đặc trưng cho một khối khí)	MODEL_TRANSLATED	atmospheric chemistry
+6d2_sense:596f081e85edbd2c	sự dẫn truyền hướng tâm / hướng thần kinh trung ương (sự tiếp nhận tín hiệu từ cơ thể về não bộ)	MODEL_TRANSLATED	neurobiology
+6d2_sense:734841dccd5a516c	sắc ký ái lực (phương pháp sắc ký dựa trên tương tác đặc hiệu sinh học giữa chất phân tích và phối tử)	MODEL_TRANSLATED	biochemistry
+6d2_sense:a51130b2edcbd5f2	ái lực phản ứng (đạo hàm riêng âm của năng lượng tự do Gibbs theo tiến độ phản ứng ở áp suất và nhiệt độ không đổi)	MODEL_TRANSLATED	chemical thermodynamics
+6d2_sense:0167a81f9ad73df4	tổng dòng ion sau phân tích khối lượng (tổng mọi dòng ion riêng rẽ đóng góp vào phổ khối)	HUMAN_REVIEW_REQUIRED	mass spectrometry IUPAC
+6d2_sense:4fd81da656ad079b	sự già hóa kết tủa (sự biến đổi theo thời gian của kết tủa như mất nước, kết tinh lại giúp dễ lọc hơn)	MODEL_TRANSLATED	analytical chemistry
+6d2_sense:91132d643234a118	sự kết tụ / đóng bánh hạt (quá trình tiếp xúc kết dính các hạt phân tán thành kết tủa lớn hơn kích thước keo)	MODEL_TRANSLATED	colloid chemistry
+6d2_sense:7d1ff091c215aab3	sự ngưng kết (phản ứng miễn dịch hóa học làm kết tụ vi khuẩn, tế bào hoặc hạt mang kháng nguyên/kháng thể)	MODEL_TRANSLATED	immunochemistry
+6d2_sense:5478e93c84208918	tập hợp hạt kết tụ / cốt liệu xúc tác (tập hợp các hạt sơ cấp gắn kết tạo hành vi tập thể)	MODEL_TRANSLATED	catalysis/materials
+6d2_sense:30b2f42974b12e3e	aglycon (phần hợp chất không phải đường còn lại sau khi thay nhóm glycosyl của glycoside bằng nguyên tử hydro)	MODEL_TRANSLATED	organic chemistry
+6d2_sense:b7891a633978ea24	động vật không hàm (thành viên thuộc siêu lớp Agnatha gồm các động vật có xương sống không hàm)	MODEL_TRANSLATED	zoology
+6d2_sense:86613db208c705f6	chất chủ vận (chất gắn vào thụ thể tế bào và tạo ra đáp ứng sinh học tương tự chất nội sinh)	MODEL_TRANSLATED	biochemistry
+6d2_sense:f92b3d8b19372ad0	đối kháng / mang tính xung đột (đặc trưng bởi hành vi tranh chấp hoặc thù địch giữa các cá thể)	MODEL_TRANSLATED	ethology/biology
+6d2_sense:461b938f6070fcba	tương tác agostic (tương tác trong đó nguyên tử hydro liên kết đồng thời với cả nguyên tử cacbon và tâm kim loại chuyển tiếp)	HUMAN_REVIEW_REQUIRED	organometallic chemistry
+6d2_sense:e4770869e2d7183b	cacbon không hạt (vật liệu cacbon đồng nhất vi cấu trúc, không phân biệt được cấu phần bằng kính hiển vi quang học)	MODEL_TRANSLATED	materials chemistry
+6d2_sense:8216611eb1fe22ef	chu kỳ khác 24 giờ (có tính chu kỳ với độ dài không bằng 24 giờ)	MODEL_TRANSLATED	chronobiology
+6d2_sense:793d549e7d649a5a	chất nhiễm bẩn không khí (chất khí hoặc khí dung hiện diện trong không khí ở mức cao hơn không khí sạch do hoạt động con người)	MODEL_TRANSLATED	environmental chemistry
+6d2_sense:bcb2821846e1adf4	trạm quan trắc không khí (địa điểm thực hiện đo đạc nồng độ một hoặc nhiều chất ô nhiễm không khí)	MODEL_TRANSLATED	environmental chemistry
+6d2_sense:aeee20cfbd686955	chất ô nhiễm không khí (chất khí hoặc khí dung được đưa vào không khí đủ nồng độ để gây tác động đo được lên sinh vật và vật liệu)	MODEL_TRANSLATED	environmental chemistry
+6d2_sense:cf1fcc0e152ea0d3	chỉ số ô nhiễm không khí (chỉ số toán học tổng hợp nồng độ các chất ô nhiễm có trọng số tác động sức khỏe)	MODEL_TRANSLATED	environmental chemistry
+6d2_sense:1da736d27a7b0624	khảo sát ô nhiễm không khí (nghiên cứu nồng độ, phân bố địa lý và đánh giá thiệt hại do ô nhiễm không khí)	MODEL_TRANSLATED	environmental chemistry
+6d2_sense:a3370982ea4cb50d	đặc trưng chất lượng không khí (đại lượng định lượng của mẫu không khí như nồng độ cấu tử, tốc độ gió, nhiệt độ)	MODEL_TRANSLATED	environmental chemistry
+6d2_sense:36a11fda700e7286	quản lý tài nguyên không khí (lập kế hoạch và triển khai kiểm soát ô nhiễm nhằm bảo vệ sức khỏe và chất lượng không khí)	MODEL_TRANSLATED	environmental chemistry
+6d2_sense:1b4ed29c4039e99a	mạng lưới lấy mẫu không khí (hệ thống các trạm đo nồng độ chất ô nhiễm và thông số khí tượng theo thời gian trong một vùng)	MODEL_TRANSLATED	environmental chemistry
+6d2_sense:b9d51dc886efc384	lò phản ứng sinh học khí nâng (thiết bị phản ứng sinh học dạng cột được khuấy trộn và cấp khí bằng dòng khí sục từ đáy)	MODEL_TRANSLATED	biochemical engineering
+6d2_sense:33322f0a42334025	hạt Aitken (các hạt khí dung có đường kính nhỏ hơn 0,1 micromet chiếm số lượng nhiều nhất trong khí quyển)	HUMAN_REVIEW_REQUIRED	atmospheric aerosol chemistry
+6d2_sense:1d5b3a4baf1bbe89	có cánh / có phần phụ dạng cánh (cấu trúc sinh vật mang cánh hoặc gờ mở rộng giống cánh)	MODEL_TRANSLATED	biology

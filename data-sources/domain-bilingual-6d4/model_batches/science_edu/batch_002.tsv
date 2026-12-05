@@ -1,0 +1,151 @@
+sense_id	meaningVi	translationStatus	note
+6d2_sense:ce59477228b0fe62	nội nhũ / phôi nhũ (mô dự trữ dinh dưỡng trong hạt của đa số thực vật có hoa)	MODEL_TRANSLATED	botany
+6d2_sense:22f0930675ac3825	ancolat (tên đồng nghĩa của alkoxide; không nên dùng cho tinh thể ngậm dung môi rượu)	MODEL_TRANSLATED	organic chemistry
+6d2_sense:9d2c60c96c2bdd17	ancol / rượu (hợp chất hữu cơ trong đó nhóm hydroxyl -OH gắn vào nguyên tử cacbon no)	MODEL_TRANSLATED	organic chemistry
+6d2_sense:00aec14e405de5ca	axit aldaric (axit dicarboxylic polyhydroxy thu được khi oxy hóa cả hai đầu mạch của aldose thành nhóm carboxyl)	MODEL_TRANSLATED	carbohydrate chemistry
+6d2_sense:45628f3ffe7d2c1a	aldazin (hợp chất azin dẫn xuất từ aldehyde có công thức RCH=NN=CHR)	MODEL_TRANSLATED	organic chemistry
+6d2_sense:cfe25bfd7cd261b1	andehit (hợp chất hữu cơ RC(=O)H có nhóm carbonyl liên kết với một nguyên tử hydro và một gốc R)	MODEL_TRANSLATED	organic chemistry
+6d2_sense:dcf1d2a8ba174ea7	aldimin (hợp chất imin dẫn xuất từ aldehyde có công thức RCH=NR)	MODEL_TRANSLATED	organic chemistry
+6d2_sense:aafaeac472b312df	alditol (polyol mạch hở thu được khi khử nhóm carbonyl của đường aldose)	MODEL_TRANSLATED	carbohydrate chemistry
+6d2_sense:dd60145756a6cc6f	aldoketose (tên đồng nghĩa ít dùng hơn của ketoaldose)	HUMAN_REVIEW_REQUIRED	IUPAC carbohydrate term
+6d2_sense:f2f948dbd5c3bdb5	axit aldonic (axit polyhydroxy thu được khi oxy hóa nhóm chức aldehyde của aldose thành nhóm carboxyl)	MODEL_TRANSLATED	carbohydrate chemistry
+6d2_sense:47e1d81db331f42d	aldose (đường gốc mang nhóm chức aldehyde và dạng hemiacetal nội phân tử của chúng)	MODEL_TRANSLATED	carbohydrate chemistry
+6d2_sense:bb6d2762a06e00fa	aldoxim (hợp chất oxim dẫn xuất từ aldehyde có công thức RCH=NOH)	MODEL_TRANSLATED	organic chemistry
+6d2_sense:9507a8ed8f6dd057	ngưỡng cảnh báo ô nhiễm (các mức nồng độ chất ô nhiễm quy định ứng với mức độ nguy hại sức khỏe cộng đồng)	MODEL_TRANSLATED	environmental chemistry
+6d2_sense:7cddcb6c96d32dcf	hợp chất mạch vòng no / hợp chất alicyclic (hợp chất béo có cấu trúc vòng cacbon no hoặc không no nhưng không thơm)	MODEL_TRANSLATED	organic chemistry
+6d2_sense:db4446582c3d047c	ngành nghiên cứu thực vật hoang dã ăn được (nghiên cứu cây dại làm thực phẩm đặc biệt trong thời kỳ khan hiếm lương thực)	HUMAN_REVIEW_REQUIRED	specialized botany term
+6d2_sense:748f1fce3f78e25a	mẫu chia phần đều / aliquot (phần thể tích hoặc khối lượng xác định lấy từ mẫu đồng nhất với sai số lấy mẫu không đáng kể)	MODEL_TRANSLATED	analytical chemistry
+6d2_sense:ab57aadadd80693e	ankaloit (hợp chất nitơ có tính kiềm thường gặp ở thực vật, ngoại trừ axit amin, protein và axit nucleic)	MODEL_TRANSLATED	organic/natural product chemistry
+6d2_sense:9dcd42d03378f021	ankan (hydrocarbon mạch hở no có công thức chung CnH2n+2)	MODEL_TRANSLATED	organic chemistry
+6d2_sense:404eb83fc3d65750	ion ankani (carbocation dẫn xuất từ ankan bằng cách proton hóa tạo ít nhất một cacbon phối trí 5)	MODEL_TRANSLATED	organic chemistry
+6d2_sense:b7d9870683ad7bee	anken (hydrocarbon mạch hở có một liên kết đôi C=C với công thức chung CnH2n)	MODEL_TRANSLATED	organic chemistry
+6d2_sense:d9482a922fa05526	ankoxit (hợp chất ROM dẫn xuất từ ancol trong đó H của nhóm OH được thay bằng kim loại hoặc cation)	MODEL_TRANSLATED	organic chemistry
+6d2_sense:b559320d9901f07c	ankoxyamin (hợp chất O-alkyl hydroxylamine có công thức R'ONR2)	MODEL_TRANSLATED	organic chemistry
+6d2_sense:3ba6510b99a85b8d	nhóm ankyl (nhóm hóa trị một -CnH2n+1 tạo thành khi tách một nguyên tử hydro khỏi phân tử ankan)	MODEL_TRANSLATED	organic chemistry
+6d2_sense:80dba24217bec5c2	gốc tự do ankyl (gốc tự do tâm cacbon tạo thành khi tách một nguyên tử hydro khỏi ankan)	MODEL_TRANSLATED	organic chemistry
+6d2_sense:e7153ba123b67ad4	ankylen (thuật ngữ cũ không khuyến nghị chỉ anken hoặc nhóm alkanediyl)	HUMAN_REVIEW_REQUIRED	IUPAC deprecated term
+6d2_sense:38d20379adfc8a6b	nhóm ankyliden (nhóm hóa trị hai R2C= tạo thành khi tách hai nguyên tử hydro từ cùng một nguyên tử cacbon của ankan)	MODEL_TRANSLATED	organic chemistry
+6d2_sense:4bd8b7971cb017ac	gốc ankylidenaminoxyl (gốc tự do có cấu trúc R2C=N-O•, đồng nghĩa gốc iminoxyl)	MODEL_TRANSLATED	organic chemistry
+6d2_sense:c96f133413e3554a	gốc ankylidenaminyl (gốc tự do có cấu trúc R2C=N•, đồng nghĩa gốc iminyl)	MODEL_TRANSLATED	organic chemistry
+6d2_sense:c3d5fad3709c4a77	ankyliden / cacben thế ankyl (cacben R2C: tạo thành khi thế nguyên tử hydro của metylen bằng nhóm ankyl)	MODEL_TRANSLATED	organic chemistry
+6d2_sense:aa9b8957c50f1cba	ankylidyn (tiểu phân cacben/cacbyn chứa nguyên tử cacbon hóa trị một)	HUMAN_REVIEW_REQUIRED	IUPAC reactive intermediate
+6d2_sense:4df65f5c8e00453c	ankin (hydrocarbon mạch hở có liên kết ba C≡C với công thức chung CnH2n-2)	MODEL_TRANSLATED	organic chemistry
+6d2_sense:25e3f93a519566f7	alen (một trong các dạng thay thế của cùng một gen nằm tại cùng locus trên nhiễm sắc thể tương đồng)	MODEL_TRANSLATED	genetics/chemistry
+6d2_sense:9ce51d4b5624eff4	alen (một trong các dạng biến thể của cùng một gen chiếm giữ một vị trí xác định trên nhiễm sắc thể)	MODEL_TRANSLATED	genetics/biology
+6d2_sense:34809196f12734f2	alen hóa học / hợp chất allen (hydrocarbon có hai liên kết đôi liền kề từ một nguyên tử cacbon R2C=C=CR2)	MODEL_TRANSLATED	organic chemistry
+6d2_sense:35894a75de9fb69e	tiền tố allo- (tiền tố danh pháp cũ dùng phân biệt đồng phân không đối quang thứ hai của axit amin có hai tâm bất đối)	HUMAN_REVIEW_REQUIRED	IUPAC amino acid nomenclature
+6d2_sense:bcaab7f65f6c167f	tiền tố allo- (không thuộc bản thân nhưng cùng loài)	MODEL_TRANSLATED	biology prefix
+6d2_sense:b016a3fdccec92c7	hành vi chải chuốt lẫn nhau (hành vi một cá thể động vật chải lông/làm sạch cho cá thể khác cùng loài)	MODEL_TRANSLATED	ethology/biology
+6d2_sense:2e898b8d71e18bad	cá thể chăm con hộ (cá thể khác mẹ tham gia chăm sóc con non sinh ra bởi cá thể khác)	MODEL_TRANSLATED	biology
+6d2_sense:4070d71f198d7179	khác giới tính sinh học (liên quan hoặc hướng tới giới tính sinh học khác; dị tính)	MODEL_TRANSLATED	biology
+6d2_sense:6a33c5ed204477a3	nhiễm sắc thể giới tính / allosome (nhiễm sắc thể giới tính khác biệt với nhiễm sắc thể thường về hình dạng, kích thước hoặc hành vi)	MODEL_TRANSLATED	genetics
+6d2_sense:4f565c0a0591b377	enzyme dị lập thể (enzyme có vùng gắn phân tử điều hòa tách biệt với tâm gắn cơ chất để tăng hoặc giảm hoạt tính)	MODEL_TRANSLATED	biochemistry
+6d2_sense:d476ef22ef6ade7b	hiệu ứng dị lập thể (hiện tượng cấu dạng enzyme hoặc protein biến đổi khi gắn phân tử nhỏ tại vị trí ngoài tâm hoạt động)	MODEL_TRANSLATED	biochemistry
+6d2_sense:f5372f0d10473def	dạng thù hình (các dạng biến thể cấu trúc tinh thể hoặc phân tử khác nhau của cùng một nguyên tố hóa học)	MODEL_TRANSLATED	chemistry
+6d2_sense:8b2e3fe85f9b25f1	chuyển pha thù hình (sự chuyển đổi của nguyên tố tinh khiết từ cấu trúc tinh thể này sang cấu trúc tinh thể khác)	MODEL_TRANSLATED	chemistry
+6d2_sense:67f489053f5aa737	nhóm alyl (nhóm CH2=CHCH2- và các dẫn xuất thế của nó)	MODEL_TRANSLATED	organic chemistry
+6d2_sense:c4aac77619aeb571	tiểu phân trung gian alyl (cacbanion, cacbocation hoặc gốc tự do tách từ vị trí CH3 của propen)	MODEL_TRANSLATED	organic chemistry
+6d2_sense:08f44d440975b939	phản ứng thế vị trí alyl (phản ứng thế xảy ra tại vị trí C1 của hệ alyl có liên kết đôi giữa vị trí C2 và C3)	MODEL_TRANSLATED	organic chemistry
+6d2_sense:2f51ce0c9952e385	bảng chữ cái ký hiệu (tập hợp hữu hạn các ký hiệu phân biệt được trong lý thuyết hình thức)	MODEL_TRANSLATED	formal science/math
+6d2_sense:6d12a08a96ca7cd4	mọc so le (cách sắp xếp lá mọc đơn lẻ ở các cao độ khác nhau dọc thân cây)	MODEL_TRANSLATED	botany
+6d2_sense:b2aaabcbf638e1f6	copolymer luân phiên (copolymer gồm các đại phân tử chứa hai đơn vị monomer xếp xen kẽ luân phiên nhau)	MODEL_TRANSLATED	polymer chemistry
+6d2_sense:6223d9081e84b2e8	phản ứng đồng trùng hợp luân phiên (quá trình trùng hợp tạo thành copolymer luân phiên)	MODEL_TRANSLATED	polymer chemistry
+6d2_sense:0c82501ab9dbfb71	mây trung tích (tầng mây ở độ cao 2000-6000 m gồm các đám mây dẹt xếp thành cụm, dải hoặc sóng)	MODEL_TRANSLATED	atmospheric science
+6d2_sense:57550ad328ec4118	mây trung tầng (tầng mây xám đồng nhất hoặc dạng sợi ở độ cao 2000-6000 m thường làm mặt trời mờ nhạt)	MODEL_TRANSLATED	atmospheric science
+6d2_sense:49eb633ad96931a0	non yếu lúc mới nở (loài động vật sinh con hoặc nở con chưa tự lập, cần được chăm sóc ban đầu)	MODEL_TRANSLATED	zoology
+6d2_sense:c80719b6457aee2f	cánh phụ / chùm lông cánh ngón thứ nhất (chùm ba hoặc bốn lông vũ nhỏ ở đốt ngón đầu cánh của một số loài chim)	MODEL_TRANSLATED	ornithology
+6d2_sense:8627443c7a736e68	ánh sáng mặt trời AM 0 (cường độ bức xạ mặt trời ngoài khí quyển Trái Đất)	MODEL_TRANSLATED	solar/atmospheric chemistry
+6d2_sense:66c9e41beb9c3c1b	ánh sáng mặt trời AM 1 (cường độ bức xạ mặt trời tại mực nước biển khi mặt trời chiếu vuông góc xuống mặt đất)	MODEL_TRANSLATED	solar/atmospheric chemistry
+6d2_sense:661c41a2def08e2d	bộ ba kết thúc amber (codon kết thúc UAG hoặc thể đột biến mang codon này xuất hiện sớm trong chuỗi DNA)	MODEL_TRANSLATED	molecular biology
+6d2_sense:dcba9f51657026b0	tiểu phân lưỡng tâm phản ứng (tiểu phân có hai tâm phản ứng phân biệt tương tác mạnh có thể tạo liên kết tại một trong hai vị trí)	HUMAN_REVIEW_REQUIRED	organic chemistry
+6d2_sense:83284b31c42ea171	không khí xung quanh (không khí ngoài trời tại một địa điểm cụ thể)	MODEL_TRANSLATED	environmental chemistry
+6d2_sense:b50efbc2ed0f5016	tiền tố ambo- (ký hiệu phân tử có hai tâm bất đối trở lên tồn tại ở dạng hỗn hợp hai đồng phân raxemic không xác định tỉ lệ)	HUMAN_REVIEW_REQUIRED	IUPAC stereochemistry
+6d2_sense:d24051b236924b9f	thích nghi với việc đi bộ (thuộc về chân hoặc cấu trúc dùng để di chuyển bằng bước đi)	MODEL_TRANSLATED	zoology
+6d2_sense:3d9b03fc56f63944	mang hoa đuôi sóc / dạng bông đuôi sóc (có cấu trúc giống hoặc mang cụm hoa đuôi sóc)	MODEL_TRANSLATED	botany
+6d2_sense:25691220b3029832	thử nghiệm Ames / thử nghiệm vi khuẩn Salmonella (phép thử sàng lọc khả năng gây đột biến và nguy cơ gây ung thư của hóa chất)	MODEL_TRANSLATED	toxicology
+6d2_sense:9c7c659cced6cbc5	axit amic (axit cacboxylic mang nhóm cacbamoyl, tức chứa cả nhóm carboxy và carboxamide)	MODEL_TRANSLATED	organic chemistry
+6d2_sense:18c05146a6af5252	amidoxim (hợp chất có cấu trúc RC(NH2)=NOH, hình thức là oxim của cacboxamit)	MODEL_TRANSLATED	organic chemistry
+6d2_sense:30d9516b94aa8b46	amit (dẫn xuất của oxoaxit trong đó nhóm hydroxyl axit được thay bằng nhóm amino hoặc nhóm thế amino)	MODEL_TRANSLATED	organic chemistry
+6d2_sense:debf084b477e4929	amidin (dẫn xuất của oxoaxit trong đó nhóm OH thay bằng nhóm NH2 và nhóm =O thay bằng =NR)	MODEL_TRANSLATED	organic chemistry
+6d2_sense:01a475a8065be339	ion amidium (cation hình thành khi gắn một proton vào nguyên tử N hoặc O của phân tử amit)	MODEL_TRANSLATED	organic chemistry
+6d2_sense:9937c425927f557c	amidrazon (hợp chất dẫn xuất từ axit cacboxylic có cấu trúc RC(=NH)NHNH2 hoặc dạng hỗ biến RC(NH2)=NNH2)	MODEL_TRANSLATED	organic chemistry
+6d2_sense:f7bb6113e0a4a169	aminal (hợp chất chứa hai nhóm amino cùng gắn vào một nguyên tử cacbon R2C(NR2)2)	MODEL_TRANSLATED	organic chemistry
+6d2_sense:1dd52228260c8f3f	imin amin / amin imit (hợp chất lưỡng cực 1,2 tạo thành từ amin bậc ba gắn với nitren)	HUMAN_REVIEW_REQUIRED	IUPAC nomenclature
+6d2_sense:477dad4673f9e0a3	amin oxit (hợp chất dẫn xuất từ amin bậc ba khi gắn thêm một nguyên tử oxy vào nguyên tử nitơ)	MODEL_TRANSLATED	organic chemistry
+6d2_sense:e1119957de28f8ac	ylit amin (tên đồng nghĩa của amoni ylit)	MODEL_TRANSLATED	organic chemistry
+6d2_sense:4e542a5449bb3429	amin (hợp chất hữu cơ dẫn xuất từ amoniac bằng cách thay một, hai hoặc ba nguyên tử hydro bằng gốc hydrocarbon)	MODEL_TRANSLATED	organic chemistry
+6d2_sense:b356d29e5e926688	ion aminium (cation HR3N+ tạo thành do proton hóa amin; ion amoni không bậc bốn)	MODEL_TRANSLATED	organic chemistry
+6d2_sense:0517e0f0863d0804	ion gốc aminiumyl (gốc cation R3N•+ tách hydro từ ion aminium)	MODEL_TRANSLATED	organic chemistry
+6d2_sense:5217e5334fd32f89	đường amino (monosaccharide có một nhóm hydroxyl rượu được thay thế bằng nhóm amino)	MODEL_TRANSLATED	biochemistry
+6d2_sense:270c75e1c65bafd2	gốc axit amin (phần cấu trúc axit amin còn lại trong mạch peptit sau khi tách nước khi liên kết peptit hình thành)	MODEL_TRANSLATED	biochemistry
+6d2_sense:a584a55044f0a460	aminoxit (anion H2N-O- và dẫn xuất thế N-hydrocarbyl tách proton từ hydroxylamine)	MODEL_TRANSLATED	organic chemistry
+6d2_sense:d41fad48f9a6b53f	gốc aminoxyl (gốc tự do R2N-O• tách nguyên tử hydro khỏi nhóm hydroxyl của hydroxylamine)	MODEL_TRANSLATED	organic chemistry
+6d2_sense:0bb00a618c5b4324	gốc aminyl (gốc tự do tâm nitơ H2N• hoặc dẫn xuất thế R2N•)	MODEL_TRANSLATED	organic chemistry
+6d2_sense:db895f75b6a0184a	amoni ylit (hợp chất lưỡng cực 1,2 có cấu trúc chung R3N+-C-R2)	MODEL_TRANSLATED	organic chemistry
+6d2_sense:af9885a1117145e7	ion gốc amoniumyl (ion gốc H3N•+ và các dẫn xuất thế hydrocarbyl của nó)	MODEL_TRANSLATED	organic chemistry
+6d2_sense:7b7b258deaf921f9	vô định hình (ở trạng thái rắn không kết tinh hoặc là dạng không tinh thể tương ứng của một chất rắn kết tinh)	MODEL_TRANSLATED	solid-state physics
+6d2_sense:ab60640a814948e1	nồng độ mol / nồng độ lượng chất (lượng chất của cấu tử chia cho thể tích hỗn hợp)	MODEL_TRANSLATED	chemistry
+6d2_sense:7fe431447b7623c8	phần mol / tỉ phần lượng chất (lượng chất của một cấu tử chia cho tổng lượng chất của mọi cấu tử trong hỗn hợp)	MODEL_TRANSLATED	chemistry
+6d2_sense:16257827a1fbe468	nồng độ lượng chất (tên đồng nghĩa của nồng độ mol)	MODEL_TRANSLATED	chemistry
+6d2_sense:5aeaabed2edce598	tỉ phần lượng chất (tên đồng nghĩa của phần mol)	MODEL_TRANSLATED	chemistry
+6d2_sense:d7c260c17dbb18b2	ampe (đơn vị đo cường độ dòng điện trong hệ SI, ký hiệu A)	MODEL_TRANSLATED	physics/metrology
+6d2_sense:a9070830c2af91e1	lá bụng nhỏ (lá vảy nhỏ nằm ở mặt dưới thân của một số loài rêu tản)	HUMAN_REVIEW_REQUIRED	bryophyte botany
+6d2_sense:0248d31d3cbe4a3f	lưỡng tính ưa nước-kỵ nước / amphipathic (phân tử vừa chứa nhóm ưa nước vừa chứa nhóm kỵ nước tạo tính hoạt động bề mặt)	MODEL_TRANSLATED	chemistry
+6d2_sense:0eab3b28452d0718	dung môi lưỡng tính proton (dung môi tự ion hóa mang cả tính axit và tính bazơ Brønsted như H2O và CH3OH)	MODEL_TRANSLATED	chemistry
+6d2_sense:c2fc6e89323141a6	lưỡng tính axit-bazơ (tiểu phân hóa học vừa thể hiện tính axit vừa thể hiện tính bazơ tùy môi trường)	MODEL_TRANSLATED	chemistry
+6d2_sense:fa21413e62e4796c	phản ứng khuếch đại phân tích (phản ứng thay thế phản ứng thông thường nhằm thu được tín hiệu đo thuận lợi hơn)	MODEL_TRANSLATED	analytical chemistry
+6d2_sense:4cf8312bacfb7b2d	biên độ dòng điện xoay chiều (nửa giá trị đỉnh-đến-đỉnh của dòng điện xoay chiều hình sin)	MODEL_TRANSLATED	electrical physics
+6d2_sense:051d82e1d0bc944e	biên độ điện áp xoay chiều (nửa biên độ đỉnh-đến-đỉnh của điện áp xoay chiều hình sin)	MODEL_TRANSLATED	electrical physics
+6d2_sense:fa8348b81414fb3a	đồng hóa (các quá trình trao đổi chất tổng hợp thành phần tế bào từ tiền chất khối lượng phân tử thấp)	MODEL_TRANSLATED	biochemistry
+6d2_sense:9882672e5afea112	sinh vật kỵ khí (sinh vật không cần oxy tự do để sinh trưởng; phân biệt kỵ khí bắt buộc và kỵ khí tùy nghi)	MODEL_TRANSLATED	microbiology/chemistry
+6d2_sense:aba4f8a22b832031	thuốc gây mê / thuốc gây tê (chất làm mất cảm giác hoặc tri giác toàn thân hay cục bộ)	MODEL_TRANSLATED	medicinal chemistry
+6d2_sense:c6acd5b96c0916d7	thuốc giảm đau (chất làm dịu cơn đau mà không gây mất ý thức)	MODEL_TRANSLATED	medicinal chemistry
+6d2_sense:4ac38dfa25a33c11	cơ quan tương đồng chức năng / cơ quan tương tự (cấu trúc có chức năng giống nhau giữa các loài nhưng khác nguồn gốc tiến hóa)	MODEL_TRANSLATED	evolutionary biology
+6d2_sense:c2f376f2c826c7d7	chuyển hóa đồng chất tương đồng (quá trình phân hủy sinh học chất khó phân hủy khi có mặt chất tương tự về cấu trúc cảm ứng enzyme)	HUMAN_REVIEW_REQUIRED	environmental biochemistry
+6d2_sense:2117d116353f9c78	bộ chuyển đổi tương tự sang số dạng xung (máy phân tích biên độ xung xuất ra số nguyên tỉ lệ với chiều cao mỗi xung)	MODEL_TRANSLATED	analytical instrumentation
+6d2_sense:3ffb61b1acbcf8cc	chất phân tích (thành phần trong hệ cần được phân tích định tính hoặc định lượng)	MODEL_TRANSLATED	analytical chemistry
+6d2_sense:47fb721727ed5fba	hàm phân tích (hàm liên hệ giá trị đo ước lượng với số đọc của thiết bị đo khi các chất gây nhiễu giữ nguyên)	MODEL_TRANSLATED	analytical chemistry
+6d2_sense:bd2bc9342860bce3	thiết bị phân tích (dụng cụ hoặc tổ hợp thiết bị thực hiện quy trình phân tích mẫu cho đến khi thu kết quả)	MODEL_TRANSLATED	analytical chemistry
+6d2_sense:73bc3c5b9bac0923	đối chiếu liên phòng thí nghiệm (quy trình so sánh kết quả phân tích cùng mẫu ở nhiều phòng thí nghiệm để đánh giá độ đúng)	MODEL_TRANSLATED	analytical chemistry
+6d2_sense:0b03b59ac2bff034	nhiệt phân phân tích (đặc trưng hóa vật liệu hay quá trình hóa học trong khí quyển trơ bằng phản ứng phân hủy nhiệt)	MODEL_TRANSLATED	analytical chemistry
+6d2_sense:b00df71b1c64a215	kiểm soát chất lượng phân tích (các quy trình kiểm tra đánh giá độ chụm và độ đúng của kết quả phân tích)	MODEL_TRANSLATED	analytical chemistry
+6d2_sense:7c6ec3439d037cdc	hóa phóng xạ phân tích (nhánh hóa phân tích trong đó việc sử dụng chất phóng xạ là bước thiết yếu)	MODEL_TRANSLATED	radiochemistry
+6d2_sense:3df0c03185cfbd0b	khối phân tích (tổ hợp bộ phận đưa mẫu, buồng đo tín hiệu hóa lý và mạch xử lý dữ liệu nhận diện/đo đạc)	MODEL_TRANSLATED	analytical instrumentation
+6d2_sense:b1b57b88028901bd	chất tạo thành đồng hóa (chất sinh ra trong tế bào chế tiết qua quá trình đồng hóa tạo nguyên sinh chất)	HUMAN_REVIEW_REQUIRED	archaic cell biology
+6d2_sense:5fd3e6ac33ab3890	khí áp kế hộp (dụng cụ đo áp suất khí quyển không dùng chất lỏng mà dựa vào biến dạng màng hộp kín)	MODEL_TRANSLATED	physics/instrumentation
+6d2_sense:e700cb6ef0393fff	camera Anger / máy chụp nhấp nháy gamma (máy dò tinh thể nhấp nháy đường kính lớn ghép ống nhân quang dùng trong ghi hình phóng xạ)	MODEL_TRANSLATED	nuclear chemistry/imaging
+6d2_sense:97c42b43f8641e9e	góc phẳng (tỉ số độ dài cung tròn nằm giữa hai nửa đường thẳng đồng quy với bán kính đường tròn, đơn vị radian)	MODEL_TRANSLATED	physics/metrology
+6d2_sense:ecef1f51d6954ca8	góc quay cực quang học (góc làm quay mặt phẳng phân cực ánh sáng theo chiều kim đồng hồ khi đi qua môi trường hoạt quang)	MODEL_TRANSLATED	stereochemistry/optics
+6d2_sense:01402a5a39204f0d	sức căng góc (năng lượng căng do góc liên kết sai lệch khỏi giá trị chuẩn tứ diện 109°28′, còn gọi là sức căng Baeyer)	MODEL_TRANSLATED	organic chemistry
+6d2_sense:b525e7ff117092fc	phân bố góc tán xạ (phân bố các góc bay của sản phẩm phản ứng lưỡng phân tử so với vector vận tốc ban đầu trong hệ khối tâm)	MODEL_TRANSLATED	reaction dynamics
+6d2_sense:d743cc081c2e11e2	bazơ anhydro (hợp chất tạo thành do trung hòa axit-bazơ nội phân tử kèm tách nước ở iminium hydroxide liên hợp)	MODEL_TRANSLATED	organic chemistry
+6d2_sense:c5d9a1b1b11c1f32	anilide (hợp chất N-phenyl amide hoặc muối tạo từ anilin thế nguyên tử hydro gắn nitơ bằng kim loại)	MODEL_TRANSLATED	organic chemistry
+6d2_sense:2b14cc0fef8e8815	anil (nhóm con của bazơ Schiff có dạng N-phenyl imine R2C=NPh)	MODEL_TRANSLATED	organic chemistry
+6d2_sense:1ae0c41f67c18e44	vi sinh vật thủy sinh cổ điển / động vật cực nhỏ (sinh vật thủy sinh hiển vi như động vật nguyên sinh và luân trùng)	HUMAN_REVIEW_REQUIRED	historical biology term
+6d2_sense:d1c84645d5413dd8	bắt cặp lại / lai ghép chuỗi đơn axit nucleic (tạo axit nucleic mạch kép bằng cách ghép một mạch đơn với mạch bổ sung)	MODEL_TRANSLATED	molecular biology
+6d2_sense:46f758f66696a979	muỗi Anopheles (muỗi truyền ký sinh trùng sốt rét Plasmodium)	MODEL_TRANSLATED	biology
+6d2_sense:785ea594c4ffa387	thiếu cơ quan khứu giác / mất khứu giác (không có cơ quan cảm nhận mùi)	MODEL_TRANSLATED	biology
+6d2_sense:05f0fb20437a8acd	chất đối vận (hóa chất gắn vào thụ thể nhưng không gây đáp ứng sinh lý, ngăn chặn tác động của chất chủ vận)	MODEL_TRANSLATED	biochemistry/pharmacology
+6d2_sense:de37444f47f44d15	hang / xoang giải phẫu (khoang rỗng trong cơ thể, đặc biệt khoang có thành xương như xoang hàm)	MODEL_TRANSLATED	anatomy/biology
+6d2_sense:112a9baff1657466	tuyến tiết bán hủy / đầu tiết apocrine (liên quan đến tuyến tiết giải phóng chất tiết bằng cách nảy chồi một phần bào tương đỉnh)	MODEL_TRANSLATED	histology/biology
+6d2_sense:991416a45c4cbece	đốt tách biệt của côn trùng (phần thân côn trùng phân tách với các phần khác bởi chỗ thắt hẹp)	HUMAN_REVIEW_REQUIRED	entomology
+6d2_sense:48984763bcecb319	thuộc họ Bách tán (liên quan đến các loài cây thuộc họ Araucariaceae)	MODEL_TRANSLATED	botany
+6d2_sense:e6356d0beb6de942	cây bụi cao / cây gỗ lùn (cây có chiều cao trung gian giữa cây bụi và cây gỗ)	MODEL_TRANSLATED	botany
+6d2_sense:294cadc916f0574f	sợi nấm phân nhánh dạng cây (cấu trúc sợi nấm phân nhánh ở một số loài nấm)	MODEL_TRANSLATED	mycology
+6d2_sense:2365cb5a54b30359	cấu trúc chùm rễ cộng sinh nấm (vị trí nấm cộng sinh bám vào rễ cây để trao đổi dinh dưỡng)	MODEL_TRANSLATED	mycology/botany
+6d2_sense:4bcb36cd97b4b826	kiến trúc (viết tắt của architecture; kiến trúc máy tính hoặc kiến trúc tập lệnh)	HUMAN_REVIEW_REQUIRED	abbreviation in physics/computing
+6d2_sense:2c38585264edea77	núm gai xương rồng (các cụm nhỏ mang gai và lông ngứa đặc trưng trên thân cây xương rồng)	MODEL_TRANSLATED	botany
+6d2_sense:328033715ae9cc27	râu / sợi mảnh trên hạt ngũ cốc hoặc vây cá	MODEL_TRANSLATED	biology
+6d2_sense:cc2cc1776e3fdaed	lông cứng râu ruồi (sợi lông nhỏ gắn trên đốt thứ ba của râu ruồi)	MODEL_TRANSLATED	entomology
+6d2_sense:4428a8d143935aa5	cụm hoa cờ mía (cụm hoa ở ngọn cây mía trưởng thành)	HUMAN_REVIEW_REQUIRED	botany specialized sense
+6d2_sense:cf5129eca4c00542	động vật phân đốt Articulata (động vật thuộc phân giới Articulata)	MODEL_TRANSLATED	zoology
+6d2_sense:a9b52a0a93791c5e	sự tiếp nhận nhập học / chuyển tiếp bậc học (việc tiếp nhận học sinh vào trường học hoặc đại học mới)	MODEL_TRANSLATED	education
+6d2_sense:8f9ab24f9bc21fd6	phân loại nhân tạo (dựa vào đặc điểm tiện cho nhận diện mà không xét quan hệ phân loại học tự nhiên)	MODEL_TRANSLATED	taxonomy/biology
+6d2_sense:c2f82357ea5d7d6c	năng lực tự duy trì hệ sinh thái (đại lượng định lượng phản ánh khả năng của mạng lưới dinh dưỡng chống chịu nhiễu động)	HUMAN_REVIEW_REQUIRED	systems ecology
+6d2_sense:3909d21e15695fbe	hướng lên / mọc chếch lên (bộ phận sinh vật có hướng vươn hoặc nghiêng lên trên)	MODEL_TRANSLATED	botany/biology
+6d2_sense:46ccf629b69e8abe	túi bào tử (tế bào dạng túi ở nấm túi tạo tám bào tử qua giảm phân và nguyên phân)	MODEL_TRANSLATED	mycology
+6d2_sense:78d9ed5f43a5313e	axit aspartic (axit amin không thiết yếu có trong protein động vật và củ cải đường)	MODEL_TRANSLATED	biochemistry
+6d2_sense:147475e3c55b1232	lại tổ (liên quan đến sự tái xuất hiện một đặc điểm tổ tiên sau nhiều thế hệ do tái tổ hợp gen)	MODEL_TRANSLATED	genetics
+6d2_sense:7d03c151882b9545	xơ vữa động mạch (tình trạng tắc nghẽn hoặc cứng thành động mạch do tích tụ mảng bám mỡ và cholesterol)	MODEL_TRANSLATED	biology/medicine
+6d2_sense:c32557c99429b6be	vượn người phương Nam Australopithecus (thành viên thuộc chi vượn người hóa thạch Australopithecus)	MODEL_TRANSLATED	paleoanthropology
+6d2_sense:072b141c5dc13e7d	bản địa tại chỗ (có nguồn gốc phát sinh ngay tại nơi được tìm thấy)	MODEL_TRANSLATED	biology/ecology

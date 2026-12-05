@@ -1,0 +1,26 @@
+{
+  "domainId": "linguistics",
+  "updatedAt": "2026-12-04T16:26:20Z",
+  "lastBatchCompleted": 23,
+  "entriesProcessed": 2433,
+  "sensesProcessed": 3323,
+  "statusCounts": {
+    "MODEL_TRANSLATED": 168,
+    "SOURCE_VERIFIED": 619,
+    "HUMAN_REVIEW_REQUIRED": 9,
+    "PENDING": 2527
+  },
+  "sourceCounts": {
+    "llm_context_translation": 156,
+    "kaikki_vi_multiword_pos": 13,
+    "upstream_6d2_6d3": 508,
+    "wikipedia_wikidata_verified": 77,
+    "kaikki_vi_domain_marker": 15,
+    "core_definition_aligned_llm": 21,
+    "pending_translation": 2527,
+    "core_definition_aligned_curated": 5,
+    "skypedia_multiword_pos": 1
+  },
+  "outputSha256": "31aa95a39108b983df5bb032b0d0eadd584453fdbfdb244a2aa5ce7aa640584f",
+  "completed": true
+}

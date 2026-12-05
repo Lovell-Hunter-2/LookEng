@@ -1,0 +1,151 @@
+sense_id	meaningVi	translationStatus	note
+6d3_sense:b804b6da48974b9b	(hậu tố) -nomics: dùng tạo danh từ chỉ kinh tế học, tập quán kinh tế hoặc triết lý kinh tế gắn với một nhân vật hoặc quốc gia cụ thể	MODEL_TRANSLATED	suffix_economics
+6d3_sense:237083e97c472602	(hậu tố) -ola: dùng tạo thuật ngữ mang sắc thái miệt thị liên quan đến hối lộ thương mại	MODEL_TRANSLATED	suffix_economics
+6d3_sense:988f1dcfdcf63cc2	(hậu tố) -or: gắn vào tên thành viên của lớp thành phần, đặc biệt khi tính chất mở rộng cùng gốc mang hậu tố -ance	MODEL_TRANSLATED	suffix_terminology
+6d3_sense:53743c11292b65bf	(hậu tố) -poly: liên quan đến số lượng người bán trên thị trường (ví dụ: độc quyền, thiểu quyền)	MODEL_TRANSLATED	suffix_economics
+6d3_sense:98fb9039437a3733	thị trường chung châu Âu năm 1992 (bắt đầu hiệp hội thương mại thị trường đơn nhất của các nước EU từ ngày 01/01/1993)	MODEL_TRANSLATED	eu_single_market
+6d3_sense:90bc5c75e0d7a52a	báo cáo A3 (tài liệu một trang trình bày trên khổ giấy A3, thường ở dạng bảng hoặc đồ họa, phổ biến trong quản trị tinh gọn)	MODEL_TRANSLATED	lean_management_a3
+6d3_sense:2596548e5f9d6dfb	báo cáo sau hành động; đánh giá sau triển khai (viết tắt của after-action report / after-action review)	MODEL_TRANSLATED	management_review
+6d3_sense:65c079fc4b7cb9ec	(tính chất) hy sinh bảo vệ bề mặt, mòn dần hoặc tự phân hủy để bảo vệ vật liệu bên dưới (như sơn chống hà mòn dần hoặc tấm chắn nhiệt tàu vũ trụ)	HUMAN_REVIEW_REQUIRED	off_domain_engineering_in_business_admin
+6d3_sense:76ae82a1ecf92172	sự hủy bỏ sớm (nhiệm vụ, hành động hoặc quy trình liên quan đến tên lửa hoặc tàu vũ trụ; phương tiện thực hiện nhiệm vụ đó)	HUMAN_REVIEW_REQUIRED	off_domain_aerospace_in_business_admin
+6d3_sense:ae0b2a853a1fb93d	hủy bỏ sớm nhiệm vụ liên quan đến tên lửa hoặc tàu vũ trụ; phá hủy tên lửa hoặc tàu vũ trụ trước thời hạn	HUMAN_REVIEW_REQUIRED	off_domain_aerospace_in_business_admin
+6d3_sense:c64f97cfa795a2dc	mạch vữa; khe hở giữa hai viên đá xây để trát vữa lấp đầy	HUMAN_REVIEW_REQUIRED	off_domain_construction_in_business_admin
+6d3_sense:a226c4994ccd1421	quyền sở hữu vắng mặt (việc doanh nghiệp hoặc tài sản do các bên hiếm khi có mặt trực tiếp sở hữu)	MODEL_TRANSLATED	economics_ownership
+6d3_sense:23ce5e3c3afdba75	chịu chi phí; gánh phần thanh toán trong một giao dịch thương mại	MODEL_TRANSLATED	commercial_transaction
+6d3_sense:a10554a67958a718	sự lưu giữ điện năng trong thời gian ngắn sau khi đưa vào chất điện môi	HUMAN_REVIEW_REQUIRED	off_domain_physics_in_business_admin
+6d3_sense:619eb613f7cb94a7	sự tiết chế chi tiêu; việc trì hoãn tiêu dùng để tích lũy vốn	MODEL_TRANSLATED	capital_accumulation
+6d3_sense:282288a043611a9c	thuyết tiết chế tiêu dùng (học thuyết kinh tế cho rằng việc nhịn tiêu dùng trong kinh doanh sẽ tạo ra lợi tức có lợi)	MODEL_TRANSLATED	economic_theory
+6d3_sense:14783d1af9aa3217	bản trích lục văn tự sở hữu; bản tóm tắt các điểm chính chứng minh quyền sở hữu thửa đất	MODEL_TRANSLATED	property_abstract
+6d3_sense:05802953d1391d8c	dạng viết thường của AC (dòng điện xoay chiều - alternating current)	HUMAN_REVIEW_REQUIRED	off_domain_electrical_in_business_admin
+6d3_sense:669cfe01a262dadb	hệ thống tránh va chạm trên không (từ viết tắt của airborne collision avoidance system)	HUMAN_REVIEW_REQUIRED	off_domain_aviation_in_business_admin
+6d3_sense:76265c96c0ec8f7e	nguyên lý gia tốc (học thuyết kinh tế nêu rằng mức tăng hoặc giảm thu nhập kéo theo sự thay đổi tương ứng nhưng được khuếch đại trong đầu tư)	MODEL_TRANSLATED	macroeconomics_accelerator
+6d3_sense:770a61fb338128b2	thuyết gia tốc lạm phát (học thuyết cho rằng tỷ lệ thất nghiệp quá thấp sẽ đẩy nhanh tốc độ lạm phát)	MODEL_TRANSLATED	economics_inflation
+6d3_sense:c1e4226c8508997a	vườn ươm tăng tốc khởi nghiệp (chương trình cố vấn và hỗ trợ tăng tốc cho các công ty khởi nghiệp)	MODEL_TRANSLATED	startup_accelerator
+6d3_sense:94b22ad31af45c83	người chấp nhận hối phiếu (bên ký chấp nhận thanh toán hối phiếu hoặc kỳ phiếu; người bị ký phát sau khi đã chấp nhận)	MODEL_TRANSLATED	commercial_draft
+6d3_sense:6401cebcd93a4283	thương phiếu hòa giải; chứng từ khống hỗ trợ tín dụng (kỳ phiếu hoặc hối phiếu được ký phát, chấp nhận hay ký hậu không có tài sản bảo đảm nhằm giúp bên khác vay vốn)	MODEL_TRANSLATED	commercial_credit
+6d3_sense:d843b4668058b189	chi phí kế toán (tổng số tiền hoặc hàng hóa đã chi cho một hoạt động, được thanh toán và ghi nhận vào sổ nhật ký, sổ cái kế toán)	MODEL_TRANSLATED	accounting_cost
+6d3_sense:2de61c94f9694d73	hệ thống kế toán (tập hợp quy trình kế toán, cơ chế kiểm soát nội bộ, sổ sách và hệ thống tài khoản dùng để quản lý, ghi chép và báo cáo giao dịch tài chính)	MODEL_TRANSLATED	accounting_system
+6d3_sense:e2c6aa13b484b250	bình tích áp hơi nước (bình chứa nước nóng chịu áp suất cao sẵn sàng xả thành hơi nước)	HUMAN_REVIEW_REQUIRED	off_domain_mechanical_in_business_admin
+6d3_sense:ae052507fbefaaa2	triển khai thực hiện; xử lý hành động đối với một yêu cầu để đưa vào thực thi	MODEL_TRANSLATED	management_verb
+6d3_sense:5c45b2bc5c4d8981	hạng mục cần hành động; đầu việc cụ thể được nêu ra trong cuộc họp cần tiếp tục xử lý, điều tra hoặc thực thi	MODEL_TRANSLATED	meeting_action_item
+6d3_sense:4ab055a532c096bd	người được giao đầu việc (người tiếp nhận hạng mục hành động và chịu trách nhiệm xử lý một nhiệm vụ hoặc vấn đề cụ thể)	MODEL_TRANSLATED	management_assignee
+6d3_sense:c3912fda4efd1737	kích hoạt thương hiệu (hoạt động quảng bá thương hiệu thông qua một sự kiện hoặc chiến dịch cụ thể)	MODEL_TRANSLATED	brand_activation
+6d3_sense:c06de88844109306	linh kiện chủ động (bất kỳ thành phần nào không phải thụ động trong kỹ thuật)	HUMAN_REVIEW_REQUIRED	off_domain_electronics_in_business_admin
+6d3_sense:7f8c23c7a1767060	bẫy hoạt động sự vụ (tình trạng quản lý hoặc nghề nghiệp khi nhân viên sa đà vào quá nhiều tác vụ thường nhật vụn vặt thay vì tập trung vào mục tiêu chiến lược và kết quả có ý nghĩa)	MODEL_TRANSLATED	management_concept
+6d3_sense:f44d5b9c821c2489	phi chu kỳ (biến động độc lập với trạng thái chung của nền kinh tế)	MODEL_TRANSLATED	macroeconomics_acyclical
+6d3_sense:4b714152dc5b7a4b	gia tăng giá trị (làm cho sản phẩm hoặc dịch vụ trở nên hấp dẫn hơn hoặc hữu ích hơn)	MODEL_TRANSLATED	business_value_add
+6d3_sense:cf66996c7ed02de0	tính gia tăng bổ sung (phần chênh lệch dương ròng phát sinh từ can thiệp phát triển kinh tế so với kịch bản không can thiệp, sau khi tính đến hao hụt, rò rỉ, thay thế và số nhân kinh tế)	MODEL_TRANSLATED	development_economics
+6d3_sense:2627523a5b9e3b5b	ngũ cốc phụ gia chưa nảy mầm (nguyên liệu bổ sung cùng mạch nha chính trong nấu bia)	HUMAN_REVIEW_REQUIRED	off_domain_brewing_in_business_admin
+6d3_sense:6431e730b7014caa	trên không; thuộc về máy bay hoặc thực hiện bằng phương tiện hàng không	HUMAN_REVIEW_REQUIRED	off_domain_aviation_in_business_admin
+6d3_sense:8fe2a5acff0f18e8	dạng rút gọn của aggregate (cốt liệu đá nhỏ trộn vào bê tông)	HUMAN_REVIEW_REQUIRED	off_domain_construction_in_business_admin
+6d3_sense:6fb46c7324c151b6	ngược thớ gỗ (gây xước xơ bề mặt hoặc làm mẻ dăm gỗ phía trước lưỡi cắt)	HUMAN_REVIEW_REQUIRED	off_domain_woodworking_in_business_admin
+6d3_sense:0e4c0ceee726f333	đá dăm, xỉ nghiền hoặc sỏi sông dùng phủ bề mặt hệ thống mái phẳng chống thấm nhiều lớp	HUMAN_REVIEW_REQUIRED	off_domain_construction_in_business_admin
+6d3_sense:73130b467540d363	chủ nghĩa kinh tế ngầm tự nguyện / agorism (triết lý chính trị - kinh tế chủ trương xây dựng xã hội tự nguyện thông qua kinh tế phản kháng và chợ đen)	MODEL_TRANSLATED	economic_philosophy
+6d3_sense:280222396c34a308	thuộc về, ủng hộ hoặc liên quan đến chủ nghĩa agorism	MODEL_TRANSLATED	economic_philosophy
+6d3_sense:c8f2fd71b4d2ddb8	người ủng hộ chủ nghĩa kinh tế tự nguyện agorism	MODEL_TRANSLATED	economic_philosophy
+6d3_sense:756a70732e281ec9	Hiệp định Mua sắm Chính phủ (hiệp định đa phương của WTO nhằm mở cửa lẫn nhau thị trường mua sắm công giữa các bên tham gia)	MODEL_TRANSLATED	wto_gpa
+6d3_sense:9b3ef31ef086ed3c	cơ chế báo động vượt cấp (cách xử lý sự cố nghiêm trọng bỏ qua chuỗi báo cáo thông thường để phản ứng khẩn cấp hơn trong điều khiển học quản trị)	MODEL_TRANSLATED	viable_system_model
+6d3_sense:a838859934a773a3	máy kẹp hàm cá sấu (một trong nhiều loại máy có hàm kẹp khỏe với một hàm mở giống hàm cá sấu)	HUMAN_REVIEW_REQUIRED	off_domain_machinery_in_business_admin
+6d3_sense:6b1e2618040fd1fb	phân bổ nguồn lực (trong kinh tế học, việc phân chia các nguồn lực sẵn có cho các mục đích sử dụng khác nhau thông qua thị trường hoặc kế hoạch tập trung)	MODEL_TRANSLATED	microeconomics_allocation
+6d3_sense:e59d100c5d5b06bd	mức khấu trừ bì hàng hóa (khoản giảm trừ khỏi trọng lượng cả bì để trừ trọng lượng bao bì hoặc theo tập quán từng nước)	MODEL_TRANSLATED	trade_weight_allowance
+6d3_sense:873e273c47fd80b5	tâm lý né tránh sự mơ hồ (xu hướng ưu tiên rủi ro có xác suất đã biết hơn lựa chọn có phân phối xác suất chưa biết)	MODEL_TRANSLATED	behavioral_economics
+6d3_sense:f226967d5662295b	hệ thống điện thoại di động tiên tiến / tương tự của Mỹ (viết tắt của Advanced/American/Analog Mobile Phone System)	HUMAN_REVIEW_REQUIRED	off_domain_telecom_in_business_admin
+6d3_sense:fab7d38d7e9ee92f	bộ chuyển đổi tín hiệu tương tự sang số (ADC)	HUMAN_REVIEW_REQUIRED	off_domain_electronics_in_business_admin
+6d3_sense:eb39e105e85824e0	người theo chủ nghĩa nữ quyền vô chính phủ	MODEL_TRANSLATED	political_economy
+6d3_sense:b1a33a1317e7576d	chủ nghĩa tư bản vô chính phủ (triết lý chính trị - kinh tế chủ trương xóa bỏ nhà nước để hướng tới tự chủ cá nhân, xã hội tự nguyện và thị trường tự do)	MODEL_TRANSLATED	political_economy
+6d3_sense:06238c7e2efef40f	hệ thống chính trị - kinh tế xã hội chỉ thừa nhận quyền tự chủ cá nhân, xã hội tự nguyện và thị trường tự do thay cho nhà nước cưỡng chế	MODEL_TRANSLATED	political_economy
+6d3_sense:7e992dd5c2f0ae2c	thuộc về hoặc ủng hộ chủ nghĩa tư bản vô chính phủ	MODEL_TRANSLATED	political_economy
+6d3_sense:1ab98ddaf7f2605a	người ủng hộ chủ nghĩa tư bản vô chính phủ	MODEL_TRANSLATED	political_economy
+6d3_sense:42ec26f2ee61c8a3	chủ nghĩa cộng sản vô chính phủ (hình thái vô chính phủ chủ trương xóa bỏ nhà nước và chủ nghĩa tư bản để thay bằng mạng lưới hiệp hội tự nguyện ngang hàng)	MODEL_TRANSLATED	political_economy
+6d3_sense:9af072bc11f7f621	thuộc về, liên quan hoặc ủng hộ chủ nghĩa cộng sản vô chính phủ	MODEL_TRANSLATED	political_economy
+6d3_sense:80889764f959dbbd	người ủng hộ chủ nghĩa cộng sản vô chính phủ	MODEL_TRANSLATED	political_economy
+6d3_sense:9696bc20ac910af0	chủ nghĩa hỗ tương vô chính phủ (chế độ mỗi cá nhân độc lập sở hữu tư liệu sản xuất trong thị trường tự do với lãi suất tối thiểu)	MODEL_TRANSLATED	political_economy
+6d3_sense:a708a64a6e12cea2	thuộc về hoặc ủng hộ chủ nghĩa tự nhiên vô chính phủ	MODEL_TRANSLATED	political_economy
+6d3_sense:942713e3555d477e	người ủng hộ chủ nghĩa tự nhiên vô chính phủ	MODEL_TRANSLATED	political_economy
+6d3_sense:a9d623858ed4653d	thuộc về hoặc ủng hộ chủ nghĩa nguyên thủy vô chính phủ	MODEL_TRANSLATED	political_economy
+6d3_sense:bfac5de62a31f489	người ủng hộ chủ nghĩa nguyên thủy vô chính phủ	MODEL_TRANSLATED	political_economy
+6d3_sense:1f968a6ded005d62	cửa hàng / khách thuê mỏ neo (siêu thị lớn hoặc cơ sở trọng tâm thu hút khách hàng đến một khu thương mại)	MODEL_TRANSLATED	retail_anchor_tenant
+6d3_sense:0ebeed1e18c47096	nguyên tắc niên độ ngân sách (quy định ngân sách phải được chi tiêu hết trước cuối năm tài chính và không được chuyển sang năm sau)	MODEL_TRANSLATED	public_budgeting
+6d3_sense:dd18dfbb3d9d3679	sự niên kim hóa (quá trình hoặc kết quả chuyển đổi tài sản/quỹ thành chuỗi chi trả niên kim định kỳ)	MODEL_TRANSLATED	economics_annuitization
+6d3_sense:18868c9338af47b0	chuyển đổi thành niên kim (chuyển một khoản tích lũy hoặc công cụ tài chính tương tự thành chuỗi thu nhập định kỳ)	MODEL_TRANSLATED	economics_annuitize
+6d3_sense:6e03e0f3c3d33ff4	chống lạm phát (nhằm ngăn chặn hoặc đảo ngược lạm phát và tác động của nó)	MODEL_TRANSLATED	macroeconomics
+6d3_sense:de448c93c1a7fee6	phản cạnh tranh (hành động cản trở hoặc bóp nghẹt cạnh tranh trên thị trường)	MODEL_TRANSLATED	competition_economics
+6d3_sense:d0a55be84c310729	chống giảm phát (ngăn ngừa hoặc đối phó với tình trạng giảm phát)	MODEL_TRANSLATED	macroeconomics
+6d3_sense:6d5077ac94553004	chống giảm phát (nhằm ngăn chặn hoặc khắc phục giảm phát)	MODEL_TRANSLATED	macroeconomics
+6d3_sense:abbcee8ac63d4cac	phản kinh tế (chống lại hoặc gây phương hại cho nền kinh tế)	MODEL_TRANSLATED	economics
+6d3_sense:62f304d2ad4201a0	chống chủ nghĩa bảo hộ thương mại	MODEL_TRANSLATED	trade_economics
+6d3_sense:e7b306d03b4af337	cửa hàng đồ cổ (cơ sở kinh doanh lưu giữ, buôn bán, phục chế và trao đổi các vật phẩm từ thời kỳ trước như đồ nội thất và đồ trang trí)	MODEL_TRANSLATED	retail_business
+6d3_sense:665f92159ee1b6d5	cửa hàng đồ cổ (cơ sở kinh doanh lưu giữ, buôn bán, phục chế và trao đổi các vật phẩm từ thời kỳ trước)	MODEL_TRANSLATED	retail_operations
+6d3_sense:ebd345c5c3399f92	chống suy thoái (có tác dụng ngăn chặn hoặc khắc phục suy thoái tài chính - kinh tế)	MODEL_TRANSLATED	macroeconomics
+6d3_sense:2fc6179bdb02651b	trái quy luật hợp tác tự nhiên (có xu hướng khiến nhân sự rối loạn chức năng và cản trở sự phối hợp trong tổ chức)	MODEL_TRANSLATED	management_theory
+6d3_sense:873f082e6b478223	chống đình trệ (nhằm ngăn ngừa hoặc khắc phục giai đoạn kinh tế sụt giảm)	MODEL_TRANSLATED	macroeconomics
+6d3_sense:a51d86dfbca808da	chống kích thích kinh tế (phản đối việc chính phủ can thiệp sâu hoặc tung gói kích thích vào nền kinh tế)	MODEL_TRANSLATED	macroeconomics
+6d3_sense:cce2afdfe9e6cf41	đỉnh cao nhất; phần chóp nhọn hoặc bộ phận cao nhất của một sự vật	HUMAN_REVIEW_REQUIRED	general_sense_in_business_admin
+6d3_sense:440c3d81604963c6	học nghề (giai đoạn đào tạo dài hạn được thực hiện chủ yếu tại doanh nghiệp theo hợp đồng quy định nghĩa vụ song phương giữa người học nghề và người sử dụng lao động)	MODEL_TRANSLATED	labor_economics
+6d3_sense:9ff4c68115fe2662	đường tiếp cận hạ cánh (hướng và quỹ đạo máy bay tiến vào hạ cánh tại sân bay)	HUMAN_REVIEW_REQUIRED	off_domain_aviation_in_business_admin
+6d3_sense:aa2814aadfe8a69b	khả năng chiếm hữu lợi nhuận đổi mới (các yếu tố môi trường quyết định năng lực của nhà sáng tạo trong việc thu giữ lợi nhuận từ đổi mới sáng tạo)	MODEL_TRANSLATED	innovation_economics
+6d3_sense:a1a6b1ad4d74b3d5	sân đỗ / bề mặt cứng tiếp giáp công trình hoặc khu vực (như sân đỗ máy bay)	HUMAN_REVIEW_REQUIRED	off_domain_construction_aviation_in_business_admin
+6d3_sense:eeb075aee2ce4c42	kiến trúc máy tính hoặc kiến trúc tập lệnh (viết tắt của architecture)	HUMAN_REVIEW_REQUIRED	off_domain_computing_in_business_admin
+6d3_sense:7dde9753649ce91a	đồng đô la châu Á (khoản tiền gửi bằng đô la Mỹ được nắm giữ tại một ngân hàng ở châu Á)	MODEL_TRANSLATED	international_finance_econ
+6d3_sense:a0caa5c719d3e6a5	vợ/chồng phụ giúp kinh doanh gia đình (người phối ngẫu cùng làm việc trong hoạt động tự doanh nhưng không nhất thiết nhận thù lao trực tiếp hay hưởng đầy đủ phúc lợi an sinh xã hội)	MODEL_TRANSLATED	labor_hr_economics
+6d3_sense:9158868a77888f66	tạo phong trào giả tạo (việc ngụy trang một chiến dịch được dàn dựng có chủ đích thành làn sóng dư luận tự phát từ cơ sở)	MODEL_TRANSLATED	pr_business_astroturfing
+6d3_sense:7cac231048b66ff3	mang tính nguyên tử / cạnh tranh hoàn hảo phân mảnh (thị trường được chia nhỏ đến mức không một tác nhân đơn lẻ nào có thể tác động đáng kể lên giá thị trường)	MODEL_TRANSLATED	market_structure
+6d3_sense:81585e79e7dfdda6	lý thuyết đấu giá (nhánh kinh tế học ứng dụng nghiên cứu hành vi của người tham gia đấu giá và cách thiết kế cơ chế tạo ra kết quả có thể dự báo)	MODEL_TRANSLATED	microeconomics_auction_theory
+6d3_sense:439c86d3e92dcb23	liên quan đến hoặc ủng hộ chính sách thắt lưng buộc bụng và bảo thủ tài khóa	MODEL_TRANSLATED	fiscal_policy
+6d3_sense:4cbe65ea804ac1bc	người ủng hộ chính sách thắt lưng buộc bụng và bảo thủ tài khóa	MODEL_TRANSLATED	fiscal_policy
+6d3_sense:4f46da97f615097b	chủ trương bảo thủ tài khóa và thắt lưng buộc bụng	MODEL_TRANSLATED	fiscal_policy
+6d3_sense:7e60b92d0b43db80	chính sách thắt lưng buộc bụng (kiểm soát chi phí bằng cách cắt giảm chi tiêu công, kiểm soát thu nhập và giá cả)	MODEL_TRANSLATED	fiscal_policy
+6d3_sense:35654eb4bdd5ad9c	tự tiêu dùng (việc tự mình tiêu thụ hàng hóa do chính mình sản xuất ra)	MODEL_TRANSLATED	economics_consumption
+6d3_sense:886cd43b7096bc53	khung giờ hoặc gói quảng cáo còn trống để bán	MODEL_TRANSLATED	media_advertising_sales
+6d3_sense:145563f658413ec8	hiệu ứng hút ngược / chảy máu nguồn lực (tình trạng tăng trưởng kinh tế tại một khu vực gây hại cho vùng khác do hút mất lao động và doanh nghiệp khỏi vùng đó)	MODEL_TRANSLATED	development_economics
+6d3_sense:d893570722610c80	dải đất bờ chưa cày (dải đất hẹp nhô lên giữa các luống trong hệ thống canh tác ruộng mở)	HUMAN_REVIEW_REQUIRED	off_domain_agriculture_in_business_admin
+6d3_sense:b73898be4f55da81	(máy bay) nhấp nhô lên xuống thất thường	HUMAN_REVIEW_REQUIRED	off_domain_aviation_in_business_admin
+6d3_sense:34ededf636643c5e	chuyển gia công sang Ấn Độ, đặc biệt là tới thành phố Bengaluru (từ lóng HR/thuê ngoài)	MODEL_TRANSLATED	hr_outsourcing
+6d3_sense:3cac4167213b03a4	xẻng mũi tròn của thợ mỏ	HUMAN_REVIEW_REQUIRED	off_domain_mining_in_business_admin
+6d3_sense:be726439b4326a5b	độ nghiêng cánh của máy bay, đặc biệt khi bay vòng	HUMAN_REVIEW_REQUIRED	off_domain_aviation_in_business_admin
+6d3_sense:4a2de593a8b4154d	gương lò than nơi thợ mỏ đang khai thác	HUMAN_REVIEW_REQUIRED	off_domain_mining_in_business_admin
+6d3_sense:762d5a94d09d7ac0	vỉa quặng hoặc vỉa than được khai thác lộ thiên trên mực nước	HUMAN_REVIEW_REQUIRED	off_domain_mining_in_business_admin
+6d3_sense:3dc3761bdc03c5a4	mặt bằng miệng giếng mỏ	HUMAN_REVIEW_REQUIRED	off_domain_mining_in_business_admin
+6d3_sense:8c137c832bc1151c	vạch biểu thị mức độ (như vạch sóng không dây hoặc mức pin còn lại)	HUMAN_REVIEW_REQUIRED	off_domain_ui_in_business_admin
+6d3_sense:afa49444f998cfd8	cần khoan hoặc que đầm thuốc nổ	HUMAN_REVIEW_REQUIRED	off_domain_mining_in_business_admin
+6d3_sense:11884e38738e2b9a	mạch đá hoặc mạch xâm nhập cắt ngang thân quặng	HUMAN_REVIEW_REQUIRED	off_domain_geology_in_business_admin
+6d3_sense:cc9694577e6cf15d	bãi thải đất đá (đống đất đá phế thải từ khai thác mỏ)	HUMAN_REVIEW_REQUIRED	off_domain_mining_in_business_admin
+6d3_sense:ef2c3de39b225563	nhu cầu cơ bản (mức lương thực, quần áo và nhà ở tối thiểu cần thiết của con người)	MODEL_TRANSLATED	development_economics
+6d3_sense:bb8ad3cc0c60664d	đá phiến sét hoặc đá phiến bitum	HUMAN_REVIEW_REQUIRED	off_domain_geology_in_business_admin
+6d3_sense:9a867f74b9f11ff5	định lý bồn tắm (khái niệm cho rằng tích lũy tư bản bằng sản lượng trừ đi tiêu dùng)	MODEL_TRANSLATED	macroeconomics_theorem
+6d3_sense:4ffaeb8a8b7c3920	sĩ quan ra hiệu hạ cánh trên tàu sân bay dùng cặp vợt cầm tay	HUMAN_REVIEW_REQUIRED	off_domain_aviation_in_business_admin
+6d3_sense:e4ee9fb0c1c5698b	(cỏ hoặc đồng cỏ) giàu dinh dưỡng cho gia súc, giúp vỗ béo vật nuôi	HUMAN_REVIEW_REQUIRED	off_domain_agriculture_in_business_admin
+6d3_sense:cba8acca9b90a00c	(đất đai) phì nhiêu, màu mỡ, sinh lợi	HUMAN_REVIEW_REQUIRED	off_domain_agriculture_in_business_admin
+6d3_sense:6783168160bc5665	nuôi dưỡng, vỗ béo (người hoặc vật nuôi)	HUMAN_REVIEW_REQUIRED	off_domain_agriculture_in_business_admin
+6d3_sense:9e58373d01f84b25	làm cho đất đai trở nên phì nhiêu, màu mỡ	HUMAN_REVIEW_REQUIRED	off_domain_agriculture_in_business_admin
+6d3_sense:1f7778a0585843f0	định luật Baxter (quy luật kinh tế mô tả cách một doanh nghiệp độc quyền trong ngành được quản lý có thể mở rộng sang chi phối ngành không chịu quản lý)	MODEL_TRANSLATED	industrial_organization
+6d3_sense:dc52a19a7d7f6eaa	đường gờ trang trí lồi hình bán nguyệt bào trên cạnh gỗ	HUMAN_REVIEW_REQUIRED	off_domain_woodworking_in_business_admin
+6d3_sense:932ffb615b5a6b3d	đợt bán khống phối hợp ép giá (hành vi cố tình đánh sụt giá cổ phiếu bằng cách bán khống hàng loạt có tổ chức)	MODEL_TRANSLATED	market_manipulation
+6d3_sense:5eeefa598412fef0	(ong) tụ tập thành chùm giống bộ râu	HUMAN_REVIEW_REQUIRED	off_domain_apiculture_in_business_admin
+6d3_sense:56f455c909d49945	lược dập sợi ngang trên khung cửi dệt vải	HUMAN_REVIEW_REQUIRED	off_domain_textiles_in_business_admin
+6d3_sense:6918b7e326866635	khu gian hàng mỹ phẩm và sản phẩm làm đẹp quy mô lớn (trong trung tâm thương mại)	MODEL_TRANSLATED	retail_space
+6d3_sense:3e611060d3d7c379	khu gian hàng mỹ phẩm và sản phẩm làm đẹp quy mô lớn (trong trung tâm thương mại)	MODEL_TRANSLATED	retail_operations
+6d3_sense:00293ac4e02c7a84	chính sách "làm lợi mình hại láng giềng" (chính sách kinh tế ưu tiên lợi ích nội địa với cái giá gây tổn hại lớn hơn cho các đối tác thương mại)	MODEL_TRANSLATED	international_economics
+6d3_sense:7cbcc61235bdf539	nhà kinh tế học hành vi (người nghiên cứu kinh tế học hành vi)	MODEL_TRANSLATED	behavioral_economics
+6d3_sense:d2ef8b8a222b66e0	lớp đất sét cứng nén chặt	HUMAN_REVIEW_REQUIRED	off_domain_geology_in_business_admin
+6d3_sense:7b3c3207622dc920	định luật Bennett (quy luật kinh tế nhận xét rằng khi thu nhập tăng, người dân ăn ít thực phẩm giàu tinh bột hơn và tăng thịt, dầu, chất tạo ngọt, trái cây và rau củ)	MODEL_TRANSLATED	development_economics
+6d3_sense:f00461def9a719b8	khung ngang chịu lực của kết cấu khung công trình	HUMAN_REVIEW_REQUIRED	off_domain_construction_in_business_admin
+6d3_sense:b158ced2acedf784	nghịch lý Bertrand (hiện tượng giả thuyết trong cạnh tranh giá độc quyền nhóm nơi chỉ cần hai hãng trở lên cạnh tranh hạ giá với sản phẩm đồng nhất sẽ kéo giá về sát chi phí biên)	MODEL_TRANSLATED	microeconomics_oligopoly
+6d3_sense:aa61aaf11a12ef8d	mô hình Bertrand–Edgeworth (mô hình kinh tế vi mô về độc quyền nhóm định giá với sản phẩm đồng nhất và giới hạn công suất cung ứng)	MODEL_TRANSLATED	microeconomics_oligopoly
+6d3_sense:48440133b23aa7e8	chế độ beta (dải công suất động cơ máy bay trong đó góc bước cánh quạt được điều khiển trực tiếp qua cần ga để tạo lực cản lớn giúp giảm tốc nhanh)	HUMAN_REVIEW_REQUIRED	off_domain_aviation_in_business_admin
+6d3_sense:55016b801817cfa7	đường cong Beveridge (biểu đồ biểu diễn mối quan hệ nghịch biến giữa tỷ lệ thất nghiệp và tỷ lệ việc làm trống)	MODEL_TRANSLATED	labor_economics
+6d3_sense:6067edb23970a9c4	tỷ trọng tham ô ẩn trong khu vực tài chính biến động đồng pha với chu kỳ kinh doanh (thuật ngữ của John Kenneth Galbraith)	MODEL_TRANSLATED	economics_bezzle
+6d3_sense:e6d16c2f39f47806	khoảng thời gian từ khi kẻ lừa đảo chiếm đoạt tiền đến khi nạn nhân nhận ra mình đã bị mất tiền	MODEL_TRANSLATED	economics_bezzle
+6d3_sense:dd75b83c072bf968	khoảng chênh lệch giữa giá trị thị trường ngắn hạn của một tài sản với giá trị thực dài hạn của nó	MODEL_TRANSLATED	economics_bezzle
+6d3_sense:3239c3814a01c644	đường canh xéo (đường chéo giữa sợi dọc và sợi ngang trong vải dệt)	HUMAN_REVIEW_REQUIRED	off_domain_textiles_in_business_admin
+6d3_sense:d0a25291d619b9c0	miếng vải cắt xéo hình nêm chiết eo trang phục	HUMAN_REVIEW_REQUIRED	off_domain_tailoring_in_business_admin
+6d3_sense:83e6a7d0c75cfdca	điện áp hoặc dòng điện phân cực đặt vào linh kiện điện tử như transistor để đưa điểm làm việc vào vùng mong muốn	HUMAN_REVIEW_REQUIRED	off_domain_electronics_in_business_admin
+6d3_sense:0f39351da659b577	đại siêu thị chuyên doanh dạng hộp lớn (cửa hàng tự phục vụ quy mô lớn một tầng ít vách ngăn do tập đoàn sở hữu)	MODEL_TRANSLATED	retail_business
+6d3_sense:5d700006baaa949f	Bộ Ba Lớn Đông Á (Trung Quốc, Nhật Bản và Hàn Quốc - ba nền kinh tế lớn tại châu Á)	MODEL_TRANSLATED	asian_economics
+6d3_sense:fbbb4450a3765a84	hiệu ứng Bilbao (tiềm năng của công trình kiến trúc biểu tượng làm chất xúc tác tái sinh kinh tế cho một thành phố hoặc khu vực)	MODEL_TRANSLATED	urban_economics
+6d3_sense:e9b2f11cffca2414	loại vòi phun bọt chữa cháy dùng tại sân bay	HUMAN_REVIEW_REQUIRED	off_domain_aviation_in_business_admin
+6d3_sense:cfa616fa8b6eca8e	Đai Đen (chuyên gia quản lý cấp cao thành thạo hệ thống quản trị chất lượng như Six Sigma hoặc DMAIC, giữ vai trò dẫn dắt dự án hoặc cố vấn)	MODEL_TRANSLATED	six_sigma_operations
+6d3_sense:3a386142b4dfb1ab	kinh tế ngầm / kinh tế đen (khu vực kinh tế không khai báo và không ghi nhận hợp pháp do giao dịch tiền mặt hoặc trốn thuế)	MODEL_TRANSLATED	shadow_economy
+6d3_sense:cd0395d2ce48ab62	sự kiện thiên nga đen (biến cố cực kỳ hiếm gặp và khó lường nhưng gây tác động lớn đến nền kinh tế)	MODEL_TRANSLATED	economics_risk
+6d3_sense:6170d22da8ecaf2d	mô hình Black–Scholes (mô hình toán học mô tả động thái thị trường tài chính chứa công cụ đầu tư phái sinh)	MODEL_TRANSLATED	quantitative_economics
+6d3_sense:6c68abbb83261957	thư quảng bá gửi hàng loạt tới toàn bộ danh sách email khách hàng	MODEL_TRANSLATED	business_marketing

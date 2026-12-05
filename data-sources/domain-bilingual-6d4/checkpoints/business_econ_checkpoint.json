@@ -1,0 +1,26 @@
+{
+  "domainId": "business_econ",
+  "updatedAt": "2026-12-04T16:26:17Z",
+  "lastBatchCompleted": 17,
+  "entriesProcessed": 2229,
+  "sensesProcessed": 2525,
+  "statusCounts": {
+    "MODEL_TRANSLATED": 110,
+    "SOURCE_VERIFIED": 578,
+    "HUMAN_REVIEW_REQUIRED": 48,
+    "PENDING": 1789
+  },
+  "sourceCounts": {
+    "llm_context_translation": 155,
+    "upstream_6d2_6d3": 328,
+    "kaikki_vi_multiword_pos": 89,
+    "wikipedia_wikidata_verified": 145,
+    "pending_translation": 1789,
+    "kaikki_vi_domain_marker": 2,
+    "core_definition_aligned_curated": 4,
+    "core_definition_aligned_llm": 3,
+    "skypedia_multiword_pos": 10
+  },
+  "outputSha256": "96936eec7fcf297e0b03c792765f97f94a533b84f8df04f623a5ba861f5d902e",
+  "completed": true
+}

@@ -1,0 +1,25 @@
+{
+  "domainId": "marketing_ecom",
+  "updatedAt": "2026-12-04T16:26:18Z",
+  "lastBatchCompleted": 9,
+  "entriesProcessed": 1074,
+  "sensesProcessed": 1207,
+  "statusCounts": {
+    "MODEL_TRANSLATED": 149,
+    "SOURCE_VERIFIED": 95,
+    "HUMAN_REVIEW_REQUIRED": 5,
+    "PENDING": 958
+  },
+  "sourceCounts": {
+    "llm_context_translation": 152,
+    "wikipedia_wikidata_verified": 49,
+    "kaikki_vi_multiword_pos": 11,
+    "upstream_6d2_6d3": 31,
+    "core_definition_aligned_curated": 3,
+    "pending_translation": 958,
+    "core_definition_aligned_llm": 2,
+    "skypedia_multiword_pos": 1
+  },
+  "outputSha256": "f4081c079badc647baed17fcd4d70976fbfd1db196da2ca1b3c55369d5633193",
+  "completed": true
+}

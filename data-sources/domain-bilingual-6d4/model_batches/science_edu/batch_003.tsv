@@ -1,0 +1,97 @@
+sense_id	meaningVi	translationStatus	note
+6d2_sense:4fff4ae48e095c7f	tên tự danh (tên phân loại dưới loài lặp lại tính ngữ định danh loài)	HUMAN_REVIEW_REQUIRED	botanical/zoological nomenclature
+6d2_sense:f0b86ce2a6e4dd99	theo phương trục / song song với trục	MODEL_TRANSLATED	biology/anatomy
+6d2_sense:63fcb8761847a25a	nách lá / kẽ cành (góc tạo bởi mặt trên của lá, cuống lá hoặc cành với thân chính)	MODEL_TRANSLATED	botany
+6d2_sense:710641e520fd173c	ăn quả mọng (có chế độ ăn chủ yếu bằng các loại quả mọng)	MODEL_TRANSLATED	zoology
+6d2_sense:a56af99ab38b2986	que nhỏ bề mặt hạt phấn (cấu trúc dạng que trên bề mặt một số loại hạt phấn)	HUMAN_REVIEW_REQUIRED	palynology
+6d2_sense:7b7b277bfa470cff	chắn dải (bộ lọc hoặc mạch loại bỏ hay làm suy giảm một dải tần số xác định trong khi cho qua dải cao hơn và thấp hơn)	MODEL_TRANSLATED	electronics/physics
+6d2_sense:90570382dfe1f26c	xương móng nền (một trong hai xương nhỏ tạo nên phần thân của cung móng)	HUMAN_REVIEW_REQUIRED	comparative anatomy
+6d2_sense:46434c32790bfd35	pin / ắc quy điện hóa (thiết bị cung cấp điện năng gồm một hay nhiều pin điện hóa mắc nối tiếp hoặc song song)	MODEL_TRANSLATED	physics
+6d2_sense:a4be5f759cfbe2a3	bộ pin / ắc quy nhiều ngăn (thiết bị nguồn điện gồm nhiều pin điện hóa kết nối với nhau)	MODEL_TRANSLATED	physics
+6d2_sense:69a29430a2bfacc9	vùng đầm lầy cây nguyệt quế (sinh cảnh đầm lầy ưu thế bởi cây họ nguyệt quế)	HUMAN_REVIEW_REQUIRED	ecology regional term
+6d2_sense:f1f6c09b401acd30	chùm tia / tia sáng (tia hoặc tập hợp các tia gần song song phát ra từ mặt trời hoặc nguồn sáng)	MODEL_TRANSLATED	optics/physics
+6d2_sense:29f0125f1c5f8203	hình mũi tên (có hình dáng thon dài và nhọn giống mũi tên)	MODEL_TRANSLATED	biology morphology
+6d2_sense:8aff24e9c990b937	chu trình kép liên kết (hai chu trình chuyển hóa kết nối với nhau)	HUMAN_REVIEW_REQUIRED	biochemistry specialized sense
+6d2_sense:ed30afc62b652d28	người tuyết Bigfoot (cá thể sinh vật bí ẩn thuộc loại này)	HUMAN_REVIEW_REQUIRED	cryptozoology/Wiktionary tag
+6d2_sense:05d8fd16035e82cc	song tuyến tính (liên quan đến phép biến đổi Möbius biểu diễn được dưới dạng tỉ số của hai hàm tuyến tính)	MODEL_TRANSLATED	mathematical physics
+6d2_sense:383640778dbe017f	nhị nguyên giới (liên quan đến bản dạng giới nhị phân nam hoặc nữ)	HUMAN_REVIEW_REQUIRED	biology/gender sense
+6d2_sense:e7d8f273b2f085e6	tên khoa học hai phần / danh pháp nhị thức (tên loài gồm tên chi và tên loài)	MODEL_TRANSLATED	taxonomy/biology
+6d2_sense:932e69a477807080	sinh khối (tổng khối lượng của một sinh vật sống hoặc một bộ phận như tế bào)	MODEL_TRANSLATED	biology/ecology
+6d2_sense:92b8641f51e515b3	thuộc nguyên sinh chất tạo hình / bioplast (liên quan đến bioplast và bioplasm)	HUMAN_REVIEW_REQUIRED	historical cytology
+6d2_sense:61fe10c5123c3395	sinh tổng hợp (sự tổng hợp các hợp chất hữu cơ bên trong cơ thể sinh vật, đặc biệt tạo phân tử lớn từ phân tử nhỏ)	MODEL_TRANSLATED	biochemistry
+6d2_sense:13fafa1557487fa7	hữu sinh / sinh học (thuộc về hoặc do sự sống và các sinh vật sống tạo ra)	MODEL_TRANSLATED	biology/ecology
+6d2_sense:f68ba69524b563d6	xẻ lông chim hai lần / lá kép lông chim hai lần (cấu trúc lá có các lá chét lại phân nhánh dạng lông chim)	MODEL_TRANSLATED	botany
+6d2_sense:54f90ccaff2d6b06	chim di cư qua trạm (loài chim di trú dừng chân ngắn hạn theo mùa trên đường bay)	MODEL_TRANSLATED	ornithology
+6d2_sense:543029caad625712	người quan sát chim hoang dã (người theo dõi và nhận dạng chim trong môi trường tự nhiên)	MODEL_TRANSLATED	ornithology
+6d2_sense:0ddc6719256499ff	lưỡng tính (có cả bộ phận hoặc chức năng sinh dục đực và cái)	MODEL_TRANSLATED	biology
+6d2_sense:71e871a1744b65d6	lưỡng tính / liên giới tính (mang cả đặc điểm đực và cái hoặc luân phiên giữa hai giới tính)	MODEL_TRANSLATED	biology
+6d2_sense:ea8cef8dfad4f7e4	phân tính đực-cái rõ rệt (có hai giới tính đực và cái riêng biệt, đối lập với đơn tính hay lưỡng tính)	MODEL_TRANSLATED	biology
+6d2_sense:533ec82228712f4c	hữu tính hai giới (liên quan đến sinh sản có sự tham gia của hai giới tính, đối lập với vô tính hay trinh sản)	MODEL_TRANSLATED	biology
+6d2_sense:1dbebb65760fa70b	màu sẫm / đen (chỉ màu lông/da sẫm hơn so với loài khác cùng tên gốc)	HUMAN_REVIEW_REQUIRED	taxonomy modifier
+6d2_sense:ed4ff9941605ac25	tẩy trắng san hô (mất màu do trục xuất tảo cộng sinh đơn bào khi gặp stress môi trường)	MODEL_TRANSLATED	marine biology
+6d2_sense:9aa74c8fb4050ced	gây bệnh bạc lá / bệnh nấm tàn lụi (làm ảnh hưởng sinh trưởng cây trồng do bệnh nấm)	MODEL_TRANSLATED	plant pathology
+6d2_sense:a0fecc4589a0ed56	nối đẳng thế / đấu nối tiếp địa an toàn giữa hai vật dẫn điện	MODEL_TRANSLATED	polysemy_watch physics bond
+6d2_sense:b9ddcaf629477c8d	mạch gỗ có lỗ chấm (các ống dẫn có chấm hoặc rỗ tạo lỗ xốp trong nhiều loại gỗ)	HUMAN_REVIEW_REQUIRED	plant anatomy
+6d2_sense:ca65a807e0018b3f	gen BRCA1 (gen ức chế khối u ở người liên quan đến nguy cơ ung thư vú)	MODEL_TRANSLATED	molecular genetics
+6d2_sense:9b559cd9622565c9	giờ ra chơi / giờ giải lao (khoảng thời gian giữa các tiết học cho học sinh nghỉ ngơi, vui chơi)	MODEL_TRANSLATED	education
+6d2_sense:b616a60c6d7f2561	nhện đỏ thuộc chi Bryobia	MODEL_TRANSLATED	entomology
+6d2_sense:bd8b259208735264	động vật hình rêu (thành viên ngành Bryozoa gồm động vật không xương sống thủy sinh sống thành tập đoàn)	MODEL_TRANSLATED	zoology
+6d2_sense:624fea5dd198c3ad	danh sách xô / cấu trúc dữ liệu bucket list (cấu trúc chứa các ngăn băm dùng trong thuật toán băm)	HUMAN_REVIEW_REQUIRED	CS/academic_research cross-domain
+6d2_sense:89f88e68e7dfbd89	bóng xương / hốc xương rỗng (cấu trúc rỗng trên xương như bóng nhĩ)	HUMAN_REVIEW_REQUIRED	anatomy
+6d2_sense:0be38ff0fd00ca5f	ổ bào tử gỉ không vỏ bao (ổ bào tử của một số nấm gỉ không có màng bao ngoài)	HUMAN_REVIEW_REQUIRED	mycology
+6d2_sense:5789473621dc656a	non nớt / chưa trưởng thành (thiếu trải nghiệm sống hoặc chưa phát triển hoàn chỉnh ở động vật non)	MODEL_TRANSLATED	biology
+6d2_sense:85aaaef0b6cfa400	ống dẫn giải phẫu (kênh hình ống bên trong cơ thể động vật hoặc thực vật)	MODEL_TRANSLATED	anatomy/botany
+6d2_sense:16381e357736bda1	nghiên cứu sinh / ứng viên tốt nghiệp (học viên đã xong học phần và đang hoàn tất luận án hoặc yêu cầu còn lại)	MODEL_TRANSLATED	education
+6d2_sense:470584d471b4d167	sự cacbamyl hóa / gắn nhóm carbamoyl (quá trình gắn nhóm -CONH2 vào phân tử khi phản ứng với axit isocyanic hoặc cyanat)	MODEL_TRANSLATED	biochemistry
+6d2_sense:f11078760db5c996	sự hóa sợi đặc / nhục hóa mô (biến đổi bệnh lý làm mô trở nên xơ cứng và đặc chắc)	HUMAN_REVIEW_REQUIRED	pathology/biology
+6d2_sense:5e34bbef9cd0cc23	casein (loại protein có trong sữa động vật và hạt cây họ đậu)	MODEL_TRANSLATED	biochemistry
+6d2_sense:95d5fd7342acb545	catecholamine (nhóm amin thơm dẫn xuất từ pyrocatechol đóng vai trò hormone do tuyến thượng thận tiết ra)	MODEL_TRANSLATED	biochemistry
+6d2_sense:3f8f052eacd8d04d	thuộc phần đuôi / phía sau (nằm ở hoặc hướng về phía đuôi hay phần sau cơ thể)	MODEL_TRANSLATED	anatomy/biology
+6d2_sense:b9e5a5c6c5573928	tế bào / buồng mô (đơn vị cấu trúc hoặc khoang nhỏ trong mô hay sinh vật đảm nhiệm chức năng riêng)	MODEL_TRANSLATED	biology
+6d2_sense:1d38a8607a5eafc7	cephalin (một phospholipid phổ biến trong mô thần kinh và là phospholipid chính ở vi khuẩn)	MODEL_TRANSLATED	biochemistry
+6d2_sense:af19370f736a5964	chức danh giáo sư đầu ngành (vị trí giáo sư danh dự hoặc trưởng bộ môn uy tín tại trường đại học)	MODEL_TRANSLATED	higher education
+6d2_sense:bedf43c1e55df78b	kênh truyền / đường nối mạch (đường kết nối giữa nút đầu và nút cuối của một mạch)	MODEL_TRANSLATED	physics/circuits
+6d2_sense:9ef450d217e4c32c	nấm mũ vàng chanterelle (nấm ăn Cantharellus cibarius hình kèn màu vàng hoặc loài tương tự)	MODEL_TRANSLATED	mycology
+6d2_sense:89855bc62be50b63	bảng kiểm kê loài (danh mục kiểm kê đặc biệt dùng liệt kê các loài sinh vật)	MODEL_TRANSLATED	biology/taxonomy
+6d2_sense:0886718b9b2aade6	thể khảm chimera (sinh vật có các tế bào mang bộ gen khác nhau bắt nguồn từ hai hợp tử trở lên)	MODEL_TRANSLATED	genetics/biology
+6d2_sense:66fda101648a566b	gió phơn Chinook (luồng gió ấm và khô thổi xuống sườn đông dãy Rocky làm nhiệt độ tăng nhanh)	MODEL_TRANSLATED	atmospheric physics
+6d2_sense:0f3c2ca9ab9def3f	mực roi thuộc họ Chiroteuthidae	MODEL_TRANSLATED	marine zoology
+6d2_sense:534f54a3d90e6e19	chitin (polysaccharide phức tạp cấu tạo nên bộ xương ngoài của động vật chân khớp và thành tế bào nấm)	MODEL_TRANSLATED	biochemistry
+6d2_sense:23acc1197549ea0e	lỗ mũi sau (cặp lỗ mở ở phía sau khoang mũi thông xuống hầu mũi)	MODEL_TRANSLATED	anatomy
+6d2_sense:264a835b608b9872	cụm từ tần suất cao / khối từ ngữ (chuỗi từ xuất hiện cùng nhau với tần suất cao nhưng không phải thành ngữ)	MODEL_TRANSLATED	educational linguistics
+6d2_sense:dd5735171f3f9d19	theo nhịp ngày đêm (liên quan đến chu kỳ sinh học lặp lại khoảng 24 giờ)	MODEL_TRANSLATED	chronobiology
+6d2_sense:6b0a9a521b3e7020	giới hạn định danh đơn vị phân loại (sự xác định những gì thuộc và không thuộc một taxon theo hệ thống phân loại)	MODEL_TRANSLATED	taxonomy
+6d2_sense:26780a4dae9c747d	tua cảm giác / râu mảnh (cơ quan phụ mảnh dạng tua như râu cá, lông roi nguyên sinh vật hoặc chân hàm giáp xác)	MODEL_TRANSLATED	zoology
+6d2_sense:e6541c946bb7e622	hình chùy (có đầu phình to hơn phần gốc)	MODEL_TRANSLATED	biology morphology
+6d2_sense:0bfdaeb74eda7263	khóa phân loại (bảng hướng dẫn định loại sắp xếp theo tiêu chí phân biệt giúp nhận diện đúng đơn vị phân loại)	MODEL_TRANSLATED	taxonomy
+6d2_sense:fb3c94cc8705a28c	quần xã đỉnh cực (quần xã sinh vật tương đối ổn định hình thành ở giai đoạn cuối của diễn thế sinh thái)	MODEL_TRANSLATED	ecology
+6d2_sense:d23f9e878fc81c39	quả phân buồng nhỏ (quả của một số loài họ Boraginaceae hay Lamiaceae chia thành các ô nhỏ)	HUMAN_REVIEW_REQUIRED	botany specialized term
+6d2_sense:02d67905da4557b2	tập đoàn cộng sinh đơn bào coenobium (tập đoàn sinh vật đơn bào hoạt động thống nhất như một cơ thể)	MODEL_TRANSLATED	microbiology
+6d2_sense:fb1934219bb46252	trực khuẩn E. coli (vi khuẩn Gram âm Escherichia coli thường sống ở ruột dưới động vật máu nóng)	MODEL_TRANSLATED	microbiology
+6d2_sense:9bfb0a051ff3a0b4	sự đồng định vị trong tế bào (trạng thái hai phân tử cùng xuất hiện tại một tế bào hoặc vùng tế bào)	MODEL_TRANSLATED	cell biology
+6d2_sense:1287174d63e131a0	sinh vật hội sinh (sinh vật tham gia mối quan hệ hội sinh)	MODEL_TRANSLATED	ecology
+6d2_sense:0a2c6aa0363a0674	thông thường / phổ biến (trong tên gọi thông tục của loài chỉ mức độ phổ biến rộng rãi)	MODEL_TRANSLATED	biology nomenclature
+6d2_sense:d5a1fbfc4aa333dc	tên thông tục / dân dã (chỉ tên gọi phổ thông của một loài thực vật hoặc động vật)	MODEL_TRANSLATED	biology nomenclature
+6d2_sense:c5b01f0378ede568	đủ năng lực chức năng / khả biến (hoạt động bình thường hoặc có khả năng tiếp nhận DNA ngoại lai ở tế bào)	HUMAN_REVIEW_REQUIRED	biology sense
+6d2_sense:60d902061e48bb6a	mạch bổ sung (trình tự nucleotide trong đó mỗi bazơ được thay bằng bazơ bổ sung A-T/U và C-G)	MODEL_TRANSLATED	molecular biology
+6d2_sense:ed4f7b3814aa4b9a	màu bổ sung (màu khi pha trộn với màu đã cho sẽ tạo thành màu đen đối với chất màu hoặc trắng đối với ánh sáng)	MODEL_TRANSLATED	optics/physics
+6d2_sense:54f1c4cdf7d02f46	phức hợp loài gần nhau (nhóm các loài có quan hệ gần gũi, khó phân biệt bằng hình thái học truyền thống)	MODEL_TRANSLATED	taxonomy
+6d2_sense:3509f5e25b81165a	nén xung / thu gọn bó hạt (làm ngắn xung hoặc bó hạt bằng cách áp dụng hiện tượng tán sắc)	MODEL_TRANSLATED	accelerator/laser physics
+6d2_sense:deecbb17edadeb19	hệ kết nối thần kinh / connectome (bản đồ đầy đủ các liên kết cấu trúc trong mạng lưới thần kinh của sinh vật)	MODEL_TRANSLATED	neurobiology
+6d2_sense:87254d6a3cd0a6ec	hội tụ khép kín (chỉ các bộ phận thực vật hướng vào nhau hoặc tiếp xúc sát nhau)	MODEL_TRANSLATED	botany
+6d2_sense:6af91e507fe21156	hướng chụm vào nhau (uốn cong vào trong sao cho các đầu mút chạm nhau hoặc tiếp xúc gần)	MODEL_TRANSLATED	botany
+6d2_sense:7baa27ccdfadd8bd	sự thức tỉnh ý thức phản biện / nhận thức hóa (khái niệm giáo dục phê phán nhằm hiểu sâu sắc các mâu thuẫn xã hội và chính trị)	MODEL_TRANSLATED	education/pedagogy
+6d2_sense:ed68e81359076d57	chủ nghĩa kiến tạo (lý thuyết nhận thức luận tâm lý cho rằng con người kiến tạo tri thức và ý nghĩa từ trải nghiệm)	MODEL_TRANSLATED	education/pedagogy
+6d2_sense:34344d274c43ac40	sự mắc bệnh / nhiễm bệnh (quá trình cơ thể bị nhiễm một căn bệnh)	MODEL_TRANSLATED	biology/medicine
+6d2_sense:3c72e19fd1ef8e27	sự co cơ / cơn co thắt (sự rút ngắn chiều dài cơ khi hoạt động, đặc biệt cơn co tử cung khi chuyển dạ)	MODEL_TRANSLATED	physiology
+6d2_sense:a07e9eb93d84e4ba	bộ điều khiển (thiết bị điện hoặc cơ khí dùng để điều khiển một mạch hay hệ thống)	MODEL_TRANSLATED	physics/engineering
+6d2_sense:fef51446d171fa40	sự đối lưu nhiệt (sự truyền nhiệt trong chất lưu nhờ sự tuần hoàn của các dòng vật chất)	MODEL_TRANSLATED	thermodynamics/physics
+6d2_sense:9282ca2e97203602	cuộn xoắn phức tạp / có nhiều nếp gấp chồng chéo (như vỏ não hoặc ống sinh tinh)	MODEL_TRANSLATED	biology morphology
+6d2_sense:0b2bf7bceec70624	hiếu khí (cần có oxy phân tử để tồn tại hoặc phát triển)	MODEL_TRANSLATED	override upstream inverted aerobic gloss
+6d2_sense:df6e910307b9f74e	có đầu hoa / tạo thành cụm hoa đầu (thực vật học)	MODEL_TRANSLATED	override upstream verb capitulate gloss
+6d2_sense:53bdc9ebaabec098	chồi non; cá thể polyp hoặc cá thể hợp sinh (zooid) trong tập đoàn thủy tức	MODEL_TRANSLATED	override upstream human person gloss
+6d2_sense:7958afbc35c56825	lượng tử (đơn vị nhỏ nhất không thể chia nhỏ hơn của một đại lượng vật lý hoặc hiện tượng lượng tử hóa)	MODEL_TRANSLATED	override upstream vague quantity gloss
+6d2_sense:39c63f16ec22580d	đoạn vòng sừng ở chóp đuôi rắn chuông phát ra tiếng rung	MODEL_TRANSLATED	override upstream onomatopoeia gloss
+6d2_sense:2b3ca570d84adc27	chỉ nhị hoa (cuống nâng đỡ bao phấn của nhị hoa, đặc biệt ở cây nghệ tây)	MODEL_TRANSLATED	override wikidata chive herb gloss
+6d2_sense:852614843d8ec969	hệ liên hợp xen kẽ (hệ liên hợp electron pi đặc trưng trong hóa học lượng tử)	MODEL_TRANSLATED	override upstream adjective alternant gloss
+6d2_sense:a863002590fbce73	bình lưu / sự vận chuyển ngang bởi dòng chảy (vận chuyển không khí, nhiệt hoặc vật chất trong khí quyển/đại dương)	MODEL_TRANSLATED	refine wikidata advection gloss

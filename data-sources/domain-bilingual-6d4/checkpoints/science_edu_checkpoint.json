@@ -1,0 +1,24 @@
+{
+  "domainId": "science_edu",
+  "updatedAt": "2026-12-04T16:26:16Z",
+  "lastBatchCompleted": 4,
+  "entriesProcessed": 473,
+  "sensesProcessed": 500,
+  "statusCounts": {
+    "HUMAN_REVIEW_REQUIRED": 52,
+    "MODEL_TRANSLATED": 346,
+    "SOURCE_VERIFIED": 102
+  },
+  "sourceCounts": {
+    "llm_context_translation": 396,
+    "upstream_6d2_6d3": 32,
+    "kaikki_vi_domain_marker": 2,
+    "skypedia_multiword_pos": 4,
+    "kaikki_vi_multiword_pos": 5,
+    "wikipedia_wikidata_verified": 25,
+    "core_definition_aligned_curated": 34,
+    "core_definition_aligned_llm": 2
+  },
+  "outputSha256": "0ea1dfdb748376e1388cc7906113ff4ab5f2a65280d3ca5379b554fb574bf184",
+  "completed": true
+}

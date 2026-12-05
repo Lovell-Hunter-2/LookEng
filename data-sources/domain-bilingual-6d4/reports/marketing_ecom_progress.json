@@ -1,0 +1,90 @@
+{
+  "schemaVersion": "lookeng-6d4-domain-progress.v1",
+  "generatedAt": "2026-12-04T16:26:18Z",
+  "domainId": "marketing_ecom",
+  "batchesProcessed": 9,
+  "entriesTotal": 1074,
+  "sensesTotal": 1207,
+  "translatedTotal": 249,
+  "translationCoverageRate": 0.2063,
+  "statusCounts": {
+    "MODEL_TRANSLATED": 149,
+    "SOURCE_VERIFIED": 95,
+    "HUMAN_REVIEW_REQUIRED": 5,
+    "PENDING": 958
+  },
+  "sourceCounts": {
+    "llm_context_translation": 152,
+    "wikipedia_wikidata_verified": 49,
+    "kaikki_vi_multiword_pos": 11,
+    "upstream_6d2_6d3": 31,
+    "core_definition_aligned_curated": 3,
+    "pending_translation": 958,
+    "core_definition_aligned_llm": 2,
+    "skypedia_multiword_pos": 1
+  },
+  "subdomainBreakdown": {
+    "advertising": {
+      "total": 142,
+      "MODEL_TRANSLATED": 21,
+      "SOURCE_VERIFIED": 11,
+      "PENDING": 110
+    },
+    "branding": {
+      "total": 56,
+      "MODEL_TRANSLATED": 14,
+      "SOURCE_VERIFIED": 11,
+      "PENDING": 31
+    },
+    "consumer_behavior": {
+      "total": 70,
+      "MODEL_TRANSLATED": 4,
+      "SOURCE_VERIFIED": 7,
+      "PENDING": 59
+    },
+    "digital_marketing": {
+      "total": 298,
+      "MODEL_TRANSLATED": 28,
+      "SOURCE_VERIFIED": 24,
+      "PENDING": 246
+    },
+    "ecommerce": {
+      "total": 554,
+      "MODEL_TRANSLATED": 67,
+      "SOURCE_VERIFIED": 27,
+      "HUMAN_REVIEW_REQUIRED": 4,
+      "PENDING": 456
+    },
+    "marketing_analytics": {
+      "total": 23,
+      "MODEL_TRANSLATED": 8,
+      "SOURCE_VERIFIED": 7,
+      "PENDING": 8
+    },
+    "sem": {
+      "total": 17,
+      "MODEL_TRANSLATED": 2,
+      "PENDING": 14,
+      "SOURCE_VERIFIED": 1
+    },
+    "seo": {
+      "total": 19,
+      "MODEL_TRANSLATED": 2,
+      "SOURCE_VERIFIED": 3,
+      "HUMAN_REVIEW_REQUIRED": 1,
+      "PENDING": 13
+    },
+    "social_media_marketing": {
+      "total": 28,
+      "MODEL_TRANSLATED": 3,
+      "SOURCE_VERIFIED": 4,
+      "PENDING": 21
+    }
+  },
+  "pendingBatchesExported": 7,
+  "outputArtifact": {
+    "relativePath": "data-sources/domain-bilingual-6d4/translated/marketing_ecom.jsonl",
+    "bytes": 4479253,
+    "sha256": "f4081c079badc647baed17fcd4d70976fbfd1db196da2ca1b3c55369d5633193"
+  }
+}

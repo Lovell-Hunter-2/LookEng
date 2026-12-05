@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "lookeng-6d4-global-checkpoint.v1",
+  "updatedAt": "2026-12-04T16:26:23Z",
+  "domainsCompleted": [
+    "tech_it",
+    "science_edu",
+    "business_econ",
+    "finance_banking",
+    "marketing_ecom",
+    "law",
+    "literature",
+    "journalism_media",
+    "linguistics",
+    "academic_english"
+  ],
+  "totalSenses": 26319,
+  "statusCounts": {
+    "MODEL_TRANSLATED": 1879,
+    "HUMAN_REVIEW_REQUIRED": 187,
+    "SOURCE_VERIFIED": 4121,
+    "PENDING": 20132
+  },
+  "allDomainsCompleted": true
+}

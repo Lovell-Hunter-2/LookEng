@@ -1,0 +1,100 @@
+{
+  "schemaVersion": "lookeng-6d4-raw-and-cache-manifest.v1",
+  "generatedAt": "2026-12-04T16:28:36Z",
+  "licenseBoundary": "PUBLIC-COMPATIBLE ONLY (CONDITIONAL/HOLD strictly excluded)",
+  "sources": [
+    {
+      "sourceId": "lookeng-core-6c-aligned",
+      "license": "CC BY-SA 4.0 / Public",
+      "role": "definition-aligned curated & upstream LLM baseline lookup",
+      "rowsCached": 21338
+    },
+    {
+      "sourceId": "kaikki-vi-wiktionary",
+      "license": "CC BY-SA 4.0",
+      "role": "Vietnamese Wiktionary domain-marked & multiword glosses",
+      "rowsCached": 22022,
+      "url": "https://kaikki.org/dictionary/Vietnamese/"
+    },
+    {
+      "sourceId": "cncf-glossary-vi",
+      "license": "CC BY 4.0",
+      "role": "Official CNCF Cloud Native Glossary (Vietnamese localization)",
+      "rowsCached": 33,
+      "url": "https://glossary.cncf.io/vi/"
+    },
+    {
+      "sourceId": "kubernetes-glossary-vi",
+      "license": "CC BY 4.0",
+      "role": "Official Kubernetes Documentation Glossary (Vietnamese)",
+      "rowsCached": 155,
+      "url": "https://kubernetes.io/vi/docs/reference/glossary/"
+    },
+    {
+      "sourceId": "skypediacode-en-vi",
+      "license": "CC BY-SA 4.0",
+      "role": "Multiword curated EN-VI dictionary aligned from Core 6C",
+      "rowsCached": 547
+    },
+    {
+      "sourceId": "wikipedia-wikidata-en-vi",
+      "license": "CC0 1.0 / CC BY-SA 4.0",
+      "role": "Context-verified Wikipedia interwiki EN->VI + Wikidata labels",
+      "rowsCached": 17560
+    },
+    {
+      "sourceId": "lookeng-6d4-context-llm",
+      "license": "LookEng Project Work (Phase 6D.4)",
+      "role": "Context-aware bilingual domain translation & polysemy disambiguation (strictly tagged MODEL_TRANSLATED or HUMAN_REVIEW_REQUIRED, never SOURCE_VERIFIED)"
+    }
+  ],
+  "excludedConditionalHoldSources": [
+    "microsoft-terminology",
+    "sil-glossary",
+    "silva-rhetoricae",
+    "news-manual",
+    "wipo-pearl",
+    "fasb-ifrs",
+    "oecd-glossary"
+  ],
+  "cacheArtifacts": [
+    {
+      "name": "bilingual_sources.sqlite",
+      "relativePath": "data-sources/domain-bilingual-6d4/cache/bilingual_sources.sqlite",
+      "bytes": 8110080,
+      "sha256": "7d2d4a3c9f42d3c9425cda2b5a06a92c63e51fe3e5db24a5bfff05abc5d86c21"
+    },
+    {
+      "name": "cache_summary.json",
+      "relativePath": "data-sources/domain-bilingual-6d4/cache/cache_summary.json",
+      "bytes": 391,
+      "sha256": "7d5c73e6a31064a863d50160044559dd0ea724405d913d2b190261d49ecebbd0"
+    },
+    {
+      "name": "cncf_vi_list.json",
+      "relativePath": "data-sources/domain-bilingual-6d4/cache/cncf_vi_list.json",
+      "bytes": 31062,
+      "sha256": "9f1932f9ad970c4671169740c7eee16a36f3a0432f2676ef3391744669acab51"
+    },
+    {
+      "name": "google_ml_glossary_vi.html",
+      "relativePath": "data-sources/domain-bilingual-6d4/cache/google_ml_glossary_vi.html",
+      "bytes": 804149,
+      "sha256": "ea1f5698822a193326f03ae11a74421b5b6f6dcdb68838f338672fc8198ea0eb"
+    },
+    {
+      "name": "kaikki-vi-full.jsonl.gz",
+      "relativePath": "data-sources/domain-bilingual-6d4/cache/kaikki-vi-full.jsonl.gz",
+      "bytes": 12799713,
+      "sha256": "6adcb83f6a00e17ee2f3f658f7da61e38fd90ceabaa8a5f9bd4d2500cc40d309"
+    }
+  ],
+  "sqliteTableCounts": {
+    "core_aligned": 21338,
+    "kaikki_vi": 22022,
+    "cncf_vi": 33,
+    "k8s_vi": 155,
+    "skypedia_mw": 547,
+    "wiki_vi": 17560
+  }
+}

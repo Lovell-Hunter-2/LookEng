@@ -1,0 +1,151 @@
+sense_id	meaningVi	translationStatus	note
+6d3_sense:7c1f16caf614701f	(hậu tố) -er: con, người trẻ hơn (gắn vào tên gọi, thường vào một âm tiết của tên riêng)	HUMAN_REVIEW_REQUIRED	general_suffix_in_literature
+6d3_sense:eaf5f26cc6ed9027	(hậu tố) -ette: dùng tạo danh từ và tính từ chỉ người, nhất là phụ nữ, có màu tóc được nêu	HUMAN_REVIEW_REQUIRED	general_suffix_in_literature
+6d3_sense:a7b71a1e425fa909	(hậu tố) -ette: dùng tạo danh từ và tính từ chỉ người, nhất là phụ nữ, có màu tóc được nêu	HUMAN_REVIEW_REQUIRED	general_suffix_in_literature
+6d3_sense:6cfb583e60e440c2	(hậu tố) -id: dùng đặt tên các trường ca sử thi (như Aeneid)	MODEL_TRANSLATED	epic_poetry_suffix
+6d3_sense:040a12eb9c22c69a	(hậu tố) -pody: đơn vị hoặc dòng thơ gồm một số lượng âm bộ (metrical feet) xác định	MODEL_TRANSLATED	prosody_suffix
+6d3_sense:30e9fa9b0b2adea3	(hậu tố) -pody: đơn vị hoặc dòng văn xuôi/thơ gồm một số lượng âm bộ xác định	MODEL_TRANSLATED	prosody_suffix
+6d3_sense:e1428920582523ae	(hậu tố) -quel: chỉ phần tiếp theo, phần tiền truyện hoặc ngoại truyện của một tác phẩm	MODEL_TRANSLATED	narrative_suffix
+6d3_sense:f6edbdea59581b17	(hậu tố kính ngữ Nhật) -sama: gắn sau tên riêng hoặc biệt danh để bày tỏ lòng tôn kính	MODEL_TRANSLATED	literary_honorific
+6d3_sense:34678d59eb61ff8a	thuộc về nhạc kịch 2.5D (loại hình sân khấu Nhật Bản hiện đại chuyển thể từ tác phẩm hai chiều như anime, manga hoặc trò chơi điện tử)	MODEL_TRANSLATED	drama_2_5d
+6d3_sense:a4ab8833765fef98	nhạc kịch 2.5D (loại hình sân khấu Nhật Bản hiện đại chuyển thể từ anime, manga hoặc trò chơi điện tử)	MODEL_TRANSLATED	drama_2_5d
+6d3_sense:5e0560a5ae85ef87	hệ thống 3D (hệ thống có khả năng ghi hoặc hiển thị video ba chiều)	HUMAN_REVIEW_REQUIRED	general_tech_sense_in_literature
+6d3_sense:4716775b06b6744e	thuộc số điện thoại hư cấu đầu 555 (dải số được dành riêng cho số giả trong phim ảnh và văn học Bắc Mỹ trước thế kỷ 21)	MODEL_TRANSLATED	fiction_trope
+6d3_sense:d66691df1d299f5a	thuộc số điện thoại hư cấu đầu 555 (dải số được dành riêng cho số giả trong tác phẩm hư cấu Bắc Mỹ trước thế kỷ 21)	MODEL_TRANSLATED	fiction_trope
+6d3_sense:1d37daeef1c7e7b4	tuyến truyện chính (cốt truyện chủ đạo trong một tác phẩm, đặc biệt là phim truyền hình)	MODEL_TRANSLATED	narrative_a_story
+6d3_sense:36ec69d4558aba8b	thơ mẫu tự ABC (thể thơ trong đó các dòng bắt đầu lần lượt theo thứ tự bảng chữ cái)	MODEL_TRANSLATED	classical_poetry_form
+6d3_sense:a56d7f5d342a5200	thơ mẫu tự ABCs (thể thơ có các dòng mở đầu lần lượt theo thứ tự bảng chữ cái)	MODEL_TRANSLATED	classical_poetry_form
+6d3_sense:f30b0a5590801c68	điệp ngữ cuối câu / phần kết Abgesang (sự lặp lại từ hoặc cụm từ để nhấn mạnh, đặc biệt là đoạn kết)	MODEL_TRANSLATED	rhetoric_epistrophe
+6d3_sense:fd2ac5f83bcfe781	chủ nghĩa hàn lâm; lối sáng tác khuôn sáo theo quy phạm truyền thống	MODEL_TRANSLATED	literary_criticism
+6d3_sense:c4e6987199963e7c	đủ âm tiết cuối (dòng thơ có đủ số âm tiết theo quy định ở âm bộ cuối cùng)	MODEL_TRANSLATED	prosody_acatalectic
+6d3_sense:fa6ffc10e2dba2f6	dễ tiếp cận, dễ hiểu hoặc dễ cảm thụ (đối với độc giả)	MODEL_TRANSLATED	literary_style
+6d3_sense:e6b2d4de994be9c6	phi tuyến tính thời gian (không theo trình tự thời gian; kể chuyện nhảy cóc qua các mốc thời gian)	MODEL_TRANSLATED	narrative_structure
+6d3_sense:ee02d61d93ee9de1	thơ nối chữ đầu-cuối (bài thơ mà chữ cái đầu mỗi dòng trùng với chữ cái cuối của dòng liền trước)	MODEL_TRANSLATED	poetry_form
+6d3_sense:88ab9bcd2ad7333a	dấu sắc (ký hiệu dấu phụ ´)	MODEL_TRANSLATED	orthography_diacritic
+6d3_sense:c539b9ea4986dd79	dấu sắc (ký hiệu dấu phụ ´)	MODEL_TRANSLATED	orthography_diacritic
+6d3_sense:ba25bcddb198e126	adamantium (kim loại hư cấu gần như không thể bị phá hủy trong truyện viễn tưởng)	MODEL_TRANSLATED	speculative_fiction
+6d3_sense:15394f62d09fb018	adamantium (kim loại hư cấu gần như bất khả xâm phạm)	MODEL_TRANSLATED	speculative_fiction
+6d3_sense:ccc8976750eb5c15	tác phẩm chuyển thể (tác phẩm nghệ thuật được chuyển thể từ một loại hình truyền thông khác)	MODEL_TRANSLATED	literary_adaptation
+6d3_sense:c65429987bf7e9cb	tác phẩm chuyển thể (tác phẩm được chuyển thể từ một loại hình khác sang văn xuôi hoặc kịch)	MODEL_TRANSLATED	literary_adaptation
+6d3_sense:45071b8a31b54d50	ký hiệu bổ nghĩa đồ họa (như trong chữ Linear B, một ký tự âm tiết nhỏ gắn kèm chữ biểu ý để rút gọn tính từ bổ nghĩa thay vì bổ sung âm đọc)	MODEL_TRANSLATED	epigraphy_terminology
+6d3_sense:3eeb983098cd88aa	câu thơ Adonic (dòng thơ cổ điển gồm một âm bộ dactyl và một âm bộ spondee)	MODEL_TRANSLATED	classical_prosody
+6d3_sense:22691894b17dca07	adrenochrome (chất gây nghiện hư cấu chiết xuất từ tuyến thượng thận người trong văn học)	MODEL_TRANSLATED	fiction_element
+6d3_sense:f877217194b4426d	adrenochrome (loại thuốc hư cấu chiết xuất từ tuyến thượng thận người trong văn xuôi viễn tưởng)	MODEL_TRANSLATED	fiction_element
+6d3_sense:169d1a5369fa10dd	năng lực điều khiển luồng không khí bằng ý nghĩ (trong tác phẩm kỳ ảo/khoa học viễn tưởng)	MODEL_TRANSLATED	speculative_fiction
+6d3_sense:0a412a816e7ad77b	trạm lơ lửng trên không (trong văn học giả tưởng/khoa học viễn tưởng)	MODEL_TRANSLATED	speculative_fiction
+6d3_sense:db1fb9f54f6f068b	sự trẻ hóa thể chất ngược tuổi (hiện tượng nhân vật bị thu nhỏ hoặc quay lại độ tuổi trẻ hơn trong truyện giả tưởng)	MODEL_TRANSLATED	fiction_trope
+6d3_sense:0ebccb4f30a6e54b	giấc ngủ vĩnh hằng không già đi (trạng thái ma thuật ngủ say bất tử không lão hóa, như Endymion hay Công chúa Ngủ trong rừng)	MODEL_TRANSLATED	mythology_folklore_trope
+6d3_sense:e6655a018e6b4f84	biểu cảm ahegao (nét mặt cường điệu gồm má ửng đỏ, mắt trợn ngược và lè lưỡi trong truyện tranh người lớn Nhật Bản)	HUMAN_REVIEW_REQUIRED	nsfw_manga_trope_review
+6d3_sense:d0848259ea54f259	biểu cảm ahegao (nét mặt cường điệu gồm má ửng đỏ, mắt trợn ngược và lè lưỡi trong truyện tranh người lớn Nhật Bản)	HUMAN_REVIEW_REQUIRED	nsfw_manga_trope_review
+6d3_sense:77469eefe5e22fd0	không tặc giả tưởng (nhân vật cướp trên không di chuyển bằng phi cơ và tấn công phi cơ khác trong truyện steampunk/viễn tưởng)	MODEL_TRANSLATED	speculative_fiction
+6d3_sense:eb39ad7919c8ae8f	xe bay (ô tô có khả năng bay trong tác phẩm khoa học viễn tưởng)	MODEL_TRANSLATED	sci_fi_trope
+6d3_sense:287f641a99f69c0b	thơ chia ly lúc bình minh (alba, thể thơ trữ tình truyền thống vùng Provence về đôi tình nhân phải chia xa khi trời rạng sáng)	MODEL_TRANSLATED	poetry_alba
+6d3_sense:904fba4ca9b941d7	thơ nhịp Alcaeus (thể thơ Hy Lạp cổ gồm sự kết hợp các âm bộ spondee, iamb và dactyl)	MODEL_TRANSLATED	classical_prosody
+6d3_sense:a94fc92404853fef	(thơ) nhịp Alcman (câu thơ gồm bốn âm bộ dactyl - tứ bộ dactyl)	MODEL_TRANSLATED	classical_prosody
+6d3_sense:52b195af6df4fb92	câu thơ mười hai âm tiết / thể alexandrine (thường chia thành hai hoặc ba đoạn đều nhau)	MODEL_TRANSLATED	prosody_alexandrine
+6d3_sense:a2293d094ab6c592	mang nét giống người ngoài hành tinh	MODEL_TRANSLATED	sci_fi_adjective
+6d3_sense:49c3596d4168c237	phép điệp phụ âm đầu (biện pháp tu từ lặp lại cùng phụ âm ở đầu các âm tiết mang trọng âm trong một dòng thơ)	MODEL_TRANSLATED	literary_device_alliteration
+6d3_sense:cbac6057951f3013	thuộc lịch sử giả tưởng / lịch sử thay thế (liên quan đến thể loại truyện lịch sử giả định khác thực tế)	MODEL_TRANSLATED	literary_genre
+6d3_sense:9892eae39def6204	văn học lịch sử giả định / lịch sử thay thế (thể loại hư cấu đặt trên giả thiết các sự kiện lịch sử rẽ nhánh khác thực tế)	MODEL_TRANSLATED	literary_genre
+6d3_sense:6fdcac14162652c3	vũ trụ song song / thế giới thay thế (thế giới tưởng tượng nơi các sự kiện hoặc quy luật vận hành khác với nguyên tác hay thực tại)	MODEL_TRANSLATED	fiction_au
+6d3_sense:dcb6aa010e34e447	vũ trụ song song / thế giới thay thế (bối cảnh hư cấu mô tả diễn biến khác với dòng truyện chính hoặc thế giới thực)	MODEL_TRANSLATED	narrative_au
+6d3_sense:920a3c4055faa379	Alucard (tên riêng nam thường dùng trong các tác phẩm hư cấu về Dracula hoặc ma cà rồng, viết ngược từ Dracula)	MODEL_TRANSLATED	fiction_character_name
+6d3_sense:249fc968861856b6	tính lưỡng thuộc âm tiết (tính chất phụ âm đóng vai trò đồng thời là âm cuối của âm tiết trước và âm đầu của âm tiết sau)	MODEL_TRANSLATED	prosody_phonology
+6d3_sense:1b73416f24e0aa98	tính lưỡng thuộc âm tiết trong thơ (phụ âm vừa khép âm tiết trước vừa mở âm tiết sau)	MODEL_TRANSLATED	prosody_phonology
+6d3_sense:04d120ee702b0e77	tính lưỡng thuộc âm tiết (phụ âm được phân tích đồng thời làm âm cuối âm tiết trước và âm đầu âm tiết sau)	MODEL_TRANSLATED	prosody_phonology
+6d3_sense:67ba06ca0fed1e3a	thơ đối đáp luân phiên (bài thơ thể hiện hai nhân vật đối thoại luân phiên nhau)	MODEL_TRANSLATED	classical_poetry
+6d3_sense:a6b8eb70fc760f6d	thơ ngắn ca ngợi tình yêu và rượu vang (theo phong cách Anacreon)	MODEL_TRANSLATED	classical_poetry
+6d3_sense:f21964589a81a3f3	thơ ngắn ca ngợi tình yêu và rượu vang (theo phong cách nhà thơ Hy Lạp Anacreon)	MODEL_TRANSLATED	classical_poetry
+6d3_sense:520f0d13e7413e42	tác phẩm trữ tình ngắn về tình yêu và rượu vang (theo phong cách Anacreon)	MODEL_TRANSLATED	classical_poetry
+6d3_sense:8fa94c630fb96781	phép điệp đầu câu (lặp lại một từ hoặc cụm từ ở đầu các mệnh đề liên tiếp)	MODEL_TRANSLATED	rhetoric_anaphora
+6d3_sense:6be083fce35fa540	phép hồi chỉ (dùng đại từ hoặc từ tương đương thay cho việc lặp lại từ đã xuất hiện trước đó)	MODEL_TRANSLATED	rhetoric_anaphora
+6d3_sense:8c5ce159c987fa14	phép điệp ngữ đầu câu / đầu dòng thơ nhằm nhấn mạnh	MODEL_TRANSLATED	rhetoric_anaphora
+6d3_sense:167c68891f36a913	âm tiết lưỡng trị / anceps (âm tiết ở vị trí có thể là âm ngắn hoặc âm dài tùy cấu trúc nhịp)	MODEL_TRANSLATED	classical_prosody
+6d3_sense:91d724ee039777bc	âm tiết lưỡng trị / anceps (âm tiết trong dòng thơ có thể mang trường độ ngắn hoặc dài)	MODEL_TRANSLATED	classical_prosody
+6d3_sense:f731363bbc3485a4	âm tiết lưỡng trị / anceps (âm tiết có thể được tính là ngắn hoặc dài trong âm luật)	MODEL_TRANSLATED	classical_prosody
+6d3_sense:447e7d0e13f5f92c	ký hiệu hiệu đính cổ học ⟨⸔⟩ hoặc ⟨⸕⟩ ghi ở lề bản thảo để đánh dấu đoạn văn bản bị thiếu	MODEL_TRANSLATED	textual_criticism
+6d3_sense:7d499586e430d052	nhóm "Những người trẻ phẫn nộ" (Angry Young Men - trào lưu văn học Anh thập niên 1950)	MODEL_TRANSLATED	literary_movement
+6d3_sense:0e8bb81743933006	nhà văn thuộc trào lưu "Những người trẻ phẫn nộ" ở Anh thập niên 1950, nổi bật với giọng văn gai góc, hiện thực và vỡ mộng trước chuẩn mực cũ	MODEL_TRANSLATED	literary_movement
+6d3_sense:5b4366598e496b75	tác giả chuyên viết truyện về loài vật	MODEL_TRANSLATED	literary_role
+6d3_sense:222450582ef8cbd1	dị đẳng âm tiết (thuộc hệ thống thi luật trong đó các âm tiết có trường độ khác nhau)	MODEL_TRANSLATED	prosody
+6d3_sense:ca7613ba95535e24	dị đẳng âm tiết (thuộc hệ thống âm luật có các âm tiết khác nhau về độ dài)	MODEL_TRANSLATED	prosody
+6d3_sense:ab556571d5c6b503	lối viết thơ dị đẳng âm tiết (nhịp thơ dùng các âm tiết có độ dài khác nhau)	MODEL_TRANSLATED	prosody
+6d3_sense:b1e260dc3ae41bfb	Ám Sát Quyền (môn võ thuật hoặc kỹ thuật chiến đấu hư cấu trong truyện Nhật được tạo ra nhằm hạ sát đối thủ)	MODEL_TRANSLATED	manga_fiction_trope
+6d3_sense:36d22a098886e439	máy liên lạc siêu tốc giả tưởng (thiết bị giả thuyết trong khoa học viễn tưởng cho phép truyền tin tức thời xuyên khoảng cách lớn nhanh hơn ánh sáng)	MODEL_TRANSLATED	sci_fi_ansible
+6d3_sense:31b07b0fd0514b73	người sống tại hoặc sinh ra ở Nam Cực (thường gặp trong bối cảnh hư cấu)	HUMAN_REVIEW_REQUIRED	minor_domain_drift_in_literature
+6d3_sense:66d2cc8d40edfd4c	người sinh sống hoặc xuất thân từ Nam Cực	HUMAN_REVIEW_REQUIRED	minor_domain_drift_in_literature
+6d3_sense:ec7da42f320af5b5	tiền tự sự (quá trình kết nối một trần thuật hồi cố với câu chuyện đang diễn tiến)	MODEL_TRANSLATED	narratology
+6d3_sense:547d284cc4872947	nghiên cứu tiền tự sự (ngành nghiên cứu các tiền tự sự và sự tương tác của chúng với trần thuật và câu chuyện)	MODEL_TRANSLATED	narratology
+6d3_sense:9cc198fd74669363	âm tiết áp áp cuối (âm tiết thứ ba tính từ cuối từ trở về trước)	MODEL_TRANSLATED	prosody_antepenult
+6d3_sense:13abd46e95d38ad9	âm tiết thứ ba tính từ cuối từ trong thi luật	MODEL_TRANSLATED	prosody_antepenult
+6d3_sense:8a2b2921e2ed0e8a	âm tiết thứ ba tính từ cuối từ	MODEL_TRANSLATED	prosody_antepenult
+6d3_sense:09678922ac9aa9c7	(thơ) đối xứng Pindar đảo ngược (nhịp thơ trong đó khổ strophe của hệ thống này ứng với khổ của hệ thống kia)	MODEL_TRANSLATED	classical_prosody
+6d3_sense:c47b7967e58c6833	đối xứng Pindar đảo ngược (cấu trúc nhịp mà khổ strophe của hệ thống này đối ứng với hệ thống kia)	MODEL_TRANSLATED	classical_prosody
+6d3_sense:4155aba8972efa7b	phản truyện (tác phẩm hư cấu phá vỡ quy tắc kể chuyện truyền thống, như thiếu cốt truyện hoặc nhân vật rõ ràng, nhằm thách thức kỳ vọng người đọc)	MODEL_TRANSLATED	narrative_experiment
+6d3_sense:4f0cbc12a75d5a3d	âm bộ hai nặng một nhẹ / antibacchius (âm bộ hiếm gặp gồm hai âm tiết mang trọng âm theo sau bởi một âm tiết không trọng âm)	MODEL_TRANSLATED	prosody_foot
+6d3_sense:c0febf38d327e071	âm bộ antibacchius (hai âm tiết nhấn theo sau bởi một âm tiết không nhấn trong thơ)	MODEL_TRANSLATED	prosody_foot
+6d3_sense:4eb1381fc214a8a3	âm bộ antibacchius (hai âm tiết nhấn đứng trước một âm tiết nhẹ)	MODEL_TRANSLATED	prosody_foot
+6d3_sense:7511edbdad087fe7	phản cao trào; cú hẫng cao trào (kết cục tụt dốc hoặc đảo ngược bất ngờ so với kỳ vọng dồn nén trước đó)	MODEL_TRANSLATED	narrative_anticlimax
+6d3_sense:3b0382f2f5a11801	thiết bị phản trọng lực (trong tác phẩm khoa học viễn tưởng)	MODEL_TRANSLATED	sci_fi_device
+6d3_sense:85e88311cb7100bc	mang tính phản anh hùng (thuộc về hoặc đặc trưng cho nhân vật phản anh hùng)	MODEL_TRANSLATED	narrative_characterization
+6d3_sense:d6564f08012f1636	nữ nhân vật chính phản anh hùng (nhân vật nữ chính hành động không theo chuẩn anh hùng, như dùng thủ đoạn phạm pháp, hèn nhát hoặc vụ lợi)	MODEL_TRANSLATED	drama_character
+6d3_sense:8acce743785b1e7e	tính chất phản anh hùng	MODEL_TRANSLATED	literary_concept
+6d3_sense:471153977dc629f6	phản văn học (các sáng tác cố tình tránh né quy ước thông thường của văn học như phản tiểu thuyết, phản kịch, phản thơ)	MODEL_TRANSLATED	literary_movement
+6d3_sense:9c999f4e49b8407f	phản tự sự (lối trần thuật cố tình né tránh các quy ước kể chuyện truyền thống như cốt truyện mạch lạc và cách giải quyết mâu thuẫn)	MODEL_TRANSLATED	narrative_technique
+6d3_sense:b986bf699f3a001e	phản tiểu thuyết (tiểu thuyết cố tình phá bỏ quy ước thông thường như cốt truyện mạch lạc và nhân vật chính điển hình)	MODEL_TRANSLATED	literary_genre
+6d3_sense:857706c8d005fadd	lối viết phản quy chuẩn văn học (phong cách viết tách khỏi chuẩn mực kỹ thuật thông thường trong sáng tác văn chương)	MODEL_TRANSLATED	literary_style
+6d3_sense:ab11ebf355ee50d1	nhà văn viết phản tiểu thuyết	MODEL_TRANSLATED	literary_author
+6d3_sense:d9f4da3021256387	tác phẩm phản thơ (một sáng tác thuộc trào lưu phản thơ)	MODEL_TRANSLATED	poetry_movement
+6d3_sense:8855a1492628f034	bài phản thơ (tác phẩm thuộc trào lưu phản thơ)	MODEL_TRANSLATED	poetry_movement
+6d3_sense:8b58b5f8cb4d5a30	tác phẩm phản thơ	MODEL_TRANSLATED	poetry_movement
+6d3_sense:e1e37352ba99d262	tác giả sáng tác phản thơ	MODEL_TRANSLATED	poetry_movement
+6d3_sense:1243a2a87aced3ff	nhà thơ sáng tác phản thơ	MODEL_TRANSLATED	poetry_movement
+6d3_sense:7509177553a7e33f	tác giả viết phản thơ	MODEL_TRANSLATED	poetry_movement
+6d3_sense:ad6f4e1710278244	trào lưu phản thơ (khuynh hướng văn học nỗ lực thoát ly khỏi các quy ước thông thường của thi ca)	MODEL_TRANSLATED	poetry_movement
+6d3_sense:ff2b2daf7cd3c9d1	thuộc âm bộ antispast (âm bộ cổ điển gồm iamb nối trochee: nhẹ-nặng-nặng-nhẹ)	MODEL_TRANSLATED	classical_prosody
+6d3_sense:6dedfdfd25249269	thuộc âm bộ antispast (trong thi luật cổ điển)	MODEL_TRANSLATED	classical_prosody
+6d3_sense:9eb0a0519efcf87d	thuộc âm bộ antispast	MODEL_TRANSLATED	classical_prosody
+6d3_sense:e37fe41f527a06e2	ngược chiều tự quay (trong hệ quy chiếu quay của vật lý/viễn tưởng)	MODEL_TRANSLATED	sci_fi_terminology
+6d3_sense:1b8157ca9797bed9	thuộc đoạn đối ca / antistrophe (khổ thơ hoặc lời đối đáp lặp lại nhịp với khổ trước)	MODEL_TRANSLATED	classical_prosody
+6d3_sense:bfc1dd7fabc6f276	thuộc khổ đối ca / antistrophe trong thơ và bi kịch Hy Lạp	MODEL_TRANSLATED	classical_prosody
+6d3_sense:fb5510da2b74f842	thuộc khổ đối ca / antistrophe	MODEL_TRANSLATED	classical_prosody
+6d3_sense:f3a2cdbb27c8e3dd	chuyển thành khổ đối ca (antistrophe)	MODEL_TRANSLATED	classical_prosody
+6d3_sense:ccb70732b477889a	biến đổi thành đoạn đối ca (antistrophe)	MODEL_TRANSLATED	classical_prosody
+6d3_sense:11812f931a6f2383	chống ma cà rồng (trong văn học kỳ ảo)	MODEL_TRANSLATED	fantasy_fiction
+6d3_sense:e3f2986c1c08a769	dấu nháy đơn biện minh (dấu nháy đơn thêm vào một từ tiếng Scotland để tạo vẻ như dạng rút gọn của một từ tiếng Anh)	MODEL_TRANSLATED	rhetoric_orthography
+6d3_sense:1855e9e4d02402e4	phép giả lờ / ám chỉ ngược (apophasis: gợi nhắc điều gì đó bằng cách tuyên bố sẽ không nhắc đến nó)	MODEL_TRANSLATED	rhetoric_figure
+6d3_sense:d2e8960496132fbe	thuộc phép dùng dấu nháy đơn lược âm hoặc đánh dấu (')	MODEL_TRANSLATED	rhetoric_orthography
+6d3_sense:647b1172aadb4463	tuyến truyện (dạng tỉnh lược của story arc: vòng cung phát triển cốt truyện hoặc nhân vật)	MODEL_TRANSLATED	narrative_arc
+6d3_sense:cb77435c5a8dfaf5	mang vẻ mục đồng lý tưởng hóa; thơ mộng chốn đồng quê	MODEL_TRANSLATED	literary_pastoral
+6d3_sense:21f953e756b876b2	quỷ vương tối cao (chúa quỷ đứng đầu các loài quỷ trong thần thoại hoặc văn học kỳ ảo)	MODEL_TRANSLATED	fantasy_fiction
+6d3_sense:29ceece54f76da0b	nguyên mẫu (nhân vật, vật thể hoặc câu chuyện được xây dựng dựa trên một hình mẫu đã có từ trước)	MODEL_TRANSLATED	literary_archetype
+6d3_sense:fb83aac5db898801	thuộc phong cách nhà thơ trào phúng Hy Lạp cổ Archilochus	MODEL_TRANSLATED	classical_literature
+6d3_sense:51576d3280dcd2f6	thuộc thi pháp của nhà thơ trào phúng Hy Lạp cổ Archilochus	MODEL_TRANSLATED	classical_literature
+6d3_sense:25962119498e37f8	mang phong cách của nhà thơ trào phúng Hy Lạp cổ Archilochus	MODEL_TRANSLATED	classical_literature
+6d3_sense:11a321bacc9f4c3e	tổng lãnh thiên thần seraph (thiên thần cấp cao đứng trên các thiên thần khác trong văn học)	MODEL_TRANSLATED	fantasy_religious_fiction
+6d3_sense:481c3b95de33cc5b	đại ác nhân; nhân vật phản diện tàn ác hoặc quyền lực nhất	MODEL_TRANSLATED	narrative_archetype
+6d3_sense:4b80e3d1fea13abc	thuộc về nhân vật tinh linh Ariel trong tác phẩm của Alexander Pope	MODEL_TRANSLATED	literary_allusion
+6d3_sense:d4a2817f8a5c29b6	mang phong cách đặc trưng của nhà thơ Ý Ludovico Ariosto (1474–1533)	MODEL_TRANSLATED	literary_style
+6d3_sense:b2195f31a164f223	mang phong cách thi ca của nhà thơ Ý Ludovico Ariosto (1474–1533)	MODEL_TRANSLATED	literary_style
+6d3_sense:cc7ae6583abfc8c3	mang phong cách của nhà thơ Ý Ludovico Ariosto (1474–1533)	MODEL_TRANSLATED	literary_style
+6d3_sense:c349addeb39abc76	thuộc về nhà soạn kịch Aristophanes, các vở kịch hoặc thơ của ông	MODEL_TRANSLATED	classical_drama
+6d3_sense:358581e7730694bd	Aristopia (tên gọi một vùng đất không tưởng giả tưởng)	MODEL_TRANSLATED	utopian_fiction
+6d3_sense:cc1c4009297d32ff	thuộc cao độ nâng giọng khi phát âm âm tiết mang trọng âm của một từ hoặc cụm từ	MODEL_TRANSLATED	prosody_arsis
+6d3_sense:40dfc8b7ba49fa1e	thuộc phần phách mạnh (arsis) trong một âm bộ thơ	MODEL_TRANSLATED	prosody_arsis
+6d3_sense:6d4005751895f4b2	thuộc cao độ nâng giọng khi đọc âm tiết mang trọng âm của từ hoặc cụm từ	MODEL_TRANSLATED	prosody_arsis
+6d3_sense:1666b2780fb1245e	thuộc phần phách nâng giọng trong âm bộ	MODEL_TRANSLATED	prosody_arsis
+6d3_sense:a48fa86d3ecae86c	phách mạnh (arsis: phần mạnh hơn của một âm bộ thơ, chứa âm tiết dài trong thơ định lượng hoặc âm tiết nhấn trong thơ trọng âm)	MODEL_TRANSLATED	prosody_arsis
+6d3_sense:a478dc423e8a0244	ASCII hóa (rút gọn văn bản Latinh mở rộng về các ký tự thuộc bộ mã ASCII)	HUMAN_REVIEW_REQUIRED	tech_leak_in_literature
+6d3_sense:1130e5d00348ca17	câu thơ Asclepiad (câu thơ choriambic gồm bốn âm bộ: một spondee, hai choriamb và một iamb, do nhà thơ Hy Lạp cổ Asclepiades khởi xướng)	MODEL_TRANSLATED	classical_prosody
+6d3_sense:9dff77684da07e36	mang phong cách Isaac Asimov (1920–1992) hoặc sáng tác của ông, đặc biệt trong thể loại khoa học viễn tưởng	MODEL_TRANSLATED	sci_fi_literature
+6d3_sense:599d6a346cf97e23	hòa âm nguyên âm (tạo sự tương ứng về âm thanh, đặc biệt là âm nguyên âm, giữa các từ)	MODEL_TRANSLATED	poetry_assonance
+6d3_sense:c474b521ba55655c	hòa âm nguyên âm trong thơ (tương ứng về âm nguyên âm giữa các từ)	MODEL_TRANSLATED	poetry_assonance
+6d3_sense:252df459f51a4ca7	tạo điệp nguyên âm (tương hợp về âm, nhất là âm nguyên âm)	MODEL_TRANSLATED	prose_assonance
+6d3_sense:8843d6cd160d07cd	cư dân tiểu hành tinh (người sinh sống hoặc xuất thân từ một tiểu hành tinh trong truyện khoa học viễn tưởng)	MODEL_TRANSLATED	sci_fi_literature
+6d3_sense:34c29becbaf9b0d3	điều hướng tàu vũ trụ (điều khiển và dẫn đường phi thuyền trong không gian)	MODEL_TRANSLATED	sci_fi_literature
+6d3_sense:d7419de1169f1999	ngành hàng hải vũ trụ (dẫn đường qua không gian vũ trụ trong khoa học viễn tưởng)	MODEL_TRANSLATED	sci_fi_literature
+6d3_sense:c2e983787a12a98d	không chia khổ (bài thơ không viết thành từng khổ thơ tách biệt)	MODEL_TRANSLATED	poetry_structure
+6d3_sense:f83b9ce7844d1656	kính thiên văn công suất lớn đủ quan sát các thiên thể	HUMAN_REVIEW_REQUIRED	astronomy_term_in_literature
+6d3_sense:9007c52a7d317561	phép tỉnh lược liên từ (asyndeton: lược bỏ liên từ giữa các vế câu, đặc biệt để tạo hiệu ứng tu từ)	MODEL_TRANSLATED	rhetoric_asyndeton
+6d3_sense:7d3625dffb01385c	atompunk (tiểu thể loại văn học giả tưởng lấy cảm hứng từ xã hội và công nghệ Kỷ nguyên Nguyên tử khoảng 1945–1969)	MODEL_TRANSLATED	speculative_fiction_genre
+6d3_sense:7b001e43fcaeab76	khúc bình minh / thơ chào bình minh (aubade: bài thơ hoặc khúc hát gợi tả hay chào đón rạng đông)	MODEL_TRANSLATED	poetry_aubade

@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "lookeng-6d4-domain-progress.v1",
+  "generatedAt": "2026-12-04T16:26:18Z",
+  "domainId": "law",
+  "batchesProcessed": 15,
+  "entriesTotal": 1864,
+  "sensesTotal": 2212,
+  "translatedTotal": 568,
+  "translationCoverageRate": 0.2568,
+  "statusCounts": {
+    "MODEL_TRANSLATED": 176,
+    "HUMAN_REVIEW_REQUIRED": 25,
+    "SOURCE_VERIFIED": 367,
+    "PENDING": 1644
+  },
+  "sourceCounts": {
+    "llm_context_translation": 181,
+    "kaikki_vi_domain_marker": 26,
+    "upstream_6d2_6d3": 211,
+    "wikipedia_wikidata_verified": 110,
+    "core_definition_aligned_llm": 20,
+    "pending_translation": 1644,
+    "kaikki_vi_multiword_pos": 16,
+    "skypedia_multiword_pos": 4
+  },
+  "subdomainBreakdown": {
+    "commercial_law": {
+      "total": 1194,
+      "HUMAN_REVIEW_REQUIRED": 20,
+      "MODEL_TRANSLATED": 102,
+      "SOURCE_VERIFIED": 192,
+      "PENDING": 880
+    },
+    "competition_law": {
+      "total": 16,
+      "MODEL_TRANSLATED": 2,
+      "PENDING": 13,
+      "SOURCE_VERIFIED": 1
+    },
+    "contract_law": {
+      "total": 140,
+      "MODEL_TRANSLATED": 17,
+      "HUMAN_REVIEW_REQUIRED": 1,
+      "SOURCE_VERIFIED": 27,
+      "PENDING": 95
+    },
+    "corporate_law": {
+      "total": 72,
+      "MODEL_TRANSLATED": 5,
+      "HUMAN_REVIEW_REQUIRED": 1,
+      "PENDING": 57,
+      "SOURCE_VERIFIED": 9
+    },
+    "intellectual_property": {
+      "total": 112,
+      "MODEL_TRANSLATED": 4,
+      "PENDING": 89,
+      "SOURCE_VERIFIED": 19
+    },
+    "international_law": {
+      "total": 89,
+      "MODEL_TRANSLATED": 5,
+      "PENDING": 69,
+      "SOURCE_VERIFIED": 15
+    },
+    "legal_procedure": {
+      "total": 589,
+      "MODEL_TRANSLATED": 41,
+      "SOURCE_VERIFIED": 104,
+      "HUMAN_REVIEW_REQUIRED": 3,
+      "PENDING": 441
+    }
+  },
+  "pendingBatchesExported": 11,
+  "outputArtifact": {
+    "relativePath": "data-sources/domain-bilingual-6d4/translated/law.jsonl",
+    "bytes": 8302207,
+    "sha256": "078d7e0907edad4e859c93c19dadc3ca0f1b3ff251e9296230bc3bdd963d3c0a"
+  }
+}

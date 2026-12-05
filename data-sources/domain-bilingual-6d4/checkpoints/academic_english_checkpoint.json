@@ -1,0 +1,26 @@
+{
+  "domainId": "academic_english",
+  "updatedAt": "2026-12-04T16:26:21Z",
+  "lastBatchCompleted": 18,
+  "entriesProcessed": 2471,
+  "sensesProcessed": 2612,
+  "statusCounts": {
+    "MODEL_TRANSLATED": 275,
+    "SOURCE_VERIFIED": 291,
+    "HUMAN_REVIEW_REQUIRED": 13,
+    "PENDING": 2033
+  },
+  "sourceCounts": {
+    "llm_context_translation": 157,
+    "kaikki_vi_multiword_pos": 43,
+    "upstream_6d2_6d3": 125,
+    "wikipedia_wikidata_verified": 98,
+    "core_definition_aligned_llm": 131,
+    "pending_translation": 2033,
+    "core_definition_aligned_curated": 12,
+    "kaikki_vi_domain_marker": 8,
+    "skypedia_multiword_pos": 5
+  },
+  "outputSha256": "ed0d8bd6d6249ab481341eefaf95373def94d6574e9dc769af4d921c7a7413b8",
+  "completed": true
+}

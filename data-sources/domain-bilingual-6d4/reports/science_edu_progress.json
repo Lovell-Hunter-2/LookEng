@@ -1,0 +1,63 @@
+{
+  "schemaVersion": "lookeng-6d4-domain-progress.v1",
+  "generatedAt": "2026-12-04T16:26:16Z",
+  "domainId": "science_edu",
+  "batchesProcessed": 4,
+  "entriesTotal": 473,
+  "sensesTotal": 500,
+  "translatedTotal": 500,
+  "translationCoverageRate": 1.0,
+  "statusCounts": {
+    "HUMAN_REVIEW_REQUIRED": 52,
+    "MODEL_TRANSLATED": 346,
+    "SOURCE_VERIFIED": 102
+  },
+  "sourceCounts": {
+    "llm_context_translation": 396,
+    "upstream_6d2_6d3": 32,
+    "kaikki_vi_domain_marker": 2,
+    "skypedia_multiword_pos": 4,
+    "kaikki_vi_multiword_pos": 5,
+    "wikipedia_wikidata_verified": 25,
+    "core_definition_aligned_curated": 34,
+    "core_definition_aligned_llm": 2
+  },
+  "subdomainBreakdown": {
+    "academic_research": {
+      "total": 5,
+      "MODEL_TRANSLATED": 2,
+      "SOURCE_VERIFIED": 2,
+      "HUMAN_REVIEW_REQUIRED": 1
+    },
+    "biology": {
+      "total": 187,
+      "HUMAN_REVIEW_REQUIRED": 27,
+      "MODEL_TRANSLATED": 112,
+      "SOURCE_VERIFIED": 48
+    },
+    "chemistry": {
+      "total": 250,
+      "HUMAN_REVIEW_REQUIRED": 21,
+      "MODEL_TRANSLATED": 203,
+      "SOURCE_VERIFIED": 26
+    },
+    "educational_terminology": {
+      "total": 14,
+      "MODEL_TRANSLATED": 9,
+      "HUMAN_REVIEW_REQUIRED": 1,
+      "SOURCE_VERIFIED": 4
+    },
+    "physics": {
+      "total": 44,
+      "HUMAN_REVIEW_REQUIRED": 2,
+      "MODEL_TRANSLATED": 20,
+      "SOURCE_VERIFIED": 22
+    }
+  },
+  "pendingBatchesExported": 0,
+  "outputArtifact": {
+    "relativePath": "data-sources/domain-bilingual-6d4/translated/science_edu.jsonl",
+    "bytes": 2164743,
+    "sha256": "0ea1dfdb748376e1388cc7906113ff4ab5f2a65280d3ca5379b554fb574bf184"
+  }
+}

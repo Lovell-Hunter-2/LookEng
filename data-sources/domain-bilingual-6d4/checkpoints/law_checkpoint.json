@@ -1,0 +1,25 @@
+{
+  "domainId": "law",
+  "updatedAt": "2026-12-04T16:26:18Z",
+  "lastBatchCompleted": 15,
+  "entriesProcessed": 1864,
+  "sensesProcessed": 2212,
+  "statusCounts": {
+    "MODEL_TRANSLATED": 176,
+    "HUMAN_REVIEW_REQUIRED": 25,
+    "SOURCE_VERIFIED": 367,
+    "PENDING": 1644
+  },
+  "sourceCounts": {
+    "llm_context_translation": 181,
+    "kaikki_vi_domain_marker": 26,
+    "upstream_6d2_6d3": 211,
+    "wikipedia_wikidata_verified": 110,
+    "core_definition_aligned_llm": 20,
+    "pending_translation": 1644,
+    "kaikki_vi_multiword_pos": 16,
+    "skypedia_multiword_pos": 4
+  },
+  "outputSha256": "078d7e0907edad4e859c93c19dadc3ca0f1b3ff251e9296230bc3bdd963d3c0a",
+  "completed": true
+}
