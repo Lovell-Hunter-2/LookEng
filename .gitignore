@@ -6,3 +6,9 @@ coverage/
 *.log
 .env*
 !.env.example
+dev-dist/
+.local-export-tmp/
+.aistudio/
+.playwright-cli/
+data-sources/domain-bilingual-6d4/cache/domain_inputs/
+data-sources/domain-pilot-tech/conditional/microsoft-terminology/
