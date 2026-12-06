@@ -1,88 +1,82 @@
 {
   "schemaVersion": "lookeng-6d4-domain-progress.v1",
-  "generatedAt": "2026-12-05T16:01:21Z",
+  "generatedAt": "2026-12-06T10:01:12Z",
   "domainId": "finance_banking",
-  "batchesProcessed": 24,
+  "batchSize": 450,
+  "batchesProcessed": 8,
   "entriesTotal": 2777,
   "sensesTotal": 3459,
-  "translatedTotal": 896,
-  "translationCoverageRate": 0.259,
+  "translatedTotal": 3459,
+  "translationCoverageRate": 1.0,
   "statusCounts": {
-    "MODEL_TRANSLATED": 332,
+    "MODEL_TRANSLATED": 2808,
     "SOURCE_VERIFIED": 552,
-    "HUMAN_REVIEW_REQUIRED": 12,
-    "PENDING": 2563
+    "HUMAN_REVIEW_REQUIRED": 99
   },
   "sourceCounts": {
-    "llm_context_translation": 320,
+    "llm_context_translation": 2883,
     "upstream_6d2_6d3": 208,
     "wikipedia_wikidata_verified": 171,
     "kaikki_vi_multiword_pos": 124,
     "kaikki_vi_domain_marker": 21,
     "core_definition_aligned_llm": 24,
-    "pending_translation": 2563,
     "skypedia_multiword_pos": 26,
     "core_definition_aligned_curated": 2
   },
   "subdomainBreakdown": {
     "accounting": {
       "total": 351,
-      "MODEL_TRANSLATED": 47,
+      "MODEL_TRANSLATED": 284,
       "SOURCE_VERIFIED": 64,
-      "HUMAN_REVIEW_REQUIRED": 2,
-      "PENDING": 238
+      "HUMAN_REVIEW_REQUIRED": 3
     },
     "banking": {
       "total": 357,
-      "MODEL_TRANSLATED": 27,
+      "MODEL_TRANSLATED": 286,
       "SOURCE_VERIFIED": 70,
-      "PENDING": 260
+      "HUMAN_REVIEW_REQUIRED": 1
     },
     "corporate_finance": {
       "total": 644,
-      "MODEL_TRANSLATED": 52,
+      "MODEL_TRANSLATED": 506,
       "SOURCE_VERIFIED": 123,
-      "PENDING": 467,
-      "HUMAN_REVIEW_REQUIRED": 2
+      "HUMAN_REVIEW_REQUIRED": 15
     },
     "financial_markets": {
       "total": 1421,
-      "MODEL_TRANSLATED": 131,
+      "MODEL_TRANSLATED": 1184,
       "SOURCE_VERIFIED": 208,
-      "HUMAN_REVIEW_REQUIRED": 4,
-      "PENDING": 1078
+      "HUMAN_REVIEW_REQUIRED": 29
     },
     "financial_statements": {
       "total": 37,
       "SOURCE_VERIFIED": 13,
-      "MODEL_TRANSLATED": 3,
-      "PENDING": 20,
-      "HUMAN_REVIEW_REQUIRED": 1
+      "MODEL_TRANSLATED": 21,
+      "HUMAN_REVIEW_REQUIRED": 3
     },
     "insurance": {
       "total": 193,
-      "MODEL_TRANSLATED": 20,
+      "MODEL_TRANSLATED": 165,
       "SOURCE_VERIFIED": 21,
-      "PENDING": 152
+      "HUMAN_REVIEW_REQUIRED": 7
     },
     "investment": {
       "total": 357,
-      "MODEL_TRANSLATED": 43,
+      "MODEL_TRANSLATED": 274,
       "SOURCE_VERIFIED": 43,
-      "HUMAN_REVIEW_REQUIRED": 3,
-      "PENDING": 268
+      "HUMAN_REVIEW_REQUIRED": 40
     },
     "risk_management": {
       "total": 99,
-      "MODEL_TRANSLATED": 9,
-      "PENDING": 80,
-      "SOURCE_VERIFIED": 10
+      "MODEL_TRANSLATED": 88,
+      "SOURCE_VERIFIED": 10,
+      "HUMAN_REVIEW_REQUIRED": 1
     }
   },
-  "pendingBatchesExported": 18,
+  "pendingBatchesExported": 0,
   "outputArtifact": {
     "relativePath": "data-sources/domain-bilingual-6d4/translated/finance_banking.jsonl",
-    "bytes": 13074995,
-    "sha256": "852829f9da842682cd28bdab62ba0996d96b305092e8b9292f614777c7861e6f"
+    "bytes": 15043719,
+    "sha256": "3c2ab477635cc047879f1318f872873759a61cafa0bc172093ec877379e0dbcf"
   }
 }

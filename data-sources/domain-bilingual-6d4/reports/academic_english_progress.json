@@ -1,79 +1,73 @@
 {
   "schemaVersion": "lookeng-6d4-domain-progress.v1",
-  "generatedAt": "2026-12-05T16:01:25Z",
+  "generatedAt": "2026-12-06T10:01:16Z",
   "domainId": "academic_english",
-  "batchesProcessed": 18,
+  "batchSize": 450,
+  "batchesProcessed": 6,
   "entriesTotal": 2471,
   "sensesTotal": 2612,
-  "translatedTotal": 772,
-  "translationCoverageRate": 0.2956,
+  "translatedTotal": 2612,
+  "translationCoverageRate": 1.0,
   "statusCounts": {
-    "MODEL_TRANSLATED": 457,
-    "SOURCE_VERIFIED": 298,
-    "HUMAN_REVIEW_REQUIRED": 17,
-    "PENDING": 1840
+    "MODEL_TRANSLATED": 2270,
+    "SOURCE_VERIFIED": 297,
+    "HUMAN_REVIEW_REQUIRED": 45
   },
   "sourceCounts": {
-    "llm_context_translation": 309,
+    "llm_context_translation": 2150,
     "kaikki_vi_multiword_pos": 43,
     "upstream_6d2_6d3": 125,
-    "wikipedia_wikidata_verified": 98,
+    "wikipedia_wikidata_verified": 97,
     "core_definition_aligned_llm": 165,
     "core_definition_aligned_curated": 19,
-    "pending_translation": 1840,
     "kaikki_vi_domain_marker": 8,
     "skypedia_multiword_pos": 5
   },
   "subdomainBreakdown": {
     "academic_vocabulary": {
       "total": 532,
-      "MODEL_TRANSLATED": 173,
-      "HUMAN_REVIEW_REQUIRED": 14,
-      "PENDING": 306,
+      "MODEL_TRANSLATED": 463,
+      "HUMAN_REVIEW_REQUIRED": 30,
       "SOURCE_VERIFIED": 39
     },
     "academic_writing": {
       "total": 664,
-      "MODEL_TRANSLATED": 89,
-      "SOURCE_VERIFIED": 66,
-      "PENDING": 509
+      "MODEL_TRANSLATED": 598,
+      "SOURCE_VERIFIED": 66
     },
     "argumentation": {
       "total": 628,
-      "SOURCE_VERIFIED": 69,
-      "MODEL_TRANSLATED": 99,
-      "PENDING": 460
+      "SOURCE_VERIFIED": 68,
+      "MODEL_TRANSLATED": 557,
+      "HUMAN_REVIEW_REQUIRED": 3
     },
     "citation_referencing": {
       "total": 25,
-      "MODEL_TRANSLATED": 4,
-      "SOURCE_VERIFIED": 8,
-      "PENDING": 13
+      "MODEL_TRANSLATED": 17,
+      "SOURCE_VERIFIED": 8
     },
     "critical_analysis": {
       "total": 48,
-      "MODEL_TRANSLATED": 9,
-      "SOURCE_VERIFIED": 9,
-      "PENDING": 30
+      "MODEL_TRANSLATED": 39,
+      "SOURCE_VERIFIED": 9
     },
     "research_methodology": {
       "total": 600,
-      "MODEL_TRANSLATED": 76,
+      "MODEL_TRANSLATED": 505,
       "SOURCE_VERIFIED": 89,
-      "HUMAN_REVIEW_REQUIRED": 3,
-      "PENDING": 432
+      "HUMAN_REVIEW_REQUIRED": 6
     },
     "scientific_communication": {
       "total": 115,
-      "MODEL_TRANSLATED": 7,
+      "MODEL_TRANSLATED": 91,
       "SOURCE_VERIFIED": 18,
-      "PENDING": 90
+      "HUMAN_REVIEW_REQUIRED": 6
     }
   },
-  "pendingBatchesExported": 13,
+  "pendingBatchesExported": 0,
   "outputArtifact": {
     "relativePath": "data-sources/domain-bilingual-6d4/translated/academic_english.jsonl",
-    "bytes": 10176079,
-    "sha256": "9736a29fed652666c48795c3a794e6ad53d0d3cc91ae14ad1eca3d9dbacdd809"
+    "bytes": 11483532,
+    "sha256": "15e0d7128530012c2d5a207e265bf1ff9c3b34b4642a4023dd0dbd2c9fc64295"
   }
 }

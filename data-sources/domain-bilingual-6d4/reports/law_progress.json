@@ -1,25 +1,24 @@
 {
   "schemaVersion": "lookeng-6d4-domain-progress.v1",
-  "generatedAt": "2026-12-05T16:01:22Z",
+  "generatedAt": "2026-12-06T10:01:13Z",
   "domainId": "law",
-  "batchesProcessed": 15,
+  "batchSize": 450,
+  "batchesProcessed": 5,
   "entriesTotal": 1864,
   "sensesTotal": 2212,
-  "translatedTotal": 741,
-  "translationCoverageRate": 0.335,
+  "translatedTotal": 2212,
+  "translationCoverageRate": 1.0,
   "statusCounts": {
-    "MODEL_TRANSLATED": 363,
+    "MODEL_TRANSLATED": 1813,
     "SOURCE_VERIFIED": 368,
-    "HUMAN_REVIEW_REQUIRED": 10,
-    "PENDING": 1471
+    "HUMAN_REVIEW_REQUIRED": 31
   },
   "sourceCounts": {
-    "llm_context_translation": 337,
+    "llm_context_translation": 1808,
     "kaikki_vi_domain_marker": 26,
     "upstream_6d2_6d3": 211,
     "wikipedia_wikidata_verified": 110,
     "core_definition_aligned_llm": 36,
-    "pending_translation": 1471,
     "kaikki_vi_multiword_pos": 16,
     "skypedia_multiword_pos": 4,
     "core_definition_aligned_curated": 1
@@ -27,55 +26,50 @@
   "subdomainBreakdown": {
     "commercial_law": {
       "total": 1194,
-      "MODEL_TRANSLATED": 216,
+      "MODEL_TRANSLATED": 986,
       "SOURCE_VERIFIED": 192,
-      "HUMAN_REVIEW_REQUIRED": 5,
-      "PENDING": 781
+      "HUMAN_REVIEW_REQUIRED": 16
     },
     "competition_law": {
       "total": 16,
-      "MODEL_TRANSLATED": 7,
-      "PENDING": 8,
+      "MODEL_TRANSLATED": 14,
+      "HUMAN_REVIEW_REQUIRED": 1,
       "SOURCE_VERIFIED": 1
     },
     "contract_law": {
       "total": 140,
-      "MODEL_TRANSLATED": 26,
+      "MODEL_TRANSLATED": 110,
       "SOURCE_VERIFIED": 28,
-      "PENDING": 85,
-      "HUMAN_REVIEW_REQUIRED": 1
+      "HUMAN_REVIEW_REQUIRED": 2
     },
     "corporate_law": {
       "total": 72,
-      "MODEL_TRANSLATED": 14,
-      "SOURCE_VERIFIED": 9,
-      "PENDING": 49
+      "MODEL_TRANSLATED": 63,
+      "SOURCE_VERIFIED": 9
     },
     "intellectual_property": {
       "total": 112,
-      "MODEL_TRANSLATED": 12,
-      "PENDING": 80,
+      "MODEL_TRANSLATED": 91,
       "SOURCE_VERIFIED": 19,
-      "HUMAN_REVIEW_REQUIRED": 1
+      "HUMAN_REVIEW_REQUIRED": 2
     },
     "international_law": {
       "total": 89,
-      "MODEL_TRANSLATED": 6,
+      "MODEL_TRANSLATED": 71,
       "SOURCE_VERIFIED": 15,
-      "PENDING": 68
+      "HUMAN_REVIEW_REQUIRED": 3
     },
     "legal_procedure": {
       "total": 589,
-      "MODEL_TRANSLATED": 82,
+      "MODEL_TRANSLATED": 478,
       "SOURCE_VERIFIED": 104,
-      "PENDING": 400,
-      "HUMAN_REVIEW_REQUIRED": 3
+      "HUMAN_REVIEW_REQUIRED": 7
     }
   },
-  "pendingBatchesExported": 10,
+  "pendingBatchesExported": 0,
   "outputArtifact": {
     "relativePath": "data-sources/domain-bilingual-6d4/translated/law.jsonl",
-    "bytes": 8441107,
-    "sha256": "a22f9d930faf7a7cca1192d2e12bbf18f1c332633fd71a9208d613df7cadf1bc"
+    "bytes": 9526432,
+    "sha256": "42dfaab56703b9a380c3e1d1ab1595669f5f17f3a4eb54f316052ac8eec22d64"
   }
 }

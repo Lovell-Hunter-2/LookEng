@@ -1,0 +1,301 @@
+sense_id	meaningVi	translationStatus	note
+6d3_sense:a5a74b36cd5b1098	Đặc quyền quá mức của đồng USD (lợi thế dành cho Hoa Kỳ nhờ đồng đô la Mỹ là đồng tiền dự trữ quốc tế chủ đạo)	MODEL_TRANSLATED	
+6d3_sense:b81c75718423c8d9	Sự mở rộng hoặc tăng trưởng kinh tế, quy mô kinh doanh	MODEL_TRANSLATED	
+6d3_sense:725f1be44e93d5c5	Người lao động biệt phái nước ngoài (người lao động được công ty cử ra nước ngoài làm việc theo chính sách doanh nghiệp)	MODEL_TRANSLATED	
+6d3_sense:eff7e7f13d7fe281	Giả thuyết kỳ vọng (mệnh đề cho rằng lãi suất dài hạn được quyết định bởi kỳ vọng lãi suất ngắn hạn hiện tại và tương lai)	MODEL_TRANSLATED	
+6d3_sense:e85fdc54a3c93e0f	Thuế xuất khẩu điều tiết (thuế đánh khi giá nội địa thấp hơn giá thế giới nhằm ngăn ngừa thiếu hụt nguồn cung trong nước)	MODEL_TRANSLATED	
+6d3_sense:ba8f2012b611bd1c	Khoản hoàn trợ xuất khẩu (trợ cấp theo Chính sách Nông nghiệp Chung cho nông sản xuất khẩu nhằm bảo đảm mức giá cho nhà sản xuất)	MODEL_TRANSLATED	
+6d3_sense:ef992aee6da13fc8	Hoạt động xuất khẩu (việc đưa hoặc gửi hàng hóa ra nước ngoài trong giao thương quốc tế)	MODEL_TRANSLATED	
+6d3_sense:d295d94f877c472d	Tốc hành, rút gọn (cung cấp dịch vụ phạm vi hẹp hơn nhưng nhanh hơn so với đại lý đầy đủ cùng loại)	MODEL_TRANSLATED	
+6d3_sense:ea3d512c78f8f836	Tốc hành, rút gọn (cung cấp dịch vụ phạm vi hẹp hơn nhưng nhanh hơn so với đại lý đầy đủ cùng loại)	MODEL_TRANSLATED	
+6d3_sense:a071ab38a4dd4a0f	[Cần rà soát nguồn] Thao tác ép hoặc vắt (expression — nghĩa cơ học lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_mechanical_pressing_sense
+6d3_sense:9b6ebdeb75151efb	Ngoại hóa (chuyển giao chi phí hoặc lợi ích ra bên ngoài chủ thể chịu trách nhiệm, sang các bên khác)	MODEL_TRANSLATED	
+6d3_sense:6b149399401d1478	Cổ phiếu nhóm FAAMG (cổ phiếu của một hoặc nhiều tập đoàn công nghệ lớn Facebook/Meta, Apple, Amazon, Microsoft, Google)	MODEL_TRANSLATED	
+6d3_sense:c95c64106a38eae8	Cổ phiếu nhóm FAANG (cổ phiếu của một hoặc nhiều tập đoàn công nghệ lớn Facebook/Meta, Amazon, Apple, Netflix, Google)	MODEL_TRANSLATED	
+6d3_sense:ea87798a186d432f	[Cần rà soát nguồn] Gương lộ vỉa khoáng sản trong hầm mỏ (face — nghĩa khai mỏ lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_mining_geology_sense
+6d3_sense:2a30d97bb64d3725	Chỉnh trang mặt hàng trưng bày (sắp xếp, kéo hàng hóa ra phía trước kệ ngay ngắn để tăng tính thẩm mỹ bán lẻ)	MODEL_TRANSLATED	
+6d3_sense:a01bf21ba4b0dc4c	Chỉnh trang mặt hàng trưng bày (sắp xếp, kéo hàng hóa ra phía trước kệ ngay ngắn để tăng tính thẩm mỹ bán lẻ)	MODEL_TRANSLATED	
+6d3_sense:38504e7a71bbee67	Yếu tố sản xuất (nguồn lực đầu vào dùng để sản xuất hàng hóa hoặc dịch vụ)	MODEL_TRANSLATED	
+6d3_sense:3347713e5b6fedb9	Bán nợ cho đại lý bao thanh toán để thu hồi công nợ	MODEL_TRANSLATED	
+6d3_sense:21eb89c78f1b2628	Thị trường các yếu tố sản xuất (hệ thống trao đổi kinh tế nơi mua bán lao động, nguyên vật liệu hoặc vốn)	MODEL_TRANSLATED	
+6d3_sense:cdcde8213de4b2a6	Yếu tố sản xuất (nguồn lực đầu vào tạo ra hàng hóa và dịch vụ như lao động, đất đai, vốn)	MODEL_TRANSLATED	
+6d3_sense:cc73e6b1d40a4fa8	Hàng lỗi nhẹ xuất xưởng (sản phẩm bán lẻ có khuyết tật sản xuất nhỏ được bán ra công chúng với giá giảm)	MODEL_TRANSLATED	
+6d3_sense:302487d73eb91156	Hàng lỗi nhẹ xuất xưởng (sản phẩm bán lẻ có khuyết tật sản xuất nhỏ được bán ra công chúng với giá giảm)	MODEL_TRANSLATED	
+6d3_sense:519057dd366080d9	[Cần rà soát nguồn] Đường cong trơn mượt của thân tàu thủy (fair — nghĩa đóng tàu lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_naval_architecture_sense
+6d3_sense:a4c4f10b59e19486	Phân chia công bằng (bài toán kinh tế chia tập hợp nguồn lực cho nhiều người có quyền lợi sao cho mỗi bên nhận phần xứng đáng)	MODEL_TRANSLATED	
+6d3_sense:fea861a925b281c3	[Cần rà soát nguồn] Giải mã nhầm nhiễu thành tín hiệu hợp lệ (false — nghĩa xử lý tín hiệu lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_signal_processing_sense
+6d3_sense:0627ff0f995a13ca	[Cần rà soát nguồn] Ống thông gió dẫn khí cho thợ mỏ (fang — nghĩa khai mỏ lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_mining_sense
+6d3_sense:b129195c4250dbd5	[Cần rà soát nguồn] Chốt đỡ cũi thang mỏ than (fang — nghĩa khai mỏ lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_mining_sense
+6d3_sense:e583b6d98e42d281	Nhóm tập đoàn công nghệ FANG hoặc cổ phiếu của nhóm này (Facebook, Amazon, Netflix và Google)	MODEL_TRANSLATED	
+6d3_sense:4a0251bd5d62d2dc	Nhóm tập đoàn công nghệ FANGAM hoặc cổ phiếu của nhóm này (Facebook, Amazon, Netflix, Google, Apple và Microsoft)	MODEL_TRANSLATED	
+6d3_sense:837cb94763b1db78	[Cần rà soát nguồn] Người lĩnh canh quyền khai khoáng cổ (farmer — nghĩa khai khoáng phong kiến lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_historic_mining_crown_lease_sense
+6d3_sense:02b6e54d7afaf0e8	[Cần rà soát nguồn] Bó cành cây hoặc ống nhựa gia cố bờ sông, đập nước (fascine — nghĩa kỹ thuật thủy lợi lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_civil_engineering_sense
+6d3_sense:5bedd20ee016659e	[Cần rà soát nguồn] Xoay dọc cánh quạt máy bay khi tắt động cơ (feather — nghĩa hàng không lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_aviation_propeller_sense
+6d3_sense:38a949e37c76cb01	[Cần rà soát nguồn] Vát mỏng hoặc bào vát cạnh vật liệu (feather — nghĩa mộc/gia công lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_carpentry_machining_sense
+6d3_sense:0901736bbaa88aa2	Hệ thống Fedwire (mạng thanh toán chuyển tiền gộp theo thời gian thực do Các Ngân hàng Dự trữ Liên bang Hoa Kỳ vận hành)	MODEL_TRANSLATED	
+6d3_sense:402e49067b02753a	[Cần rà soát nguồn] Răng cưa đẩy vải trên máy khâu (feed dog — nghĩa máy may lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_sewing_machinery_sense
+6d3_sense:c6fdae3d58aabc79	Phép tính vị lợi (kỹ thuật bán toán học của thuyết vị lợi thế kỷ 19 ước lượng lợi ích ròng, tiền thân của phân tích chi phí–lợi ích)	MODEL_TRANSLATED	
+6d3_sense:65233bfc81ea89c5	Độ thỏa dụng theo từng giai đoạn (phân biệt với độ thỏa dụng trọn đời trong kinh tế học)	MODEL_TRANSLATED	
+6d3_sense:87eeca8f1354096b	[Cần rà soát nguồn] Sợi ngang cuối cùng ở mép tấm vải dệt (fell — nghĩa dệt may lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_textile_weaving_sense
+6d3_sense:bb0706134707a134	[Cần rà soát nguồn] Khâu gập mép đường may vải (fell — nghĩa may mặc lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_textile_sewing_sense
+6d3_sense:6e16f8e2d464889c	[Cần rà soát nguồn] Cụm con lăn trữ cuộn vật liệu trên máy cuộn công nghiệp (festoon — nghĩa cơ khí chế tạo lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_manufacturing_roller_sense
+6d3_sense:547035e2b5625568	[Cần rà soát nguồn] Vật liệu dạng sợi có chiều dài gấp ít nhất 1000 lần chiều rộng (fiber — nghĩa khoa học vật liệu lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_materials_science_sense
+6d3_sense:c42dba26f4d81345	[Cần rà soát nguồn] Cỏ dại mọc trên đồng cỏ chăn thả (filth — nghĩa nông nghiệp lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_agriculture_weeds_sense
+6d3_sense:39245d4bec4853cf	Hạn chót chốt đơn hàng cuối cùng (mốc thời gian muộn nhất nhà bán lẻ phải gửi đơn trước khi nhà xuất bản ấn định số lượng in)	MODEL_TRANSLATED	
+6d3_sense:6c6566fd8afcea5a	Ngành FIRE (viết tắt của Tài chính, Bảo hiểm và Bất động sản)	MODEL_TRANSLATED	
+6d3_sense:f031b77ab442c0e8	[Cần rà soát nguồn] Lần kích hoạt động cơ tên lửa (FIRE — nghĩa hàng không vũ trụ lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_aerospace_rocketry_sense
+6d3_sense:1fb16cee58cea0c8	[Cần rà soát nguồn] Vận hành động cơ tên lửa tạo lực đẩy (fire — nghĩa hàng không vũ trụ lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_aerospace_rocketry_sense
+6d3_sense:0c418c532a8bd87b	[Cần rà soát nguồn] Kích nổ thuốc mìn trong hầm mỏ (fire — nghĩa khai mỏ lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_mining_blasting_sense
+6d3_sense:c0b7c469a47a807a	[Cần rà soát nguồn] Nhân viên kiểm tra an toàn khí mỏ trong mỏ than (fireman — nghĩa khai mỏ lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_mining_safety_sense
+6d3_sense:c0f0991e83e1231b	Doanh nghiệp (cơ sở kinh doanh dưới bất kỳ hình thức tổ chức nào)	MODEL_TRANSLATED	
+6d3_sense:da54dd49edcfee12	Công ty hợp danh; tên thương mại dùng trong giao dịch kinh doanh	MODEL_TRANSLATED	
+6d3_sense:31ac97dd1ab22981	Nguyên tắc phục vụ theo thứ tự đến trước (FIFO; ưu tiên xử lý công việc hoặc đơn hàng đến trước)	MODEL_TRANSLATED	
+6d3_sense:0a6a8ef382afff23	Bên thứ nhất hoặc bên trực tiếp tham gia giao dịch (cá nhân hoặc tổ chức trực tiếp mua bán như người mua hoặc người bán)	MODEL_TRANSLATED	
+6d3_sense:d28f5b1c2a5c39ab	Vách đá tài khóa (tình huống nhiều đạo luật chi tiêu hoặc thuế lớn cùng lúc bắt đầu hoặc chấm dứt hiệu lực gây sốc tài khóa)	MODEL_TRANSLATED	
+6d3_sense:eb7402c2857d4da0	Chủ nghĩa tài khóa (quan điểm coi chính sách tài khóa là công cụ ổn định kinh tế vĩ mô chủ yếu)	MODEL_TRANSLATED	
+6d3_sense:d4c3996fa7ccd36d	Mức độ phù hợp thương hiệu (thước đo mức độ một hoạt động thương mại thể hiện đúng bản sắc hoặc giá trị thương hiệu)	MODEL_TRANSLATED	
+6d3_sense:15da6677c7395c65	[Cần rà soát nguồn] Mốc địa hình xác định vị trí bay ngoài điểm tọa độ (fix — nghĩa dẫn đường hàng không lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_aviation_navigation_sense
+6d3_sense:6edbe3a12166c565	[Cần rà soát nguồn] Cờ báo hỏng cơ học trên đồng hồ buồng lái (flag — nghĩa hàng không lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_aviation_instrumentation_sense
+6d3_sense:b92090441883b4cb	[Cần rà soát nguồn] Tráng lớp thủy tinh màu mỏng lên đồ thủy tinh (flash — nghĩa chế tác thủy tinh lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_glassmaking_sense
+6d3_sense:dd04846c9e1ef37c	[Cần rà soát nguồn] Thổi phồng thủy tinh nóng chảy thành đĩa (flash — nghĩa chế tác thủy tinh lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_glassmaking_sense
+6d3_sense:5bd4f3760ed8dc4b	Bao bì khuyến mãi nổi bật (bao bì in kèm ưu đãi giảm giá đặc biệt nhằm thu hút mua hàng)	MODEL_TRANSLATED	
+6d3_sense:a889123344f10e4e	Bao bì khuyến mãi nổi bật (bao bì in kèm ưu đãi giảm giá đặc biệt nhằm thu hút mua hàng)	MODEL_TRANSLATED	
+6d3_sense:bbf0f2aa87676352	[Cần rà soát nguồn] Mạch quặng nằm ngang trong mỏ (flat — nghĩa địa chất khai mỏ lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_mining_geology_sense
+6d3_sense:03c03b04098f231a	[Cần rà soát nguồn] Tấm nỉ sợi dùng làm lớp lót màng kỹ thuật (fleece — nghĩa vật liệu dệt lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_textile_materials_sense
+6d3_sense:fc5eb3f6ef539114	Đối tượng hoặc yếu tố có tính linh hoạt	MODEL_TRANSLATED	
+6d3_sense:7829c8664a2b57e3	Chuẩn bị quỹ tiền lẻ đầu ca cho máy tính tiền (bỏ tiền mặt dự phòng trả lại cho khách hoặc ghi nhận thời điểm mở ca thanh toán thẻ)	MODEL_TRANSLATED	
+6d3_sense:b0fea9819e65f500	Chuẩn bị quỹ tiền lẻ đầu ca cho máy tính tiền (bỏ tiền mặt dự phòng trả lại cho khách hoặc ghi nhận thời điểm mở ca thanh toán thẻ)	MODEL_TRANSLATED	
+6d3_sense:c19bbf9dda650105	[Cần rà soát nguồn] Bay lướt kéo dài trước khi chạm đường băng khi hạ cánh (float — nghĩa hàng không lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_aviation_landing_sense
+6d3_sense:e06948d8c21d951e	Thả nổi (không neo cố định vào một mốc tham chiếu, như tỷ giá hay lãi suất thả nổi)	MODEL_TRANSLATED	
+6d3_sense:2a71e6a8d98375ca	[Cần rà soát nguồn] Kết cấu sàn ngăn tầng trong tòa nhà (floor — nghĩa xây dựng kiến trúc lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_architecture_construction_sense
+6d3_sense:a5aad3e55df9cedf	[Cần rà soát nguồn] Tầng đá đáy nằm dưới vỉa quặng ngang (floor — nghĩa địa chất khai mỏ lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_mining_geology_sense
+6d3_sense:f0f87f1cc8d7665d	[Cần rà soát nguồn] Đáy hầm lò hoặc hố khai thác mỏ (floor — nghĩa khai mỏ lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_mining_sense
+6d3_sense:7c7209c1fb98d804	Sắp đặt lại toàn bộ gian hàng (quy trình bố trí lại hàng hóa trong cửa hàng tạo diện mạo mới, thường theo sơ đồ trưng bày)	MODEL_TRANSLATED	
+6d3_sense:89a938cdef043a89	Sắp đặt lại toàn bộ gian hàng (quy trình bố trí lại hàng hóa trong cửa hàng tạo diện mạo mới, thường theo sơ đồ trưng bày)	MODEL_TRANSLATED	
+6d3_sense:1b846d666c819ae0	[Cần rà soát nguồn] Dải vải xếp nếp trang trí trên trang phục (flounce — nghĩa may mặc lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_textile_garment_sense
+6d3_sense:be49327424816b10	[Cần rà soát nguồn] Trang trí bằng đường diềm vải xếp nếp (flounce — nghĩa may mặc lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_textile_garment_sense
+6d3_sense:578142e353dc55e3	Thuyết giấy bẫy ruồi (giả thuyết cho rằng gánh nặng thuế bám chặt vào đối tượng nộp thuế trực tiếp thay vì lan tỏa qua nền kinh tế)	MODEL_TRANSLATED	
+6d3_sense:67c1fe22a2bfa914	[Cần rà soát nguồn] Thiếu niên phụ đẩy xe goòng trong mỏ than xưa (foal — nghĩa khai mỏ lịch sử lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_mining_historical_sense
+6d3_sense:055c144fa428da37	Phá sản, đóng cửa ngừng hoạt động kinh doanh (đối với công ty)	MODEL_TRANSLATED	
+6d3_sense:175d9b8331717dfd	Chứng từ giao dịch hợp pháp (văn bản đóng vai trò hồ sơ pháp lý của một giao dịch)	MODEL_TRANSLATED	
+6d3_sense:11d94c1ac331e0df	Khu ẩm thực và thực phẩm trong trung tâm bách hóa	MODEL_TRANSLATED	
+6d3_sense:714807cb579f1ef2	Khu ẩm thực và thực phẩm trong trung tâm bách hóa	MODEL_TRANSLATED	
+6d3_sense:8345f594beb811ab	Lưu lượng khách vãng lai (số lượng khách hàng bước vào trung tâm thương mại hoặc điểm bán lẻ trong một khoảng thời gian)	MODEL_TRANSLATED	
+6d3_sense:5567a84b88525745	Lưu lượng khách vãng lai (số lượng khách hàng bước vào trung tâm thương mại hoặc điểm bán lẻ trong một khoảng thời gian)	MODEL_TRANSLATED	
+6d3_sense:0e0c238c7e48f437	Nợ nước ngoài (tổng giá trị các khoản nợ của một quốc gia đối với chủ nợ nước ngoài)	MODEL_TRANSLATED	
+6d3_sense:069e6664e756f74b	Tổ trưởng, người phụ trách nhóm công nhân	MODEL_TRANSLATED	
+6d3_sense:6ae40fea64694f39	Nữ tổ trưởng, người phụ nữ phụ trách nhóm công nhân	MODEL_TRANSLATED	
+6d3_sense:71255a705d6c5f26	[Cần rà soát nguồn] Tát cạn nước khỏi giếng mỏ (fork — nghĩa khai mỏ lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_mining_drainage_sense
+6d3_sense:2708a2752328e97f	[Cần rà soát nguồn] Xử lý điện hóa bản cực chì cho ắc quy (form — nghĩa kỹ thuật điện lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_electrical_engineering_sense
+6d3_sense:e156a12fce8c2794	[Cần rà soát nguồn] Máng uống nước cho gia cầm (fount — nghĩa chăn nuôi gia cầm lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_poultry_farming_sense
+6d3_sense:ce2b8c0fdda87d79	Sự phân mảnh sản xuất (tổ chức sản xuất thành nhiều công đoạn phân bổ cho các nhà cung cấp ở nhiều quốc gia khác nhau)	MODEL_TRANSLATED	
+6d3_sense:9ca977e6b1a23013	[Cần rà soát nguồn] Khung nhà kính di động ươm che cây trồng (frame — nghĩa làm vườn nông nghiệp lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_horticulture_sense
+6d3_sense:305164baa26bc621	[Cần rà soát nguồn] Khung hình trên dòng thời gian đa phương tiện (frame — nghĩa kỹ thuật video lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_multimedia_video_sense
+6d3_sense:df69c4162d434831	[Cần rà soát nguồn] Rửa tuyển quặng bằng máng khung (frame — nghĩa tuyển khoáng lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_mining_ore_washing_sense
+6d3_sense:ec5ac8a90cd8c5a8	Bên nhượng quyền (công ty hoặc cá nhân cấp quyền nhượng quyền thương mại)	MODEL_TRANSLATED	
+6d3_sense:45b6bf5e621d9a49	Tự do lưu thông hàng hóa (cơ chế cho phép hàng hóa ngoài Liên minh châu Âu lưu hành tự do sau khi đã nộp thuế nhập khẩu lần đầu)	MODEL_TRANSLATED	
+6d3_sense:6d5ce7c5bddbb1f9	Tự do di chuyển của người lao động (quyền cơ bản trong Liên minh châu Âu nhằm xóa bỏ phân biệt đối xử quốc tịch về việc làm và tiền lương)	MODEL_TRANSLATED	
+6d3_sense:6dcfd3224d2c87fd	Người ủng hộ phong trào đúc tiền bạc tự do trong lịch sử kinh tế Hoa Kỳ	MODEL_TRANSLATED	
+6d3_sense:e5ab76e9fe2ca156	Khu phi thuế quan (khu vực lãnh thổ không áp dụng thuế hải quan)	MODEL_TRANSLATED	
+6d3_sense:d532aee32bb3989f	[Cần rà soát nguồn] Đóng đá ướp cá tươi (fresh — nghĩa chế biến thủy sản lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_fishery_processing_sense
+6d3_sense:fdf3c85c3a7b8ac4	[Cần rà soát nguồn] Bò sữa đẻ bê con (fresh — nghĩa chăn nuôi bò sữa lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_dairy_farming_sense
+6d3_sense:cee4555a84eda6e3	Kinh tế học trường phái Nước ngọt (trường phái kinh tế vĩ mô tân cổ điển gắn với các đại học quanh vùng Ngũ Đại Hồ)	MODEL_TRANSLATED	
+6d3_sense:ab5ce2159a156849	[Cần rà soát nguồn] Tháo gỡ mũi đan len để làm lại (frogging — nghĩa đan lát thủ công lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_knitting_craft_sense
+6d3_sense:2f9b5634d1d6957f	Hoàn tất đơn hàng (đóng gói, phân phối hoặc vận chuyển hàng hóa tới khách)	MODEL_TRANSLATED	
+6d3_sense:4903eb316f408e72	Toàn dụng lao động (tình trạng kinh tế không còn thất nghiệp chu kỳ)	MODEL_TRANSLATED	
+6d3_sense:278266860f4cbbbc	Tiền tệ đủ giá (loại tiền có mệnh giá không vượt quá giá trị nội tại của hàng hóa cấu thành nên nó)	MODEL_TRANSLATED	
+6d3_sense:f140cf7903fb7966	Việc nắm giữ và quản lý quỹ	MODEL_TRANSLATED	
+6d3_sense:cfb12eb46755dd5b	Thay thế bằng một hàng hóa hoặc đơn vị tương đương về mặt thực tiễn (tính khả hoán)	MODEL_TRANSLATED	
+6d3_sense:d88cb917419ede23	[Cần rà soát nguồn] Đóng nẹp gỗ làm phẳng bề mặt tường trần (fur — nghĩa nghề mộc xây dựng lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_carpentry_construction_sense
+6d3_sense:2ff1e2fe7ba9673c	Nhóm G20 (nhóm bộ trưởng tài chính và thống đốc ngân hàng trung ương của 20 nền kinh tế lớn gồm 19 quốc gia và Liên minh châu Âu)	MODEL_TRANSLATED	
+6d3_sense:4d41085addcd6084	[Cần rà soát nguồn] Mũi choòng hoặc cuốc nhọn phá đá mỏ (gad — nghĩa khai mỏ lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_mining_tool_sense
+6d3_sense:ffc929b746aa67e2	[Cần rà soát nguồn] Máy khoan thăm dò và khai thác đá mỏ (gadder — nghĩa khai mỏ lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_mining_machinery_sense
+6d3_sense:60fec6056a606d29	[Cần rà soát nguồn] Hệ số khuếch đại tín hiệu điện tử (gain — nghĩa kỹ thuật điện tử lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_electronics_signal_sense
+6d3_sense:8a07a46f73d2a393	Thuộc lý thuyết trò chơi (liên quan hoặc được định nghĩa theo lý thuyết trò chơi)	MODEL_TRANSLATED	
+6d3_sense:7d9084b33bb17187	[Cần rà soát nguồn] Góc đường bay so với mặt phẳng ngang (gamma — nghĩa cơ học bay hàng không lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_aviation_flight_mechanics_sense
+6d3_sense:5046ae6f5ef8e58b	Đốc công, người giám sát một tổ thợ hoặc nhóm công nhân	MODEL_TRANSLATED	
+6d3_sense:a8c3845ab19a622f	[Cần rà soát nguồn] Đá tạp vô dụng lẫn trong quặng kim loại (gangue — nghĩa luyện kim khai mỏ lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_mining_metallurgy_sense
+6d3_sense:ce515c1d8e511511	[Cần rà soát nguồn] Đường dốc dẫn lên tầng trên chuồng bò sữa (gangway — nghĩa chăn nuôi nông nghiệp lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_agriculture_dairy_barn_sense
+6d3_sense:0ca8db1624f8a671	Biểu đồ Gantt (biểu đồ biểu diễn nhiệm vụ, nguồn lực, mốc thời gian và mối quan hệ công việc trong quản lý dự án)	MODEL_TRANSLATED	
+6d3_sense:120a1a91a261fd97	[Cần rà soát nguồn] Cực cổng điều khiển của transistor hiệu ứng trường FET (gate — nghĩa điện tử bán dẫn lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_electronics_semiconductor_sense
+6d3_sense:749d6963469dfc99	[Cần rà soát nguồn] Đường hầm dẫn vào gương khai thác than (gate — nghĩa khai mỏ lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_mining_sense
+6d3_sense:a681426ea02252d1	[Cần rà soát nguồn] Bộ càng hạ cánh máy bay (gear — nghĩa hàng không lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_aviation_landing_gear_sense
+6d3_sense:9171b8f822ecba46	Hàng bách hóa tổng hợp (hàng hóa xếp rời từng kiện đếm riêng trên tàu và ghi vận đơn riêng, phân biệt với hàng rời và hàng container)	MODEL_TRANSLATED	
+6d3_sense:62d23b585dc70e00	Quản trị tổng quát (công tác điều hành toàn diện mọi hoạt động của tổ chức)	MODEL_TRANSLATED	
+6d3_sense:6bd7c58c65711e4b	Chế độ ưu đãi thuế quan phổ cập (GSP; cơ chế ưu đãi hải quan của các nước phát triển dành cho nước đang phát triển)	MODEL_TRANSLATED	
+6d3_sense:2cfc89ee5586a121	Tên gọi chung phi độc quyền (tên phổ thông không thuộc sở hữu riêng dùng chung cho sản phẩm hoặc dịch vụ cùng loại)	MODEL_TRANSLATED	
+6d3_sense:f49a924b3fe8f3ab	Kinh tế học di truyền (nghiên cứu tác động của yếu tố di truyền đối với hành vi và kết quả tài chính cá nhân)	MODEL_TRANSLATED	
+6d3_sense:a7e1de9aca5ee8cd	Địa bàn kinh doanh (khu vực địa lý được xem như một thị trường hoặc phân khúc hoạt động kinh doanh)	MODEL_TRANSLATED	
+6d3_sense:6c675540c84719c6	Thuộc hoặc liên quan đến nhà kinh tế học A. Ghosh (mô hình cân đối liên ngành phía cung)	MODEL_TRANSLATED	
+6d3_sense:ef1eb2bae1d6b2bc	Nghịch lý Gibson (hiện tượng thực nghiệm cho thấy lãi suất và mức giá chung biến động cùng chiều)	MODEL_TRANSLATED	
+6d3_sense:62bd118778f69ac4	Thuế quà tặng hoặc thuế tặng cho tài sản (thuế đánh vào tiền hoặc tài sản cá nhân hay pháp nhân tặng cho bên khác)	MODEL_TRANSLATED	
+6d3_sense:ee2140fe5f0b01eb	Kinh tế việc làm tự do (bộ phận nền kinh tế gồm người làm việc ngắn hạn, theo hợp đồng hoặc tự do thay vì nhân viên dài hạn)	MODEL_TRANSLATED	
+6d3_sense:f86a379156046680	Việc làm tự do ngắn hạn (hoạt động tạo thu nhập ngoài quan hệ tuyển dụng dài hạn truyền thống)	MODEL_TRANSLATED	
+6d3_sense:a43f3b61c28a74a9	Người lao động tự do thời vụ (nhà thầu độc lập hoặc freelancer làm các công việc ngắn hạn cho nhiều khách hàng)	MODEL_TRANSLATED	
+6d3_sense:416bfa9daa81a5ac	[Cần rà soát nguồn] Khối đất đá chứa quặng khoáng sản (glebe — nghĩa địa chất khai mỏ lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_mining_geology_sense
+6d3_sense:045b9ca31f344fa7	Lộ trình rút vốn hưu trí (khuôn mẫu rút tiền có hệ thống từ danh mục đầu tư hưu trí theo thời gian)	MODEL_TRANSLATED	
+6d3_sense:582b778e15146d96	Toàn cầu hóa (quá trình hội nhập ngày càng sâu rộng của nền kinh tế toàn cầu)	MODEL_TRANSLATED	
+6d3_sense:b19404072a24f870	[Cần rà soát nguồn] Thanh gỗ chêm sau ván chống hầm mỏ (glut — nghĩa khai mỏ lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_mining_timbering_sense
+6d3_sense:7a1761499791f031	Làm bão hòa cung, cung vượt xa cầu trên thị trường	MODEL_TRANSLATED	
+6d3_sense:e99fdadb225996e6	Hàng trả về quầy kệ (mặt hàng khách bỏ lại không mua hoặc đổi trả cần nhân viên bán lẻ xếp lại đúng vị trí)	MODEL_TRANSLATED	
+6d3_sense:a266ab0cd7fb85bb	Hàng trả về quầy kệ (mặt hàng khách bỏ lại không mua hoặc đổi trả cần nhân viên bán lẻ xếp lại đúng vị trí)	MODEL_TRANSLATED	
+6d3_sense:ec724dcf70cbd2f3	[Cần rà soát nguồn] Đất đá thải chất lại trong hầm lò cũ (gob — nghĩa khai mỏ lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_mining_sense
+6d3_sense:6434fbb55b12ee5a	[Cần rà soát nguồn] Lấp đất đá thải chống vách hầm mỏ (gob — nghĩa khai mỏ lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_mining_sense
+6d3_sense:6027cbf0f1d0b2a8	Đạt chứng nhận Đĩa vàng (bản thu âm âm nhạc bán được 500.000 bản)	MODEL_TRANSLATED	
+6d3_sense:19b68c8f0427fcbe	Khoản thưởng chào mừng (khoản tiền trả cho nhân sự mới nhằm thu hút đầu quân, nhất là khi chiêu mộ từ đối thủ cạnh tranh)	MODEL_TRANSLATED	
+6d3_sense:53eb7a6b600ed3de	Dù vàng (thỏa thuận giữa công ty và lãnh đạo cấp cao bảo đảm quyền lợi lớn nếu bị chấm dứt hợp đồng lao động)	MODEL_TRANSLATED	
+6d3_sense:51e8ebad9f737acc	Nền kinh tế Goldilocks (nền kinh tế tăng trưởng vừa phải và lạm phát thấp, không quá nóng cũng không quá lạnh, thuận lợi cho chính sách tiền tệ)	MODEL_TRANSLATED	
+6d3_sense:8d00b7a69461590a	[Cần rà soát nguồn] Mảnh đất cực nhỏ định nghĩa cho mục đích pháp lý (googolplex — gắn sai từ loại numeral và lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	pos_numeral_mismatch_and_off_domain_property_law
+6d3_sense:06b9a64c4a796101	[Cần rà soát nguồn] Lớp sét mềm giữa vách đá và mạch quặng (gouge — nghĩa địa chất khai mỏ lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_mining_geology_sense
+6d3_sense:fe3b8e4ef8baf139	Quản trị tổ chức (trách nhiệm giải trình bảo đảm chính sách, quy trình và quyền quyết định nhất quán)	MODEL_TRANSLATED	
+6d3_sense:a2cf3fee51c037f6	Thất bại của chính phủ (tình huống sự can thiệp của nhà nước gây ra kém hiệu quả kinh tế mà thị trường tự do không gặp phải)	MODEL_TRANSLATED	
+6d3_sense:37d75b8b94e80da1	[Cần rà soát nguồn] Cành ghép cây ăn quả (graft — nghĩa làm vườn thực vật lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_horticulture_botany_sense
+6d3_sense:dd6604eb3776d345	[Cần rà soát nguồn] Nhành cây phát triển từ mắt ghép (graft — nghĩa làm vườn thực vật lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_horticulture_botany_sense
+6d3_sense:fbb634f07e0808f3	[Cần rà soát nguồn] Kỹ thuật ghép cành cây (grafting — nghĩa làm vườn thực vật lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_horticulture_botany_sense
+6d3_sense:df0ac34fc3cf4625	[Cần rà soát nguồn] Kỹ thuật nối đầu hai thanh gỗ xây dựng (grafting — nghĩa nghề mộc lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_carpentry_timber_sense
+6d3_sense:6b1b6479acdabd4a	[Cần rà soát nguồn] Thỏi nhiên liệu rắn trong động cơ tên lửa (grain — nghĩa hàng không vũ trụ lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_aerospace_rocketry_sense
+6d3_sense:025b473fb103038a	[Cần rà soát nguồn] Cừu cái già dẫn dụ cừu non rời mẹ (granny — nghĩa chăn nuôi gia súc lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_livestock_farming_sense
+6d3_sense:b4ff8ce8e2fc39fd	[Cần rà soát nguồn] Mặt đất phía trên hầm mỏ (grass — nghĩa khai mỏ lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_mining_sense
+6d3_sense:928c5d3440eee7ba	Đường cong Great Gatsby (biểu đồ thể hiện mối quan hệ giữa bất bình đẳng thu nhập và tính trì trệ dịch chuyển xã hội liên thế hệ)	MODEL_TRANSLATED	
+6d3_sense:46929018767e2db4	Thời kỳ Ôn hòa Vĩ đại (giai đoạn biến động chu kỳ kinh doanh giảm mạnh bắt đầu từ giữa thập niên 1980)	MODEL_TRANSLATED	
+6d3_sense:d18c69fc3739283b	Làn sóng Đại Từ chức (xu hướng kinh tế giai đoạn 2021–2023 khi đông đảo người lao động tự nguyện nghỉ việc hàng loạt và nhảy việc)	MODEL_TRANSLATED	
+6d3_sense:8af00cf50836b43b	Thuyết kẻ ngốc hơn (lý thuyết cho rằng giá tài sản được đẩy lên bởi kỳ vọng phi lý rằng luôn có người khác sẵn sàng mua lại với giá cao hơn)	MODEL_TRANSLATED	
+6d3_sense:db2c1d228e6a6bd1	Lạm phát lòng tham (hành vi doanh nghiệp nâng giá quá mức trong thời kỳ lạm phát vượt xa mức tăng chi phí sản xuất thực tế)	MODEL_TRANSLATED	
+6d3_sense:114217def77fe675	Chủ nghĩa vô chính phủ xanh (trường phái tư tưởng vô chính phủ nhấn mạnh các vấn đề môi trường và sinh thái)	MODEL_TRANSLATED	
+6d3_sense:1ebc546a10223c6d	Thuộc hoặc ủng hộ chủ nghĩa vô chính phủ xanh	MODEL_TRANSLATED	
+6d3_sense:12c8e4045145bbb4	Người ủng hộ chủ nghĩa vô chính phủ xanh	MODEL_TRANSLATED	
+6d3_sense:5ab0b3b0ce74d77f	Mua sắm công xanh (quy trình cơ quan công quyền mua sắm hàng hóa, dịch vụ và công trình giảm thiểu tác động môi trường trong suốt vòng đời)	MODEL_TRANSLATED	
+6d3_sense:7a79507ef317ca20	Lạm phát xanh (sự tăng giá năng lượng và nguyên liệu do quá trình chuyển dịch từ nhiên liệu hóa thạch sang năng lượng bền vững)	MODEL_TRANSLATED	
+6d3_sense:ed719b478f0e3768	Bán lẻ xanh (việc tích hợp các thực hành bền vững về môi trường vào hoạt động bán lẻ)	MODEL_TRANSLATED	
+6d3_sense:035b6b3f700510e8	Bán lẻ xanh (việc tích hợp các thực hành bền vững về môi trường vào hoạt động bán lẻ)	MODEL_TRANSLATED	
+6d3_sense:5f60247d97fea58f	[Cần rà soát nguồn] Điện cực lưới trong đèn điện tử chân không (grid — nghĩa kỹ thuật điện tử lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_electronics_vacuum_tube_sense
+6d3_sense:9462d2f1ce3f6351	[Cần rà soát nguồn] Bản cực lưới kẽm hoặc chì trong ắc quy (grid — nghĩa kỹ thuật điện lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_electronics_battery_sense
+6d3_sense:07a0b0c0e7b4cc96	Tổng sản phẩm quốc dân (GNP; tổng giá trị hàng hóa và dịch vụ do công dân một quốc gia sản xuất trước khấu hao vốn)	MODEL_TRANSLATED	
+6d3_sense:ab6cf8df631a5ead	Thuế trên tổng doanh thu (thuế đánh trực tiếp vào tổng doanh thu gộp của doanh nghiệp bất kể nguồn thu)	MODEL_TRANSLATED	
+6d3_sense:51a264cc29888777	[Cần rà soát nguồn] Dây nối đất hoặc cực chuẩn điện thế bằng không (ground — nghĩa kỹ thuật điện lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_electrical_engineering_sense
+6d3_sense:2b6935cd22ab06d1	[Cần rà soát nguồn] Trồng và thu hoạch cây theo luống định kỳ trong lâm nghiệp (grove — nghĩa nông lâm nghiệp lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_forestry_agriculture_sense
+6d3_sense:dc5ce0d562c225e0	Tăng trưởng kinh tế (cách gọi rút gọn của economic growth)	MODEL_TRANSLATED	
+6d3_sense:39df8a513aca103b	[Cần rà soát nguồn] Hợp chất chuyển pha GeSbTe dùng trong vật liệu lưu trữ (GST — nghĩa hóa học vật liệu lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_materials_chemistry_sense
+6d3_sense:603c0123548e2bdc	[Cần rà soát nguồn] Tần số vô tuyến khẩn cấp hàng không 121,5 MHz (guard — nghĩa thông tin hàng không lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_aviation_radio_sense
+6d3_sense:e8d1a67dc7671e43	Chủ nghĩa tư bản có định hướng (hệ thống kinh tế tư bản có sự dẫn dắt ở mức độ nhất định của nhà nước)	MODEL_TRANSLATED	
+6d3_sense:63a167dbd56f0e69	Chào bán chứng khoán trước phép (hành vi mời chào đặt mua chứng khoán mới phát hành trước khi đăng ký hoặc được cơ quan quản lý chấp thuận)	MODEL_TRANSLATED	
+6d3_sense:35fd26272c1d4986	[Cần rà soát nguồn] Tấm kim loại lợp chống ứ đọng ở rãnh mái nhà (gusset — nghĩa xây dựng lợp mái lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_roofing_construction_sense
+6d3_sense:0faa99dec97d77db	Luận điểm Habakkuk (lý thuyết cho rằng đất đai dồi dào và thiếu lao động tại Mỹ thế kỷ 19 dẫn tới lương cao, thúc đẩy cơ khí hóa tiết kiệm lao động)	MODEL_TRANSLATED	
+6d3_sense:5bbdc35563b5105b	Mức cắt giảm giá trị nợ hoặc tổn thất một phần (tỷ lệ giảm trừ khoản nợ hoàn trả cho chủ nợ khi phá sản hoặc mức chiết khấu tài sản)	MODEL_TRANSLATED	
+6d3_sense:4d588a175050757e	[Cần rà soát nguồn] Cảm giác xúc giác bề mặt của chất liệu vải (handle — nghĩa công nghệ dệt may lệch miền trong economics)	HUMAN_REVIEW_REQUIRED	off_domain_textile_fabric_sense
+6d3_sense:70210446556e93a7	Quấy rối tại nơi làm việc (hành vi cố ý lạm dụng, đe dọa hoặc hạ nhục người lao động lặp đi lặp lại trong công việc)	MODEL_TRANSLATED	
+6d3_sense:c572b04e73d93c55	Tam giác Harberger (biểu diễn hình học phần mất mát vô ích trên đồ thị cung cầu do thất bại thị trường hoặc can thiệp chính phủ)	MODEL_TRANSLATED	
+6d3_sense:8eb92163b4a3ce2f	Thuộc hoặc liên quan đến nhà kinh tế học Mỹ Arnold Harberger	MODEL_TRANSLATED	
+6d3_sense:727d64f8c726b612	Tiền mạnh hoặc tiền bản vị kim loại (tiền được bảo chứng bằng kim loại quý và dễ dàng chuyển đổi sang ngoại tệ)	MODEL_TRANSLATED	
+6d3_sense:beb72d2f497d221f	Sơ đồ Harrod-Johnson (công cụ trực quan hóa mối quan hệ giữa tỷ lệ giá đầu ra, tỷ lệ giá đầu vào và tỷ lệ nguồn lực của hai hàng hóa)	MODEL_TRANSLATED	
+6d3_sense:e2f98a07c9309d42	[Cần rà soát nguồn] Cửa giếng đào mở vào hoặc thăm dò hầm mỏ (hatch — nghĩa khai mỏ lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_mining_sense
+6d3_sense:8eefcd503740bf06	Hệ thống kết cấu quanh cửa hầm hàng trên tàu thủy	MODEL_TRANSLATED	
+6d3_sense:30dc1f1c2bbc48f9	Thuộc hoặc theo học thuyết kinh tế của Friedrich Hayek	MODEL_TRANSLATED	
+6d3_sense:bace477d19e7beca	Người ủng hộ học thuyết kinh tế của Friedrich Hayek	MODEL_TRANSLATED	
+6d3_sense:902ddad0ac3a9478	Chủ nghĩa Hayek (hệ tư tưởng kinh tế đề cao thị trường không điều tiết và thu hẹp phúc lợi nhà nước)	MODEL_TRANSLATED	
+6d3_sense:f8ff66e5701ba885	[Cần rà soát nguồn] Tạp chất gây đục trong bia hoặc rượu vang (haze — nghĩa sản xuất bia rượu lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_brewing_winemaking_sense
+6d3_sense:acd8ca914734f25a	[Cần rà soát nguồn] Đường lò đào xuyên thân than hoặc vỉa quặng (heading — nghĩa khai mỏ lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_mining_sense
+6d3_sense:4b5c7e69c23f14aa	[Cần rà soát nguồn] Phần mép vải nhún nhô ra phía trên đường chỉ may (heading — nghĩa may mặc lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_textile_sewing_sense
+6d3_sense:2680d68d2b03fbe4	[Cần rà soát nguồn] Đầu viên đá hoặc gạch quay lộ ra mặt tường (heading — nghĩa xây dựng nề gạch lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_masonry_construction_sense
+6d3_sense:41cbcce7a0841db9	[Cần rà soát nguồn] Nhồi đá hộc vào lõi tường xây hoặc đê chắn sóng (heart — nghĩa xây dựng nề gạch lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_masonry_construction_sense
+6d3_sense:092ddf7d2ac60532	[Cần rà soát nguồn] Cuộn búp lá chặt ở lõi cây rau cải bắp hoặc xà lách (heart — nghĩa thực vật trồng trọt lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_botany_horticulture_sense
+6d3_sense:045649ca38e4dacd	[Cần rà soát nguồn] Máy bay hạng nặng nhiều động cơ (heavy — nghĩa hàng không lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_aviation_aircraft_sense
+6d3_sense:62845be0be56d822	Đơn vị khoái lạc hoặc thỏa dụng (đơn vị lý thuyết dùng để cân đo mức độ hạnh phúc trong kinh tế học phúc lợi)	MODEL_TRANSLATED	
+6d3_sense:759d1363ff62e725	[Cần rà soát nguồn] Cạnh ngắn của vết cắt vát góc (heel — nghĩa gia công cơ khí lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_machining_carpentry_sense
+6d3_sense:08a49fc132a05394	[Cần rà soát nguồn] Gấu áo hoặc mép vải gập khâu chống tưa sợi (hem — nghĩa may mặc lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_textile_garment_sense
+6d3_sense:30a28876a7ff19e1	Thuộc hoặc liên quan đến nhà kinh tế học Anh John Hicks	MODEL_TRANSLATED	
+6d3_sense:309c3867ec59e09a	Khách hàng ký gửi tạm thời (người được đại diện môi giới làm việc tạm thời trước khi ký hợp đồng chính thức với công ty quản lý)	MODEL_TRANSLATED	
+6d3_sense:f9c299c8656c2a4e	Gộp lô vận đơn (việc ghép hai hay nhiều phần hàng từ các điểm xuất phát khác nhau thành một lô vận chuyển chung theo một vận đơn)	MODEL_TRANSLATED	
+6d3_sense:3237f8f513174c88	[Cần rà soát nguồn] Vùng không phận dành cho máy bay bay chờ hạ cánh (hold — nghĩa không lưu hàng không lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_aviation_airspace_sense
+6d3_sense:65bd24c5eaa50bc0	Hợp đồng giữ chân độc quyền (thỏa thuận giữa hãng truyền thông và nghệ sĩ, biên kịch hoặc nhà sản xuất để giữ quyền hợp tác độc quyền trong một kỳ hạn trả thù lao)	MODEL_TRANSLATED	
+6d3_sense:496d9f2dce4d2da0	[Cần rà soát nguồn] Quỹ đạo bay chờ hạ cánh của máy bay (holding pattern — nghĩa hàng không lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_aviation_flight_sense
+6d3_sense:10d7ac11ca306647	Cách tiếp cận toàn diện (phương pháp tính đến mọi yếu tố liên quan nhằm đạt kết quả tối ưu)	MODEL_TRANSLATED	
+6d3_sense:956e2000548face0	Hiệu ứng thị trường nội địa (giả thuyết các ngành công nghiệp tập trung ở thị trường lớn nơi doanh số nội địa cao dẫn tới xuất khẩu mạnh)	MODEL_TRANSLATED	
+6d3_sense:e024d699ae89c8b9	Con người có đi có lại (khái niệm trong kinh tế học hành vi coi con người là chủ thể hợp tác có động lực cải thiện môi trường chung)	MODEL_TRANSLATED	
+6d3_sense:ab56af77af063919	Hiện tượng hội tụ thu nhập vốn và lao động (tình trạng cùng một nhóm người vừa giàu có về thu nhập từ vốn vừa cao về thu nhập từ lao động)	MODEL_TRANSLATED	
+6d3_sense:b0cc950ee5b921e5	Đồng vị (thuộc hàm thỏa dụng hoặc sản xuất mà tỷ lệ hàng hóa cầu chỉ phụ thuộc vào tỷ lệ giá của chúng)	MODEL_TRANSLATED	
+6d3_sense:9da1794c32b091ae	[Cần rà soát nguồn] Vật có cấu trúc lỗ tổ ong với tham chiếu chéo nội bộ (honeycomb — lệch miền và phụ thuộc tham chiếu nghĩa khác)	HUMAN_REVIEW_REQUIRED	off_domain_general_material_shape_with_internal_ref
+6d3_sense:5afa4de522c1e98f	[Cần rà soát nguồn] Thửa ruộng gieo trồng hai năm liên tiếp (hook — nghĩa nông nghiệp trồng trọt lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_agriculture_farming_sense
+6d3_sense:2289834a535f0cca	Chỉ số Hoover (thước đo bất bình đẳng kinh tế bằng tỷ lệ tổng thu nhập cộng đồng cần tái phân phối để đạt bình đẳng tuyệt đối)	MODEL_TRANSLATED	
+6d3_sense:f14b0a596b826609	Thuộc hoặc liên quan đến chính trị hay kinh tế học dưới thời Herbert Hoover	MODEL_TRANSLATED	
+6d3_sense:2092f2c9f6d668d0	Theo chiều ngang (liên quan đến các thị trường ngang hàng cùng cấp chuỗi giá trị)	MODEL_TRANSLATED	
+6d3_sense:b6797e8e75c157a1	Phát triển con người (quá trình mở rộng sự phong phú của đời sống con người thay vì chỉ tăng trưởng quy mô nền kinh tế)	MODEL_TRANSLATED	
+6d3_sense:8f3113c92699c69a	[Cần rà soát nguồn] Đẩy xe vận chuyển than trong hầm mỏ (hurry — nghĩa khai mỏ lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_mining_sense
+6d3_sense:3fb04eeb4b44f042	Thuộc hoặc liên quan đến nhà kinh tế học và toán học Leonid Hurwicz	MODEL_TRANSLATED	
+6d3_sense:cc2a6d6be6e3d0e9	[Cần rà soát nguồn] Đống bó lúa mì nhỏ trên đồng (hut — nghĩa nông nghiệp lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_agriculture_grain_sense
+6d3_sense:901994517438903e	[Cần rà soát nguồn] Xếp các bó lúa mì thành đống (hut — nghĩa nông nghiệp lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_agriculture_grain_sense
+6d3_sense:733498272fbe707a	[Cần rà soát nguồn] Hộp rây bột mì trong cối xay (hutch — nghĩa kỹ thuật xay xát lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_milling_equipment_sense
+6d3_sense:81366a7d3ced9144	[Cần rà soát nguồn] Xe goòng bánh thấp chở than trong hầm mỏ (hutch — nghĩa khai mỏ lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_mining_sense
+6d3_sense:eba15975400ab095	[Cần rà soát nguồn] Máng sàng rửa tuyển quặng mỏ (hutch — nghĩa tuyển khoáng lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_mining_ore_dressing_sense
+6d3_sense:04d2df49848ec27f	[Cần rà soát nguồn] Rửa tuyển quặng bằng hộp hoặc sàng rung (hutch — nghĩa tuyển khoáng lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_mining_ore_dressing_sense
+6d3_sense:68442b3eaeca2401	Sản phẩm hoặc giải pháp lai ghép (kết hợp ưu điểm của nhiều công cụ hay công nghệ tách biệt trước đây)	MODEL_TRANSLATED	
+6d3_sense:797017e4129f4de0	Sự thổi phồng quảng bá (hoạt động tuyên truyền hoặc quảng cáo phóng đại quá mức)	MODEL_TRANSLATED	
+6d3_sense:61e202f2aedfb3c2	Siêu cạnh tranh (trạng thái cạnh tranh gay gắt ở cường độ cực cao giữa các doanh nghiệp)	MODEL_TRANSLATED	
+6d3_sense:b6d700a16c964ea1	Gây siêu lạm phát (đẩy nền kinh tế hoặc giá cả vào trạng thái siêu lạm phát)	MODEL_TRANSLATED	
+6d3_sense:f5704bc15ca252be	Mang tính siêu lạm phát (có mức độ lạm phát cực kỳ cao)	MODEL_TRANSLATED	
+6d3_sense:56ee78bcb20487c8	Siêu kích thích giác quan (cung cấp trải nghiệm thị giác, xúc giác hoặc vật lý cường độ cao trong không gian bán lẻ)	MODEL_TRANSLATED	
+6d3_sense:c1ce55530b0cde4f	Siêu kích thích giác quan (cung cấp trải nghiệm thị giác, xúc giác hoặc vật lý cường độ cao trong không gian bán lẻ)	MODEL_TRANSLATED	
+6d3_sense:aa8009e73fea7448	Phi tự do (không tuân theo chủ nghĩa tự do hoặc chủ nghĩa tân tự do trong chính sách kinh tế)	MODEL_TRANSLATED	
+6d3_sense:4d4252ff3c1de40d	Tình trạng kém thanh khoản (khó chuyển đổi tài sản thành tiền mặt hoặc khó bán tài sản nhanh chóng)	MODEL_TRANSLATED	
+6d3_sense:fbff5c902de403b3	Khoản trợ cấp bù đắp tác động tài khóa (ngân sách chính phủ hỗ trợ khu học chánh bị hụt thu thuế tài sản do có đất liên bang miễn thuế)	MODEL_TRANSLATED	
+6d3_sense:871250ba27762197	Khu vực đủ điều kiện nhận trợ cấp bù đắp tác động tài khóa	MODEL_TRANSLATED	
+6d3_sense:4a5715e3be9656bd	Chịu tác động hụt thu ngân sách địa phương do sự hiện diện của tài sản liên bang nên đủ điều kiện nhận trợ cấp bù đắp	MODEL_TRANSLATED	
+6d3_sense:bda559d65824436e	Thuế điều tiết nhập khẩu (khoản thuế đánh lên hàng nhập khẩu để nâng giá lên ngang bằng mức giá thị trường nội địa)	MODEL_TRANSLATED	
+6d3_sense:d8f4cc1cd7965db8	Chuyển giao hoặc truyền đạt	MODEL_TRANSLATED	
+6d3_sense:9e026b26e9458a20	Đào tạo tại chức (khóa đào tạo được chi trả và tổ chức ngay trong thời gian người lao động đang làm việc)	MODEL_TRANSLATED	
+6d3_sense:a5c0454a10649204	Mất khả năng lao động (tình trạng khuyết tật hoặc suy giảm sức lao động do tai nạn nghề nghiệp hay bệnh nghề nghiệp)	MODEL_TRANSLATED	
+6d3_sense:240dc2a5db5a1066	Việc tạo động lực khuyến khích (quá trình thiết kế hoặc áp dụng cơ chế khuyến khích kinh tế)	MODEL_TRANSLATED	
+6d3_sense:e51dacb3411634ac	Khuyến khích, tạo động lực cho một hành động hoặc kết quả	MODEL_TRANSLATED	
+6d3_sense:97c045e359372a03	Tạo động lực khuyến khích cho đối tượng thực hiện hành vi mong muốn	MODEL_TRANSLATED	
+6d3_sense:dacfca885b6423e3	Thu nhập, dòng tiền chảy vào một quỹ, tài khoản hoặc hợp đồng	MODEL_TRANSLATED	
+6d3_sense:203640ca3f4fb915	[Cần rà soát nguồn] Ghi chú hướng dẫn dùng thuật ngữ EuroVoc thay cho định nghĩa thu nhập cá nhân hoặc doanh nghiệp (income)	HUMAN_REVIEW_REQUIRED	eurovoc_usage_note_not_definition
+6d3_sense:cbf1c7095af45b7c	Nhóm thu nhập (nhóm dân cư có mức thu nhập nằm trong một khoảng xác định)	MODEL_TRANSLATED	
+6d3_sense:97bceb7e0cf38026	Co giãn theo thu nhập (hàng hóa hoặc dịch vụ có cầu tiêu dùng tăng tương ứng khi thu nhập khả dụng tăng)	MODEL_TRANSLATED	
+6d3_sense:0ba5e78730cb98b6	Các điều kiện thương mại quốc tế (Incoterms; bộ quy tắc chuẩn hóa do Phòng Thương mại Quốc tế ban hành)	MODEL_TRANSLATED	
+6d3_sense:fce8e965b2a9fab8	[Cần rà soát nguồn] Mũi tăng mũi đan trong đan len thủ công (increase — nghĩa đan lát lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_knitting_craft_sense
+6d3_sense:ea06a7f3ead52cf2	Chỉ số (một con số tổng hợp tính từ tập hợp giá cả hoặc sản lượng để theo dõi biến động kinh tế)	MODEL_TRANSLATED	
+6d3_sense:bdfc63f0d3ff9c9f	Chỉ số hóa (điều chỉnh theo chỉ số giá để chuẩn hóa và loại trừ tác động của lạm phát nhằm giữ giá trị thực)	MODEL_TRANSLATED	
+6d3_sense:9a47809bebc3f4d1	Chỉ báo kinh tế (thước đo như tỷ lệ thất nghiệp dùng để theo dõi và dự báo xu hướng kinh tế)	MODEL_TRANSLATED	
+6d3_sense:bf2bbf687a930fb0	Chủ nghĩa vô chính phủ cá nhân (trào lưu đề cao ý chí và quyền cá nhân hơn xã hội và thiết chế bên ngoài)	MODEL_TRANSLATED	
+6d3_sense:6f007dedf01b7e1d	Người theo chủ nghĩa vô chính phủ cá nhân	MODEL_TRANSLATED	
+6d3_sense:7dfc52b3fd1bef9a	Yếu tố hấp dẫn điều hướng tàu hàng (việc đưa một cảng vào hải trình vì khối lượng hàng hóa chào tại đó đủ bù đắp chi phí định tuyến)	MODEL_TRANSLATED	
+6d3_sense:a532c8c020bb1079	Hội nhập công nghiệp (cơ chế bảo đảm các ngành công nghiệp giữa các quốc gia bổ trợ lẫn nhau nhằm đạt hội nhập kinh tế)	MODEL_TRANSLATED	
+6d3_sense:e69a0c0c440ae1bc	Ngành công nghiệp (khu vực của nền kinh tế bao gồm các doanh nghiệp sản xuất quy mô lớn)	MODEL_TRANSLATED	
+6d3_sense:f085b0781e752630	Không co giãn (ít hoặc không nhạy cảm trước sự thay đổi của giá cả)	MODEL_TRANSLATED	
+6d3_sense:6bf4a29399a3935a	Tính không co giãn (mức độ ít nhạy cảm của một đại lượng kinh tế trước biến động của đại lượng khác)	MODEL_TRANSLATED	
+6d3_sense:455108fe2699df7b	Bị thổi phồng hoặc ở mức chi phí, giá cả cao hơn thực tế	MODEL_TRANSLATED	
+6d3_sense:5e1d8380aa22a6c1	Tác nhân gây lạm phát (nguyên nhân làm gia tăng lạm phát)	MODEL_TRANSLATED	
+6d3_sense:c34e802393216489	Người theo chủ nghĩa vô chính phủ thông tin (người phản đối quyền sở hữu trí tuệ và bản quyền)	MODEL_TRANSLATED	
+6d3_sense:8cbd10a46d04f6dd	Người ủng hộ tài nguyên chung trong thông tin và truyền thông	MODEL_TRANSLATED	
+6d3_sense:4bf68ddde80014b0	[Cần rà soát nguồn] Hút dị vật hoặc chất lỏng vào cửa hút động cơ máy bay (ingest — nghĩa kỹ thuật hàng không lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_aviation_engine_sense
+6d3_sense:95dd126f8e441eef	Khuyết tật nội tại (đặc tính tự nhiên dễ hư hỏng của hàng hóa làm giảm khả năng bảo quản, bảo hiểm hoặc vận chuyển và giới hạn trách nhiệm bồi thường)	MODEL_TRANSLATED	
+6d3_sense:837242c4a1a01ebc	[Cần rà soát nguồn] Cửa lò trung gian mở ngang thân giếng mỏ (inset — nghĩa khai mỏ lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_mining_sense
+6d3_sense:f5090cc368136dea	Tính khả tích của hàm cầu (khả năng khôi phục hàm sở thích từ hàm cầu Walras trong kinh tế vi mô)	MODEL_TRANSLATED	
+6d3_sense:032c46a3f4c223c4	Vốn trí tuệ (tổng thể nguồn lực tri thức, kỹ năng nhân sự, sở hữu trí tuệ và sự hài lòng khách hàng của doanh nghiệp)	MODEL_TRANSLATED	
+6d3_sense:337b764e6bcd1d0d	Chuyên sâu, tăng cường mức độ tập trung	MODEL_TRANSLATED	
+6d3_sense:2ccdd9688a854c35	Chuyên sâu, tăng cường mức độ tập trung	MODEL_TRANSLATED	
+6d3_sense:00ccdfe50d0ba12c	Chính sách can thiệp (sự can thiệp của Nhà nước vào một số lĩnh vực kinh tế hoặc xã hội nhất định)	MODEL_TRANSLATED	
+6d3_sense:c2af7e9f7144b3c5	Nhà khởi nghiệp nội bộ (nhân sự được giao làm việc độc lập trong doanh nghiệp để đổi mới và đa dạng hóa kinh doanh)	MODEL_TRANSLATED	
+6d3_sense:fe33c3b116c6bc4b	Tinh thần khởi nghiệp nội bộ (thực hành vận dụng tư duy và phương pháp khởi nghiệp ngay trong một doanh nghiệp sẵn có)	MODEL_TRANSLATED	
+6d3_sense:b79cff3fc97cabd0	Lao động hướng nội (lao động thực hiện để rèn luyện thể chất, tinh thần, mục đích tôn giáo hoặc giải tỏa tâm lý)	MODEL_TRANSLATED	
+6d3_sense:9c92c8b5669c06e3	Xuất khẩu vô hình (hàng hóa xuất khẩu phi vật chất như dịch vụ tư vấn chuyên môn hoặc bảo lãnh bảo hiểm)	MODEL_TRANSLATED	
+6d3_sense:212fd91d260d61d8	Sự nội quyển hoặc tăng trưởng không đột phá (tình trạng ngừng phát triển dù cạnh tranh nội bộ khốc liệt gia tăng)	MODEL_TRANSLATED	
+6d3_sense:7ca3ee22f65e9b5b	Gia công chế xuất nhập khẩu (chế biến hàng nhập khẩu được miễn thuế với điều kiện thành phẩm được tái xuất khẩu)	MODEL_TRANSLATED	
+6d3_sense:3579197d68dc8747	[Cần rà soát nguồn] Khe chắn tạo bộ cộng hưởng trong ống dẫn sóng cao tần (iris — nghĩa vật lý vi ba lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_rf_physics_engineering_sense
+6d3_sense:d9df25fbf6f06db1	Tam giác sắt quản lý dự án (mô hình ba ràng buộc cốt lõi tác động đến dự án gồm phạm vi, thời gian và chi phí)	MODEL_TRANSLATED	
+6d3_sense:6f74aca6af4540c0	Đường đẳng phí vận tải tổng hợp (đường nối các điểm có cùng tổng chi phí vận chuyển trên bản đồ vị trí công nghiệp)	MODEL_TRANSLATED	
+6d3_sense:54774b416d488bc0	Đường đẳng lượng (đường nối các tổ hợp đầu vào tạo ra cùng một mức sản lượng kinh tế trên đồ thị)	MODEL_TRANSLATED	
+6d3_sense:96980a0010fffd97	Đường đẳng cước sản phẩm (đường nối các điểm trên bản đồ có cùng chi phí vận chuyển đối với một sản phẩm cụ thể)	MODEL_TRANSLATED	
+6d3_sense:30bd37cba0788e17	[Cần rà soát nguồn] Vải lót satin dệt chéo kiểu Ý (Italian — nghĩa dệt may lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_textile_fabric_sense
+6d3_sense:a8e5087dfcea34dc	[Cần rà soát nguồn] Kích nâng cơ khí dùng để nâng vật nặng (jack — nghĩa dụng cụ cơ khí lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_mechanical_lifting_tool_sense
+6d3_sense:932b2f7d0beef5e9	Lợi ích hiện tại (sự sẵn có của nguồn lực tại thời điểm hiện nay trong bài toán lựa chọn liên thời gian)	MODEL_TRANSLATED	
+6d3_sense:4a42c8d4a1136605	Lợi ích tương lai (sự sẵn có của nguồn lực tại thời điểm tương lai trong bài toán lựa chọn liên thời gian)	MODEL_TRANSLATED	
+6d3_sense:588ad33c37ce3e72	Nghịch lý Jevons (mệnh đề cho rằng tiến bộ công nghệ tăng hiệu suất sử dụng tài nguyên lại thường làm tăng tổng mức tiêu thụ tài nguyên đó)	MODEL_TRANSLATED	
+6d3_sense:bc337dbf0afa794c	[Cần rà soát nguồn] Chu kỳ dòng điện xoay chiều 1/60 hoặc 1/50 giây (jiffy — nghĩa kỹ thuật điện lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_electrical_engineering_sense
+6d3_sense:01c8591028cd8531	[Cần rà soát nguồn] Máy lắng rung tuyển quặng khoáng sản (jig — nghĩa tuyển khoáng lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_mining_ore_dressing_sense
+6d3_sense:f8e621dba43b0c59	[Cần rà soát nguồn] Sàng phân loại quặng bằng máy lắng (jig — nghĩa tuyển khoáng lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_mining_ore_dressing_sense
+6d3_sense:f15f7297d445a4ba	[Cần rà soát nguồn] Sàng phân loại dùng trong tuyển tách quặng (jigger — nghĩa tuyển khoáng lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_mining_ore_dressing_sense
+6d3_sense:b7024dc190d7ecb8	[Cần rà soát nguồn] Thợ mỏ vận hành sàng tuyển quặng (jigger — nghĩa khai mỏ lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_mining_sense
+6d3_sense:203eac93e4e35aa1	[Cần rà soát nguồn] Máy nhuộm vải cuộn đảo chiều trong xưởng dệt (jigger — nghĩa nhuộm dệt lệch miền trong business_administration)	HUMAN_REVIEW_REQUIRED	off_domain_textile_dyeing_sense
+6d3_sense:d3ab6a671c68bbab	Tính dịch chuyển nghề nghiệp (khả năng người lao động thay đổi vị trí, cấp bậc trong nghề hoặc chuyển sang nghề khác)	MODEL_TRANSLATED	
+6d3_sense:0f2895f2f836444c	Sự ổn định việc làm (mức độ bảo đảm duy trì việc làm lâu dài theo hợp đồng lao động)	MODEL_TRANSLATED	

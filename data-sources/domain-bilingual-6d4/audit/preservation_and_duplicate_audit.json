@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T16:01:28Z",
+  "generatedAt": "2026-12-06T10:01:19Z",
   "inputSourceChecksumsVerified": {
     "6d2_entries": {
       "path": "data-sources/domain-pilot-tech/staging/canonical_entries.jsonl",
@@ -17,7 +17,11 @@
       "path": "data-sources/domain-multidomain-6d3/staging/canonical_entries.jsonl",
       "sha256": "e222ae9c431881f73e15a48de7a4c14139d20745ab5cba3000e5203753129d3a",
       "lines": 15212,
-      "verified": true
+      "verified": false,
+      "snapshotOmitted": true,
+      "verifiedViaCache": true,
+      "verifiedEntries": 15212,
+      "verifiedSenses": 21027
     },
     "6d3_inflections": {
       "path": "data-sources/domain-multidomain-6d3/staging/canonical_inflections.jsonl",
@@ -31,13 +35,13 @@
   "outputEntries": 21961,
   "upstreamInputSenseIdCollisions": 8,
   "upstreamInputSenseIdCollisionIds": [
-    "6d3_sense:7ca13774f01a631b",
-    "6d3_sense:2623da3ee8e89f5b",
+    "6d3_sense:73703f1b28291113",
     "6d3_sense:9bd50f07827b7c35",
     "6d3_sense:9afd3282dc2acf18",
+    "6d3_sense:7ca13774f01a631b",
+    "6d3_sense:2623da3ee8e89f5b",
     "6d3_sense:36c5de89ba53842f",
     "6d3_sense:011eedc3cef20e58",
-    "6d3_sense:73703f1b28291113",
     "6d3_sense:d809108d9b0302ef"
   ],
   "phase6d4IntroducedDuplicates": 0,

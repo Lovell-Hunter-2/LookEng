@@ -1,0 +1,422 @@
+sense_id	meaningVi	translationStatus	note
+6d3_sense:e8ba4377bcc564dc	bất động sản thừa kế (tài sản chuyển cho người thừa kế của người đã khuất, phân biệt với động sản giao cho người quản lý di sản)	MODEL_TRANSLATED	
+6d3_sense:b60da2210bbbd42a	người hợp lý chuẩn mực trong pháp luật (hình mẫu nhân vật giả định đại diện cho công dân trung bình nhằm đánh giá hành vi bất cẩn hay mức độ thận trọng thông thường)	MODEL_TRANSLATED	
+6d3_sense:41227a92cf6089bd	bản lập luận phán quyết bằng văn bản (quyết định hoặc phán quyết thành văn do thẩm phán hoặc người ra quyết định ban hành)	MODEL_TRANSLATED	
+6d3_sense:48240828ce986983	bản bào chữa phản bác chứng cứ (lời biện hộ của bị đơn nhằm bác bỏ chứng cứ do nguyên đơn hoặc bên công tố đưa ra)	MODEL_TRANSLATED	
+6d3_sense:d523ed55c8bfc778	thẩm phán nghỉ hưu được triệu hồi tái nhiệm có thời hạn (thẩm phán sơ thẩm, phá sản hoặc tòa khiếu kiện liên bang đã hưu quay lại công tác theo nhiệm kỳ giới hạn)	MODEL_TRANSLATED	
+6d3_sense:ca90bb178e1ca1e2	tiêu thụ hoặc nhận giữ tài sản biết rõ là do trộm cắp (hành vi nhận tài sản phạm pháp)	MODEL_TRANSLATED	
+6d3_sense:c0cf9f52163cd88e	kháng cáo lên hội đồng cấp cao Tòa Thượng thẩm Scotland (đưa đơn kháng cáo phán quyết của thẩm phán sơ thẩm lên tòa nội viện)	MODEL_TRANSLATED	
+6d3_sense:ee80c871b1a8327c	người không quốc tịch được công nhận cư trú hợp pháp (cá nhân không mang quốc tịch nước sở tại hay nước khác nhưng có liên kết pháp lý hưởng một số quyền và nghĩa vụ công dân)	MODEL_TRANSLATED	
+6d3_sense:84063b8279f52109	sự công nhận quốc gia trong công pháp quốc tế (hành vi một hay nhiều quốc gia hoặc tổ chức quốc tế tuyên bố hay ngầm thừa nhận một thực thể chính trị là quốc gia có đầy đủ quyền và nghĩa vụ)	MODEL_TRANSLATED	
+6d3_sense:847bec21a4d791ef	khuyến nghị không bắt buộc của Liên minh châu Âu (văn bản do Ủy ban, Hội đồng EU hoặc Ngân hàng Trung ương châu Âu ban hành gợi ý cách ứng xử mà không áp đặt nghĩa vụ pháp lý)	MODEL_TRANSLATED	
+6d3_sense:2e52550395c932dd	kháng biện đối trừ nợ phản tố (lập luận trong vụ đòi nợ khi nguyên đơn phản bác yêu cầu khấu trừ bù trừ nghĩa vụ của bị đơn)	MODEL_TRANSLATED	
+6d3_sense:afbb24f221f21982	hồ sơ chính thức của vụ án tại tòa (bản ghi nhận chính thức toàn bộ tiến trình tố tụng gồm đơn từ, chứng cứ và vật chứng nộp trong vụ kiện)	MODEL_TRANSLATED	
+6d3_sense:173de9ca7223b6fb	đăng bạ công khai xác lập giá trị pháp lý (ghi vào sổ công chứng hoặc hồ sơ công chính thức để tạo hiệu lực pháp luật)	MODEL_TRANSLATED	
+6d3_sense:23161255c53ba3f4	khấu giữ lại một phần khoản tiền phải trả một cách hợp pháp (giữ lại phần tiền tương ứng để giảm khoản nợ hoặc trừ bớt tiền bồi thường thiệt hại)	MODEL_TRANSLATED	
+6d3_sense:cff2a78e4e9b3162	thắng kiện và giành phán quyết có lợi (đạt được bản án thuận lợi trong vụ kiện tụng)	MODEL_TRANSLATED	
+6d3_sense:d85dcdb392736a86	đòi được tiền bồi thường hoặc khắc phục thiệt hại qua tố tụng (thu hồi khoản bồi hoàn theo trình tự pháp lý chính thức)	MODEL_TRANSLATED	
+6d3_sense:4b263a6a961aabab	phán quyết cho phép thu hồi nợ hoặc án phí (bản án trao quyền đòi lại các khoản nợ hay chi phí tố tụng)	MODEL_TRANSLATED	
+6d3_sense:40f7207d9a66912c	bác bỏ hoặc từ chối thẩm quyền xét xử (khước từ hoặc phủ nhận thẩm quyền, tư cách thẩm phán hay phán quyết của tòa)	MODEL_TRANSLATED	
+6d3_sense:3b30fa923a063523	bôi đen che giấu thông tin được pháp luật bảo vệ (che các đoạn văn bản mật trong tài liệu cung cấp cho luật sư đối phương khi giao nộp chứng cứ)	MODEL_TRANSLATED	
+6d3_sense:8a69574d0e9968c6	quyền chuộc lại tài sản bảo đảm trong thủ tục phá sản Chương 7 (cơ chế con nợ trả cho chủ nợ có bảo đảm đúng giá trị tài sản để xóa quyền cầm giữ và giữ lại tài sản)	MODEL_TRANSLATED	
+6d3_sense:44de86e0a5c293b7	lập thành văn bản quy phạm hoặc hợp đồng (chuyển nội dung thỏa thuận sang hình thức văn bản, thường gặp trong cụm "reduce to writing")	MODEL_TRANSLATED	
+6d3_sense:cb0b4a278b5ac275	nội dung dư thừa không cần thiết trong đơn kiện (chi tiết thừa thãi đưa vào bản trình bày tố tụng mà tòa có thể loại bỏ không ảnh hưởng hiệu lực phần còn lại)	MODEL_TRANSLATED	
+6d3_sense:3b6a79f0ca66ae43	biện pháp cải chính văn bản hợp đồng theo lẽ công bằng (việc tòa án sửa đổi văn tự để phản ánh đúng ý chí ban đầu của các bên)	MODEL_TRANSLATED	
+6d3_sense:8339e4851697f197	hành vi từ chối bán hàng hóa hoặc cung ứng dịch vụ (hành động của nhà sản xuất hay nhà phân phối từ chối giao dịch với bên mua)	MODEL_TRANSLATED	
+6d3_sense:3b47bb7f7dfc4489	tự nguyện chuyển giao đăng ký giữ hộ tài sản (ký chuyển quyền sở hữu toàn phần sang đồng sở hữu một phần để bảo quản an toàn)	MODEL_TRANSLATED	
+6d3_sense:0978bfbf741a2516	cán bộ hộ tịch hoặc lưu trữ sổ sách công chứng (viên chức phụ trách giữ và ghi chép hồ sơ đăng ký chính thức)	MODEL_TRANSLATED	
+6d3_sense:ec3f0b7e2799c0a0	bằng sáng chế đăng ký không cần thẩm định nội dung (loại bằng độc quyền có hiệu lực dù chưa kiểm tra đầy đủ điều kiện thực chất như tính mới)	MODEL_TRANSLATED	
+6d3_sense:eab090b69b603036	quyền quay lại tài sản thuê hoặc bất động sản cũ (quyền pháp lý của một người như bên thuê được trở lại bất động sản)	MODEL_TRANSLATED	
+6d3_sense:aed91f676fb266b3	quy định lập quy do nhánh hành pháp ban hành (văn bản quy phạm do cơ quan hành pháp ban hành theo ủy quyền của đạo luật lập pháp)	MODEL_TRANSLATED	
+6d3_sense:01ea3efdd87bf327	quy chế lập pháp có hiệu lực thi hành trực tiếp (văn bản quy phạm tự động có hiệu lực mà không cần các quốc gia thành viên ban hành luật nội địa hóa)	MODEL_TRANSLATED	
+6d3_sense:acb66f4bf9f04c12	văn bản quy phạm chung do cơ quan ngoài nghị viện ban hành (quy định có hiệu lực phổ quát không xuất phát từ cơ quan lập pháp)	MODEL_TRANSLATED	
+6d3_sense:f8314f83d73ecfcb	quy định bắt buộc chung của Liên minh châu Âu (văn bản pháp quy EU có hiệu lực ràng buộc toàn bộ và áp dụng trực tiếp tại mọi quốc gia thành viên)	MODEL_TRANSLATED	
+6d3_sense:410531a28239fe99	cải tạo giáo dục tái hòa nhập cộng đồng (trang bị lại đào tạo và kỹ năng cần thiết cho người từng phạm tội để tái hòa nhập xã hội)	MODEL_TRANSLATED	
+6d3_sense:4fcf84bf3202aacd	khôi phục yêu cầu bảo hộ sáng chế đã rút trước đó (đưa lại yêu cầu bảo hộ từng rút theo quy định giới hạn phạm vi đơn sau khi đơn sáng chế được chấp thuận)	MODEL_TRANSLATED	
+6d3_sense:bb6272c315002cfd	nộp bản đối đáp lại bản phản hồi của nguyên đơn (phản hồi của bị đơn đối với bản đối chứng trong tố tụng)	MODEL_TRANSLATED	
+6d3_sense:fb6e53fd479f0a9e	thủ tục phục hồi yêu cầu bảo hộ sáng chế bị tách rút (việc đưa trở lại các yêu cầu bảo hộ từng rút theo yêu cầu giới hạn sau khi đơn được duyệt cấp bằng)	MODEL_TRANSLATED	
+6d3_sense:0fba4c92969404cc	bản đối đáp của bị đơn trước bản phản hồi tố tụng của nguyên đơn (lời đáp trả thứ hai của bị đơn trong trao đổi bản khai)	MODEL_TRANSLATED	
+6d3_sense:895a1b3f2fcac46a	quyền liên quan đến quyền tác giả (quyền sở hữu trí tuệ gắn với tác phẩm sáng tạo nhưng không thuộc trực tiếp tác giả gốc như quyền người biểu diễn hay nhà sản xuất)	MODEL_TRANSLATED	
+6d3_sense:120b6f29d6ef9a31	văn bản miễn trừ hoặc từ bỏ quyền khiếu nại nợ (hành vi từ bỏ một quyền yêu sách đặc biệt là khoản nợ)	MODEL_TRANSLATED	
+6d3_sense:9db0040040ee0bab	tính liên quan và đủ giá trị chứng minh trước pháp luật (mức độ thích đáng của lời khai hay chứng cứ để có trọng lượng pháp lý)	MODEL_TRANSLATED	
+6d3_sense:838cc78305e068c2	biện pháp khắc phục hoặc bồi hoàn theo lệnh tòa (khoản bồi thường, hỗ trợ hoặc bảo vệ do tòa án phán quyết)	MODEL_TRANSLATED	
+6d3_sense:d0bcd95db8c410b7	miễn trừ nghĩa vụ pháp lý hoặc xóa nợ cho ai đó (giải thoát một người khỏi trách nhiệm nợ nần hay ràng buộc luật định)	MODEL_TRANSLATED	
+6d3_sense:dfdd44eec9a3ef0a	người còn nợ số dư tồn đọng (bên vẫn còn nghĩa vụ thanh toán phần tiền chưa trả hết)	MODEL_TRANSLATED	
+6d3_sense:aed18f4e912fca15	quyền hưởng di sản kế tiếp sau khi quyền hưởng dụng trước chấm dứt (tài sản tương lai chỉ chuyển vào tay người thừa kế sau khi quyền lợi trước đó theo cùng văn tự kết thúc)	MODEL_TRANSLATED	
+6d3_sense:d61818f14532591d	lệnh trả hồ sơ vụ án về tòa cấp dưới xét xử lại (hành động của tòa phúc thẩm chuyển trả vụ việc cho tòa sơ thẩm tiếp tục giải quyết)	MODEL_TRANSLATED	
+6d3_sense:3d1157135bc53ef0	sự chuyển trả hoặc từ bỏ yêu sách tài sản (việc giao lại hoặc nhượng từ bỏ một quyền đòi hỏi hay tài sản)	MODEL_TRANSLATED	
+6d3_sense:8dcfdfd7e0aa900e	ký chứng thư từ bỏ toàn bộ quyền lợi đối với bất động sản (chuyển nhượng khước từ mọi quyền sở hữu bằng văn bản quitclaim)	MODEL_TRANSLATED	
+6d3_sense:c0f95c9a8086af1a	sự giảm nhẹ khoản nợ, nghĩa vụ hoặc mức phạt (việc giảm bớt số tiền, khối lượng nghĩa vụ hay mức độ chế tài phải chịu)	MODEL_TRANSLATED	
+6d3_sense:05a8827a2c45102e	hành động miễn giảm, hoàn trả hoặc chuyển trả hồ sơ (việc gửi trả lại, tha giảm hay thanh toán chuyển tiền)	MODEL_TRANSLATED	
+6d3_sense:1420fcca90ab3d11	công văn chuyển trả chỉ đạo từ tòa cấp trên xuống tòa cấp dưới (thông báo của tòa án cấp cao gửi xuống tòa án trực thuộc)	MODEL_TRANSLATED	
+6d3_sense:900cc5187b8bc44e	biện pháp cưỡng chế trục xuất đưa người ra khỏi lãnh thổ quốc gia (việc thi hành nghĩa vụ quay về bằng cách áp giải rời khỏi đất nước)	MODEL_TRANSLATED	
+6d3_sense:24f008df4bf4e6a0	sự tuyên đọc phán quyết chính thức (việc công bố bản án hay quyết định của tòa một cách trang trọng)	MODEL_TRANSLATED	
+6d3_sense:8e714d27129b2565	sự dẫn độ hoặc chuyển giao nghi phạm bỏ trốn sang thẩm quyền tài phán khác (việc bàn giao người bị truy nã đã trốn khỏi địa hạt xét xử)	MODEL_TRANSLATED	
+6d3_sense:05d9b98cea4fc9ff	sự từ bỏ đơn phương một quyền đã thụ hưởng (hành vi khước từ quyền lợi mà không chuyển giao quyền đó cho người khác)	MODEL_TRANSLATED	
+6d3_sense:0c2c3da850309cb2	hoàn trả lại khoản tiền đã thu vượt mức (trả lại phần tiền thừa đã nhận)	MODEL_TRANSLATED	
+6d3_sense:c7dd2ca8c001a6eb	vụ kiện đòi hoàn trả động sản bị chiếm giữ trái pháp luật (thủ tục hoặc trát đòi lại tài sản cá nhân bị thu giữ sai luật)	MODEL_TRANSLATED	
+6d3_sense:7cd66cf771656c25	bản phản hồi của nguyên đơn đối với bản tự khai bào chữa của bị đơn (văn bản đáp trả lời khai phản tố trong tố tụng)	MODEL_TRANSLATED	
+6d3_sense:f6496c68dea6c9e1	văn bản trả lời trực tiếp của một bên đương sự đối với bản khai phản hồi (tài liệu phản bác gửi lại bản trình bày của phía đối phương)	MODEL_TRANSLATED	
+6d3_sense:e685dd162a129e8a	tập san tuyển tập án lệ của một địa hạt pháp lý (sách đóng tập in các bản án và quan điểm pháp lý của tòa án)	MODEL_TRANSLATED	
+6d3_sense:1cd1a7702a242107	thu hồi lại quyền sở hữu tài sản do bên mua chưa thanh toán đủ (lấy lại tài sản trả góp hay bảo đảm khi còn nợ tiền)	MODEL_TRANSLATED	
+6d3_sense:7fe08aff4b7d872c	đoàn luật sư và nhân sự đại diện tranh tụng tại tòa (nhóm luật sư thay mặt thân chủ biện hộ trước tòa)	MODEL_TRANSLATED	
+6d3_sense:afda16dee46e6ea2	các khoản khấu trừ và nghĩa vụ chi trả thường niên gắn với điền trang (tiền thuê đất, niên kim hay phụ cấp trích hàng năm từ đất đai)	MODEL_TRANSLATED	
+6d3_sense:3eed9724a63a7be7	trái ngược hoặc mâu thuẫn xung đột về mặt pháp lý (đối lập không tương thích giữa các điều khoản hay quy định)	MODEL_TRANSLATED	
+6d3_sense:b066d4adbc67fe16	đơn yêu cầu hoặc trưng thu chính thức (văn bản đề nghị hoặc lệnh yêu cầu cung cấp một đối tượng hay quyền lợi)	MODEL_TRANSLATED	
+6d3_sense:cc516372420ee158	lệnh huy động trưng tập lao động bảo đảm dịch vụ tối thiểu (việc điều động nhân viên duy trì vận hành thiết yếu khi xảy ra tranh chấp lao động hoặc đình công)	MODEL_TRANSLATED	
+6d3_sense:29ed136f37a46b88	yêu sách đã được giải quyết bằng bản án có hiệu lực pháp luật (vụ việc đã có phán quyết ở vụ kiện khác nên phải đình chỉ bác bỏ)	MODEL_TRANSLATED	
+6d3_sense:fa5aa8767dafd8af	nguyên tắc sự việc đã xét xử xong không được khởi kiện lại (học thuyết pháp lý cấm đưa vụ việc đã có bản án chung thẩm ra xét xử lại)	MODEL_TRANSLATED	
+6d3_sense:34d0b83e5a2dff4c	tài sản vô chủ chưa thuộc quyền tài phán quốc gia nào (vật hoặc vùng đất chưa có chủ sở hữu nhưng có thể được quốc gia chiếm hữu xác lập chủ quyền)	MODEL_TRANSLATED	
+6d3_sense:1eb6b29e84dedb61	tái phân loại nhóm mục theo danh mục pháp định (thay đổi bảng phân hạng pháp lý áp dụng cho một đối tượng)	MODEL_TRANSLATED	
+6d3_sense:6ad3749a599713fb	sự hủy bỏ hiệu lực hợp đồng đưa về tình trạng ban đầu (việc bãi bỏ thỏa thuận hoặc văn bản pháp quy)	MODEL_TRANSLATED	
+6d3_sense:3ed3821620418d04	hành vi giải thoát trái pháp luật người hoặc tang vật bị giam giữ (việc cưỡng đoạt giải cứu khỏi sự quản thúc hợp pháp)	MODEL_TRANSLATED	
+6d3_sense:aaaaa6b2711656ae	hạ tầng nghiên cứu khoa học và đổi mới sáng tạo (cơ sở vật chất, nguồn lực và dịch vụ dùng chung cho cộng đồng khoa học)	MODEL_TRANSLATED	
+6d3_sense:f88d860160f637bf	tính liêm chính trong nghiên cứu khoa học (thái độ tuân thủ chuẩn mực đạo đức, pháp lý và nghề nghiệp khi tiến hành nghiên cứu)	MODEL_TRANSLATED	
+6d3_sense:dc30562befd2326f	quyền bảo lưu tạm đình chỉ phê chuẩn dự luật của cấp giám sát (thẩm quyền tạm hoãn ban hành đạo luật đã thông qua để chờ cấp cao hơn phê chuẩn)	MODEL_TRANSLATED	
+6d3_sense:1f4217ce10203292	thường trú nhân hợp pháp (người có tư cách cư trú lâu dài hợp pháp tại một quốc gia)	MODEL_TRANSLATED	
+6d3_sense:451c222eefecea34	phần di sản còn dư lại sau khi thanh toán nghĩa vụ (phần tài sản thừa kế còn lại cuối cùng của khối di sản)	MODEL_TRANSLATED	
+6d3_sense:5c3976934ec67da3	tên viết tắt của Đạo luật Thủ tục Thanh toán Bất động sản RESPA (từ cấu tạo từ chữ cái đầu của Real Estate Settlement Procedures Act)	MODEL_TRANSLATED	
+6d3_sense:94e82af842f652ce	lệnh tạm hoãn thi hành án đặc biệt án tử hình (sự ân hoãn tạm dừng chấp hành hình phạt)	MODEL_TRANSLATED	
+6d3_sense:dcee71f54b96c6bf	quyền gia hạn thời hạn trình diện tòa dành cho bồi thẩm đoàn (khoảng thời gian hoãn phiên hầu tòa vượt quá kỳ hạn thông thường)	MODEL_TRANSLATED	
+6d3_sense:1e1fcc81517c2b8e	tuyên bố kết thúc phần tranh tụng trình bày chứng cứ tại tòa (hoàn tất việc bào chữa hay luận tội để chờ tòa ra phán quyết nhưng vẫn sẵn sàng giải đáp)	MODEL_TRANSLATED	
+6d3_sense:c90b811a4f2063bd	quá trình hoàn trả bồi thường khôi phục tổn thất (cơ chế đền bù lại các thiệt hại đã gây ra)	MODEL_TRANSLATED	
+6d3_sense:3a25f750d5b81cf8	hoàn nguyên trở về quyền sở hữu của chủ cũ hoặc người thừa kế (quay lại với chủ sở hữu ban đầu sau khi chấm dứt thời hạn chuyển giao)	MODEL_TRANSLATED	
+6d3_sense:45b196bdd6b83ccb	quyền cầm giữ tài sản để bảo đảm thanh toán nợ (quyền giữ lại khoản nợ hoặc tài sản cho đến khi khoản nợ phải trả được thanh toán đủ)	MODEL_TRANSLATED	
+6d3_sense:4e1f038b4c0086b2	bản trích lục xác nhận quyền kế thừa của người thừa kế (chứng thư từ tòa đại pháp ghi nhận tư cách kế vị tài sản từ tiền nhân)	MODEL_TRANSLATED	
+6d3_sense:337df4a9706c4571	xét xử lại vụ án một lần nữa (tiến hành xét xử tư pháp lần thứ hai đối với cùng vụ việc)	MODEL_TRANSLATED	
+6d3_sense:567606fa38891718	báo cáo hoàn trả trát tòa kèm kết quả tống đạt cho cán bộ có thẩm quyền (việc nộp lại trát lệnh sau khi thực thi)	MODEL_TRANSLATED	
+6d3_sense:c348cdc37b9ee989	phán quyết hủy bỏ quyết định của tòa án cấp dưới (hành động của tòa cấp trên bác bỏ bản án cấp dưới, thường kèm lệnh trả hồ sơ xét xử lại)	MODEL_TRANSLATED	
+6d3_sense:1069ede14d09f9e5	bãi bỏ đạo luật hoặc đảo ngược phán quyết thành kết quả trái ngược (thu hồi quy định hoặc lật ngược quyết định pháp lý)	MODEL_TRANSLATED	
+6d3_sense:3fd5fa23a1b8c5f4	hiện tượng xâm phạm ngược bởi công nghệ đã công bố trước (tình huống tài liệu bộc lộ trước dự báo sáng chế khiến chính tài liệu cũ trở thành hành vi xâm phạm nếu bằng có hiệu lực)	MODEL_TRANSLATED	
+6d3_sense:d8418454e06bf4f0	sự hoàn nguyên quyền sở hữu bất động sản về chủ ban đầu khi hết hạn cấp (việc tài sản trở về tay người chuyển nhượng sau khi hết thời hạn giao quyền)	MODEL_TRANSLATED	
+6d3_sense:94b8c6721710cef5	bất động sản được hoàn nguyên trở về chủ cũ (khối tài sản quay lại quyền sở hữu của bên chuyển nhượng theo quy định)	MODEL_TRANSLATED	
+6d3_sense:a68e557da495f26d	quyền kế tiếp hưởng tài sản hoặc quyền sở hữu hoàn nguyên (quyền hợp pháp nhận lại bất động sản hay quyền lợi khi quyền trước chấm dứt)	MODEL_TRANSLATED	
+6d3_sense:6c00807af37dde67	người nắm quyền hưởng tài sản hoàn nguyên (người có quyền thụ hưởng bất động sản hoặc chức vụ khi quyền nắm giữ trước hết hạn)	MODEL_TRANSLATED	
+6d3_sense:2449f37d3a2f017e	hoàn nguyên quay lại quyền sở hữu của chủ thể ban đầu (trở về quyền nắm giữ của người giao quyền trước đó)	MODEL_TRANSLATED	
+6d3_sense:df646e7bc456baee	thủ tục thẩm tra rà soát tư pháp lại vụ án hoặc sự kiện (việc tòa án xem xét đánh giá lại một phán quyết hay quyết định hành chính)	MODEL_TRANSLATED	
+6d3_sense:f850feae4f7c9974	quyền được tiếp cận biện pháp khắc phục hiệu quả (nguyên tắc chung của luật EU bảo đảm mọi cá nhân bị xâm phạm quyền được khiếu kiện đòi khắc phục trước tòa án quốc gia)	MODEL_TRANSLATED	
+6d3_sense:5bedd632d48eea44	quyền được ngắt kết nối ngoài giờ làm việc (quyền không phải trả lời email, cuộc gọi hay tin nhắn công việc ngoài thời gian làm việc quy định)	MODEL_TRANSLATED	
+6d3_sense:bdcc927cc0c8b1be	quyền bào chữa và tự bảo vệ của bị can bị cáo (toàn bộ đặc quyền pháp lý bảo đảm cho đương sự trình bày lợi ích và bào chữa hiệu quả trong tố tụng)	MODEL_TRANSLATED	
+6d3_sense:fd229ab42c236d37	chủ đất hoặc cư dân ven sông có quyền lợi gắn với dòng nước (cá nhân hay pháp nhân sinh sống hoặc sở hữu đất dọc bờ sông)	MODEL_TRANSLATED	
+6d3_sense:ce0984dbbe60f033	đã chín muồi đủ điều kiện để tòa án thụ lý xét xử (chỉ tranh chấp đã phát triển tới giai đoạn hội đủ yếu tố để tòa xem xét)	MODEL_TRANSLATED	
+6d3_sense:506488dfa15a1bd7	số La Mã dùng phân biệt khi đọc văn bản luật (từ dùng để chỉ rõ chữ số La Mã khác với chữ số Ả Rập trong phát ngôn)	MODEL_TRANSLATED	
+6d3_sense:54da3dbf10501c9b	khoản bồi thường ước tính trước khi hủy giao dịch mua bán hoặc thuê bất động sản (tiền phạt hủy hợp đồng định trước hợp lý đối với bất động sản)	MODEL_TRANSLATED	
+6d3_sense:79516ffbcb2ce0ba	hành vi tụ tập trái phép gây rối trật tự của từ ba người trở lên (tội tập hợp bất hợp pháp đã có bước thực hiện hành vi phạm pháp, nặng hơn tụ tập trái phép nhưng nhẹ hơn bạo loạn)	MODEL_TRANSLATED	
+6d3_sense:877e65d993cea573	quy tắc tố tụng hoặc án lệnh điều chỉnh thủ tục giữa các bên (lệnh của tòa quy định trình tự thực hành tố tụng hoặc giữa các đương sự)	MODEL_TRANSLATED	
+6d3_sense:9d4b851ce53d09c1	phán quyết có điều kiện tạm thời rule nisi (án lệnh có hiệu lực chính thức vào ngày định sẵn trừ phi bên liên quan chứng minh được lý do bác bỏ)	MODEL_TRANSLATED	
+6d3_sense:68c9c46241e827cc	ra phán quyết chính thức về một vấn đề pháp lý (tuyên quyết định với tư cách cơ quan có thẩm quyền)	MODEL_TRANSLATED	
+6d3_sense:263114e30e46117a	đặc quyền xét xử và phạt tiền của lãnh chúa thái ấp cổ (quyền mở tòa xét xử tranh chấp trong lãnh địa, hiện chỉ còn trong cụm cố định "sac and soc")	MODEL_TRANSLATED	
+6d3_sense:c83788d5edd3f7b7	vững chắc khó bị bác bỏ nhờ đủ chứng cứ pháp lý (được chứng cứ hậu thuẫn và khó bị lật ngược khi phúc thẩm, thường dùng ở dạng phủ định unsafe)	MODEL_TRANSLATED	
+6d3_sense:606ea30aa73c243d	cơ chế van an toàn giải tỏa sức ép (bất kỳ cơ chế nào giúp giảm bớt áp lực hoặc căng thẳng về thể chất hay tinh thần)	MODEL_TRANSLATED	
+6d3_sense:7c0e6d35bfa0cac0	đối tượng vừa nêu trên (đại từ pháp lý thay thế cho danh từ đã đề cập trước đó không hàm ý tương đồng)	MODEL_TRANSLATED	
+6d3_sense:d5906a0553e051e5	chế tài xử phạt hoặc biện pháp cưỡng chế thi hành pháp luật (hình phạt hoặc công cụ buộc tuân thủ quy định pháp luật)	MODEL_TRANSLATED	
+6d3_sense:713a0759215673bd	biện pháp trừng phạt của Liên minh châu Âu đối với quốc gia thành viên (chế tài EU áp dụng với nước thành viên vi phạm nghiêm trọng và kéo dài các nguyên tắc nền tảng của EU)	MODEL_TRANSLATED	
+6d3_sense:28ea283fb596ece1	dữ liệu vệ tinh (thông tin và hình ảnh do vệ tinh thu thập)	MODEL_TRANSLATED	
+6d3_sense:a0503fefba6d2e0d	mang tính xúc phạm vô căn cứ làm tổn hại uy tín tòa án (chỉ thông tin hay lời khai không liên quan vụ án và gây phương hại thanh danh tư pháp)	MODEL_TRANSLATED	
+6d3_sense:2e6429153f99d5b6	phụ lục bảng biểu đính kèm đạo luật hoặc hợp đồng (bảng thông tin thành văn thường làm phụ lục của văn bản luật hoặc hợp đồng pháp lý)	MODEL_TRANSLATED	
+6d3_sense:6928599fb80ae8c2	được thực hiện tại đúng địa điểm thuộc thẩm quyền tài phán (ghi nhận nơi lập văn bản hợp lệ trong địa hạt pháp lý)	MODEL_TRANSLATED	
+6d3_sense:126d4b77e4929e35	văn bản hoặc chứng thư bản gốc ban đầu (văn kiện pháp lý nguyên thủy)	MODEL_TRANSLATED	
+6d3_sense:6a148aeee0205286	xóa bỏ triệt để khiến không thể khôi phục (loại bỏ hoàn toàn một đối tượng hay dữ liệu pháp lý)	MODEL_TRANSLATED	
+6d3_sense:ba1b6f90e0cdf9e2	văn bản lập pháp thứ cấp dưới hiệp ước EU (toàn bộ văn bản pháp quy do các thiết chế Liên minh châu Âu ban hành theo các Hiệp ước)	MODEL_TRANSLATED	
+6d3_sense:d2016eee2b00eda7	cuộc họp chủ nợ theo Điều 341 Bộ luật Phá sản Mỹ (phiên họp chủ nợ và cổ đông nhằm thẩm vấn tuyên thệ con nợ về tình hình tài chính trước người quản lý tài sản)	MODEL_TRANSLATED	
+6d3_sense:971e47ed08c81cd4	chủ nợ có bảo đảm bằng quyền cầm giữ tài sản (chủ nợ nắm quyền ưu tiên thanh toán trên tài sản bảo đảm cho toàn bộ hay một phần khoản đòi)	MODEL_TRANSLATED	
+6d3_sense:53192babdff9fe8f	khoản nợ có bảo đảm bằng thế chấp hoặc cầm cố tài sản (khoản vay gắn tài sản thế chấp như vay mua nhà, mua xe hoặc quyền lưu giữ thuế)	MODEL_TRANSLATED	
+6d3_sense:f0f9127c4a5fa00d	biện pháp bảo đảm thực hiện nghĩa vụ pháp lý (vật hoặc cam kết bảo chứng cho việc hoàn thành nghĩa vụ hay tuân thủ luật)	MODEL_TRANSLATED	
+6d3_sense:c15bf23fc88ed142	quyền chiếm hữu hợp pháp bất động sản tự do chuyển nhượng (tư cách hưởng quyền sở hữu freehold kèm quyền chiếm giữ tức thì)	MODEL_TRANSLATED	
+6d3_sense:05d07cfa8ea1a2db	đưa vụ việc ra thụ lý trước thẩm phán hoặc tòa án (khiến một hành động hay vấn đề thuộc thẩm quyền giải quyết của tòa án cụ thể)	MODEL_TRANSLATED	
+6d3_sense:dee3c43b11d67f9e	quyền phòng vệ chính đáng (quyền tự bảo vệ bản thân bằng vũ lực hợp lý trước bạo lực, làm căn cứ miễn trừ hoặc biện minh trong nhiều cáo buộc hình sự)	MODEL_TRANSLATED	
+6d3_sense:bf15a07b9ad13a8a	dường như có vẻ vậy trong nhận định án lệ (thuật ngữ Latinh cổ hàm ý suy đoán chưa khẳng định dứt khoát)	MODEL_TRANSLATED	
+6d3_sense:b06e33e8e197d8e4	thẩm phán cao cấp tái nhiệm bán thời gian ở Mỹ (thẩm phán liên bang đủ tuổi và thâm niên chuyển sang quy chế cao cấp theo 28 U.S.C. § 294 để tiếp tục được phân công xét xử)	MODEL_TRANSLATED	
+6d3_sense:216370e38daff1bc	bản án hình phạt tòa tuyên cho bị cáo có tội (hình phạt do tòa án ấn định đối với người bị kết án phạm tội)	MODEL_TRANSLATED	
+6d3_sense:272aa4b688684063	tuyên án phạt đối với bị cáo (công bố và áp đặt mức án hình sự theo phán quyết)	MODEL_TRANSLATED	
+6d3_sense:d38250d57cd579d1	bộ khung hướng dẫn lượng hình của Ủy ban Lượng hình Hoa Kỳ (hệ thống quy tắc và nguyên tắc làm căn cứ cho thẩm phán cân nhắc khi định mức án)	MODEL_TRANSLATED	
+6d3_sense:db2e82dd3f1d201b	tình trạng ly thân hợp pháp của vợ chồng (việc hai vợ chồng sống riêng hai nơi trong khi vẫn duy trì quan hệ hôn nhân hợp pháp)	MODEL_TRANSLATED	
+6d3_sense:7efcf29ca3da4150	kê biên tạm giữ tài sản làm bảo đảm cho yêu sách pháp lý (tạm thời tách tài sản khỏi quyền chiếm hữu của chủ sở hữu để bảo đảm thi hành nghĩa vụ)	MODEL_TRANSLATED	
+6d3_sense:bec1802c534a8bc3	tự động cắt giảm phong tỏa khoản ngân sách theo luật định (rút bớt tự động một phần nguồn vốn khỏi ngân sách)	MODEL_TRANSLATED	
+6d3_sense:dc3debfdbdaf95d6	cách ly bồi thẩm đoàn khỏi tác động bên ngoài trong phiên xử (tách riêng bồi thẩm viên trong quá trình xét xử hoặc nghị án)	MODEL_TRANSLATED	
+6d3_sense:59ad42278ccf31ec	luật sư bậc cao nhất tương đương tiến sĩ dân luật (chức danh luật sư cao cấp truyền thống trong hệ thống pháp luật Anh)	MODEL_TRANSLATED	
+6d3_sense:a4d800972d16779d	tống đạt hợp lệ văn bản tố tụng cho đương sự (giao văn kiện theo đúng thể thức để người nhận được coi là đã biết hợp pháp)	MODEL_TRANSLATED	
+6d3_sense:cb1f11e82a17dc8d	thủ tục tống đạt trát đòi hoặc lệnh triệu tập của tòa án (việc chuyển giao chính thức văn bản tố tụng)	MODEL_TRANSLATED	
+6d3_sense:20c613df7ee5a346	quyền địa dịch hoặc quyền hưởng lợi hạn chế trên bất động sản phụ thuộc (quyền lợi có điều kiện tách từ đất chịu dịch gắn với đất hưởng dịch hoặc cá nhân khác chủ)	MODEL_TRANSLATED	
+6d3_sense:4be15099aaf0a40e	xác lập ổn định vị thế cư trú hoặc quan hệ pháp lý (thiết lập hoặc trở nên ổn định ở một địa vị vững chắc)	MODEL_TRANSLATED	
+6d3_sense:5158c10e3ec19c2e	sự định đoạt chuyển giao tài sản hoặc văn thư xác lập tài sản (hành động chuyển quyền hưởng dụng tài sản theo ủy thác)	MODEL_TRANSLATED	
+6d3_sense:414d484421f51b9b	nơi cư trú hợp pháp làm phát sinh quyền cư trú (chỗ ở cố định và quyền pháp lý gắn với nơi thường trú)	MODEL_TRANSLATED	
+6d3_sense:a2bc80011efbc2b9	sự giải quyết dàn xếp dứt điểm một tranh chấp (kết quả phân xử hoặc thỏa thuận chấm dứt mâu thuẫn)	MODEL_TRANSLATED	
+6d3_sense:04be03e6228356d6	thỏa thuận hòa giải ngoài tòa án (thỏa thuận song phương chấm dứt tranh chấp mà không cần mở thủ tục xét xử tư pháp)	MODEL_TRANSLATED	
+6d3_sense:c55256d5bfd8d183	thỏa thuận hòa giải dàn xếp vụ kiện không qua xét xử (các bên chấm dứt vụ kiện bằng tiền bồi thường thỏa thuận một phần mà thường không kèm nhận lỗi)	MODEL_TRANSLATED	
+6d3_sense:c46114279a01d64c	tách vụ án hoặc chấm dứt quan hệ pháp lý chung (ngắt kết nối, phân tách hoặc chấm dứt hiệu lực ràng buộc)	MODEL_TRANSLATED	
+6d3_sense:c4b67fe7f660de2e	quyền sở hữu riêng biệt của một cá nhân duy nhất (hình thức nắm giữ tài sản thuộc độc quyền một chủ thể không đồng sở hữu)	MODEL_TRANSLATED	
+6d3_sense:6556025f0f394944	tên gọi rút gọn chính thức của một đạo luật (tiêu đề ngắn gắn cho văn bản luật để thuận tiện trích dẫn thay tên dài đầy đủ)	MODEL_TRANSLATED	
+6d3_sense:90e7602d3ef17b99	vị trí bên vành móng ngựa nơi thẩm phán hội ý kín với luật sư (khu vực trong phòng xử án diễn ra cuộc trao đổi riêng giữa thẩm phán và luật sư)	MODEL_TRANSLATED	
+6d3_sense:ef0bbe301c9392cb	tên viết tắt của thủ tục tra cứu bản đồ chỉ mục địa chính SIM (viết tắt của search of the index map trong luật đất đai)	MODEL_TRANSLATED	
+6d3_sense:51122207c89c2a07	lệnh tạm đình chỉ tố tụng (quyết định tạm dừng hoặc hoãn tiến trình giải quyết vụ án)	MODEL_TRANSLATED	
+6d3_sense:0f2c5cee0a59f361	tạm đình chỉ hoặc hoãn tố tụng (ra lệnh tạm dừng hay ngừng thủ tục xét xử tư pháp)	MODEL_TRANSLATED	
+6d3_sense:fda318e58fcc1def	triệu tập đương sự ra hầu trước vành móng ngựa (đưa bị đơn hay đương sự vào trình diện trước tòa án)	MODEL_TRANSLATED	
+6d3_sense:3e2052c7c0ed7d27	họp phiên hoặc mở phiên xét xử (chỉ cơ quan lập pháp hoặc đặc biệt là tòa án đang trong thời gian làm việc chính thức)	MODEL_TRANSLATED	
+6d3_sense:bda058ca257449fc	vị trí pháp lý của tài sản (nơi đặt tài sản làm căn cứ xác định nghĩa vụ thuế và thẩm quyền pháp luật)	MODEL_TRANSLATED	
+6d3_sense:c8f8cdcb1831c283	vụ phá sản doanh nghiệp nhỏ hoặc theo Tiểu chương V (thủ tục Chương 11 rút gọn dành cho doanh nghiệp nhỏ đủ điều kiện với thời hạn đẩy nhanh và xác nhận kế hoạch sớm hơn)	MODEL_TRANSLATED	
+6d3_sense:e0c7b36c6245b26d	kiểm toán tác động xã hội (hoạt động đánh giá có hệ thống mức độ tác động xã hội của một tổ chức theo các chuẩn mực và kỳ vọng)	MODEL_TRANSLATED	
+6d3_sense:d742d3fb58064810	hội đoàn hợp tác tự nguyện (tập hợp nhiều người liên kết trên cơ sở tự nguyện để bàn bạc, quyết định và hành động vì mục tiêu chung)	MODEL_TRANSLATED	
+6d3_sense:4726fe2b8fdfcae3	độc thân hoặc góa bụa theo quy chế pháp lý (chưa kết hôn, đặc biệt chỉ phụ nữ độc thân hay góa phụ trong thuật ngữ cổ)	MODEL_TRANSLATED	
+6d3_sense:a1275c2dc4e4891e	chủ doanh nghiệp tư nhân một chủ (cá nhân sở hữu và trực tiếp điều hành hộ kinh doanh hoặc doanh nghiệp tư nhân)	MODEL_TRANSLATED	
+6d3_sense:bae235b13d41b34c	nghi thức hình thức luật định (tính trang trọng và việc tuân thủ đúng thể thức bắt buộc để giao dịch hay hành vi có hiệu lực pháp lý)	MODEL_TRANSLATED	
+6d3_sense:a6d5f6e490072d28	tội xúi giục phạm tội (tội phạm chưa hoàn thành khi một người trả tiền hoặc dụ dỗ người khác thực hiện hành vi phạm tội với ý định rõ ràng)	MODEL_TRANSLATED	
+6d3_sense:83eb6428e55fe2b7	sự thanh toán hoàn tất nghĩa vụ nợ hoặc yêu sách (việc giải quyết thỏa mãn khoản đòi hay nghĩa vụ trả nợ)	MODEL_TRANSLATED	
+6d3_sense:8d08a22addabacaf	tên viết tắt của Đạo luật Đăng ký Tội phạm Tình dục SORA (từ viết tắt từ chữ cái đầu của Sex Offenders Registration Act)	MODEL_TRANSLATED	
+6d3_sense:aeb528bc4b3a13eb	phát sinh thuộc về một lĩnh vực pháp luật hoặc chế tài cụ thể (biểu hiện rõ thuộc về nhóm quy phạm luật nào hay dẫn tới biện pháp khắc phục nào)	MODEL_TRANSLATED	
+6d3_sense:624399ff03547ff7	đặc trách được chỉ định riêng cho một vụ việc duy nhất (được bổ nhiệm chuyên biệt để xem xét một sự kiện hay vấn đề cụ thể)	MODEL_TRANSLATED	
+6d3_sense:8ae9520a9a52b3a5	thủ tục lập pháp đặc biệt của Liên minh châu Âu (quy trình thông qua quy định, chỉ thị hoặc quyết định bởi Nghị viện châu Âu với sự tham gia của Hội đồng hoặc ngược lại theo các Hiệp ước)	MODEL_TRANSLATED	
+6d3_sense:dc3922f8a0b49dec	hợp đồng hoặc chứng thư đóng dấu niêm phong (văn tự nghĩa vụ có đóng dấu bảo đảm cho một khoản nợ xác định cụ thể)	MODEL_TRANSLATED	
+6d3_sense:b47fb535de29e70f	hết hiệu lực thi hành do đã thực hiện xong toàn bộ quy định (chỉ đạo luật không còn áp dụng vì mọi điều khoản đã hết hạn hoặc hoàn tất)	MODEL_TRANSLATED	
+6d3_sense:cc3e87daf58622f4	đã được xóa án tích (chỉ bản án không còn hiển thị trong hồ sơ lý lịch tư pháp của một cá nhân)	MODEL_TRANSLATED	
+6d3_sense:1b42b693976fa8a0	học thuyết con nhện trong màng nhện của luật sáng chế Hà Lan (nguyên tắc tòa án Hà Lan nhận thẩm quyền ban hành lệnh cấm xuyên biên giới khi bị đơn chính đặt tại Hà Lan và các bị đơn khác thuộc cùng tập đoàn hành động theo chính sách chung)	MODEL_TRANSLATED	
+6d3_sense:66bbb5d4460c37ee	vụ kiện tranh chấp chiếm đoạt bổng lộc giáo chức (đơn kiện đòi lại thu nhập chức vị bị người khác chiếm giữ trái phép)	MODEL_TRANSLATED	
+6d3_sense:683c04fc9d160df6	hành vi cố ý hủy hoại hoặc làm sai lệch chứng cứ (sự phá hủy hay chỉnh sửa tài liệu nhằm làm suy giảm giá trị chứng minh)	MODEL_TRANSLATED	
+6d3_sense:72588a4967b97794	tội cướp bóc chiếm đoạt tài sản có hệ thống trong chiến tranh (hành vi cưỡng đoạt tài sản hàng loạt trong thời chiến hay bất ổn)	MODEL_TRANSLATED	
+6d3_sense:48000830127dda89	hành vi được chính phủ cho phép đánh chiếm tàu thuyền trung lập trên biển (hoạt động cướp đoạt tàu trung lập có sự chuẩn thuận của nhà nước)	MODEL_TRANSLATED	
+6d3_sense:50305f32a912cb29	chỉ phát sinh hiệu lực trong tương lai khi đáp ứng điều kiện (chỉ có hiệu lực sau khi người ủy quyền mất năng lực hành vi hoặc xảy ra sự kiện xác định)	MODEL_TRANSLATED	
+6d3_sense:09d7c94658eaa2f9	bản tóm tắt ngắn một án lệ trong giáo trình luật (đoạn tổng hợp vắn tắt một vụ kiện đặt giữa các bản án trích dẫn dài)	MODEL_TRANSLATED	
+6d3_sense:5bc0b196fa449083	bên trung gian nắm giữ tài sản ký quỹ hoặc ủy thác (người như bên nhận ủy thác hay đại lý ký quỹ tạm giữ tiền hoặc tài sản thay cho bên khác trong hợp đồng hoặc tranh chấp)	MODEL_TRANSLATED	
+6d3_sense:f10e0c56b0a50244	quá chậm trễ mất hiệu lực do trì hoãn vô lý (chỉ yêu sách hay đơn kiện đưa ra quá muộn một cách bất hợp lý)	MODEL_TRANSLATED	
+6d3_sense:e56bac2368888446	chuẩn mực nghĩa vụ cẩn trọng trong luật bồi thường thiệt hại ngoài hợp đồng (mức độ thận trọng mà người bình thường phải thực hiện để tránh gây hại)	MODEL_TRANSLATED	
+6d3_sense:277915de8013b5fc	tiêu chuẩn chứng minh theo luật tố tụng (mức độ chứng cứ bắt buộc như vượt quá nghi ngờ hợp lý trong hình sự hay ưu thế chứng cứ trong dân sự)	MODEL_TRANSLATED	
+6d3_sense:b410cef53c366aed	tư cách pháp lý đủ điều kiện khởi kiện (quyền của một bên được đưa vụ việc ra tòa dựa trên mối liên hệ trực tiếp với đối tượng tranh chấp)	MODEL_TRANSLATED	
+6d3_sense:a39a7e836e86012c	không quốc tịch (không mang quốc tịch của bất kỳ nhà nước nào và không thuộc sự bảo hộ công dân của quốc gia nào)	MODEL_TRANSLATED	
+6d3_sense:c007929ed95ffc07	đơn trình bày yêu cầu khởi kiện dân sự (văn bản do nguyên đơn nộp nêu rõ cáo buộc đối với bị đơn và yêu cầu tòa án giải quyết)	MODEL_TRANSLATED	
+6d3_sense:04dc5585cb4620be	bản kê khai tình hình tài chính của con nợ phá sản (mẫu khai chi tiết thu nhập, chuyển nhượng tài sản và các vụ kiện của con nợ nộp cho tòa án)	MODEL_TRANSLATED	
+6d3_sense:fb7d4ac78e6da560	bản tuyên bố ý định xử lý tài sản bảo đảm theo Chương 7 (tuyên bố của con nợ cá nhân thông báo cho tòa và chủ nợ về kế hoạch với tài sản thế chấp hoặc hợp đồng thuê)	MODEL_TRANSLATED	
+6d3_sense:4f3aa0ca459e2835	địa vị pháp lý hoặc tình trạng pháp nhân (thân phận hay vị thế trước pháp luật của một người hoặc một vật)	MODEL_TRANSLATED	
+6d3_sense:51afef2f229a0fc8	thời hiệu khởi kiện hoặc truy cứu trách nhiệm hình sự (thời hạn luật định tối đa để nộp đơn kiện dân sự hoặc bắt đầu truy tố hình sự)	MODEL_TRANSLATED	
+6d3_sense:fb1477b5e826a97e	tội giao cấu với người chưa đủ tuổi đồng thuận theo luật định (hành vi quan hệ tình dục bất hợp pháp với người dưới tuổi luật định hoặc người khuyết tật trí tuệ không đủ năng lực đồng thuận)	MODEL_TRANSLATED	
+6d3_sense:b13341e4f8380e4e	quyết định tạm hoãn thi hành án (sự trì hoãn tạm thời việc thi hành bản án hoặc hình phạt)	MODEL_TRANSLATED	
+6d3_sense:a28099b40c6dc705	lệnh đình chỉ tạm thời toàn bộ thủ tục vụ kiện (quyết định ngừng mọi diễn biến tố tụng của vụ án)	MODEL_TRANSLATED	
+6d3_sense:477315759373171a	tạm đình chỉ toàn bộ tiến trình vụ kiện (ra lệnh tạm ngừng các bước tố tụng trong vụ án)	MODEL_TRANSLATED	
+6d3_sense:dd35992160d5a106	thỏa thuận thừa nhận sự thật không tranh cãi tại tòa (công nhận tính xác thực của tình tiết và không phản đối)	MODEL_TRANSLATED	
+6d3_sense:c2110ecc318df415	xa lạ không thuộc quyền sở hữu hay quan hệ pháp lý của một bên (không thuộc về chủ thể đang xét)	MODEL_TRANSLATED	
+6d3_sense:788366879203657b	người ngoài cuộc không tham gia hợp đồng hoặc giao dịch (người không phải bên liên quan của hành vi, hợp đồng hay chứng thư; người can dự không có quyền)	MODEL_TRANSLATED	
+6d3_sense:16058029a0d48e5c	[Cần rà soát nguồn] Nghĩa địa danh địa lý thuần túy ("thành phố Strasbourg, thủ phủ vùng Grand Est của Pháp") bị gắn nhầm vào law/commercial_law	HUMAN_REVIEW_REQUIRED	off_domain_geography_sense
+6d3_sense:22c157e35d81109a	động sản thất lạc chưa rõ chủ sở hữu (tài sản di động không xác định được chủ nhân theo cổ luật, đối chiếu với vật vô chủ waif)	MODEL_TRANSLATED	
+6d3_sense:c0addd7a65391421	thủ thuật thâu tóm tài sản thua lỗ để né giảm nghĩa vụ thuế (kẽ hở thuế khi doanh nghiệp mua tài sản tạo lỗ doanh thu chỉ nhằm cắt giảm số thuế phải nộp)	MODEL_TRANSLATED	
+6d3_sense:cde61fdc069f6614	làm suy giảm năng lực nhận thức hoặc phản ứng (làm tê liệt giác quan hoặc khả năng suy nghĩ dẫn đến giảm phản xạ)	MODEL_TRANSLATED	
+6d3_sense:10189215c0ab955c	tiêu đề định danh vụ kiện (tên gọi chính thức của vụ tranh chấp mô tả các bên tham gia như Johnson kiện Smith)	MODEL_TRANSLATED	
+6d3_sense:4d9b1a274d65c5c9	hành động tự nguyện theo sáng kiến riêng của tòa án sua sponte (thuật ngữ Latinh chỉ việc tòa tự mình ra quyết định mà không cần bên nào yêu cầu)	MODEL_TRANSLATED	
+6d3_sense:baa3fadb1b2b14fb	tự mình chủ động không cần đề nghị từ các bên (theo sáng kiến riêng của tòa án mà không có yêu cầu trước)	MODEL_TRANSLATED	
+6d3_sense:d9efe07c3da453d0	theo lối ngầm hiểu rõ ràng dù không tuyên bố công khai (được hàm ý hiển nhiên mà không nói thành lời)	MODEL_TRANSLATED	
+6d3_sense:88af567e019cc1b8	thẩm quyền xét xử theo loại vụ việc (năng lực pháp lý của tòa án được thụ lý xét xử dựa trên thẩm quyền giải quyết đúng loại tranh chấp đó)	MODEL_TRANSLATED	
+6d3_sense:0aad77f1c8dbc101	cho thuê lại tài sản đang đi thuê (chuyển giao quyền thuê thứ cấp từ hợp đồng thuê hiện có)	MODEL_TRANSLATED	
+6d3_sense:1d4ded622792b0ac	sự xếp thứ tự ưu tiên thanh toán sau chủ nợ khác (việc hạ bậc quyền đòi nợ hoặc quyền lợi của một bên xuống dưới quyền lợi của bên khác)	MODEL_TRANSLATED	
+6d3_sense:7539646960249b66	tống đạt trát đòi xuất trình tài liệu hoặc chứng cứ trước tòa (yêu cầu buộc giao nộp chứng cứ trong phiên xử hay lấy lời khai)	MODEL_TRANSLATED	
+6d3_sense:f5192f882e065947	trát lệnh buộc nhân chứng trình diện và mang theo tài liệu (lệnh của tòa yêu cầu người làm chứng có mặt cùng hồ sơ chứng cứ)	MODEL_TRANSLATED	
+6d3_sense:3972f4dd3a9ec537	thế quyền thay thế một chủ thể bằng chủ thể khác (đặt một cá nhân hay sự vật vào vị trí pháp lý của đối tượng khác)	MODEL_TRANSLATED	
+6d3_sense:3e0de8d5b7c7d19b	sự thế quyền đòi bồi thường hoặc nghĩa vụ pháp lý (việc thay thế một bên khác vào vị trí chủ nợ hay bên khiếu nại cùng các quyền và nghĩa vụ tương ứng)	MODEL_TRANSLATED	
+6d3_sense:ac61ebc3568d70b8	tiểu mục hoặc khoản nhỏ trong văn bản luật (phần phân chia nhỏ bên dưới một điều mục pháp lý)	MODEL_TRANSLATED	
+6d3_sense:210986d49e74985e	thuộc về thực chất nội dung tổn hại hoặc quyền lợi (giải quyết bản chất cốt lõi của thiệt hại pháp lý)	MODEL_TRANSLATED	
+6d3_sense:c718f4bd73008bae	thuộc luật nội dung quy định quyền và nghĩa vụ (áp dụng cho các nguyên tắc pháp lý cốt lõi về quyền lợi, phân biệt với luật hình thức)	MODEL_TRANSLATED	
+6d3_sense:41a4bd549677e1d1	hợp nhất khối tài sản và nghĩa vụ nợ trong phá sản (gộp chung tài sản và nợ của nhiều con nợ liên quan để trả nợ theo kế hoạch, là biện pháp đặc biệt cân nhắc lợi ích và thiệt hại giữa các nhóm chủ nợ)	MODEL_TRANSLATED	
+6d3_sense:72b65bd51549b050	sự kế thừa quốc gia trong công pháp quốc tế (sự thay thế một quốc gia bởi quyền và nghĩa vụ của quốc gia khác do sáp nhập, chia tách hoặc thành lập quốc gia mới)	MODEL_TRANSLATED	
+6d3_sense:6af721104a6d485a	thông tin gợi mở hoặc suy đoán chưa qua tuyên thệ (lời ám chỉ hay suy luận trong tố tụng, phân biệt với chứng cứ và lời khai tuyên thệ)	MODEL_TRANSLATED	
+6d3_sense:ae90abbec0011ab9	đối tượng đặc thù riêng biệt không xếp vào loại thông thường (thứ mang bản chất độc nhất vô nhị sui generis)	MODEL_TRANSLATED	
+6d3_sense:1a5c40b7305c9309	vụ kiện tụng dân sự tại tòa án (quy trình khởi xướng tại tòa nhằm đòi lại quyền lợi hay yêu sách hợp pháp)	MODEL_TRANSLATED	
+6d3_sense:c499ddfad4103e63	đương sự tham gia vụ kiện (một bên nguyên đơn hoặc bị đơn trong vụ tranh tụng)	MODEL_TRANSLATED	
+6d3_sense:0f925aea50ddf2d0	theo thủ tục rút gọn hợp pháp (tiến hành bằng cách lược bỏ quy trình xét xử đầy đủ nhưng vẫn tuân thủ khung pháp lý hợp lệ)	MODEL_TRANSLATED	
+6d3_sense:951c99de12eaef0e	thủ tục xét xử khẩn cấp ngăn chặn hành vi vi phạm pháp luật (phiên điều trần gấp của tòa nhằm đình chỉ ngay tình huống trái luật)	MODEL_TRANSLATED	
+6d3_sense:b0c739009663d47c	giấy triệu tập trình diện trước tòa án (thông báo chính thức yêu cầu bị đơn, bồi thẩm viên hoặc nhân chứng có mặt tại tòa)	MODEL_TRANSLATED	
+6d3_sense:924531e035af26e9	nhằm hạn chế tiêu dùng xa hoa và điều tiết trật tự xã hội (chỉ đạo luật giới hạn chi tiêu ăn mặc, thực phẩm, hàng xa xỉ hoặc ấn định giá cả tiền công)	MODEL_TRANSLATED	
+6d3_sense:5077d795fed9ddca	thuộc về luật hạn chế xa xỉ phẩm (liên quan đến các đạo luật hay quy định tiết chế tiêu dùng)	MODEL_TRANSLATED	
+6d3_sense:6c96e8f0b4f84fe0	chương trình nghị sự không mở thảo luận hay góp ý (lịch họp đưa ra mục quyết định mà cơ quan ra quyết định không tiếp nhận bình luận)	MODEL_TRANSLATED	
+6d3_sense:be296a9628c434a9	chương trình nghị sự công khai có khoảng lặng trước khi biểu quyết (danh mục công việc công bố trước nhưng cấm thảo luận góp ý trong thời hạn định sẵn để bảo đảm cân nhắc độc lập)	MODEL_TRANSLATED	
+6d3_sense:7f30dc0fb95fd1a2	thẩm quyền kiểm soát giám sát cấp cao của tòa án (quyền của tòa cấp trên ra lệnh trực tiếp buộc tòa cấp dưới thực hiện hoặc dừng một hành động)	MODEL_TRANSLATED	
+6d3_sense:64cc40cbf56c1c11	nguồn ngân khoản hoặc tài chính được cấp cho mục đích xác định (nguồn lực tài chính cung ứng theo dự toán)	MODEL_TRANSLATED	
+6d3_sense:5ff7e1ace2a66634	bác bỏ loại trừ chứng cứ thu thập trái pháp luật tại phiên tòa (cấm sử dụng chứng cứ không hợp lệ hoặc thu thập sai quy trình)	MODEL_TRANSLATED	
+6d3_sense:415b18b512f30ea0	đã trích dẫn ở phần trên (thuật ngữ Latinh chỉ nguồn tài liệu hiện tại đã được nêu trước đó trong cùng văn bản)	MODEL_TRANSLATED	
+6d3_sense:a5c1efa379290a61	khoản điều chỉnh bổ sung bị bỏ sót trong quyết toán tài khoản (khoản ghi thiếu cần tính thêm vào sổ kế toán đối với bên chịu phí)	MODEL_TRANSLATED	
+6d3_sense:49aef68d5ee39d3c	chế tài bồi hoàn phạt người ủy thác thiếu cẩn trọng (khoản phạt áp dụng do người nhận ủy thác không thực hiện đúng mức thận trọng và kỹ năng thông thường)	MODEL_TRANSLATED	
+6d3_sense:c221fb7589ab1eee	hành vi thả gia súc vượt quá hạn mức cho phép lên đồng cỏ công cộng (việc người dân chung lạm dụng chăn thả quá số lượng cho phép)	MODEL_TRANSLATED	
+6d3_sense:b3597ede8327f13a	chăn thả quá mức quy định trên đất công cộng (đưa số lượng gia súc vượt quá quyền lợi hợp pháp hoặc sức tải đồng cỏ)	MODEL_TRANSLATED	
+6d3_sense:7dcdc050d0383102	cam kết bảo lãnh thực hiện nghĩa vụ thay cho bên thứ ba (lời hứa trả tiền nếu người được bảo lãnh không hoàn thành nghĩa vụ)	MODEL_TRANSLATED	
+6d3_sense:25c6564c857bb196	người đứng ra bảo lãnh thực hiện nghĩa vụ tài chính (cá nhân hoặc tổ chức nhận trả tiền hoặc thực hiện thay khi người chính vi phạm nghĩa vụ)	MODEL_TRANSLATED	
+6d3_sense:6c96b3e20e9c8021	phần kinh phí còn dư từ ngân khoản đã phân bổ (số tiền còn thừa lại của một quỹ dành cho mục đích cụ thể)	MODEL_TRANSLATED	
+6d3_sense:b0cce086775507e8	giá trị tài sản thặng dư sau khi khấu trừ nợ và vốn cổ phần (tài sản còn lại sau khi trừ toàn bộ nghĩa vụ nợ và vốn điều lệ)	MODEL_TRANSLATED	
+6d3_sense:3bef5e6e36f5319e	sự trả lại quyền thuê trước hạn cho chủ sở hữu bất động sản (việc bên thuê giao trả hợp đồng thuê có thời hạn cho bên cho thuê khiến quyền thuê sáp nhập vào quyền sở hữu gốc)	MODEL_TRANSLATED	
+6d3_sense:480d6838fe77e9f5	thẩm phán tòa chứng thực di chúc và di sản giới hạn (chức danh tư pháp thụ lý việc xác nhận di chúc, thừa kế không di chúc và nhận con nuôi)	MODEL_TRANSLATED	
+6d3_sense:c8a2dabce801c7d3	thuế phụ thu đánh bổ sung (khoản thuế cộng thêm ngoài mức thuế cơ bản)	MODEL_TRANSLATED	
+6d3_sense:4d08889bd32202f2	quyền thừa hưởng của người sống sót trong đồng sở hữu hợp nhất (quyền một người tiếp nhận toàn bộ tài sản chung nhờ sống lâu hơn người đồng sở hữu kia)	MODEL_TRANSLATED	
+6d3_sense:b942173c347623e4	bị tạm đình chỉ hoặc hoãn hiệu lực tạm thời (bị buộc dừng lại, gián đoạn hay trì hoãn trong một khoảng thời gian)	MODEL_TRANSLATED	
+6d3_sense:3ea12046d592e79c	sự tạm ngừng tạm thời của một quyền tài sản (tình trạng quyền thu tiền thuê hay lợi tức đất tạm ngưng khi quyền sử dụng đất và quyền thu lợi nhập làm một)	MODEL_TRANSLATED	
+6d3_sense:3d91a2a1f273ae29	đạo luật bắt giữ theo nghi vấn trước đây ở Anh (đạo luật giai đoạn 1824–1981 cho phép cảnh sát bắt giữ bất kỳ ai bị nghi ngờ sắp phạm tội)	MODEL_TRANSLATED	
+6d3_sense:2a2f1fbd25d06115	chấp nhận cho là hợp lệ đối với phản đối hoặc kiến nghị tại tòa (tuyên thuận theo một kiến nghị hoặc sự phản đối chứng cứ)	MODEL_TRANSLATED	
+6d3_sense:6eb10bbd5d3531a9	phần tóm tắt đầu bản án (đoạn khái quát ngắn gọn các điểm pháp lý được phân xử đặt ở đầu án lệ công bố)	MODEL_TRANSLATED	
+6d3_sense:2353b761b0c93573	sự im lặng kéo dài đồng nghĩa từ bỏ quyền khởi kiện (việc không thực thi quyền lợi pháp lý khiến mặc nhiên bị xem là đã khước từ quyền đó)	MODEL_TRANSLATED	
+6d3_sense:f8d8f11a37d0a51a	hợp đồng cho thuê tài sản hoặc đất đai ở Scotland (thỏa thuận giao quyền sử dụng đất hay tài sản lấy tiền thuê)	MODEL_TRANSLATED	
+6d3_sense:844716e1f591cab6	sự gộp ưu tiên các giao dịch bảo đảm khác thời điểm (việc hợp nhất nhiều biện pháp bảo đảm lập ở các thời điểm khác nhau buộc phải giải chấp toàn bộ trước khi người mua trung gian đòi quyền)	MODEL_TRANSLATED	
+6d3_sense:d045c0db94320af0	việc cộng gộp các khoảng thời gian chiếm hữu liên tiếp (nối tiếp các giai đoạn chiếm hữu tài sản giữa những người chiếm giữ không có danh nghĩa để tính thời hiệu chiếm hữu)	MODEL_TRANSLATED	
+6d3_sense:29e1c406fe657d98	bị giới hạn phạm vi thừa kế (thu hẹp, rút ngắn hoặc hạn định đối tượng hưởng quyền)	MODEL_TRANSLATED	
+6d3_sense:ab1b6e893fdd54f0	sự hạn định quyền thừa kế cho nhóm người thừa kế chỉ định (chế định bất động sản giới hạn chuyển giao cho dòng thừa kế cụ thể)	MODEL_TRANSLATED	
+6d3_sense:15b6d6f11911da41	người được chọn bổ sung vào danh sách bồi thẩm đoàn khi thiếu người (ứng viên dự khuyết lấp chỗ trống bồi thẩm)	MODEL_TRANSLATED	
+6d3_sense:32392372f21f6767	sổ danh bạ ghi tên người đủ điều kiện bổ sung bồi thẩm đoàn (sổ đăng ký các ứng viên dự khuyết cho bồi thẩm đoàn)	MODEL_TRANSLATED	
+6d3_sense:0a6de3764f883544	trát lệnh triệu tập người bổ sung vào chỗ khuyết của bồi thẩm đoàn (lệnh tòa gọi người ngoài dự khán tham gia đủ túc số bồi thẩm)	MODEL_TRANSLATED	
+6d3_sense:63c4ac9595298943	khấu trừ trọng lượng bao bì khi cân đo hàng hóa thương mại (tính trừ khối lượng vật chứa hoặc lớp bọc để xác định trọng lượng tịnh)	MODEL_TRANSLATED	
+6d3_sense:8b3a1da521d15f38	làm hoen ố uy tín nhãn hiệu trong luật sở hữu trí tuệ (sử dụng dấu hiệu hoặc hình ảnh gần giống nhãn hiệu được bảo hộ gây ảnh hưởng xấu tới danh tiếng nhãn hiệu)	MODEL_TRANSLATED	
+6d3_sense:8bb94ec092f23bd8	xâm hại thanh danh nhãn hiệu trong luật thương mại (dùng biểu tượng hay cách diễn đạt tương tự nhãn hiệu bảo hộ làm giảm uy tín thương hiệu)	MODEL_TRANSLATED	
+6d3_sense:0f5a21e02e1ea03e	người phản đối nghĩa vụ nộp thuế vì phủ nhận thẩm quyền đánh thuế (cá nhân tại Mỹ từ chối nộp thuế với lập luận chính phủ không có thẩm quyền hiến định áp thuế)	MODEL_TRANSLATED	
+6d3_sense:b814754da205ea59	đặc quyền xét xử nông nô và hưởng sản vật theo hiến chương hoàng gia cổ (quyền phong kiến cấp cho lãnh chúa thái ấp được quản lý và xét xử thuộc dân cùng tài sản)	MODEL_TRANSLATED	
+6d3_sense:cfb67bed3565adad	cuộc gọi tham vấn pháp lý khẩn cấp với luật sư (cuộc trao đổi ngắn không chính thức của người sắp bị bắt hoặc đang gặp rắc rối pháp lý với luật sư)	MODEL_TRANSLATED	
+6d3_sense:19b205548db419fa	lệnh cấm khẩn cấp tạm thời của tòa án TRO (quyết định ngắn hạn của thẩm phán cấm thực hiện hành vi nhất định cho đến khi mở phiên điều trần đầy đủ)	MODEL_TRANSLATED	
+6d3_sense:6d1947d6e64d07f7	đề nghị thanh toán hoặc chào giao kết chính thức (thực hiện hành động chào giá hay đề xuất giao dịch có giá trị pháp lý)	MODEL_TRANSLATED	
+6d3_sense:9f00151f6c86a83f	lời chào mua, chào bán hoặc đề nghị thanh toán chính thức (đề xuất giao kết hợp đồng hay thực hiện nghĩa vụ một cách trang trọng)	MODEL_TRANSLATED	
+6d3_sense:e4bfbd2ed5e12c03	bất động sản nắm giữ từ người khác thay vì sở hữu tuyệt đối (mọi loại tài sản đất đai được giữ theo quyền thuê hoặc hưởng dụng từ chủ đất)	MODEL_TRANSLATED	
+6d3_sense:e320f8650b6edfcc	bản sao chép nguyên văn từng chữ và con số của văn kiện (bản chép chính xác tuyệt đối nội dung văn bản gốc, khác với bản tóm lược ý chính purport)	MODEL_TRANSLATED	
+6d3_sense:2b73e62010228a1c	thuế một phần mười động sản nộp cho nhà vua theo phê chuẩn Nghị viện (khoản đóng góp tạm thời bằng một phần mười động sản của thần dân trong cổ luật Anh)	MODEL_TRANSLATED	
+6d3_sense:07534404d1e70f35	người nắm giữ quyền thuê đất có thời hạn nhiều năm hoặc suốt đời (người thụ hưởng bất động sản theo kỳ hạn nhất định)	MODEL_TRANSLATED	
+6d3_sense:f00d1e69e4b609f9	sổ địa bạ ghi nhận nghĩa vụ địa tô của chư hầu hoặc tá điền (tập hồ sơ tổng hợp tiền thuê và nghĩa vụ phục vụ của tá điền đối với lãnh chúa)	MODEL_TRANSLATED	
+6d3_sense:b10b7a37981791c4	bộ sổ kiểm kê địa giới và diện tích đất đai (cuốn sổ hoặc cuộn văn bản mô tả vị trí, ranh giới, số mẫu đất thuộc cá nhân hay pháp nhân)	MODEL_TRANSLATED	
+6d3_sense:f3ca512cb9cecd56	mẫu chữ viết tay đối chứng hợp pháp trước tòa (tài liệu được chấp nhận làm chuẩn so sánh nhằm giám định chữ viết trong tố tụng)	MODEL_TRANSLATED	
+6d3_sense:83acd7372c73a16b	thuộc về di chúc hoặc liên quan đến việc lập di chúc (gắn với văn bản định đoạt tài sản sau khi qua đời)	MODEL_TRANSLATED	
+6d3_sense:44c3057068fdda7f	có để lại di chúc hợp pháp trước khi qua đời (chỉ người đã lập di chúc cuối cùng có hiệu lực pháp luật)	MODEL_TRANSLATED	
+6d3_sense:4c8a7ccc6161e110	người quá cố đã lập di chúc hợp lệ (cá nhân để lại văn bản di chúc có giá trị pháp lý)	MODEL_TRANSLATED	
+6d3_sense:79648a2d282812a0	chủ nghĩa văn bản trong giải thích pháp luật (học thuyết pháp lý hình thức chủ trương diễn giải luật dựa trên nghĩa thông thường của câu chữ trong văn bản luật)	MODEL_TRANSLATED	
+6d3_sense:1f14e942e00d2e4a	tài sản / vật thuộc đối tượng của quyền sở hữu (bất kỳ đối tượng nào có thể trở thành tài sản thuộc quyền làm chủ)	MODEL_TRANSLATED	
+6d3_sense:e3343d67b86d0299	viện nghiên cứu chính sách và chiến lược độc lập (tổ chức chuyên nghiên cứu chuyên sâu và giải quyết vấn đề về công nghệ, chiến lược xã hội, chính trị hoặc quốc phòng)	MODEL_TRANSLATED	
+6d3_sense:a07afddfba29d7e7	bên thứ ba không phải đương sự chính (người chỉ liên quan ngẫu nhiên hoặc gián tiếp tới sự việc hay tranh chấp; nhân chứng độc lập)	MODEL_TRANSLATED	
+6d3_sense:6310cd3d6b792181	người thứ ba ngoài quan hệ pháp lý đang xét (cá nhân không gắn với giao dịch hoặc vụ việc cụ thể)	MODEL_TRANSLATED	
+6d3_sense:9250174b24e8b0a3	yêu cầu khởi kiện bên thứ ba liên đới chịu trách nhiệm (vụ kiện phái sinh do bị đơn khởi xướng nhằm kéo thêm chủ thể mới phải chia sẻ trách nhiệm bồi thường cho nguyên đơn)	MODEL_TRANSLATED	
+6d3_sense:203e11a486cb382e	phần tài sản một phần ba của người góa phụ (một phần ba khối di sản của người chồng quá cố mà góa phụ được hưởng suốt đời theo luật địa phương cổ)	MODEL_TRANSLATED	
+6d3_sense:03644f954573091c	ngưỡng tính nguyên gốc tối thiểu để được bảo hộ bản quyền (mức độ sáng tạo và độc đáo bắt buộc phải đạt để tác phẩm đủ điều kiện bảo hộ quyền tác giả)	MODEL_TRANSLATED	
+6d3_sense:870ebfa344481973	mức lương làm thêm giờ gấp rưỡi 150 phần trăm (mức trả công cao hơn 50% so với đơn giá bình thường)	MODEL_TRANSLATED	
+6d3_sense:6eba3101dc70a785	thời gian từ xa xưa trước mốc pháp định năm 1189 (giai đoạn lịch sử trước ngày 6/7/1189 khi Vua Richard I lên ngôi trong thông luật Anh)	MODEL_TRANSLATED	
+6d3_sense:5e68da2775071d57	điều khoản thời hạn là yếu tố cốt yếu của hợp đồng (không hoàn thành nghĩa vụ đúng ngày ấn định sẽ cấu thành vi phạm nghiêm trọng không thể khắc phục)	MODEL_TRANSLATED	
+6d3_sense:7a1113f174a33a2d	đúng thời hạn luật định (tuân thủ nghiêm ngặt các mốc thời hạn pháp lý áp dụng)	MODEL_TRANSLATED	
+6d3_sense:480811db11176210	tin báo tố giác tội phạm cung cấp cho cơ quan thực thi pháp luật (thông tin mật báo về hành vi phạm pháp hoặc hoạt động đáng ngờ)	MODEL_TRANSLATED	
+6d3_sense:2293e96ed207a58f	cụm mười hộ gia đình chịu trách nhiệm liên đới theo cổ luật (tổ chức dân cư gồm mười gia đình ràng buộc trách nhiệm tập thể về giữ gìn trật tự)	MODEL_TRANSLATED	
+6d3_sense:f69842963e6d1831	đơn vị phân khu nông thôn bằng một phần mười hạt hundred (tiểu vùng hành chính địa phương cổ)	MODEL_TRANSLATED	
+6d3_sense:4d4b15a0aabc21bb	chứng thư chuyển nhượng quyền sở hữu bất động sản (văn tự chính thức sang tên quyền sở hữu tài sản giữa các bên)	MODEL_TRANSLATED	
+6d3_sense:fe5e35433e162b76	cơ chế tivoization dùng phần cứng khóa phần mềm mã nguồn mở (việc tích hợp phần mềm theo giấy phép copyleft nhưng chặn người dùng chạy phiên bản chỉnh sửa trên phần cứng đó)	MODEL_TRANSLATED	
+6d3_sense:26861424aa4a182f	đặc quyền tự do mua bán trong phạm vi thái ấp lãnh chúa (quyền giao thương tại địa hạt phong kiến)	MODEL_TRANSLATED	
+6d3_sense:904258f6f00f934a	tước bỏ, hủy bỏ hoặc làm mất hiệu lực quyền lợi (xóa bỏ quyền sở hữu hay hiệu lực pháp lý)	MODEL_TRANSLATED	
+6d3_sense:d36811798f37e3c6	tạm ngừng tính thời hiệu khởi kiện (đình chỉ đồng hồ chạy thời hạn luật định nhằm gia hạn thêm thời gian khởi kiện cho các bên)	MODEL_TRANSLATED	
+6d3_sense:f0aca7c4dc22466b	hành vi sai phạm dân sự ngoài hợp đồng (mọi sai phạm dẫn tới quyền khởi kiện đòi bồi thường thiệt hại)	MODEL_TRANSLATED	
+6d3_sense:32aa85f4fcebbad5	hành vi gây thiệt hại dân sự ngoài hợp đồng (hành động vô ý hoặc cố ý gây tổn hại không mang tính hình sự và độc lập với hợp đồng, có thể đòi bồi thường tại tòa dân sự)	MODEL_TRANSLATED	
+6d3_sense:faf2e0cd74fb56d9	[Cần rà soát nguồn] Định nghĩa tiếng Anh bị cắt cụt giữa chừng ("falls under the federal court's diversity...") của "tort"	HUMAN_REVIEW_REQUIRED	truncated_definition
+6d3_sense:0a7dc241ed5489a0	người thực hiện hành vi sai phạm dân sự ngoài hợp đồng (chủ thể gây ra vi phạm dân sự phải chịu trách nhiệm bồi thường)	MODEL_TRANSLATED	
+6d3_sense:e8ae8842d38e6cef	có tính chất vi phạm dân sự ngoài hợp đồng (thuộc về hoặc mang đặc điểm của hành vi gây thiệt hại ngoài hợp đồng)	MODEL_TRANSLATED	
+6d3_sense:c71db58fa841449e	thị trấn có tư cách pháp nhân tự quản (tổ chức hành chính đô thị cấp thị trấn được xác lập theo luật định)	MODEL_TRANSLATED	
+6d3_sense:448e16e70819fac7	làm loãng giá trị nhãn hiệu (việc dùng dấu hiệu hoặc biểu đạt gần giống nhãn hiệu được bảo hộ gây nhầm lẫn hoặc làm suy giảm uy tín nhãn hiệu)	MODEL_TRANSLATED	
+6d3_sense:78c831c3a7ad20e0	biên bản ghi chép nguyên văn lời khai phiên tòa (bản ghi từng chữ lời nói trong tố tụng xét xử, điều trần hoặc lấy lời khai)	MODEL_TRANSLATED	
+6d3_sense:8606b08f82bdd651	sự chuyển dịch hoặc định đoạt tài sản của con nợ (mọi phương thức hay hình thức mà con nợ chuyển giao hoặc tách quyền sở hữu tài sản)	MODEL_TRANSLATED	
+6d3_sense:dd155c4a3d12c6e6	bên nhận chuyển nhượng quyền sở hữu (người được chuyển giao danh nghĩa pháp lý hoặc quyền sở hữu tài sản)	MODEL_TRANSLATED	
+6d3_sense:2a3ba6816340727a	công lý chuyển tiếp hậu xung đột hoặc chế độ cũ (tập hợp biện pháp tư pháp và phi tư pháp nhằm khắc phục hậu quả vi phạm nhân quyền nghiêm trọng)	MODEL_TRANSLATED	
+6d3_sense:fd743491ff80d298	có thể khởi kiện tại bất kỳ địa hạt nào (chỉ vụ kiện mà nguyên đơn có thể nộp đơn ở bất kỳ quận hạt tư pháp nào)	MODEL_TRANSLATED	
+6d3_sense:58497bcf3535ea12	quyền chuyển tiếp di sản hoặc di tặng cho người kế thừa (quyền của người thừa kế được truyền lại tài sản hưởng dụng dù chưa kịp thụ hưởng trước khi mất)	MODEL_TRANSLATED	
+6d3_sense:1f1512a0c03f8aba	nội luật hóa chỉ thị thành quy định thi hành quốc gia (ban hành biện pháp thực thi phù hợp để đưa chỉ thị vào hiệu lực)	MODEL_TRANSLATED	
+6d3_sense:7b92209383a9b6fd	mức độ chậm trễ nội luật hóa chỉ thị EU (khoảng cách giữa số chỉ thị EU đã thông qua và mức độ thực thi hiệu quả tại các nước thành viên)	MODEL_TRANSLATED	
+6d3_sense:d45bb3bc7800d1bc	bẫy gài bắt quả tang hành vi vi phạm (mưu mẹo hoặc bố trí gài bẫy nhằm bắt giữ đối tượng vi phạm)	MODEL_TRANSLATED	
+6d3_sense:45779fe108429cd8	bên đương sự đưa ra lập luận bác bỏ cáo buộc (người phủ nhận hoặc bác bỏ tình tiết đối phương nêu trong tố tụng)	MODEL_TRANSLATED	
+6d3_sense:cd5009b464713794	kho báu kim loại quý chôn giấu vô chủ (vật bằng vàng bạc hoặc kim loại quý được chôn giấu mà không rõ chủ sở hữu)	MODEL_TRANSLATED	
+6d3_sense:eed688afa7b652b7	phạm tội mua chuộc cử tri bằng chiêu đãi (cung cấp đồ ăn, thức uống hoặc giải trí để chi phối lá phiếu bầu cử một cách bất chính)	MODEL_TRANSLATED	
+6d3_sense:d9cb511b1dc11b83	tội mua chuộc cử tri qua chiêu đãi ăn uống giải trí (hành vi phạm pháp trong bầu cử bằng cách đãi đồ ăn thức uống hòng lấy lòng cử tri)	MODEL_TRANSLATED	
+6d3_sense:d1c9195cbec8914e	Hiệp ước về Ổn định, Phối hợp và Quản trị khu vực đồng euro (hiệp ước yêu cầu kỷ luật ngân sách cân bằng, cơ chế tự điều chỉnh và thể chế hóa Hội nghị Thượng đỉnh Euro)	MODEL_TRANSLATED	
+6d3_sense:7c7f178cf3ca4355	hành vi xâm phạm trái phép tài sản hoặc thân thể người khác (sự can thiệp cố ý vào quyền sở hữu hoặc nhân thân hợp pháp)	MODEL_TRANSLATED	
+6d3_sense:559497048a1aa682	tống đạt thông báo cấm xâm nhập địa điểm trái phép (thông báo chính thức cấm ai đó bước vào tài sản để cấu thành căn cứ xử lý tội xâm nhập bất hợp pháp)	MODEL_TRANSLATED	
+6d3_sense:f516ec6c980bff5e	phép xét xử bằng thử thách nhục hình cổ đại (tập tục xưa buộc bị can chịu thử thách đau đớn thể xác để chứng minh vô tội nếu sống sót)	MODEL_TRANSLATED	
+6d3_sense:502f2b0fd5b86a0e	đã được đưa ra xét xử trước tòa (đã trải qua thủ tục tố tụng tại tòa án)	MODEL_TRANSLATED	
+6d3_sense:ab38a217fc40d3c8	cuộc họp ba bên không chính thức trong quy trình lập pháp EU (cuộc thảo luận dự luật giữa đại diện Nghị viện, Hội đồng và Ủy ban châu Âu)	MODEL_TRANSLATED	
+6d3_sense:00277ccb1554cd0e	kỳ xét xử Trinity của tòa án Anh (cách gọi rút gọn của Trinity term)	MODEL_TRANSLATED	
+6d3_sense:35763e468e10a93f	Hiệp định về các khía cạnh liên quan tới thương mại của quyền sở hữu trí tuệ TRIPS (điều ước quốc tế WTO về sở hữu trí tuệ)	MODEL_TRANSLATED	
+6d3_sense:2af6a2da721c895f	đã xác lập vững chắc hiển nhiên không còn tranh cãi (chỉ nguyên tắc án lệ quá rõ ràng như trite law)	MODEL_TRANSLATED	
+6d3_sense:3fb20d7093304a8c	kỷ vật chiến lợi phẩm tội ác (vật chứng do kẻ giết người hàng loạt hoặc hung thủ hiếp dâm lấy giữ làm kỷ niệm)	MODEL_TRANSLATED	
+6d3_sense:132f5c17458d3e51	chứng thư ủy thác tài sản (văn tự chuyển giao tài sản cho người được ủy thác quản lý vì mục đích xác định)	MODEL_TRANSLATED	
+6d3_sense:2200ee52fb93431a	người được ủy thác quản lý tài sản phá sản (người được chỉ định đại diện lợi ích khối tài sản phá sản để thanh lý, phân chia cho chủ nợ và thu hồi tài sản)	MODEL_TRANSLATED	
+6d3_sense:bc9ae664a998f3ff	tên viết tắt của Quy định Chuyển giao Doanh nghiệp Bảo vệ Quyền lợi Người lao động năm 2006 ở Anh (Transfer of Undertakings Regulations)	MODEL_TRANSLATED	
+6d3_sense:d82beb4d1d825256	người giám hộ quản lý trẻ em và tài sản của trẻ theo luật (người được giao trách nhiệm trông nom người chưa thành niên và di sản của trẻ)	MODEL_TRANSLATED	
+6d3_sense:51e11187a48f5c53	nữ giám hộ hợp pháp (người phụ nữ không phải cha mẹ được giao quyền giám hộ trẻ em hoặc người cần bảo vệ)	MODEL_TRANSLATED	
+6d3_sense:13ff1208ec5739ff	bồi thẩm đoàn gồm mười hai thành viên (cách gọi tắt hội đồng bồi thẩm thông thường có 12 người)	MODEL_TRANSLATED	
+6d3_sense:1e752cede18315ec	lập luận bào chữa giảm trách nhiệm do chế độ ăn kém lành mạnh (biện hộ giảm năng lực trách nhiệm hình sự vì đồ ăn vặt gây rối loạn hành vi)	MODEL_TRANSLATED	
+6d3_sense:29acdf259e8140fd	công tố viên liên bang Hoa Kỳ (luật sư do Tổng thống bổ nhiệm tại mỗi địa hạt tư pháp để truy tố và biện hộ cho chính phủ liên bang)	MODEL_TRANSLATED	
+6d3_sense:5c7cd9d8d66d6385	viên chức giám sát phá sản thuộc Bộ Tư pháp Hoa Kỳ (người giám sát việc quản trị hồ sơ phá sản, ủy ban chủ nợ và thù lao thụ ủy)	MODEL_TRANSLATED	
+6d3_sense:d4b24dc736c96d6b	vượt quá thẩm quyền pháp định (hành vi vượt ngoài phạm vi quyền hạn hợp pháp của cá nhân hoặc cơ quan)	MODEL_TRANSLATED	
+6d3_sense:88ff7d40ec1f8721	trọng tài phân xử tối hậu giữa các bên tranh chấp (người đứng ra phân quyết giữa các bên đối lập hoặc trọng tài viên)	MODEL_TRANSLATED	
+6d3_sense:44224c06dd67952f	không thể bị tuyên vô hiệu (không có khả năng bị hủy bỏ hay làm mất hiệu lực pháp lý)	MODEL_TRANSLATED	
+6d3_sense:dfba9b515a5ac416	chưa bị khởi tố buộc tội hình sự (chưa bị truy cứu cáo buộc hành vi phạm tội)	MODEL_TRANSLATED	
+6d3_sense:3e883e45ff8e5a2e	tình trạng không đủ điều kiện bảo hộ bản quyền (đặc tính không thể được cấp quyền tác giả)	MODEL_TRANSLATED	
+6d3_sense:a925cc028a14676f	nộp tiền hoặc thực hiện nghĩa vụ kèm bảo lưu quyền khiếu nại (thanh toán trong tình trạng vẫn phản đối tính hợp pháp)	MODEL_TRANSLATED	
+6d3_sense:275040bb9e77eb80	yêu sách nợ có bảo đảm nhưng giá trị tài sản thấp hơn khoản nợ (quyền đòi nợ gắn tài sản thế chấp có giá trị nhỏ hơn số tiền nợ)	MODEL_TRANSLATED	
+6d3_sense:b750aa535f5cc697	công ty hợp danh ẩn danh chưa đăng ký (hình thức liên kết kinh doanh không có tư cách pháp nhân, không bắt buộc công khai danh tính)	MODEL_TRANSLATED	
+6d3_sense:2242e98cf1f756ca	tiêu chuẩn gánh nặng quá mức trong phá sản (chuẩn mực pháp lý theo mục 523(a)(8) Bộ luật Phá sản để xem xét xóa phần lớn nợ vay sinh viên)	MODEL_TRANSLATED	
+6d3_sense:7a48b409172f7fa2	đơn phương chỉ ràng buộc một bên (chỉ tạo nghĩa vụ hoặc tác động pháp lý đối với một phía)	MODEL_TRANSLATED	
+6d3_sense:1050fc97f83a3f72	hợp đồng đơn phương (thỏa thuận mà lời đề nghị chỉ được chấp nhận bằng việc bên được đề nghị thực hiện xong hành vi yêu cầu)	MODEL_TRANSLATED	
+6d3_sense:1d5947b6c8639f80	bốn yếu tố thống nhất trong đồng sở hữu hợp nhất bất động sản (đặc tính pháp lý đặc thù của tài sản do nhiều người cùng nắm giữ theo joint tenancy)	MODEL_TRANSLATED	
+6d3_sense:c26b51531c4ae0ab	trái pháp luật / không được luật cho phép (bị cấm hoặc không hợp lệ theo luật dân sự lẫn hình sự)	MODEL_TRANSLATED	
+6d3_sense:0257ced3fafe9db4	vụ kiện đòi trục xuất người thuê giữ nhà trái phép (đơn kiện của chủ nhà yêu cầu thu hồi mặt bằng thuê thường do chậm trả tiền thuê)	MODEL_TRANSLATED	
+6d3_sense:02ecd9cd07a96ded	yêu sách đòi nợ chưa ấn định giá trị cụ thể (khoản yêu cầu bồi thường hoặc đòi tiền chưa xác định được con số chính xác)	MODEL_TRANSLATED	
+6d3_sense:5626cd575a998077	đồng thời ngay lập tức trong một thao tác duy nhất (cùng một lúc, tức thì không tách rời về mặt pháp lý)	MODEL_TRANSLATED	
+6d3_sense:617e07035511c503	chưa được chuyển thể theo pháp luật từng quốc gia (chỉ giấy phép hay chuẩn bản quyền chưa điều chỉnh tương thích luật nội địa)	MODEL_TRANSLATED	
+6d3_sense:a27bbb53b21e1a60	khoản nợ bị bỏ sót không kê khai trong hồ sơ phá sản (khoản nợ lẽ ra phải liệt kê vào biểu mẫu nộp tòa nhưng chưa khai và có thể không được miễn trừ)	MODEL_TRANSLATED	
+6d3_sense:4c340e6c446a13b3	yêu sách nợ không có tài sản bảo đảm (khoản đòi nợ mà chủ nợ không nắm giữ thế chấp hay quyền cầm giữ nào)	MODEL_TRANSLATED	
+6d3_sense:7cb54a94867e7f89	chưa từng đưa ra xét xử trước tòa (chưa được thụ lý giải quyết tại tòa án)	MODEL_TRANSLATED	
+6d3_sense:20b423d83147a171	tuyên giữ nguyên bản án của tòa án cấp dưới (tòa phúc thẩm đồng thuận với phán quyết cấp dưới và cho phép tiếp tục có hiệu lực)	MODEL_TRANSLATED	
+6d3_sense:6d105abf3980b535	mức tăng nặng tiền phạt hoặc chế tài (sự gia tăng khoản phạt do có tình tiết tăng nặng)	MODEL_TRANSLATED	
+6d3_sense:7ea5fb1d3c504766	làm tăng nặng mức phạt hoặc trách nhiệm (gia tăng mức độ nghiêm trọng hay tiền phạt)	MODEL_TRANSLATED	
+6d3_sense:f4bdb3ec5711939b	rút nhận lấy tài liệu pháp lý từ người đang giữ (chuyển tài liệu từ bên giữ hiện tại sang quyền giữ của mình)	MODEL_TRANSLATED	
+6d3_sense:67c722b27d3c0107	chế định hưởng lợi ích công bằng trên đất ủy thác cổ ở Anh (hình thức sở hữu công bằng cho phép một người hưởng hoa lợi dù danh nghĩa pháp lý thuộc người nhận ủy thác)	MODEL_TRANSLATED	
+6d3_sense:63628c1fb75c4382	quyền sử dụng trực tiếp tài sản theo luật La Mã (quyền khai thác sử dụng một vật)	MODEL_TRANSLATED	
+6d3_sense:b4b5582a57b03bc0	giải pháp hữu ích trong sở hữu công nghiệp (quyền bảo hộ sáng chế kỹ thuật gần giống bằng sáng chế nhưng thời hạn ngắn hơn và điều kiện cấp thấp hơn)	MODEL_TRANSLATED	
+6d3_sense:de5d6ce9b94e2c1f	lưu hành hoặc phát hành giấy tờ chứng từ (các nghĩa liên quan đến việc phát hành hay đưa văn kiện vào lưu thông)	MODEL_TRANSLATED	
+6d3_sense:9b0e840bb6cfa90f	tội cố ý xuất trình hoặc lưu hành giấy tờ giả mạo (hành vi đưa chứng từ giả vào sử dụng khi biết rõ là giả)	MODEL_TRANSLATED	
+6d3_sense:02ded2fc5931eef9	hủy bỏ bản án hoặc quyết định của tòa án (làm mất hiệu lực phán quyết tư pháp)	MODEL_TRANSLATED	
+6d3_sense:781c3abd3e6a343f	hành động hủy bỏ hiệu lực pháp lý của lệnh hay phán quyết (việc tuyên vô hiệu về mặt luật định)	MODEL_TRANSLATED	
+6d3_sense:22558bf11f3b6000	lệnh tòa án tuyên hủy bỏ hoặc bãi bỏ phán quyết trước đó (thông báo hủy án tại tòa)	MODEL_TRANSLATED	
+6d3_sense:fe6a2bb1a2d5134a	sự sai khác mâu thuẫn giữa hai văn bản hoặc chứng cứ pháp lý (sự không khớp giữa lời khai và cáo trạng hay giữa hai tài liệu)	MODEL_TRANSLATED	
+6d3_sense:32590d9a29a082b4	sự lệch hướng khỏi căn cứ khởi kiện ban đầu trong đơn kiện (sự thay đổi nội dung yêu sách so với đơn gốc)	MODEL_TRANSLATED	
+6d3_sense:e8ceb0770a11093f	chư hầu được ban thái ấp đất đai (người nhận đất phong từ lãnh chúa kèm nghĩa vụ trung thành và phục vụ quân sự)	MODEL_TRANSLATED	
+6d3_sense:3bd26ab0a974ceb3	trát triệu tập ứng viên bồi thẩm đoàn venire facias (trát lệnh gọi công dân dự tuyển bồi thẩm)	MODEL_TRANSLATED	
+6d3_sense:4ffabd7963f1b57d	danh sách nhóm người được triệu tập ra tòa để tuyển chọn bồi thẩm đoàn (nhóm ứng viên bồi thẩm theo trát venire facias)	MODEL_TRANSLATED	
+6d3_sense:6e381b048b1c0942	địa điểm nơi sự việc xảy ra hoặc nơi chọn bồi thẩm đoàn (khu vực lân cận hoặc địa hạt xét xử vụ kiện)	MODEL_TRANSLATED	
+6d3_sense:131b0e6e245d7a23	địa hạt tòa án có thẩm quyền thụ lý xét xử vụ án (khu vực địa lý nơi nộp đơn và xét xử vụ việc; có thể chuyển địa hạt xét xử)	MODEL_TRANSLATED	
+6d3_sense:f730d61bb9d57031	hành vi công kích bằng lời nói hoặc chữ viết gây sợ hãi tổn hại thể chất (sự đe dọa bằng ngôn từ nhằm tạo cảm giác nguy hiểm)	MODEL_TRANSLATED	
+6d3_sense:bc02e533be5061fb	phán quyết kết luận của bồi thẩm đoàn hoặc thẩm phán (quyết định xác định có tội hay vô tội trong vụ án hình sự hoặc kết quả cuối cùng của vụ án dân sự)	MODEL_TRANSLATED	
+6d3_sense:c7d3e141d3464c3d	tuyên bố xác nhận cam đoan có chứng cứ ở cuối bản tự khai tố tụng (cụm công thức trang trọng khẳng định chứng minh lời khai)	MODEL_TRANSLATED	
+6d3_sense:a3b45a6026e699ec	kiện hoặc chống lại trong tiêu đề án lệ (giới từ nối tên nguyên đơn hay bên kháng cáo ở trước với bị đơn ở sau)	MODEL_TRANSLATED	
+6d3_sense:287a02a363a2c8ae	trao quyền sở hữu hoặc quyền thụ hưởng xác định ngay lập tức (giao quyền chiếm hữu hay quyền lợi cố định hiện tại hoặc tương lai)	MODEL_TRANSLATED	
+6d3_sense:3f35c998fd35b413	chính thức chuyển thuộc về người hưởng quyền khi quyền lợi trước chấm dứt (chỉ tài sản thừa kế hay quỹ ủy thác chuyển giao cho chủ thể kế tiếp)	MODEL_TRANSLATED	
+6d3_sense:a9bdb8d696d2dca4	đã xác lập cố định không còn điều kiện phụ thuộc (quyền lợi chắc chắn tuyệt đối không bị hủy bởi sự kiện bất định)	MODEL_TRANSLATED	
+6d3_sense:4ae05f6eb6d074c2	quyền lợi đã xác lập bất khả xâm phạm (quyền sở hữu chắc chắn không thể bị tước bỏ, đối lập với quyền lợi có điều kiện contingent interest)	MODEL_TRANSLATED	
+6d3_sense:155498170d3544c3	hành vi gây phiền nhiễu quấy rối hoặc chọc tức người khác (hành động hoặc trường hợp quấy rầy lặp lại)	MODEL_TRANSLATED	
+6d3_sense:f068009b52e152e8	khởi kiện ác ý nhằm gây phiền toái không có căn cứ chính đáng (vụ kiện đưa ra chỉ để làm khó đối phương)	MODEL_TRANSLATED	
+6d3_sense:f54ddcbf13eaeede	có thói quen lạm dụng kiện tụng gây rối dễ bị tòa hạn chế quyền khởi kiện (đương sự thường xuyên kiện vô căn cứ)	MODEL_TRANSLATED	
+6d3_sense:d78b0b7b91b27807	nhóm tội phạm suy đồi trật tự xã hội (các tội liên quan tới vũ khí, mại dâm, ấn phẩm đồi trụy, cờ bạc, rượu, thuốc lá hoặc ma túy tùy luật từng nơi)	MODEL_TRANSLATED	
+6d3_sense:b21b533e3579a2a8	đơn kiện đòi tuyên bố xác nhận quyền sở hữu đối với tài sản hay quyền lợi (vụ kiện đối vật in rem khẳng định quyền chủ sở hữu)	MODEL_TRANSLATED	
+6d3_sense:bd50d36b298cf7d9	quyền thăm nom con cái của cha hoặc mẹ sau ly thân hay ly hôn (quyền tiếp cận gặp gỡ con theo thỏa thuận hoặc lệnh tòa)	MODEL_TRANSLATED	
+6d3_sense:a44d7042694c56b9	thanh tra viên được ủy quyền kiểm tra hoạt động quản trị của tổ chức (người có thẩm quyền thị sát cơ sở hay định chế)	MODEL_TRANSLATED	
+6d3_sense:8d5e057f8eb0cf5e	bán theo nguyên trạng không bảo hành lỗi hư hỏng (giao dịch mua bán miễn trừ trách nhiệm bảo đảm chất lượng sản phẩm)	MODEL_TRANSLATED	
+6d3_sense:50c106d28cfb3311	theo điều khoản bán nguyên trạng miễn trừ bảo hành (được giao dịch theo phương thức chấp nhận mọi khuyết tật)	MODEL_TRANSLATED	
+6d3_sense:41a94531a2dae57b	giai đoạn thẩm tra sơ bộ để tuyển chọn bồi thẩm viên (thủ tục chất vấn và lựa chọn thành viên bồi thẩm đoàn)	MODEL_TRANSLATED	
+6d3_sense:c00f80e401c3850b	phiên điều trần sơ bộ không có bồi thẩm đoàn nhằm xem xét tính hợp pháp của chứng cứ (phiên kiểm tra điều kiện chấp nhận chứng cứ trước khi xét xử chính thức)	MODEL_TRANSLATED	
+6d3_sense:2de78df7bd07281b	phiên điều trần phụ trong phiên tòa để quyết định vấn đề cụ thể như tư cách nhân chứng hoặc giá trị chứng cứ (thủ tục thẩm vấn làm rõ tình tiết riêng)	MODEL_TRANSLATED	
+6d3_sense:83d45d15c2892fbb	quy trình thẩm vấn tuyển chọn bồi thẩm viên công tâm ("nói sự thật" trong tiếng Pháp, nhằm bảo đảm bồi thẩm đoàn xét xử công bằng)	MODEL_TRANSLATED	
+6d3_sense:a2692658b01a8821	người tự nguyện chuyển giao hoặc hiến tặng không do nghĩa vụ pháp lý (người hành động hoàn toàn tự nguyện như bên tặng cho)	MODEL_TRANSLATED	
+6d3_sense:e0cee7fe5eb207d9	triệu tập người bảo chứng ra tòa để xác nhận bảo đảm quyền sở hữu đất đai (yêu cầu người đứng bảo đảm ra bảo vệ danh nghĩa đất)	MODEL_TRANSLATED	
+6d3_sense:7fdf62d1c07eff9f	bảo lãnh xác nhận tính hợp pháp của quyền sở hữu tài sản (cam kết bảo chứng danh nghĩa pháp lý)	MODEL_TRANSLATED	
+6d3_sense:a2cdd49b25199535	đưa tài sản hoặc cam kết bảo đảm cho việc thực hiện nghĩa vụ (nộp vật bảo đảm thi hành cam kết pháp lý)	MODEL_TRANSLATED	
+6d3_sense:a45224bec6258be7	thủ tục khấu trừ thu nhập tương lai của con nợ để trả nợ (quy trình pháp lý ngoài phá sản buộc chủ sử dụng lao động trích một phần lương trả cho chủ nợ)	MODEL_TRANSLATED	
+6d3_sense:ed04bf7166d05125	hợp đồng đánh cược thanh toán dựa trên sự kiện bất định trong tương lai (thỏa thuận hai hay nhiều bên trả tiền tùy kết quả sự kiện ngẫu nhiên)	MODEL_TRANSLATED	
+6d3_sense:246a1b86c3df14df	lời đề nghị tuyên thệ chứng minh trước tòa trong cổ luật (cam kết thề độc thanh minh theo thủ tục cổ)	MODEL_TRANSLATED	
+6d3_sense:7e2ac45440b326f7	từ bỏ hoặc khước từ một quyền lợi hay khiếu nại (tự nguyện không thực thi quyền hợp pháp của mình)	MODEL_TRANSLATED	
+6d3_sense:24ed3aadd1a6e016	thoát án trắng án rời tòa tự do (thắng kiện hoặc né tránh được bản án hình sự ngay cả khi thực sự có tội)	MODEL_TRANSLATED	
+6d3_sense:e25457b7d8466984	lệnh hoặc trát tư pháp cho phép thi hành khám xét, thu giữ, bắt giữ hoặc thi hành án (văn bản ủy quyền cưỡng chế của cơ quan tư pháp)	MODEL_TRANSLATED	
+6d3_sense:16cac0e946cf52ff	lệnh phê chuẩn của tòa án cho phép lực lượng thực thi pháp luật tiến hành khám xét hoặc bắt giữ (giấy phép tư pháp)	MODEL_TRANSLATED	
+6d3_sense:960a974ec6981cc6	điều khoản bảo đảm quyền sở hữu bất động sản gắn liền với đất (cam kết pháp lý lịch sử buộc bên chuyển nhượng bảo vệ danh nghĩa đất và đền bù đất tương đương nếu bị thu hồi)	MODEL_TRANSLATED	
+6d3_sense:9d32d143fb435707	điều khoản cam đoan trung thực trong hợp đồng bảo hiểm (cam kết của người được bảo hiểm về tính xác thực thông tin rủi ro mà nếu vi phạm hợp đồng sẽ vô hiệu)	MODEL_TRANSLATED	
+6d3_sense:f703eda200724f88	hành vi làm suy giảm hư hại giá trị tài sản đang chiếm hữu (căn cứ khởi kiện của chủ sở hữu quyền lợi tương lai buộc người đang giữ đất không phá hoại hoặc bỏ bê tài sản)	MODEL_TRANSLATED	
+6d3_sense:798026390c669b29	cổ phiếu bị thổi phồng giá trị ảo bằng thông đồng định giá khống (cổ phần được phát hành với giá trị ghi sổ cao hơn thực tế nhờ kê khống giá trị tài sản góp vốn)	MODEL_TRANSLATED	
+6d3_sense:87a63d4e42a184af	hành vi tấn công có tổ chức theo nhóm nhắm vào phụ nữ nơi công cộng (vụ quây đánh hoặc quấy rối bất ngờ do nhóm thanh thiếu niên thực hiện)	MODEL_TRANSLATED	
+6d3_sense:7ea656731b308e78	hành vi bạo lực băng nhóm ngẫu nhiên của thanh thiếu niên (tội phạm nhóm người trẻ gây bạo lực bừa bãi không nhằm mục tiêu cố định)	MODEL_TRANSLATED	
+6d3_sense:58620ce395b08188	được dẫn chiếu hoặc lập trong văn kiện hay phán quyết hiện hành (nằm trong bối cảnh của tài liệu pháp lý này)	MODEL_TRANSLATED	
+6d3_sense:7842cb54387cef22	không làm phương hại đến quyền lợi pháp lý hiện hữu (nguyên tắc bảo lưu quyền khiếu kiện của các bên dù có phát ngôn hay thương lượng)	MODEL_TRANSLATED	
+6d3_sense:e845cdde425b2277	tội tác động mua chuộc hoặc đe dọa làm sai lệch lời khai nhân chứng (hành vi can thiệp bất hợp pháp vào lời khai trong tố tụng dân sự hoặc hình sự)	MODEL_TRANSLATED	
+6d3_sense:a2ae7b050c580081	vụ án có kết cục khó đoán định phụ thuộc yếu tố ngoài tầm kiểm soát (tranh chấp pháp lý có khả năng nghiêng về bất kỳ bên nào)	MODEL_TRANSLATED	
+6d3_sense:855fa30baa38e20e	tội danh lưỡng tính có thể truy tố ở mức tiểu tội hoặc trọng tội (tội phạm mà công tố viên được quyền chọn truy cứu khung hình phạt nhẹ hay nặng)	MODEL_TRANSLATED	
+6d3_sense:bd2362de39fd6c82	hàng hóa và mảnh vỡ dạt vào bờ sau vụ đắm tàu (tài sản trôi dạt thuộc chế độ pháp lý hàng hải về cứu hộ và sở hữu)	MODEL_TRANSLATED	
+6d3_sense:42b2984b829f5fee	trát lệnh của Tòa án Tối cao yêu cầu tòa cấp dưới chuyển hồ sơ lên xem xét phúc thẩm (lệnh tiếp nhận vụ án xem xét lại)	MODEL_TRANSLATED	
+6d3_sense:5435519c3e0110b7	hành vi sa thải người lao động trái luật hoặc vi phạm hợp đồng lao động (chấm dứt quan hệ lao động bất hợp pháp)	MODEL_TRANSLATED	
+6d3_sense:542cd38347527841	bằng sáng chế thuộc nhóm X-patent đầu tiên của Mỹ giai đoạn 1790–1836 (các bằng độc quyền sáng chế do USPTO cấp trước vụ hỏa hoạn năm 1836 thiêu rụi hồ sơ)	MODEL_TRANSLATED	
+6d3_sense:2a606b51f4494499	sản lượng hoặc khối lượng đầu ra tạo thành (lượng hàng hóa hay kết quả thu được)	MODEL_TRANSLATED	

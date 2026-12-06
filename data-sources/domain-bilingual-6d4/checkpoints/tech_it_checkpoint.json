@@ -1,27 +1,26 @@
 {
   "domainId": "tech_it",
-  "updatedAt": "2026-12-05T16:01:19Z",
-  "lastBatchCompleted": 32,
+  "updatedAt": "2026-12-06T10:01:10Z",
+  "batchSize": 450,
+  "lastBatchCompleted": 11,
   "entriesProcessed": 4425,
   "sensesProcessed": 4792,
   "statusCounts": {
-    "MODEL_TRANSLATED": 315,
-    "HUMAN_REVIEW_REQUIRED": 5,
-    "SOURCE_VERIFIED": 586,
-    "PENDING": 3886
+    "MODEL_TRANSLATED": 4151,
+    "HUMAN_REVIEW_REQUIRED": 55,
+    "SOURCE_VERIFIED": 586
   },
   "sourceCounts": {
-    "llm_context_translation": 314,
+    "llm_context_translation": 4200,
     "upstream_6d2_6d3": 97,
     "kaikki_vi_multiword_pos": 54,
     "wikipedia_wikidata_verified": 261,
     "core_definition_aligned_curated": 112,
     "core_definition_aligned_llm": 6,
     "official_glossary_vi": 44,
-    "pending_translation": 3886,
     "skypedia_multiword_pos": 10,
     "kaikki_vi_domain_marker": 8
   },
-  "outputSha256": "c91a456982ab8c1d41c4530ab02ff9af41a6ada182efa079437f63e117be4364",
+  "outputSha256": "34e1dfd79dd51ca4bc30047e2ff6cc57b9d463b90616cdb1fe4903734833f487",
   "completed": true
 }

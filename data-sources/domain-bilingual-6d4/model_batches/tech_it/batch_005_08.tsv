@@ -1,0 +1,137 @@
+sense_id	meaningVi	translationStatus	note
+6d2_sense:59cb2674d5b3a3a4	gỡ lỗi theo cảm hứng AI vibe debugging (việc sửa lỗi mã chương trình bằng cách nhắc lệnh liên tiếp cho mô hình ngôn ngữ lớn mà hiểu rất ít về cách mã vận hành)	MODEL_TRANSLATED	
+6d2_sense:1482c0939c9999da	khung nhìn cơ sở dữ liệu view (bảng ảo hoặc bảng logic được tạo thành từ tập kết quả của một truy vấn trong cơ sở dữ liệu quan hệ)	MODEL_TRANSLATED	
+6d2_sense:b6b6daddad7e0a48	mô hình góc nhìn kiến trúc view model (khung chuẩn xác định tập hợp nhất quán các góc nhìn dùng trong thiết kế kiến trúc doanh nghiệp, phần mềm hoặc hệ thống)	MODEL_TRANSLATED	
+6d2_sense:496876de0ccaa43a	khung nhìn hiển thị viewport (vùng đa giác đang hiển thị trong đồ họa máy tính hoặc phần nội dung trang web hiện hữu trong cửa sổ trình duyệt)	MODEL_TRANSLATED	
+6d2_sense:5ef0c1f5b49de389	mạng cục bộ ảo VLAN (miền quảng bá được phân chia và cô lập ở tầng liên kết dữ liệu giúp nhiều thiết bị giao tiếp như cùng một mạng LAN vật lý)	MODEL_TRANSLATED	
+6d2_sense:1512a345b7cd8aa2	mạng riêng ảo VPN (mạng thiết lập cho một nhóm người dùng giới hạn hoạt động trên diện rộng và thường dùng mã hóa để bảo vệ thông tin)	MODEL_TRANSLATED	
+6d2_sense:f903478c3bf31c08	ảo hóa virtualization (quá trình dùng phần mềm cho phép một máy chủ vật lý chạy đồng thời nhiều hệ điều hành cô lập dưới dạng các máy ảo)	MODEL_TRANSLATED	
+6d2_sense:61c489e5dd48061f	ảo hóa phần cứng virtualization (việc tạo ra phiên bản ảo của phần cứng máy tính phổ thông ở cùng cấp độ trừu tượng hóa)	MODEL_TRANSLATED	
+6d2_sense:bd3d12f5b9d3bb37	trình ảo hóa virtualizer (phần mềm cung cấp các dịch vụ và cơ chế ảo hóa tài nguyên máy tính)	MODEL_TRANSLATED	
+6d2_sense:5bec3e20565ecf29	virus máy tính (bất kỳ loại phần mềm độc hại nào có khả năng lây nhiễm và gây hại cho hệ thống máy tính)	MODEL_TRANSLATED	
+6d2_sense:127e5b6f442751a7	khả năng quan sát chuỗi cung ứng visibility (đặc tính công khai minh bạch và giải trình xuyên suốt trong chuỗi cung ứng CNTT)	MODEL_TRANSLATED	
+6d2_sense:0984df56cf88844d	mẫu thiết kế khách thăm visitor pattern (mẫu thiết kế hành vi giúp tách rời thuật toán xử lý khỏi cấu trúc đối tượng mà nó tác động)	MODEL_TRANSLATED	
+6d2_sense:31790832b4b7bef5	khung nhìn trực quan visual viewport (phần vùng hiển thị thực tế đang thấy trên màn hình sau khi trừ bàn phím ảo và vùng ngoài khu vực thu phóng)	MODEL_TRANSLATED	
+6d2_sense:d8dbac8d364f9a4b	mạng cục bộ ảo VLAN (miền quảng bá được phân tách và cô lập ở tầng liên kết dữ liệu trong mạng cục bộ)	MODEL_TRANSLATED	
+6d2_sense:860e35acf22021cc	máy ảo VM (phần mềm hoặc môi trường ảo cho phép một máy chủ vật lý chạy đồng thời một hoặc nhiều hệ điều hành khách)	MODEL_TRANSLATED	
+6d2_sense:da8d8557719b616b	số lượng đoạn lặp quan sát Vn (chỉ số thống kê đếm số chuỗi bit liên tiếp giống nhau quan sát được trong dãy độ dài n theo kiểm định NIST)	MODEL_TRANSLATED	
+6d2_sense:4fd0b2bac0123cb1	thoại qua giao thức Internet VoIP (hệ thống viễn thông truyền tải các cuộc gọi điện thoại qua mạng Internet hoặc mạng dùng giao thức IP)	MODEL_TRANSLATED	
+6d2_sense:bbf233ac77a15f41	thoại qua mạng vô tuyến 5G VoNR (chuẩn truyền thông không dây tốc độ cao trên mạng 5G cho điện thoại di động, thiết bị đầu cuối dữ liệu và IoT)	MODEL_TRANSLATED	
+6d2_sense:180e5a2e78978c32	phần tử rỗng HTML void element (phần tử trong HTML không thể chứa nút con hoặc văn bản bên trong nên chỉ có thẻ mở và không được dùng thẻ đóng)	MODEL_TRANSLATED	
+6d2_sense:36a0f76843397777	công nghệ thoại VoIP (công nghệ truyền tải giọng nói dạng số qua mạng IP nhằm tiết kiệm chi phí liên lạc so với điện thoại truyền thống)	MODEL_TRANSLATED	
+6d2_sense:b9211331cc430646	bộ nhớ bay hơi volatile memory (loại bộ nhớ sẽ mất toàn bộ dữ liệu đang lưu giữ ngay khi ngắt hoặc mất nguồn điện)	MODEL_TRANSLATED	
+6d2_sense:3b6114a02be13b0e	mạng riêng ảo VPN (đường liên kết hệ thống thông tin được bảo vệ bằng cơ chế tạo đường hầm, kiểm soát an ninh và dịch địa chỉ điểm cuối)	MODEL_TRANSLATED	
+6d2_sense:910f0dc5b9c242eb	xác minh xóa hủy vật tư lưu trữ VRF (quy trình kiểm thử thiết bị lưu trữ sau khi xóa nhằm đảm bảo không thể đọc lại dữ liệu cũ)	MODEL_TRANSLATED	
+6d2_sense:f66977236e76e784	tải trọng ROA đã xác thực VRP (dữ liệu gồm tiền tố mạng, độ dài tối đa và số AS gốc trích từ chứng chỉ ROA X.509 hợp lệ)	MODEL_TRANSLATED	
+6d2_sense:3b834e86d3f32fb0	lỗ hổng bảo mật vulnerability (điểm yếu trong hệ thống cho phép kẻ tấn công làm suy giảm mức độ an toàn bảo mật của hệ thống)	MODEL_TRANSLATED	
+6d2_sense:e9ae0fe4d4708fe7	phân tích lỗ hổng bảo mật (việc mô tả và đánh giá chính thức các điểm yếu bảo mật tồn tại trong một hệ thống thông tin)	MODEL_TRANSLATED	
+6d2_sense:acb970f2e814bf31	văn phòng chương trình công bố lỗ hổng VDPO (đơn vị điều phối nội bộ trong cơ quan chịu trách nhiệm xử lý các lỗ hổng bảo mật được báo cáo)	MODEL_TRANSLATED	
+6d2_sense:c273ead6ee5f858b	quản lý lỗ hổng bảo mật (năng lực giám sát ISCM phát hiện các lỗ hổng CVE trên thiết bị để ngăn chặn tin tặc lợi dụng mở rộng xâm nhập mạng)	MODEL_TRANSLATED	
+6d2_sense:f738ad723342c95e	tổ chức chuẩn Web toàn cầu W3C (tổ chức quốc tế quy tụ hơn 350 thành viên cùng xây dựng và duy trì các tiêu chuẩn kỹ thuật cho mạng Web)	MODEL_TRANSLATED	
+6d2_sense:929a49abe2151dbf	sáng kiến trợ năng Web WAI (nhóm chuyên trách thuộc W3C xây dựng bộ tiêu chuẩn WCAG, ATAG và UAAG giúp web tiếp cận được với người khuyết tật)	MODEL_TRANSLATED	
+6d2_sense:d1b6581dc2907804	thuật toán thức - ngủ wake-sleep (thuật toán học không giám sát cho mạng nơ-ron luân phiên hai pha thức và ngủ để kết nối các tầng nơ-ron theo hai chiều)	MODEL_TRANSLATED	
+6d2_sense:1c12ae705991dac3	rà soát mã nguồn từng bước walkthrough (quy trình kiểm tra thuật toán và mã nguồn bằng cách lần theo các nhánh thực thi dựa trên điều kiện đầu vào)	MODEL_TRANSLATED	
+6d2_sense:a801965a2282a8ac	mạng diện rộng WAN (mạng truyền dữ liệu vật lý hoặc logic phục vụ lượng lớn người dùng trên phạm vi địa lý rộng lớn hơn nhiều so với mạng LAN)	MODEL_TRANSLATED	
+6d2_sense:7c2fd9dead4e9a94	giao thức ứng dụng không dây WAP (tiêu chuẩn quy định cách cung cấp kết nối Internet và dịch vụ nâng cao trên thiết bị di động không dây)	MODEL_TRANSLATED	
+6d2_sense:3bfaeb50f88bab45	hàm mất mát Wasserstein (hàm mất mát phổ biến trong mạng GAN dựa trên khoảng cách dịch chuyển đất giữa phân phối dữ liệu sinh ra và dữ liệu thật)	MODEL_TRANSLATED	
+6d2_sense:0185041b1ea2085d	[Cần rà soát nguồn] dạng rút gọn của mô hình thác nước (waterfall model), thiếu định nghĩa đầy đủ	HUMAN_REVIEW_REQUIRED	short_form_definition_stub
+6d2_sense:682f633be107dc6e	tấn công hố nước watering hole attack (chiến lược tấn công nhắm vào một nhóm mục tiêu bằng cách cài mã độc lên các trang web mà nhóm đó thường truy cập)	MODEL_TRANSLATED	
+6d2_sense:47b742a402101b79	ma trận sóng nhỏ wavelet matrix (cấu trúc dữ liệu gọn dùng biểu diễn dãy phần tử đã sắp xếp và hỗ trợ các phép truy vấn nhanh trên chuỗi)	MODEL_TRANSLATED	
+6d2_sense:2ff36bee7e50b59c	hướng dẫn trợ năng nội dung Web WCAG (khuyến nghị của W3C gồm 13 hướng dẫn theo 4 nguyên tắc giúp nội dung web dễ tiếp cận với người khuyết tật)	MODEL_TRANSLATED	
+6d2_sense:7116cbf96c2fc9a4	hiệu năng Web web performance (thước đo khách quan về thời gian tải, dựng hình và độ mượt tương tác cùng trải nghiệm chủ quan của người dùng trên trang web)	MODEL_TRANSLATED	
+6d2_sense:7a7a61003fa82acf	ngôn ngữ mô tả dịch vụ Web WSDL (định dạng XML mô tả các điểm cuối dịch vụ mạng, giao diện trừu tượng và thông số triển khai kết hợp cùng UDDI)	MODEL_TRANSLATED	
+6d2_sense:3bdb6be105dc741c	tiêu chuẩn Web web standards (hệ thống quy chuẩn kỹ thuật do các tổ chức quốc tế ban hành để đảm bảo mạng Web vận hành nhất quán, mở và dễ truy cập)	MODEL_TRANSLATED	
+6d2_sense:ef00a6f4ac1139c1	định dạng mã máy ảo WebAssembly Wasm (định dạng mã nhị phân di động làm đích biên dịch cho C, C++, Rust chạy hiệu năng cao trên trình duyệt và máy chủ)	MODEL_TRANSLATED	
+6d2_sense:a307763419546b6a	ngôn ngữ nhị phân WebAssembly Wasm (định dạng lập trình nhị phân mở chạy trên trình duyệt hiện đại để tăng tốc hiệu năng và mở rộng tính năng trang web)	MODEL_TRANSLATED	
+6d2_sense:873f0ec12e13321d	máy quay mạng webcam (máy quay video có thể truyền trực tiếp hình ảnh theo thời gian thực qua mạng máy tính hoặc mạng Web)	MODEL_TRANSLATED	
+6d2_sense:919b11d08d65d28a	giao thức WebDAV (phần mở rộng của HTTP cho phép máy khách tạo, xóa, cập nhật nội dung và quản lý siêu dữ liệu trang web từ xa)	MODEL_TRANSLATED	
+6d2_sense:271f666e22474635	chuẩn tiện ích mở rộng WebExtensions (hệ thống API đa trình duyệt để phát triển tiện ích mở rộng tương thích giữa Firefox, Chrome, Edge, Opera và Safari)	MODEL_TRANSLATED	
+6d2_sense:67b181ab45457fb6	thư viện đồ họa WebGL (API JavaScript dựa trên OpenGL ES 2.0 do Khronos Group duy trì để vẽ đồ họa 2D và 3D tương tác trong phần tử canvas HTML)	MODEL_TRANSLATED	
+6d2_sense:c24b11462e385db9	ngôn ngữ mô tả giao diện WebIDL (ngôn ngữ mô tả kiểu dữ liệu, giao diện và phương thức cấu thành API Web độc lập với ngôn ngữ cài đặt bên dưới)	MODEL_TRANSLATED	
+6d2_sense:279b8b733a031c02	nền tảng kết xuất WebKit (nhân trình duyệt mã nguồn mở phát triển từ KHTML dùng để hiển thị trang web trong Apple Safari và nhiều trình duyệt di động)	MODEL_TRANSLATED	
+6d2_sense:e53878033b93eb03	định dạng video WebM (định dạng video web mở, miễn phí bản quyền và được hỗ trợ mặc định trên mọi trình duyệt hiện đại)	MODEL_TRANSLATED	
+6d2_sense:dbda6de62f3afe46	quản trị viên trang web webmaster (người phụ trách triển khai kỹ thuật trang web bằng HTML, CSS, JavaScript hoặc ngôn ngữ kịch bản máy chủ)	MODEL_TRANSLATED	
+6d2_sense:c0c4d04842dc53a6	định dạng ảnh WebP (định dạng nén ảnh không mất dữ liệu và có mất dữ liệu tối ưu cho web do Google phát triển)	MODEL_TRANSLATED	
+6d2_sense:0a48114178670ceb	giao tiếp thời gian thực WebRTC (API web cho phép gọi video, gọi thoại và chia sẻ tệp ngang hàng P2P trực tiếp trên trình duyệt)	MODEL_TRANSLATED	
+6d2_sense:caea2adace47d477	giao thức WebSockets (giao thức thiết lập kết nối TCP hai chiều bền vững giữa máy khách và máy chủ để đẩy dữ liệu thời gian thực)	MODEL_TRANSLATED	
+6d2_sense:07f50d4098e99233	định dạng phụ đề WebVTT (đặc tả W3C cho tệp văn bản đồng bộ thời gian dùng làm phụ đề, thuyết minh và chương mục cho thẻ track HTML)	MODEL_TRANSLATED	
+6d2_sense:0e6e873c0f821c5c	trọng số weight (giá trị hệ số mà mô hình nhân với đầu vào để tính toán dự đoán; huấn luyện là quá trình tìm bộ trọng số tối ưu)	MODEL_TRANSLATED	
+6d2_sense:553d8fe2bd93b666	bình phương tối thiểu luân phiên có trọng số WALS (thuật toán phân rã ma trận cho hệ thống gợi ý luân phiên tối ưu hóa hai ma trận nhân tử)	MODEL_TRANSLATED	
+6d2_sense:a723738ddb4c1a3e	tổng có trọng số weighted sum (tổng tất cả các giá trị đầu vào liên quan sau khi nhân từng giá trị với trọng số tương ứng của nó)	MODEL_TRANSLATED	
+6d2_sense:eb5b203e5a7df33f	hệ quy chiếu trắc địa thế giới WGS 84 (hệ tọa độ địa tâm chuẩn do Bộ Quốc phòng Mỹ dùng cho GPS và dữ liệu không gian địa lý toàn cầu)	MODEL_TRANSLATED	
+6d2_sense:391bacf60c17d1c7	nhóm công tác công nghệ siêu văn bản Web WHATWG (cộng đồng do nhân sự Apple, Mozilla và Opera thành lập năm 2004 để phát triển chuẩn HTML, DOM và Fetch)	MODEL_TRANSLATED	
+6d2_sense:7037e8412b667114	kiểm thử hộp trắng white box testing (phương pháp kiểm thử dựa trên hiểu biết đầy đủ về cấu trúc nội bộ và chi tiết mã nguồn của đối tượng đánh giá)	MODEL_TRANSLATED	
+6d2_sense:1831be5d5ca0f610	làm trắng khóa key whitening (tăng cường bảo mật cho mã khối lặp bằng các bước kết hợp trực tiếp dữ liệu với từng phần của khóa mật mã)	MODEL_TRANSLATED	
+6d2_sense:024ee7bf5da1befe	khoảng trắng whitespace (các ký tự tạo khoảng cách ngang hoặc dọc dùng để phân tách token trong HTML, CSS, JavaScript và ngôn ngữ lập trình)	MODEL_TRANSLATED	
+6d2_sense:ae9ebc4827103ae4	mạng không dây Wi-Fi (thuật ngữ phổ biến chỉ mạng cục bộ không dây tuân thủ bộ giao thức chuẩn IEEE 802.11)	MODEL_TRANSLATED	
+6d2_sense:3ae4f88b2028b666	bộ dữ liệu từ trong ngữ cảnh WiC (tập dữ liệu Words in Context đánh giá khả năng phân biệt nghĩa đa nghĩa của mô hình ngôn ngữ theo ngữ cảnh câu)	MODEL_TRANSLATED	
+6d2_sense:0892110ffe5efd7a	kho lưu trữ cột rộng wide column store (loại cơ sở dữ liệu NoSQL cho phép mỗi hàng sở hữu một tập hợp cột tùy biến linh hoạt)	MODEL_TRANSLATED	
+6d2_sense:d0710967b4c7cbe8	mô hình rộng wide model (mô hình tuyến tính nhiều đặc trưng đầu vào thưa kết nối thẳng tới nút đầu ra, dễ kiểm tra lỗi và hay kết hợp biến đổi chéo đặc trưng)	MODEL_TRANSLATED	
+6d2_sense:771419406528f51b	chiều rộng tầng mạng nơ-ron width (số lượng nơ-ron nằm trong một tầng cụ thể của mạng nơ-ron nhân tạo)	MODEL_TRANSLATED	
+6d2_sense:7b2348cd105f2d41	bộ dữ liệu tóm tắt đa ngôn ngữ WikiLingua (tập dữ liệu trích từ WikiHow gồm cặp bài viết hướng dẫn và bản tóm tắt dùng đánh giá khả năng tóm tắt của LLM)	MODEL_TRANSLATED	
+6d2_sense:60d522c07fb23cde	công nghệ mạng đô thị không dây WiMAX (công nghệ mạng WMAN chuẩn IEEE 802.16 phục vụ kết nối băng rộng cố định, truyền dẫn đường trục và truy nhập di động)	MODEL_TRANSLATED	
+6d2_sense:5b519bb1f2e1f093	đối tượng đại diện cửa sổ WindowProxy (đối tượng bao bọc Window trong mọi ngữ cảnh duyệt web giúp chuyển tiếp thao tác sang đối tượng Window hiện hành)	MODEL_TRANSLATED	
+6d2_sense:80c8ba36835a4bca	cơ chế thắng ăn tất winner-take-all (kiến trúc mạng nơ-ron trong đó các nơ-ron cùng tầng cạnh tranh lẫn nhau để giành quyền kích hoạt)	MODEL_TRANSLATED	
+6d2_sense:e70bfc86af6250e0	bộ thử thách Winograd Schema Challenge (định dạng bài toán và tập dữ liệu kiểm tra khả năng LLM xác định đúng danh ngữ mà một đại từ tham chiếu tới)	MODEL_TRANSLATED	
+6d2_sense:e13aced24cf2fa7e	kết nối không dây wireless (kết nối mạng máy tính truyền dữ liệu bằng sóng vô tuyến thay vì dây cáp)	MODEL_TRANSLATED	
+6d2_sense:2e530e0bf4c4bd3a	mạng chuẩn Wi-Fi Wireless Fidelity (mạng cục bộ không dây hoạt động theo tiêu chuẩn giao thức IEEE 802.11)	MODEL_TRANSLATED	
+6d2_sense:e59f29eb52b1bd98	mạng cục bộ không dây WLAN (nhóm điểm truy cập không dây và hạ tầng liên kết trong phạm vi hẹp như văn phòng nhằm mở rộng mạng LAN có dây)	MODEL_TRANSLATED	
+6d2_sense:217f772ba97a174b	mạng cá nhân không dây WPAN (mạng không dây quy mô nhỏ tầm ngắn kết nối một vài thiết bị trong phạm vi một căn phòng mà không cần cáp)	MODEL_TRANSLATED	
+6d2_sense:08d862e8283e8548	điện báo vô tuyến wireless telegraphy (hệ thống truyền điện báo bằng sóng vô tuyến thay vì đường dây dẫn điện)	MODEL_TRANSLATED	
+6d2_sense:0cf457cd46d48854	máy chủ chứng thực chuyển đổi dự phòng witness (thực thể máy chủ cơ sở dữ liệu bổ sung quyết định thời điểm máy chủ gương tiếp quản khi xảy ra sự cố)	MODEL_TRANSLATED	
+6d2_sense:f7ffda526bbf98aa	hội nghị dịch máy WMT (hội nghị chuyên đề về tiến bộ trong hệ thống dịch máy, bắt nguồn từ tên gọi ban đầu Workshop on Machine Translation)	MODEL_TRANSLATED	
+6d2_sense:a618093fd67c79ba	đơn vị từ truyền thông word (đơn vị đo lượng văn bản trong truyền tin tương đương năm ký tự và một khoảng trắng)	MODEL_TRANSLATED	
+6d2_sense:562fea6f7d4b5c7b	vectơ từ word vector (vectơ gồm các trọng số biểu diễn ngữ nghĩa của một từ dưới dạng số học cho mô hình xử lý)	MODEL_TRANSLATED	
+6d2_sense:c28f7edc3d5cbc93	tìm kiếm tức thì theo từng ký tự word-wheeling (phương thức tìm kiếm cơ sở dữ liệu cập nhật ngay danh sách kết quả khớp sau mỗi ký tự người dùng gõ)	MODEL_TRANSLATED	
+6d2_sense:49d260fd2cdfa7f8	bộ dữ liệu từ trong ngữ cảnh Words in Context (tập dữ liệu đánh giá khả năng LLM xác định xem từ đa nghĩa có cùng nghĩa trong hai câu khác nhau hay không)	MODEL_TRANSLATED	
+6d2_sense:b43bf290e76149c3	[Cần rà soát nguồn] định nghĩa chứa cụm từ hồi chỉ "such groups" bị tách khỏi nghĩa trước đó	HUMAN_REVIEW_REQUIRED	unresolved_anaphor_such_groups
+6d2_sense:e44e064ad0c63816	thư mục làm việc hiện hành working directory (thư mục hiện tại mà các câu lệnh hệ thống mặc định thao tác lên nếu không chỉ định đường dẫn khác)	MODEL_TRANSLATED	
+6d2_sense:1e7dac6bc8dfcba3	không gian làm việc workspace (vùng trống trên màn hình hoặc cửa sổ đóng vai trò khung chứa cho các cửa sổ hay đối tượng giao diện khác)	MODEL_TRANSLATED	
+6d2_sense:4a214daabf897b31	hệ quy chiếu trắc địa thế giới năm 1984 WGS 84 (hệ quy chiếu toàn cầu chuẩn của Bộ Quốc phòng Mỹ cho hệ thống định vị GPS và thông tin địa không gian)	MODEL_TRANSLATED	
+6d2_sense:4ef28b6d48ee204a	công nghệ kết nối không dây băng rộng WiMAX (mạng đô thị không dây theo họ chuẩn IEEE 802.16 phục vụ truy nhập băng rộng chặng cuối và đường trục)	MODEL_TRANSLATED	
+6d2_sense:60b967f9641c5065	sâu máy tính worm (chương trình tự nhân bản lan truyền độc lập qua mạng máy tính, khác với virus vốn chèn mã vào tệp thực thi khác)	MODEL_TRANSLATED	
+6d2_sense:b21040ae01672ffb	có thể khai thác thành sâu mạng wormable (chỉ lỗ hổng phần mềm nghiêm trọng cho phép kẻ tấn công phát triển thành sâu máy tính tự lây lan qua mạng)	MODEL_TRANSLATED	
+6d2_sense:c469a55b6cb2c5b1	hàm bao bọc wrapper (hàm dùng để gọi lại một hay nhiều hàm khác nhằm đơn giản hóa thao tác hoặc điều chỉnh hành vi, ví dụ thư viện SDK)	MODEL_TRANSLATED	
+6d2_sense:5bb34ab1a00c782a	[Cần rà soát nguồn] định nghĩa chỉ lặp lại cụm từ Write-Once Read Many và dẫn chiếu sang CD-R, thiếu giải thích nội dung	HUMAN_REVIEW_REQUIRED	tautological_expansion_stub
+6d2_sense:23a8217a46baa5d3	nhật ký ghi trước write-ahead log (tệp nhật ký ghi lại mọi thay đổi cơ sở dữ liệu trước khi áp dụng chính thức vào dữ liệu gốc để đảm bảo bền vững)	MODEL_TRANSLATED	
+6d2_sense:9e2d937031945950	kỹ thuật ghi nhật ký trước WAL (kỹ thuật ghi mọi thao tác sửa đổi cơ sở dữ liệu vào tệp nhật ký trước khi áp dụng lên bảng dữ liệu chính)	MODEL_TRANSLATED	
+6d2_sense:8ae2b9b247995f8e	máy trạm workstation WS (máy tính hiệu năng cao dùng cho các tác vụ chuyên môn như lập trình, kỹ thuật và thiết kế đồ họa)	MODEL_TRANSLATED	
+6d2_sense:92dbd7e2562b7abe	bài toán Winograd Schema Challenge WSC (bộ thử thách đánh giá năng lực suy luận giải tham chiếu đại từ của mô hình ngôn ngữ)	MODEL_TRANSLATED	
+6d2_sense:2980aebb901453ae	thống kê kiểm định chi bình phương X2 (đại lượng thống kê chi bình phương tính trên các giá trị quan sát được trong bộ kiểm định NIST)	MODEL_TRANSLATED	
+6d2_sense:6ecf171aa07a314b	ngôn ngữ kiểm soát truy cập mở rộng XACML (ngôn ngữ đa dụng chuẩn hóa dùng để mô tả và thực thi các chính sách kiểm soát truy cập)	MODEL_TRANSLATED	
+6d2_sense:382405dc0a441105	chuẩn biểu mẫu XForms (quy chuẩn xây dựng biểu mẫu web và xử lý dữ liệu biểu mẫu theo định dạng XML)	MODEL_TRANSLATED	
+6d2_sense:538788ec786923ef	ngôn ngữ đánh dấu siêu văn bản mở rộng XHTML (biến thể tài liệu HTML được viết tuân thủ chặt chẽ các quy tắc cú pháp của XML)	MODEL_TRANSLATED	
+6d2_sense:e444d3952370f156	chuẩn nhúng tài liệu XInclude (khuyến nghị của W3C định nghĩa thẻ nhúng cho phép một tài liệu XML lồng ghép nội dung từ tệp XML hoặc tệp văn bản khác)	MODEL_TRANSLATED	
+6d2_sense:39130709ae34d1a0	bộ dữ liệu tóm tắt đa ngữ XL-Sum (kho bài báo BBC kèm tóm tắt đa ngôn ngữ dùng để đánh giá khả năng tóm tắt văn bản trừu tượng của LLM)	MODEL_TRANSLATED	
+6d2_sense:8db6b07cbf3a2a91	trình biên dịch đại số tuyến tính tăng tốc XLA (trình biên dịch học máy mã nguồn mở tối ưu tính toán trên GPU, CPU và bộ tăng tốc phần cứng AI)	MODEL_TRANSLATED	
+6d2_sense:27b48984d0c9b8d6	chuẩn liên kết XLink (tiêu chuẩn của W3C dùng để mô tả các siêu liên kết giữa tài liệu XML với XML hoặc các tài liệu khác)	MODEL_TRANSLATED	
+6d2_sense:88219d527dd5423d	ngôn ngữ đánh dấu mở rộng XML (siêu ngôn ngữ đánh dấu linh hoạt do W3C chuẩn hóa cho phép tự định nghĩa thẻ để mô tả và trao đổi dữ liệu)	MODEL_TRANSLATED	
+6d2_sense:63c5ed91bf089559	định dạng XML (định dạng văn bản linh hoạt được thiết kế để mô tả cấu trúc dữ liệu phục vụ xuất bản và trao đổi điện tử)	MODEL_TRANSLATED	
+6d2_sense:b3aeb5b6e9ad328d	đánh dấu an ninh thông tin XML ISM (chuẩn quy định thuộc tính XML gắn nhãn phân loại độ nhạy cảm tài liệu theo tiêu chuẩn CAPCO)	MODEL_TRANSLATED	
+6d2_sense:060caf3677822896	đối tượng XMLHttpRequest XHR (API JavaScript truyền thống gửi yêu cầu HTTP giữa trình duyệt và máy chủ trước khi có Fetch API thay thế)	MODEL_TRANSLATED	
+6d2_sense:c705a4984fef8ddd	hàm đầu ra mở rộng XOF (hàm mật mã trên chuỗi bit cho phép kéo dài độ dài chuỗi kết quả đầu ra tới bất kỳ kích thước mong muốn nào)	MODEL_TRANSLATED	
+6d2_sense:736fc5bab15702a4	ngôn ngữ truy vấn XPath (ngôn ngữ truy vấn dùng để định vị và trích xuất các phần tử, thuộc tính và nội dung bên trong tài liệu XML)	MODEL_TRANSLATED	
+6d2_sense:1a7d53ea1a86ff42	bộ xử lý tăng tốc chuyên dụng XPU (bất kỳ đơn vị phần cứng tính toán nào thiết kế tối ưu cho một khối lượng công việc đặc thù như trí tuệ nhân tạo)	MODEL_TRANSLATED	
+6d2_sense:6a17f32051a9fb43	ngôn ngữ truy vấn XQuery (ngôn ngữ lập trình truy vấn dùng để tìm kiếm, trích xuất và cập nhật dữ liệu trong cơ sở dữ liệu XML)	MODEL_TRANSLATED	
+6d2_sense:b75b22cf4722b07b	ngôn ngữ chuyển đổi bảng kiểu mở rộng XSLT (ngôn ngữ khai báo chuyển đổi tài liệu XML sang XML khác, HTML, PDF hoặc văn bản thuần qua bảng kiểu)	MODEL_TRANSLATED	
+6d2_sense:9c2286778a4dc50b	tấn công chèn kịch bản liên trang XSS (lỗ hổng bảo mật web cho phép kẻ tấn công chèn mã kịch bản phía máy khách để thực thi trên trình duyệt người dùng khác)	MODEL_TRANSLATED	
+6d2_sense:1fa7e2e0ecec02ba	bộ dữ liệu tóm tắt cực ngắn XSum (tập dữ liệu Extreme Summarization dùng để đánh giá khả năng tóm tắt văn bản thành một câu cô đọng)	MODEL_TRANSLATED	
+6d2_sense:2037aad745816ac1	lược đồ ô bản đồ XYZ (cấu trúc URL phân phát mảnh bản đồ với X và Y là tọa độ ô lưới còn Z là mức độ phóng to)	MODEL_TRANSLATED	
+6d2_sense:09c660b1d891faf1	phép nhúng Yoneda (phép nhúng một phạm trù vào phạm trù các hàm tử từ phạm trù đó tới phạm trù tập hợp thông qua hàm tử Yoneda)	MODEL_TRANSLATED	
+6d2_sense:545bf286896744cc	chuẩn hóa điểm Z Z-score normalization (kỹ thuật co giãn đặc trưng bằng cách chuyển giá trị thô sang số lần độ lệch chuẩn tính từ giá trị trung bình)	MODEL_TRANSLATED	
+6d2_sense:e7150fb046d849c3	quy tắc không - một - vô hạn (nguyên tắc thiết kế cơ sở dữ liệu và giao diện chỉ nên giới hạn số lượng thực thể ở 0, 1 hoặc không giới hạn)	MODEL_TRANSLATED	
+6d2_sense:69c261fa58fecfdd	kiến trúc không tin cậy mặc định Zero Trust (tập hợp nguyên lý bảo mật nhằm thực thi quyền truy cập tối thiểu chính xác theo từng yêu cầu khi coi mạng luôn tiềm ẩn xâm nhập)	MODEL_TRANSLATED	
+6d2_sense:c2b952011678138a	bằng chứng không tiết lộ thông tin Zero-Knowledge Proof (cơ chế mật mã cho phép bên chứng minh thuyết phục bên kiểm chứng rằng một mệnh đề đúng mà không lộ thêm thông tin nào)	MODEL_TRANSLATED	
+6d2_sense:df6ec62cac86fb78	gợi nhắc không ví dụ zero-shot prompting (kiểu câu lệnh yêu cầu mô hình ngôn ngữ lớn thực hiện tác vụ trực tiếp mà không cung cấp ví dụ minh họa trước)	MODEL_TRANSLATED	
+6d2_sense:4345ecee1e516961	xóa trắng về không zeroization (thao tác hủy hoàn toàn khóa mật mã hoặc dữ liệu bí mật sao cho không thể khôi phục lại bất kỳ giá trị nào)	MODEL_TRANSLATED	
+6d2_sense:9674d228832caa53	xóa sạch tham số nhạy cảm zeroization (việc xóa toàn bộ dữ liệu nhạy cảm khỏi mô-đun mật mã nhằm chống rò rỉ nếu thiết bị bị chiếm đoạt)	MODEL_TRANSLATED	
+6d2_sense:ae19cec928fc496e	bằng chứng không tiết lộ ZKP (giao thức mật mã giúp chứng minh tính đúng đắn của một phát biểu mà không làm rò rỉ thông tin bí mật kèm theo)	MODEL_TRANSLATED	
+6d2_sense:ce359565eadec0c6	máy tính ma zombie computer (máy tính nối Internet bị tin tặc chiếm quyền qua mã độc để thực hiện các tác vụ phá hoại theo điều khiển từ xa)	MODEL_TRANSLATED	
+6d2_sense:5625a31a853b4465	máy chủ điều khiển mạng ma zombie master (trung tâm chỉ huy và điều khiển các máy tính ma hoặc mạng botnet bị xâm nhập)	MODEL_TRANSLATED	
+6d2_sense:62d72eee731d33f1	ở trạng thái xác sống zombie (chỉ tiến trình đã kết thúc chờ thu dọn hoặc máy tính bị phần mềm độc hại điều khiển ngầm)	MODEL_TRANSLATED	
+6d2_sense:812160ad3d1912d9	vùng phân giải tên miền DNS zone (tập hợp bản ghi tài nguyên DNS thuộc tên miền và các tên miền con chưa được ủy quyền sang thẩm quyền khác)	MODEL_TRANSLATED	
+6d2_sense:2265c56d812b977f	vùng mạng AppleTalk zone (nhóm logic các thiết bị mạng trong giao thức mạng AppleTalk cũ)	MODEL_TRANSLATED	
+6d2_sense:1ce28dc68aa97a2e	thuật toán nén Zstandard (thuật toán nén không mất dữ liệu đa dụng tốc độ cao zstd đạt tỷ lệ nén tốt tương đương hoặc vượt zlib và brotli)	MODEL_TRANSLATED	
+6d2_sense:d3dc9449d3dc61f8	kiến trúc không tin cậy ZT (mô hình bảo mật bỏ qua niềm tin mặc định nội mạng và kiểm tra nghiêm ngặt quyền tối thiểu cho mọi yêu cầu truy cập)	MODEL_TRANSLATED	
+6d2_sense:3fc223450538c81b	kiến trúc không tin cậy ZTA (kế hoạch an ninh mạng doanh nghiệp áp dụng nguyên lý Zero Trust bao gồm quan hệ thành phần, quy trình và chính sách truy cập)	MODEL_TRANSLATED	
+6d2_sense:d5b3318bbeba09f4	độ lệch kiểm định chi bình phương ∇ψ²m (thước đo mức độ khớp giữa giá trị quan sát được và giá trị kỳ vọng trong bộ kiểm định tính ngẫu nhiên NIST)	MODEL_TRANSLATED	

@@ -1,0 +1,450 @@
+sense_id	meaningVi	translationStatus	note
+6d3_sense:31822c8738fc0a79	tính đồng độ nhọn (đặc tính của chuỗi biến ngẫu nhiên mà mọi biến đều có cùng độ nhọn hữu hạn)	MODEL_TRANSLATED	
+6d3_sense:3084686f6cc137d5	đồng phương sai (có cùng phương sai hữu hạn đối với mọi phần tử)	MODEL_TRANSLATED	
+6d3_sense:de34a9e5608c037b	tính đồng phương sai (đặc tính của tập hợp biến ngẫu nhiên khi mỗi biến đều có cùng phương sai hữu hạn)	MODEL_TRANSLATED	
+6d3_sense:42cae4528d0b149e	danh sách sinh viên danh dự (bảng ghi danh những sinh viên có thành tích học tập xuất sắc tại trường đại học hoặc cao đẳng)	MODEL_TRANSLATED	
+6d3_sense:367c364ce78bc518	mệnh đề Horn (mệnh đề tuyển các câu đơn có tối đa một câu khẳng định dương)	MODEL_TRANSLATED	
+6d3_sense:53f8025a7b621e91	in tách trang riêng biệt (chiếm trọn một trang riêng thay vì xen giữa dòng văn bản, như hình minh họa toàn trang)	MODEL_TRANSLATED	
+6d3_sense:f7f69916a6035a2f	nhiễm khuẩn bệnh viện (tình trạng nhiễm trùng phát sinh ở người bệnh trong quá trình chăm sóc điều trị tại bệnh viện)	MODEL_TRANSLATED	
+6d3_sense:a6e2aa10bb5d756b	khủng hoảng nhà ở (tình trạng nhu cầu nhà ở vượt xa nguồn cung gây khó khăn về khả năng chi trả, vô gia cư và áp lực tài chính)	MODEL_TRANSLATED	
+6d3_sense:176d6e9b901ce5a8	Chương trình Đánh giá Trung học Phổ thông HSAP (viết tắt của High School Assessment Program)	MODEL_TRANSLATED	
+6d3_sense:68efa15eb05b548b	siêu phân phối xác suất (tập hợp các phân phối xác suất được tham số hóa)	MODEL_TRANSLATED	
+6d3_sense:5784639ca9d0c304	phân phối siêu bội (phân phối xác suất rời rạc mô tả xác suất thu được k lần thành công trong n lần rút không hoàn lại từ tổng thể hữu hạn)	MODEL_TRANSLATED	
+6d3_sense:0ae7ddb6d6b81378	biến ngẫu nhiên siêu bội (biến ngẫu nhiên có phân phối xác suất là phân phối siêu bội)	MODEL_TRANSLATED	
+6d3_sense:7e4f997d73ea050a	bước nhảy siêu số học (một dạng bước nhảy Turing trong lý thuyết siêu số học)	MODEL_TRANSLATED	
+6d3_sense:0e33c66fb6d418d7	siêu thuộc tính (sự khái quát hóa của một thuộc tính hoặc các tập hợp thuộc tính)	MODEL_TRANSLATED	
+6d3_sense:b8a4c8b93eb3f441	siêu lược đồ (sự mở rộng khái niệm lược đồ có số ngôi thay đổi)	MODEL_TRANSLATED	
+6d3_sense:37c459a3ec66ac04	tiền đề phụ / bổ đề nhỏ (mệnh đề phụ hoặc bước quy nạp nhỏ nằm trong một tam đoạn luận lớn hơn)	MODEL_TRANSLATED	
+6d3_sense:7b20b833d3eb811a	giả thuyết khoa học (nhận định bước đầu về thế giới tự nhiên; khái niệm chưa được kiểm chứng nhưng nếu đúng sẽ giải thích được sự kiện hay hiện tượng)	MODEL_TRANSLATED	
+6d3_sense:887fce7598a71169	chương trình Tú tài Quốc tế IB (viết tắt của International Baccalaureate program)	MODEL_TRANSLATED	
+6d3_sense:3bd17550096d25ef	tại cùng nguồn vừa trích dẫn ngay trước đó (ký hiệu chú thích tài liệu tham khảo dẫn lại đúng nguồn liền trước)	MODEL_TRANSLATED	
+6d3_sense:30b1e1362b81b157	cùng trứng / đồng hợp tử (chỉ cặp song sinh được hình thành từ cùng một trứng)	MODEL_TRANSLATED	
+6d3_sense:fcb5d0c0e1abee31	đồng nhất hóa (coi như ngang bằng hoặc giống hệt nhau)	MODEL_TRANSLATED	
+6d3_sense:97ccf1b86f42265b	hệ tư tưởng / lý luận tư tưởng (hệ thống lý thuyết mang tính tưởng tượng hoặc tầm nhìn tư tưởng)	MODEL_TRANSLATED	
+6d3_sense:8e74ec54d40a09a1	có thể bỏ qua trong ước lượng (không liên quan đến các tham số đang được ước lượng)	MODEL_TRANSLATED	
+6d3_sense:9ed6af23096716ca	ngụy biện lấy cái chưa biết chứng minh cái chưa biết (lập luận sai lầm khi cố chứng minh điều chưa rõ bằng giả định cũng chưa được chứng minh)	MODEL_TRANSLATED	
+6d3_sense:445122af5780ff31	tính độc lập và đồng phân phối (trạng thái các biến ngẫu nhiên độc lập và có cùng phân phối xác suất)	MODEL_TRANSLATED	
+6d3_sense:fc32e1a4a949190e	hình tượng / pho tượng mô tả (hình ảnh tái hiện một con người, đặc biệt dưới dạng điêu khắc)	MODEL_TRANSLATED	
+6d3_sense:f55088f5e024df5c	phương pháp dạy học nhúng ngôn ngữ (hình thức dạy ngoại ngữ bằng cách dùng chính ngoại ngữ đó giảng dạy các môn học khác)	MODEL_TRANSLATED	
+6d3_sense:c4f5016456a00279	thuộc phương pháp nhúng ngôn ngữ (sử dụng hoặc liên quan đến kỹ thuật giảng dạy hòa mình vào ngôn ngữ)	MODEL_TRANSLATED	
+6d3_sense:f4f8a55f36c60c46	nhập cư (chuyển đến một quốc gia mới và thay đổi nơi cư trú)	MODEL_TRANSLATED	
+6d3_sense:c5849fe4002d4654	sự va chạm giao chiến (tác động dữ dội khi các cá nhân hoặc nhóm bước vào giao tranh)	MODEL_TRANSLATED	
+6d3_sense:90ee35b04f8092e5	tình trạng quá tải hồ sơ tuyển sinh (tình huống cơ sở đào tạo nhận số hồ sơ đủ chuẩn vượt quá chỉ tiêu tiếp nhận nên đạt ngưỡng tối thiểu vẫn chưa chắc trúng tuyển)	MODEL_TRANSLATED	
+6d3_sense:541f689d7f78bdd8	kéo theo / bao hàm tất yếu (đòi hỏi, liên đới hoặc hàm ý như một hệ quả hay yếu tố đi kèm tất yếu)	MODEL_TRANSLATED	
+6d3_sense:ebcdeb510d28dd4d	phép kéo theo logic (phép nối trong phép tính mệnh đề kết nối A và B theo nghĩa nếu A đúng thì B đúng)	MODEL_TRANSLATED	
+6d3_sense:75cccf805054c5e6	điều được suy ra / hàm ý (nội dung được suy diễn, kéo theo hoặc ngụ ý)	MODEL_TRANSLATED	
+6d3_sense:4482d50f1b113f3a	phép tính mệnh đề chỉ dùng phép kéo theo (phiên bản tối giản của logic mệnh đề chỉ sử dụng hai phép nối kéo theo và hằng sai)	MODEL_TRANSLATED	
+6d3_sense:47ae0cfe6f107b15	tiền kiện của phép kéo theo (vế điều kiện đứng trước trong mệnh đề kéo theo)	MODEL_TRANSLATED	
+6d3_sense:7d84815cf3916f39	ngụ ý / hàm ý (diễn đạt hoặc nêu ra một cách gián tiếp)	MODEL_TRANSLATED	
+6d3_sense:8d8a40b8105f8aef	quy tắc nhập tiền đề trong logic (quy luật logic chuyển dạng lồng nhau thành hội điều kiện)	MODEL_TRANSLATED	
+6d3_sense:72eec5162783b3d0	áp đặt / cưỡng chế (buộc phải hành xử theo một cách thức nhất định)	MODEL_TRANSLATED	
+6d3_sense:70946f7a02de6fbe	bất vị từ / tự quy chiếu tổng thể (chỉ có thể định nghĩa thông qua một tập toàn thể mà chính nó là một bộ phận)	MODEL_TRANSLATED	
+6d3_sense:4f175fc81021e8ee	phép quy gán điền khuyết dữ liệu (quá trình thay thế dữ liệu bị thiếu bằng các giá trị ước lượng thay thế)	MODEL_TRANSLATED	
+6d3_sense:8df9ca24acc75db8	quy gán điền giá trị thiếu (thay thế các dữ liệu bị khuyết bằng giá trị thay thế ước lượng)	MODEL_TRANSLATED	
+6d3_sense:01b847d7b301b863	đang thuộc diện sinh viên chịu kỷ luật học đường (đang trong tình trạng học trò, chịu sự điều chỉnh của quy chế đại học dành cho thành viên bậc dưới)	MODEL_TRANSLATED	
+6d3_sense:185a63878c0ea059	diễn ra ngay trong giờ học (xảy ra trong lúc tiết học hoặc buổi giảng đang tiến hành)	MODEL_TRANSLATED	
+6d3_sense:fcb9b531a280ffcd	hình thức đình chỉ học tại trường (biện pháp kỷ luật buộc học sinh vi phạm vẫn đến trường làm bài tập ở phòng riêng thay vì vào lớp học chính)	MODEL_TRANSLATED	
+6d3_sense:8f997f66622eaa0d	điểm nghẽn phát triển trong hệ thống giáo dục (bất kỳ khâu nào trong hệ thống giáo dục làm cản trở sự phát triển của cá nhân)	MODEL_TRANSLATED	
+6d3_sense:e48703ac977f242e	phép tuyển bao gồm (phép tuyển logic đúng khi có ít nhất một thành phần đúng)	MODEL_TRANSLATED	
+6d3_sense:bfd6629400993a62	phép toán logic hoặc bao gồm (liên kết logic nối hai hay nhiều vị từ và cho giá trị đúng khi ít nhất một vị từ đúng)	MODEL_TRANSLATED	
+6d3_sense:e3a3bf42954b43da	thu nhập (khoản lợi ích tài chính kiếm được hoặc không do lao động phát sinh trong một giai đoạn nhất định)	MODEL_TRANSLATED	
+6d3_sense:b23625ef12bc59e1	không dẫn đến kết luận (lập luận không cho ra kết luận dứt khoát)	MODEL_TRANSLATED	
+6d3_sense:048b4bf7400bf362	sự mâu thuẫn / tính bất nhất (sự xung đột giữa hai mệnh đề không thể cùng đúng)	MODEL_TRANSLATED	
+6d3_sense:f78be674b4b1472e	không xác định lượng từ (không kèm chỉ dấu về mặt lượng trong logic)	MODEL_TRANSLATED	
+6d3_sense:6168b4be4920900e	ngón trỏ (ngón tay nằm cạnh ngón cái)	MODEL_TRANSLATED	
+6d3_sense:9f9a6aec153bd6f1	biến chỉ báo nhị phân (biến nhận giá trị 0 hoặc 1 để biểu thị một cá thể thuộc phân nhóm nào)	MODEL_TRANSLATED	
+6d3_sense:3373c6a55b1e8fac	cá thể trong tổng thể (một phần tử thuộc về tập tổng thể nghiên cứu)	MODEL_TRANSLATED	
+6d3_sense:ef4ab9d02020bdb6	suy luận quy nạp (rút ra kết luận bằng phép quy nạp)	MODEL_TRANSLATED	
+6d3_sense:45b75117eb5211f0	lập luận xác lập bằng quy nạp (suy xét hoặc chứng minh thông qua phương pháp quy nạp)	MODEL_TRANSLATED	
+6d3_sense:d8422973011710ae	mang tính quy nạp (liên quan đến phép quy nạp logic nhằm khái quát nguyên lý chung từ các trường hợp quan sát cụ thể)	MODEL_TRANSLATED	
+6d3_sense:0b0bacc8463f2da8	[Cần rà soát nguồn] Ghi chú hướng dẫn lập chỉ mục từ khóa Eurovoc ("combine with the descriptors...") thay vì định nghĩa cho "infectious disease"	HUMAN_REVIEW_REQUIRED	indexing_instruction_not_definition
+6d3_sense:bb2038c15bb1a30a	suy đoán / suy luận (tin hoặc rút ra nhận định là đúng dựa trên cơ sở hiện có)	MODEL_TRANSLATED	
+6d3_sense:7ca7f7786def4287	quy tắc suy diễn (quy tắc kết hợp hoặc biến đổi các công thức hợp chuẩn của ngôn ngữ hình thức theo cách bảo toàn chân trị)	MODEL_TRANSLATED	
+6d3_sense:bbae7f26245d2ebf	thống kê suy luận (nhánh thống kê nghiên cứu việc rút ra kết luận về tổng thể từ mẫu ngẫu nhiên hoặc về quá trình ngẫu nhiên từ hành vi quan sát hữu hạn)	MODEL_TRANSLATED	
+6d3_sense:5439d5bf522dabf3	loài bậc thấp nhất trong phân loại học logic (loài hẹp nhất không còn làm giống cho cấp nào nhỏ hơn)	MODEL_TRANSLATED	
+6d3_sense:efd09ea55d22c730	thuộc biểu thức độ dài vô hạn (liên quan đến các biểu thức logic hay toán học có độ dài vô hạn)	MODEL_TRANSLATED	
+6d3_sense:d002e683df971353	phủ định bằng tiền tố đối lập (chuyển đổi thuật ngữ hoặc khái niệm thành nghĩa đối nghịch bằng cách thêm tiền tố phủ định)	MODEL_TRANSLATED	
+6d3_sense:13f222a9658b9cfc	sự thoái lui vô hạn (sự lùi dần qua chuỗi mệnh đề vô tận khi cố chứng minh chân lý của mệnh đề trước bằng mệnh đề tiếp theo)	MODEL_TRANSLATED	
+6d3_sense:4e996439b47e3c5f	chỉ số độ khớp nhạy giá trị nội biên infit (thước đo độ phù hợp mô hình có trọng số thông tin hoặc nhạy với dữ liệu nội biên)	MODEL_TRANSLATED	
+6d3_sense:9dde7b383d07d20a	ngụy biện phi hình thức (ngụy biện mà sai sót lập luận không thể biểu diễn thuần túy bằng ký hiệu của logic hình thức)	MODEL_TRANSLATED	
+6d3_sense:c04dced45a896971	vốn có / cố hữu (thuộc về bản chất bên trong của sự vật dù không biểu lộ rõ ngay)	MODEL_TRANSLATED	
+6d3_sense:9f9588a21e6e4d6e	ức chế / ngăn cấm (cấm đoán, cản trở hoặc ngăn chặn việc thực hiện điều gì)	MODEL_TRANSLATED	
+6d3_sense:73eb2b9bedf54553	gây thương tích / làm tổn hại (gây ra chấn thương hoặc tổn hại thân thể)	MODEL_TRANSLATED	
+6d3_sense:f3ad1b7e706e95aa	giá trị nội biên hợp quy luật (giá trị nằm đúng trong khuôn mẫu dữ liệu, trái ngược với giá trị ngoại lai)	MODEL_TRANSLATED	
+6d3_sense:91309d20cc3fdd9e	phép nói ẩn ý / ám chỉ tu từ (biện pháp tu từ bỏ lửng kết luận hiển nhiên nhằm tăng sức nặng cho lập luận)	MODEL_TRANSLATED	
+6d3_sense:137068233a7cd6cd	đầu vào sản xuất (thành phần tham gia vào quá trình tạo ra sản phẩm đầu ra)	MODEL_TRANSLATED	
+6d3_sense:e44c313b178122b4	cảnh chèn tĩnh trong phim (hình ảnh tĩnh được chèn vào làm gián đoạn mạch hành động của bộ phim)	MODEL_TRANSLATED	
+6d3_sense:3c0497142ce858be	ngày tập huấn nội bộ của giáo viên (ngày trong học kỳ học sinh nghỉ học để đội ngũ nhà trường tập huấn hoặc xử lý công tác hành chính)	MODEL_TRANSLATED	
+6d3_sense:48a23a86d40d13e5	sự thấu hiểu sâu sắc (khả năng nắm bắt trực giác bản chất bên trong của sự vật)	MODEL_TRANSLATED	
+6d3_sense:13a0b9b0a3c732dc	kiểm tra kỹ lưỡng (xem xét cẩn thận độ chính xác nhằm mục đích xác minh)	MODEL_TRANSLATED	
+6d3_sense:db7f030afcce8aef	ví dụ điển hình / trường hợp cụ thể (mẩu thông tin hoặc trường hợp tiêu biểu cho một lớp hay nhóm)	MODEL_TRANSLATED	
+6d3_sense:c703983e3709ccc0	viện / học viện chuyên ngành (tổ chức hiệp hội được lập ra nhằm thúc đẩy nghệ thuật, khoa học hoặc giáo dục)	MODEL_TRANSLATED	
+6d3_sense:5358b81aa7f16464	thiết kế giảng dạy (lĩnh vực xây dựng học liệu và chương trình đào tạo, thường gắn với đa dạng phương tiện truyền tải)	MODEL_TRANSLATED	
+6d3_sense:77a3cc70a58bad81	thiết yếu cấu thành chỉnh thể (tạo nên tổng thể nguyên vẹn, không thiếu phần cốt yếu và không hư hại)	MODEL_TRANSLATED	
+6d3_sense:e1ce4d210546a3fc	tính toàn vẹn không khiếm khuyết (sự trọn vẹn không bị chia cắt hay thiếu hụt)	MODEL_TRANSLATED	
+6d3_sense:7e821da7aa4d78e2	hoạt động tình báo (công tác thu thập thông tin về đối phương)	MODEL_TRANSLATED	
+6d3_sense:cba9672618890213	đậm đặc / có độ bão hòa cao nhất (về màu sắc, đạt mức bão hòa cao nhất)	MODEL_TRANSLATED	
+6d3_sense:a872da5ead5972ee	logic nội hàm (hệ thống suy diễn hình thức phân biệt giữa nội hàm và ngoại diên của thuật ngữ)	MODEL_TRANSLATED	
+6d3_sense:9461f9b0e348b780	tính nội hàm (trạng thái hoặc đặc tính có nội hàm xác định)	MODEL_TRANSLATED	
+6d3_sense:f50b70a79534db65	khóa học cấp tốc cường độ cao (khóa học giảng dạy tập trung với khối lượng hoạt động lớn trong thời gian ngắn)	MODEL_TRANSLATED	
+6d3_sense:e3100c732fc26c67	tương tác (hành động cùng nhau, hướng tới nhau hoặc tác động qua lại lẫn nhau)	MODEL_TRANSLATED	
+6d3_sense:1e3c73260604e3a2	có thể định nghĩa quy chiếu lẫn nhau (khả năng các khái niệm được định nghĩa thông qua nhau)	MODEL_TRANSLATED	
+6d3_sense:213898ebf8bb4ae9	lĩnh vực liên ngành (lĩnh vực học thuật hợp thành từ hai hay nhiều ngành khoa học)	MODEL_TRANSLATED	
+6d3_sense:b7086eb0a8579ed3	bảng kiểm kê sở thích nghề nghiệp (danh mục lĩnh vực quan tâm rút ra từ bài trắc nghiệm chuẩn hóa để gợi ý định hướng nghề nghiệp)	MODEL_TRANSLATED	
+6d3_sense:48168a5f3624bedd	trung gian / ở mức giữa (nằm giữa hai thái cực về thời gian, không gian hoặc trạng thái)	MODEL_TRANSLATED	
+6d3_sense:542a9100ca3d43a5	trường cấp trung học chuyển tiếp (trường dành cho học sinh giữa bậc tiểu học và trung học phổ thông, trải từ lớp 4 đến lớp 12 tùy hệ thống)	MODEL_TRANSLATED	
+6d3_sense:bcebee26d7ad298c	học chính quy nội viện (tham gia học tập trực tiếp tại trường đại học đồng thời dự thi lấy bằng của trường)	MODEL_TRANSLATED	
+6d3_sense:1fa36e63a4007a82	bên trong / nội bộ (diễn ra, phát sinh hoặc nằm bên trong một giới hạn hay bề mặt)	MODEL_TRANSLATED	
+6d3_sense:96cb14f99a267ba2	chương trình Tú tài Quốc tế IB (chương trình giáo dục trung học nghiêm ngặt tập trung phát triển tư duy phản biện, hợp tác và phản tư)	MODEL_TRANSLATED	
+6d3_sense:15647320f2af1b4c	diễn giải / hiểu nghĩa ngôn ngữ (lý giải nắm bắt ý nghĩa của một ngôn ngữ hoặc thông điệp)	MODEL_TRANSLATED	
+6d3_sense:78445f8a0a96de62	phép định trị / phép giải thích mệnh đề (việc gán giá trị chân lý cho từng ký hiệu mệnh đề trong phép tính mệnh đề)	MODEL_TRANSLATED	
+6d3_sense:fbffb311a40c026d	khoảng tứ phân vị (phạm vi hoặc giá trị chứa trong khoảng giữa tứ phân vị thứ nhất và thứ ba)	MODEL_TRANSLATED	
+6d3_sense:16aec33aa66abdd7	khoảng cách / quãng giữa hai sự vật (khoảng trống hoặc độ dài phân tách giữa các đối tượng)	MODEL_TRANSLATED	
+6d3_sense:b9ea1534fa45bf58	biến khoảng (biến thứ bậc có thêm tính chất độ lớn hiệu số giữa hai giá trị mang ý nghĩa định lượng)	MODEL_TRANSLATED	
+6d3_sense:081351682c4ee5eb	xen vào giữa / can thiệp (xảy ra chen giữa các sự kiện hoặc mốc thời gian khác)	MODEL_TRANSLATED	
+6d3_sense:1a10a22dd81260ae	nội quan sát viên (mô tả sự biến thiên trong kết quả đo hoặc phản hồi do cùng một người quan sát thực hiện ở các thời điểm khác nhau)	MODEL_TRANSLATED	
+6d3_sense:af26cc2b5a8357f3	thuộc chủ nghĩa trực giác toán học (chỉ chấp nhận chứng minh kiến thiết, không dùng phép chứng minh phản chứng)	MODEL_TRANSLATED	
+6d3_sense:fc0bda97bb8aebe4	logic trực giác (hệ logic bác bỏ tiên đề bài trung, phép phủ định kép và quy luật Peirce, làm nền tảng cho chủ nghĩa trực giác)	MODEL_TRANSLATED	
+6d3_sense:ce730db621a6b6d4	mệnh đề đảo / kết quả phép nghịch đảo (kết quả thu được từ phép đảo ngược mệnh đề hoặc toán tử)	MODEL_TRANSLATED	
+6d3_sense:a92aef38b7d2dcd1	trao chức tước chính thức (đưa vào vị trí hoặc chức vụ một cách trang trọng theo nghi thức)	MODEL_TRANSLATED	
+6d3_sense:0bb16cf7637c9f8e	điều tra / khảo cứu (tiến hành truy xét hoặc nghiên cứu tìm hiểu sự việc)	MODEL_TRANSLATED	
+6d3_sense:eaa6cc0957746245	viện dẫn / tha thiết thỉnh cầu (đề nghị khẩn thiết hoặc viện dẫn sự hỗ trợ, bảo vệ)	MODEL_TRANSLATED	
+6d3_sense:1537a3ad70810763	làm phức tạp thêm (làm cho vấn đề trở nên rắc rối, chằng chịt hoặc phức tạp hơn)	MODEL_TRANSLATED	
+6d3_sense:a2fb045779ad3c1c	đánh giá tự đối chiếu cá nhân (so sánh kết quả đo của một người với chính các lần đánh giá trước đó của họ thay vì so với người khác)	MODEL_TRANSLATED	
+6d3_sense:ee72b00f08126c19	hiệu ứng đồng cộng hưởng (tác động khi cộng gộp hai hay nhiều tác nhân tương tự nhau)	MODEL_TRANSLATED	
+6d3_sense:b807ef264ed9a79c	phân phối cân đối không lệch (chỉ phân phối xác suất đối xứng, không bị lệch)	MODEL_TRANSLATED	
+6d3_sense:ecf0ed764d8d6911	sự phát hành / cấp phát công khai (hành động cung cấp ấn phẩm hay vật phẩm để sử dụng rộng rãi hoặc phục vụ công vụ)	MODEL_TRANSLATED	
+6d3_sense:c3b69833990b79d9	tập hợp mục câu hỏi / phần tử liên quan (nhóm các mục hoặc câu hỏi nghiên cứu có liên hệ với nhau)	MODEL_TRANSLATED	
+6d3_sense:376f0fdf75aef6a6	liên minh đại học Ivy League (hiệp hội gồm tám trường đại học danh tiếng tại Hoa Kỳ có chất lượng đào tạo hàng đầu)	MODEL_TRANSLATED	
+6d3_sense:588905afacdb3927	khoảng cách Jaccard (thước đo mức độ khác biệt giữa hai tập hợp)	MODEL_TRANSLATED	
+6d3_sense:023e86afca01479e	chỉ số tương đồng Jaccard (thống kê đo độ tương đồng và đa dạng của hai tập mẫu bằng tỷ số lực lượng phần giao chia phần hợp)	MODEL_TRANSLATED	
+6d3_sense:fdf28eb3556deed2	phương pháp tái lấy mẫu jackknife (kỹ thuật tái lấy mẫu áp dụng ước lượng trên mọi mẫu con loại bớt từng nhóm quan sát để tìm phân phối ước lượng)	MODEL_TRANSLATED	
+6d3_sense:cb3e6df6cfb032eb	bộ ước lượng James-Stein (bộ ước lượng đặc biệt cho kỳ vọng của biến ngẫu nhiên đa biến)	MODEL_TRANSLATED	
+6d3_sense:1d3f1c55d82cbe18	học kỳ ngắn tháng Giêng (giai đoạn tháng Một cho phép sinh viên và giảng viên tham gia học tập hoặc hoạt động ngoài các học kỳ chính khóa)	MODEL_TRANSLATED	
+6d3_sense:8d988d930a6e4a3f	[Cần rà soát nguồn] Nghĩa cơ khí ("phần cổ trục nằm trong ổ đỡ") của "journal" bị gắn nhầm vào scientific_communication	HUMAN_REVIEW_REQUIRED	off_domain_mechanical_sense
+6d3_sense:011eedc3cef20e58	trường trung học cơ sở (trường phổ thông dạy lớp 7–10 tiếp nối bậc tiểu học trước trung học phổ thông, ở khu vực đô thị hoặc nông thôn)	MODEL_TRANSLATED	
+6d3_sense:ddecfac0a2ee176e	trường tiểu học cơ sở (trường cung cấp giáo dục bậc tiểu học cho trẻ em)	MODEL_TRANSLATED	
+6d3_sense:239d38d1694200c0	hệ giáo dục phổ thông từ mẫu giáo đến lớp 12 (từ lớp mẫu giáo K đến hết lớp 12)	MODEL_TRANSLATED	
+6d3_sense:9bd51f3b6fdb7404	bậc học phổ thông K-12 (hệ thống từ mẫu giáo đến lớp 12 tại Mỹ, Canada và Philippines)	MODEL_TRANSLATED	
+6d3_sense:54dcd01300543c05	hệ số tương quan hạng Kendall (thước đo mức độ liên kết thứ bậc giữa hai đại lượng đo)	MODEL_TRANSLATED	
+6d3_sense:4c20eb1df69cb814	Đạo luật Cải cách Giáo dục Kentucky KERA (viết tắt của Kentucky Education Reform Act ban hành năm 1990)	MODEL_TRANSLATED	
+6d3_sense:089d72605afca4fd	giai đoạn giáo dục trọng điểm (từng bậc học chuẩn hóa trong hệ thống giáo dục công lập Anh, Wales, Bắc Ireland và Gibraltar quy định chuẩn kiến thức theo độ tuổi)	MODEL_TRANSLATED	
+6d3_sense:7f7a90a5accfa402	giáo viên phụ trách theo dõi trẻ mầm non (nhân viên chăm sóc trẻ theo dõi sự phát triển và trao đổi thường xuyên với phụ huynh)	MODEL_TRANSLATED	
+6d3_sense:e3cb8c4788dc0deb	toán tử dấu cộng Kleene (ký hiệu + dùng để nối ghép một hoặc nhiều chuỗi từ tập cho trước trong biểu thức chính quy)	MODEL_TRANSLATED	
+6d3_sense:39c8ee2eda631c21	toán tử dấu sao Kleene (ký hiệu * dùng để nối ghép không hoặc nhiều chuỗi từ tập cho trước trong biểu thức chính quy)	MODEL_TRANSLATED	
+6d3_sense:df304d5c8680bcac	viện nghiên cứu kinh Talmud toàn thời gian (học viện nghiên cứu chuyên sâu toàn thời gian về Talmud và văn hiến Do Thái giáo)	MODEL_TRANSLATED	
+6d3_sense:e14d0cd208459142	khung Kripke (tập hợp gồm các nút hay thế giới khả dĩ cùng quan hệ tiền thứ tự tiếp cận trên tập đó)	MODEL_TRANSLATED	
+6d3_sense:8df5f1d7373774f5	[Cần rà soát nguồn] Định nghĩa của "Kripke model" bị cắt cụt ở cuối ("...what formulae are...")	HUMAN_REVIEW_REQUIRED	truncated_source_definition
+6d3_sense:1b2c4ff1b0d9f7d2	phương pháp học tập Kumon (chương trình rèn luyện toán và đọc hiểu theo nhịp độ cá nhân để bổ trợ bài học trên lớp)	MODEL_TRANSLATED	
+6d3_sense:b984ccef400b54a1	bộ ước lượng L (bộ ước lượng tổ hợp tuyến tính từ các thống kê thứ tự của dữ liệu đo)	MODEL_TRANSLATED	
+6d3_sense:e70fab2ccad06099	buổi thực hành chuyên đề / xưởng thực nghiệm (hoạt động giáo dục thực hành trực tiếp hoặc hội thảo ứng dụng)	MODEL_TRANSLATED	
+6d3_sense:ee5f4bf0d5c24518	hãng thu âm / nhãn đĩa (tên thương mại của công ty sản xuất các bản thu âm nhạc)	MODEL_TRANSLATED	
+6d3_sense:ad002a56a3955dfc	lao động sản xuất (công việc tạo ra sản phẩm, đặc biệt là lao động chân tay hưởng lương)	MODEL_TRANSLATED	
+6d3_sense:97fc1f016e2be201	phòng thực hành ngoại ngữ (không gian chuyên dụng trang bị tài liệu nghe nhìn phục vụ việc học ngoại ngữ)	MODEL_TRANSLATED	
+6d3_sense:e9b75de78d217644	phân phối Laplace (phân phối xác suất gồm hai phân phối mũ đối xứng về phía dương và phía âm)	MODEL_TRANSLATED	
+6d3_sense:ccd6109811dae210	giấy phép xác nhận đi học muộn có lý do (tờ phiếu chứng nhận học sinh đến trễ được nhà trường chấp thuận)	MODEL_TRANSLATED	
+6d3_sense:1b8ab80b3483d31c	biến tiềm ẩn (biến không được đo trực tiếp mà được suy luận qua mô hình toán học từ một hay nhiều biến quan sát trực tiếp)	MODEL_TRANSLATED	
+6d3_sense:1f20c6719542900f	quy luật số bình quân (xu hướng thống kê tiến dần về một tỷ lệ cố định khi lặp lại phép thử đủ nhiều lần)	MODEL_TRANSLATED	
+6d3_sense:3003fdc82aa9fdb4	quy luật phủ định kép (mệnh đề khẳng định phủ định của phủ định A suy ra A với mọi mệnh đề A)	MODEL_TRANSLATED	
+6d3_sense:6499539bdcf54268	quy luật bài trung (nguyên lý logic khẳng định mọi phát biểu chỉ có thể đúng hoặc sai)	MODEL_TRANSLATED	
+6d3_sense:c187aac97489e9a8	quy luật đồng nhất (nguyên lý logic khẳng định mọi sự vật đều đồng nhất với chính nó, ký hiệu A=A)	MODEL_TRANSLATED	
+6d3_sense:3032a1e9c719da89	quy luật cấm mâu thuẫn (nguyên lý khẳng định một phát biểu không thể đồng thời vừa đúng vừa sai trong cùng một lúc và cùng một nghĩa)	MODEL_TRANSLATED	
+6d3_sense:21f2865952864985	quy luật phi tầm thường (quy tắc khẳng định không phải mọi mệnh đề đều đúng, đối lập với chủ nghĩa tầm thường)	MODEL_TRANSLATED	
+6d3_sense:6f4fccdf005bf73f	lớp tế bào mỏng (cấu trúc mỏng chỉ gồm một lớp tế bào đơn)	MODEL_TRANSLATED	
+6d3_sense:0237c9875c267b81	giảng viên thỉnh giảng / đọc bài giảng đại học (người thuyết giảng hoặc đọc bài giảng công khai tại một số trường đại học)	MODEL_TRANSLATED	
+6d3_sense:9c802102ec258bf6	bài giảng học thuật (hoạt động giảng dạy bằng cách trình bày diễn thuyết về một chủ đề, thường trước lớp học)	MODEL_TRANSLATED	
+6d3_sense:a89843b625bf7628	thí sinh diện con cháu cựu sinh viên (hậu duệ của cựu sinh viên được ưu tiên xét tuyển vào cơ sở giáo dục đại học)	MODEL_TRANSLATED	
+6d3_sense:81b5438461038779	hợp lệ / được quy định cho phép (được các quy tắc chính thức cho phép)	MODEL_TRANSLATED	
+6d3_sense:69a8f524373e161e	lập pháp / ban hành luật (xây dựng đạo luật, dự luật hoặc đưa quy định vào hiệu lực bằng con đường lập pháp)	MODEL_TRANSLATED	
+6d3_sense:651af3d8f80af16d	quy luật bài trung LEM (viết tắt của law of excluded middle)	MODEL_TRANSLATED	
+6d3_sense:8eea0433458cf8ba	học kỳ mùa xuân Lent tại Đại học Cambridge (học kỳ thứ hai kéo dài từ tháng Một đến tháng Ba, tương đương học kỳ Hilary ở Oxford và Dublin)	MODEL_TRANSLATED	
+6d3_sense:577f22759b64d158	nhọn đỉnh hơn phân phối chuẩn (chỉ phân phối có độ nhọn lớn hơn phân phối chuẩn, tức độ nhọn dư dương)	MODEL_TRANSLATED	
+6d3_sense:058302f9f298dbb8	tính nhọn đỉnh vượt chuẩn (đặc tính có độ nhọn lớn hơn phân phối chuẩn hay độ nhọn dư dương)	MODEL_TRANSLATED	
+6d3_sense:aee43aad39dbfe67	điểm chữ cái (chữ cái dùng làm ký hiệu đánh giá kết quả học tập ở trường)	MODEL_TRANSLATED	
+6d3_sense:41205c46c1472c20	khối nhân văn và khoa học cơ bản (nhóm các ngành nhân văn, khoa học xã hội và khoa học tự nhiên gộp chung)	MODEL_TRANSLATED	
+6d3_sense:7d85f7da30729ba7	mức giá trị của biến phân loại (một trong các giá trị cụ thể mà biến phân loại có thể nhận)	MODEL_TRANSLATED	
+6d3_sense:e5a8ef3723f634bd	khối lớp / năm học (cấp lớp học hoặc năm học tại trường)	MODEL_TRANSLATED	
+6d3_sense:f61387c846b0b0fc	độ đòn bẩy quan sát thống kê (khoảng cách giữa một quan sát độc lập với các quan sát khác trong mẫu)	MODEL_TRANSLATED	
+6d3_sense:1bd1e08b24505d0b	nghịch lý kẻ nói dối (nghịch lý liên quan đến các phát biểu tự quy chiếu như "câu này là sai" khiến không thể gán chân trị đúng hay sai)	MODEL_TRANSLATED	
+6d3_sense:3173dd9a2444aae9	thuộc giáo dục khai phóng (liên quan đến loại hình giáo dục hướng tới phát triển toàn diện con người hơn là đào tạo kỹ năng thực dụng đơn thuần)	MODEL_TRANSLATED	
+6d3_sense:ca315e41318e95ef	cởi mở / phóng khoáng (thể hiện hoặc mang đặc điểm tư duy rộng mở, không cố chấp)	MODEL_TRANSLATED	
+6d3_sense:728f78271816fc54	học tập trải rộng theo bối cảnh đời sống (liên quan đến chiến lược giảng dạy và cách tiếp cận học tập gắn với môi trường thực tiễn đời sống)	MODEL_TRANSLATED	
+6d3_sense:5de45dc219ff83f2	hàm hợp lý / khả năng hợp lý (xác suất để một kết cục cố định được sinh ra từ phân phối ngẫu nhiên với tham số cụ thể)	MODEL_TRANSLATED	
+6d3_sense:59fec899d3284cec	nét xác định / đặc trưng phân biệt (đặc điểm quy định ranh giới hoặc tính chất nhận diện)	MODEL_TRANSLATED	
+6d3_sense:4eb3a2c97ad21032	biểu đồ chấm tần suất trên trục số (cách biểu diễn dữ liệu phía trên một trục nhằm thể hiện tần suất ở từng nhóm)	MODEL_TRANSLATED	
+6d3_sense:065d8261e1f3e70e	logic tuyến tính (hệ logic lược bỏ quy tắc làm yếu và thu gọn trong phép tính dãy, tách phép nối nhị phân thành dạng cộng tính và nhân tính cùng toán tử mũ quản lý tài nguyên)	MODEL_TRANSLATED	
+6d3_sense:dbfab46dfb69929b	hồi quy tuyến tính (phương trình tuyến tính suy ra giá trị dự đoán duy nhất từ một hay nhiều biến giải thích đã biết)	MODEL_TRANSLATED	
+6d3_sense:051f33d7443900bb	hình phạt chép phạt câu văn (hình thức kỷ luật học đường buộc học sinh chép đi chép lại một câu liên quan đến lỗi vi phạm đủ số lần quy định)	MODEL_TRANSLATED	
+6d3_sense:8dba0a452e585e3c	mắt nối / móc liên kết (chi tiết gài hoặc khớp nối dùng để liên kết gắn kết các phần)	MODEL_TRANSLATED	
+6d3_sense:d1da2a7e996b98ba	câu đơn nguyên tử hoặc phủ định của nó (công thức nguyên tử gồm một biến mệnh đề hoặc phủ định của biến đó)	MODEL_TRANSLATED	
+6d3_sense:bd157634211e617d	số bù nhỏ tạo tổng bằng 5 (số tự nhiên cộng với một số khác cho kết quả bằng 5 trong toán tiểu học)	MODEL_TRANSLATED	
+6d3_sense:738634fbb09eb3d3	chỉ thị y khoa trước khi mất năng lực quyết định (văn bản bày tỏ mong muốn chăm sóc y tế khi một người không còn khả năng tự quyết định, thường lập cho giai đoạn bệnh cuối đời)	MODEL_TRANSLATED	
+6d3_sense:7e7427df03cd00ec	định cư / ổn định chỗ ở (chọn nơi cư trú và ổn định sinh sống)	MODEL_TRANSLATED	
+6d3_sense:19516389ebf870fc	trình duyệt khóa kiểm soát thi cử (phần mềm trình duyệt hạn chế ngăn thí sinh rời khỏi tác vụ trực tuyến trong lúc làm bài thi hoặc kiểm tra)	MODEL_TRANSLATED	
+6d3_sense:17e2925fbe77bf35	logarit tỷ số khả năng LOD (dạng viết hoa khác của lod, logarithm of odds)	MODEL_TRANSLATED	
+6d3_sense:2885b9731cb4f39a	phương pháp làm mượt hồi quy cục bộ LOESS (viết tắt của locally estimated scatterplot smoothing)	MODEL_TRANSLATED	
+6d3_sense:0503bc536d017581	có phân phối log-logistic (chỉ phân phối mà logarit của nó tuân theo phân phối logistic)	MODEL_TRANSLATED	
+6d3_sense:847cba0626779dea	logic học (ngành nghiên cứu các nguyên lý và chuẩn mực của suy luận và chứng minh hợp lệ)	MODEL_TRANSLATED	
+6d3_sense:0a700d41f661cce0	tính hợp lý / lý lẽ chặt chẽ (khả năng phán đoán có căn cứ và hợp lẽ)	MODEL_TRANSLATED	
+6d3_sense:fcf5bfb9ba3030d5	hằng logic (từ hoặc cụm từ giữ nguyên nghĩa logic bất biến dùng để cấu tạo các dạng thức lập luận)	MODEL_TRANSLATED	
+6d3_sense:7924b3f2e2c1e9da	dạng thức logic của phát biểu (phiên bản ngữ nghĩa chuẩn hóa của câu trong hệ hình thức nhằm làm rõ cấu trúc tránh mơ hồ)	MODEL_TRANSLATED	
+6d3_sense:f40e69cd0ca68c7b	thuộc hàm logistic (liên quan đến hàm logistic trong thống kê và toán học)	MODEL_TRANSLATED	
+6d3_sense:1cad009630e7adba	logarit hàm hợp lý (mức độ hợp lý của mô hình khớp với tập dữ liệu theo công thức logarit)	MODEL_TRANSLATED	
+6d3_sense:174c2f7332e5bba6	phân phối chuỗi logarit (họ phân phối xác suất do nhà thống kê học Ronald Fisher đề xuất năm 1943 để khớp dữ liệu phân bố loài)	MODEL_TRANSLATED	
+6d3_sense:21fdbe4a800009c8	chăm sóc dài hạn (các hoạt động hỗ trợ người suy giảm năng lực nội tại kéo dài duy trì khả năng chức năng phù hợp quyền cơ bản và phẩm giá con người)	MODEL_TRANSLATED	
+6d3_sense:37b418f4d1982e5d	dạy nối lớp nhiều năm liên tiếp (bố trí cùng một giáo viên tiếp tục phụ trách một nhóm học sinh qua nhiều năm học)	MODEL_TRANSLATED	
+6d3_sense:acd083159d671995	hình thức giáo viên theo lớp nhiều niên khóa (thông lệ để một giáo viên đồng hành cùng một tập thể học sinh qua hơn một năm học)	MODEL_TRANSLATED	
+6d3_sense:f77cdb42ee70bc18	đào tạo kết hợp trực tuyến và tập trung ngắn hạn (chương trình kết hợp học từ xa với các đợt học tập trung ngắn ngày tại cơ sở đào tạo)	MODEL_TRANSLATED	
+6d3_sense:f2ef17cd8a1df949	cô giáo trường học (cách gọi nữ giáo viên phổ thông trong tiếng Anh)	MODEL_TRANSLATED	
+6d3_sense:d0b173bcb03beaf2	chương trình giáo dục MACOS (viết tắt của Man: A Course of Study, chương trình giáo dục gây nhiều tranh luận thập niên 1970)	MODEL_TRANSLATED	
+6d3_sense:bc6efda831affa86	chữ e câm biến âm tiết trước (chữ e không phát âm cuối từ tiếng Anh như cake hay time làm biến đổi cách đọc nguyên âm đứng trước)	MODEL_TRANSLATED	
+6d3_sense:fdf36cfef26f0a5f	dạy hòa nhập (giáo dục học sinh khuyết tật học chung lớp với học sinh không khuyết tật)	MODEL_TRANSLATED	
+6d3_sense:9d40807614991801	giáo dục hòa nhập trong lớp phổ thông (việc đưa học sinh có nhu cầu đặc biệt vào học chung tại các lớp học bình thường)	MODEL_TRANSLATED	
+6d3_sense:543fb74773acf666	tuân thủ chặt chẽ / duy trì đúng nguyên tắc (bám sát một cách chính xác hoặc chặt chẽ)	MODEL_TRANSLATED	
+6d3_sense:c68520a00fc7408d	đại từ / thuộc vị ngữ kết luận tam đoạn luận (chỉ thuật ngữ đóng vai trò vị ngữ trong kết luận của tam đoạn luận phạm trù)	MODEL_TRANSLATED	
+6d3_sense:65faefe1a97ef7b7	chứa đại từ trong tam đoạn luận (chỉ tiền đề có chứa thuật ngữ lớn của tam đoạn luận phạm trù)	MODEL_TRANSLATED	
+6d3_sense:f3f12412494a2dd7	thuộc chuyên ngành chính (liên quan đến lĩnh vực học thuật được chọn làm chuyên ngành đào tạo)	MODEL_TRANSLATED	
+6d3_sense:66d27a3ddb25c0e3	học chuyên ngành chính về (lựa chọn một môn hoặc lĩnh vực làm chuyên ngành chính tại trường cao đẳng hoặc đại học)	MODEL_TRANSLATED	
+6d3_sense:9e1a840b2ae39d52	đại tiền đề (tiền đề trong tam đoạn luận phạm trù chứa thuật ngữ lớn và thuật ngữ giữa)	MODEL_TRANSLATED	
+6d3_sense:16943983ef1f037b	bài kiểm tra thi lại / học bù (bài thi cho phép học sinh thi lại nội dung từng không đạt)	MODEL_TRANSLATED	
+6d3_sense:ff0858650384aa8c	trường tiểu học Hồi giáo truyền thống (trường truyền thống Hồi giáo dạy chủ yếu chữ viết và kinh Qur'an)	MODEL_TRANSLATED	
+6d3_sense:bfcee6f0d1b38ee6	suy dinh dưỡng (tình trạng thiếu dinh dưỡng hợp lý do ăn không đủ, ăn thiếu chất hoặc cơ thể không hấp thu được thức ăn)	MODEL_TRANSLATED	
+6d3_sense:cf5fd45cf6fb1d30	phân tích hiệp phương sai đa biến MANCOVA (mở rộng của phương pháp ANOVA cho trường hợp nhiều biến phụ thuộc và cần kiểm soát đồng biến)	MODEL_TRANSLATED	
+6d3_sense:0cabfe796378c928	xoa bóp / nắn chỉnh trị liệu bằng tay (thao tác xử lý bằng tay như xoa bóp nhằm mục đích trị liệu)	MODEL_TRANSLATED	
+6d3_sense:44d39b7f93dc9b5d	kiểm định phi tham số Mann-Whitney U (kiểm định giả thuyết không nhằm đánh giá hai mẫu độc lập có được rút từ cùng phân phối hay không)	MODEL_TRANSLATED	
+6d3_sense:ecfb7a0a724cfad1	logic đa chủng loại (hệ logic hỗ trợ trực tiếp việc phân loại các thực thể vào những chủng loại tách biệt)	MODEL_TRANSLATED	
+6d3_sense:a66093893809262e	quan hệ nhiều-nhiều (tính chất một phần tử ở tập này có thể ánh xạ tới nhiều phần tử ở tập kia và ngược lại)	MODEL_TRANSLATED	
+6d3_sense:3d8d7a87c9f41a2d	quan hệ nhiều-một (tính chất nhiều phần tử ở tập thứ nhất có thể gắn với một phần tử ở tập thứ hai nhưng mỗi phần tử tập thứ nhất chỉ gắn một phần tử tập kia)	MODEL_TRANSLATED	
+6d3_sense:4b977df80ba609e8	logic đa trị (phép tính mệnh đề phi cổ điển sử dụng nhiều hơn hai giá trị chân lý trong ngữ nghĩa)	MODEL_TRANSLATED	
+6d3_sense:af3bfa27291d7fb3	biên độ sai số (đại lượng biểu thị mức thiếu chính xác của kết quả ước lượng từ mẫu thống kê)	MODEL_TRANSLATED	
+6d3_sense:08afb972237ee7db	hoạt động tập vẽ nét sơ khai của trẻ nhỏ (các hoạt động trẻ nhỏ tạo nét vẽ hay hình thù vật lý như nguệch ngoạc bút sáp hoặc vạch trên cát)	MODEL_TRANSLATED	
+6d3_sense:ef2b3c3220053d72	quá trình tái tạo Markov (lớp quá trình ngẫu nhiên tổng quát hóa lớp quá trình bước nhảy Markov)	MODEL_TRANSLATED	
+6d3_sense:460a10f9e2e1f36c	mang tính chất Markov (có phân phối xác suất có điều kiện của trạng thái tương lai chỉ phụ thuộc trạng thái hiện tại chứ không phụ thuộc quá khứ)	MODEL_TRANSLATED	
+6d3_sense:6bb517c8f04f54ac	bảng ghi điểm học tập (tài liệu thể hiện điểm số được chấm cho bài vở học thuật)	MODEL_TRANSLATED	
+6d3_sense:e0c3f273a2f34513	ngụy biện người đeo mặt nạ (ngụy biện suy luận sai rằng nếu biết đối tượng dưới một mô tả này nhưng không biết dưới mô tả khác thì hai đối tượng khác nhau)	MODEL_TRANSLATED	
+6d3_sense:5aea6391612776a7	lớp hướng dẫn chuyên sâu cùng bậc thầy (buổi học nghệ thuật biểu diễn trong đó thầy hướng dẫn trực tiếp nhận xét từng học viên trước sự quan sát của cả lớp)	MODEL_TRANSLATED	
+6d3_sense:49b04511cdd50e8e	triết lý học tập đạt mức thông thạo (quan điểm giáo dục yêu cầu học sinh phải đạt mức thành thạo từng chủ đề trước khi chuyển sang chủ đề mới)	MODEL_TRANSLATED	
+6d3_sense:2efc712fb06d291f	thuộc nội dung thực chất của suy luận (liên quan đến chất liệu nội dung thực nghiệm của lập luận, phân biệt với hình thức suy luận)	MODEL_TRANSLATED	
+6d3_sense:37b2d734549f01dc	mệnh đề điều kiện thực chất (câu điều kiện trong logic hình thức chỉ sai khi tiền kiện đúng và hậu kiện sai, đúng trong các trường hợp còn lại)	MODEL_TRANSLATED	
+6d3_sense:63c566d283c98358	phép phủ định kéo theo thực chất (phép toán đúng khi và chỉ khi tiền kiện đúng và hậu kiện sai)	MODEL_TRANSLATED	
+6d3_sense:1ae001f40234ff8d	câu lạc bộ vòng tròn toán học (không gian trao đổi toán học phi chính quy thường kết hợp trò chơi, hoạt động thực hành hoặc thi đấu)	MODEL_TRANSLATED	
+6d3_sense:ddecad462ecf5288	giá trị cực đại / cận trên mẫu (giá trị lớn nhất của lô dữ liệu, mẫu thống kê hoặc cận trên của phân phối xác suất)	MODEL_TRANSLATED	
+6d3_sense:ba67909a672538bc	phép xoay nhân tố maxplane (mô tả một kiểu xoay trục trong phân tích nhân tố)	MODEL_TRANSLATED	
+6d3_sense:ba51c9ecdf9ad2a5	học kỳ ngắn tháng Năm (học kỳ rút gọn tại một số trường đại học kéo dài ít nhất một phần tháng Năm và đôi khi sang tháng Sáu)	MODEL_TRANSLATED	
+6d3_sense:2ed9cfef2a24225f	độ lệch tuyệt đối trung bình MAD (giá trị trung bình của trị tuyệt đối các độ lệch so với điểm trung tâm được chọn trong tập dữ liệu)	MODEL_TRANSLATED	
+6d3_sense:cf19d23d420d98c1	thước đo xu hướng tập trung (đại lượng đo vị trí đặc trưng cho giá trị trung tâm mà các phần tử của mẫu hay phân phối quy tụ quanh đó)	MODEL_TRANSLATED	
+6d3_sense:f3e60dafeca6d976	thước đo vị trí thống kê (một con số duy nhất đặc trưng cho mẫu, phân phối hoặc vị trí của phần tử trong đó)	MODEL_TRANSLATED	
+6d3_sense:18ccf027e9a7024b	cơ chế vận hành kỹ thuật (các khía cạnh kỹ thuật trong cách thức thực hiện một công việc)	MODEL_TRANSLATED	
+6d3_sense:eac3869198b67a56	hiệu trung vị chuẩn hóa medcouple (hiệu trung vị theo tỷ lệ giữa hai nửa của một phân phối thống kê)	MODEL_TRANSLATED	
+6d3_sense:41ed65d081e86b84	mang giá trị trung vị (có giá trị bằng đúng số trung vị)	MODEL_TRANSLATED	
+6d3_sense:3e0b92a99f75bc00	sản phẩm thuốc y tế (chất hoặc tổ hợp chất dùng để điều trị, phòng ngừa, chẩn đoán bệnh hoặc điều chỉnh chức năng sinh lý nhờ tác dụng dược lý, miễn dịch hay chuyển hóa)	MODEL_TRANSLATED	
+6d3_sense:af7a7c57ce6fdc7b	thuật ngữ trung gian trong tam đoạn luận (thuật ngữ ở giữa giúp kết nối hai cực thuật ngữ trong tam đoạn luận)	MODEL_TRANSLATED	
+6d3_sense:ad56b24cf06b28d4	ngôn ngữ giảng dạy (ngôn ngữ được sử dụng để truyền đạt bài giảng trong dạy học)	MODEL_TRANSLATED	
+6d3_sense:7f2362678a5d85d3	phép biến đổi tích phân Mellin (phép biến đổi tích phân có thể xem là phiên bản nhân tính của phép biến đổi Laplace hai phía)	MODEL_TRANSLATED	
+6d3_sense:c365aa603f933eb1	mệnh đề thành phần của tam đoạn luận (một trong các mệnh đề cấu thành tam đoạn luận)	MODEL_TRANSLATED	
+6d3_sense:0e92e34cd18706f6	thời kỳ mãn kinh (giai đoạn trong cuộc đời người phụ nữ khi kinh nguyệt chấm dứt)	MODEL_TRANSLATED	
+6d3_sense:698eeef1f6cbb42d	thuộc rối loạn tâm thần / trí óc (bị ảnh hưởng bởi rối loạn của tâm trí)	MODEL_TRANSLATED	
+6d3_sense:ff0e111aa54a5dda	thuộc bộ phận luận mereology (liên quan đến hệ lý thuyết tiên đề bậc nhất về quan hệ bộ phận và tổng thể)	MODEL_TRANSLATED	
+6d3_sense:7f99b1bfece59113	bộ phận luận / lý thuyết bộ phận và toàn thể (ngành nghiên cứu quan hệ giữa các bộ phận với chỉnh thể của chúng)	MODEL_TRANSLATED	
+6d3_sense:be94d2562a3e8113	có độ nhọn trung bình tương đương chuẩn (chỉ phân phối có độ nhọn bằng phân phối chuẩn, tức độ nhọn dư bằng 0)	MODEL_TRANSLATED	
+6d3_sense:d5d8d76d46bc874a	tính chất có độ nhọn bằng phân phối chuẩn (đặc tính phân phối có độ nhọn dư bằng 0)	MODEL_TRANSLATED	
+6d3_sense:98ea00ad6490e03e	phép siêu quy nạp (việc dùng suy luận quy nạp để chọn phương pháp tốt nhất trong nhiều phương pháp dự báo khác nhau)	MODEL_TRANSLATED	
+6d3_sense:9d72f5c1527e4110	siêu diễn ngôn (cuộc thảo luận, đặc biệt trong phân tích học thuật, bàn luận về chính diễn ngôn hay cuộc thảo luận đó)	MODEL_TRANSLATED	
+6d3_sense:ea313c24728b1cc5	yếu tố siêu diễn ngôn định hướng người đọc (từ ngữ đan xen trong văn bản quy chiếu tới mục đích đọc viết, tổ chức mạch văn và lập trường tri thức luận của tác giả)	MODEL_TRANSLATED	
+6d3_sense:45d6640b15f8ce0a	có năng lực siêu thông thạo thông tin số (vừa thành thạo công nghệ thông tin vừa biết phân biệt và đánh giá phản biện thông tin từ nhiều nguồn số)	MODEL_TRANSLATED	
+6d3_sense:bd4e555807996d84	phân phối xác suất liên tục metalog (họ phân phối liên tục linh hoạt được thiết kế để dễ sử dụng trong mô hình hóa)	MODEL_TRANSLATED	
+6d3_sense:d41fc0229c8586a2	hồi quy tổng hợp gộp nhóm (dạng phân tích phân nhóm dùng để khảo sát tính không đồng nhất qua nhiều thử nghiệm)	MODEL_TRANSLATED	
+6d3_sense:eea8f9a89fc76159	lời nói bàn về giao tiếp lời nói (lời trao đổi phân tích về chính hành vi nói năng, dạng siêu diễn ngôn khẩu ngữ)	MODEL_TRANSLATED	
+6d3_sense:375a759444428009	siêu định lý (phát biểu về các định lý đã được chứng minh trong một siêu ngôn ngữ)	MODEL_TRANSLATED	
+6d3_sense:166cb194f40740f6	siêu biến (ký hiệu hoặc chuỗi ký hiệu thuộc siêu ngôn ngữ dùng để đại diện cho các phần tử của ngôn ngữ đối tượng)	MODEL_TRANSLATED	
+6d3_sense:ad42f55c76b87a33	kỹ thuật diễn xuất nhập tâm Method (kỹ thuật diễn xuất do Stanislavski khởi xướng, diễn viên gợi lại ký ức cảm xúc bản thân để hóa thân nhân vật)	MODEL_TRANSLATED	
+6d3_sense:a5bf32274421426f	thuật toán Metropolis-Hastings (phương pháp Monte Carlo chuỗi Markov lấy chuỗi mẫu ngẫu nhiên từ phân phối xác suất khó lấy mẫu trực tiếp)	MODEL_TRANSLATED	
+6d3_sense:25302d262b6b10e2	học kỳ mùa thu Michaelmas (học kỳ đầu tiên tại Đại học Oxford, Cambridge và Dublin kéo dài từ tháng Mười đến tháng Mười Hai)	MODEL_TRANSLATED	
+6d3_sense:718b8886f3948120	vi bằng cấp ngắn hạn (chứng chỉ học thuật quy mô nhỏ cho một khóa học ngắn hạn)	MODEL_TRANSLATED	
+6d3_sense:faf0f481840f3c3e	bài học siêu ngắn (tiết học rất ngắn thường chỉ kéo dài vài phút)	MODEL_TRANSLATED	
+6d3_sense:61ead6520f546c9a	kỹ thuật giảng dạy vi mô (phương pháp sư phạm ghi hình các tiết dạy ngắn để giảng viên xem lại và đánh giá hiệu quả)	MODEL_TRANSLATED	
+6d3_sense:be767b7a1ef3f980	tương quan trung vị hai tổng thể (mối tương quan giữa hai giá trị trung vị của hai tổng thể thống kê)	MODEL_TRANSLATED	
+6d3_sense:f44b8243c38e803e	chương trình trung học kết hợp cao đẳng cộng đồng (mô hình giáo dục trung học thay thế kết hợp học phần trung học phổ thông và cao đẳng cộng đồng)	MODEL_TRANSLATED	
+6d3_sense:f078fefd1dfe0446	trung từ trong tam đoạn luận (thuật ngữ xuất hiện ở cả đại tiền đề và tiểu tiền đề nhưng không có mặt trong kết luận)	MODEL_TRANSLATED	
+6d3_sense:8c085e0f9c6f09b6	trung bình hai tứ phân vị đầu cuối (thước đo vị trí bằng trung bình cộng của tứ phân vị thứ nhất và thứ ba, tương đương trung vị dải cắt tỉa 25%)	MODEL_TRANSLATED	
+6d3_sense:e3316cc4600751eb	kỳ thi giữa kỳ (bài thi kiểm tra diễn ra vào giữa học kỳ tại trường)	MODEL_TRANSLATED	
+6d3_sense:bc0ecee00863f777	thuộc quân sự (gắn liền với hoặc do lực lượng vũ trang thực hiện, đối lập với dân sự)	MODEL_TRANSLATED	
+6d3_sense:9bb6c4f56860a5d0	điểm phần nghìn trong phân phối (một trong các giá trị chia dãy phân phối thành một nghìn nhóm có tần suất bằng nhau)	MODEL_TRANSLATED	
+6d3_sense:f6d299e7ac521d6b	công cụ hỗ trợ mở rộng tư duy nhận thức (công cụ như máy tính giúp mở rộng năng lực nhận thức của người học)	MODEL_TRANSLATED	
+6d3_sense:97d8efa97350e44a	giá trị cực tiểu / cận dưới mẫu (phần tử nhỏ nhất của lô dữ liệu hay mẫu hoặc cận dưới của phân phối xác suất)	MODEL_TRANSLATED	
+6d3_sense:f8e26602acb1b01c	điểm cực tiểu trên đường cong (điểm trên đồ thị nơi tiếp tuyến chuyển từ độ dốc âm bên trái sang dương bên phải)	MODEL_TRANSLATED	
+6d3_sense:eb1ef0e7080c960c	mục vụ tôn giáo (công việc phụng sự của mục sư hoặc chức sắc tôn giáo)	MODEL_TRANSLATED	
+6d3_sense:66e52cd05ad6f2b1	thứ yếu / nhỏ hơn (ít quan trọng hơn, nhỏ hơn về quy mô, mức độ hay tầm ảnh hưởng so với lựa chọn khác)	MODEL_TRANSLATED	
+6d3_sense:b4d5d601fdad5cb0	nhỏ hơn / không đáng kể bằng (kém hơn về tầm quan trọng, kích thước, mức độ hay ý nghĩa trong ngữ cảnh học thuật)	MODEL_TRANSLATED	
+6d3_sense:f0d894987b89bc47	nhỏ / ở mức vừa phải hoặc hạn chế (tương đối khiêm tốn, giới hạn hoặc nhỏ)	MODEL_TRANSLATED	
+6d3_sense:928d1e08aaa547bf	tiểu từ hoặc tiểu tiền đề (dạng nói tắt của minor term hay minor premise trong tam đoạn luận)	MODEL_TRANSLATED	
+6d3_sense:86182efe9065eb11	chuyên ngành phụ bậc đại học (lĩnh vực học thuật phụ được công nhận chính thức với số tín chỉ ít hơn chuyên ngành chính)	MODEL_TRANSLATED	
+6d3_sense:9e7b12a3a247e109	sinh viên học chuyên ngành phụ (người đang theo học hoặc đã hoàn thành chuyên ngành phụ đại học)	MODEL_TRANSLATED	
+6d3_sense:3723d468ef391bbc	học chuyên ngành phụ về (theo học hoặc lấy chứng nhận một môn phụ tại trường cao đẳng hoặc đại học)	MODEL_TRANSLATED	
+6d3_sense:155e1e1b06bcfa9a	tiểu tiền đề (tiền đề thứ hai trong tam đoạn luận phạm trù có chủ ngữ là tiểu từ và vị ngữ là trung từ)	MODEL_TRANSLATED	
+6d3_sense:31ec0b0aace8a1b3	giá trị bị khuyết (một giá trị dữ liệu bị thiếu trong tập mẫu)	MODEL_TRANSLATED	
+6d3_sense:3bee1db85e3612da	cơ chế thiếu hụt dữ liệu (cách thức và quy luật dữ liệu bị thiếu khỏi một mẫu tổng thể)	MODEL_TRANSLATED	
+6d3_sense:2ab2040afb4aed64	có tính trộn tiệm cận (chỉ quá trình ngẫu nhiên đạt tính độc lập tiệm cận theo nghĩa toán học chặt chẽ)	MODEL_TRANSLATED	
+6d3_sense:0e0063cfa3f980d6	tính chất trộn tiệm cận của quá trình ngẫu nhiên (đặc tính có tính trộn trong lý thuyết xác suất)	MODEL_TRANSLATED	
+6d3_sense:d650acefddf62aad	quy chuẩn trích dẫn MLA (hệ thống quy tắc dẫn nguồn học thuật của Hiệp hội Ngôn ngữ Hiện đại Hoa Kỳ dùng trong nghiên cứu)	MODEL_TRANSLATED	
+6d3_sense:e268127d46353fbd	mang tính tình thái logic (thuộc về tình thái khả năng hay tất yếu giữa các mệnh đề)	MODEL_TRANSLATED	
+6d3_sense:b3976f04ddc3dea0	thuộc giá trị yếu vị mốt (liên quan đến giá trị xuất hiện nhiều nhất trong phân phối thống kê)	MODEL_TRANSLATED	
+6d3_sense:0f949c6e532fcd98	mệnh đề tình thái (một mệnh đề mang tính tình thái trong logic học)	MODEL_TRANSLATED	
+6d3_sense:73e39e867867c170	logic tình thái (bất kỳ hệ thống hình thức nào xử lý các tình thái như khả năng, tất yếu, nghĩa vụ và sự cho phép)	MODEL_TRANSLATED	
+6d3_sense:9f1ac23b7e6f069b	yếu vị / giá trị mốt thống kê (giá trị xuất hiện với tần suất cao nhất trong một phân phối)	MODEL_TRANSLATED	
+6d3_sense:818d92481f27e524	phương thức / cách thức diễn ra (cách một việc được thực hiện hoặc xảy ra)	MODEL_TRANSLATED	
+6d3_sense:f95ad951a9be4d54	chương trình triết học, chính trị và kinh tế PPE tại Oxford (khóa cử nhân triết học, chính trị và kinh tế mở từ thập niên 1920 thay thế cho ngành cổ điển)	MODEL_TRANSLATED	
+6d3_sense:4106c21298a8e441	biến đổi / sửa đổi (làm cho thay đổi, trở nên khác đi hoặc tạo ra chuyển hóa)	MODEL_TRANSLATED	
+6d3_sense:4e5244a8b780afd4	[Cần rà soát nguồn] Định nghĩa của "modus morons" bị khuyết công thức minh họa ở cuối ("which has this form")	HUMAN_REVIEW_REQUIRED	truncated_source_definition
+6d3_sense:c90678b58fe20643	quy tắc suy diễn khẳng định tiền kiện (dạng lập luận hợp lệ khi khẳng định tiền kiện của mệnh đề điều kiện để suy ra hậu kiện đúng)	MODEL_TRANSLATED	
+6d3_sense:dddddcfe6113db52	quy tắc khẳng định một vế để phủ định vế kia (dạng lập luận hợp lệ khẳng định một thành phần nhằm suy ra phủ định của thành phần còn lại)	MODEL_TRANSLATED	
+6d3_sense:c2baeba0c617d7f5	phép khẳng định tiền kiện modus ponens (dạng lập luận hợp lệ trong đó tiền kiện của mệnh đề điều kiện được khẳng định, kéo theo việc khẳng định hậu kiện)	MODEL_TRANSLATED	
+6d3_sense:8f6cdd372f0b4cf2	phép phủ định một vế để khẳng định vế kia (dạng lập luận hợp lệ trong đó tiền kiện bị phủ định, dẫn tới việc khẳng định hậu kiện trong tuyển)	MODEL_TRANSLATED	
+6d3_sense:17cc4f6dd9207af9	phép phủ định tiền kiện kéo theo phủ định hậu kiện (dạng lập luận trong đó sự bác bỏ tiền kiện dẫn tới bác bỏ hậu kiện)	MODEL_TRANSLATED	
+6d3_sense:fbab7adaf7c49b3c	phép phủ định hậu kiện modus tollens (dạng lập luận hợp lệ phủ định hậu kiện của mệnh đề điều kiện để suy ra phủ định tiền kiện)	MODEL_TRANSLATED	
+6d3_sense:41f88754326a0fc0	một ngôi (có số ngôi bằng một, tức chỉ nhận một đối số hoặc toán hạng duy nhất)	MODEL_TRANSLATED	
+6d3_sense:f77d1d4a35fea2c2	logic vị từ một ngôi (phân mảnh của logic vị từ trong đó mọi vị từ đều chỉ nhận một đối số và không có ký hiệu hàm)	MODEL_TRANSLATED	
+6d3_sense:312db577a749da16	logic bậc hai một ngôi (hệ suy diễn hình thức mở rộng logic bậc nhất với khả năng lượng từ hóa các vị từ một ngôi trên miền diễn ngôn)	MODEL_TRANSLATED	
+6d3_sense:5508047c331f2281	[Cần rà soát nguồn] Nghĩa động vật học ("loài thằn lằn kỳ đà ăn thịt cỡ lớn") của "monitor" bị gắn nhầm vào academic_vocabulary	HUMAN_REVIEW_REQUIRED	off_domain_zoology_sense
+6d3_sense:afbfd375494258c1	đơn khối lớp (liên quan đến học sinh thuộc cùng một trình độ lớp học)	MODEL_TRANSLATED	
+6d3_sense:18d2e2cfe4ea878d	chuyên khảo khoa học (công trình nghiên cứu chi tiết và có dẫn chứng tư liệu đầy đủ về một chuyên đề cụ thể)	MODEL_TRANSLATED	
+6d3_sense:5730a60f5f5be0c5	biểu thức đơn thức logic (biểu thức chỉ gồm một hạng tử, như tích các biến số hoặc hội các biến Boolean có thể phủ định mà không có phép cộng hay tuyển)	MODEL_TRANSLATED	
+6d3_sense:71aee47d567407d8	đơn tam đoạn luận (lập luận được trình bày dưới dạng một tam đoạn luận duy nhất)	MODEL_TRANSLATED	
+6d3_sense:ccbe7f85e418d143	thuộc đơn tam đoạn luận (liên quan đến hoặc được diễn đạt bằng một tam đoạn luận duy nhất)	MODEL_TRANSLATED	
+6d3_sense:aae8ec27e867de9d	phương pháp mô phỏng Monte Carlo (cách gọi rút gọn của Monte Carlo method)	MODEL_TRANSLATED	
+6d3_sense:6bc34a4cbd284b5b	chỉ số tự tương quan không gian Moran's I (thước đo mức độ tự tương quan không gian trong thống kê)	MODEL_TRANSLATED	
+6d3_sense:0030d0200cc08d58	ngụy biện đánh tráo lập trường motte-and-bailey (lối lập luận gộp chung hai quan điểm một dễ bảo vệ và một gây tranh cãi, tiến công bằng quan điểm mạnh nhưng rút về quan điểm khiêm tốn khi bị phản bác)	MODEL_TRANSLATED	
+6d3_sense:903881888f342368	bộ chữ cái rời Montessori (bộ chữ cái bằng gỗ hoặc nhựa phân biệt màu nguyên âm và phụ âm dùng để dạy đọc viết theo phương pháp Montessori)	MODEL_TRANSLATED	
+6d3_sense:710e4e78bc78b590	quỹ liên minh điều hành nhiều trường học viện (tổ chức ủy thác vận hành nhiều hơn một trường academy tại Anh)	MODEL_TRANSLATED	
+6d3_sense:60f8fbc6bfd527cc	hiện tượng đa cộng tuyến (hiện tượng hai hay nhiều biến dự báo trong mô hình hồi quy bội tương quan cao khiến hệ số ước lượng dao động thất thường)	MODEL_TRANSLATED	
+6d3_sense:124ffa148a821e39	mức vượt quá hai độ lệch chuẩn (khoảng cách lớn hơn hai lần độ lệch chuẩn tính từ giá trị trung bình)	MODEL_TRANSLATED	
+6d3_sense:c0f284c4b5ee42a7	đa khối lớp / lớp ghép nhiều trình độ (liên quan đến học sinh thuộc các khối lớp khác nhau)	MODEL_TRANSLATED	
+6d3_sense:ab2ad7122ea7aaac	tính phân phối chuẩn đa biến (trạng thái tuân theo phân phối chuẩn nhiều chiều)	MODEL_TRANSLATED	
+6d3_sense:049d0e964e3d1f87	câu hỏi trắc nghiệm nhiều lựa chọn (câu hỏi đưa ra nhiều phương án để người trả lời chọn đáp án đúng)	MODEL_TRANSLATED	
+6d3_sense:23cc9f73441dd6f5	rối loạn cơ xương khớp (tổn thương hoặc đau nhức ở hệ cơ xương khớp người gồm khớp, dây chằng, cơ, dây thần kinh, gân và cấu trúc nâng đỡ chi, cổ, lưng)	MODEL_TRANSLATED	
+6d3_sense:57a66916ba501397	ràng buộc phải gom cùng cụm (tính chất các điểm dữ liệu bắt buộc phải được phân vào cùng một cụm nhỏ)	MODEL_TRANSLATED	
+6d3_sense:de3817c3f89dde42	lẫn nhau / tương hỗ (liên quan đến mỗi bên trong hai hay nhiều người hoặc vật, đặc biệt là trao đổi đáp lại lẫn nhau)	MODEL_TRANSLATED	
+6d3_sense:8e6f97cc624f227a	tiền tố biểu thị n phần tử tùy ý (tiền tố chỉ số lượng phần tử bất kỳ n trong logic và toán học)	MODEL_TRANSLATED	
+6d3_sense:b60ad506fb14e55d	có ngôi bằng n (có hóa trị hoặc số đối số bằng n)	MODEL_TRANSLATED	
+6d3_sense:dde89f5563b98057	triết lý giáo dục cơ bản tự lực Nai Talim (nguyên lý giáo dục phổ cập kết hợp lao động thủ công và tự cường cộng đồng do Mahatma Gandhi khởi xướng)	MODEL_TRANSLATED	
+6d3_sense:f6580902e486ef76	phép toán phủ định hội NAND (toán tử nhị phân kết hợp NOT AND, tức phủ định của hàm hội AND)	MODEL_TRANSLATED	
+6d3_sense:247e10feed9ff0a4	trường tiểu học công lập dạy bằng tiếng Mã Lai (loại hình trường tiểu học giảng dạy bằng ngôn ngữ Malay)	MODEL_TRANSLATED	
+6d3_sense:1eb8f6467f60378e	trường đào tạo nghiệp vụ công an và cứu hỏa quốc gia (trường chuyên biệt đào tạo lực lượng cảnh sát và cứu hỏa tương lai)	MODEL_TRANSLATED	
+6d3_sense:3aa4d0ceff73cf61	điều kiện cần (mệnh đề Q xét trong quan hệ với mệnh đề P sao cho P kéo theo Q)	MODEL_TRANSLATED	
+6d3_sense:be832a48e63893fc	xét cấp hỗ trợ theo nhu cầu tài chính (dựa trên hoàn cảnh cần trợ giúp thay vì thành tích cá nhân)	MODEL_TRANSLATED	
+6d3_sense:830b9bea0c1bb631	tuyển sinh không xét khả năng chi trả học phí (chỉ cơ sở giáo dục xét tuyển học sinh theo năng lực học tập thay vì điều kiện tài chính đóng phí)	MODEL_TRANSLATED	
+6d3_sense:c6b612f5e5ee1422	mệnh đề bị phủ định (mệnh đề chịu tác động của phép phủ định)	MODEL_TRANSLATED	
+6d3_sense:ac646cb76d9271de	triệt tiêu / làm mất hiệu lực (làm vô hiệu hóa bằng cách đối trọng triệt tiêu tác dụng)	MODEL_TRANSLATED	
+6d3_sense:7d96dd7d731f27d1	mệnh đề phủ định (mệnh đề mâu thuẫn với một mệnh đề khác, tạo thành bằng cách thêm từ phủ định hoặc ký hiệu logic phủ định ở đầu)	MODEL_TRANSLATED	
+6d3_sense:3df1498711ad7ae6	phép toán phủ định (phép toán logic biến đổi một mệnh đề thành mệnh đề phủ định của nó)	MODEL_TRANSLATED	
+6d3_sense:dfcb9220562c343d	phát biểu phủ định (mệnh đề nêu rằng một sự việc không xảy ra hoặc không tồn tại)	MODEL_TRANSLATED	
+6d3_sense:47389a4cc0b8ec0c	phân phối nhị thức âm (phân phối xác suất rời rạc của số lần thành công trong chuỗi phép thử Bernoulli độc lập đồng phân phối trước khi xảy ra r lần thất bại định trước)	MODEL_TRANSLATED	
+6d3_sense:4d44a2eab8b333e9	đối tượng bị phủ định (phần nội dung hoặc mệnh đề bị phủ định)	MODEL_TRANSLATED	
+6d3_sense:117f3897031ece0e	trung hòa về điện (không mang điện tích ròng)	MODEL_TRANSLATED	
+6d3_sense:05c0b51bdeee20c3	thuộc logic trung tính đa trị neutrosophic (liên quan đến hệ logic tổng quát gán giá trị riêng cho tính đúng, tính sai và tính bất định)	MODEL_TRANSLATED	
+6d3_sense:e9824ee7ecc23d88	xác suất hoặc thống kê trung tính neutrosophic (nhánh nghiên cứu xác suất và thống kê trên cơ sở logic trung tính)	MODEL_TRANSLATED	
+6d3_sense:9de3feb1ceb5bcb2	phong trào toán học mới thập niên 1960 (cuộc cải cách dạy toán phổ thông ngắn ngủi nhấn mạnh chủ đề trừu tượng như logic ký hiệu thay cho số học cơ bản)	MODEL_TRANSLATED	
+6d3_sense:732880e61ae2f4e2	bổ đề Neyman-Pearson (định lý chứng minh kiểm định tỷ số hợp lý là kiểm định mạnh nhất cỡ alpha khi kiểm định giữa hai giả thuyết điểm)	MODEL_TRANSLATED	
+6d3_sense:d52aa9835dabda7f	cổng logic phủ định kéo theo NIMPLY (cổng logic thực thi phép phủ định kéo theo thực chất)	MODEL_TRANSLATED	
+6d3_sense:edc2c0bab034e2d3	lớp chín (cấp lớp học tiếp theo sau lớp tám và trước lớp mười)	MODEL_TRANSLATED	
+6d3_sense:c87f185868469da7	học sinh lớp chín (người học đang theo học bậc lớp chín)	MODEL_TRANSLATED	
+6d3_sense:2d4bc9791a98c2a8	nhiễu ngẫu nhiên trong dữ liệu (biến thiên hoặc độ lệch phát sinh từ dao động ngẫu nhiên)	MODEL_TRANSLATED	
+6d3_sense:a3c5e26369663ad6	thuộc thang đo định danh (có các giá trị mà thứ tự sắp xếp không mang ý nghĩa)	MODEL_TRANSLATED	
+6d3_sense:c19a5e5b3a20b9a2	biến định danh (biến mà các giá trị không mang giá trị số học, chẳng hạn giới tính hoặc nghề nghiệp)	MODEL_TRANSLATED	
+6d3_sense:0a937ddd4ffde7e2	ngụy biện ngộ nhận nguyên nhân (tên gọi chung cho nhóm ngụy biện phi hình thức khi gán nhầm nguyên nhân không phải là nguyên nhân thực sự)	MODEL_TRANSLATED	
+6d3_sense:971316b77cf072c6	giáo dục phi chính quy (các hoạt động hoặc chương trình tổ chức ngoài hệ thống trường lớp chính quy nhưng hướng tới mục tiêu giáo dục rõ ràng)	MODEL_TRANSLATED	
+6d3_sense:689fba794ea2e455	phân phối chi bình phương không tâm (phân phối tổng bình phương các biến ngẫu nhiên độc lập dùng để đánh giá hàm lực kiểm định chi bình phương)	MODEL_TRANSLATED	
+6d3_sense:caf387c783e9cfb8	phép phủ định hội (phép toán phủ định của phép hội logic, diễn đạt thông thường là không đồng thời cả hai)	MODEL_TRANSLATED	
+6d3_sense:4183684e85ee20f2	trẻ chưa hình thành khái niệm bảo toàn (người chưa nhận thức được một số thuộc tính như thể tích chất lỏng hay số lượng phần tử được bảo toàn khi biến đổi hình dạng)	MODEL_TRANSLATED	
+6d3_sense:65a44cd053afca33	chưa nhận thức được tính bảo toàn (chỉ người chưa hiểu rằng một số thuộc tính vật chất như thể tích hay số lượng không đổi qua biến đổi vật lý)	MODEL_TRANSLATED	
+6d3_sense:af0d02c61b8d2368	không tính tín chỉ bằng cấp (mô tả khóa học không đóng góp tín chỉ vào bằng tốt nghiệp đại học)	MODEL_TRANSLATED	
+6d3_sense:bbf95ea6072abcff	kết cục sống sót khác tử vong (kết quả nghiên cứu lâm sàng hoặc thống kê không phải tử vong)	MODEL_TRANSLATED	
+6d3_sense:3008f48302127df2	thuyết phi tồn tại trong logic (quan điểm cho rằng có những đối tượng không tồn tại và có thể lượng hóa trên chúng bằng lượng từ tồn tại)	MODEL_TRANSLATED	
+6d3_sense:307edac0b46c9112	tình trạng không tốt nghiệp (việc không hoàn thành đủ điều kiện tốt nghiệp một chương trình học)	MODEL_TRANSLATED	
+6d3_sense:b276c9a821775176	cái không được hàm ý / sự phi kéo theo (điều không suy ra được, đối lập với hệ quả kéo theo)	MODEL_TRANSLATED	
+6d3_sense:5f516ba6582362c8	đối tượng không được phỏng vấn (người nằm ngoài diện trả lời phỏng vấn trong khảo sát)	MODEL_TRANSLATED	
+6d3_sense:f1eacb3df9c749b1	biểu thức không phải câu đơn nguyên tử (biểu thức khác với literal trong logic mệnh đề)	MODEL_TRANSLATED	
+6d3_sense:d057b4fae1c9367f	không theo phân phối chuẩn (không thể hiện quy luật phân phối chuẩn)	MODEL_TRANSLATED	
+6d3_sense:a9e8659dec5ee465	giá trị không phải ngoại lai (giá trị nằm trong xu hướng chung của tập dữ liệu)	MODEL_TRANSLATED	
+6d3_sense:59210d91dd5686ba	phi tham số (không đòi hỏi giả định về dạng phân phối tần suất của các biến được đánh giá)	MODEL_TRANSLATED	
+6d3_sense:bb2e233f7cc6f9a1	việc lưu ban không lên lớp (việc giữ học sinh ở lại lớp cũ thay vì cho lên lớp tiếp theo)	MODEL_TRANSLATED	
+6d3_sense:b0355804e5e863b1	không do hội đồng giáo dục công lập tài trợ vận hành (chỉ trường học không do hội đồng giáo dục địa phương trực tiếp vận hành và cấp ngân sách)	MODEL_TRANSLATED	
+6d3_sense:13d225e40f44c510	tính phi phản xạ (tính chất của quan hệ hai ngôi không có tính phản xạ, tồn tại ít nhất một phần tử không quan hệ với chính nó)	MODEL_TRANSLATED	
+6d3_sense:4e9b248a3658cb2c	phi chọn mẫu / không phụ thuộc mẫu chọn (không phải hàm số phụ thuộc vào mẫu dữ liệu được chọn)	MODEL_TRANSLATED	
+6d3_sense:03f116306a6c3b8c	điểm dữ liệu phi dừng (điểm dữ liệu có các đặc trưng thống kê như trung bình, phương sai, hiệp phương sai thay đổi theo thời gian)	MODEL_TRANSLATED	
+6d3_sense:65f5f202196dd1de	không phân ban theo năng lực học lực (không chia học sinh thành các lớp phân luồng theo trình độ)	MODEL_TRANSLATED	
+6d3_sense:cfe02edd7dfdd149	tính phi đối xứng (tính chất của quan hệ hai ngôi không đối xứng, tồn tại cặp x và y thỏa mãn Rxy nhưng không thỏa mãn Ryx)	MODEL_TRANSLATED	
+6d3_sense:5977d5f88a3afb89	phát biểu không phải định lý (mệnh đề không phải là định lý trong hệ hình thức)	MODEL_TRANSLATED	
+6d3_sense:33a1a423d1e864c7	sinh viên phi truyền thống (sinh viên không vào đại học ngay sau tốt nghiệp trung học, đi làm khi đang học hoặc tự lập tài chính)	MODEL_TRANSLATED	
+6d3_sense:d0e29e7539943f59	tính phi bắc cầu (tính chất của quan hệ hai ngôi không bắc cầu, tồn tại x, y, z thỏa Rxy và Ryz nhưng không thỏa Rxz)	MODEL_TRANSLATED	
+6d3_sense:6b76b006de073a22	phát biểu không mang tính phổ quát (điều không đúng hoặc không áp dụng phổ quát)	MODEL_TRANSLATED	
+6d3_sense:4cddc02cb1eb906f	biến ngẫu nhiên phân phối chuẩn (biến ngẫu nhiên có phân phối xác suất là phân phối chuẩn)	MODEL_TRANSLATED	
+6d3_sense:937400bb0bf3b7eb	tính chuẩn của phân phối (thước đo mức độ phân phối quan sát gần khớp với phân phối chuẩn)	MODEL_TRANSLATED	
+6d3_sense:5c0829350ab2997c	chuẩn hóa dữ liệu đo (quá trình loại bỏ sai số thống kê trong chuỗi dữ liệu đo lặp lại)	MODEL_TRANSLATED	
+6d3_sense:483809d690510f60	chuẩn hóa dữ liệu (giảm nhiễu biến thiên bằng cách loại bỏ các yếu tố không liên quan)	MODEL_TRANSLATED	
+6d3_sense:7da3d342cb434dec	theo phân phối chuẩn Gauss (theo cách thức của một biến tuân theo phân phối Gauss)	MODEL_TRANSLATED	
+6d3_sense:46b5fc826959fb7a	đã được quy chuẩn hóa (chỉ tập dữ liệu đã được hiệu chỉnh theo một chuẩn tham chiếu)	MODEL_TRANSLATED	
+6d3_sense:c5ad15b852afc90d	phép phủ định NOT (toán tử một ngôi trên giá trị logic chuyển đúng thành sai và sai thành đúng)	MODEL_TRANSLATED	
+6d3_sense:3e8d20feafdbeab1	hàm phủ định NOT (hàm tương đương với toán tử logic NOT)	MODEL_TRANSLATED	
+6d3_sense:04fdbcc093c06611	toán tử phủ định NOT (phép toán trên giá trị logic đảo đúng thành sai và sai thành đúng)	MODEL_TRANSLATED	
+6d3_sense:48fce37d3d212f9a	kỹ năng đang trong quá trình rèn luyện chưa thành thạo (kỹ năng người học đang học nhưng chưa làm chủ hoàn toàn)	MODEL_TRANSLATED	
+6d3_sense:98dea29027f1b675	vật dụng cá nhân lặt vặt / đồ khâu vá (thường ở dạng số nhiều, chỉ các đồ dùng cá nhân nhỏ hoặc phụ kiện may mặc)	MODEL_TRANSLATED	
+6d3_sense:e0b0fe0158a03604	kết quả dự báo tức thời hiện tại (ước lượng được tạo ra bằng phương pháp dự báo tức thời)	MODEL_TRANSLATED	
+6d3_sense:ff7599866cfccb5b	dự báo tình hình hiện tại tức thời (ước tính điều đang xảy ra dựa trên hiểu biết về độ lệch dữ liệu)	MODEL_TRANSLATED	
+6d3_sense:75e1176a7a716242	phương pháp ước lượng dự báo tức thời (việc dùng mô hình toán học mô tả tình hình hiện tại có hiệu chỉnh dữ liệu chưa hoàn chỉnh)	MODEL_TRANSLATED	
+6d3_sense:0688a826e04efe52	thuộc hạt nhân / giống nhân trung tâm (cấu thành hoặc mang tính chất của một hạt nhân)	MODEL_TRANSLATED	
+6d3_sense:3d981c2689e9cd41	y học hạt nhân (lĩnh vực y khoa sử dụng đồng vị phóng xạ để chẩn đoán hoặc điều trị bệnh)	MODEL_TRANSLATED	
+6d3_sense:e120c36d09317dd8	tham số nhiễu trong ước lượng thống kê (tham số của phân phối tổng thể không trực tiếp liên quan đến bài toán kiểm định hay ước lượng đang xét)	MODEL_TRANSLATED	
+6d3_sense:220b3f7bf02971c1	biểu thức câu số học (phương trình hoặc bất đẳng thức viết bằng chữ số và phép toán, ví dụ 3 + 6 < 10)	MODEL_TRANSLATED	
+6d3_sense:c2ea40bcea5be3a3	năng lực làm việc với con số / năng lực số học (sự thành thạo trong tính toán và xử lý số)	MODEL_TRANSLATED	
+6d3_sense:d8c6e3941c2c5b09	bài tập thực hành tính toán số học (công việc học toán thực hiện với các con số)	MODEL_TRANSLATED	
+6d3_sense:4b4c4dc94872cfa5	khách quan / thuộc thực tại trải nghiệm (gắn với trải nghiệm trực tiếp của sự vật và sự kiện có thật)	MODEL_TRANSLATED	
+6d3_sense:1616b427096cb8ca	điều tất yếu phải thừa nhận trong tranh luận (tiền đề được hoặc bắt buộc phải công nhận)	MODEL_TRANSLATED	
+6d3_sense:7d4b43343f365d67	nhận được sự đối xử hoặc quy trình xử lý xác định (nhận một hình thức xử lý trừu tượng cụ thể)	MODEL_TRANSLATED	
+6d3_sense:2c1dda69ed666d5e	mệnh đề đổi chất (mệnh đề thu được thông qua phép đổi chất trực tiếp)	MODEL_TRANSLATED	
+6d3_sense:b27abda7ffacb3eb	phép suy luận đổi chất (phép suy luận trực tiếp phủ định đối lập của điều đã khẳng định trước đó)	MODEL_TRANSLATED	
+6d3_sense:80842a74c9c49fb3	chuyển đổi bằng phép đổi chất (suy ra bằng phép đổi chất hoặc chuyển một mệnh đề sang dạng đổi chất của nó)	MODEL_TRANSLATED	
+6d3_sense:6d41dcfbb9b28c68	hoạt động trị liệu vận động giác quan cho trẻ (trò chơi giác quan kết hợp vượt chướng ngại vật giúp trẻ giảm căng thẳng và rèn kỹ năng sống cơ bản)	MODEL_TRANSLATED	
+6d3_sense:aefb22aef9d0d5f1	chiếm trọn tâm trí và thời gian (thu hút toàn bộ sự chú ý hoặc thời gian của một người)	MODEL_TRANSLATED	
+6d3_sense:29d1c0387246655c	nảy ra trong tâm trí (xuất hiện trong suy nghĩ hoặc tự gợi lên)	MODEL_TRANSLATED	
+6d3_sense:5ea98c0e46a7b278	điểm bát phân vị (một trong các điểm phân vị chia mẫu dân số đã sắp xếp thành tám tập con có số lượng bằng nhau)	MODEL_TRANSLATED	
+6d3_sense:eedaf7a403e3a0e9	nhóm bát phân vị (một phần tám tập hợp con thu được từ phép chia bát phân vị)	MODEL_TRANSLATED	
+6d3_sense:ded10f50fa112333	số lẻ (không chia hết cho hai)	MODEL_TRANSLATED	
+6d3_sense:f21ced420ea54277	loại học sinh khỏi danh sách trường trái quy định (gạch tên học sinh khỏi sổ theo học vì lý do bất chính như làm đẹp thứ hạng thi cử của trường)	MODEL_TRANSLATED	
+6d3_sense:56b519101e25bc0b	không gian văn phòng (tòa nhà hoặc phần diện tích tòa nhà có thể sử dụng làm văn phòng làm việc)	MODEL_TRANSLATED	
+6d3_sense:8ec42907494a7458	bậc giật cấp thu hẹp trên tường (cấu trúc nơi bức tường hoặc công trình thu hẹp đột ngột)	MODEL_TRANSLATED	
+6d3_sense:14e490419e80eb02	đường cong phân phối tích lũy ogive (đồ thị của hàm phân phối xác suất tích lũy)	MODEL_TRANSLATED	
+6d3_sense:1f5b6768a5c5591b	trên cơ sở giả định / xét theo lập trường (biểu thị hệ quả tất yếu phải theo nếu chấp nhận một tiền đề hoặc hệ thống)	MODEL_TRANSLATED	
+6d3_sense:7b1e2ce7232d33c9	cách tiếp cận Một Sức Khỏe (phương thức hợp tác liên ngành nhìn nhận sự gắn kết giữa sức khỏe con người, động vật, thực vật và môi trường để tối ưu hiệu quả y tế)	MODEL_TRANSLATED	
+6d3_sense:7667d727a2d32276	quan hệ một-nhiều (tính chất một phần tử ở tập thứ nhất có thể gắn với nhiều phần tử ở tập thứ hai nhưng mỗi phần tử tập thứ hai chỉ nhận một phần tử tập đầu)	MODEL_TRANSLATED	
+6d3_sense:5a84012b941781fa	sách đã dẫn (ký hiệu trong thư mục tham khảo cho biết nguồn tài liệu đã được trích dẫn trước đó)	MODEL_TRANSLATED	
+6d3_sense:2f98fe96a31fac8e	chính sách tuyển sinh mở không chọn lọc (quy trình xét tuyển đại học chỉ yêu cầu bằng tốt nghiệp trung học hoặc chứng chỉ tương đương GED mà không thi chọn lọc cạnh tranh)	MODEL_TRANSLATED	
+6d3_sense:a23ce52ced7f0535	lớp học không gian mở (một phòng học lớn dùng để giảng dạy nhóm đông học sinh nhiều trình độ thường chia thành nhóm nhỏ)	MODEL_TRANSLATED	
+6d3_sense:ed7fe5c57b5481db	tài nguyên giáo dục mở OER (tài liệu giảng dạy, học tập hoặc nghiên cứu thuộc phạm vi công cộng hay cấp phép mở cho phép dùng, chỉnh sửa và chia sẻ miễn phí)	MODEL_TRANSLATED	
+6d3_sense:29bdd2f0db579b0a	ngày hội đón phụ huynh tham quan trường (sự kiện nhà trường mời phụ huynh hoặc người giám hộ tham quan cơ sở và gặp giáo viên trước năm học mới)	MODEL_TRANSLATED	
+6d3_sense:54ee0c2ec5f9f025	tính mở và khả năng tiếp cận chia sẻ chung (mức độ cho phép xem, sử dụng, chỉnh sửa và chia sẻ tiếp trong môi trường dùng chung không bị độc quyền hạn chế)	MODEL_TRANSLATED	
+6d3_sense:77adf44275fac406	phép toán (quy trình tạo ra một giá trị mới từ một hay nhiều giá trị đầu vào là các toán hạng)	MODEL_TRANSLATED	
+6d3_sense:5ffb3d697a647c8c	lớp học chuyên biệt dành cho học sinh năng khiếu (lớp tiểu học riêng giảng dạy học sinh có năng khiếu vượt trội)	MODEL_TRANSLATED	
+6d3_sense:f58eaa4b03b1735a	lớp học phụ đạo cho học sinh học chậm (lớp học riêng hỗ trợ giảng dạy trẻ gặp khó khăn tiếp thu)	MODEL_TRANSLATED	
+6d3_sense:497fdd9db43e4d3e	thế đối lập giữa hai mệnh đề (sự khác biệt về lượng hoặc chất giữa hai mệnh đề có cùng chủ ngữ và vị ngữ)	MODEL_TRANSLATED	
+6d3_sense:735b7e9a046342a4	phép toán logic hoặc bao gồm OR (toán tử hai ngôi cho giá trị đúng nếu có ít nhất một trong hai đầu vào đúng)	MODEL_TRANSLATED	
+6d3_sense:5911f92fcf35f982	bậc quy mô / tầm mức (kích thước hoặc phạm vi quy mô)	MODEL_TRANSLATED	
+6d3_sense:90a484a2712a4d8a	điểm trừ kỷ luật học đường (dấu ghi lỗi chính thức dành cho học sinh có hành vi vi phạm kỷ luật)	MODEL_TRANSLATED	
+6d3_sense:3112dba559403cda	biến thứ bậc (biến có các giá trị mang thứ tự có ý nghĩa nhưng không thực hiện được phép tính số học thông thường)	MODEL_TRANSLATED	
+6d3_sense:c7b7bbbd11be88d8	thực hiện phép sắp xếp thứ tự đa chiều (áp dụng phép toán sắp thứ tự thống kê ordination lên dữ liệu)	MODEL_TRANSLATED	
+6d3_sense:c6af48bb59ea00be	kỹ thuật sắp xếp thứ tự đa biến (kỹ thuật thống kê bố trí dữ liệu nhiều địa điểm hoặc tổng thể thành điểm trong hệ tọa độ đa chiều để nhận diện quy luật)	MODEL_TRANSLATED	
+6d3_sense:be2c1bca141328fb	bán cầu Đông (nửa địa cầu bao gồm lục địa Á-Âu, châu Phi và châu Úc)	MODEL_TRANSLATED	
+6d3_sense:5fd9261362de4635	buổi định hướng làm quen môi trường mới (hoạt động giới thiệu cho người học làm quen với môi trường mới)	MODEL_TRANSLATED	
+6d3_sense:9102238a85126c03	bệnh hiếm gặp (bệnh chỉ ảnh hưởng tới nhóm nhỏ bệnh nhân nên không khả thi thương mại để phát triển thuốc điều trị)	MODEL_TRANSLATED	
+6d3_sense:a74d08a1ddd327b0	trực giao / độc lập thống kê (độc lập về mặt thống kê đối với các biến ngẫu nhiên)	MODEL_TRANSLATED	
+6d3_sense:d411ead6e398d9ab	tính trực giao thống kê (đặc tính độc lập thống kê giữa các biến)	MODEL_TRANSLATED	
+6d3_sense:93a24d232afdc42a	hình thức đình chỉ học buộc nghỉ ở nhà (biện pháp kỷ luật cấm học sinh đến trường hoặc tiếp cận khuôn viên trường trong một khoảng thời gian quy định)	MODEL_TRANSLATED	
+6d3_sense:309f1da629131c19	chuẩn đầu ra / kết quả học tập kỳ vọng (kết quả mong muốn hoặc bằng chứng đạt được sau trải nghiệm học tập)	MODEL_TRANSLATED	
+6d3_sense:ffb5a9af59379864	kết cục hệ quả (hiện tượng xảy ra tiếp theo và do một hiện tượng trước đó gây ra)	MODEL_TRANSLATED	
+6d3_sense:d26c23348cd59133	mức độ ngoại lai (đại lượng đo lường mức độ hoặc tính chất nằm ngoài xu thế chung của điểm dữ liệu)	MODEL_TRANSLATED	
+6d3_sense:ac095fd2bb0b6fa5	sản lượng đầu ra (lượng sản phẩm được tạo ra ở một mức xác định)	MODEL_TRANSLATED	
+6d3_sense:b15e4f8707482c14	thuốc không kê đơn OTC (dược phẩm không bắt buộc phải có đơn thuốc của bác sĩ)	MODEL_TRANSLATED	
+6d3_sense:53c779391105ba3d	tổng quát / bao quát nét chính (chỉ đề cập những đặc điểm chính yếu toàn cục)	MODEL_TRANSLATED	
+6d3_sense:a2a1c330b8fc571c	hiện tượng quá phân tán dữ liệu (sự hiện diện mức độ phân tán dữ liệu lớn hơn dự kiến theo mô hình thống kê đang sử dụng)	MODEL_TRANSLATED	
+6d3_sense:7817a458de186a9c	có tính quá phân tán (thể hiện hoặc liên quan đến hiện tượng quá phân tán)	MODEL_TRANSLATED	
+6d3_sense:bfc18042386b147f	sự tách nhân tố quá mức (việc sử dụng hoặc xem xét quá nhiều nhân tố trong phân tích nhân tố)	MODEL_TRANSLATED	

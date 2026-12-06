@@ -1,26 +1,25 @@
 {
   "domainId": "journalism_media",
-  "updatedAt": "2026-12-05T16:01:23Z",
-  "lastBatchCompleted": 25,
+  "updatedAt": "2026-12-06T10:01:15Z",
+  "batchSize": 450,
+  "lastBatchCompleted": 9,
   "entriesProcessed": 2640,
   "sensesProcessed": 3671,
   "statusCounts": {
-    "MODEL_TRANSLATED": 308,
-    "HUMAN_REVIEW_REQUIRED": 41,
-    "SOURCE_VERIFIED": 662,
-    "PENDING": 2660
+    "MODEL_TRANSLATED": 2673,
+    "HUMAN_REVIEW_REQUIRED": 336,
+    "SOURCE_VERIFIED": 662
   },
   "sourceCounts": {
-    "llm_context_translation": 303,
+    "llm_context_translation": 2963,
     "upstream_6d2_6d3": 438,
     "kaikki_vi_domain_marker": 37,
     "kaikki_vi_multiword_pos": 38,
     "wikipedia_wikidata_verified": 103,
     "core_definition_aligned_llm": 46,
     "skypedia_multiword_pos": 40,
-    "pending_translation": 2660,
     "core_definition_aligned_curated": 6
   },
-  "outputSha256": "d02a4dbc3aae695fe7f867227c9a5495ca843dbc20c90696d3f0ace6a65fa56f",
+  "outputSha256": "2edcee33eb13203d508995ce7e6d434c27f156491a6d6c80449e06aa3bbe7ad5",
   "completed": true
 }

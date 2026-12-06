@@ -1,0 +1,451 @@
+sense_id	meaningVi	translationStatus	note
+6d3_sense:cac692032697b45c	tờ khai thuế cá nhân SA100 (mẫu tờ khai thuế thu nhập tự quyết toán chính dành cho cá nhân tại Anh)	MODEL_TRANSLATED	
+6d3_sense:3bd91f92ab5d5427	phụ lục khai thuế thu nhập từ lương và giám đốc SA102 (mẫu tờ khai bổ sung cho người lao động và giám đốc công ty)	MODEL_TRANSLATED	
+6d3_sense:c7d95a58ed43e926	phụ lục khai thuế thu nhập từ lương và giám đốc SA102 (mẫu tờ khai bổ sung cho người lao động và giám đốc công ty)	MODEL_TRANSLATED	
+6d3_sense:ed9cc6187e494f91	phụ lục khai thuế thu nhập bất động sản Anh SA105 (mẫu tờ khai thuế cho thu nhập từ bất động sản tại Anh)	MODEL_TRANSLATED	
+6d3_sense:89c869f0bf06cbc9	phụ lục khai thuế thu nhập bất động sản Anh SA105 (mẫu tờ khai thuế cho thu nhập từ bất động sản tại Anh)	MODEL_TRANSLATED	
+6d3_sense:5901cc85b49464e0	phụ lục khai thuế thu nhập nước ngoài SA106 (mẫu tờ khai thuế đối với thu nhập hoặc lãi vốn từ nước ngoài)	MODEL_TRANSLATED	
+6d3_sense:00bd06ba164e6601	phụ lục khai thuế thu nhập nước ngoài SA106 (mẫu tờ khai thuế đối với thu nhập hoặc lãi vốn từ nước ngoài)	MODEL_TRANSLATED	
+6d3_sense:66b49fb9f42acfc3	phụ lục khai thuế lãi vốn SA108 (mẫu tờ khai thuế đối với khoản thu nhập từ chênh lệch giá vốn)	MODEL_TRANSLATED	
+6d3_sense:684c03077420f845	phụ lục khai thuế lãi vốn SA108 (mẫu tờ khai thuế đối với khoản thu nhập từ chênh lệch giá vốn)	MODEL_TRANSLATED	
+6d3_sense:68430e087ee2eb08	phụ lục khai thuế đối tượng không cư trú SA109 (mẫu tờ khai thuế dành cho người không cư trú và người cư trú kép)	MODEL_TRANSLATED	
+6d3_sense:54432c380b2e4960	phụ lục khai thuế đối tượng không cư trú SA109 (mẫu tờ khai thuế dành cho người không cư trú và người cư trú kép)	MODEL_TRANSLATED	
+6d3_sense:2f9a78c1b6aebc43	tỷ lệ quy đổi hằng năm đã điều chỉnh theo mùa SAAR (chỉ số thường niên hóa đã khử yếu tố mùa vụ)	MODEL_TRANSLATED	
+6d3_sense:e032fade42dc13d7	nhật ký bán hàng (sổ kế toán chuyên dùng ghi nhận ban đầu các nghiệp vụ bán hàng cho khách)	MODEL_TRANSLATED	
+6d3_sense:a278e321de7d59bd	ngân sách dự toán bán hàng (kế hoạch tài chính ước tính tổng doanh thu từ lượng bán dự kiến trong một kỳ tương lai)	MODEL_TRANSLATED	
+6d3_sense:95677cb6e9082179	phí giao dịch chứng chỉ quỹ (khoản phí nhà đầu tư trả khi mua hoặc bán lại cổ phần trong quỹ tương hỗ, tương tự hoa hồng)	MODEL_TRANSLATED	
+6d3_sense:06ab02c42c4f42bc	sổ cái theo dõi bán hàng (sổ ghi chép các khoản bán chịu, gọi chính xác hơn là sổ các khoản phải thu)	MODEL_TRANSLATED	
+6d3_sense:12326246cba1fab5	báo cáo tài sản, nợ phải trả và giá trị tài sản ròng SALN (viết tắt của statement of assets, liabilities and net worth)	MODEL_TRANSLATED	
+6d3_sense:6333f282bc3f9e3c	hàng hóa phẩm cấp mẫu (phẩm cấp thấp nhất của một loại hàng hóa, không đủ chuẩn giao hàng thực hiện hợp đồng tương lai)	MODEL_TRANSLATED	
+6d3_sense:66eb2ef8d2e0be4d	báo cáo giao dịch đáng ngờ SAR (viết tắt của suspicious activity report trong phòng chống rửa tiền)	MODEL_TRANSLATED	
+6d3_sense:cdf2cbc281674c58	biên bản xác nhận hài lòng sửa chữa (tài liệu người yêu cầu bồi thường xác nhận xe được sửa chữa bằng tiền bảo hiểm đạt yêu cầu)	MODEL_TRANSLATED	
+6d3_sense:bab7025ffa166298	ứng dụng tiết kiệm và đầu tư (ứng dụng di động ứng dụng công nghệ giúp người dùng đặt mục tiêu, làm tròn tiền lẻ khi mua sắm để tiết kiệm và đầu tư)	MODEL_TRANSLATED	
+6d3_sense:642bbdebdce5cbf0	tiền tiết kiệm (phần thu nhập không chi cho tiêu dùng mà được để dành tích lũy)	MODEL_TRANSLATED	
+6d3_sense:4582226f4cbaf73a	công cụ tính trái phiếu tiết kiệm (công cụ trực tuyến của Bộ Tài chính Mỹ giúp tính giá trị hiện tại, tương lai, lãi suất và kỳ đáo hạn trái phiếu)	MODEL_TRANSLATED	
+6d3_sense:c3d75f1db2a2cd8a	trái phiếu tiết kiệm chính phủ Mỹ (chứng khoán nợ do Bộ Tài chính Hoa Kỳ phát hành, được bảo đảm bằng uy tín tín dụng quốc gia)	MODEL_TRANSLATED	
+6d3_sense:9184db877f318e85	biểu quyết tư vấn thù lao lãnh đạo (cuộc bỏ phiếu mang tính khuyến nghị của cổ đông về chính sách đãi ngộ cho ban điều hành cấp cao)	MODEL_TRANSLATED	
+6d3_sense:187c02e97eed2c5e	mua bán rải lệnh theo bậc giá (chiến lược mua hoặc bán định kỳ theo từng nấc giá khi thị trường giảm hoặc tăng dần)	MODEL_TRANSLATED	
+6d3_sense:52d0079bddeddcfd	lướt sóng ăn chênh lệch giá ngay tại sàn (mua vào rồi bán ra cực nhanh trên sàn giao dịch trực tiếp nhằm kiếm lời nhỏ từ chênh lệch giá mua bán)	MODEL_TRANSLATED	
+6d3_sense:b3f07d653a940810	người giao dịch lướt sóng tại sàn (người mua bán chớp nhoáng trên sàn khớp lệnh trực tiếp để ăn phần chênh lệch giá chào mua - chào bán)	MODEL_TRANSLATED	
+6d3_sense:33d78a7e1158d4e2	nhà đầu cơ lướt sóng ngắn hạn (nhà giao dịch giữ vị thế cực ngắn trong phiên để chốt lãi hoặc lỗ nhỏ từ biến động từng bước giá)	MODEL_TRANSLATED	
+6d3_sense:eea3dc673ea75165	thao túng giá kiểu lướt sóng trục lợi (hành vi gian lận mua cổ phiếu trước rồi khuyến nghị công chúng mua theo nhằm đẩy giá bán chốt lời)	MODEL_TRANSLATED	
+6d3_sense:c1bdab4dc7e4696e	giao dịch lướt sóng chênh lệch giá (phương pháp kinh doanh chênh lệch giá hợp pháp khai thác khoảng cách nhỏ giữa giá đặt mua và giá chào bán)	MODEL_TRANSLATED	
+6d3_sense:a7a538e543d557d3	vùng lãnh thổ thuộc khối bảng Anh (quốc gia hoặc vùng lãnh thổ sử dụng đồng bảng Anh làm tiền tệ hoặc neo tỷ giá theo đồng bảng Anh)	MODEL_TRANSLATED	
+6d3_sense:31c7ac7471c35e91	hồ sơ công bố sở hữu lớn Schedule 13D và 13G (báo cáo nộp SEC bắt buộc khi cá nhân hay nhóm nắm trên 5% quyền biểu quyết cổ phiếu công ty đại chúng)	MODEL_TRANSLATED	
+6d3_sense:8a89d352b6ba1ade	[Cần rà soát nguồn] Nghĩa chung/kỹ thuật dữ liệu ("xóa bỏ hoàn toàn không thể khôi phục") của "scrub" thiếu ngữ cảnh thị trường tài chính	HUMAN_REVIEW_REQUIRED	off_domain_generic_sense
+6d3_sense:37b719d410da0e75	[Cần rà soát nguồn] Nghĩa chung/kỹ thuật dữ liệu ("xóa bỏ hoàn toàn không thể khôi phục") của "scrub" thiếu ngữ cảnh tài chính doanh nghiệp	HUMAN_REVIEW_REQUIRED	off_domain_generic_sense
+6d3_sense:22dccd44de66ca6b	đấu giá bỏ thầu kín (hình thức đấu giá trong đó người mua nộp giá bỏ thầu bí mật để chọn người trả cao nhất hoặc thấp nhất với đấu thầu ngược)	MODEL_TRANSLATED	
+6d3_sense:fc8ef34e31b87e03	ghế thành viên sàn giao dịch (chứng thư cấp quyền giao dịch trực tiếp trên sở giao dịch, có thể kiêm quyền sở hữu vốn tại sàn tương hỗ)	MODEL_TRANSLATED	
+6d3_sense:6e6a867b8622ad95	chi trả khi người được bảo hiểm thứ hai qua đời (loại hợp đồng bảo hiểm nhân thọ chung chỉ trả quyền lợi sau khi cả hai người được bảo hiểm đều mất)	MODEL_TRANSLATED	
+6d3_sense:5b2b4c301215bada	giai đoạn hai của Liên minh Kinh tế và Tiền tệ châu Âu (giai đoạn thành lập Viện Tiền tệ Châu Âu EMI và chuẩn bị điều kiện phát hành đồng euro)	MODEL_TRANSLATED	
+6d3_sense:233c5037f4fa6372	đợt phát hành cổ phiếu thứ cấp (việc công ty đã niêm yết đại chúng tiếp tục phát hành thêm cổ phiếu ra thị trường)	MODEL_TRANSLATED	
+6d3_sense:cfa8a67390a3ec0b	vùng tài phán bảo mật tài chính (địa bàn hoặc cơ chế cho phép cá nhân hay tổ chức né tránh quy định thuế và pháp luật nơi khác nhờ tính bảo mật cao)	MODEL_TRANSLATED	
+6d3_sense:2e4ced48dfd38707	vùng tài phán bảo mật tài chính (địa bàn hoặc cơ chế cho phép cá nhân hay tổ chức né tránh quy định thuế và pháp luật nơi khác nhờ tính bảo mật cao)	MODEL_TRANSLATED	
+6d3_sense:5e6edf040197372a	quy định hoãn thuế hoán đổi hợp đồng Section 1035 (điều khoản thuế Mỹ cho phép đổi hợp đồng niên kim biến đổi cũ sang hợp đồng mới mà chưa phải đóng thuế lãi)	MODEL_TRANSLATED	
+6d3_sense:0e3303a857a21a03	nhóm cổ phiếu gộp tính thuế Section 104 (quy tắc thuế Anh gộp các cổ phiếu cùng loại thành một rổ tài sản chung để tính giá vốn khi chuyển nhượng)	MODEL_TRANSLATED	
+6d3_sense:64999269c418ce83	nhóm cổ phiếu gộp tính thuế Section 104 (quy tắc thuế Anh gộp các cổ phiếu cùng loại thành một rổ tài sản chung để tính giá vốn khi chuyển nhượng)	MODEL_TRANSLATED	
+6d3_sense:517f77c66b80cb2f	thẻ tín dụng có ký quỹ bảo đảm (loại thẻ tín dụng yêu cầu chủ thẻ đặt cọc trước một khoản tiền mặt làm tài sản bảo đảm cho hạn mức tín dụng)	MODEL_TRANSLATED	
+6d3_sense:e7bf6c799c1dd0b3	Quy tắc 144 Đạo luật Chứng khoán Mỹ (quy định của SEC về điều kiện miễn trừ đăng ký khi bán lại chứng khoán hạn chế hoặc chứng khoán kiểm soát)	MODEL_TRANSLATED	
+6d3_sense:725aa7a41a6b298d	khuyến nghị của chuyên viên phân tích chứng khoán (đánh giá mua bán cổ phiếu của nhà phân tích tài chính có thể tác động mạnh đến giá cổ phiếu và chịu giám sát xung đột lợi ích)	MODEL_TRANSLATED	
+6d3_sense:843721d3056cfc05	Ủy ban Giao dịch và Chứng khoán Hoa Kỳ SEC (cơ quan quản lý liên bang thành lập năm 1934 để thực thi luật chứng khoán liên bang)	MODEL_TRANSLATED	
+6d3_sense:8756c37deab45c8a	Công ty Bảo vệ Nhà đầu tư Chứng khoán SIPC (tổ chức bảo hộ tiền và chứng khoán của khách hàng lên đến 500.000 USD khi công ty môi giới thành viên mất khả năng thanh toán)	MODEL_TRANSLATED	
+6d3_sense:f082a4b1a546a756	hoạt động cho vay chứng khoán (nghiệp vụ chuyển giao tạm thời chứng khoán từ nhà đầu tư tổ chức sang bên vay để thu phí cho vay)	MODEL_TRANSLATED	
+6d3_sense:dddd1507c7c24d81	chứng khoán hóa tài sản (chuyển đổi các khoản vay hoặc khoản phải thu thành chứng khoán bán cho nhà đầu tư thông qua trung gian tài chính)	MODEL_TRANSLATED	
+6d3_sense:b78cead6851292d0	chứng khoán tài chính (tài sản tài chính có thể giao dịch trên thị trường như cổ phiếu hoặc các loại trái phiếu)	MODEL_TRANSLATED	
+6d3_sense:bdd07dea69758008	chứng thư xác nhận quyền sở hữu đầu tư (giấy tờ chứng minh quyền sở hữu đối với cổ phiếu, trái phiếu hoặc công cụ đầu tư khác)	MODEL_TRANSLATED	
+6d3_sense:31c08f08f61b4cad	tài sản bảo đảm tiền vay (tài sản tạm thời thế chấp hoặc giao giữ để bảo đảm nghĩa vụ hoàn trả khoản vay)	MODEL_TRANSLATED	
+6d3_sense:e0c24d4c54f9149d	công cụ đầu tư chứng khoán (một công cụ đầu tư tài chính cụ thể như cổ phiếu hoặc trái phiếu)	MODEL_TRANSLATED	
+6d3_sense:768fe3e575b22ea7	chứng khoán theo luật chứng khoán (công cụ chuyển nhượng đại diện cho quyền sở hữu vốn cổ phần, trái phiếu nợ hoặc phái sinh chứng khoán thuộc phạm vi điều chỉnh pháp luật)	MODEL_TRANSLATED	
+6d3_sense:595e89238f5d09bf	hợp đồng tương lai chứng khoán đơn lẻ (hợp đồng mua bán giao sau một loại chứng khoán đơn lẻ hoặc chỉ số chứng khoán phạm vi hẹp theo 7 USC 1a)	MODEL_TRANSLATED	
+6d3_sense:dd6c9a2c8ad92419	sản phẩm tương lai chứng khoán (hợp đồng tương lai chứng khoán hoặc quyền chọn bán, quyền chọn mua trên hợp đồng tương lai chứng khoán đó)	MODEL_TRANSLATED	
+6d3_sense:05ae1d52e165aa6d	đường thị trường chứng khoán SML (đồ thị biểu diễn mối quan hệ tuyến tính giữa tỷ suất sinh lợi kỳ vọng và rủi ro hệ thống trong mô hình CAPM)	MODEL_TRANSLATED	
+6d3_sense:a508dce2ddca1873	hợp đồng hoán đổi dựa trên chứng khoán (giao dịch hoán đổi thuộc định nghĩa chứng khoán theo Đạo luật Giao dịch Chứng khoán 1934 do SEC quản lý)	MODEL_TRANSLATED	
+6d3_sense:90d7498f5df74693	nhà kinh doanh hợp đồng hoán đổi chứng khoán (đơn vị kinh doanh hoán đổi dựa trên chứng khoán chịu sự quản lý của SEC theo 7 USC 1a)	MODEL_TRANSLATED	
+6d3_sense:2a47fd9c758c18a5	sàn thực hiện giao dịch hoán đổi chứng khoán (cơ sở giao dịch do SEC cấp phép quản lý nơi các hợp đồng hoán đổi dựa trên chứng khoán được khớp lệnh)	MODEL_TRANSLATED	
+6d3_sense:1abe042d9db14bd6	tách bạch tài khoản tiền ký quỹ khách hàng (quy định bắt buộc công ty môi giới phái sinh FCM tách riêng tiền ký quỹ của khách hàng khỏi nguồn vốn tự doanh)	MODEL_TRANSLATED	
+6d3_sense:a1c756f03bd74573	tổ chức tự quản lý thị trường SRO (sở giao dịch và hiệp hội phái sinh đăng ký thực thi quy chuẩn tài chính và hành nghề đối với các thành viên)	MODEL_TRANSLATED	
+6d3_sense:720d95c6cb5c5d0f	quy luật mùa vụ bán tháng Năm và rời thị trường (nhận định thị trường chứng khoán thường tăng mạnh từ tháng 11 đến tháng 4 hơn giai đoạn tháng 5 đến tháng 10)	MODEL_TRANSLATED	
+6d3_sense:438f3d8eb94d5619	bán chốt lời khi tin tốt chính thức ra (hành động bán ra chứng khoán ngay khi thông tin tích cực kỳ vọng trước đó được xác nhận công bố)	MODEL_TRANSLATED	
+6d3_sense:b77ebc3512eb4d07	quyền định giá của người bán (hợp đồng hàng hóa tương tự quyền định giá của người mua nhưng bên bán nắm quyền chọn thời điểm chốt giá)	MODEL_TRANSLATED	
+6d3_sense:32b0fcd987c3b776	thị trường của người bán (tình trạng cầu vượt quá cung khiến giá tăng cao bất thường, mang lại lợi thế cho bên bán)	MODEL_TRANSLATED	
+6d3_sense:c0fb828531305764	thị trường của người bán (tình trạng cầu vượt quá cung khiến giá tăng cao bất thường, mang lại lợi thế cho bên bán)	MODEL_TRANSLATED	
+6d3_sense:f93de4d8e771e9f9	thị trường nghiêng về người bán (trạng thái khan hiếm hàng hóa giúp người bán áp đặt điều kiện giao dịch có lợi hoặc bán với giá cao hơn)	MODEL_TRANSLATED	
+6d3_sense:5d425f5579d76be5	quyền chọn của bên bán trong hợp đồng (quyền của người bán được chọn phẩm cấp hàng giao, thời điểm và địa điểm giao hàng trong khung hợp đồng quy định)	MODEL_TRANSLATED	
+6d3_sense:3543612041c310b9	vị thế phòng hộ bán (chiến lược bán hợp đồng tương lai để phòng ngừa rủi ro giá hàng hóa cơ sở sụt giảm trong tương lai)	MODEL_TRANSLATED	
+6d3_sense:9eeaad7e598d560e	bảo hiểm bán niên kim Tontine (loại bảo hiểm chia phần thặng dư cho người còn sống cuối kỳ, trả giá trị hoàn lại cho hợp đồng bỏ dở và mệnh giá cho người mất)	MODEL_TRANSLATED	
+6d3_sense:5154a32a42e5bac9	[Cần rà soát nguồn] Mục từ "Senior Bond" bị ghép dính nối tiếp với mục "Settlement Date -- The agreed date..." từ dữ liệu gốc	HUMAN_REVIEW_REQUIRED	concatenated_multi_term_scrape
+6d3_sense:598251749fea7d9a	trái phiếu ưu tiên thanh toán (loại trái phiếu được quyền ưu tiên nhận gốc và lãi trước các chứng khoán nợ khác khi tổ chức phát hành phá sản)	MODEL_TRANSLATED	
+6d3_sense:c8a0ec2984e01745	loạt quyền chọn đồng nhất thông số (tập hợp quyền chọn cùng loại mua hoặc bán trên cùng tài sản cơ sở, cùng giá thực hiện và ngày đáo hạn)	MODEL_TRANSLATED	
+6d3_sense:7040c3de4908071e	khả năng trả nợ vay (năng lực tài chính của một cá nhân để thực hiện đúng nghĩa vụ thanh toán khoản vay)	MODEL_TRANSLATED	
+6d3_sense:b7c3dc0a678799e9	đơn vị quản lý thu hồi nợ vay (tổ chức thực hiện thu khoản phải trả định kỳ và xử lý nghĩa vụ liên quan cho khoản vay)	MODEL_TRANSLATED	
+6d3_sense:efd5691d722591bc	thanh quyết toán giao dịch (việc bên bán bàn giao hàng hóa và bên mua thanh toán tiền theo giao dịch hoặc hợp đồng đã thỏa thuận)	MODEL_TRANSLATED	
+6d3_sense:d9574ae0d1b53e80	tất toán giao nhận hợp đồng tương lai (hành vi hoàn tất nghĩa vụ giao nhận theo quy định của hợp đồng tương lai)	MODEL_TRANSLATED	
+6d3_sense:43a59cd04e821dd6	ngày thanh toán bù trừ (ngày mà giao dịch chứng khoán, trái phiếu, ngoại hối hoặc hàng hóa được hoàn tất chuyển giao tiền và tài sản)	MODEL_TRANSLATED	
+6d3_sense:b12cfa194adb357e	giá thanh toán hằng ngày (mức giá do trung tâm bù trừ xác định mỗi ngày để tất toán tài khoản ký quỹ và hóa đơn giao hàng)	MODEL_TRANSLATED	
+6d3_sense:2ecc7483a7da8efe	chu kỳ thanh toán chứng khoán T+1 (quy định nhà đầu tư phải hoàn tất nộp tiền mua hoặc giao chứng khoán bán chậm nhất một ngày làm việc sau ngày khớp lệnh)	MODEL_TRANSLATED	
+6d3_sense:baaffc8ede8407f3	phí mở thiết lập tài khoản (khoản phí ban đầu mà tổ chức tài chính thu để khởi tạo tài khoản hoặc công cụ tài chính mới)	MODEL_TRANSLATED	
+6d3_sense:69201e929a59eff0	tài khoản đối chiếu ngầm (bản ghi thứ cấp của một tài khoản tài chính, thường dùng để kiểm tra đối chiếu độc lập)	MODEL_TRANSLATED	
+6d3_sense:43abd2f335ffe435	kế toán song song ngoài sổ chính (thực hành duy trì sổ sách và số liệu tính toán tài chính trên hệ thống riêng tách khỏi nguồn báo cáo chính thức)	MODEL_TRANSLATED	
+6d3_sense:146f35ee455144c4	ngân hàng ngầm (tổ chức không chịu sự điều tiết quản lý ngân hàng truyền thống nhưng vẫn thực hiện các nghiệp vụ tương tự ngân hàng)	MODEL_TRANSLATED	
+6d3_sense:b7c3e013b66af761	tác nhân hoạt động ngân hàng ngầm (cá nhân hoặc đơn vị trung gian gắn kết với hệ thống ngân hàng ngầm)	MODEL_TRANSLATED	
+6d3_sense:96d0b701dcd80fec	hệ thống ngân hàng ngầm (mạng lưới trung gian tín dụng gồm các định chế và hoạt động tài chính vận hành ngoài khuôn khổ quản lý ngân hàng thông thường)	MODEL_TRANSLATED	
+6d3_sense:4f40effd8a89f82f	tài khoản tiết kiệm cổ phần tương hỗ (tài khoản tiết kiệm do các tổ chức tài chính tương hỗ như hiệp hội xây dựng hay hợp tác xã tín dụng cung cấp)	MODEL_TRANSLATED	
+6d3_sense:88d3e18999275c3b	các hạng cổ phần quỹ đầu tư (những loại cổ phần khác nhau như Class A, Class B do cùng một quỹ phát hành với biểu phí và hiệu suất riêng biệt)	MODEL_TRANSLATED	
+6d3_sense:bf15dd3e35e8c9db	pha loãng cổ phiếu (sự sụt giảm giá trị cổ phần hoặc tỷ lệ sở hữu của cổ đông hiện hữu do doanh nghiệp phát hành thêm cổ phiếu mới)	MODEL_TRANSLATED	
+6d3_sense:c9473d2e59c094d7	phí tính trực tiếp cho cổ đông quỹ (các chi phí quỹ tương hỗ thu thẳng từ nhà đầu tư khi mua bán, chuyển đổi hoặc duy trì tài khoản)	MODEL_TRANSLATED	
+6d3_sense:2ee54aaac703cf31	quyền tiếp cận danh sách cổ đông (quy trình pháp lý cho phép cổ đông yêu cầu công ty cung cấp cách liên hệ cổ đông khác khi vận động ủy quyền hoặc đấu thầu mua lại)	MODEL_TRANSLATED	
+6d3_sense:1ed410eed2450e72	phí dịch vụ chăm sóc cổ đông (khoản phí bù đắp cho nhân sự giải đáp và cung cấp thông tin đầu tư tại quỹ tương hỗ, đôi khi nằm trong phí 12b-1)	MODEL_TRANSLATED	
+6d3_sense:8d50c08f0fd9e11b	chứng chỉ giao nhận vận chuyển hàng hóa (chứng từ chuyển nhượng được cơ sở do sở giao dịch phê duyệt phát hành để cam kết giao hàng thực hiện hợp đồng tương lai)	MODEL_TRANSLATED	
+6d3_sense:e719195ef83d25c6	ở vị thế bán khống (nắm giữ vị thế đầu tư tài chính được cấu trúc để sinh lời khi giá chứng khoán cơ sở giảm trong tương lai)	MODEL_TRANSLATED	
+6d3_sense:54c139b55e57b13a	tiền mặt chi trả bằng tờ mệnh giá lớn nhất (cách chi trả tiền mặt sao cho dùng ít tờ tiền nhất có thể)	MODEL_TRANSLATED	
+6d3_sense:912e49d6d2433ca1	tiền mặt chi trả bằng tờ mệnh giá lớn nhất (cách chi trả tiền mặt sao cho dùng ít tờ tiền nhất có thể)	MODEL_TRANSLATED	
+6d3_sense:8b8f90a27f6bf112	ở trạng thái bán khống (giao dịch với vị thế sở hữu ròng mang giá trị âm)	MODEL_TRANSLATED	
+6d3_sense:4555b1047a755a77	ở trạng thái bán khống (giao dịch với vị thế sở hữu ròng mang giá trị âm)	MODEL_TRANSLATED	
+6d3_sense:f8a653fed3810084	giao dịch hoặc vị thế bán khống (lệnh bán khống chứng khoán hoặc vị thế tài chính hưởng lợi khi giá tài sản giảm)	MODEL_TRANSLATED	
+6d3_sense:3e49bfefa8235215	giao dịch hoặc vị thế bán khống (lệnh bán khống chứng khoán hoặc vị thế tài chính hưởng lợi khi giá tài sản giảm)	MODEL_TRANSLATED	
+6d3_sense:520ee0bcc5b56e88	bên bán hợp đồng tương lai (phía bán trong hợp đồng tương lai đang mở hoặc nhà giao dịch có khối lượng bán ròng vượt khối lượng mua)	MODEL_TRANSLATED	
+6d3_sense:df9d10d1c533a5ea	đang giữ vị thế âm đối với (đang nắm giữ vị thế bán khống ròng trên một tài sản cụ thể)	MODEL_TRANSLATED	
+6d3_sense:67523221c6c0f6b9	đang giữ vị thế âm đối với (đang nắm giữ vị thế bán khống ròng trên một tài sản cụ thể)	MODEL_TRANSLATED	
+6d3_sense:77809a11b60a9e32	thanh toán thiếu so với nghĩa vụ (khoản chi trả thấp hơn tổng số tiền phải trả do sai sót, điều chỉnh hoặc khấu trừ)	MODEL_TRANSLATED	
+6d3_sense:49c344c972873990	dữ liệu khối lượng và giao dịch bán khống (thông tin tổng hợp hằng ngày và giao dịch công bố trễ một tháng do các SRO đăng tải để tăng minh bạch thị trường)	MODEL_TRANSLATED	
+6d3_sense:fc9a4de425a7b5bc	giao dịch bán khống cổ phiếu (hình thức bán cổ phiếu khi chưa sở hữu nhằm mua lại ở mức giá thấp hơn để thu lợi nếu giá giảm)	MODEL_TRANSLATED	
+6d3_sense:340c6670ed040ca9	hoạt động bán khống chứng khoán (bán cổ phiếu đi vay với kỳ vọng giá giảm để mua trả lại rẻ hơn hoặc để phòng hộ rủi ro biến động danh mục)	MODEL_TRANSLATED	
+6d3_sense:6ae5860c49f65c7e	người bán khống chứng khoán (cá nhân hoặc tổ chức thực hiện giao dịch bán khống trên thị trường)	MODEL_TRANSLATED	
+6d3_sense:1740e67a657b9aba	nghiệp vụ bán khống (thực hành bán tài sản hoặc cổ phiếu mà người bán hiện chưa sở hữu tại thời điểm bán)	MODEL_TRANSLATED	
+6d3_sense:e99249da7eea0579	bán khống hợp đồng phái sinh (bán hợp đồng tương lai hoặc công cụ phái sinh với dự định giao hàng hoặc tất toán bù trừ vị thế về sau)	MODEL_TRANSLATED	
+6d3_sense:285c785d41876a32	mua hợp đồng tương lai phòng hộ bán giao ngay (chiến lược mua hợp đồng tương lai để phòng ngừa rủi ro khi đã cam kết bán hàng trên thị trường giao ngay)	MODEL_TRANSLATED	
+6d3_sense:8393e8e7d24fa35c	trả thiếu tiền (thanh toán cho đối tác ít hơn số tiền thực nợ do nhầm lẫn, thiếu sót hoặc tính nhầm)	MODEL_TRANSLATED	
+6d3_sense:1ac29b6d7795d9ac	tài trợ vốn ngắn hạn (chiến lược huy động nguồn vốn phục vụ hoạt động với kỳ hạn thường dưới một năm)	MODEL_TRANSLATED	
+6d3_sense:0d95e39f7a704830	kinh doanh chênh lệch giá liên sàn nội địa (giao dịch chênh lệch giá chứng khoán giữa Sở Giao dịch London và các sở giao dịch địa phương)	MODEL_TRANSLATED	
+6d3_sense:7d359b538caaf511	người kinh doanh chênh lệch giá liên sàn nội địa (người thực hiện nghiệp vụ mua bán hưởng chênh lệch giữa sàn London và các sàn địa phương)	MODEL_TRANSLATED	
+6d3_sense:551db3988bf9bc71	nghiệp vụ ăn chênh lệch giá nội địa (hoạt động mua bán chênh lệch giá giữa các thị trường trong nước không thông qua giao dịch sở ngoại hối)	MODEL_TRANSLATED	
+6d3_sense:9633e428a56ddbc1	chuỗi khối phụ song song (chuỗi blockchain tách riêng nhưng liên kết với chuỗi chính nhằm mở rộng tính năng và năng lực xử lý)	MODEL_TRANSLATED	
+6d3_sense:c8236eda3b8a9022	hình thức đổi hàng im lặng (phương thức trao đổi hàng hóa cổ xưa không giao tiếp trực tiếp để giữ bí mật nguồn hàng như vàng và muối)	MODEL_TRANSLATED	
+6d3_sense:e9c698b52643bf50	hình thức đổi hàng im lặng (phương thức trao đổi hàng hóa cổ xưa không giao tiếp trực tiếp để giữ bí mật nguồn hàng như vàng và muối)	MODEL_TRANSLATED	
+6d3_sense:36ab88b1e8a0ad0a	chứng chỉ tiền giấy bảo chứng bằng bạc (loại tiền giấy lịch sử do chính phủ phát hành, có thể quy đổi lấy lượng bạc tương ứng)	MODEL_TRANSLATED	
+6d3_sense:7881ca0276179902	nền tảng giao dịch đơn nhà tạo lập (sàn giao dịch điện tử trong đó một nhà kinh doanh duy nhất đóng vai trò đối tác và nhà tạo lập cho mọi lệnh)	MODEL_TRANSLATED	
+6d3_sense:a3ef6545e694163c	bảo hiểm nhân thọ đơn tính mạng (hợp đồng bảo hiểm nhân thọ chỉ bảo vệ rủi ro tử vong cho một cá nhân duy nhất)	MODEL_TRANSLATED	
+6d3_sense:5937cb6d9f44e5e2	người được bảo hiểm đơn lẻ (sinh mạng duy nhất được bảo hiểm trong hợp đồng bảo hiểm nhân thọ cá nhân)	MODEL_TRANSLATED	
+6d3_sense:d4273a9705a984a0	hợp đồng tương lai cổ phiếu đơn lẻ (hợp đồng tương lai dựa trên một cổ phiếu riêng lẻ thay vì chỉ số chứng khoán)	MODEL_TRANSLATED	
+6d3_sense:18a97ec33880591f	quỹ hoán đổi danh mục cổ phiếu đơn lẻ (quỹ ETF phức tạp mô phỏng bội số dương hoặc nghịch đảo hiệu suất hằng ngày của một cổ phiếu riêng lẻ)	MODEL_TRANSLATED	
+6d3_sense:cbd8cfacaa9941b8	thuộc mức sáu chữ số (giá trị tiền tệ tính bằng hàng trăm nghìn, trong khoảng từ 100.000 đến 999.999)	MODEL_TRANSLATED	
+6d3_sense:2b1dbaa75780b3d9	[Cần rà soát nguồn] Mục từ chỉ là dạng tỉnh lược ("Ellipsis of price skimming") thiếu định nghĩa độc lập cho finance_banking/corporate_finance	HUMAN_REVIEW_REQUIRED	form_of_ellipsis_stub
+6d3_sense:760a8165f0d74c49	bậc thuế suất lũy tiến (một trong các khung mức chịu thuế chia theo bậc trong biểu thuế)	MODEL_TRANSLATED	
+6d3_sense:88d46efa499b514d	bậc thuế suất lũy tiến (một trong các khung mức chịu thuế chia theo bậc trong biểu thuế)	MODEL_TRANSLATED	
+6d3_sense:76b8a534dea81af1	trượt giảm giá trị (giảm sút về số lượng, quy mô hoặc mức giá trị tài sản)	MODEL_TRANSLATED	
+6d3_sense:975f72607e660f65	trượt giảm giá trị (giảm sút về số lượng, quy mô hoặc mức giá trị tài sản)	MODEL_TRANSLATED	
+6d3_sense:33615fb128eed17c	nhà giao dịch nhỏ lẻ dưới ngưỡng báo cáo (nhóm nhà đầu tư nắm giữ vị thế phái sinh thấp hơn ngưỡng phải kê khai cho sở giao dịch hay CFTC)	MODEL_TRANSLATED	
+6d3_sense:e777f68f6b902e05	dòng tiền thông minh (nhóm nhà đầu tư tổ chức, chuyên nghiệp giàu kinh nghiệm và nắm thông tin sâu sắc trên thị trường)	MODEL_TRANSLATED	
+6d3_sense:4290c4c7b10a207f	chia nhỏ giao dịch né kiểm soát (tách một giao dịch tài chính lớn thành nhiều giao dịch nhỏ nhằm lách ngưỡng giám sát phòng chống rửa tiền)	MODEL_TRANSLATED	
+6d3_sense:2f00091a3e34d004	kỹ thuật xé nhỏ dòng tiền rửa tiền (chiêu thức chia khoản tiền lớn thành nhiều phần nhỏ gửi rải rác để qua mặt cơ quan quản lý)	MODEL_TRANSLATED	
+6d3_sense:33ce91498bffee2c	[Cần rà soát nguồn] Mục từ chỉ là dạng tỉnh lược ("Ellipsis of snake in the tunnel") thiếu định nghĩa độc lập cho finance_banking/financial_markets	HUMAN_REVIEW_REQUIRED	form_of_ellipsis_stub
+6d3_sense:697197579748814e	[Cần rà soát nguồn] Mục từ chỉ là dạng tỉnh lược ("Ellipsis of snake in the tunnel") thiếu định nghĩa độc lập cho finance_banking/corporate_finance	HUMAN_REVIEW_REQUIRED	form_of_ellipsis_stub
+6d3_sense:b6d5023cc9ac1969	công cụ hoạch định lương hưu an sinh xã hội (công cụ tương tác của Cơ quan An sinh Xã hội Mỹ giúp ước tính quyền lợi hưu trí dự kiến)	MODEL_TRANSLATED	
+6d3_sense:6798ebdbab01520d	lãi suất tham chiếu qua đêm có bảo đảm SOFR (lãi suất vay qua đêm thế chấp bằng trái phiếu Kho bạc Mỹ dùng thay thế lãi suất LIBOR)	MODEL_TRANSLATED	
+6d3_sense:e23bed7e37b233df	trạng thái giá suy yếu hoặc nhóm hàng nông sản mềm (mức giá đang yếu dần; hoặc nhóm hàng hóa nông sản như đường, ca cao, cà phê)	MODEL_TRANSLATED	
+6d3_sense:28f60986841ce18a	nhóm hàng hóa nông sản mềm (nhóm nguyên liệu nông sản giao dịch trên sàn phái sinh như đường, ca cao và cà phê)	MODEL_TRANSLATED	
+6d3_sense:c64e50ba776ef547	truy vấn tín dụng mềm (lịch sử tra cứu báo cáo tín dụng do cá nhân hoặc chủ nợ hiện tại thực hiện mà không ảnh hưởng điểm tín dụng)	MODEL_TRANSLATED	
+6d3_sense:e8de5c51f48ca328	thị trường bảo hiểm cạnh tranh giảm phí (giai đoạn thị trường trong đó các công ty bảo hiểm hạ mức phí để thu hút khách hàng)	MODEL_TRANSLATED	
+6d3_sense:ed95c23c482ab98a	biên khả năng thanh toán ròng (phần vốn dư còn lại sau khi trừ toàn bộ các khoản nợ phải trả)	MODEL_TRANSLATED	
+6d3_sense:f1c59da0ad4e0be4	mã định tuyến chi nhánh ngân hàng (mã số gán cho từng chi nhánh ngân hàng Anh dùng để định tuyến chuyển tiền liên ngân hàng)	MODEL_TRANSLATED	
+6d3_sense:7204f60336cac59d	tiền tệ ổn định giá trị (đồng tiền có sức mua vững chắc, không bị biến động tăng giá hay mất giá đột ngột)	MODEL_TRANSLATED	
+6d3_sense:e54440c7a3efc5c5	tiền tệ bản vị vàng (loại tiền tệ được bảo chứng hoặc có thể quy đổi trực tiếp ra vàng)	MODEL_TRANSLATED	
+6d3_sense:9bd7a7774013873b	chứng từ gốc (tài liệu hoặc hồ sơ ban đầu làm căn cứ chứng minh nghiệp vụ được tổng hợp lại ở sổ sách khác)	MODEL_TRANSLATED	
+6d3_sense:b6ad5b0b747eedb8	nguồn thông tin chứng khoán đô thị (cổng EMMA của MSRB công bố miễn phí bản công bố và dữ liệu giao dịch trái phiếu đô thị miễn đăng ký SEC)	MODEL_TRANSLATED	
+6d3_sense:e29c5d9a5bb689ce	công ty mua lại mục đích đặc biệt SPAC (dạng công ty séc trắng lập ra để huy động vốn đưa doanh nghiệp tư nhân lên niêm yết đại chúng)	MODEL_TRANSLATED	
+6d3_sense:962e93065cc53f6d	tiền xu hình mai/thuổng (dạng tiền kim loại và tiền hàng hóa sơ khai được sử dụng thời nhà Chu ở Trung Quốc)	MODEL_TRANSLATED	
+6d3_sense:2e133f7b50eb77bb	biên lợi nhuận phát điện từ khí đốt Spark Spread (chênh lệch giữa giá điện và giá khí tự nhiên hoặc nhiên liệu phát điện quy đổi tương đương)	MODEL_TRANSLATED	
+6d3_sense:30363a17b049736a	hệ thống chuyên gia tạo lập thị trường (cơ chế giao dịch sàn trước đây giao một cá nhân hoặc công ty làm nhà tạo lập giữ lệnh cân bằng cung cầu)	MODEL_TRANSLATED	
+6d3_sense:780e6b9ce3973fe8	đầu cơ (thực hiện giao dịch rủi ro cao với kỳ vọng thu lợi nhuận lớn từ biến động giá)	MODEL_TRANSLATED	
+6d3_sense:2c5db83404d208df	bong bóng đầu cơ (tình trạng giá tăng vọt do lực mua ồ ạt theo tâm lý đám đông tách rời các yếu tố cung cầu cơ bản của tài sản)	MODEL_TRANSLATED	
+6d3_sense:28ff766cce19b91e	giới hạn vị thế đầu cơ (mức nắm giữ ròng tối đa cho phép đối với một hợp đồng tương lai hoặc quyền chọn hàng hóa theo quy định của sàn hay CFTC)	MODEL_TRANSLATED	
+6d3_sense:6c848dc7eba6f6f5	nhà đầu cơ (người sẵn sàng chấp nhận rủi ro biến động cao trên vốn gốc đầu tư để tìm kiếm tỷ suất sinh lời lớn)	MODEL_TRANSLATED	
+6d3_sense:2435af6962c8f7f6	nhà giao dịch đầu cơ hàng hóa phái sinh (người giao dịch không nhằm phòng hộ rủi ro mà để kiếm lời từ dự báo biến động giá)	MODEL_TRANSLATED	
+6d3_sense:a99724d6442f2ae4	hệ số tốc độ biến thiên gamma (thước đo bậc ba độ nhạy giá chứng khoán phái sinh, biểu thị tốc độ thay đổi của gamma theo giá tài sản cơ sở)	MODEL_TRANSLATED	
+6d3_sense:c66ccaadd49e34e3	cơ chế làm chậm khớp lệnh kỹ thuật (biện pháp chủ động tạo độ trễ vài micro giây hoặc mili giây trên sàn điện tử để hạn chế giao dịch tần suất cao trục lợi)	MODEL_TRANSLATED	
+6d3_sense:65e27efce2832fd4	hệ thống chuyển thông điệp tài chính SPFS (mạng lưới thanh toán liên ngân hàng của Nga dùng thay thế cho SWIFT)	MODEL_TRANSLATED	
+6d3_sense:00e23ee4a3bd65b9	chia tách công ty con niêm yết độc lập (hình thức công ty mẹ phân phối cổ phần công ty con theo tỷ lệ cho cổ đông để tách thành pháp nhân độc lập)	MODEL_TRANSLATED	
+6d3_sense:1ac94bdcb7522661	được chia tách từng phần (được thực hiện hoặc khớp lệnh theo từng phần tại các thời điểm hoặc mức giá khác nhau)	MODEL_TRANSLATED	
+6d3_sense:bd52ce1c1aa1912e	yết giá theo đơn vị phần mười sáu (cách báo giá cổ phiếu bằng bội số 1/16 thay vì 1/8)	MODEL_TRANSLATED	
+6d3_sense:562693613c974caa	cổ phiếu thường phân tách quyền lợi (loại cổ phiếu phổ thông được chia thành phần cổ phiếu ưu đãi thường và phần hưởng quyền hoãn lại)	MODEL_TRANSLATED	
+6d3_sense:5e4482a761d02b29	được chia tách từng phần (được thực hiện hoặc khớp lệnh theo từng phần tại các thời điểm hoặc mức giá khác nhau)	MODEL_TRANSLATED	
+6d3_sense:4313fd3397b7a7f1	yết giá theo đơn vị phần mười sáu (cách báo giá chứng khoán bằng bội số 1/16 thay vì 1/8)	MODEL_TRANSLATED	
+6d3_sense:ee7bd3d15f77c762	giá đóng cửa phân tách (tình huống có nhiều mức giá chênh lệch trong các giao dịch khớp vào lúc đóng cửa phiên)	MODEL_TRANSLATED	
+6d3_sense:f3d60660cae29ad6	thanh toán kết hợp nhiều phương thức (chi trả một giao dịch bằng hai hình thức trở lên như vừa tiền mặt vừa thẻ tín dụng)	MODEL_TRANSLATED	
+6d3_sense:b0a9cab3b47b953b	giao ngay (sẵn sàng để thanh toán và bàn giao tài sản ngay lập tức tại thời điểm giao dịch)	MODEL_TRANSLATED	
+6d3_sense:560e752438655dbf	giao ngay (sẵn sàng để thanh toán và bàn giao tài sản ngay lập tức tại thời điểm giao dịch)	MODEL_TRANSLATED	
+6d3_sense:e342a3c638486258	[Cần rà soát nguồn] Nghĩa ký hiệu toán học/dấu câu chung ("A decimal point; point.") của "spot" thiếu ngữ cảnh thị trường tài chính	HUMAN_REVIEW_REQUIRED	off_domain_generic_sense
+6d3_sense:5a58c418c7c4e38c	[Cần rà soát nguồn] Nghĩa ký hiệu toán học/dấu câu chung ("A decimal point; point.") của "spot" thiếu ngữ cảnh tài chính doanh nghiệp	HUMAN_REVIEW_REQUIRED	off_domain_generic_sense
+6d3_sense:ccf377a7a2f9f8c1	thị trường giao ngay (thị trường mua bán thanh toán và giao nhận sản phẩm ngay lập tức)	MODEL_TRANSLATED	
+6d3_sense:85d16548eb548081	hàng hóa giao ngay thực tế (hàng hóa vật chất thực sự tách biệt với hợp đồng tương lai hoặc hàng hóa tiền mặt sẵn sàng giao ngay)	MODEL_TRANSLATED	
+6d3_sense:c4b0a060b25351e9	ngày thanh toán giao ngay (ngày tất toán thông thường khi giao dịch được thực hiện sớm nhất có thể ngay sau khi chốt)	MODEL_TRANSLATED	
+6d3_sense:618bc3135752f242	tháng giao hàng hiện tại (tháng đáo hạn của hợp đồng tương lai sẽ giao nhận hàng ngay trong tháng đang diễn ra)	MODEL_TRANSLATED	
+6d3_sense:5d8c3d0aa213d88b	giá giao ngay (mức giá bán một tài sản để giao nhận ngay lập tức tại thời điểm và địa điểm xác định)	MODEL_TRANSLATED	
+6d3_sense:263e2c9cc5fe806c	giá giao ngay hàng hóa vật chất (giá bán một loại hàng hóa thực tế để giao nhận ngay lập tức tại thời điểm và địa điểm nhất định)	MODEL_TRANSLATED	
+6d3_sense:ba6ce65b53e89468	chênh lệch giá kỳ hạn (hiệu số giữa giá của hai tháng giao hàng hợp đồng tương lai khác nhau trên cùng một hàng hóa)	MODEL_TRANSLATED	
+6d3_sense:ead42dd6888d95b0	giao dịch chênh lệch kỳ hạn nội hàng hóa (mua hợp đồng tương lai một tháng giao và bán hợp đồng tương lai tháng giao khác của cùng loại hàng hóa)	MODEL_TRANSLATED	
+6d3_sense:ed97cc5edbdfa30b	giao dịch chênh lệch liên hàng hóa (mua một tháng giao của hàng hóa này đồng thời bán cùng tháng giao đó của một hàng hóa khác)	MODEL_TRANSLATED	
+6d3_sense:2b9369e36d48ac6c	giao dịch ăn chênh lệch giá liên sàn (nghiệp vụ mua bán đồng thời cùng một loại hàng hóa trên hai thị trường để hưởng chênh lệch giá)	MODEL_TRANSLATED	
+6d3_sense:7ff5a7479b008204	vị thế kinh doanh chênh lệch giá tương lai (chiến lược mua bán đối ứng giữa các tháng giao hàng, giữa hai hàng hóa hoặc giữa hai thị trường để thu lợi từ thay đổi chênh lệch giá)	MODEL_TRANSLATED	
+6d3_sense:3832d4186cc12348	tình trạng ép giá đóng vị thế bán khống (bối cảnh thiếu hụt nguồn cung khiến bên bán khống buộc phải mua lại tất toán vị thế ở mức giá cao hơn)	MODEL_TRANSLATED	
+6d3_sense:71bf153a030b4c99	hiệp ước ổn định tài khóa châu Âu (bộ quy định EU giám sát chính sách ngân sách, giới hạn thâm hụt và mục tiêu ngân sách trung hạn của các nước thành viên)	MODEL_TRANSLATED	
+6d3_sense:92a06007b01aa274	chương trình ổn định ngân sách khu vực đồng euro (kế hoạch kinh tế - tài khóa trung hạn của các nước eurozone trình Ủy ban châu Âu và EFC thẩm định hằng năm)	MODEL_TRANSLATED	
+6d3_sense:9db41c56d629aee6	nhà môi giới chứng khoán tự do ngoài sàn (người mua bán chứng khoán bên ngoài nhưng không phải thành viên chính thức của sở giao dịch)	MODEL_TRANSLATED	
+6d3_sense:37d7cea3f604f725	nhà đầu cơ lướt sóng cổ phiếu phát hành mới (người đăng ký mua cổ phần đợt mới để bán chốt lời ngay khi có chênh lệch giá chứ không nắm giữ lâu dài)	MODEL_TRANSLATED	
+6d3_sense:7390cc94c238616a	ký gửi khóa tiền điện tử xác thực mạng lưới (gửi giữ một lượng tiền mã hóa để tham gia cơ chế đồng thuận bằng chứng cổ phần)	MODEL_TRANSLATED	
+6d3_sense:d265c68f256ef7e8	người tham gia ký gửi cổ phần xác thực (cá nhân hoặc đơn vị gửi tiền mã hóa tham gia cơ chế bằng chứng cổ phần proof of stake)	MODEL_TRANSLATED	
+6d3_sense:d48755003c32145a	quá hạn hiệu lực thanh toán (đã lỗi thời, quá hạn quá lâu chưa được thanh toán, đặc biệt dùng cho séc ngân hàng)	MODEL_TRANSLATED	
+6d3_sense:aad91a6a26c1dfd1	quá hạn hiệu lực thanh toán (đã lỗi thời, quá hạn quá lâu chưa được thanh toán, đặc biệt dùng cho séc ngân hàng)	MODEL_TRANSLATED	
+6d3_sense:d2c00f79c6bd4306	nhà thầu khởi điểm mua tài sản phá sản (bên đưa ra mức giá chào mua đầu tiên đối với doanh nghiệp phá sản để làm giá sàn cho vòng đấu giá tiếp theo)	MODEL_TRANSLATED	
+6d3_sense:bf1ed50a8ce28cac	quỹ hoán đổi danh mục SPDR S&P 500 (quỹ ETF mô phỏng hiệu suất chỉ số Standard & Poor's 500, thường được gọi là "spider")	MODEL_TRANSLATED	
+6d3_sense:553a4c682ed87764	tiền tệ chuẩn quốc gia (đơn vị tiền tệ được chính phủ chỉ định làm nền tảng cho hệ thống tiền tệ quốc gia)	MODEL_TRANSLATED	
+6d3_sense:4318310aca1a7948	lệnh chuyển tiền định kỳ (ủy nhiệm chuyển một số tiền cố định từ tài khoản ngân hàng này sang tài khoản khác theo chu kỳ đều đặn)	MODEL_TRANSLATED	
+6d3_sense:e449284a2e705fe9	[Cần rà soát nguồn] Nội dung của "State Regulators" chỉ là đoạn hướng dẫn điều hướng người đọc tới cơ quan quản lý bang và bị cắt cụt ở cuối ("We've...")	HUMAN_REVIEW_REQUIRED	advisory_navigation_stub
+6d3_sense:86c8b17294b67727	cơ quan quản lý chứng khoán cấp bang (cơ quan tại từng bang của Mỹ thực thi luật chứng khoán nội bang gọi là luật "bầu trời xanh")	MODEL_TRANSLATED	
+6d3_sense:fd8b2c058de8f018	bảng sao kê tài chính (tài liệu tóm tắt toàn bộ hoạt động và số dư tài chính trong kỳ)	MODEL_TRANSLATED	
+6d3_sense:154836743bdaecb9	bảng sao kê tài chính (tài liệu tóm tắt toàn bộ hoạt động và số dư tài chính trong kỳ)	MODEL_TRANSLATED	
+6d3_sense:505730c940bc881b	bản thông tin bổ sung của quỹ SAI (tài liệu cung cấp báo cáo tài chính, ban điều hành và chi tiết hoạt động quỹ bổ sung ngoài bản cáo bạch)	MODEL_TRANSLATED	
+6d3_sense:00df18fe4f62b76f	cổ phiếu ngành thép (các mã cổ phiếu hoặc bảng báo giá cổ phiếu của các doanh nghiệp sản xuất thép)	MODEL_TRANSLATED	
+6d3_sense:5107e8ff9cd355e6	nâng giá vốn miễn thuế khi thừa kế (cơ chế mức tăng giá trị thị trường của tài sản được miễn thuế lãi vốn nếu nắm giữ đến lúc qua đời để thừa kế)	MODEL_TRANSLATED	
+6d3_sense:51c23b7ed439d843	có tính cứng, chậm điều chỉnh (có xu hướng giữ nguyên trạng, ít biến động hay khó thay đổi theo thị trường)	MODEL_TRANSLATED	
+6d3_sense:00134cd8f20ab864	có tính cứng, chậm điều chỉnh (có xu hướng giữ nguyên trạng, ít biến động hay khó thay đổi theo điều kiện kinh tế)	MODEL_TRANSLATED	
+6d3_sense:6d8af159bd08fe4a	đồng tiền xu stiver Hà Lan (đồng tiền xu mệnh giá nhỏ thời xưa của Hà Lan bằng một phần hai mươi đồng guilder)	MODEL_TRANSLATED	
+6d3_sense:a49be9bfb7e31aec	tài khoản vốn kinh doanh (tài khoản trên sổ cái thương nhân ghi nhận vốn góp ban đầu, phần bổ sung và các khoản rút vốn)	MODEL_TRANSLATED	
+6d3_sense:ada0515511273c82	công ty cổ phần (doanh nghiệp có tư cách pháp nhân với vốn điều lệ chia thành các cổ phần bằng mệnh giá có thể chuyển nhượng)	MODEL_TRANSLATED	
+6d3_sense:ceaf114e8d31a75a	quỹ đầu tư cổ phiếu (quỹ tương hỗ, ETF hoặc quỹ đóng đầu tư chủ yếu vào cổ phiếu đại diện quyền sở hữu doanh nghiệp)	MODEL_TRANSLATED	
+6d3_sense:144c998cef0fde3c	khoản vay thế chấp bằng cổ phiếu (cơ cấu vay vốn sử dụng cổ phiếu tự do chuyển nhượng hoặc cổ phiếu hạn chế làm tài sản bảo đảm)	MODEL_TRANSLATED	
+6d3_sense:6840d15d710671e2	nghiệp vụ cho vay chứng khoán giữa công ty môi giới (cho bên môi giới khác mượn chứng khoán để thực hiện bán khống, thường gọi là securities lending)	MODEL_TRANSLATED	
+6d3_sense:91622607f9853c00	cơ chế ngắt mạch thị trường chứng khoán (quy trình tạm ngừng giao dịch liên sàn khi chỉ số thị trường lao dốc mạnh nhằm tránh cạn kiệt thanh khoản)	MODEL_TRANSLATED	
+6d3_sense:4c904699d25e4ee1	sự sụp đổ thị trường chứng khoán (đợt lao dốc đột ngột và nghiêm trọng của giá cổ phiếu trên diện rộng toàn thị trường)	MODEL_TRANSLATED	
+6d3_sense:3b9a3251df187f1f	bảng chào giá cổ phiếu (danh sách giá đặt mua bid, giá chào bán ask, giá mở đóng cửa, cao thấp nhất và khối lượng giao dịch của cổ phiếu)	MODEL_TRANSLATED	
+6d3_sense:a7e0c0f01677f14d	biến số thời điểm / biến trạng thái (biến kinh tế đo lường giá trị tại một thời điểm xác định thay vì tính theo cả giai đoạn thời gian)	MODEL_TRANSLATED	
+6d3_sense:4cd96f962968075a	phần vốn cổ phần nắm giữ (quyền lợi sở hữu cổ phần tại một hoặc nhiều công ty cổ phần)	MODEL_TRANSLATED	
+6d3_sense:ea0eb6bf016738c1	nghiệp vụ tự doanh môi giới cổ phiếu tại sàn (hoạt động tạo lập thị trường và mua bán trực tiếp cổ phiếu, chứng khoán trên sàn chứng khoán Anh trước đây)	MODEL_TRANSLATED	
+6d3_sense:b5ced3ce5f416ef5	mang tính chất giống cổ phiếu (có đặc điểm tương đồng với vốn cổ phần hoặc hoạt động giao dịch cổ phiếu)	MODEL_TRANSLATED	
+6d3_sense:205acd4c7c004395	người chuyên chọn lọc cổ phiếu (nhà đầu tư hoặc chuyên gia tư vấn chuyên phân tích lựa chọn mua từng mã cổ phiếu doanh nghiệp)	MODEL_TRANSLATED	
+6d3_sense:2e5f5a41d0cb2328	cổ phiếu đang tăng giá mạnh (tiếng lóng chỉ cổ phiếu có xu hướng tăng giá rất mạnh trên thị trường)	MODEL_TRANSLATED	
+6d3_sense:00a281baa53792ba	chốt giữ giá mua bán cổ phiếu thỏa thuận sau (tạm hoãn việc mua hoặc bán cổ phiếu nhưng thỏa thuận trước mức giá thực hiện về sau)	MODEL_TRANSLATED	
+6d3_sense:feeebaa050edceed	lệnh dừng giới hạn (lệnh được kích hoạt khi thị trường chạm mức giá dừng nhưng chỉ khớp ở mức giá giới hạn hoặc tốt hơn)	MODEL_TRANSLATED	
+6d3_sense:08469abc5a0a359e	cơ chế tạm dừng khớp lệnh dừng (tính năng trên hệ thống Globex của CME tạm ngưng khớp vài giây để tránh lệnh dừng dây chuyền đẩy giá biến động quá mức)	MODEL_TRANSLATED	
+6d3_sense:14d0bf1c8db43f49	lệnh cắt lỗ (lệnh có điều kiện đặt cho môi giới để tự động đóng vị thế khi giá thị trường chạm ngưỡng thua lỗ định sẵn)	MODEL_TRANSLATED	
+6d3_sense:46e9cb5a31889a5c	lệnh cắt lỗ (lệnh có điều kiện đặt cho môi giới để tự động đóng vị thế khi giá thị trường chạm ngưỡng giá định sẵn)	MODEL_TRANSLATED	
+6d3_sense:915984763d19dc9d	lệnh dừng (lệnh kích hoạt thành lệnh thị trường để mua hoặc bán ngay khi giá cổ phiếu chạm tới mức giá dừng định trước)	MODEL_TRANSLATED	
+6d3_sense:1d9f011543494a0b	lệnh dừng kích hoạt lệnh thị trường (lệnh chuyển thành lệnh thị trường khi chạm ngưỡng giá chỉ định, đặt bán dưới giá thị trường hoặc mua trên giá thị trường)	MODEL_TRANSLATED	
+6d3_sense:c36c607afcfc80e2	yêu cầu dừng thanh toán (đề nghị chính thức của chủ tài khoản yêu cầu ngân hàng hủy bỏ tờ séc hoặc lệnh trích nợ tự động trước khi xử lý)	MODEL_TRANSLATED	
+6d3_sense:c6435b7bc2b7121b	lệnh dừng chỉ khớp lúc đóng cửa (lệnh dừng chỉ được thực hiện trong khoảng thời gian khớp lệnh đóng cửa thị trường nếu điều kiện cho phép)	MODEL_TRANSLATED	
+6d3_sense:dd204b343d0cbabc	xử lý giao dịch xuyên suốt tự động STP (hệ thống điện tử tự động xử lý giao dịch từ lúc khớp đến lúc bù trừ thanh toán không qua nhập liệu thủ công)	MODEL_TRANSLATED	
+6d3_sense:6704333eec89dfab	chiến lược quyền chọn bóp nghẹt hai đầu strangle (mua bán đồng thời quyền chọn bán và quyền chọn mua khác giá thực hiện để thu lợi khi giá vượt biên độ)	MODEL_TRANSLATED	
+6d3_sense:8de11e6574692e6d	vị thế quyền chọn strangle (vị thế gồm quyền chọn bán và quyền chọn mua cùng ngày đáo hạn nhưng khác mức giá thực hiện)	MODEL_TRANSLATED	
+6d3_sense:68d95d0f90ecacb9	chiến lược quyền chọn strap nghiêng tăng giá (mua đồng thời một quyền chọn bán và hai quyền chọn mua cùng chứng khoán, cùng giá thực hiện)	MODEL_TRANSLATED	
+6d3_sense:4446266b247837ca	chiến lược đặt cược biến động tăng giá strap (mua hai quyền chọn mua và một quyền chọn bán cùng giá thực hiện để hưởng lợi khi biến động mạnh theo chiều tăng)	MODEL_TRANSLATED	
+6d3_sense:4c333c3ea4e31973	ký quỹ dựa trên chiến lược danh mục (phương pháp tính ký quỹ cho phép bù trừ rủi ro giữa các vị thế nếu thuộc tập chiến lược được sở giao dịch công nhận)	MODEL_TRANSLATED	
+6d3_sense:c38d3994ecb39b4f	sổ nhật ký giao dịch hằng ngày (bảng ghi chép chi tiết từng giao dịch tương lai và quyền chọn trong ngày do công ty môi giới và thành viên bù trừ lưu giữ)	MODEL_TRANSLATED	
+6d3_sense:019ba93c93409e3b	kiểm tra sức chịu đựng tài chính (bài kiểm tra năng lực thực hiện nghĩa vụ thanh toán của tổ chức trước các kịch bản khủng hoảng bất lợi)	MODEL_TRANSLATED	
+6d3_sense:442c0d52526bfd63	giá thực hiện quyền chọn (mức giá mà người nắm giữ quyền chọn được quyền mua hoặc bán tài sản cơ sở khi thực hiện quyền)	MODEL_TRANSLATED	
+6d3_sense:57dddc6d47a3fbdc	cân đối khóa sổ (đối chiếu cân bằng hai bên nợ và có trên sổ cái hoặc tài khoản kế toán)	MODEL_TRANSLATED	
+6d3_sense:7dfecc2331408d9b	kết toán số dư đối chiếu nợ có (tổng hợp đối chiếu tình trạng chênh lệch giữa tài khoản bên nợ và bên có)	MODEL_TRANSLATED	
+6d3_sense:96cc58df1d8dd2c8	giá thực hiện hợp đồng quyền chọn (mức giá ghi trong hợp đồng làm cơ sở chuyển giao tài sản cơ sở từ bên bán sang bên mua khi thực hiện quyền)	MODEL_TRANSLATED	
+6d3_sense:eda356d421a4c97f	chuỗi hợp đồng tương lai liên tiếp (nhóm các hợp đồng tương lai giao nhận nhiều tháng liền kề được khớp trong một giao dịch duy nhất)	MODEL_TRANSLATED	
+6d3_sense:367df3f6042c3da4	chiến lược quyền chọn strip nghiêng giảm giá (mua đồng thời hai quyền chọn bán và một quyền chọn mua cùng giá thực hiện để đặt cược vào biến động giảm)	MODEL_TRANSLATED	
+6d3_sense:d057fbe6af9a94b8	hệ thống tách trái tức và gốc trái phiếu Kho bạc STRIPS (cơ chế của Fed cho phép tách rời quyền hưởng gốc và phiếu lãi định kỳ thành trái phiếu không trả lãi)	MODEL_TRANSLATED	
+6d3_sense:66e310de2cb05392	chuyên gia thiết kế sản phẩm tài chính cấu trúc (người xây dựng các công cụ tài chính phái sinh hoặc cấu trúc phức hợp)	MODEL_TRANSLATED	
+6d3_sense:1ac4cc89c44d3eb0	chiêu né thuế bằng mua tài sản tạo lỗ (kẽ hở thuế khi doanh nghiệp mua lại tài sản tạo khoản lỗ thu nhập thuần túy để giảm nghĩa vụ thuế)	MODEL_TRANSLATED	
+6d3_sense:f333646fa9d06ce5	chiêu né thuế bằng mua tài sản tạo lỗ (kẽ hở thuế khi doanh nghiệp mua lại tài sản tạo khoản lỗ thu nhập thuần túy để giảm nghĩa vụ thuế)	MODEL_TRANSLATED	
+6d3_sense:34831acfc4b338ee	phụ tá kế toán (nhân viên xử lý nghiệp vụ hạch toán ở cấp bậc dưới kế toán viên chính thức)	MODEL_TRANSLATED	
+6d3_sense:d8605ec62d7c7dc2	quỹ thành phần (một quỹ nhỏ cấu thành nên một phần của quỹ đầu tư lớn hơn)	MODEL_TRANSLATED	
+6d3_sense:42c7e2cee2beea23	dưới chuẩn đầu tư (ở mức độ không được đánh giá là khôn ngoan hoặc có khả năng sinh lời để đầu tư)	MODEL_TRANSLATED	
+6d3_sense:7569f21658c748f1	sổ cái chi tiết (sổ kế toán phụ theo dõi chi tiết một phân mục cụ thể của sổ cái tổng hợp như tài sản cố định)	MODEL_TRANSLATED	
+6d3_sense:8f5e0118b3b3bdc6	hạ bậc phụ thuộc (đưa xuống vị thế thứ yếu hoặc xếp sau trong thứ tự ưu tiên)	MODEL_TRANSLATED	
+6d3_sense:40550a8371e65cad	giao dịch dưới mệnh giá (mua bán chứng khoán ở mức giá thị trường thấp hơn mệnh giá ghi trên chứng khoán)	MODEL_TRANSLATED	
+6d3_sense:1e25df516de3ea68	cho vay dưới chuẩn (chỉ khoản vay lãi suất cao hơn bình thường cấp cho người vay không đủ chuẩn tín dụng do lịch sử tín dụng yếu)	MODEL_TRANSLATED	
+6d3_sense:b8a43007c9566ffe	lãi suất ưu đãi thấp hơn lãi suất cơ bản (mức lãi suất cho vay thương mại thấp hơn lãi suất cơ bản dành cho khách hàng doanh nghiệp uy tín cao)	MODEL_TRANSLATED	
+6d3_sense:82139b8ac90e739b	đăng ký đặt mua cổ phần phát hành (đồng ý cam kết mua cổ phiếu phát hành của một công ty)	MODEL_TRANSLATED	
+6d3_sense:2b79c9e4c5eca469	ngân sách phụ thuộc tự chủ (ngân sách đính kèm ngân sách chung của một số cơ quan công chưa có tư cách pháp nhân độc lập nhưng có quyền tự chủ tài chính nhất định)	MODEL_TRANSLATED	
+6d3_sense:93685032e0eb2857	sai lệch thành phần (một phần chênh lệch nhỏ cấu thành nên tổng sai lệch lớn hơn trong kế toán quản trị)	MODEL_TRANSLATED	
+6d3_sense:616c6f415a03977a	số tiền bảo hiểm được bảo đảm chi trả (mức quyền lợi bảo hiểm hợp đồng cam kết chi trả cho người thụ hưởng khi xảy ra sự kiện bảo hiểm)	MODEL_TRANSLATED	
+6d3_sense:ea0f98b58b25aef1	thuế tiêu thụ đặc biệt đối với hàng xa xỉ hoặc không khuyến khích (khoản thu ngân sách đánh vào hàng hóa không khuyến khích như rượu bia, thuốc lá)	MODEL_TRANSLATED	
+6d3_sense:4710d5b24e243715	thuế tiêu thụ đặc biệt đối với hàng xa xỉ hoặc không khuyến khích (khoản thu ngân sách đánh vào hàng hóa không khuyến khích như rượu bia, thuốc lá)	MODEL_TRANSLATED	
+6d3_sense:f4083e8319b5b250	khoản mục linh tinh bất thường (hạng mục trong sổ sách kế toán ghi nhận các khoản chi phí hoặc nghiệp vụ lặt vặt không xếp vào nhóm khác)	MODEL_TRANSLATED	
+6d3_sense:2963a4040d39e2f4	cú sốc ngẫu nhiên thị trường ngoại hối (biến động bất ngờ không dự báo trước trên thị trường tiền tệ ngoại hối)	MODEL_TRANSLATED	
+6d3_sense:bdce459c1e1c5930	bảng kê chi tiết chi phí y tế đòi bảo hiểm (hóa đơn liệt kê đầy đủ từng dịch vụ khám chữa bệnh kèm đơn giá để yêu cầu bồi thường bảo hiểm)	MODEL_TRANSLATED	
+6d3_sense:853a0263f4291cfb	nhà đầu tư cực kỳ lạc quan thị trường (nhà đầu tư tin tưởng rất mạnh vào xu hướng tăng giá dài hạn)	MODEL_TRANSLATED	
+6d3_sense:58b9a6c6e8acda03	quỹ đầu tư hưu trí tự nguyện (phương tiện đầu tư chuyên quản lý nguồn tài sản tích lũy hưu trí)	MODEL_TRANSLATED	
+6d3_sense:27a8989f7eea1068	ưu tiên thanh toán siêu cao cấp (có thứ tự ưu tiên thu hồi nợ cao hơn cả nhóm chủ nợ ưu tiên thông thường)	MODEL_TRANSLATED	
+6d3_sense:363c308170d6ee2b	giấy tờ có giá siêu an toàn (công cụ nợ tài chính chất lượng tín dụng rất cao với mức độ rủi ro cực thấp)	MODEL_TRANSLATED	
+6d3_sense:34a67a191eadae41	có quyền biểu quyết siêu trội (sở hữu số phiếu biểu quyết trên mỗi cổ phần cao hơn mức thông thường)	MODEL_TRANSLATED	
+6d3_sense:b71fa71dadc7dc73	ngân sách bổ sung (kế hoạch tài khóa trình bổ sung nhằm tài trợ các khoản chi phát sinh ngoài dự kiến hoặc tăng hạn mức phân bổ hiện hành)	MODEL_TRANSLATED	
+6d3_sense:86d5abe9ef1f30db	nguồn tài trợ bổ sung (các nguồn lực tài chính huy động thêm ngoài các nguồn cấp vốn chính)	MODEL_TRANSLATED	
+6d3_sense:1a669abb3c0ea336	vùng giá hỗ trợ (mức giá trong phân tích kỹ thuật mà tại đó lực mua mới thường xuất hiện để kìm đà giảm giá)	MODEL_TRANSLATED	
+6d3_sense:c5f4a34e997fda77	khoản chi vượt định mức kê khai (số tiền chi ra lớn hơn mức nghĩa vụ hạch toán ghi nhận của kế toán viên)	MODEL_TRANSLATED	
+6d3_sense:72110da8ae08fc96	chấm dứt hợp đồng bảo hiểm trước hạn (việc bên mua bảo hiểm tự nguyện hủy hợp đồng trước ngày đáo hạn để nhận giá trị hoàn lại)	MODEL_TRANSLATED	
+6d3_sense:a9ac6fd77c041205	phí rút tiền trước hạn (khoản phí giao dịch khấu trừ khi rút tiền từ hợp đồng niên kim biến đổi trong giai đoạn cam kết ban đầu)	MODEL_TRANSLATED	
+6d3_sense:9d20b57952db4071	giá trị hoàn lại hợp đồng bảo hiểm (số tiền thanh toán cuối cùng công ty bảo hiểm nhân thọ trả khi khách hàng chấm dứt hợp đồng trước hạn)	MODEL_TRANSLATED	
+6d3_sense:9a671494e14896d2	người phối ngẫu còn sống được ưu đãi thuế (người nộp thuế chưa tái hôn có vợ hoặc chồng mất dưới hai năm tính thuế và đang nuôi dưỡng người phụ thuộc)	MODEL_TRANSLATED	
+6d3_sense:5683e002243d6b29	tài khoản chờ xử lý (tài khoản hạch toán tạm thời các khoản thu hoặc chi trước khi xác định chính xác tài khoản đối ứng chính thức)	MODEL_TRANSLATED	
+6d3_sense:76fb2a302b8fe405	tài chính bền vững (huy động dòng vốn tích hợp tiêu chí môi trường, xã hội và quản trị ESG vào quyết định đầu tư hướng tới tăng trưởng xanh)	MODEL_TRANSLATED	
+6d3_sense:943b1159fd284789	hội góp vốn xoay vòng truyền thống susu (hình thức hụi, họ góp tiền tiết kiệm phi chính thức phổ biến tại châu Phi, vùng Caribe và cộng đồng nhập cư)	MODEL_TRANSLATED	
+6d3_sense:7a50e0a5d305daca	hợp đồng hoán đổi (công cụ phái sinh tài chính trong đó hai bên thỏa thuận trao đổi một luồng dòng tiền này lấy một luồng dòng tiền khác)	MODEL_TRANSLATED	
+6d3_sense:7b91bffa96751262	hợp đồng hoán đổi phái sinh theo luật Mỹ (các thỏa thuận trao đổi dòng tiền bao gồm hoán đổi lãi suất, hàng hóa, tiền tệ, cổ phiếu và tín dụng theo quy định liên hợp SEC-CFTC)	MODEL_TRANSLATED	
+6d3_sense:18ae65e2dfc9b082	thỏa thuận hoán đổi tài sản (hợp đồng phái sinh quy định việc trao đổi nghĩa vụ hoặc dòng tiền từ lãi suất, ngoại hối, tín dụng, cổ phiếu và hàng hóa theo công thức định trước)	MODEL_TRANSLATED	
+6d3_sense:2f5d34b45cab56d3	kho lưu trữ dữ liệu hoán đổi SDR (tổ chức đăng ký theo Đạo luật Dodd-Frank chuyên thu thập và lưu trữ tập trung hồ sơ các giao dịch hoán đổi)	MODEL_TRANSLATED	
+6d3_sense:075591124282a311	nhà kinh doanh hợp đồng hoán đổi (tổ chức tự nhận là nhà tạo lập thị trường hoặc thường xuyên tham gia giao dịch hoán đổi theo quy định Dodd-Frank và CFTC)	MODEL_TRANSLATED	
+6d3_sense:dcd4a03bf874f765	sàn giao dịch hợp đồng hoán đổi SEF (hệ thống giao dịch đa phương thành lập theo Đạo luật Dodd-Frank cho phép nhiều bên chào giá và khớp lệnh hoán đổi)	MODEL_TRANSLATED	
+6d3_sense:5d76c0ab7f4a3551	hạn mức hoán đổi tiền tệ liên ngân hàng trung ương (cơ chế ngân hàng trung ương đổi nội tệ lấy ngoại tệ với ngân hàng trung ương nước ngoài để giải tỏa thiếu hụt thanh khoản)	MODEL_TRANSLATED	
+6d3_sense:530d2165820aac12	bảo lãnh nghĩa vụ hợp đồng hoán đổi (cam kết bảo đảm bổ sung của bên bảo lãnh nhằm trả thay khoản nợ hoặc nghĩa vụ của một bên đối tác hoán đổi)	MODEL_TRANSLATED	
+6d3_sense:bf37804ffdf3f1d9	quyền chọn hoán đổi lãi suất (công cụ trao cho người sở hữu quyền tham gia vào một hợp đồng hoán đổi lãi suất)	MODEL_TRANSLATED	
+6d3_sense:78cc20502238eabf	quyền chọn tham gia hợp đồng hoán đổi (nói chung là hợp đồng quyền chọn trên bất kỳ loại giao dịch hoán đổi nào)	MODEL_TRANSLATED	
+6d3_sense:55bc254991abfa4c	quyền chọn giao kết hợp đồng hoán đổi swaption (quyền nhưng không phải nghĩa vụ tham gia vào một hợp đồng hoán đổi xác định tại một ngày trong tương lai)	MODEL_TRANSLATED	
+6d3_sense:d7f3a77fc068e885	[Cần rà soát nguồn] Mục từ "Swift" chỉ là biến thể chữ hoa/thường của "SWIFT" ("Alternative letter-case form of SWIFT")	HUMAN_REVIEW_REQUIRED	form_of_stub_case_variant
+6d3_sense:c8a2c334c4dcdbc9	đảo kỳ hạn vị thế hàng hóa (nghiệp vụ tất toán vị thế tháng giao gần và đồng thời mở vị thế tương tự ở tháng giao xa hơn, còn gọi là chuyển kỳ hạn)	MODEL_TRANSLATED	
+6d3_sense:15013bc1de28c1da	hợp đồng tương lai tổng hợp (vị thế mô phỏng hợp đồng tương lai bằng cách kết hợp quyền chọn mua và quyền chọn bán cùng ngày đáo hạn và cùng giá thực hiện)	MODEL_TRANSLATED	
+6d3_sense:2f749cdaebb88d6c	rủi ro hệ thống thị trường (rủi ro của một tài sản gắn với biến động chung của toàn thị trường tài sản, thường đo bằng hệ số beta)	MODEL_TRANSLATED	
+6d3_sense:b6b46d0480ac1576	rủi ro hệ thống (rủi ro thị trường xuất phát từ các yếu tố vĩ mô không thể triệt tiêu bằng đa dạng hóa danh mục)	MODEL_TRANSLATED	
+6d3_sense:7d50f225289f018c	rủi ro hệ thống lan truyền (nguy cơ vỡ nợ của một thành viên thị trường gây hiệu ứng dây chuyền sang các thành viên khác do tính liên thông tài chính)	MODEL_TRANSLATED	
+6d3_sense:4a04ed4fa9f6779a	tài khoản chữ T (mẫu sổ cái kế toán chia hai cột ghi bên Nợ và bên Có)	MODEL_TRANSLATED	
+6d3_sense:c682fa721d14bd5d	máy lập bảng thống kê kế toán (thiết bị cơ điện dùng để tổng hợp dữ liệu và thực hiện các phép tính kế toán)	MODEL_TRANSLATED	
+6d3_sense:6930846475929ff9	giao dịch ăn theo lệnh khách hàng (hành vi mua hoặc bán chứng khoán cho tài khoản cá nhân ngay sau khi khớp lệnh cùng mã cho khách hàng)	MODEL_TRANSLATED	
+6d3_sense:4486258eb26c5978	làm mất tính hợp lệ tài khoản vốn cổ phần (khiến tài khoản vốn cổ phần mất tư cách ưu đãi thuế do chuyển lợi nhuận sang đó)	MODEL_TRANSLATED	
+6d3_sense:b282785559814953	đánh quét lệnh cắt lỗ (thủ thuật nhà giao dịch đẩy giá chạm vùng nghi ngờ có nhiều lệnh cắt lỗ để trục lợi từ đà biến động mạnh khi lệnh kích hoạt)	MODEL_TRANSLATED	
+6d3_sense:cce69ab21c9093d4	giao dịch bán hàng ghi sổ trả góp (bán hàng trả chậm ghi nhận các kỳ thanh toán vào sổ riêng của khách hàng và bản lưu song song tại cửa hàng)	MODEL_TRANSLATED	
+6d3_sense:8dd5c1599dae860d	giao dịch bán hàng ghi sổ trả góp (bán hàng trả chậm ghi nhận các kỳ thanh toán vào sổ riêng của khách hàng và bản lưu song song tại cửa hàng)	MODEL_TRANSLATED	
+6d3_sense:e3c1b945bed8bee7	phiếu lĩnh coupon bổ sung (chứng từ tách rời dùng để đổi lấy xấp phiếu nhận lãi mới khi xấp phiếu gốc của trái phiếu đã dùng hết)	MODEL_TRANSLATED	
+6d3_sense:5ba9cc660943c362	tài sản hữu hình (mọi tài sản có hình thái vật chất cụ thể như nhà xưởng, đất đai và máy móc thiết bị)	MODEL_TRANSLATED	
+6d3_sense:61903bd5ffee299b	tài sản hữu hình (mọi tài sản có hình thái vật chất cụ thể như nhà xưởng, đất đai và máy móc thiết bị)	MODEL_TRANSLATED	
+6d3_sense:a178bfa62c0db83d	phát hành trái phiếu nhỏ giọt theo nhu cầu (cơ chế chính phủ phát hành thêm trái phiếu dài hạn theo giá cố định với khối lượng tùy điều kiện thị trường)	MODEL_TRANSLATED	
+6d3_sense:9559507f1c474805	phát hành trái phiếu nhỏ giọt theo nhu cầu (cơ chế chính phủ phát hành thêm trái phiếu theo giá cố định với khối lượng bán hằng ngày tùy điều kiện thị trường)	MODEL_TRANSLATED	
+6d3_sense:c7a839a571f92241	dải băng khớp lệnh giá thị trường (chuỗi các mức giá giao dịch thực tế của một công cụ tài chính theo thời gian)	MODEL_TRANSLATED	
+6d3_sense:b67e35af84d96df1	dải băng khớp lệnh giá thị trường (chuỗi các mức giá giao dịch thực tế của một công cụ tài chính theo thời gian)	MODEL_TRANSLATED	
+6d3_sense:2164c2cb25ec70f5	thu hẹp quy mô nới lỏng tiền tệ (thắt chặt dần chính sách tiền tệ bằng cách giảm dần tốc độ mua tài sản hoặc tăng lãi suất)	MODEL_TRANSLATED	
+6d3_sense:e641acb5c899d81f	quỹ đầu tư theo ngày mục tiêu (quỹ đa dạng hóa tự động chuyển dần cơ cấu tài sản sang an toàn hơn khi tiến gần năm mục tiêu đã chọn)	MODEL_TRANSLATED	
+6d3_sense:33aa908c7892687c	giá mục tiêu (mức giá xác định trước nhằm định hướng chiến lược định giá hoặc đạt mục tiêu tài chính cụ thể trên thị trường)	MODEL_TRANSLATED	
+6d3_sense:0a9e3d529b83bff8	[Cần rà soát nguồn] Mục tiếng Tây Ban Nha ("Tarifas y gastos de fondos mutuos") từ tài liệu SEC lẫn vào dữ liệu tiếng Anh	HUMAN_REVIEW_REQUIRED	non_english_spanish_source_leak
+6d3_sense:1c6737ef9e971c79	hệ số đo độ nhạy biến động hàm ý tau (chỉ số đo lường mức độ nhạy cảm của giá trị quyền chọn khi độ biến động hàm ý tài sản cơ sở thay đổi)	MODEL_TRANSLATED	
+6d3_sense:cf95bdca7bc36c50	kế toán thuế (các hoạt động và nghiệp vụ hạch toán kế toán liên quan trực tiếp đến nghĩa vụ thuế)	MODEL_TRANSLATED	
+6d3_sense:5711f152eceb0641	số tiền thuế phải nộp (tổng số tiền thuế mà người nộp thuế có nghĩa vụ thanh toán cho nhà nước hoặc cơ quan thu thuế)	MODEL_TRANSLATED	
+6d3_sense:f0b04a4c0aad7beb	số tiền thuế phải nộp (tổng số tiền thuế mà người nộp thuế có nghĩa vụ thanh toán cho nhà nước hoặc cơ quan thu thuế)	MODEL_TRANSLATED	
+6d3_sense:0f302fd9f9cf6220	hài hòa chính sách thuế (quá trình điều chỉnh thống nhất quy định và thuế suất giữa các khu vực pháp lý để thu hẹp chênh lệch)	MODEL_TRANSLATED	
+6d3_sense:ab464e22cb76d6f1	mã lực tính thuế phương tiện (công thức ước tính công suất động cơ ô tô theo từng quốc gia để ấn định mức thuế lưu hành đường bộ)	MODEL_TRANSLATED	
+6d3_sense:158c0d5c4ab30951	lô chứng khoán tính thuế (nhóm cổ phiếu hoặc chứng khoán mua cùng lô trong tài khoản để phục vụ tính giá vốn và kê khai thuế)	MODEL_TRANSLATED	
+6d3_sense:8c551b3ad83eb432	thửa bất động sản chịu thuế tài sản (một lô đất hoặc bất động sản riêng biệt làm đơn vị tính thuế bất động sản)	MODEL_TRANSLATED	
+6d3_sense:2fa2f60b9ebfc7b9	thửa bất động sản chịu thuế tài sản (một lô đất hoặc bất động sản riêng biệt làm đơn vị tính thuế bất động sản)	MODEL_TRANSLATED	
+6d3_sense:57d1b4fd9c3ad3b4	thuế đánh trên vốn tài sản (khoản thuế thu theo giá trị các tài sản tài chính và tài sản vật chất thuộc sở hữu cá nhân hoặc tổ chức)	MODEL_TRANSLATED	
+6d3_sense:036c7fb0f1fed14a	thuế tiêu dùng (thuế đánh trực tiếp vào các giao dịch mua sắm hàng hóa và dịch vụ)	MODEL_TRANSLATED	
+6d3_sense:16ae1205990ede03	thuế trên thu nhập từ tiền lương (khoản thuế do người sử dụng lao động đóng theo tỷ lệ phần trăm trên quỹ tiền lương chi trả)	MODEL_TRANSLATED	
+6d3_sense:e3e11a62cd4dc47e	thuế thu nhập cá nhân tổng hợp (thuế đánh vào tổng thu nhập của cá nhân gồm thu nhập từ lao động cộng thu nhập từ đầu tư)	MODEL_TRANSLATED	
+6d3_sense:a32d774919708901	thuế thu nhập từ đầu tư (thuế đánh vào khoản lợi nhuận thu được từ cổ tức, tiền lãi và các nguồn tài chính khác)	MODEL_TRANSLATED	
+6d3_sense:357dd6198ab2c738	thuế lợi nhuận tự kinh doanh (thuế đánh vào thu nhập tạo ra từ cá nhân hành nghề độc lập hoặc tự vận hành doanh nghiệp riêng)	MODEL_TRANSLATED	
+6d3_sense:7112d86f43b51ea6	[Cần rà soát nguồn] Nội dung của "Tax Questions" chỉ là mục hỏi đáp hướng dẫn người dùng truy cập trang web sở thuế IRS chứ không định nghĩa thuật ngữ	HUMAN_REVIEW_REQUIRED	advisory_navigation_stub
+6d3_sense:b4bbdcdd87b86277	tờ khai quyết toán thuế (hồ sơ kê khai thu nhập, khoản khấu trừ và thông tin tài chính nộp cho cơ quan thuế để xác định số thuế phải nộp)	MODEL_TRANSLATED	
+6d3_sense:4829fad6cbc8ffd4	cơ chế tránh/giảm thuế hợp pháp (cấu trúc pháp lý giúp giảm bớt nghĩa vụ thuế cho cá nhân hoặc khối tài sản của họ)	MODEL_TRANSLATED	
+6d3_sense:ef2f643a9bdeefd1	cơ chế tránh/giảm thuế hợp pháp (cấu trúc pháp lý giúp giảm bớt nghĩa vụ thuế cho cá nhân hoặc khối tài sản của họ)	MODEL_TRANSLATED	
+6d3_sense:d3cc54453071c6aa	tính chất được khấu trừ thuế (trạng thái của một khoản chi phí đủ điều kiện giảm trừ vào thu nhập chịu thuế)	MODEL_TRANSLATED	
+6d3_sense:505949ddc192c97d	được hoãn nộp thuế (có nghĩa vụ thuế chỉ phát sinh và phải nộp vào thời điểm muộn hơn trong tương lai)	MODEL_TRANSLATED	
+6d3_sense:d997be3bc2a48156	được hoãn nộp thuế (có nghĩa vụ thuế chỉ phát sinh và phải nộp vào thời điểm muộn hơn trong tương lai)	MODEL_TRANSLATED	
+6d3_sense:71a322f7b871bd35	dữ liệu phân tích kỹ thuật (các chỉ báo, đồ thị và số liệu thống kê phục vụ phân tích kỹ thuật thị trường)	MODEL_TRANSLATED	
+6d3_sense:8453bf40853a3d3a	chênh lệch lãi suất TED (mức chênh giữa lãi suất tín phiếu Kho bạc Mỹ kỳ hạn 3 tháng và lãi suất LIBOR 3 tháng hoặc hợp đồng tương lai Eurodollar)	MODEL_TRANSLATED	
+6d3_sense:3c87d7af91c5af31	chênh lệch lợi suất TED (chênh lệch lợi suất giữa các khoản vay liên ngân hàng và trái phiếu Chính phủ Hoa Kỳ)	MODEL_TRANSLATED	
+6d3_sense:90ee0ac57c4794ca	thông báo giao hàng hợp đồng tương lai (gửi thông báo tới trung tâm bù trừ về ý định giao nhận hàng hóa vật chất để tất toán vị thế bán)	MODEL_TRANSLATED	
+6d3_sense:196f2caa60a39152	lời đề nghị chào mua công khai (việc công ty hoặc bên thứ ba chào mua một tỷ lệ lớn cổ phiếu hoặc nợ của doanh nghiệp mục tiêu)	MODEL_TRANSLATED	
+6d3_sense:bd6a0b9b021555a6	kỳ hạn đến khi đáo hạn (khoảng thời gian còn lại tính đến ngày đáo hạn của một trái phiếu hoặc công cụ nợ)	MODEL_TRANSLATED	
+6d3_sense:b539e685162ef795	bảo hiểm nhân thọ có kỳ hạn (hợp đồng bảo hiểm trả quyền lợi một lần nếu người được bảo hiểm tử vong trong thời hạn hợp đồng và không hoàn tiền khi hết hạn)	MODEL_TRANSLATED	
+6d3_sense:0bf8a892104606d2	kho ngũ cốc đầu mối (kho chứa đặt tại đầu mối tập kết nông sản lớn để lưu kho hoặc chuyển tiếp cho các nhà máy chế biến)	MODEL_TRANSLATED	
+6d3_sense:d0702006b7a2bb72	sở giao dịch hàng hóa đầu mối (thuật ngữ thường dùng tại Anh đồng nghĩa với sàn giao dịch hàng hóa hoặc thị trường tương lai)	MODEL_TRANSLATED	
+6d3_sense:2f0e68d8fc63fc36	tài khoản tiết kiệm đặc biệt miễn thuế TESSA (viết tắt của tax-exempt special savings account)	MODEL_TRANSLATED	
+6d3_sense:ea63d608d7ecfc3d	tỷ lệ đánh giá nợ xấu ngân hàng Texas (tỷ lệ giữa tài sản không sinh lời trên tổng vốn cổ phần hữu hình cộng dự phòng rủi ro tín dụng của ngân hàng)	MODEL_TRANSLATED	
+6d3_sense:e58f7650b20612a7	hệ số suy giảm theo thời gian theta (độ nhạy của giá trị chứng khoán phái sinh theo thời gian trôi qua, còn gọi là độ hao mòn thời gian)	MODEL_TRANSLATED	
+6d3_sense:67307b5be2708f61	giao dịch thanh khoản thấp (tình trạng tần suất khớp lệnh thưa thớt ở các mã ít tên tuổi, đi kèm cơ hội lẫn rủi ro cao và ít minh bạch hơn)	MODEL_TRANSLATED	
+6d3_sense:9ae2c90ba625b21c	giai đoạn ba của Liên minh Kinh tế và Tiền tệ châu Âu (giai đoạn cố định vĩnh viễn tỷ giá hối đoái, chuyển giao quyền tiền tệ cho ECB và ra mắt đồng euro)	MODEL_TRANSLATED	
+6d3_sense:2cdf89b67284a7f7	Ngân hàng Trung ương Anh (cách gọi hoán dụ chỉ Bank of England đặt tại phố Threadneedle)	MODEL_TRANSLATED	
+6d3_sense:3bff21e36d2b6c8a	[Cần rà soát nguồn] Định nghĩa "Threshold Securities" bị khuyết danh sách tiêu chí ngay sau dấu hai chấm ("aggregate fail to deliver position for:") gây gãy câu	HUMAN_REVIEW_REQUIRED	incomplete_dangling_reference
+6d3_sense:c0641c2093e17251	quy tắc đánh thuế hồi lưu bang gốc (cơ chế ngăn thu nhập lọt khe thuế bằng cách đánh thuế tại bang nơi giao dịch xuất phát)	MODEL_TRANSLATED	
+6d3_sense:311214d186abb851	quy tắc đánh thuế hồi lưu bang gốc (cơ chế ngăn thu nhập lọt khe thuế bằng cách đánh thuế tại bang nơi giao dịch xuất phát)	MODEL_TRANSLATED	
+6d3_sense:cf55d66ec575d952	quy tắc loại trừ mẫu số doanh thu bang gốc (cơ chế ngăn thu nhập không chịu thuế bằng cách phân bổ tỷ trọng thuế ước tính theo các giao dịch chịu thuế khác)	MODEL_TRANSLATED	
+6d3_sense:e1ca2be56cb38626	lãi suất tham chiếu liên ngân hàng Tokyo TIBOR (lãi suất tham chiếu hằng ngày phản ánh mức các ngân hàng sẵn sàng cho vay không bảo đảm tại Nhật Bản)	MODEL_TRANSLATED	
+6d3_sense:974d853fde138bdc	bước giá tối thiểu (mức biến động giá tăng hoặc giảm nhỏ nhất có thể của một chứng khoán hay hợp đồng giao dịch)	MODEL_TRANSLATED	
+6d3_sense:01c3457099697e3d	kiểm tra đối chiếu từng khoản mục (nghiệp vụ kiểm toán rà soát bảo đảm mọi mục trên sổ sách hoặc tồn kho khớp nối chính xác với chứng từ liên quan)	MODEL_TRANSLATED	
+6d3_sense:cdf341572f52df45	mã chứng khoán niêm yết (ký hiệu viết tắt ngắn gọn định danh từng cổ phiếu giao dịch công khai tại Mỹ, có thể kèm hậu tố trạng thái như chữ Q khi phá sản)	MODEL_TRANSLATED	
+6d3_sense:ec5cde8b67d2be58	băng giấy in giá chứng khoán (cuộn giấy dùng trên máy báo giá cổ phiếu hoặc máy tin tức để in liên tục dữ liệu khớp lệnh)	MODEL_TRANSLATED	
+6d3_sense:a6ef7db3584803c5	chôn vốn đầu tư (đầu tư vốn vào tài sản kém thanh khoản khiến nguồn vốn tạm thời không thể rút ra sử dụng cho việc khác)	MODEL_TRANSLATED	
+6d3_sense:e1546dc60cd51da7	tình trạng bị chôn vốn (việc khóa chặt nguồn vốn đầu tư vào tài sản không thể nhanh chóng chuyển đổi thành tiền mặt)	MODEL_TRANSLATED	
+6d3_sense:57182f8b4f017a91	tiền mặt tồn quỹ tại quầy (tiền mặt tổ chức tài chính giữ trực tiếp tại trụ sở hoặc chi nhánh để đáp ứng nhu cầu chi tiêu tiền mặt hằng ngày)	MODEL_TRANSLATED	
+6d3_sense:e61a0b7b1bd8fddb	tài khoản tiền gửi có kỳ hạn (loại tài khoản ngân hàng dùng để thực hiện gửi các khoản tiền gửi có kỳ hạn)	MODEL_TRANSLATED	
+6d3_sense:189d787f87fbf828	hao mòn giá trị theo thời gian (xu hướng giảm giá trị của hợp đồng quyền chọn khi tiến gần ngày đáo hạn, nhất là khi tài sản cơ sở biến động thấp)	MODEL_TRANSLATED	
+6d3_sense:888123d06dec992e	tiền gửi có kỳ hạn (khoản tiền gửi ngân hàng không được phép rút trước một ngày đáo hạn đã ấn định)	MODEL_TRANSLATED	
+6d3_sense:4c69f75baf933e1b	tài khoản tiền gửi tiết kiệm có kỳ hạn (tài khoản có trả lãi tại ngân hàng hoặc hợp tác xã tín dụng yêu cầu gửi cố định trong khoảng thời gian thỏa thuận trước)	MODEL_TRANSLATED	
+6d3_sense:acfa19b5dadaf3c6	hối phiếu trả chậm có bảo lãnh ngân hàng (hối phiếu được ngân hàng phát hành bảo lãnh nhưng chỉ thanh toán đủ sau một thời hạn xác định kể từ khi chấp nhận)	MODEL_TRANSLATED	
+6d3_sense:f79a1fd0eecea2e3	bảo hiểm gián đoạn sử dụng tài sản theo thời gian (loại hình bảo hiểm bồi thường tổn thất phát sinh do tài sản hư hỏng chưa thể đưa lại vào sử dụng bình thường)	MODEL_TRANSLATED	
+6d3_sense:de0dd169ffed8723	tiền cho vay có kỳ hạn xác định (khoản vốn được cho vay hoặc sẵn sàng cho vay trong một khoảng thời gian ấn định trước)	MODEL_TRANSLATED	
+6d3_sense:be7e20175998424a	kỳ phiếu quy định ngày thanh toán (giấy nhận nợ ghi rõ ngày hoặc các mốc ngày cụ thể phải hoàn trả nợ)	MODEL_TRANSLATED	
+6d3_sense:981cf232f788e0a1	hợp đồng bảo hiểm hàng hải định hạn (loại hợp đồng bảo hiểm hàng hải bảo vệ cho người được bảo hiểm trong một khoảng thời gian xác định)	MODEL_TRANSLATED	
+6d3_sense:be40ee97f6cb458c	giao dịch chênh lệch kỳ hạn quyền chọn (bán quyền chọn kỳ hạn gần và mua quyền chọn kỳ hạn xa hơn với cùng giá thực hiện, còn gọi là chênh lệch ngang)	MODEL_TRANSLATED	
+6d3_sense:9f43702601d584f2	giá trị thời gian của quyền chọn (phần phí quyền chọn vượt trên giá trị nội tại, phản ánh kỳ vọng giá sinh lời trước khi hết hạn)	MODEL_TRANSLATED	
+6d3_sense:7d7547e522ae4559	người nhận thông tin nội bộ (cá nhân được tiết lộ thông tin nội gián chưa công bố của doanh nghiệp)	MODEL_TRANSLATED	
+6d3_sense:1a37ea6ff076cf3b	hợp đồng giao hàng kỳ hạn xác định phẩm cấp (giao dịch thỏa thuận giao nhận một phẩm cấp hàng hóa cụ thể trong khoảng thời gian quy định về sau)	MODEL_TRANSLATED	
+6d3_sense:f5d59802eb14514a	kinh tế học token mã hóa (nền kinh tế vận hành dựa trên các token tiền mã hóa)	MODEL_TRANSLATED	
+6d3_sense:1b31a9c24dc9ad4f	kinh tế học token mã hóa (nền kinh tế vận hành dựa trên các token tiền mã hóa)	MODEL_TRANSLATED	
+6d3_sense:146e3f3ea8fc6e01	quá lớn để sụp đổ (được xem là có vai trò trọng yếu đến mức nền kinh tế hay nhà nước không thể để phá sản hoặc thanh lý)	MODEL_TRANSLATED	
+6d3_sense:7b1ddf7a926ab142	quá lớn để sụp đổ (được xem là có vai trò trọng yếu đến mức nền kinh tế hay nhà nước không thể để phá sản hoặc thanh lý)	MODEL_TRANSLATED	
+6d3_sense:97ca0242a72c238c	doanh thu thuần gộp (tổng doanh thu hoặc tổng doanh số bán hàng đứng đầu báo cáo kết quả kinh doanh)	MODEL_TRANSLATED	
+6d3_sense:54450aaa2c452ca4	tổng doanh thu (tổng giá trị bán hàng hoặc doanh số ghi nhận ở dòng đầu tiên báo cáo tài chính)	MODEL_TRANSLATED	
+6d3_sense:1e67acda41a8e7f3	phí đóng bổ sung hợp đồng bảo hiểm (khoản phí đóng thêm ngoài mức phí ban đầu nhằm gia tăng giá trị quyền lợi bảo hiểm)	MODEL_TRANSLATED	
+6d3_sense:b0f1128d23ef84ad	định giá quá cao ở vùng đỉnh thị trường (có mức giá bị đẩy cao quá mức giá trị thực, đặc trưng cho giai đoạn đỉnh sóng)	MODEL_TRANSLATED	
+6d3_sense:ab37c6959794f978	tổng chi phí vận hành quỹ hằng năm (toàn bộ chi phí hoạt động trong năm gồm phí quản lý và phí phân phối 12b-1 tính theo tỷ lệ tài sản ròng bình quân)	MODEL_TRANSLATED	
+6d3_sense:bdf51e49b553ff61	tổn thất toàn bộ (tài sản được bảo hiểm bị hủy bỏ hoàn toàn giá trị trên sổ sách)	MODEL_TRANSLATED	
+6d3_sense:df11099933ed563a	tổn thất toàn bộ (tài sản được bảo hiểm bị xóa sổ toàn bộ giá trị)	MODEL_TRANSLATED	
+6d3_sense:785db2e7bff30faf	tổn thất toàn bộ tài sản bảo hiểm (tình trạng tài sản bảo hiểm bị xóa sổ do hư hỏng không thể sửa chữa hoặc chi phí sửa vượt giá trị bảo hiểm)	MODEL_TRANSLATED	
+6d3_sense:d32a5c0d259deaf7	hợp đồng hoán đổi tổng lợi suất (công cụ phái sinh tài chính chuyển giao đồng thời cả rủi ro tín dụng lẫn rủi ro thị trường của tài sản cơ sở)	MODEL_TRANSLATED	
+6d3_sense:6b7ca5a0b4085c2e	hợp đồng hoán đổi tổng tỷ suất sinh lợi (công cụ phái sinh tín dụng trao đổi toàn bộ lợi tức và lãi lỗ vốn của tài sản tham chiếu lấy dòng tiền cố định hay thả nổi)	MODEL_TRANSLATED	
+6d3_sense:37fdb0b153233a31	tổng tỷ suất sinh lợi cho cổ đông (thước đo hiệu quả sinh lời tổng hợp từ cổ phiếu bao gồm tăng giá và cổ tức trong một giai đoạn)	MODEL_TRANSLATED	
+6d3_sense:5b8662b3a9398ab4	nợ xấu độc hại (khoản nợ phát sinh từ giao dịch tài chính thông thường nhưng sau đó mất gần hết hoặc không còn giá trị thực tế)	MODEL_TRANSLATED	
+6d3_sense:c0e76fc02f859f71	khoản vay thế chấp bám lãi suất cơ bản (hợp đồng vay thế chấp lãi suất thả nổi neo theo lãi suất cơ bản của Ngân hàng Anh cộng biên độ cố định)	MODEL_TRANSLATED	
+6d3_sense:8a44ddcb6dbffc6a	được giao dịch khớp lệnh (được mua bán trao đổi ở một mức giá hoặc dưới những điều kiện thị trường nhất định)	MODEL_TRANSLATED	
+6d3_sense:147479d89518c2a8	được giao dịch khớp lệnh (được mua bán trao đổi ở một mức giá hoặc dưới những điều kiện thị trường nhất định)	MODEL_TRANSLATED	
+6d3_sense:cfe21cda832e13d3	hối phiếu thương mại được chấp nhận thanh toán (công cụ chuyển nhượng ngoại thương do người mua hoặc nhà nhập khẩu chấp nhận thanh toán và có thể chiết khấu như BA)	MODEL_TRANSLATED	
+6d3_sense:ed98c74f154df0c3	ngày giao dịch (ngày mà một giao dịch mua bán chứng khoán thực sự được thực hiện khớp lệnh)	MODEL_TRANSLATED	
+6d3_sense:bfe24b48305d136c	quyền chọn thương mại hàng hóa thực (giao dịch quyền chọn hàng hóa trong đó bên phát hành tin hợp lý rằng bên mua kinh doanh trực tiếp hàng hóa đó)	MODEL_TRANSLATED	
+6d3_sense:188a6cbfdc960bcc	nhà giao dịch thương nhân thị trường (thương nhân buôn bán hàng hóa vật chất hoặc nhà đầu cơ chuyên nghiệp tự doanh có tư cách thành viên sàn)	MODEL_TRANSLATED	
+6d3_sense:0c7bbe7c905bd6a9	phòng giao dịch tập trung cho tự doanh điện tử (cơ sở thường do thành viên bù trừ vận hành để các nhà giao dịch độc lập ngồi khớp lệnh trên sàn điện tử)	MODEL_TRANSLATED	
+6d3_sense:c37be410192d262d	giao dịch theo giá thanh toán cuối ngày TAS (quy tắc sàn cho phép hai bên thỏa thuận giá hợp đồng tương lai bằng giá thanh toán cuối phiên cộng trừ biên độ)	MODEL_TRANSLATED	
+6d3_sense:2c20a35fcbb19ef1	ngân hàng thương mại truyền thống (ngân hàng có hoạt động cốt lõi là huy động tiền gửi và cấp tín dụng cho vay)	MODEL_TRANSLATED	
+6d3_sense:20460ed855bcf590	cơ sở tổ chức giao dịch tài chính (hệ thống vật lý hoặc điện tử cho phép nhiều thành viên chào giá, chấp nhận lệnh và khớp giao dịch tài chính tự động)	MODEL_TRANSLATED	
+6d3_sense:ca346a302c2841d6	sàn giao dịch tập trung (không gian trong nhà nơi diễn ra hoạt động mua bán các tài sản chuẩn hóa như chứng khoán)	MODEL_TRANSLATED	
+6d3_sense:aea4f31612a0cc30	sàn giao dịch khớp lệnh trực tiếp (cơ sở vật lý nơi các nhà giao dịch trực tiếp hô lệnh hoặc giao dịch qua hệ thống chuyên gia tạo lập thị trường)	MODEL_TRANSLATED	
+6d3_sense:f0c299988fa18061	tạm ngừng và trì hoãn giao dịch (biện pháp tạm dừng giao dịch theo quy định khi sắp có tin tức trọng yếu hoặc mất cân bằng lệnh nghiêm trọng)	MODEL_TRANSLATED	
+6d3_sense:ec5c2000c01df523	hố giao dịch trên sàn (khu vực chuyên biệt trên sàn giao dịch thường thiết kế dạng bậc thang hình vòng cung để giao dịch một nhóm tài sản cụ thể)	MODEL_TRANSLATED	
+6d3_sense:a6a97cf5292cc276	khối lượng giao dịch (số lượng chứng khoán hoặc hợp đồng được khớp lệnh mua bán trong một khoảng thời gian xác định)	MODEL_TRANSLATED	
+6d3_sense:659703d2752f8be7	hoa hồng duy trì hợp đồng bảo hiểm (khoản hoa hồng trả cho môi giới tính theo phí gia hạn hợp đồng hoặc các khoản đóng góp định kỳ)	MODEL_TRANSLATED	
+6d3_sense:7129966bc65f0d1f	phân nhóm rủi ro chứng khoán hóa tranche (một lớp trái phiếu hoặc kỳ hạn rủi ro trong chứng khoán nhiều lớp như CMO hay REMIC)	MODEL_TRANSLATED	
+6d3_sense:e0f8c0808ded2f33	phần quyền lợi tách lớp theo từng đợt đóng phí (một phân khu riêng biệt trong quyền lợi của chủ hợp đồng bảo hiểm gắn với từng khoản phí tăng thêm)	MODEL_TRANSLATED	
+6d3_sense:3fc734a732a28b78	chia thành các phân lớp rủi ro (tách một công cụ nợ hoặc gói tài sản thành nhiều tầng kỳ hạn và mức độ rủi ro khác nhau)	MODEL_TRANSLATED	
+6d3_sense:bd17f1a14e311356	giao dịch tài khoản (việc chuyển tiền vào, rút tiền ra hoặc điều chuyển từ một tài khoản tài chính)	MODEL_TRANSLATED	
+6d3_sense:bd442aa88a121f01	giao dịch khớp lệnh (hành động mở vị thế mới hoặc tất toán đóng một giao dịch trên thị trường)	MODEL_TRANSLATED	
+6d3_sense:7fd41db960d3ed89	nhật ký giao dịch phi tiền mặt (sổ kế toán dùng để ghi nhận các nghiệp vụ kinh doanh không phát sinh trao đổi tiền mặt trực tiếp)	MODEL_TRANSLATED	
+6d3_sense:12ebc8368086725f	đại lý chuyển nhượng chứng khoán (tổ chức đăng ký với SEC hoặc cơ quan ngân hàng giúp tổ chức phát hành theo dõi sổ cổ đông và trả cổ tức)	MODEL_TRANSLATED	
+6d3_sense:da73fbb70e09ecc2	thông báo chuyển giao hàng hóa (thuật ngữ trên một số sở giao dịch chỉ thông báo sẵn sàng giao nhận hàng hóa tất toán hợp đồng)	MODEL_TRANSLATED	
+6d3_sense:eae6343258248eb8	định giá chuyển nhượng nội bộ (hệ thống quy tắc và phương pháp xác định giá giao dịch giữa các đơn vị thành viên cùng quyền sở hữu hoặc kiểm soát)	MODEL_TRANSLATED	
+6d3_sense:531811051b8b5a2d	chuyển giá nội bộ xuyên biên giới (chiến lược doanh nghiệp tính giá bán sản phẩm rất cao cho công ty con nhằm chuyển vốn và lợi nhuận ra ngoài)	MODEL_TRANSLATED	
+6d3_sense:f78112321ca729f6	bút toán chuyển giao vị thế giao dịch (ghi chép trên sổ của FCM để chuyển các giao dịch hiện hữu sang tài khoản khác hoặc FCM khác mà không đổi chủ sở hữu)	MODEL_TRANSLATED	
+6d3_sense:75c2b5092fd0b5f4	quyền chọn có thể chuyển nhượng đối ứng (hợp đồng cho phép đóng vị thế quyền chọn bằng cách thực hiện giao dịch ngược chiều trên cùng hợp đồng đó)	MODEL_TRANSLATED	
+6d3_sense:f3eb3fbe5c1b632c	chuyển nhượng quyền sở hữu tài sản chứng khoán (các phương thức chuyển giao chứng khoán như đăng ký chuyển giao khi qua đời TOD hoặc chuyển quyền chứng thư vật lý)	MODEL_TRANSLATED	
+6d3_sense:9b948e88611e7475	chuyển tài khoản môi giới chứng khoán (quy trình khách hàng nộp mẫu yêu cầu TIF cho công ty môi giới mới để chuyển toàn bộ tài khoản từ công ty cũ sang)	MODEL_TRANSLATED	
+6d3_sense:63a288b75a0c4696	tính minh bạch thị trường tài chính (khả năng công chúng và thành viên thị trường tiếp cận thông tin giá chào mua bán trước giao dịch và giá khớp sau giao dịch)	MODEL_TRANSLATED	
+6d3_sense:7dc0e8eccba2b23b	bảo hiểm du lịch (sản phẩm bảo hiểm bồi thường các tổn thất bất ngờ phát sinh trong quá trình di chuyển du lịch trong nước hoặc quốc tế)	MODEL_TRANSLATED	
+6d3_sense:472e2a18aeda2675	séc du lịch (hối phiếu trả trước do ngân hàng phát hành bằng nguồn vốn riêng, yêu cầu chữ ký mẫu và chữ ký đối chiếu khi thanh toán)	MODEL_TRANSLATED	
+6d3_sense:b5df4ef9f8662644	tín phiếu Kho bạc ngắn hạn (trái phiếu chính phủ bán theo giá chiết khấu, đáo hạn từ một năm trở xuống và không trả lãi định kỳ)	MODEL_TRANSLATED	
+6d3_sense:02bc1bd407a8df27	tín phiếu ngân khố ngắn hạn (chứng khoán nợ công do kho bạc nhà nước phát hành với thời hạn thanh toán ngắn)	MODEL_TRANSLATED	
+6d3_sense:16347aa582ee1f98	tín phiếu Kho bạc Hoa Kỳ T-Bills (công cụ nợ ngắn hạn không trả lãi định kỳ của Chính phủ Mỹ với nhiều kỳ hạn tối đa một năm)	MODEL_TRANSLATED	
+6d3_sense:51cf46145e51f7ce	trái phiếu Kho bạc Hoa Kỳ dài hạn T-Bonds (chứng khoán nợ kỳ hạn trên 10 năm của Chính phủ Mỹ trả lãi nửa năm một lần đến khi đáo hạn gốc)	MODEL_TRANSLATED	
+6d3_sense:7f4ddaba3a71cfed	trái phiếu Kho bạc Hoa Kỳ trung hạn T-Notes (chứng khoán nợ Chính phủ Mỹ có kỳ hạn trên 1 năm đến tối đa 10 năm và trả lãi định kỳ sáu tháng)	MODEL_TRANSLATED	
+6d3_sense:7bb3a7cabf535f6f	chứng khoán Kho bạc Hoa Kỳ (các công cụ nợ gồm T-Bills, T-Notes và T-Bonds do Bộ Tài chính Mỹ phát hành, được xem là đầu tư an toàn nhất)	MODEL_TRANSLATED	
+6d3_sense:bd7da96e531c4268	xu hướng giá thị trường (chiều hướng vận động chủ đạo đi lên hoặc đi xuống của giá tài sản qua thời gian)	MODEL_TRANSLATED	
+6d3_sense:eb45146465fbba4f	bảng cân đối thử (bảng tổng hợp số dư mọi tài khoản ghi sổ kép nhằm kiểm tra tổng bên Nợ phải bằng tổng bên Có)	MODEL_TRANSLATED	
+6d3_sense:a6d22c70dfdba953	ngày đáo hạn đồng thời ba nhóm phái sinh (ngày hết hạn cùng lúc của hợp đồng tương lai chỉ số, quyền chọn chỉ số và quyền chọn cổ phiếu tại Mỹ trước đây)	MODEL_TRANSLATED	
+6d3_sense:826cefbdbb12ace8	người liên hệ đáng tin cậy (người được chủ tài khoản ủy quyền để công ty môi giới liên lạc khi không liên hệ được chủ tài khoản hoặc nghi ngại lạm dụng tài chính)	MODEL_TRANSLATED	
+6d3_sense:b81498442a0d755b	tổ chức ủy thác đại diện trái chủ (định chế thường là ngân hàng do tổ chức phát hành chỉ định giữ quỹ và đại diện chính thức cho người nắm giữ trái phiếu)	MODEL_TRANSLATED	
+6d3_sense:3c099b89950b2169	phi tín nhiệm bên thứ ba (có cơ chế vận hành không cần đặt niềm tin hay thông qua bên trung gian thứ ba đáng tin cậy)	MODEL_TRANSLATED	
+6d3_sense:078bbdf95259b719	xáo trộn dấu vết dòng tiền mã hóa (che giấu lịch sử giao dịch nguồn tiền bằng cách đưa qua dịch vụ trộn tiền mã hóa)	MODEL_TRANSLATED	
+6d3_sense:a785b218231e73ed	dịch vụ trộn xóa dấu vết tiền mã hóa (dịch vụ pha trộn tiền mã hóa có nguồn gốc nhạy cảm với tiền khác để xóa dấu vết kiểm toán, hay dùng rửa tiền)	MODEL_TRANSLATED	
+6d3_sense:3d4b29acb49590e8	rút ruột tài sản doanh nghiệp (hành vi gian lận chuyển dịch tài sản và lợi nhuận ra khỏi công ty vì lợi ích riêng của nhóm người kiểm soát)	MODEL_TRANSLATED	
+6d3_sense:8989dbb1a4594356	lãi chênh lệch giá tạo lập thị trường (khoản lợi nhuận nhà môi giới chứng khoán trên sàn thu được từ chênh lệch giữa giá mua vào và giá bán ra)	MODEL_TRANSLATED	
+6d3_sense:0f934ac18f679750	lãi chênh lệch giá tạo lập thị trường (khoản lợi nhuận nhà môi giới chứng khoán trên sàn thu được từ chênh lệch giữa giá mua vào và giá bán ra)	MODEL_TRANSLATED	
+6d3_sense:a70ba6e868650089	thuế bán hàng tỉnh Quebec TVQ (khoản thuế tiêu dùng gián tiếp áp dụng tại tỉnh bang Quebec, Canada)	MODEL_TRANSLATED	

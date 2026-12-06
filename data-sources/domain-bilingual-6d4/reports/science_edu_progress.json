@@ -1,8 +1,9 @@
 {
   "schemaVersion": "lookeng-6d4-domain-progress.v1",
-  "generatedAt": "2026-12-05T16:01:19Z",
+  "generatedAt": "2026-12-06T10:01:11Z",
   "domainId": "science_edu",
-  "batchesProcessed": 4,
+  "batchSize": 450,
+  "batchesProcessed": 2,
   "entriesTotal": 473,
   "sensesTotal": 500,
   "translatedTotal": 500,

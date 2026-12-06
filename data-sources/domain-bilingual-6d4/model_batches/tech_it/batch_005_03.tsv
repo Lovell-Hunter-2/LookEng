@@ -1,0 +1,451 @@
+sense_id	meaningVi	translationStatus	note
+6d2_sense:4e0e80e185f54614	phần tử đầu tài liệu HTML / thẻ Head (phần chứa siêu dữ liệu của trang HTML như tác giả, mô tả và liên kết tệp CSS hoặc JavaScript)	MODEL_TRANSLATED	
+6d2_sense:a74f1f3ef49a742a	tắc nghẽn đầu hàng đợi (hiện tượng nghẽn hiệu năng mạng khi gói tin đầu hàng đợi bị chặn khiến các gói tin phía sau chưa thể xử lý)	MODEL_TRANSLATED	
+6d2_sense:483239bd57118ac8	phần tiêu đề gói tin / header (phần đầu của một gói tin hoặc luồng dữ liệu, thường chứa địa chỉ đích và thông tin mô tả)	MODEL_TRANSLATED	
+6d2_sense:c47d12b7b54d0189	tệp tiêu đề (tệp mã nguồn chứa khai báo thường được trình biên dịch tự động chèn vào một tệp mã nguồn khác)	MODEL_TRANSLATED	
+6d2_sense:520a3c0ba728f249	theo dõi chuyển động đầu (kỹ thuật ghi nhận chuyển động đầu người dùng để xoay góc nhìn mô hình ba chiều tương ứng)	MODEL_TRANSLATED	
+6d2_sense:7be62a219c09a832	Đạo luật HITECH (đạo luật năm 2009 của Hoa Kỳ nhằm thúc đẩy việc áp dụng hồ sơ sức khỏe điện tử)	MODEL_TRANSLATED	
+6d2_sense:e01041045b683075	Đạo luật HIPAA về bảo mật thông tin y tế (đạo luật chủ chốt của Hoa Kỳ quy định quyền riêng tư đối với dữ liệu chăm sóc sức khỏe)	MODEL_TRANSLATED	
+6d2_sense:90a5aa4c4f004cad	lỗi phần mềm Heisenbug (lỗi lập trình biến mất hoặc biểu hiện khác đi mỗi khi người dùng tiến hành gỡ lỗi kiểm tra)	MODEL_TRANSLATED	
+6d2_sense:9e873466693a3141	nữ tổng đài viên điện thoại (nữ nhân viên vận hành chuyển mạch tổng đài điện thoại truyền thống)	MODEL_TRANSLATED	
+6d2_sense:d321b9546d57353d	khối văn bản nguyên văn / here document (đoạn văn bản nhúng trong mã nguồn được xử lý như một chuỗi nguyên bản giữ nguyên dấu ngắt dòng)	MODEL_TRANSLATED	
+6d2_sense:ce935ed51620dd45	cấu hình bảy ô Herschel (khối bảy ô hình chữ h thường trong trò chơi cuộc sống Conway có vai trò tạo cấu trúc phát triển lâu dài)	MODEL_TRANSLATED	
+6d2_sense:54800863ef09c975	không đồng nhất / dị thể (chỉ mạng gồm nhiều loại máy tính khác cấu trúc hoặc nguồn dữ liệu gồm nhiều định dạng khác nhau)	MODEL_TRANSLATED	
+6d2_sense:14cae1c8a04719d7	phương pháp giải nhanh kinh nghiệm / heuristic (giải pháp đơn giản và triển khai nhanh cho một bài toán thay cho mô hình phức tạp)	MODEL_TRANSLATED	
+6d2_sense:174a2228cf38e609	ngủ đông hệ thống (chuyển máy tính sang trạng thái tiết kiệm điện bằng cách lưu nguyên trạng bộ nhớ mà không làm mất dữ liệu)	MODEL_TRANSLATED	
+6d2_sense:2b8175bf8f858b4c	lớp ẩn (lớp nơ-ron nằm giữa lớp đầu vào và lớp đầu ra trong mạng nơ-ron, gồm một hoặc nhiều nơ-ron xử lý đặc trưng)	MODEL_TRANSLATED	
+6d2_sense:99b493ab818f27b4	phân cụm phân cấp (nhóm thuật toán phân cụm xây dựng cây phân cấp theo hướng gộp dần từ dưới lên hoặc chia tách từ trên xuống)	MODEL_TRANSLATED	
+6d2_sense:f4403c44d255326d	cơ sở dữ liệu phân cấp (cơ sở dữ liệu có các bản ghi liên kết theo cấu trúc cây, mỗi bản ghi con chỉ có một nút cha chính)	MODEL_TRANSLATED	
+6d2_sense:012bf8ff0e2e9fbb	tính sẵn sàng cao (cơ chế dự phòng chuyển đổi lỗi nhằm bảo đảm hệ thống luôn vận hành liên tục khi linh kiện hoặc thiết bị gián đoạn)	MODEL_TRANSLATED	
+6d2_sense:f4fecb94ed72a163	[Cần rà soát nguồn] Định nghĩa NIST của "High-Value Asset" bị khuyết danh sách tham chiếu ("relates to one or more of the following categories")	HUMAN_REVIEW_REQUIRED	incomplete_dangling_reference
+6d2_sense:e2916b607bc8f3dd	thuật toán leo đồi (thuật toán tối ưu lặp điều chỉnh nhỏ mô hình từng bước để cải thiện dần đến khi không thể tốt hơn nữa)	MODEL_TRANSLATED	
+6d2_sense:3de5037c36358e15	hàm mất mát bản lề (hàm mất mát dùng trong phân loại như KSVM nhằm tối đa hóa khoảng cách lề giữa ranh giới quyết định và mẫu huấn luyện)	MODEL_TRANSLATED	
+6d2_sense:c1a663ce9c23a9e9	chỉ dẫn tối ưu truy vấn (chỉ thị cung cấp cho bộ máy cơ sở dữ liệu biết cách thức thực thi truy vấn như có dùng chỉ mục hay không)	MODEL_TRANSLATED	
+6d2_sense:3c658caa159ecc90	đạo luật HIPAA (đạo luật chính của Hoa Kỳ quy định về quyền riêng tư và bảo vệ dữ liệu y tế cá nhân)	MODEL_TRANSLATED	
+6d2_sense:c4b70b2c2a8c2a94	thiên kiến lịch sử (dạng thiên lệch vốn tồn tại sẵn trong xã hội thực tế và phản ánh vào tập dữ liệu huấn luyện qua định kiến văn hóa hay bất bình đẳng)	MODEL_TRANSLATED	
+6d2_sense:fa6db076cf20568d	mã xác thực thông điệp băm khóa HMAC-hash (mã xác thực dùng hàm băm mật mã kết hợp khóa bí mật theo chuẩn FIPS 198)	MODEL_TRANSLATED	
+6d2_sense:f930e8378e64ba19	giao diện người–máy / HMI (phần cứng hoặc phần mềm giúp người vận hành tương tác trực tiếp với bộ điều khiển công nghiệp)	MODEL_TRANSLATED	
+6d2_sense:409a8238b91e85a6	cơ chế nâng khai báo Hoisting (cơ chế trong JavaScript khiến khai báo hàm, biến hoặc lớp dường như được đưa lên đầu phạm vi trước khi chạy mã)	MODEL_TRANSLATED	
+6d2_sense:08d047eb138dee0c	dữ liệu giữ lại kiểm định / holdout data (tập mẫu cố tình không đưa vào huấn luyện như tập xác thực và kiểm thử để đo khả năng tổng quát hóa)	MODEL_TRANSLATED	
+6d2_sense:5a789cdeb1029a61	lỗ hổng bảo mật (điểm yếu trong phần mềm có thể bị mã khai thác lợi dụng để xâm nhập trái phép)	MODEL_TRANSLATED	
+6d2_sense:2947b5892c33476b	Chỉ thị An ninh Nội địa Tổng thống số 12 / HSPD-12 (chỉ thị thiết lập chính sách làm cơ sở xây dựng chuẩn thẻ định danh FIPS 201-2)	MODEL_TRANSLATED	
+6d2_sense:9c9f1f51b6a16f98	máy chủ lưu trữ giao thức Matrix / homeserver (máy chủ đảm nhiệm truyền tải liên lạc trong mạng phân tán theo giao thức Matrix)	MODEL_TRANSLATED	
+6d2_sense:f505b3d18b03910f	bộ thiết bị thu truyền hình vệ tinh gia đình (thiết bị vệ tinh thu tín hiệu từ dịch vụ phát sóng trực tiếp qua vệ tinh)	MODEL_TRANSLATED	
+6d2_sense:b6ea2b9e1b1f2b82	đồng thời khoảng không đổi (chỉ hai tín hiệu có các thời điểm đặc trưng tương ứng dịch chuyển lệch nhau một khoảng thời gian cố định)	MODEL_TRANSLATED	
+6d2_sense:6a1fcc5980fbb5cb	tính đồng hình mã–dữ liệu / homoiconicity (đặc tính của một số ngôn ngữ lập trình trong đó biểu diễn mã chương trình cũng chính là cấu trúc dữ liệu gốc)	MODEL_TRANSLATED	
+6d2_sense:b9640323118bb99c	mã hóa đồng cấu (kỹ thuật mã hóa cho phép thực hiện các phép tính trực tiếp trên dữ liệu đã mã hóa mà không cần giải mã trước)	MODEL_TRANSLATED	
+6d2_sense:b9aba4d57db745ef	điểm móc nối mở rộng / hook (điểm can thiệp trong hoạt động hệ thống cho phép chặn bắt để thay đổi hoặc bổ sung hành vi xử lý)	MODEL_TRANSLATED	
+6d2_sense:c482ef00a8e2d8d4	tín hiệu ngắt nhanh mạch điện thoại / hook flash (tín hiệu ngắt tạm thời vòng dây thuê bao để điều khiển tính năng trên tổng đài điện thoại công cộng)	MODEL_TRANSLATED	
+6d2_sense:b11230e0b45e0cbf	mở rộng theo chiều ngang (kỹ thuật tăng năng lực hệ thống bằng cách bổ sung thêm nhiều nút máy chủ thay vì nâng cấp cấu hình từng máy)	MODEL_TRANSLATED	
+6d2_sense:784223ebc6b30127	làm hỏng hóc / trục trặc (gây rối tung, làm vướng mắc khó khăn hoặc khiến chương trình bị hỏng)	MODEL_TRANSLATED	
+6d2_sense:1cde74f843ba870b	máy chủ lưu trữ / nút mạng host (thiết bị vật lý hoặc máy ảo kết nối vào Internet hay mạng cục bộ cung cấp dịch vụ web, tệp, email)	MODEL_TRANSLATED	
+6d2_sense:77861911bc90a05b	máy chủ điều phối huấn luyện (phần hệ thống điều khiển luồng mã chính và tiền xử lý dữ liệu đầu vào khi huấn luyện trên chip GPU/TPU)	MODEL_TRANSLATED	
+6d2_sense:73a9ec68bc78e42e	bản vá nóng / hotfix (gói cập nhật gồm một hoặc nhiều tệp được phát hành khẩn để khắc phục sự cố phần mềm)	MODEL_TRANSLATED	
+6d2_sense:42e03dc4cc845ec5	liên kết nhúng chéo tài nguyên / hotlink (việc nhúng trực tiếp hình ảnh hoặc tài nguyên lưu trên trang web khác làm tiêu tốn băng thông của họ)	MODEL_TRANSLATED	
+6d2_sense:253abfa9728fdf24	bộ API CSS Houdini (tập hợp giao diện lập trình JavaScript cấp thấp cho phép nhà phát triển mở rộng trực tiếp tính năng tạo kiểu của CSS)	MODEL_TRANSLATED	
+6d2_sense:555188c844cb8e7a	con trỏ đồng hồ cát (biểu tượng con trỏ chuột báo hiệu máy tính đang bận xử lý tác vụ)	MODEL_TRANSLATED	
+6d2_sense:8dc1077bfa8eadfb	cơ chế ghim khóa công khai HTTP / HPKP (tính năng bảo mật cũ giúp trình duyệt gắn khóa công khai cố định cho máy chủ để chống giả mạo chứng chỉ)	MODEL_TRANSLATED	
+6d2_sense:e8f13e86d0147e13	mạng hệ thống không gian kết hợp mặt đất / HSN (hạ tầng tích hợp mặt đất và không gian gồm nhiều phân hệ độc lập phối hợp thành một hệ thống thống nhất)	MODEL_TRANSLATED	
+6d2_sense:38f9db8697a4d0c6	chỉ thị HSPD-12 (Chỉ thị An ninh Nội địa Tổng thống số 12 thiết lập chính sách phát triển tiêu chuẩn thẻ định danh FIPS 201-2)	MODEL_TRANSLATED	
+6d2_sense:6b069a4baac6ff24	bảo mật truyền tải nghiêm ngặt HTTP / HSTS (cơ chế header bảo mật buộc trình duyệt chỉ truy cập trang web qua HTTPS thay vì HTTP không mã hóa)	MODEL_TRANSLATED	
+6d2_sense:bd36b863a84f8b7f	ngôn ngữ đánh dấu siêu văn bản HTML (ngôn ngữ mô tả dùng để xác định cấu trúc và thành phần của trang web)	MODEL_TRANSLATED	
+6d2_sense:c62dc12a3ad5b39c	mã màu HTML (cách biểu diễn màu sắc trên web bằng tên màu hoặc hệ thập lục phân như #000000 từ các đặc tả HTML ban đầu)	MODEL_TRANSLATED	
+6d2_sense:258b23547e8454ee	chuẩn web hiện đại HTML5 (tập hợp công nghệ web hiện đại gồm chuẩn HTML sống và các API JavaScript hỗ trợ lưu trữ, đa phương tiện, phần cứng)	MODEL_TRANSLATED	
+6d2_sense:145226a46f6a7258	giao thức truyền tải siêu văn bản HTTP (giao thức mạng nền tảng cho phép truyền tải tài liệu web giữa trình duyệt và máy chủ)	MODEL_TRANSLATED	
+6d2_sense:5a390b15874155b0	giao thức HTTP (phương thức tiêu chuẩn dùng để giao tiếp giữa máy khách và máy chủ web)	MODEL_TRANSLATED	
+6d2_sense:fe181e46400b4c52	phần nội dung thông điệp HTTP (thông tin truyền tải trong phần thân thông điệp HTTP sau khi đã loại bỏ lớp đóng khung truyền tải phân đoạn)	MODEL_TRANSLATED	
+6d2_sense:ba5c4cfc83699826	trường tiêu đề HTTP / HTTP header (trường thông tin trong yêu cầu hoặc phản hồi HTTP giúp truyền tải ngữ cảnh và siêu dữ liệu bổ sung)	MODEL_TRANSLATED	
+6d2_sense:8c0b80f7ad4453e6	giao thức HTTP/2 (phiên bản nâng cấp lớn của HTTP hỗ trợ ghép kênh đa luồng và nén header HPACK nhằm giảm độ trễ)	MODEL_TRANSLATED	
+6d2_sense:e6342b0fd768326d	giao thức HTTP/3 (phiên bản kế nhiệm HTTP/2 sử dụng giao thức QUIC trên nền UDP để giảm độ trễ và xóa bỏ tắc nghẽn đầu hàng)	MODEL_TRANSLATED	
+6d2_sense:b2c7c51acf6a5bce	giao thức truyền tải siêu văn bản bảo mật HTTPS (phiên bản HTTP được mã hóa toàn bộ lưu lượng qua TLS giúp trao đổi dữ liệu nhạy cảm an toàn)	MODEL_TRANSLATED	
+6d2_sense:def51963229ef98c	giao thức HTTPS (phương thức giao tiếp tiêu chuẩn có bảo mật mã hóa giữa trình duyệt khách và máy chủ web)	MODEL_TRANSLATED	
+6d2_sense:8dcc1e574cd9abeb	bản ghi DNS HTTPS RR (loại bản ghi DNS cung cấp tham số cấu hình kết nối dịch vụ qua HTTPS và báo hiệu hỗ trợ nâng cấp kết nối an toàn)	MODEL_TRANSLATED	
+6d2_sense:0492fc19a84119a0	bộ chia mạng / hub (thiết bị kết nối mạng máy tính giúp liên kết nhiều cổng Ethernet với nhau)	MODEL_TRANSLATED	
+6d2_sense:bedd72adc8c780b6	cấu trúc hình sao trung tâm–nhánh (thuộc mô hình mạng viễn thông hoặc phân phối có một nút trung tâm kết nối nhiều nhánh vệ tinh xung quanh)	MODEL_TRANSLATED	
+6d2_sense:c858053a6c1d337b	đánh giá bởi con người (quy trình chuyên gia con người chấm điểm chất lượng đầu ra của mô hình học máy, đặc biệt cho bài toán không có đáp án duy nhất)	MODEL_TRANSLATED	
+6d2_sense:77401084799e08ad	con người trong vòng lặp xử lý (chiến lược kết hợp con người trực tiếp đánh giá, phản hồi và kiểm soát chất lượng kết quả của hệ thống AI)	MODEL_TRANSLATED	
+6d2_sense:6744c7714bfdcd03	theo quy ước ký hiệu Hungary (thuộc về hoặc liên quan đến quy tắc đặt tên biến kèm tiền tố kiểu dữ liệu kiểu Hungary)	MODEL_TRANSLATED	
+6d2_sense:d4c7fb1c4c1727a8	quy ước đặt tên Hungary (quy chuẩn đặt tên biến trong lập trình gắn chữ viết tắt chỉ kiểu dữ liệu và mục đích sử dụng ở phần tiền tố)	MODEL_TRANSLATED	
+6d2_sense:0772297babc3fcb5	dò tìm đường dây rỗi / săn kênh (quá trình xác định đường dây nào trong một nhóm đường dây điện thoại sẽ tiếp nhận cuộc gọi đến)	MODEL_TRANSLATED	
+6d2_sense:ea934be0f01d9d6b	tài sản giá trị cao / HVA (thông tin hoặc hệ thống tối quan trọng mà việc lộ lọt hay gián đoạn sẽ gây hậu quả nghiêm trọng cho tổ chức)	MODEL_TRANSLATED	
+6d2_sense:1019cc3ef585f089	biện pháp kiểm soát an ninh lai (biện pháp bảo mật được triển khai kết hợp một phần từ kiểm soát dùng chung và một phần đặc thù theo hệ thống)	MODEL_TRANSLATED	
+6d2_sense:4690994fb25767d3	nạp dữ liệu vào đối tượng / hydrate (tải dữ liệu từ bản ghi cơ sở dữ liệu vào các thuộc tính của một đối tượng trong chương trình)	MODEL_TRANSLATED	
+6d2_sense:a291cb00fb40b558	cơ sở dữ liệu siêu liên kết / hyperbase (loại cơ sở dữ liệu tổ chức và liên kết cấu trúc dữ liệu thông qua hệ thống siêu liên kết)	MODEL_TRANSLATED	
+6d2_sense:c7a171f3d99f672d	lời gọi siêu giám sát / hypercall (lệnh gọi hệ thống do hệ điều hành khách gửi trực tiếp xuống trình ảo hóa hypervisor thay cho lệnh mô phỏng)	MODEL_TRANSLATED	
+6d2_sense:76b5cbfc61d8f263	siêu hội tụ trong ảo hóa (được triển khai và tích hợp ngay bên trong tầng trình quản lý máy ảo hypervisor)	MODEL_TRANSLATED	
+6d2_sense:52d9f08d6d36ca24	siêu tham số (các tham số cấu hình như tốc độ học do kỹ sư hoặc dịch vụ tinh chỉnh điều chỉnh qua từng đợt huấn luyện mô hình)	MODEL_TRANSLATED	
+6d2_sense:492c66f112f06f9a	siêu phẳng (ranh giới phân tách một không gian nhiều chiều thành hai không gian con, được máy vector hỗ trợ dùng để tách lớp dữ liệu)	MODEL_TRANSLATED	
+6d2_sense:543d9dbd73eb119d	Giao thức Truyền tải Siêu văn bản (phương thức giao tiếp chuẩn hóa giữa trình duyệt khách và máy chủ web)	MODEL_TRANSLATED	
+6d2_sense:b1b016dec14cf4d9	Giao thức HTTP trên nền TLS (giao thức truyền tải web HTTP được bọc mã hóa bảo mật qua lớp giao thức TLS)	MODEL_TRANSLATED	
+6d2_sense:77f073b0f17242f0	Giao thức HTTP Bảo mật / HTTPS (giao thức HTTP được truyền tải an toàn trên nền mã hóa TLS)	MODEL_TRANSLATED	
+6d2_sense:631446c8d91a462a	trình quản lý máy ảo / hypervisor (lớp phần mềm phân chia tài nguyên CPU, RAM, mạng và lưu trữ máy chủ vật lý để tạo nhiều máy ảo)	MODEL_TRANSLATED	
+6d2_sense:c66cbeebc6fb64b9	trình ảo hóa phần cứng / hypervisor (thành phần quản lý các hệ điều hành khách trên máy chủ và điều phối luồng lệnh tới phần cứng vật lý)	MODEL_TRANSLATED	
+6d2_sense:fe5605bbcb090373	hệ thống ảo hóa máy chủ / hypervisor (chương trình cơ sở hoặc phần mềm cung cấp môi trường máy ảo vận hành trực tiếp trên phần cứng nền)	MODEL_TRANSLATED	
+6d2_sense:9408c73a6e5cf8b4	bản vá mã độc ngụy trang / hypocrite commit (bản gửi cập nhật mã nguồn có vẻ vô hại nhưng cố ý cài cắm lỗ hổng bảo mật vào phần mềm)	MODEL_TRANSLATED	
+6d2_sense:f6c644256e7a9337	giả thuyết đối Ha (phát biểu mà chuyên viên phân tích chấp nhận là đúng, ví dụ chuỗi không ngẫu nhiên, khi giả thuyết không bị bác bỏ)	MODEL_TRANSLATED	
+6d2_sense:f37f0c6ea31bae9e	giả thuyết không H0 (phát biểu về trạng thái mặc định giả định rằng chuỗi quan sát có tính ngẫu nhiên để làm chuẩn kiểm định thống kê)	MODEL_TRANSLATED	
+6d2_sense:b3947c371badf33d	định danh và xác thực (quá trình thiết lập và kiểm chứng danh tính của một thực thể khi tương tác với hệ thống)	MODEL_TRANSLATED	
+6d2_sense:4c68c2b84cd43e3a	độc lập và phân phối đồng nhất (chữ viết tắt chỉ các biến ngẫu nhiên độc lập có cùng phân phối xác suất)	MODEL_TRANSLATED	
+6d2_sense:63518be99c30684f	nhập/xuất dữ liệu / I/O (thuật ngữ chung chỉ thiết bị dùng để giao tiếp với máy tính cũng như luồng dữ liệu truyền nhận)	MODEL_TRANSLATED	
+6d2_sense:49d517708bb56c61	chuyển đổi số nguyên sang chuỗi byte / I2BS (thủ tục thuật toán chuyển đổi giá trị số nguyên thành biểu diễn chuỗi byte nhị phân)	MODEL_TRANSLATED	
+6d2_sense:ac5bd4f9e8463560	xác thực định danh / IA (quá trình xác lập và kiểm chứng danh tính thực thể tương tác với hệ thống thông tin)	MODEL_TRANSLATED	
+6d2_sense:1a9a8fcc948c3559	hạ tầng dưới dạng mã / IaC (quy trình quản lý và cấp phát hạ tầng CNTT bằng tệp cấu hình máy đọc được thay vì thao tác thủ công)	MODEL_TRANSLATED	
+6d2_sense:7a401c82ad7ca63a	mức bảo đảm danh tính / IAL (phân cấp thể hiện mức độ tin cậy rằng danh tính người đăng ký khai báo đúng là danh tính thật)	MODEL_TRANSLATED	
+6d2_sense:fb5168f8c5ae50d6	Tổ chức Quản lý Số liệu Internet IANA (đơn vị trực thuộc ICANN phụ trách ghi nhận và cấp phát tên miền, địa chỉ IP và số hiệu giao thức Internet)	MODEL_TRANSLATED	
+6d2_sense:fa37613a409aad98	giấy phép vận hành tạm thời / IATO (chứng nhận tạm thời cấp cho đơn vị phát hành thẻ định danh chưa đáp ứng đầy đủ tiêu chuẩn dịch vụ)	MODEL_TRANSLATED	
+6d2_sense:43e1002379fa4721	giao thức định tuyến nội bộ iBGP (phương thức vận hành BGP dùng để trao đổi thông tin định tuyến bên trong cùng một hệ tự trị AS)	MODEL_TRANSLATED	
+6d2_sense:634b27a2454d2a07	cộng đồng tình báo / IC (thuật ngữ chỉ liên minh các cơ quan tình báo quốc gia như CIA, NSA, DIA và các đơn vị thu thập tin tức chuyên trách)	MODEL_TRANSLATED	
+6d2_sense:fb77d660643d0ef0	Tổ chức Quản lý Tên miền và Số liệu Quốc tế ICANN (tổ chức phi lợi nhuận quốc tế duy trì hệ thống tên miền và hồ sơ địa chỉ IP toàn cầu)	MODEL_TRANSLATED	
+6d2_sense:cfa6a0fadd28bbe9	mã định danh thẻ SIM / ICCID (mã nhận dạng duy nhất và không thay đổi được lưu trữ bên trong vi mạch thẻ SIM)	MODEL_TRANSLATED	
+6d2_sense:040f65f7edd576b2	khung kết nối tương tác ICE (giao thức được WebRTC sử dụng để hai thiết bị ngang hàng tìm đường kết nối xuyên qua lớp biên dịch địa chỉ NAT)	MODEL_TRANSLATED	
+6d2_sense:16313016d082db11	hệ thống điều khiển công nghiệp / ICS (hệ thống thông tin dùng để giám sát và điều khiển các quy trình công nghiệp như sản xuất, phân phối)	MODEL_TRANSLATED	
+6d2_sense:798b32c021d73f3c	công nghệ thông tin và truyền thông / ICT (lĩnh vực bao quát việc thu thập, lưu trữ, xử lý, bảo mật và trao đổi dữ liệu, thông tin số)	MODEL_TRANSLATED	
+6d2_sense:30d88b2ef0423c9d	giá trị kiểm tra toàn vẹn / ICV (chuỗi cố định gắn trước bản rõ trong thuật toán bọc khóa xác thực để kiểm tra tính toàn vẹn khi giải mã)	MODEL_TRANSLATED	
+6d2_sense:1d0ea97e7ce8be85	định danh cá nhân / ID (tập hợp các đặc điểm vật lý và hành vi giúp nhận diện duy nhất một cá nhân)	MODEL_TRANSLATED	
+6d2_sense:dbb5ff35627eb2ac	môi trường phát triển tích hợp / IDE (ứng dụng cung cấp đầy đủ công cụ cho lập trình viên gồm trình soạn mã, công cụ dựng và trình gỡ lỗi)	MODEL_TRANSLATED	
+6d2_sense:3855bdc41a7e9536	cáp dữ liệu ổ đĩa IDE (loại cáp dẹt song song 40 chân dùng kết nối giữa máy tính cá nhân và thiết bị lưu trữ)	MODEL_TRANSLATED	
+6d2_sense:9dc7765a6bb30035	chuỗi bit ngẫu nhiên lý tưởng (chuỗi nhị phân có từng bit không thể đoán trước, không thiên lệch và độc lập hoàn toàn với các bit khác)	MODEL_TRANSLATED	
+6d2_sense:cc3881303a493884	tính lũy đẳng / idempotence (tính chất của một phép toán luôn cho kết quả giống hệt nhau dù thực thi lặp lại nhiều lần với cùng tham số)	MODEL_TRANSLATED	
+6d2_sense:964a46b64af8a03b	tính bất biến khi lặp lại / tính lũy đẳng (đặc tính của một hành động mà việc thực hiện lặp lại nhiều lần không tạo thêm tác động mới lên kết quả)	MODEL_TRANSLATED	
+6d2_sense:4df6ee41cfdb5a49	có tính lũy đẳng (chỉ hàm hoặc thao tác mà việc gọi lại nhiều lần trên cùng đối tượng không gây thay đổi thêm sau lần đầu)	MODEL_TRANSLATED	
+6d2_sense:ac85dccb2e7e417b	phương thức HTTP lũy đẳng (phương thức như GET, PUT, DELETE cho hiệu ứng máy chủ giống nhau dù gửi một hay nhiều yêu cầu y hệt)	MODEL_TRANSLATED	
+6d2_sense:75ab7a48340cc47d	công nghệ mạng di động iDEN (công nghệ truyền thông di động độc quyền của Motorola kết hợp điện thoại số và bộ đàm hai chiều)	MODEL_TRANSLATED	
+6d2_sense:2aac9801578ed099	nhận dạng và xác thực (quy trình thiết lập và xác minh danh tính của thực thể đang tương tác với hệ thống)	MODEL_TRANSLATED	
+6d2_sense:ca5cfec88c2f390e	tên định danh / identifier (chuỗi ký tự trong mã nguồn dùng để đặt tên cho biến, hàm hoặc thuộc tính, phân biệt với dữ liệu chuỗi)	MODEL_TRANSLATED	
+6d2_sense:6e08f28573cd7da3	chuỗi bit định danh (chuỗi nhị phân biểu thị mã nhận dạng gắn với một thực thể trong hệ thống)	MODEL_TRANSLATED	
+6d2_sense:b97221024a5ed83b	mã định danh thực thể (chức năng CSF) (chuỗi bit biểu thị mã nhận dạng gắn với một thực thể trong khung an ninh mạng)	MODEL_TRANSLATED	
+6d2_sense:4951ba428a81c70d	chức năng Nhận diện rủi ro quyền riêng tư Identify-P (xây dựng năng lực thấu hiểu tổ chức để quản lý rủi ro riêng tư phát sinh từ xử lý dữ liệu)	MODEL_TRANSLATED	
+6d2_sense:f7e6293741c43245	danh tính / nhân dạng (tập hợp đặc trưng vật lý và hành vi dùng để nhận biết duy nhất một cá nhân)	MODEL_TRANSLATED	
+6d2_sense:c2c600daf6072382	quản lý danh tính và truy cập / IAM (hệ thống quản trị định danh, phân quyền vai trò và quyền truy cập của từng người dùng trong mạng doanh nghiệp)	MODEL_TRANSLATED	
+6d2_sense:bfa49d8adf095ed4	mức độ bảo đảm danh tính (thang đánh giá mức độ tin cậy rằng danh tính người dùng khai báo chính là danh tính thực sự)	MODEL_TRANSLATED	
+6d2_sense:ae7229801f6cfa44	hệ thống quản lý danh tính (một hoặc nhiều hệ thống đảm nhiệm quy trình kiểm chứng danh tính, đăng ký và cấp phát chứng thư số)	MODEL_TRANSLATED	
+6d2_sense:db94cd6f1987f234	nhà cung cấp danh tính / IdP (đơn vị quản lý thông tin đăng nhập và thực hiện xác thực người dùng thay mặt cho các hệ thống liên kết)	MODEL_TRANSLATED	
+6d2_sense:5d5defc0831ae456	bên cung cấp danh tính trong giao dịch liên kết (bên tạo khẳng định xác thực cho thuê bao và truyền tới bên tin cậy RP)	MODEL_TRANSLATED	
+6d2_sense:408064e263291f8a	thực thể cung cấp dịch vụ định danh (hệ thống tạo, duy trì thông tin định danh chủ thể và cung cấp dịch vụ xác thực cho ứng dụng trong mạng phân tán)	MODEL_TRANSLATED	
+6d2_sense:6b90525943f5df67	phân giải danh tính (quy trình thu thập thông tin để phân biệt duy nhất một cá nhân trong tập dân số mà đơn vị cung cấp phục vụ)	MODEL_TRANSLATED	
+6d2_sense:6f0243e90d30e521	nhà cung cấp dịch vụ định danh (thực thể tin cậy chịu trách nhiệm đăng ký trình xác thực và cấp phát chứng thư điện tử cho thuê bao)	MODEL_TRANSLATED	
+6d2_sense:d3418e3a35e20b00	xác minh danh tính (sự khẳng định thông qua bằng chứng khách quan rằng các yêu cầu xác thực danh tính đã được đáp ứng)	MODEL_TRANSLATED	
+6d2_sense:9e7dceda0c6ea862	quản lý định danh, chứng thư và truy cập / ICAM (tổng hợp quy trình và công nghệ tạo danh tính số tin cậy, gắn chứng thư và cấp quyền truy cập tài nguyên)	MODEL_TRANSLATED	
+6d2_sense:5cf9fbe2ee4c283a	lối viết đặc trưng ngôn ngữ lập trình (cấu trúc hoặc cách diễn đạt lập trình mang nét đặc thù quen thuộc của một ngôn ngữ nhất định)	MODEL_TRANSLATED	
+6d2_sense:8cc8833d77f0a245	ngôn ngữ mô tả giao diện / IDL (ngôn ngữ trung lập dùng để đặc tả giao diện đối tượng độc lập với ngôn ngữ lập trình cụ thể)	MODEL_TRANSLATED	
+6d2_sense:98a2509d03c47b52	hệ thống phát hiện xâm nhập / IDS (phần mềm giám sát tìm kiếm hoạt động khả nghi trên mạng hoặc hệ thống để cảnh báo quản trị viên)	MODEL_TRANSLATED	
+6d2_sense:b74dffd7ffa00774	thiết bị điện tử thông minh / IED (thiết bị tích hợp vi xử lý có khả năng nhận hoặc gửi dữ liệu điều khiển như rơ-le số, công tơ điện tử)	MODEL_TRANSLATED	
+6d2_sense:16cc1b499cbc8186	Lực lượng Đặc nhiệm Kỹ thuật Internet IETF (tổ chức tình nguyện quốc tế soạn thảo các đặc tả kỹ thuật cốt lõi cho bộ giao thức TCP/IP và Internet)	MODEL_TRANSLATED	
+6d2_sense:b3342a181ece727f	tổ chức tiêu chuẩn Internet IETF (cơ quan tiêu chuẩn hàng đầu phát triển các chuẩn kỹ thuật mở cho mạng Internet)	MODEL_TRANSLATED	
+6d2_sense:ad5c1e88008de1a5	chỉ thị tiền xử lý ifdef (cấu trúc trong mã nguồn cho phép biên dịch phần mã nhất định chỉ khi tên định danh tương ứng đã được định nghĩa)	MODEL_TRANSLATED	
+6d2_sense:4750988689895167	[Cần rà soát nguồn] Định nghĩa hàm gamma không đầy đủ "igamc" chỉ dẫn chiếu nội bộ tài liệu NIST ("defined in Section 5.5.3") thiếu giải thích độc lập	HUMAN_REVIEW_REQUIRED	incomplete_section_reference
+6d2_sense:f5ea947c59c95890	biểu thức hàm gọi tức thì / IIFE (mẫu lập trình JavaScript trong đó hàm được thực thi ngay tại thời điểm vừa định nghĩa)	MODEL_TRANSLATED	
+6d2_sense:148aedfa76b1aa32	tin nhắn tức thời / IM (dịch vụ trao đổi tin nhắn văn bản theo thời gian thực với người khác qua mạng Internet)	MODEL_TRANSLATED	
+6d2_sense:951424de47543876	bản sao ảnh cơ sở dữ liệu (bản sao lưu cơ sở dữ liệu dùng kết hợp với nhật ký thay đổi để phục hồi sau sự cố phần cứng)	MODEL_TRANSLATED	
+6d2_sense:8959a0533a2b92a9	mã băm định danh ảnh container / Image Digest (mã băm SHA-256 bất biến giúp nhận diện duy nhất nội dung chính xác của một image container)	MODEL_TRANSLATED	
+6d2_sense:3003e52d9ea3103b	biểu đồ phân bố sắc độ ảnh (biểu đồ cột thể hiện trực quan sự phân bố các mức sáng tối và tông màu trong ảnh số)	MODEL_TRANSLATED	
+6d2_sense:ca5cd52da59123a4	nhận dạng hình ảnh (quy trình phân loại đối tượng, mẫu hình hoặc khái niệm xuất hiện bên trong một bức ảnh)	MODEL_TRANSLATED	
+6d2_sense:669f892b5a1f87da	giao thức truy cập thư điện tử IMAP (giao thức nhận và quản lý thư trên máy chủ cho phép đồng bộ thư mục và kết nối nhiều thiết bị)	MODEL_TRANSLATED	
+6d2_sense:7778da014a7ee6af	giao thức IMAP (phương thức giao tiếp dùng để đọc thư điện tử đang lưu trữ trên máy chủ từ xa)	MODEL_TRANSLATED	
+6d2_sense:3c8658880ed3896b	tập dữ liệu mất cân bằng lớp (tập dữ liệu phân loại có sự chênh lệch lớn về số lượng mẫu giữa các lớp nhãn)	MODEL_TRANSLATED	
+6d2_sense:386fffe19e549ea6	mã nhận dạng thiết bị di động quốc tế / IMEI (dãy số định danh duy nhất được lập trình cố định vào các máy điện thoại GSM và UMTS)	MODEL_TRANSLATED	
+6d2_sense:ab820c6711ed42de	thời gian thực tức thì (chỉ hệ thống xử lý và truyền dữ liệu gần như ngay lập tức với độ trễ không đáng kể ở mức mili-giây)	MODEL_TRANSLATED	
+6d2_sense:3e2975af1d995b9d	mức độ tác động rủi ro (mức thiệt hại tiềm ẩn tồi tệ nhất nếu tính bảo mật, toàn vẹn hay sẵn sàng bị xâm phạm, xếp loại thấp/trung bình/cao)	MODEL_TRANSLATED	
+6d2_sense:db2f6d8ffe23832a	giá trị mức độ tác động (mức đánh giá hậu quả nghiêm trọng nhất có thể phát sinh khi an toàn thông tin bị xâm phạm)	MODEL_TRANSLATED	
+6d2_sense:8d02136326023f3a	thiên kiến ngầm (việc tự động liên tưởng hoặc suy đoán theo khuôn mẫu ký ức có thể làm lệch cách thu thập dữ liệu và thiết kế AI)	MODEL_TRANSLATED	
+6d2_sense:598c32e2b1b07cd6	điền khuyết giá trị thiếu (kỹ thuật thay thế hoặc ước lượng các giá trị dữ liệu bị thiếu trong tập dữ liệu huấn luyện)	MODEL_TRANSLATED	
+6d2_sense:35217f16079b97ba	mã nhận dạng thuê bao di động quốc tế / IMSI (dãy số định danh duy nhất gắn với từng thuê bao điện thoại di động mạng GSM)	MODEL_TRANSLATED	
+6d2_sense:1a7082d146bea1fa	trong mô phỏng máy tính / in silico (được thực hiện trên môi trường mô phỏng máy tính hoặc thực tại ảo thay vì thí nghiệm sinh học thật)	MODEL_TRANSLATED	
+6d2_sense:4af16167de7fde1d	học theo ngữ cảnh / in-context learning (kỹ thuật cung cấp vài ví dụ minh họa ngay trong câu nhắc để mô hình ngôn ngữ lớn suy luận tác vụ)	MODEL_TRANSLATED	
+6d2_sense:9f44f2b1d1916e21	thiên kiến nội nhóm (sự thiên vị dành cho nhóm người quen thuộc như bạn bè hay đồng nghiệp khi chọn mẫu kiểm thử hoặc gán nhãn dữ liệu)	MODEL_TRANSLATED	
+6d2_sense:9e12ab3e73faaf33	điều kiện kiểm tra thuộc tập hợp (điều kiện rẽ nhánh trong cây quyết định kiểm tra sự hiện diện của một giá trị trong tập các mục)	MODEL_TRANSLATED	
+6d2_sense:8c6b4b189ea8eaa6	truyền trong băng / cùng kênh chính (được gửi qua chính kênh hoặc đường truyền dữ liệu chính giữa các bên hay thiết bị)	MODEL_TRANSLATED	
+6d2_sense:9f56f39af09b488c	câu lệnh bí truyền / thủ tục đặc dị (lệnh hoặc quy trình lập trình mang tính bí hiểm, khó hiểu đối với người ngoài cuộc)	MODEL_TRANSLATED	
+6d2_sense:0cc62c5840307174	cơ chế khuyến khích trong mạng chuỗi khối (phương thức trao thưởng cho người dùng mạng blockchain khi hoàn thành hoạt động như tạo khối hợp lệ)	MODEL_TRANSLATED	
+6d2_sense:1d7f23cc70c45453	xử lý sự cố an ninh (quá trình ứng phó và giảm thiểu tác động từ các hành vi vi phạm chính sách và quy chuẩn bảo mật)	MODEL_TRANSLATED	
+6d2_sense:d28464a8635bce21	ứng phó sự cố an toàn thông tin (quá trình xử lý, ngăn chặn và khắc phục các sự cố vi phạm chính sách bảo mật hệ thống)	MODEL_TRANSLATED	
+6d2_sense:7af9ca613a4bf394	kế hoạch ứng phó sự cố (tài liệu quy định sẵn quy trình phát hiện, phản ứng và hạn chế hậu quả từ các cuộc tấn công mạng ác ý)	MODEL_TRANSLATED	
+6d2_sense:10f8ceb17ed931cc	chỉ thị nhúng mã nguồn từ tệp khác / include (dùng chỉ thị tiền xử lý cho phép nạp và sử dụng mã nguồn từ một tệp khác)	MODEL_TRANSLATED	
+6d2_sense:2f24969f50aab318	tính không tương thích giữa các chỉ số công bằng (nguyên lý cho thấy nhiều tiêu chí công bằng khác nhau không thể thỏa mãn đồng thời trong mọi bài toán AI)	MODEL_TRANSLATED	
+6d2_sense:172c2af2fc181280	[Cần rà soát nguồn] Định nghĩa hàm gamma không đầy đủ chỉ dẫn chiếu nội bộ tài liệu NIST ("defined in Section 5.5.3") thiếu giải thích độc lập	HUMAN_REVIEW_REQUIRED	incomplete_section_reference
+6d2_sense:5ef4ffe8d8ce34c0	độc lập và phân phối đồng nhất (tính chất của dãy biến ngẫu nhiên có cùng phân phối xác suất và hoàn toàn độc lập lẫn nhau)	MODEL_TRANSLATED	
+6d2_sense:7e1b0c041d0d838a	dữ liệu độc lập và phân phối đồng nhất (dữ liệu rút từ một phân phối không đổi trong đó mỗi giá trị lấy mẫu không phụ thuộc các giá trị trước)	MODEL_TRANSLATED	
+6d2_sense:0f77cb292272c510	cơ sở dữ liệu trình duyệt IndexedDB (API web giao dịch hướng đối tượng JavaScript cho phép lưu trữ và lập chỉ mục dữ liệu lớn ngay trên trình duyệt)	MODEL_TRANSLATED	
+6d2_sense:90acde06b88c90f8	dấu hiệu nhận biết xâm phạm / IoC (các bằng chứng hoặc dấu vết kỹ thuật cho thấy hệ thống sắp bị tấn công, đang bị tấn công hoặc đã bị xâm nhập)	MODEL_TRANSLATED	
+6d2_sense:961c089b7875f29d	công bằng ở mức độ cá nhân (tiêu chí công bằng kiểm tra xem các cá nhân có đặc điểm tương đồng nhau có nhận được kết quả phân loại giống nhau hay không)	MODEL_TRANSLATED	
+6d2_sense:c1b4ce5e1da64366	Internet vạn vật công nghiệp / IIoT (mạng lưới cảm biến, máy móc và thiết bị kết nối Internet phục vụ vận hành và sản xuất công nghiệp)	MODEL_TRANSLATED	
+6d2_sense:98a8406207f1c9f4	công nghiệp tự động hóa (hoạt động sản xuất hàng hóa vật chất quy mô lớn bằng hệ thống máy móc và điều khiển tự động)	MODEL_TRANSLATED	
+6d2_sense:750f0712734a4388	suy luận mô hình / inference (quá trình áp dụng mô hình học máy đã huấn luyện lên dữ liệu chưa gán nhãn để đưa ra dự đoán)	MODEL_TRANSLATED	
+6d2_sense:0a4d537d03b3a295	đường đi suy luận trong cây quyết định (lộ trình một mẫu dữ liệu đi từ nút gốc qua các điều kiện rẽ nhánh đến nút lá kết quả)	MODEL_TRANSLATED	
+6d2_sense:0db8f2e0c96a8bff	thỏa thuận trao đổi thông tin (văn bản quy định yêu cầu bảo vệ và trách nhiệm khi trao đổi dữ liệu ra ngoài ranh giới cấp phép của hệ thống)	MODEL_TRANSLATED	
+6d2_sense:60d3689bb4c9bc54	độ lợi thông tin (mức chênh lệch giữa entropy của nút cha và tổng có trọng số entropy của các nút con trong rừng cây quyết định)	MODEL_TRANSLATED	
+6d2_sense:982d1670c19fc5b1	tính toàn vẹn của thông tin (độ chính xác, nhất quán và tin cậy của dữ liệu và quy trình hệ thống, đặc biệt trước nguy cơ hỏng dữ liệu)	MODEL_TRANSLATED	
+6d2_sense:4af1a40ca56ec0e5	chủ sở hữu thông tin (cá nhân có thẩm quyền pháp lý hoặc vận hành đối với thông tin chỉ định và chịu trách nhiệm đặt ra kiểm soát bảo vệ)	MODEL_TRANSLATED	
+6d2_sense:1b3c417309fec1b4	bảng thông tin trực quan dự án (bảng thông báo thực địa trong phát triển phần mềm Agile giúp hiển thị tức thời tiến độ hiện tại của sản phẩm)	MODEL_TRANSLATED	
+6d2_sense:40f3d0d27d67a75c	truy xuất thông tin (khoa học tìm kiếm dữ liệu bên trong tài liệu, siêu dữ liệu, cơ sở dữ liệu độc lập hoặc mạng siêu văn bản)	MODEL_TRANSLATED	
+6d2_sense:3ae0d8fc2a1391c8	giám sát liên tục an toàn thông tin (việc áp dụng quy trình tự động nhằm bảo đảm biện pháp bảo mật không bị vô hiệu hóa và theo dõi hành vi lạm dụng)	MODEL_TRANSLATED	
+6d2_sense:6ca6ae6d2c32cd8e	[Cần rà soát nguồn] Mục từ chỉ chứa ghi chú phụ về cách gọi chức danh liên bang ("Note: Organizations subordinate to federal agencies...") của "information security officer" mà thiếu định nghĩa chính	HUMAN_REVIEW_REQUIRED	note_only_no_definition
+6d2_sense:3b819e8e7cf50ece	kế hoạch chương trình an toàn thông tin (tài liệu chính thức tổng hợp yêu cầu bảo mật toàn tổ chức cùng các biện pháp kiểm soát quản trị hiện có và dự kiến)	MODEL_TRANSLATED	
+6d2_sense:3be493137d40e6e8	rủi ro an toàn thông tin (nguy cơ tổn hại đến hoạt động, tài sản và uy tín tổ chức do thông tin hoặc hệ thống bị truy cập, tiết lộ hay phá hoại trái phép)	MODEL_TRANSLATED	
+6d2_sense:560fecbe06241b36	Tổ chức Chia sẻ và Phân tích Thông tin / ISAO (đơn vị công hoặc tư được lập để thu thập, phân tích dữ liệu an ninh mạng nhằm bảo đảm tính sẵn sàng và toàn vẹn)	MODEL_TRANSLATED	
+6d2_sense:89d73d33584491d1	cán bộ quản trị thông tin / information steward (viên chức được giao quyền thiết lập các biện pháp kiểm soát quá trình tạo lập, thu thập, xử lý và hủy bỏ dữ liệu)	MODEL_TRANSLATED	
+6d2_sense:ad8ea673054e5c13	quản trị viên hệ thống thông tin (cá nhân triển khai cấu hình nền an toàn đã duyệt và thực hiện giám sát cấu hình cho sản phẩm CNTT)	MODEL_TRANSLATED	
+6d2_sense:c9990750e1974e64	ranh giới hệ thống thông tin (toàn bộ thành phần của hệ thống thông tin được cấp phép vận hành, loại trừ các hệ thống độc lập kết nối bên ngoài)	MODEL_TRANSLATED	
+6d2_sense:0254cd6890a78d81	thành phần hệ thống thông tin (các cấu phần thuộc phạm vi cấp phép vận hành của một hệ thống thông tin, tách biệt với hệ thống được cấp phép riêng)	MODEL_TRANSLATED	
+6d2_sense:f555db0c8c46e19f	kế hoạch dự phòng hệ thống thông tin (chính sách và quy trình duy trì hoặc khôi phục hoạt động nghiệp vụ và máy tính khi xảy ra sự cố, thiên tai)	MODEL_TRANSLATED	
+6d2_sense:2fbbc51db01968a4	cán bộ an toàn hệ thống thông tin / ISSO (cá nhân được phân công trách nhiệm duy trì trạng thái bảo mật vận hành chuẩn mực cho hệ thống hoặc chương trình)	MODEL_TRANSLATED	
+6d2_sense:a14620e958916d11	kế hoạch bảo mật hệ thống thông tin (tài liệu chính thức trình bày tổng quan yêu cầu bảo vệ và các kiểm soát an ninh đã hoặc sẽ triển khai cho hệ thống)	MODEL_TRANSLATED	
+6d2_sense:c6037865d24653ba	người sử dụng hệ thống thông tin tham chiếu OLIR (cá nhân, nhóm hoặc tổ chức truy cập hay sử dụng dữ liệu tham chiếu trực tuyến OLIR)	MODEL_TRANSLATED	
+6d2_sense:408cdcaf594135fe	rủi ro an ninh liên quan tới hệ thống thông tin (mức độ đe dọa tiềm ẩn tính theo tác động bất lợi và xác suất xảy ra của một sự cố đối với thực thể)	MODEL_TRANSLATED	
+6d2_sense:d08b0f8b1ad4ba46	an ninh hệ thống thông tin (việc bảo vệ hệ thống thông tin trước truy cập trái phép, sửa đổi dữ liệu hay từ chối dịch vụ trong lưu trữ và truyền tải)	MODEL_TRANSLATED	
+6d2_sense:7530b2e91318789b	sản phẩm công nghệ thông tin (tài sản CNTT rời rạc có thể định danh đóng vai trò khối xây dựng hệ thống, gồm phần cứng, phần mềm và chương trình cơ sở)	MODEL_TRANSLATED	
+6d2_sense:4eaeafba845f79e1	nhãn thông tin sản phẩm (nhãn cung cấp thông số thuộc tính của sản phẩm dạng bảng, biểu tượng hoặc văn bản mà không chấm điểm xếp hạng)	MODEL_TRANSLATED	
+6d2_sense:b96c871f2b9b574d	nhà phát triển tài liệu tham chiếu thông tin (cá nhân hoặc tổ chức xây dựng bộ tham chiếu OLIR và đệ trình lên Chương trình OLIR Quốc gia)	MODEL_TRANSLATED	
+6d2_sense:02a923ced8b00098	Tài liệu Tham chiếu Thông tin / Informative References (các mục cụ thể trong chuẩn mực và hướng dẫn ngành minh họa cách đạt mục tiêu của Khung An ninh mạng NIST)	MODEL_TRANSLATED	
+6d2_sense:321e96c821800c1c	an toàn thông tin / INFOSEC (việc bảo vệ thông tin và hệ thống trước xâm nhập, tiết lộ hay phá hoại trái phép nhằm bảo đảm tính bí mật, toàn vẹn, sẵn sàng)	MODEL_TRANSLATED	
+6d2_sense:209d2851e7b61c4a	tài nguyên điều phối lưu lượng vào Ingress (tập quy tắc và bộ điều khiển web giúp định tuyến lưu lượng Internet từ ngoài vào cụm container Kubernetes)	MODEL_TRANSLATED	
+6d2_sense:c3c55b29517e5bbc	tính kế thừa / Inheritance (tính năng cốt lõi của lập trình hướng đối tượng cho phép lớp con kế thừa và mở rộng thuộc tính, phương thức từ lớp cha)	MODEL_TRANSLATED	
+6d2_sense:fbb60f89e0a7bc1b	kế thừa biện pháp kiểm soát bảo mật (cơ chế một hệ thống thừa hưởng khả năng bảo vệ từ các kiểm soát bảo mật do đơn vị khác vận hành và kiểm định)	MODEL_TRANSLATED	
+6d2_sense:067e95fc35a2aa11	vector khởi tạo / IV (chuỗi giá trị ban đầu được dùng để xác định điểm xuất phát cho một quy trình mật mã)	MODEL_TRANSLATED	
+6d2_sense:1d6802f9b1c8e1fb	tiêm mã / chèn mã (đưa đoạn mã lạ vào chương trình đang chạy hoặc vùng nhớ của nó, thường thông qua lỗ hổng bảo mật)	MODEL_TRANSLATED	
+6d2_sense:a54c31958f24c745	vùng tràn mực hiển thị / Ink overflow (phần hiệu ứng thị giác như đổ bóng, viền ngoài vượt khỏi khung viền phần tử CSS mà không làm thay đổi bố cục trang)	MODEL_TRANSLATED	
+6d2_sense:283f3711823d9347	nội dung cấp nội tuyến / Inline-level content (trong CSS: phần tử chữ, ảnh nhúng tham gia bố cục theo dòng và xếp hàng ngang hoặc dọc trong hộp dòng)	MODEL_TRANSLATED	
+6d2_sense:4dce19e584431dad	mô hình mã nguồn mở nội bộ / InnerSource (việc áp dụng phương pháp và văn hóa phát triển mã nguồn mở vào các dự án phần mềm độc quyền trong doanh nghiệp)	MODEL_TRANSLATED	
+6d2_sense:09d2addcf20f2581	bộ tạo nạp dữ liệu đầu vào (cơ chế chuẩn bị và nạp luồng dữ liệu huấn luyện vào bên trong mạng nơ-ron)	MODEL_TRANSLATED	
+6d2_sense:2f4bee5ac6f9847f	lớp đầu vào (lớp đầu tiên của mạng nơ-ron nắm giữ vector đặc trưng để cấp dữ liệu cho quá trình huấn luyện hoặc suy luận)	MODEL_TRANSLATED	
+6d2_sense:a6937bc903619b11	bộ gõ phương thức nhập / IME (chương trình cung cấp giao diện nhập chữ tượng hình, chữ số hay nhận dạng chữ viết tay trên bàn phím và màn hình)	MODEL_TRANSLATED	
+6d2_sense:83ff978186c25fd1	khối micrô rời dạng mô-đun (bộ phận micrô thiết kế dạng mô-đun có thể tháo lắp khỏi ống nghe điện thoại mà không cần tháo vỏ)	MODEL_TRANSLATED	
+6d2_sense:9adce37fa9c873ba	thuộc tính định vị lề nội bộ CSS / Inset properties (các thuộc tính top, left, bottom, right và dạng logic trong CSS giúp xác định độ lệch của phần tử định vị)	MODEL_TRANSLATED	
+6d2_sense:4687859ba87be024	lược đồ gắn nhãn IOB (phương pháp gán nhãn vị trí bắt đầu, bên trong và bên ngoài thường dùng trong nhận diện thực thể tên riêng NLP)	MODEL_TRANSLATED	
+6d2_sense:57d2233e365ef78c	trình kiểm tra / công cụ thanh tra mã (công cụ phần mềm dùng để rà soát trạng thái đối tượng, DOM hoặc cấu trúc dữ liệu khi phát triển)	MODEL_TRANSLATED	
+6d2_sense:faa5973455924b1c	cài đặt phần mềm (chép phần mềm vào bộ nhớ lưu trữ cố định của thiết bị, giải nén và cấu hình ban đầu để sẵn sàng chạy)	MODEL_TRANSLATED	
+6d2_sense:acf2697b2f4e9c6d	thực thể / thể hiện đối tượng (đối tượng cụ thể được khởi tạo ra từ một hàm khởi tạo constructor trong lập trình)	MODEL_TRANSLATED	
+6d2_sense:6376e7c37fb51835	mẫu dữ liệu cụ thể (một bản ghi hoặc ví dụ đơn lẻ được đưa vào tập dữ liệu huấn luyện trong học máy)	MODEL_TRANSLATED	
+6d2_sense:76f9fc7018e1a74c	phiên bản thực thi / thực thể hệ thống (một phiên bản cụ thể được khởi tạo vận hành như một thực thể cơ sở dữ liệu hay đối tượng lớp)	MODEL_TRANSLATED	
+6d2_sense:170bae3e0b538387	xử lý tức thì khi phát sinh (diễn ra ngay lập tức tại thời điểm sự kiện hoặc thực thể xuất hiện thay vì xếp vào hàng đợi xử lý sau)	MODEL_TRANSLATED	
+6d2_sense:b578049d8fbd62e8	tinh chỉnh theo chỉ dẫn / instruction tuning (hình thức tinh chỉnh mô hình AI tạo sinh trên loạt câu nhắc hướng dẫn để tăng khả năng làm theo lệnh zero-shot)	MODEL_TRANSLATED	
+6d2_sense:60e388b9a8b0d3d0	số sê-ri vi mạch thẻ SIM / ICCID (dãy số định danh duy nhất được ghi bên trong và thường in trên bề mặt thẻ SIM hoặc USIM)	MODEL_TRANSLATED	
+6d2_sense:a378b1a50d47c2ea	Mã Định danh Vi mạch Thẻ SIM (mã nhận diện duy nhất không thể thay đổi lưu trữ bên trong vi mạch thẻ SIM)	MODEL_TRANSLATED	
+6d2_sense:6874a74b3f929a3d	Mạng Tăng cường Kỹ thuật số Tích hợp iDEN (công nghệ vô tuyến di động độc quyền của Motorola kết hợp điện thoại di động số và bộ đàm)	MODEL_TRANSLATED	
+6d2_sense:3f0e52831347f8f6	tích hợp hệ thống (quá trình kết nối và phát triển hệ thống hợp nhất nhiều phân hệ để chúng giao tiếp và phối hợp nhịp nhàng)	MODEL_TRANSLATED	
+6d2_sense:ae3da9463b1f0800	tính toàn vẹn dữ liệu (việc bảo đảm dữ liệu mã hóa không bị cá nhân trái phép sửa đổi mà người dùng hợp lệ không phát hiện ra)	MODEL_TRANSLATED	
+6d2_sense:f468ac935fe936cd	xác thực tính toàn vẹn (quy trình kiểm chứng xem dữ liệu có bị thay đổi hay hỏng hóc so với bản gốc hay không)	MODEL_TRANSLATED	
+6d2_sense:058cc34c137faae0	giá trị kiểm tra toàn vẹn (chuỗi cố định gắn đầu bản rõ trong hàm mã hóa bọc khóa để kiểm chứng tính nguyên vẹn khi giải mã)	MODEL_TRANSLATED	
+6d2_sense:c3a4069cd671035b	bảo vệ tính toàn vẹn (quy trình bảo đảm dữ liệu không hề bị chỉnh sửa kể từ lúc mã xác thực cho dữ liệu đó được tạo ra)	MODEL_TRANSLATED	
+6d2_sense:56b89d7b7b37830e	thông minh / tự động cảm biến (có tích hợp năng lực tính toán tự kích hoạt dựa trên cảm nhận môi trường xung quanh)	MODEL_TRANSLATED	
+6d2_sense:29c2a518db417a05	hệ thống thông minh (hệ thống máy tính ứng dụng các kỹ thuật trí tuệ nhân tạo làm hạt nhân trong thiết kế hoặc vận hành)	MODEL_TRANSLATED	
+6d2_sense:2a83848d7c8d1931	giao tiếp liên tiến trình / IPC (cơ chế hệ điều hành cho phép các tiến trình trao đổi dữ liệu qua socket TCP/UDP, đường ống hoặc bộ nhớ dùng chung)	MODEL_TRANSLATED	
+6d2_sense:1b49561a1d1382db	độ đồng thuận giữa những người đánh giá (chỉ số đo mức độ nhất trí khi nhiều người cùng chấm điểm hay gán nhãn một tác vụ dữ liệu)	MODEL_TRANSLATED	
+6d2_sense:1c7c4e6f16925ee0	Chỉ số Tương tác tới Khung hình Kế tiếp INP (chỉ số Core Web Vitals đo độ phản hồi của trang web khi người dùng nhấp chuột hay chạm nút điều khiển)	MODEL_TRANSLATED	
+6d2_sense:b0369f147b9fce73	có tính tương tác (cho phép hoặc đòi hỏi sự tương tác qua lại trực tiếp với người dùng)	MODEL_TRANSLATED	
+6d2_sense:e93b8245efa0c5b5	liên đám mây / intercloud (hệ thống gồm nhiều hạ tầng điện toán đám mây khác nhau được kết nối liên thông với nhau)	MODEL_TRANSLATED	
+6d2_sense:c3548c7c40cd7841	giao diện chuẩn / Interface (trong lập trình hướng đối tượng: bản hợp đồng mô tả tập thuộc tính và phương thức mà một lớp phải cài đặt)	MODEL_TRANSLATED	
+6d2_sense:9f383560d1fdfb80	thiết bị giao tiếp đầu đọc thẻ (thiết bị điện tử kết nối thẻ vi mạch tích hợp cùng ứng dụng trên thẻ với phần mềm máy khách)	MODEL_TRANSLATED	
+6d2_sense:05f5b8ad9a2686a3	dịch máy qua ngôn ngữ trung gian (phương pháp kinh điển chuyển đổi ngôn ngữ nguồn thành biểu diễn trung lập trừu tượng interlingua trước khi dịch đích)	MODEL_TRANSLATED	
+6d2_sense:b429e822511986a4	Giao thức Cổng Biên Nội bộ iBGP (phương thức BGP dùng để trao đổi thông tin định tuyến giữa các bộ định tuyến trong cùng hệ tự trị)	MODEL_TRANSLATED	
+6d2_sense:c5ef64892cd030be	Số nhận dạng Thiết bị Di động Quốc tế / IMEI (mã số duy nhất được cài đặt cố định vào các thiết bị điện thoại mạng GSM và UMTS)	MODEL_TRANSLATED	
+6d2_sense:606036414a08b069	Số nhận dạng Thuê bao Di động Quốc tế / IMSI (mã số định danh duy nhất gắn với mọi người dùng mạng di động GSM)	MODEL_TRANSLATED	
+6d2_sense:cbdf192b061ec5cf	mạng Internet (hệ thống mạng liên kết toàn cầu giữa các mạng máy tính sử dụng bộ giao thức TCP/IP)	MODEL_TRANSLATED	
+6d2_sense:4b3b242c3ed049e6	giao thức Trao đổi Khóa Internet IKE (giao thức dùng để thương lượng, tạo lập và quản lý liên kết bảo mật cho chính nó và IPsec)	MODEL_TRANSLATED	
+6d2_sense:05b463b7443a0c15	Giao thức Truy cập Thư Internet IMAP (phương thức truyền thông chuẩn dùng để đọc và đồng bộ thư điện tử lưu trữ trên máy chủ từ xa)	MODEL_TRANSLATED	
+6d2_sense:8db96f167109a86f	Giao thức Internet IP (giao thức truyền thông chủ đạo trong bộ giao thức IETF quy định địa chỉ định tuyến gói tin qua ranh giới mạng)	MODEL_TRANSLATED	
+6d2_sense:05556561dee6a00b	Bảo mật Giao thức Internet IPsec (giao thức bảo mật tầng mạng OSI cung cấp cơ chế xác thực và mã hóa lưu lượng trên mạng IP)	MODEL_TRANSLATED	
+6d2_sense:c4cc2c178dc2c775	được kết nối mạng Internet (đã được liên kết hòa mạng vào một mạng máy tính hoặc mạng Internet)	MODEL_TRANSLATED	
+6d2_sense:eac50d05b7b30fc1	việc kết nối liên mạng (hành động nối máy tính hoặc thiết bị điện tử vào mạng máy tính, đặc biệt là Internet)	MODEL_TRANSLATED	
+6d2_sense:72d7d1c49197e500	nội suy chèn dữ liệu động / interpolate (trong quá trình xử lý dữ liệu: tự động lấy giá trị từ nguồn khác chèn trực tiếp vào luồng dữ liệu chính)	MODEL_TRANSLATED	
+6d2_sense:52145d78be4febad	khả năng diễn giải mô hình (khả năng giải thích và trình bày cơ sở suy luận của mô hình học máy một cách dễ hiểu cho con người)	MODEL_TRANSLATED	
+6d2_sense:352d4afc581dd92b	liên truy vấn (diễn ra hoặc áp dụng giữa nhiều truy vấn cơ sở dữ liệu khác nhau)	MODEL_TRANSLATED	
+6d2_sense:b85a6e258bb3deae	truy vấn / hỏi thông tin thiết bị (gửi yêu cầu truy vấn để thu thập dữ liệu hoặc trạng thái từ một hệ thống, thiết bị)	MODEL_TRANSLATED	
+6d2_sense:354932342314f18a	ngắt xử lý / gửi tín hiệu interrupt (báo hiệu cho bộ xử lý máy tính tạm dừng luồng hiện tại để xử lý một tình huống ngoại lệ)	MODEL_TRANSLATED	
+6d2_sense:2a5b525109d62a27	tỷ lệ giao trên hợp / IoU (tỷ số giữa diện tích phần giao và phần hợp của hai khung hình, dùng đo độ khớp trong bài toán phát hiện vật thể)	MODEL_TRANSLATED	
+6d2_sense:b76d3b749dafd07e	đan xen phức hợp (chỉ tài liệu hoặc thông tin kết nối, liên hệ chồng chéo với nhau theo cấu trúc phức tạp)	MODEL_TRANSLATED	
+6d2_sense:48c20d0243a9d59a	nội bộ một truy vấn (diễn ra hoặc được thực hiện song song bên trong phạm vi của duy nhất một câu truy vấn)	MODEL_TRANSLATED	
+6d2_sense:fde3903f9555c3f5	kích thước nội tại / intrinsic size (trong CSS: kích thước phần tử được tính thuần túy dựa trên nội dung mà không chịu ràng buộc từ khung chứa ngoài)	MODEL_TRANSLATED	
+6d2_sense:638bcc0b2cf00bcd	bất biến vòng lặp / điều kiện bất biến (điều kiện trong ngữ nghĩa chương trình có thể chứng minh luôn đúng xuyên suốt quá trình thực thi mã)	MODEL_TRANSLATED	
+6d2_sense:d393483b41ea6dba	đảo ngược điều khiển / IoC (nguyên lý kiến trúc phần mềm trong đó luồng điều khiển chuyển giao cho khung nền dùng chung thay vì mã nghiệp vụ tự gọi)	MODEL_TRANSLATED	
+6d2_sense:f695d5ef99580d29	gọi thực thi (kích hoạt cho một chương trình, hàm hoặc chương trình con bắt đầu chạy)	MODEL_TRANSLATED	
+6d2_sense:0030bfbda658cc42	nhập xuất dữ liệu / IO (thuật ngữ chung chỉ thiết bị giao tiếp vào ra với máy tính cùng toàn bộ dữ liệu trao đổi qua đó)	MODEL_TRANSLATED	
+6d2_sense:748f878d8bf8337e	Internet vạn vật / IoT (mạng lưới thiết bị gắn phần cứng, phần mềm và bộ truyền động có thể kết nối và trao đổi dữ liệu tự do)	MODEL_TRANSLATED	
+6d2_sense:b29763fe650f80ce	chỉ số giao trên hợp / IoU (tỷ lệ phần diện tích giao nhau trên tổng diện tích hợp giữa khung dự đoán và khung thực tế)	MODEL_TRANSLATED	
+6d2_sense:305db82c520d4589	giao thức mạng IP (giao thức chính trong bộ Internet IETF quy định thông tin địa chỉ để chuyển tiếp gói tin giữa các mạng)	MODEL_TRANSLATED	
+6d2_sense:97e25fa2cc136d70	Giao thức Nén Tải trọng IP / IPComp (giao thức mạng thực hiện nén không mất dữ liệu đối với phần tải trọng của gói tin IP)	MODEL_TRANSLATED	
+6d2_sense:b9521f4feb73c264	giao thức nén gói tin IPComp (giao thức dùng để nén không mất dữ liệu cho phần nội dung tải trọng của gói tin)	MODEL_TRANSLATED	
+6d2_sense:4b715b0512cbd3ab	hệ thống ngăn chặn xâm nhập / IPS (hệ thống bảo mật có khả năng phát hiện và chủ động chặn đứng hoạt động tấn công trước khi tới mục tiêu)	MODEL_TRANSLATED	
+6d2_sense:7c0ec471ec8998f7	bộ giao thức bảo mật IPsec (giao thức bảo mật tầng mạng OSI cung cấp xác thực và mã hóa toàn diện trên mạng IP)	MODEL_TRANSLATED	
+6d2_sense:8d7b792d705bfeb1	giao thức mạng IPv4 (phiên bản thứ tư và phổ biến đầu tiên của giao thức Internet dùng địa chỉ 32-bit trên mạng chuyển mạch gói)	MODEL_TRANSLATED	
+6d2_sense:7498627110900f6b	giao thức mạng IPv6 (phiên bản giao thức Internet hiện đại dần thay thế IPv4 nhờ không gian địa chỉ lớn vượt trội và cải tiến bảo mật)	MODEL_TRANSLATED	
+6d2_sense:399a262dd0c4711b	quan hệ tham chiếu thông tin IR (mối liên kết ánh xạ giữa phần tử tài liệu trọng tâm và phần tử tài liệu tham chiếu trong chuẩn OLIR)	MODEL_TRANSLATED	
+6d2_sense:47f405a6c57bd1bf	hệ thống trò chuyện trực tuyến IRC (giao thức trò chuyện văn bản mở qua TCP ra đời cuối thập niên 1980 cho phép nhắn tin theo kênh máy chủ)	MODEL_TRANSLATED	
+6d2_sense:3033d72047f49e84	chuẩn truyền dữ liệu hồng ngoại IrDA (tiêu chuẩn kết nối không dây tầm ngắn sử dụng tia sáng hồng ngoại để truyền dữ liệu)	MODEL_TRANSLATED	
+6d2_sense:1eca4f8edabdd9a8	kế hoạch ứng phó sự cố / IRP (tài liệu quy trình định sẵn nhằm phát hiện, ứng phó và giảm thiểu hậu quả tấn công mạng vào tổ chức)	MODEL_TRANSLATED	
+6d2_sense:825be3a1c6f27126	an toàn thông tin / IS (hoạt động bảo vệ thông tin và hệ thống trước xâm nhập hay phá hoại trái phép để giữ bí mật, toàn vẹn, sẵn sàng)	MODEL_TRANSLATED	
+6d2_sense:5017ca68fbd7c40d	quản trị viên hệ thống thông tin / ISA (cá nhân triển khai cấu hình chuẩn an toàn được phê duyệt và giám sát tuân thủ cấu hình cho sản phẩm CNTT)	MODEL_TRANSLATED	
+6d2_sense:09fe21289ea47ddd	tổ chức chia sẻ thông tin an ninh mạng ISAO (tổ chức thu thập và phân tích thông tin sự cố mạng nhằm giúp doanh nghiệp phòng chống rủi ro hiệu quả)	MODEL_TRANSLATED	
+6d2_sense:fedad649131dc5f5	thành phần hệ thống thông tin / ISC (tài sản CNTT rời rạc có thể định danh đóng vai trò là một khối cấu thành của hệ thống thông tin)	MODEL_TRANSLATED	
+6d2_sense:83a18cae75fad8a1	năng lực giám sát an ninh liên tục ISCM (khả năng bảo mật ứng phó kịch bản tấn công cụ thể, hỗ trợ tự động hóa giám sát và đánh giá đối tượng mục tiêu)	MODEL_TRANSLATED	
+6d2_sense:683cbc61c98701f6	Tổ chức Tiêu chuẩn hóa Quốc tế ISO (hiệp hội toàn cầu xây dựng bộ tiêu chuẩn thống nhất giúp điều phối hoạt động giữa các ngành công nghiệp)	MODEL_TRANSLATED	
+6d2_sense:49b5dafee814ff90	[Cần rà soát nguồn] Mục từ "ISO" chỉ chứa ghi chú phụ về chức danh cơ quan liên bang ("Note: Organizations subordinate to federal agencies...") mà thiếu định nghĩa chính	HUMAN_REVIEW_REQUIRED	note_only_no_definition
+6d2_sense:88c4da093cbd3199	tính cô lập giao dịch / isolation (thuộc tính cơ sở dữ liệu quy định mức độ và thời điểm thay đổi từ một giao dịch hiển thị với giao dịch song song khác)	MODEL_TRANSLATED	
+6d2_sense:5c6ad9366bcc825e	nhà cung cấp dịch vụ Internet / ISP (đơn vị cung cấp kết nối Internet băng rộng, email hoặc lưu trữ web cho cá nhân và doanh nghiệp)	MODEL_TRANSLATED	
+6d2_sense:60c8f38d39854e17	cán bộ bảo mật hệ thống / ISSO (cá nhân được giao nhiệm vụ duy trì trạng thái an ninh vận hành phù hợp cho một hệ thống thông tin)	MODEL_TRANSLATED	
+6d2_sense:e07af1406a10a142	người dùng hệ thống thông tin / ISU (cá nhân hoặc tiến trình đại diện được cấp quyền truy cập hệ thống, khởi tạo yêu cầu thay đổi và hỗ trợ kiểm thử)	MODEL_TRANSLATED	
+6d2_sense:0c1edaa8e6f03b82	công nghệ thông tin / IT (ngành khoa học kỹ thuật ứng dụng xử lý thu thập, biểu diễn, bảo mật, truyền tải, lưu trữ và truy xuất dữ liệu)	MODEL_TRANSLATED	
+6d2_sense:4af888edeb01258b	hệ thống công nghệ thông tin (tổ hợp các thành phần tương tác được tổ chức thống nhất nhằm hoàn thành một hay nhiều mục tiêu xác định)	MODEL_TRANSLATED	
+6d2_sense:7bce33bc754b8916	ma trận mục hàng / item matrix (ma trận vector nhúng trong hệ gợi ý chứa tín hiệu đặc trưng ẩn của từng sản phẩm như sách hay phim)	MODEL_TRANSLATED	
+6d2_sense:664903d5feda4b38	các mục đề xuất / items (những thực thể mà hệ thống gợi ý giới thiệu tới người dùng như video, bài viết hoặc sách)	MODEL_TRANSLATED	
+6d2_sense:f9f8595d2adeaae6	lặp qua từng phần tử / iterate (thực hiện hoặc lặp lại một thao tác đối với từng phần tử nằm trong một tập hợp dữ liệu)	MODEL_TRANSLATED	
+6d2_sense:96a8b767de7723b4	lặp đệ quy trên kết quả trước (thực hiện lặp lại một phép xử lý lên chính kết quả thu được từ bước lặp liền trước đó)	MODEL_TRANSLATED	
+6d2_sense:01e25171c267be49	một bước lặp huấn luyện / iteration (một lần cập nhật trọng số và độ lệch của mô hình dựa trên một lô batch mẫu dữ liệu trong quá trình huấn luyện)	MODEL_TRANSLATED	
+6d2_sense:5e03d03f3770da95	một vòng lặp thực thi (một lần thực hiện đơn lẻ của khối mã lệnh bên trong cấu trúc lặp)	MODEL_TRANSLATED	
+6d2_sense:5267568b5de249a2	mẫu thiết kế trình lặp / iterator pattern (mẫu thiết kế hành vi dùng bộ lặp để duyệt phần tử của tập chứa mà không lộ cấu trúc nội bộ)	MODEL_TRANSLATED	
+6d2_sense:9c981a1b0cde025d	[Cần rà soát nguồn] Lỗi ghép sai định nghĩa: đầu mục là "ITL Software and Systems Division" nhưng định nghĩa tiếng Anh lại mô tả "Solid State Drive (SSD)"	HUMAN_REVIEW_REQUIRED	headword_definition_mismatch
+6d2_sense:08093935c09a633e	Liên minh Viễn thông Quốc tế ITU (tổ chức thuộc Liên Hợp Quốc ban hành tiêu chuẩn và quy tắc viễn thông toàn cầu cho điện báo, phát thanh và Internet)	MODEL_TRANSLATED	
+6d2_sense:8f57c5318655badb	vector khởi tạo / IV (giá trị ngẫu nhiên dùng một lần gắn với mỗi lần thực hiện mã hóa xác thực trên bản rõ và dữ liệu AAD)	MODEL_TRANSLATED	
+6d2_sense:d166ee49218b4fe6	bẻ khóa hệ thống thiết bị / jailbreak (sửa đổi phần mềm cơ sở thiết bị điện tử, nhất là điện thoại, để gỡ bỏ giới hạn cài ứng dụng không chính thức)	MODEL_TRANSLATED	
+6d2_sense:b8b321ab09ca8d2f	hiện tượng giật khựng giao diện / Jank (sự chậm chạp khung hình trên giao diện người dùng do tác vụ nặng chạy trên luồng chính làm nghẽn dựng hình)	MODEL_TRANSLATED	
+6d2_sense:9a5c7335a6345334	độ khựng khung hình giao diện / Jank (khoảng dừng trễ dễ nhận thấy khiến giao diện ứng dụng hiển thị không mượt do tác vụ chậm hoặc thiết kế kém)	MODEL_TRANSLATED	
+6d2_sense:000844778f571103	ngôn ngữ lập trình Java (ngôn ngữ hướng đối tượng biên dịch kiểu tĩnh, chạy mã bytecode trên máy ảo JVM đa nền tảng)	MODEL_TRANSLATED	
+6d2_sense:50cabdac3cf3f147	ngôn ngữ lập trình JavaScript (ngôn ngữ lập trình phổ biến cho mã kịch bản phía máy khách web lẫn máy chủ qua Node.js, Deno, Bun)	MODEL_TRANSLATED	
+6d2_sense:cc25c9233adf3a33	trình thông dịch và thực thi JavaScript / JS engine (bộ máy phân tích và biên dịch tức thời JIT mã JavaScript thành mã máy cho trình duyệt hoặc Node.js)	MODEL_TRANSLATED	
+6d2_sense:5a3a2439647c5934	thư viện tính toán mảng JAX (thư viện kết hợp XLA và vi phân tự động phục vụ tính toán số học hiệu năng cao qua grad, jit, vmap, pmap)	MODEL_TRANSLATED	
+6d2_sense:54006e0ed5f3b503	bánh xe mật mã Jefferson (hệ thống các đĩa xoay xếp chồng có dãy chữ cái quanh vành dùng trong mã hóa cổ điển)	MODEL_TRANSLATED	
+6d2_sense:1e9188e2a0c5adff	đơn vị nhịp thời gian jiffy (đơn vị thời gian định nghĩa theo tần số bộ đếm nhịp hệ điều hành, theo quy ước thường bằng 0,01 giây)	MODEL_TRANSLATED	
+6d2_sense:d3ba430d04760424	biên dịch tức thời tại thời điểm chạy / JIT (biên dịch mã chương trình cho máy ảo ngay khi cần thiết trong lúc thực thi)	MODEL_TRANSLATED	
+6d2_sense:499563822f6cd36a	biến thiên độ trễ gói tin / jitter (độ lệch tốc độ đến đích giữa các gói tin mạng do nghẽn mạng, mất gói hoặc đổi tuyến)	MODEL_TRANSLATED	
+6d2_sense:1265916482f038c3	nhiễu rung tín hiệu / jitter (sự biến đổi đột ngột và ngoài ý muốn của một hay nhiều đặc tính tín hiệu)	MODEL_TRANSLATED	
+6d2_sense:87df5d59fcff6d44	sự gia nhập mạng (hành động kết nối tham gia vào một hệ thống hoặc mạng lưới máy tính)	MODEL_TRANSLATED	
+6d2_sense:fc74abf716dc12d8	phép kết nối bảng / join (phép giao kết hợp dữ liệu từ hai hay nhiều bảng trong cơ sở dữ liệu quan hệ)	MODEL_TRANSLATED	
+6d2_sense:20d0934d9a682e62	kết nối bảng dữ liệu / join (thực hiện ghép nối và lấy phần giao dữ liệu giữa hai hoặc nhiều bảng cơ sở dữ liệu)	MODEL_TRANSLATED	
+6d2_sense:a7973a4b4bc25dd3	chuẩn nén ảnh JPEG (hàm chuẩn hóa nén ảnh số ban đầu do Nhóm Chuyên gia Hình ảnh Hỗn hợp thiết lập)	MODEL_TRANSLATED	
+6d2_sense:b96a046133358536	nhật ký giao dịch / journal (bản ghi theo trình tự thời gian các thay đổi cơ sở dữ liệu dùng để phục hồi sau sự cố cùng bản sao lưu)	MODEL_TRANSLATED	
+6d2_sense:a19c2a82e4d2521e	ghi nhật ký hệ thống tệp / journaling (cơ chế ghi nhật ký thay đổi trạng thái của hệ thống tệp hoặc cơ sở dữ liệu)	MODEL_TRANSLATED	
+6d2_sense:c259cc09826d4610	định dạng nén ảnh mất dữ liệu JPEG (phương pháp nén ảnh số phổ biến kết hợp lấy mẫu sắc độ, biến đổi cosin rời rạc và mã hóa Huffman)	MODEL_TRANSLATED	
+6d2_sense:d362bf938ae0713f	chuẩn nén ảnh số JPEG (hàm nén hình ảnh tiêu chuẩn được xây dựng bởi Nhóm Chuyên gia Hình ảnh Hỗn hợp)	MODEL_TRANSLATED	
+6d2_sense:fca4b239a6ff99a8	nén ảnh theo chuẩn JPEG (nén tệp hình ảnh bằng định dạng JPEG làm suy giảm chất lượng có thể nhận thấy)	MODEL_TRANSLATED	
+6d2_sense:15b2ec7c195f715f	định dạng trao đổi dữ liệu JSON (định dạng văn bản nhẹ dựa trên cú pháp đối tượng JavaScript biểu diễn số, chuỗi, mảng và cặp khóa-giá trị)	MODEL_TRANSLATED	
+6d2_sense:86e3b087ea3bed3c	biểu diễn kiểu dữ liệu JSON (đối tượng JavaScript tương đương được mã hóa thuộc tính để tuần tự hóa kiểu không tương thích trực tiếp sang JSON)	MODEL_TRANSLATED	
+6d2_sense:3321e31f6c677258	chứng thư web JSON / JWT (định dạng trao đổi dữ liệu gồm phần đầu, phần tải JSON và chữ ký điện tử nối ghép để xác thực)	MODEL_TRANSLATED	
+6d2_sense:47d98d5ba22db9a5	ứng dụng phát nhạc số / jukebox (phần mềm cho phép quản lý và phát lại các bản nhạc từ bộ sưu tập âm thanh kỹ thuật số)	MODEL_TRANSLATED	
+6d2_sense:c651800107600189	nhảy lệnh thực thi / jump (chuyển hướng thực thi mã sang một địa chỉ bộ nhớ khác thay vì chạy tuần tự theo bộ đếm chương trình)	MODEL_TRANSLATED	
+6d2_sense:0e6d0a0da3ed2252	máy chủ trung gian chuyển tiếp / jump server (máy chủ được gia cố bảo mật nằm giữa hai vùng mạng khác mức tin cậy để kiểm soát truy cập)	MODEL_TRANSLATED	
+6d2_sense:78afd746b2d5e1f1	biên dịch tức thời / JIT (quy trình dịch mã trung gian hoặc bytecode thành mã máy ngay lúc chạy để kết hợp ưu thế thông dịch và biên dịch trước)	MODEL_TRANSLATED	
+6d2_sense:1393d4aeecaac6b9	đặc thù cho máy ảo Java / JVM (được viết riêng để chạy hoặc khai thác đặc điểm của môi trường máy ảo Java)	MODEL_TRANSLATED	
+6d2_sense:e0cb7fdc43c46166	mã thông báo JWT (định dạng trao đổi dữ liệu xác thực gồm header, payload JSON và chữ ký số ghép nối)	MODEL_TRANSLATED	
+6d2_sense:7bf5d31556fc0f34	kiểm chứng chéo k-lần / k-fold cross validation (thuật toán chia dữ liệu thành k phần bằng nhau để huấn luyện và kiểm thử xoay vòng k lần nhằm đánh giá tổng quát hóa)	MODEL_TRANSLATED	
+6d2_sense:bdbaf8c4fa23305e	thuật toán phân cụm k-means (thuật toán học không giám sát lặp tìm k tâm cụm tối ưu và gán từng mẫu vào tâm gần nhất)	MODEL_TRANSLATED	
+6d2_sense:43fc688ed74c4e25	[Cần rà soát nguồn] Định nghĩa tiếng Anh của "k-median" bị lỗi cắt cụt lặp mảnh vô nghĩa ("In k; In k.")	HUMAN_REVIEW_REQUIRED	truncated_definition_source
+6d2_sense:50d848754f6b542c	bài tập luyện lập trình / kata (bài tập lập trình ngắn nhằm trau dồi kỹ năng thông qua thực hành và lặp lại)	MODEL_TRANSLATED	
+6d2_sense:ae9fecc06f40b855	[Cần rà soát nguồn] Lỗi ghép sai định nghĩa giữa "Kbps" (tốc độ kilobit/giây) và "Length in bits of the keying material" (tham số độ dài khóa NIST)	HUMAN_REVIEW_REQUIRED	headword_definition_mismatch
+6d2_sense:65c7737d4a06c4d0	xác nhận khóa / KC (thủ tục bảo đảm một bên nắm giữ đúng vật liệu khóa bí mật hoặc bí mật chia sẻ đã thỏa thuận)	MODEL_TRANSLATED	
+6d2_sense:c258815395242785	hàm dẫn xuất khóa / KDK (hàm nhận đầu vào là khóa mật mã hoặc bí mật chia sẻ để sinh ra chuỗi nhị phân vật liệu khóa)	MODEL_TRANSLATED	
+6d2_sense:686f385f69aece0f	phương pháp dẫn xuất khóa / KDM (phương thức dùng để suy xuất vật liệu khóa từ bí mật chia sẻ ban đầu và thông tin bổ sung)	MODEL_TRANSLATED	
+6d2_sense:b613123049ccac05	trao đổi khóa / KE (quá trình trao đổi khóa công khai giữa các bên nhằm thiết lập kênh truyền thông bảo mật)	MODEL_TRANSLATED	
+6d2_sense:4c42620fe9f3ab78	kiểu viết nối gạch ngang chữ thường / kebab-case (quy ước viết cụm từ liền nhau thay khoảng trắng bằng dấu gạch nối "-" và dùng chữ thường)	MODEL_TRANSLATED	
+6d2_sense:db2bc801cc00ada2	khóa mã hóa khóa / KEK (khóa của bộ mã khối nền dùng để bọc bảo vệ các khóa khác trong chuẩn KW, KWP hoặc TKW)	MODEL_TRANSLATED	
+6d2_sense:191f04530b8777a1	cơ chế đóng gói khóa / KEM (bộ ba thuật toán KeyGen, Encaps và Decaps cho phép hai bên thiết lập khóa bí mật chung qua kênh công khai)	MODEL_TRANSLATED	
+6d2_sense:02ae6c9a4b45c72b	thư viện học sâu Keras (API học máy Python phổ biến chạy trên nhiều nền tảng học sâu, đặc biệt tích hợp sẵn thành tf.keras trong TensorFlow)	MODEL_TRANSLATED	
+6d2_sense:d2f746e327ece2c3	máy vector hỗ trợ nhân / KSVM (thuật toán phân loại ánh xạ dữ liệu lên không gian nhiều chiều để tối đa hóa lề tách lớp bằng hàm mất mát bản lề)	MODEL_TRANSLATED	
+6d2_sense:a1fb9f8fffaf1cc5	mô-đun mở rộng nhân macOS / kext (phần mở rộng có thể nạp động vào nhân hệ điều hành macOS)	MODEL_TRANSLATED	
+6d2_sense:0e30062b37f2c52a	khóa mật mã / Key (mảnh thông tin bí mật hoặc công khai dùng với thuật toán mã hóa và giải mã dữ liệu)	MODEL_TRANSLATED	
+6d2_sense:5944ea9015e09b11	tham số khóa mã hóa DEA/TDEA (tham số quyết định phép biến đổi thuận và nghịch trong thuật toán mã hóa chuẩn DEA và TDEA)	MODEL_TRANSLATED	
+6d2_sense:321dca355142e25a	khóa định danh phần tử (giá trị dùng để nhận diện duy nhất một phần tử trong tập chứa cấu trúc dữ liệu)	MODEL_TRANSLATED	
+6d2_sense:191ac9896db2f64d	khóa liên kết / khóa chỉ mục (trường dữ liệu trong cơ sở dữ liệu quan hệ dùng làm chỉ mục tham chiếu sang bảng khác)	MODEL_TRANSLATED	
+6d2_sense:f8a909f3d5bab45e	phím bấm bàn phím (một trong các nút bấm vuông nhỏ trên bàn phím máy tính tương ứng với ký tự văn bản hoặc chức năng)	MODEL_TRANSLATED	
+6d2_sense:d1afef01fb9ce6ff	màu khóa tách nền / chroma key (màu sắc được chọn để che lấp hoặc làm trong suốt trong xử lý đồ họa và dựng hình)	MODEL_TRANSLATED	
+6d2_sense:b9ac3a207e485904	thỏa thuận khóa chung / key agreement (thủ tục thiết lập khóa trong đó giá trị khóa kết quả phụ thuộc đóng góp từ nhiều bên và không ai tự định trước được)	MODEL_TRANSLATED	
+6d2_sense:05fc1fe382a70c37	thành phần khóa / key component (một trong ít nhất hai tham số ngẫu nhiên được kết hợp bằng hàm mật mã duyệt chuẩn để tạo khóa bản rõ)	MODEL_TRANSLATED	
+6d2_sense:0105e3236817c89b	trung tâm phân phối khóa / KDC (cơ sở an ninh thông tin COMSEC chịu trách nhiệm sinh và phân phối khóa mật mã dạng điện tử)	MODEL_TRANSLATED	
+6d2_sense:eff4d6a4be87ab1e	cơ chế đóng gói khóa bí mật (cơ chế chia sẻ khóa bí mật an toàn giữa các bên nhận ngay cả khi có đối thủ nghe lén)	MODEL_TRANSLATED	
+6d2_sense:310353c3135b7e98	thông tin khóa mật mã (thông tin về khóa bao gồm vật liệu khóa và các siêu dữ liệu liên quan đi kèm)	MODEL_TRANSLATED	
+6d2_sense:20e201d295bc4a31	kế hoạch quản lý khóa / KMP (tài liệu mô tả cách triển khai quản lý vòng đời khóa cho các sản phẩm và dịch vụ mật mã hiện tại hoặc dự kiến)	MODEL_TRANSLATED	
+6d2_sense:99166bfbc00a1069	chính sách quản lý khóa (văn bản cấp cao xác định cơ cấu trách nhiệm, tiêu chuẩn áp dụng và chính sách bảo mật cho quản trị khóa)	MODEL_TRANSLATED	
+6d2_sense:c6cde432baf8159c	giao thức quản lý khóa (bộ quy tắc chuẩn hóa phục vụ trao đổi khóa mật mã và siêu dữ liệu chứng thư X.509)	MODEL_TRANSLATED	
+6d2_sense:07c2aeae71f8706b	[Cần rà soát nguồn] Định nghĩa tiếng Anh của "Key Management Service" bị cắt cụt giữa câu ("performed for or by an")	HUMAN_REVIEW_REQUIRED	truncated_definition_source
+6d2_sense:8d30b76f393fcf66	hệ thống quản lý khóa / KMS (hệ thống quản trị vòng đời khóa mật mã gồm tạo, phân phối, lưu trữ, sao lưu, thu hồi và tiêu hủy)	MODEL_TRANSLATED	
+6d2_sense:522665df76970c6b	cặp khóa bất đối xứng / key pair (một khóa công khai và khóa bí mật tương ứng dùng cùng thuật toán mật mã khóa công khai)	MODEL_TRANSLATED	
+6d2_sense:02f803e35b1b0875	chỉ số hiệu suất cốt lõi / KPI (thước đo định lượng mức độ tiến triển hướng tới các kết quả mục tiêu đề ra)	MODEL_TRANSLATED	
+6d2_sense:a71657c0f0106122	chỉ số đo lường rủi ro / KRI (chỉ số định lượng được sử dụng để theo dõi và đo lường mức độ rủi ro an ninh)	MODEL_TRANSLATED	
+6d2_sense:7d7226baac7048a3	trung tâm chuyển dịch khóa (trung tâm nhận khóa được bọc từ một thực thể, mở bọc rồi bọc lại bằng khóa đối xứng chia sẻ với thực thể khác)	MODEL_TRANSLATED	
+6d2_sense:bcef05a062df2fbb	vận chuyển khóa công khai (quá trình trao đổi khóa công khai và thông tin liên quan nhằm thiết lập liên lạc bảo mật)	MODEL_TRANSLATED	
+6d2_sense:8e1c132d8ff40c05	chuyển giao khóa trực tiếp / key transport (thủ tục thiết lập khóa trong đó bên gửi tự chọn vật liệu khóa bí mật rồi phân phối an toàn tới bên nhận)	MODEL_TRANSLATED	
+6d2_sense:6daa5bc851db98bd	hàm dẫn xuất khóa / KDF (hàm nhận khóa mật mã hoặc bí mật chia sẻ cùng dữ liệu bổ sung để sinh chuỗi vật liệu khóa nhị phân)	MODEL_TRANSLATED	
+6d2_sense:b787660c92aa2cfd	khóa gốc dẫn xuất khóa (khóa được đưa làm đầu vào cho hàm dẫn xuất khóa để tạo ra các khóa con khác)	MODEL_TRANSLATED	
+6d2_sense:3823e9b05880fe9c	phương thức dẫn xuất khóa (hàm dẫn xuất khóa hoặc thủ tục chuẩn được phê duyệt dùng để sinh vật liệu khóa)	MODEL_TRANSLATED	
+6d2_sense:2dcb07aa7b30d113	Cơ chế Đóng gói Khóa / KEM (bộ ba thuật toán KeyGen, Encaps, Decaps cho phép hai bên thiết lập khóa bí mật chung qua kênh công khai)	MODEL_TRANSLATED	
+6d2_sense:5661578c83791c63	cặp khóa thiết lập phiên (cặp gồm khóa công khai và khóa bí mật dùng với thuật toán bất đối xứng để thiết lập khóa)	MODEL_TRANSLATED	
+6d2_sense:09eb40a39c82af23	thuật toán bọc khóa / key-wrap (thuật toán mã hóa xác thực đối xứng tất định chuyên dùng bảo vệ khóa mật mã qua hàm bọc và mở bọc)	MODEL_TRANSLATED	
+6d2_sense:030ce4f50fb98acf	khóa bọc bảo vệ khóa (khóa dùng làm đầu vào cho phương thức bọc khóa theo chuẩn NIST SP 800-38F)	MODEL_TRANSLATED	
+6d2_sense:cb6eb4eb8aea4ecf	bit khóa mật mã (một chữ số nhị phân cấu thành nên một phần của khóa mật mã)	MODEL_TRANSLATED	
+6d2_sense:1922ec3decd3b715	lỗi dội phím / lặp phím (tình trạng ghi nhận nhiều lần gõ phím từ một lần nhấn do tiếp xúc điện kém trên bàn phím)	MODEL_TRANSLATED	
+6d2_sense:de8642184147fb09	chuỗi lưu trữ khóa / keychain (kho lưu trữ kỹ thuật số bảo mật dùng để cất giữ các khóa mật mã và thông tin xác thực)	MODEL_TRANSLATED	
+6d2_sense:c5c890d9ae088723	Mã Xác thực Thông điệp Băm Khóa / HMAC (cơ chế mã xác thực thông điệp dùng hàm băm có khóa theo đặc tả chuẩn FIPS 198-1)	MODEL_TRANSLATED	
+6d2_sense:74f6588305640412	tệp chứa khóa / keyfile (tệp tin lưu trữ khóa mã hóa dữ liệu hoặc khóa bản quyền phần mềm)	MODEL_TRANSLATED	
+6d2_sense:61eafb5faca60073	chủ thể nắm giữ khóa (cá nhân hoặc tổ chức có quyền truy cập và nắm giữ một khóa mật mã)	MODEL_TRANSLATED	
+6d2_sense:33e80635a1645c82	lưu giữ khóa mật mã (có chức năng cất giữ hoặc nắm giữ một khóa mật mã)	MODEL_TRANSLATED	
+6d2_sense:3fb350d60b32885d	vật liệu khóa / keying material (dữ liệu gồm khóa và vector khởi tạo IV cần thiết để thiết lập và duy trì quan hệ mã hóa)	MODEL_TRANSLATED	
+6d2_sense:7e52c1740825cd5d	độ nổi bật từ khóa / keyness (mức ý nghĩa thống kê về tần suất xuất hiện của một từ khóa trong kho ngữ liệu so với ngữ liệu đối chiếu)	MODEL_TRANSLATED	
+6d2_sense:f9b720ce9e3a9ed8	cặp khóa mật mã (một khóa công khai đi kèm khóa bí mật tương ứng trong mật mã học khóa công khai)	MODEL_TRANSLATED	
+6d2_sense:43c65aae8ca2698e	cụm mật khẩu tạo khóa / keyphrase (cụm từ dài dùng trong mã hóa làm khóa bảo vệ tương tự như một từ khóa mật khẩu đơn)	MODEL_TRANSLATED	
+6d2_sense:0ac777ea1a9f4827	điểm đặc trưng ảnh / keypoints (tọa độ các vị trí đặc biệt trong ảnh dùng cho mô hình thị giác máy tính nhận diện vật thể)	MODEL_TRANSLATED	
+6d2_sense:cdbb33ec77c56d3e	vòng khóa mã hóa / keyring (tập hợp dữ liệu lưu giữ các khóa mã hóa có liên kết với nhau)	MODEL_TRANSLATED	
+6d2_sense:c279e6d77e48e90f	bộ phát mã phím bấm (thiết bị truyền tải tín hiệu thông tin về các nút bấm đã được nhấn)	MODEL_TRANSLATED	
+6d2_sense:adccf446ae5cb3a2	máy chủ lưu trữ khóa công khai / keyserver (máy chủ trong mật mã khóa công khai chuyên lưu trữ và phân phối các tệp khóa công khai)	MODEL_TRANSLATED	
+6d2_sense:c87ab10f5d6e5f8f	ký xác nhận khóa công khai (quá trình dùng khóa riêng của mình ký số xác thực khóa công khai của người khác)	MODEL_TRANSLATED	
+6d2_sense:c72345b8cbfc4a57	không gian khóa mật mã (không gian giả định chứa toàn bộ các giá trị khóa mật mã có thể có của thuật toán)	MODEL_TRANSLATED	
+6d2_sense:6efcf97c066da1bb	không gian khóa / keyspace trong NoSQL (đối tượng cấp cao trong cơ sở dữ liệu NoSQL chứa tập hợp các họ cột dữ liệu)	MODEL_TRANSLATED	
+6d2_sense:201f8b0765e803f9	kho lưu trữ khóa / keystore (vùng lưu trữ chuyên dụng bảo mật cho các khóa mật mã và chứng thư số)	MODEL_TRANSLATED	
+6d2_sense:878449308bfe3225	dòng khóa / keystream (chuỗi ký tự ngẫu nhiên hoặc giả ngẫu nhiên được kết hợp với bản rõ để tạo thành bản mã)	MODEL_TRANSLATED	
+6d2_sense:46b18020793d6f11	từ khóa nội dung / tìm kiếm (từ hoặc cụm từ mô tả nội dung dùng để truy vấn công cụ tìm kiếm hoặc gắn thẻ meta trang web)	MODEL_TRANSLATED	
+6d2_sense:c65396d5cf1d7711	từ khóa dành riêng trong ngôn ngữ lập trình (từ dành riêng của ngôn ngữ dùng để nhận diện một lệnh, cấu trúc hay hàm đặc thù)	MODEL_TRANSLATED	
+6d2_sense:140a757818839a1c	kibibyte / KiB (đơn vị đo dung lượng nhị phân bằng 2 mũ 10 tức 1.024 byte)	MODEL_TRANSLATED	
+6d2_sense:adbb0814fc45b37c	đơn vị kibibyte (chính xác là 2¹⁰ = 1.024 byte, phân biệt với đơn vị hệ thập phân kilobyte)	MODEL_TRANSLATED	
+6d2_sense:f63c0e4bc6d56909	ngắt kết nối cưỡng bức / kill (buộc ngắt kết nối của một người dùng hoặc tiến trình ra khỏi mạng)	MODEL_TRANSLATED	
+6d2_sense:c0cbde911303ab65	cờ vô hiệu hóa phần mở rộng / killbit (thiết lập hệ thống nhằm khóa vô hiệu hóa một trình cắm trình duyệt để ngăn khai thác lỗ hổng)	MODEL_TRANSLATED	
+6d2_sense:13416e1f53f9658a	kiểm thử người dùng mới hoàn toàn / Kleenex testing (kiểm thử phần mềm thực hiện với những người chưa từng nhìn thấy hay sử dụng sản phẩm trước đó)	MODEL_TRANSLATED	
+6d2_sense:966aee7599d3da0f	hoạt động quản lý vòng đời khóa mật mã / KMN (các công việc xử lý khóa và tham số bảo mật liên quan từ lúc tạo, lưu trữ, sử dụng đến hủy khóa)	MODEL_TRANSLATED	
+6d2_sense:e5a00b6e5c532822	kế hoạch quản lý khóa / KMP (tài liệu quy định cách thức triển khai quản lý vòng đời khóa cho sản phẩm và dịch vụ mật mã)	MODEL_TRANSLATED	
+6d2_sense:d09fecf43a399a12	đặc tả thực thi chính sách quản lý khóa / KMPS (tài liệu mô tả chi tiết cơ cấu tổ chức, vai trò trách nhiệm và quy tắc thực hiện chính sách khóa)	MODEL_TRANSLATED	
+6d2_sense:afb1fbc268171ccf	khai phá tri thức bằng AI / knowledge mining (lĩnh vực trí tuệ nhân tạo kết hợp các dịch vụ thông minh để trích xuất tri thức nhanh từ khối lượng lớn thông tin)	MODEL_TRANSLATED	
+6d2_sense:bccdd52c38e8de25	xác thực dựa trên tri thức / KBA (xác thực cá nhân dựa vào hiểu biết các thông tin cá nhân gắn với danh tính khai báo từ dữ liệu công cộng)	MODEL_TRANSLATED	
+6d2_sense:a84cfff7dbf52a89	tấn công bản rõ đã biết (kiểu tấn công mật mã dựa trên việc kẻ tấn công nắm được cả một số bản mã lẫn bản rõ tương ứng)	MODEL_TRANSLATED	
+6d2_sense:65a7945bd0c65785	container trong Kubernetes / Kube (một container đơn lẻ chạy bên trong hệ thống điều phối container Kubernetes)	MODEL_TRANSLATED	
+6d2_sense:7cefb9056e55cdc6	nền tảng điều phối container Kubernetes (hệ thống mã nguồn mở tự động hóa triển khai, mở rộng và quản lý ứng dụng container trên cụm phân tán)	MODEL_TRANSLATED	
+6d2_sense:b3cb4be849160e1b	trình điều khiển mở rộng Kubernetes Operator (chương trình trợ giúp chạy trong cụm Kubernetes tự động hóa việc cài đặt và vận hành ứng dụng phức tạp)	MODEL_TRANSLATED	
+6d2_sense:3f58a3ce6e96b64c	điều chuẩn L0 (kỹ thuật điều chuẩn phạt theo tổng số lượng trọng số khác không trong mô hình để giữ mô hình thưa)	MODEL_TRANSLATED	
+6d2_sense:d9e9cfbe0f800d78	hàm mất mát L1 (hàm mất mát tính tổng giá trị tuyệt đối sai lệch giữa nhãn thực tế và giá trị mô hình dự đoán)	MODEL_TRANSLATED	
+6d2_sense:adbc0220e49f3178	điều chuẩn L1 (kỹ thuật điều chuẩn phạt theo tổng trị tuyệt đối trọng số, giúp đưa trọng số đặc trưng ít liên quan về đúng bằng 0)	MODEL_TRANSLATED	
+6d2_sense:7b5ffe9985ccbc89	hàm mất mát L2 (hàm mất mát tính bình phương sai lệch giữa giá trị nhãn thực tế và giá trị dự đoán của mô hình)	MODEL_TRANSLATED	
+6d2_sense:487c2740aaf5f9c8	điều chuẩn L2 (kỹ thuật điều chuẩn phạt theo tổng bình phương trọng số giúp kéo các trọng số ngoại lai về gần 0)	MODEL_TRANSLATED	
+6d2_sense:691399f457a2e1ad	rò rỉ nhãn mục tiêu / label leakage (lỗi thiết kế mô hình khi một đặc trưng đầu vào gián tiếp tiết lộ trước nhãn cần dự đoán)	MODEL_TRANSLATED	
+6d2_sense:06f426f98305e013	mẫu đã gán nhãn (một mẫu dữ liệu huấn luyện bao gồm một hoặc nhiều đặc trưng đầu vào cùng nhãn kết quả tương ứng)	MODEL_TRANSLATED	
+6d2_sense:eb946735abe7d6bf	Cơ quan Đăng ký Internet Khu vực Mỹ Latinh và Caribe LACNIC (tổ chức quản lý và cấp phát tài nguyên số Internet cho khu vực Mỹ Latinh và Caribe)	MODEL_TRANSLATED	
+6d2_sense:b62f0e4dd3e03017	tình trạng giật lag kéo dài (trạng thái hoặc ứng dụng thường xuyên bị chậm trễ phản hồi do nghẽn mạng)	MODEL_TRANSLATED	
+6d2_sense:3ff24cad21774fd8	bị trễ / giật lag (có xu hướng phản hồi chậm chạp hoặc giật cục do độ trễ đường truyền mạng)	MODEL_TRANSLATED	
+6d2_sense:d3b282adcec3ba82	hệ số điều chuẩn lambda (tham số kiểm soát mức độ phạt điều chuẩn trong hàm mục tiêu huấn luyện mô hình học máy)	MODEL_TRANSLATED	
+6d2_sense:198b1f63c4c9e64e	mô hình ngôn ngữ đối thoại LaMDA (mô hình ngôn ngữ lớn dựa trên Transformer do Google phát triển để tạo phản hồi hội thoại tự nhiên)	MODEL_TRANSLATED	
+6d2_sense:f0fbadf00ff41ddd	mạng cục bộ / LAN (nhóm máy tính và thiết bị liên kết trong phạm vi địa lý hẹp giúp các thiết bị giao tiếp trực tiếp với nhau)	MODEL_TRANSLATED	
+6d2_sense:2a6c8ff624ac2b3e	buổi tụ họp chơi mạng nội bộ / LAN party (sự kiện giao lưu nơi người tham gia kết nối máy tính qua mạng cục bộ LAN để chơi game nhiều người)	MODEL_TRANSLATED	
+6d2_sense:694e44618f846cb5	các điểm mốc đặc trưng / landmarks (tập tọa độ các vị trí điểm trọng yếu trên đối tượng như khuôn mặt hoặc hình ảnh nhận dạng)	MODEL_TRANSLATED	
+6d2_sense:7dae998f91907fdc	chuyên gia am tường đặc tả ngôn ngữ (người nắm cực kỳ tường tận quy chuẩn và chi tiết kỹ thuật của một ngôn ngữ lập trình)	MODEL_TRANSLATED	
+6d2_sense:27571dc34b12e58f	mô hình ngôn ngữ (mô hình ước lượng xác suất xuất hiện của một token hoặc chuỗi token trong chuỗi ngôn ngữ dài hơn)	MODEL_TRANSLATED	
+6d2_sense:34479a2b2e8b80a5	máy chủ phân tích ngôn ngữ / language server (tiến trình máy chủ cung cấp tính năng gợi ý mã, kiểm tra cú pháp cho trình soạn thảo mã nguồn)	MODEL_TRANSLATED	
+6d2_sense:d06c83dbfd25f3db	hướng ngôn ngữ chuyên biệt / language-oriented (thuộc phương pháp phát triển phần mềm bằng cách thiết kế ngôn ngữ lập trình riêng làm khối giải quyết bài toán)	MODEL_TRANSLATED	
+6d2_sense:f5f11f5b16695623	Chỉ số Hiển thị Nội dung Lớn nhất / LCP (thước đo hiệu năng web ghi nhận thời điểm khối ảnh hoặc chữ lớn nhất trong vùng nhìn hiển thị xong)	MODEL_TRANSLATED	
+6d2_sense:223fb6d1c2571467	chặng cuối hạ tầng mạng / last mile (đoạn đường truyền nối từ hệ thống trục chính tới hộ gia đình hay doanh nghiệp với chi phí lắp đặt cao)	MODEL_TRANSLATED	
+6d2_sense:d56ad91e589221e7	nhật ký các số gọi gần nhất (bản ghi danh sách số điện thoại đã quay gần đây lưu trên thẻ SIM mà không kèm mốc thời gian)	MODEL_TRANSLATED	
+6d2_sense:7f774f73da5db860	độ trễ mạng / latency (khoảng thời gian mạng cần thiết để một gói dữ liệu hoặc tài nguyên truyền từ nguồn tới đích)	MODEL_TRANSLATED	
+6d2_sense:9f2ee64028875c14	độ trễ suy luận mô hình (thời gian mô hình cần để xử lý đầu vào và sinh ra kết quả phản hồi)	MODEL_TRANSLATED	
+6d2_sense:84f079c5c6ab8b31	không gian tiềm ẩn / latent space (không gian vector nhiều chiều biểu diễn các đặc trưng ẩn nén từ dữ liệu đầu vào)	MODEL_TRANSLATED	
+6d2_sense:bbcde86295615bd4	Trung tâm Thông tin Mạng Mỹ Latinh và Caribe LACNIC (tổ chức quản lý và cấp phát tài nguyên số Internet cho khu vực Mỹ Latinh và Caribe)	MODEL_TRANSLATED	
+6d2_sense:c053c91dc7648bb6	lớp nơ-ron / layer (tập hợp các nơ-ron xử lý trong mạng nơ-ron gồm lớp đầu vào, các lớp ẩn và lớp đầu ra)	MODEL_TRANSLATED	
+6d2_sense:8246e69d864adee6	tầng mạng trong mô hình OSI (một trong bảy tầng kiến trúc mạng OSI gồm ứng dụng, trình diễn, phiên, giao vận, mạng, liên kết dữ liệu và vật lý)	MODEL_TRANSLATED	
+6d2_sense:588276272c7c9498	API Lớp mạng nơ-ron TensorFlow (tf.layers) (giao diện lập trình TensorFlow cho phép dựng mạng nơ-ron sâu bằng cách ghép nối các lớp như Dense, Conv2D)	MODEL_TRANSLATED	
+6d2_sense:607dd513d41906f8	chế độ bố cục CSS / layout mode (thuật toán CSS xác định kích thước và vị trí hộp phần tử theo luồng khối, nội tuyến hoặc bố cục linh hoạt)	MODEL_TRANSLATED	
+6d2_sense:3b1e17441dd1d8f5	khung nhìn bố cục / layout viewport (vùng không gian tổng thể mà trình duyệt dùng để vẽ toàn bộ trang web trước khi thu phóng hiển thị)	MODEL_TRANSLATED	
+6d2_sense:6ac7195565fe6b1d	tính toán lười / trì hoãn (áp dụng cơ chế đánh giá lười, chỉ tính toán kết quả khi thực sự được yêu cầu ngay lúc dùng)	MODEL_TRANSLATED	
+6d2_sense:c91934c86c1f732f	khởi tạo lười / lazy initialisation (mẫu thiết kế trì hoãn các tác vụ tốn tài nguyên như khởi tạo đối tượng cho đến lần đầu tiên cần dùng)	MODEL_TRANSLATED	
+6d2_sense:efce4b65e5b7a6bf	tải lười / tải trì hoãn tài nguyên (chiến lược trì hoãn tải ảnh hoặc tài nguyên web cho tới khi người dùng cuộn tới để tối ưu tốc độ tải đầu)	MODEL_TRANSLATED	
+6d2_sense:08146d1eb70302cd	Giao thức Truy cập Thư mục Nhẹ LDAP (giao thức truy xuất dịch vụ thư mục chuẩn hóa theo RFC 1777 cho phép tra cứu thông tin mạng)	MODEL_TRANSLATED	
+6d2_sense:1fbcfb44be7c5d53	khoảng giãn dòng chữ / leading (khoảng trống trên dưới mỗi dòng văn bản được điều chỉnh trong CSS qua thuộc tính line-height)	MODEL_TRANSLATED	
+6d2_sense:74ab9d05c6290d2f	nút lá quyết định / leaf (điểm kết thúc trên cây quyết định chứa kết quả dự đoán cuối cùng thay vì thực hiện phép kiểm tra điều kiện)	MODEL_TRANSLATED	
+6d2_sense:9d28e00a42e94bc4	nút lá trong cấu trúc cây (nút không có bất kỳ nút con hậu duệ nào trong cấu trúc dữ liệu dạng cây)	MODEL_TRANSLATED	
+6d2_sense:0518c8aa157b9226	nhánh thông số CPUID / leaf (giá trị cụ thể của thanh ghi EAX khi chạy lệnh CPUID để trả về nhóm thông tin tương ứng của bộ xử lý)	MODEL_TRANSLATED	
+6d2_sense:1c3fff6ca2aeb65b	thuật toán thùng rò / leaky bucket (thuật toán điều tiết lưu lượng kiểm tra xem sự kiện đến có làm tràn dung lượng mạng viễn thông hay không)	MODEL_TRANSLATED	
+6d2_sense:96911813bbc33ce4	Công cụ Diễn giải Mô hình Học máy LIT (công cụ trực quan tương tác hỗ trợ phân tích hành vi mô hình và khám phá dữ liệu)	MODEL_TRANSLATED	
+6d2_sense:a4304a745b140481	tốc độ học / learning rate (số thực quy định mức độ mạnh yếu mà thuật toán hạ gradient điều chỉnh trọng số qua từng bước lặp)	MODEL_TRANSLATED	
+6d2_sense:fa3a24bbf5a79104	thời hạn cấp thuê địa chỉ IP / DHCP lease (khoảng thời gian tạm thời cấp phát một địa chỉ IP cho thiết bị kết nối vào mạng)	MODEL_TRANSLATED	

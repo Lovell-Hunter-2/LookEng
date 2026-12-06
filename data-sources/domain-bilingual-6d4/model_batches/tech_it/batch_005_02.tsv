@@ -1,0 +1,451 @@
+sense_id	meaningVi	translationStatus	note
+6d2_sense:40c3499d45c19e08	khoảng cách chỉnh sửa chuỗi (thước đo độ tương đồng giữa hai chuỗi ký tự dựa trên số thao tác biến đổi tối thiểu trong học máy)	MODEL_TRANSLATED	ai_ml: edit distance
+6d2_sense:c50d97ac7fefc9b1	hiệu ứng kỹ thuật (ảo ảnh thị giác hoặc âm thanh tạo ra bằng phương tiện kỹ thuật như hiệu ứng đặc biệt)	MODEL_TRANSLATED	programming: effect
+6d2_sense:50b10bda9d29fd41	loại kết nối hiệu dụng ECT (chỉ số đo hiệu năng mạng trên trình duyệt trả về mức tương đương 2G/3G/4G dựa trên thời gian khứ hồi và băng thông tải xuống thực tế)	MODEL_TRANSLATED	computer_networks: Effective connection type
+6d2_sense:fd1020b37c725904	khối dữ liệu mồi egg (vùng dữ liệu được chèn vào không gian địa chỉ chương trình để một số mã khai thác shellcode tìm và thực thi)	MODEL_TRANSLATED	programming: egg shellcode
+6d2_sense:a92f7486db83ebca	ký pháp tổng Einstein (Einsum) (quy ước ngắn gọn dùng ký hiệu trục để mô tả phép nhân từng phần tử và cộng dồn giữa các tensor)	MODEL_TRANSLATED	ai_ml: Einsum notation
+6d2_sense:c01f9432d773852b	tính co giãn của kho lưu trữ dữ liệu (mức độ linh hoạt về mô hình dữ liệu và khả năng phân cụm của hệ thống lưu trữ)	MODEL_TRANSLATED	ai_ml: elasticity
+6d2_sense:c5679051fa1b921d	nhiễu điện từ EMI (mọi nhiễu loạn điện từ làm gián đoạn, cản trở hoặc suy giảm hiệu năng thiết bị người dùng)	MODEL_TRANSLATED	cybersecurity: Electromagnetic Interference
+6d2_sense:0adf27634d2e8a3f	chuẩn XML thương mại điện tử ebXML (bộ đặc tả mô-đun do UN/CEFACT và OASIS bảo trợ cho phép doanh nghiệp mọi quy mô giao dịch B2B bằng XML)	MODEL_TRANSLATED	cybersecurity: Electronic Business XML
+6d2_sense:ee159556cd125b85	dịch vụ thông tin mã sản phẩm điện tử EPCIS (phân hệ liên doanh nghiệp lưu trữ, truyền tải và chia sẻ dữ liệu EPC an toàn qua mạng EPCglobal)	MODEL_TRANSLATED	computer_networks: EPCIS
+6d2_sense:a52dbff00b0d2768	thông tin sức khỏe được bảo vệ dạng điện tử ePHI (thông tin y tế cá nhân thuộc phạm vi bảo vệ theo định nghĩa chuẩn y tế điện tử)	MODEL_TRANSLATED	cybersecurity: ePHI
+6d2_sense:43918b4ad87443a2	số sê-ri điện tử ESN (mã định danh 32-bit duy nhất được lập trình sẵn trên điện thoại CDMA khi xuất xưởng)	MODEL_TRANSLATED	cybersecurity: Electronic Serial Number
+6d2_sense:26299e745bd48918	phần tử đánh dấu Element (thành phần của trang web trong HTML/XML gồm thẻ mở cùng thuộc tính, nội dung bên trong và thẻ đóng)	MODEL_TRANSLATED	programming: HTML/XML Element
+6d2_sense:61ee2d8c3e126511	yếu tố đánh giá an toàn hệ thống (phát biểu về một khái niệm giám sát liên tục an toàn thông tin ISCM đúng với chương trình vận hành chuẩn)	MODEL_TRANSLATED	cybersecurity: ISCM Element
+6d2_sense:7e5b1328febdb685	phần tử ngôn ngữ đánh dấu (đối tượng khái niệm trong ngôn ngữ đánh dấu, thường được biểu diễn bằng các cặp thẻ văn bản)	MODEL_TRANSLATED	programming: markup Element
+6d2_sense:7d4a6c9e470b6e0c	nâng đặc quyền thực thi (tạm thời cấp thêm quyền bảo mật hệ thống cho chương trình để thực hiện tác vụ đặc quyền)	MODEL_TRANSLATED	programming: elevate privilege
+6d2_sense:dff4e0b1ea6d45fd	mật mã học đường cong elliptic ECC (hệ phương pháp mật mã khóa công khai sử dụng các phép toán trên nhóm đường cong elliptic)	MODEL_TRANSLATED	cybersecurity: Elliptic Curve Cryptography
+6d2_sense:3a00561b06a93a2d	thuật toán chữ ký số đường cong elliptic ECDSA (biến thể của chuẩn chữ ký số DSA hoạt động trên đường cong elliptic)	MODEL_TRANSLATED	cybersecurity: ECDSA
+6d2_sense:8f15c4d58be183e2	mật mã đường cong elliptic (nhánh mật mã khóa công khai dùng các đường cong elliptic để sinh cặp khóa)	MODEL_TRANSLATED	cybersecurity: elliptic-curve cryptography
+6d2_sense:9f83515e8480b2df	phép nhúng trong phạm trù cụ thể (đơn cấu xạ vừa là cấu xạ khởi đầu trong một phạm trù toán học cụ thể)	MODEL_TRANSLATED	ai_ml: category embedding
+6d2_sense:550f119ca1a2882b	tầng nhúng embedding layer (tầng ẩn chuyên biệt biến đổi đặc trưng phân loại nhiều chiều thành véc-tơ nhúng số chiều thấp giúp mạng nơ-ron huấn luyện hiệu quả hơn)	MODEL_TRANSLATED	ai_ml: embedding layer
+6d2_sense:b5401a03313d6036	không gian nhúng embedding space (không gian véc-tơ d chiều nơi các đặc trưng nhiều chiều được ánh xạ tới nhằm nắm bắt cấu trúc ngữ nghĩa hữu ích)	MODEL_TRANSLATED	ai_ml: embedding space
+6d2_sense:27e75a882b406781	véc-tơ nhúng embedding vector (mảng số thực rút ra từ tầng ẩn hoặc tầng nhúng biểu diễn đặc trưng đầu vào trong học sâu)	MODEL_TRANSLATED	ai_ml: embedding vector
+6d2_sense:27ae7a0c0f708081	hành vi nổi sinh của mô hình ngôn ngữ lớn (khả năng LLM tự phản hồi những câu lệnh chưa từng được huấn luyện tường minh)	MODEL_TRANSLATED	ai_ml: emergent behavior
+6d2_sense:c9038a536d63f0ad	nhiễu điện từ EMI (hiện tượng nhiễu loạn điện từ làm gián đoạn hoặc suy giảm hiệu suất thiết bị điện và điện tử)	MODEL_TRANSLATED	cybersecurity: EMI
+6d2_sense:948b2c1f0c8ec10c	hệ thống quản lý thiết bị di động doanh nghiệp EMM (giải pháp triển khai chính sách và giám sát trạng thái đội thiết bị di động trong tổ chức)	MODEL_TRANSLATED	cybersecurity: EMM
+6d2_sense:d39e3708bc64060f	hàm phân phối tích lũy thực nghiệm eCDF/EDF (tỷ lệ các quan sát trong tập dữ liệu thực có giá trị nhỏ hơn hoặc bằng một ngưỡng x bất kỳ)	MODEL_TRANSLATED	data_science: eCDF/EDF
+6d2_sense:8d30e6c275e66730	cực tiểu hóa rủi ro thực nghiệm (phương pháp chọn hàm tối thiểu hóa hàm mất mát trên tập huấn luyện, đối lập với cực tiểu hóa rủi ro cấu trúc)	MODEL_TRANSLATED	ai_ml: empirical risk minimization
+6d2_sense:ad276f7d7d6b6ca1	dịch vụ nhắn tin nâng cao EMS (hệ thống tin nhắn GSM cải tiến cho phép gửi kèm hình ảnh, âm thanh, hoạt ảnh và văn bản ghép chuỗi SMS)	MODEL_TRANSLATED	cybersecurity: EMS
+6d2_sense:eab403ec97303920	giao thức tải bảo mật đóng gói ESP (giao thức lõi của IPsec giúp bảo vệ tính toàn vẹn và tùy chọn mã hóa phần đầu lẫn dữ liệu gói tin)	MODEL_TRANSLATED	cybersecurity: ESP
+6d2_sense:03535066db88681e	tính đóng gói Encapsulation (nguyên lý gói gọn dữ liệu và phương thức vào một thành phần như lớp đối tượng và kiểm soát truy cập để che giấu cài đặt bên trong)	MODEL_TRANSLATED	programming: Encapsulation
+6d2_sense:df1e097623f828b5	mã hóa dữ liệu thành bản mã (biến đổi dữ liệu bằng thuật toán mật mã để tạo ra văn bản đã mã hóa)	MODEL_TRANSLATED	cybersecurity: encipher
+6d2_sense:c461311b7f1d531b	vùng thực thi cô lập enclave (phần không gian địa chỉ biệt lập của ứng dụng khiến dữ liệu bên trong chỉ được truy cập bởi mã nằm cùng enclave)	MODEL_TRANSLATED	programming: enclave
+6d2_sense:0420f4aaf93c2136	bộ mã hóa encoder (hệ thống học máy chuyển đổi biểu diễn thô, thưa hoặc bên ngoài thành biểu diễn cô đặc, xử lý sâu hơn ở bên trong)	MODEL_TRANSLATED	ai_ml: encoder
+6d2_sense:240a5478bf8f4ef9	mã hóa thông tin (biến đổi dữ liệu bằng kỹ thuật mật mã sao cho chỉ các bên được ủy quyền mới có thể giải mã)	MODEL_TRANSLATED	cybersecurity: encrypt
+6d2_sense:efa1de2fa1128bba	khóa mật mã đã được mã hóa (khóa đã qua bước mã hóa trong hệ thống được Cơ quan An ninh Quốc gia Hoa Kỳ NSA phê duyệt)	MODEL_TRANSLATED	cybersecurity: encrypted key
+6d2_sense:c84783e01aaf6ffa	thứ tự sắp xếp byte Endianness (quy ước cách máy tính sắp xếp các byte tạo thành một số nhiều byte trong bộ nhớ như little-endian hay big-endian)	MODEL_TRANSLATED	programming: Endianness
+6d2_sense:6622dfd351e5e28f	nền tảng bảo vệ thiết bị đầu cuối EPP (tập hợp giải pháp phần mềm bảo vệ máy trạm và laptop như diệt virus, tường lửa cá nhân và phòng chống xâm nhập)	MODEL_TRANSLATED	cybersecurity: EPP
+6d2_sense:1e4bad95a7b56862	điểm cuối dịch vụ mạng endpoints (địa chỉ mạng cụ thể, thường là URL, nơi có thể kết nối tới một dịch vụ)	MODEL_TRANSLATED	computer_networks: endpoints
+6d2_sense:60d87354151cf351	âm báo máy bận (tín hiệu âm thanh gửi tới bên gọi báo hiệu không thể thiết lập kết nối yêu cầu)	MODEL_TRANSLATED	computer_networks: engaged tone
+6d2_sense:b9bbc559a4113690	công nghệ truyền dữ liệu EDGE (bản nâng cấp của mạng GPRS ghép nhiều khe thời gian để tăng tốc độ truyền tải GSM)	MODEL_TRANSLATED	cybersecurity: EDGE
+6d2_sense:19e428a0cc031193	hệ thống nhắn tin nâng cao trên mạng GSM (chuẩn gửi ảnh, âm thanh, hoạt ảnh và văn bản qua chuỗi nhiều tin nhắn SMS ghép lại)	MODEL_TRANSLATED	cybersecurity: Enhanced Messaging Service
+6d2_sense:36affa09600ca078	quy trình ghi danh định danh số Enrollment (quá trình nhà cung cấp định danh cấp tài khoản và gắn bộ xác thực cho người dùng đã xác minh danh tính)	MODEL_TRANSLATED	cybersecurity: Enrollment
+6d2_sense:24dc7fb004b69e75	mô hình tổ hợp ensemble (tập hợp nhiều mô hình huấn luyện độc lập rồi lấy trung bình hoặc gộp kết quả dự đoán nhằm nâng cao độ chính xác như rừng ngẫu nhiên)	MODEL_TRANSLATED	ai_ml: ensemble model collection
+6d2_sense:9427e537b9076564	thuật toán học có giám sát kết hợp nhiều giả thuyết (phương pháp tổ hợp các bộ dự đoán thành một mô hình chung)	MODEL_TRANSLATED	ai_ml: ensemble learning algorithm
+6d2_sense:725ff1b4ce370443	công nghệ thông tin doanh nghiệp (việc ứng dụng máy tính và thiết bị viễn thông để lưu trữ, truy xuất, truyền tải và xử lý dữ liệu trong hoạt động doanh nghiệp)	MODEL_TRANSLATED	computer_networks: enterprise IT
+6d2_sense:e2dac903a7ed58b1	quản trị tính di động doanh nghiệp EMM (hệ thống hỗ trợ triển khai chính sách và giám sát trạng thái tập thiết bị di động của tổ chức)	MODEL_TRANSLATED	cybersecurity: Enterprise Mobility Management
+6d2_sense:2e9eac1bc4c99afb	sổ đăng ký rủi ro cấp doanh nghiệp (hồ sơ rủi ro tổng hợp và chuẩn hóa dữ liệu từ sổ rủi ro của các đơn vị trực thuộc)	MODEL_TRANSLATED	cybersecurity: Enterprise Risk Register
+6d2_sense:c6ea69b8e46ee9b6	thực thể ký tự HTML/SGML Entity (chuỗi ký tự tham chiếu đại diện cho ký tự khác trong tài liệu đánh dấu như &lt; biểu thị dấu <)	MODEL_TRANSLATED	programming: HTML/SGML Entity
+6d2_sense:1ac771f61aa90f8c	thực thể dữ liệu trong cơ sở dữ liệu (đối tượng có thể lưu thông tin về nó hoặc một mục trong mảng, tập hợp các phần tử đồng loại)	MODEL_TRANSLATED	data_science: database Entity
+6d2_sense:19979e7445045fe3	xác thực thực thể Entity authentication (quy trình xác minh nguồn gốc thông tin hoặc xác định danh tính thực thể theo định danh được cấp)	MODEL_TRANSLATED	cybersecurity: Entity authentication
+6d2_sense:bd56523e7df19e02	thành phần Entity Bean trong Java EE (loại Enterprise JavaBean phía máy chủ đại diện cho dữ liệu bền vững lưu trong cơ sở dữ liệu)	MODEL_TRANSLATED	data_science: Entity Bean
+6d2_sense:0c917662eb6c2e9a	tiêu đề thực thể HTTP Entity header (trường tiêu đề mô tả siêu dữ liệu phần thân thông điệp HTTP như Content-Length, Content-Type, Expires)	MODEL_TRANSLATED	computer_networks: HTTP Entity header
+6d2_sense:4709bfd8703f404b	thẻ định danh thực thể ETag trong giao thức HTTP (mã định danh gắn với từng phiên bản tài nguyên và đổi mới khi nội dung thay đổi)	MODEL_TRANSLATED	computer_networks: entity tag
+6d2_sense:b11369fb6e7b61cb	độ hỗn loạn thông tin entropy (thước đo mức độ bất định của phân phối xác suất hoặc lượng thông tin trung bình mỗi mẫu, đạt cực đại khi mọi giá trị đồng xác suất)	MODEL_TRANSLATED	ai_ml: entropy
+6d2_sense:dfa640293740dfd5	đầu vào độ ngẫu nhiên Entropy Input (chuỗi bit cung cấp mức độ bất định tối thiểu được đánh giá cho bộ sinh số giả ngẫu nhiên DRBG)	MODEL_TRANSLATED	cybersecurity: Entropy Input
+6d2_sense:b5d750f4d9423192	kiểu liệt kê enumeration (kiểu dữ liệu cho phép biến nhận giá trị thuộc một tập hợp hằng số định sẵn)	MODEL_TRANSLATED	programming: enumeration
+6d2_sense:730e1a82a18a54a1	phong bì định tuyến thông điệp envelope (thông tin phục vụ định tuyến được truyền kèm thông điệp nhưng tách biệt khỏi phần nội dung chính)	MODEL_TRANSLATED	computer_networks: message envelope
+6d2_sense:d1d9e4680f311b08	môi trường trong học tăng cường (thế giới chứa tác tử, cho phép quan sát trạng thái và chuyển đổi trạng thái khi tác tử thực hiện hành động)	MODEL_TRANSLATED	ai_ml: RL environment
+6d2_sense:d344806b65b2a397	môi trường hệ thống (tổng thể phần mềm và phần cứng hiện hữu trên một hệ thống máy tính cụ thể)	MODEL_TRANSLATED	programming: system environment
+6d2_sense:fe99878a8c1f2d55	dữ liệu phản hồi từ môi trường (dữ liệu thô trả về cho tác tử AI ở giai đoạn phản hồi của vòng lặp tác tử như nhật ký lỗi hay mã HTML trang web)	MODEL_TRANSLATED	ai_ml: environment grounding
+6d2_sense:53c3847ac1308459	phần mềm trọng yếu theo Sắc lệnh Hành pháp Mỹ (phần mềm hoặc thành phần phụ thuộc chạy với đặc quyền cao, truy cập mạng/OT trực tiếp hoặc giữ vai trò tin cậy then chốt)	MODEL_TRANSLATED	cybersecurity: EO-critical software
+6d2_sense:9f39d573a74da959	Văn phòng Điều hành Tổng thống Hoa Kỳ EOP (cơ quan tham mưu trực tiếp gồm OMB, Hội đồng An ninh Quốc gia, OSTP và OPM)	MODEL_TRANSLATED	cybersecurity: EOP NIST glossary
+6d2_sense:54be8d357b3361e5	phương pháp kỳ vọng qua phép biến đổi EOT (kỹ thuật tối ưu mẫu đối kháng theo phân phối các phép biến đổi thực tế như xoay góc hay đổi điểm nhìn)	MODEL_TRANSLATED	cybersecurity: EOT adversarial ML
+6d2_sense:d311440f57c1a4a7	một lượt thử nghiệm hoàn chỉnh episode (mỗi lần tác tử học tăng cường thực hiện chuỗi tương tác học môi trường từ đầu đến kết thúc)	MODEL_TRANSLATED	ai_ml: RL episode
+6d2_sense:3c34f40afd548510	trí nhớ sự kiện của LLM (thông tin được nạp thêm sau quá trình huấn luyện trong phiên hội thoại hiện tại hoặc xuyên phiên, đối lập với trí nhớ ngữ nghĩa)	MODEL_TRANSLATED	ai_ml: episodic memory
+6d2_sense:f6f6b4c99e3bc8ae	một chu kỳ huấn luyện toàn tập epoch (lượt duyệt trọn vẹn qua toàn bộ tập huấn luyện sao cho mỗi mẫu dữ liệu được xử lý đúng một lần)	MODEL_TRANSLATED	ai_ml: training epoch
+6d2_sense:aa98519558d7480e	mốc thời gian gốc epoch (thời điểm cụ thể được chọn làm điểm tham chiếu hay giá trị không của một hệ thống tính thời gian)	MODEL_TRANSLATED	ai_ml: reference time epoch
+6d2_sense:9803087ef4bcf2a8	lượng nhỏ không đáng kể epsilon (giá trị hoặc thành phần cực nhỏ có thể bỏ qua trong tính toán)	MODEL_TRANSLATED	programming: epsilon
+6d2_sense:fa510072de56fee0	chính sách tham lam ngẫu nhiên epsilon-greedy (chiến lược học tăng cường chọn hành động ngẫu nhiên với xác suất epsilon và chọn hành động tối ưu với xác suất còn lại)	MODEL_TRANSLATED	ai_ml: epsilon greedy policy
+6d2_sense:ca7ba77c663d7fdd	máy trạng thái nhân quả cực tiểu epsilon-machine (ô-tô-mát tất định gồm các trạng thái nhân quả tạo thành mô hình dự báo tối giản mạnh nhất cho quá trình ngẫu nhiên)	MODEL_TRANSLATED	ai_ml: epsilon-machine
+6d2_sense:fd6d974e8e9169b0	thước đo công bằng bình đẳng cơ hội (đánh giá xem mô hình có đạt tỷ lệ dương tính thật đồng đều giữa mọi nhóm giá trị của thuộc tính nhạy cảm hay không)	MODEL_TRANSLATED	ai_ml: equality of opportunity
+6d2_sense:f3d2885095c6f297	cân bằng tần số tín hiệu (điều chỉnh sự cân đối giữa các thành phần tần số trong một tín hiệu điện tử)	MODEL_TRANSLATED	programming: equalize signal
+6d2_sense:aba52033e78758e1	thước đo công bằng xác suất ngang bằng equalized odds (đánh giá mô hình có tỷ lệ dương tính thật và âm tính giả đồng đều ở mọi nhóm thuộc tính nhạy cảm cho cả hai lớp)	MODEL_TRANSLATED	ai_ml: equalized odds
+6d2_sense:8013ba5964890d51	[Cần rà soát nguồn] Định nghĩa Erfc chỉ dẫn chiếu nội bộ tài liệu NIST ("defined in Section 5.5.3") mà không giải thích công thức hay ý nghĩa độc lập	HUMAN_REVIEW_REQUIRED	incomplete_section_reference
+6d2_sense:340dfd85f4c050a8	đơn vị erlang (thước đo thống kê không thứ nguyên biểu thị lưu lượng viễn thông so với dung lượng một kênh đơn)	MODEL_TRANSLATED	computer_networks: erlang
+6d2_sense:56e083ea6e03f986	quản trị rủi ro toàn tổ chức ERM (cách tiếp cận tổng thể xem xét tác động liên kết của toàn bộ rủi ro thay vì xử lý rời rạc từng bộ phận)	MODEL_TRANSLATED	cybersecurity: ERM
+6d2_sense:2159c52df7da2719	sổ đăng ký rủi ro cấp tổ chức ERR (danh mục rủi ro hợp nhất các hồ sơ rủi ro đã chuẩn hóa từ những đơn vị trực thuộc)	MODEL_TRANSLATED	cybersecurity: ERR
+6d2_sense:ae760e90e0fe524d	báo lỗi hoặc chứa lỗi (hiển thị thông báo lỗi hay tồn tại trục trặc kỹ thuật)	MODEL_TRANSLATED	computer_networks: error verb
+6d2_sense:333731f204a07620	gặp lỗi khi vận hành (hoạt động sai lệch do lỗi phần mềm, thường kèm thông báo lỗi)	MODEL_TRANSLATED	programming: error verb
+6d2_sense:c9c87e125a17d55c	có lỗi, bị hỏng hóc (chứa một hoặc nhiều lỗi kỹ thuật)	MODEL_TRANSLATED	computer_networks: errored
+6d2_sense:488be0384e9db6e5	độ mạnh bảo mật ước tính ES (mức độ an toàn mật mã tối đa ước lượng cho mô-đun RSA có độ dài nBits)	MODEL_TRANSLATED	cybersecurity: ES NIST
+6d2_sense:9a90e8b6ec8d4051	thoát ký tự đặc biệt escape (khiến ký tự được hiểu theo nghĩa nguyên văn thay vì ký hiệu điều khiển, thường bằng cách đặt ký tự tiền tố phía trước)	MODEL_TRANSLATED	programming: escape verb
+6d2_sense:6775dd8c0f9af0ba	ký tự thoát Escape character (ký tự làm thay đổi cách diễn giải một hoặc nhiều ký tự đứng sau nó để biểu diễn ký tự đặc biệt trong chuỗi hay biểu thức chính quy)	MODEL_TRANSLATED	programming: Escape character
+6d2_sense:6a2f0a78e847edd4	mã số sê-ri điện tử ESN (dãy số 32-bit định danh duy nhất nạp vào điện thoại CDMA từ khi sản xuất)	MODEL_TRANSLATED	cybersecurity: ESN
+6d2_sense:7922c85316aa05a9	tổng thể tài nguyên công nghệ thông tin của một tổ chức	MODEL_TRANSLATED	programming: IT estate
+6d2_sense:f61c466c8e986604	API Estimator cũ của TensorFlow (giao diện lập trình huấn luyện mô hình đã ngừng khuyến nghị, được thay thế bởi tf.keras)	MODEL_TRANSLATED	software_engineering: TensorFlow Estimator
+6d2_sense:43e583acd4d57768	đặc tả tương thích mật mã hóa dữ liệu Ethernet (chuẩn quy định yêu cầu mã hóa cho thiết bị mạng Ethernet lớp 2 tương tự HAIPE)	MODEL_TRANSLATED	cybersecurity: EDE-CIS
+6d2_sense:1116e6deb1a32f96	thực thi chuỗi mã nguồn lúc chạy (đánh giá hoặc chạy đoạn mã lưu dưới dạng chuỗi ký tự ngay trong thời gian thực thi)	MODEL_TRANSLATED	software_engineering: eval verb
+6d2_sense:69b540d04dbe0536	hệ thống đánh giá mô hình evals (cách gọi ngắn gọn chỉ các phép đánh giá năng lực LLM nói riêng và mọi mô hình nói chung)	MODEL_TRANSLATED	ai_ml: evals
+6d2_sense:71b1df1c28dcbbd2	tính toán và xác định giá trị của một biểu thức	MODEL_TRANSLATED	programming: evaluate expression
+6d2_sense:1f87d4abe532247f	trả về hoặc mang một giá trị xác định (khi thực thi biểu thức)	MODEL_TRANSLATED	programming: evaluate to value
+6d2_sense:fafe36454eb912fc	Danh sách Sản phẩm Đã Đánh giá EPL (danh mục sản phẩm đạt chuẩn kiểm định NIAP Common Criteria cũ, nay thay bằng Danh sách Sản phẩm Tuân thủ PCL)	MODEL_TRANSLATED	cybersecurity: EPL
+6d2_sense:3dbc94d44bf0f346	quá trình đánh giá chất lượng mô hình (đo lường hiệu năng của một mô hình hoặc so sánh nhiều mô hình với nhau)	MODEL_TRANSLATED	ai_ml: model evaluation
+6d2_sense:d870cadc29a034ef	Cấp độ Đảm bảo Đánh giá EAL (thang yêu cầu bảo chứng bảo mật theo chuẩn Common Criteria trước khi NIAP chuyển sang chương trình hồ sơ bảo vệ)	MODEL_TRANSLATED	cybersecurity: EAL
+6d2_sense:9b93f6a8c63fcb7f	tác tử thẩm định evaluator agent (tác tử AI chuyên kiểm tra, đánh giá kết quả của một tác tử khác trước khi chốt đầu ra)	MODEL_TRANSLATED	ai_ml: evaluator agent
+6d2_sense:d5fc1059ddd2fbbf	sự kiện DOM Event (tín hiệu tương tác hoặc thay đổi trạng thái phát sinh từ phần tử DOM mà mã JavaScript có thể lắng nghe và xử lý)	MODEL_TRANSLATED	programming: DOM Event
+6d2_sense:4a1a7f90615bc27c	sự kiện quan sát được trên hệ thống sản xuất (biến cố bao gồm thay đổi an ninh mạng có thể ảnh hưởng tới vận hành, năng lực hoặc uy tín)	MODEL_TRANSLATED	cybersecurity: manufacturing Event
+6d2_sense:e82fc7ba5c504bfb	gom nhóm và tổng hợp sự kiện (hợp nhất các thông tin hoặc nhật ký sự kiện tương đồng, có liên quan với nhau)	MODEL_TRANSLATED	cybersecurity: Event Aggregation
+6d2_sense:0110867d61125dda	tương quan sự kiện (tìm kiếm mối liên hệ giữa hai hay nhiều bản ghi nhật ký hệ thống)	MODEL_TRANSLATED	data_science: Event Correlation
+6d2_sense:ca4819eed5ae458b	luồng sự kiện liên tục Event Streaming (kiến trúc gửi dữ liệu sự kiện theo thời gian thực từ ứng dụng này sang ứng dụng khác để cập nhật hoạt động)	MODEL_TRANSLATED	software_engineering: Event Streaming
+6d2_sense:bbb6590ee9ff4804	kiến trúc hướng sự kiện EDA (mô hình thiết kế phần mềm xoay quanh việc tạo lập, truyền dẫn và xử lý các sự kiện thay đổi trạng thái ứng dụng)	MODEL_TRANSLATED	software_engineering: Event-Driven Architecture
+6d2_sense:aed729b19f80db1d	phản mẫu, có hại, không nên dùng (chỉ thói quen lập trình xấu hoặc thiết kế gây tác hại cho hệ thống)	MODEL_TRANSLATED	programming: evil bad practice
+6d2_sense:73ea8bbeecbce7ba	điểm truy cập giả mạo evil twin (trạm phát Wi-Fi trái phép đặt gần mạng hợp lệ nhằm nghe lén hoặc lừa đánh cắp thông tin)	MODEL_TRANSLATED	cybersecurity: evil twin
+6d2_sense:6c960121f634d49e	exabyte (đơn vị dung lượng bằng một tỷ tỷ 10¹⁸ byte hoặc 1.000 petabyte)	MODEL_TRANSLATED	programming: exabyte
+6d2_sense:613bcae1588f2d9e	thước đo khớp chính xác tuyệt đối exact match (chỉ số đánh giá đầu ra mô hình phải trùng khớp hoàn toàn từng ký tự với văn bản chuẩn mới tính đúng)	MODEL_TRANSLATED	ai_ml: exact match
+6d2_sense:ca37343ad7a8c57a	mẫu dữ liệu example (một hàng giá trị đặc trưng kèm nhãn nếu là học có giám sát để huấn luyện hoặc không nhãn để suy luận)	MODEL_TRANSLATED	ai_ml: ML example
+6d2_sense:123d0cda442a007c	ngoại lệ gián đoạn thực thi Exception (tình huống lỗi làm ngắt luồng chạy bình thường của chương trình, thường gặp do lỗi cú pháp hay lỗi runtime)	MODEL_TRANSLATED	programming: JS Exception
+6d2_sense:3aa1d865c82bd187	ngoại lệ xử lý lỗi Exception (sự gián đoạn luồng xử lý bình thường do điều kiện lỗi, có thể được ném ra từ một phần chương trình và bắt xử lý ở nơi khác)	MODEL_TRANSLATED	programming: Exception handling
+6d2_sense:13353d4b2bb0fd0b	mã tổng đài nội vùng exchange (cụm chữ số trong số điện thoại đại diện cho trạm tổng đài trung tâm)	MODEL_TRANSLATED	computer_networks: telephone exchange
+6d2_sense:6b73b2d3967302bb	phép toán loại trừ hoặc XOR (phép cộng theo từng bit mô-đun 2 giữa hai chuỗi bit có cùng độ dài)	MODEL_TRANSLATED	cybersecurity: exclusive-OR
+6d2_sense:7e8b58a4f0e94e8c	mã thực thi executable code (tập chỉ thị máy tính ở dạng chạy trực tiếp được, tạo ra từ mã nguồn qua biên dịch hoặc hợp dịch và liên kết)	MODEL_TRANSLATED	software_engineering: executable code
+6d2_sense:402940621301e1d3	thực thi trực tiếp tại chỗ XIP (cơ chế cho phép chạy mã chương trình thẳng từ bộ nhớ flash mà không cần nạp vào RAM)	MODEL_TRANSLATED	cybersecurity: eXecute In Place
+6d2_sense:6e43866c919c9ffa	sự thực thi chương trình (quá trình máy tính thi hành một chỉ thị, chương trình hoặc phân đoạn lệnh)	MODEL_TRANSLATED	programming: execution
+6d2_sense:49e5563e61c9fbec	Văn phòng Điều hành Tổng thống Hoa Kỳ (bộ máy tham mưu trực tiếp gồm OMB, Hội đồng An ninh Quốc gia, OSTP và OPM)	MODEL_TRANSLATED	cybersecurity: Executive Office of the President
+6d2_sense:bc3a3a4017bdea28	Sắc lệnh Hành pháp Executive Order (mệnh lệnh có giá trị pháp lý do Tổng thống Hoa Kỳ ban hành chỉ đạo các cơ quan hành chính liên bang)	MODEL_TRANSLATED	cybersecurity: Executive Order
+6d2_sense:75c2968a1027a6ba	bộ thực thi executor (thành phần trong hệ thống đảm nhiệm việc chạy hoặc thi hành tác vụ, mã lệnh)	MODEL_TRANSLATED	programming: executor
+6d2_sense:41f3805f134e35b3	siêu dữ liệu tệp ảnh EXIF (chuẩn lưu thông số kỹ thuật như kích thước điểm ảnh, tốc độ màn trập, khẩu độ, ISO và ngày chụp ngay trong tệp đa phương tiện)	MODEL_TRANSLATED	programming: EXIF
+6d2_sense:51ab297c274cea29	thoát hoặc kết thúc chương trình, hàm con	MODEL_TRANSLATED	programming: exit verb
+6d2_sense:de7fa1f022cd89b2	thuộc tính mở rộng tự do Expando (thuộc tính gắn thêm bằng JavaScript vào nút DOM hoặc đối tượng ngoài đặc tả chuẩn)	MODEL_TRANSLATED	software_engineering: Expando
+6d2_sense:bd3ff903eea58f05	kỳ vọng qua phép biến đổi EOT (kỹ thuật huấn luyện mẫu đối kháng giữ nguyên hiệu lực dưới các biến đổi thực tế như góc nhìn hay xoay ảnh)	MODEL_TRANSLATED	cybersecurity: expectation over transformation
+6d2_sense:41eb8bc6c0860abf	tốn tài nguyên, chi phí tính toán cao (tiêu tốn nhiều thời gian xử lý hoặc tài nguyên hệ thống)	MODEL_TRANSLATED	programming: expensive resource
+6d2_sense:003c10e9d10b84c2	phát lại trải nghiệm experience replay (kỹ thuật DQN lưu các chuyển trạng thái vào bộ đệm rồi lấy mẫu ngẫu nhiên để giảm tương quan thời gian khi huấn luyện)	MODEL_TRANSLATED	ai_ml: experience replay
+6d2_sense:257b401b66aa6cee	làm hết hạn, vô hiệu hóa (khiến phiên làm việc hoặc chứng chỉ không còn hiệu lực)	MODEL_TRANSLATED	programming: expire
+6d2_sense:051600fdaee23ffe	tách chuỗi ký tự theo dấu phân cách (chia một chuỗi văn bản thành nhiều chuỗi con bằng cách loại bỏ ký tự ngăn cách)	MODEL_TRANSLATED	programming: explode string
+6d2_sense:930042c48c70efea	giải nén dữ liệu đã nén kiểu implode (khôi phục dữ liệu về dạng chưa nén trước đó)	MODEL_TRANSLATED	programming: explode decompress
+6d2_sense:0d3817ee65e3fe65	hiện tượng bùng nổ gradient (xu hướng đạo hàm trong mạng nơ-ron sâu, nhất là RNN, tăng vọt quá lớn gây cập nhật trọng số mất kiểm soát)	MODEL_TRANSLATED	ai_ml: exploding gradient problem
+6d2_sense:93d867bc0443343a	mã hoặc kỹ thuật khai thác lỗ hổng exploit (chương trình hay phương pháp lợi dụng điểm yếu bảo mật trong phần mềm khác)	MODEL_TRANSLATED	cybersecurity: exploit noun
+6d2_sense:37d92eb3ab60abb3	trình duyệt quản lý tệp trực quan explorer (giao diện hiển thị cấu trúc hệ thống tệp tin cho phép người dùng điều hướng)	MODEL_TRANSLATED	programming: explorer UI
+6d2_sense:bc8021395afff63e	bùng nổ tăng trưởng vô hạn (chỉ quy tắc ô-tô-mát tế bào có xu hướng phát triển vô tận và khó đoán từ mẫu ngẫu nhiên hữu hạn)	MODEL_TRANSLATED	programming: explosive cellular automaton
+6d2_sense:6dea1a343d41b521	giàu sức biểu đạt (có khả năng diễn tả đa dạng nhiều ý niệm hoặc cấu trúc trong ngôn ngữ lập trình, logic)	MODEL_TRANSLATED	programming: expressive
+6d2_sense:8d025c6b11213608	hàm đầu ra mở rộng tùy ý XOF (hàm trên chuỗi bit cho phép kéo dài đầu ra tới độ dài mong muốn bất kỳ)	MODEL_TRANSLATED	cybersecurity: XOF
+6d2_sense:2b31938da4f6e0cd	giao thức xác thực mở rộng EAP (khung chuẩn hóa cho phép tích hợp tùy ý các phương thức xác thực vào nhiều giao thức mạng)	MODEL_TRANSLATED	cybersecurity: EAP
+6d2_sense:9a512a19dc7ec422	định dạng mô tả danh sách kiểm tra mở rộng XCCDF (ngôn ngữ chuẩn SCAP dùng để đặc tả bảng kiểm bảo mật và báo cáo kết quả kiểm tra)	MODEL_TRANSLATED	cybersecurity: XCCDF
+6d2_sense:7afe1f51b17026f8	giao diện phần mềm điều khiển mở rộng EFI (đặc tả chuẩn giao tiếp giữa hệ điều hành và firmware phần cứng, tiền thân của UEFI)	MODEL_TRANSLATED	software_engineering: EFI
+6d2_sense:86c53aa0b3bab8d3	số máy nhánh nội bộ extension (mã số dùng để chỉ định một máy điện thoại cụ thể trong mạng viễn thông)	MODEL_TRANSLATED	computer_networks: telephone extension
+6d2_sense:0be078d9b33ee7bb	tiện ích mở rộng phần mềm extension (thành phần tùy chọn giúp bổ sung tính năng mới cho ứng dụng)	MODEL_TRANSLATED	programming: software extension
+6d2_sense:be16eee55f57528c	vùng lưu trữ liền kề extent (khoảng không gian lưu trữ liên tục trên hệ thống tệp tin)	MODEL_TRANSLATED	programming: file system extent
+6d2_sense:b96a62c3c23f450d	giao thức cổng biên ngoài eBGP (hoạt động BGP trao đổi thông tin định tuyến giữa hai hay nhiều hệ tự trị AS khác nhau)	MODEL_TRANSLATED	computer_networks: eBGP
+6d2_sense:35a2c661536ee643	biến liên kết ngoài external (biến khai báo trong mã nguồn nhưng lấy giá trị tham chiếu từ nguồn bên ngoài)	MODEL_TRANSLATED	software_engineering: external variable
+6d2_sense:6648d8b4db540c12	đơn vị điều phối tiếp nhận lỗ hổng bên ngoài (tổ chức thương mại, mã nguồn mở hoặc cơ quan ngoài phạm vi FCB tiếp nhận báo cáo lỗ hổng bảo mật)	MODEL_TRANSLATED	cybersecurity: external coordinator
+6d2_sense:a165414dbccf766a	tập dữ liệu tóm tắt cực gọn Extreme Summarization (bộ chuẩn đánh giá khả năng LLM tóm tắt tin tức BBC thành duy nhất một câu)	MODEL_TRANSLATED	ai_ml: XSum dataset
+6d2_sense:c518bb91b0924a1e	kích thước ngoại sinh trong CSS (kích thước phần tử do ràng buộc bố cục từ bên ngoài quy định trực tiếp qua width, height thay vì phụ thuộc nội dung)	MODEL_TRANSLATED	programming: CSS Extrinsic size
+6d2_sense:c9528f90b01f6deb	điểm số F1 (thước đo tổng hợp cho phân loại nhị phân cân bằng giữa độ chính xác precision và độ phủ recall)	MODEL_TRANSLATED	ai_ml: F1 score
+6d2_sense:6e0d3639494fb3e8	tín hiệu xác nhận đã nhận và hiểu thông điệp trong liên lạc mạng	MODEL_TRANSLATED	computer_networks: FAB
+6d2_sense:92630e765a3d6300	cấu trúc mạng lưới liên kết nút fabric (tập hợp các nút kết nối đan xen giống tấm vải dệt khi vẽ sơ đồ hệ thống)	MODEL_TRANSLATED	programming: network fabric
+6d2_sense:21d3543b3143bd7b	mẫu thiết kế mặt tiền Facade pattern (mẫu cấu trúc cung cấp một giao diện đơn giản đại diện cho cả một hệ thống mã nguồn hoặc thư viện phức tạp)	MODEL_TRANSLATED	software_engineering: facade pattern
+6d2_sense:a39fad6b549f4239	giá trị sự kiện đơn lẻ trong kho dữ liệu fact (phép đo hoặc dữ liệu riêng lẻ ở mức chi tiết nhỏ nhất của data warehouse)	MODEL_TRANSLATED	data_science: data warehouse fact
+6d2_sense:8b152cea8fb4c55a	bảng sự kiện fact table (bảng cơ sở dữ liệu lưu trữ các phép đo, chỉ số hoặc sự kiện của một quy trình nghiệp vụ)	MODEL_TRANSLATED	data_science: fact table
+6d2_sense:8320e0735ee0717d	yếu tố xác thực authentication factor (ba nhóm gồm thứ bạn biết, thứ bạn sở hữu và đặc điểm sinh trắc gắn với mỗi trình xác thực)	MODEL_TRANSLATED	cybersecurity: authentication factor
+6d2_sense:913d4b3da3e427b2	hàm hoặc phương thức khởi tạo đối tượng factory (thành phần tạo ra các thực thể đối tượng mới trong chương trình hoặc thư viện)	MODEL_TRANSLATED	programming: object factory
+6d2_sense:8e379bbac8ce5c82	mẫu phương thức khởi tạo factory method pattern (mẫu thiết kế khởi tạo tách rời việc tạo đối tượng thông qua phương thức trừu tượng trong lớp)	MODEL_TRANSLATED	software_engineering: factory method pattern
+6d2_sense:4b7f749ceb77e295	tính xác thực thực tế factuality (thuộc tính mô tả đầu ra của mô hình học máy dựa trên sự thật khách quan thay vì chỉ số đo đơn thuần)	MODEL_TRANSLATED	ai_ml: factuality
+6d2_sense:c4c252fdb194b595	quy trình thanh tra Fagan (quy trình rà soát có cấu trúc nhằm phát hiện lỗi trong mã nguồn, đặc tả và tài liệu thiết kế phần mềm)	MODEL_TRANSLATED	software_engineering: Fagan inspection
+6d2_sense:820dbfaa7e55fb3c	chế độ dừng an toàn fail safe (cơ chế ngắt chức năng hệ thống khi có sự cố để ngăn hư hại tài nguyên, dữ liệu và tính mạng dù vẫn có thể gây lộ lọt bảo mật)	MODEL_TRANSLATED	cybersecurity: fail safe
+6d2_sense:df6649aa82ab7e8e	Bộ nguyên tắc Thực hành Thông tin Công bằng FIPPs (hệ thống nguyên tắc quốc tế từ thập niên 1970 hướng dẫn tổ chức xử lý dữ liệu cá nhân)	MODEL_TRANSLATED	cybersecurity: Fair Information Practice Principles
+6d2_sense:f066d36ce55e7830	ràng buộc công bằng fairness constraint (áp dụng điều kiện lên thuật toán học máy như hậu xử lý, phạt hàm mất mát hoặc ràng buộc tối ưu hóa để bảo đảm công bằng)	MODEL_TRANSLATED	ai_ml: fairness constraint
+6d2_sense:361e77a92f85efd3	chỉ số đo lường công bằng fairness metric (định nghĩa toán học đo được cho sự công bằng của mô hình như equalized odds hay demographic parity)	MODEL_TRANSLATED	ai_ml: fairness metric
+6d2_sense:4da4c3030a25bd4c	Cấp độ Đảm bảo Liên kết định danh FAL (cấp độ mô tả giao thức xác nhận dùng để truyền thông tin xác thực và thuộc tính tới bên tin cậy)	MODEL_TRANSLATED	cybersecurity: FAL
+6d2_sense:d025b79fd6c8e0cd	căn chỉnh dự phòng trong CSS Box Alignment (cơ chế tự chọn kiểu căn lề thay thế khi kiểu căn chỉnh yêu cầu không đủ điều kiện áp dụng)	MODEL_TRANSLATED	programming: CSS Fallback alignment
+6d2_sense:611f9889d17aa0df	tỷ lệ chấp nhận sai FAR (tỷ lệ giao dịch xác thực nhận nhầm các yêu cầu mạo danh là hợp lệ)	MODEL_TRANSLATED	cybersecurity: false accept rate
+6d2_sense:33930f7afb681a9d	tỷ lệ khớp sai FMR (tỷ lệ đối sánh sinh trắc học nhận nhầm trên từng phép so sánh đơn lẻ)	MODEL_TRANSLATED	cybersecurity: False Match Rate
+6d2_sense:08fcbedc876c76af	âm tính giả false negative (trường hợp mô hình phân loại dự đoán nhầm mẫu thực tế là dương tính thành lớp âm tính)	MODEL_TRANSLATED	ai_ml: false negative
+6d2_sense:05878a3e512cbbf6	tỷ lệ âm tính giả FNR (tỷ lệ các mẫu dương tính thực tế bị mô hình dự đoán sai thành lớp âm tính)	MODEL_TRANSLATED	ai_ml: false negative rate
+6d2_sense:e342564c20ff5d00	tỷ lệ không khớp sai FNMR (tỷ lệ đối sánh sinh trắc học từ chối nhầm mẫu hợp lệ trên từng phép so sánh đơn lẻ)	MODEL_TRANSLATED	cybersecurity: False Non-Match Rate
+6d2_sense:cbca666365ee4f75	tỷ lệ dương tính giả FPR (tỷ lệ các mẫu âm tính thực tế bị mô hình dự đoán nhầm thành lớp dương tính)	MODEL_TRANSLATED	ai_ml: false positive rate
+6d2_sense:0cd81895fb1587f5	giá trị quy đổi sai falsy (giá trị trong JavaScript được ép kiểu thành false khi đứng trong ngữ cảnh điều kiện logic như 0, chuỗi rỗng hay null)	MODEL_TRANSLATED	programming: Falsy
+6d2_sense:8b150be8954a2f29	tỷ lệ chấp nhận nhầm FAR (tỷ lệ nhận diện sai tính trên một phiên giao dịch xác thực)	MODEL_TRANSLATED	cybersecurity: FAR
+6d2_sense:a3e264919a68167e	mã số định danh cơ quan thẻ thông minh liên bang FASC-N (trường dữ liệu 25 byte trên thẻ PIV chuẩn FIPS 201 phục vụ kiểm soát vào ra vật lý)	MODEL_TRANSLATED	cybersecurity: FASC-N
+6d2_sense:83a6d4a24176c7f2	nhanh, tốc độ truyền cao (có khả năng truyền tải dữ liệu trong khoảng thời gian ngắn)	MODEL_TRANSLATED	programming: fast data transfer
+6d2_sense:b69a6964aaed64e9	âm báo bận nhanh trên đường dây thoại (tín hiệu dồn dập hơn âm bận thường báo hiệu không còn tuyến truyền dẫn khả dụng tới số gọi)	MODEL_TRANSLATED	computer_networks: fast busy signal
+6d2_sense:1aacd49157d2d6c2	suy giảm tốc độ học nhanh fast decay (kỹ thuật giảm nhanh hệ số học khi huấn luyện LLM giúp tránh quá khớp và cải thiện khả năng tổng quát hóa)	MODEL_TRANSLATED	ai_ml: fast decay
+6d2_sense:e0ee228ea690dd19	điện tín chuyển phát nhanh (bức điện gửi cả ngày lẫn đêm theo cước đầy đủ để giao ngay lập tức)	MODEL_TRANSLATED	computer_networks: fast telegram
+6d2_sense:c71a328be50dedb1	bản sao lưu thế hệ cha father (phiên bản tệp lưu trữ cũ ngay trước bản hiện tại và được tạo ra từ bản thế hệ ông grandfather)	MODEL_TRANSLATED	programming: father backup file
+6d2_sense:f9dc5f2970180808	biểu tượng trang web Favicon (ảnh biểu tượng cỡ nhỏ thường 16×16 pixel gắn kèm website để hiển thị trên tab trình duyệt và thanh dấu trang)	MODEL_TRANSLATED	computer_networks: Favicon
+6d2_sense:9aad75d51377466b	biểu tượng nhận diện website Favicon (biểu tượng nhỏ gắn với một trang web hiển thị trên tab hoặc thanh địa chỉ trình duyệt)	MODEL_TRANSLATED	programming: Favicon
+6d2_sense:29df0fcda6b21ae8	Cơ quan Điều phối Liên bang về lỗ hổng bảo mật FCB (liên minh điều phối tiếp nhận báo cáo và phát hành cảnh báo lỗ hổng cấp chính phủ Mỹ)	MODEL_TRANSLATED	cybersecurity: FCB
+6d2_sense:e9dcbcd810ef3a5d	Hệ thống Quản lý Khóa Mật mã Liên bang FCKMS (hệ thống quản lý khóa tuân thủ tiêu chuẩn NIST SP 800-152)	MODEL_TRANSLATED	cybersecurity: FCKMS
+6d2_sense:d39e7c9cc3e74ea4	thành phần hệ thống quản lý khóa FCKMS (bất kỳ phần cứng, phần mềm hay firmware nào dùng để triển khai FCKMS)	MODEL_TRANSLATED	cybersecurity: FCKMS Component
+6d2_sense:96991872b6dbaff0	thiết bị hệ thống quản lý khóa FCKMS (tổ hợp thành phần FCKMS phục vụ mục đích cụ thể như tường lửa, bộ định tuyến hay mô-đun mật mã)	MODEL_TRANSLATED	cybersecurity: FCKMS Device
+6d2_sense:6440f436cafa9ed2	dịch vụ bảo vệ dữ liệu FCKMS (các cơ chế bảo đảm toàn vẹn, bí mật và xác thực nguồn dữ liệu trong hệ thống quản lý khóa)	MODEL_TRANSLATED	cybersecurity: FCKMS services
+6d2_sense:0a5308a65d592e68	Ủy ban Liên bang về Phương pháp Thống kê FCSM (ủy ban liên ngành Mỹ trực thuộc OMB tư vấn phương pháp nâng cao chất lượng số liệu liên bang)	MODEL_TRANSLATED	cybersecurity: FCSM
+6d2_sense:0d68e05875b0303c	Kiến trúc Doanh nghiệp Liên bang FEA (khung chuẩn hóa hoạt động hành chính công do OMB phát triển nhằm hiện đại hóa bộ máy chính phủ Mỹ)	MODEL_TRANSLATED	software_engineering: FEA
+6d2_sense:1fa65745f3590be1	đặc trưng đầu vào feature (biến đầu vào của mô hình học máy dùng làm thành phần trong mỗi mẫu dữ liệu huấn luyện)	MODEL_TRANSLATED	ai_ml: ML feature
+6d2_sense:f1ad80302b115fae	đặc trưng giao chéo feature cross (đặc trưng tổng hợp mới tạo bằng cách kết hợp nhân chéo các đặc trưng phân loại hoặc chia khoảng)	MODEL_TRANSLATED	data_science: feature cross
+6d2_sense:d22e952a48da6bd1	kỹ nghệ đặc trưng feature engineering (quy trình xác định các đặc trưng hữu ích và biến đổi dữ liệu thô thành dạng biểu diễn hiệu quả cho mô hình)	MODEL_TRANSLATED	data_science: feature engineering
+6d2_sense:5efb78d63d542e08	[Cần rà soát nguồn] Định nghĩa feature extraction trong nguồn bị cắt cụt giữa từ ("calculated by an unsupervised or pre; Synonym for feature engineering")	HUMAN_REVIEW_REQUIRED	truncated_definition_source
+6d2_sense:8207f50e0821108c	mức độ quan trọng của đặc trưng feature importances (chỉ số đo lường mức đóng góp của từng biến đặc trưng đối với dự đoán của mô hình)	MODEL_TRANSLATED	data_science: feature importances
+6d2_sense:8f6805b08695d80b	tập đặc trưng feature set (nhóm các biến đặc trưng đầu vào được dùng để huấn luyện một mô hình học máy)	MODEL_TRANSLATED	ai_ml: feature set
+6d2_sense:2569726f674d43fd	đặc tả trích xuất đặc trưng feature spec (cấu hình mô tả khóa, kiểu dữ liệu và độ dài cố định hay biến thiên để rút trích dữ liệu từ tf.Example)	MODEL_TRANSLATED	cloud_computing: feature spec
+6d2_sense:b7bd64be14dcf547	véc-tơ đặc trưng feature vector (mảng giá trị đặc trưng của một mẫu dữ liệu đưa vào khi huấn luyện và suy luận)	MODEL_TRANSLATED	ai_ml: feature vector
+6d2_sense:76a790c5d5ebdce1	quá trình đặc trưng hóa featurization (trích xuất thông tin từ dữ liệu đầu vào như văn bản hay video và ánh xạ thành véc-tơ đặc trưng)	MODEL_TRANSLATED	data_science: featurization
+6d2_sense:f76a5cedff810d0c	cơ quan liên bang Hoa Kỳ (bất kỳ bộ, cơ quan trực thuộc hoặc tổ chức độc lập nào được công nhận thuộc nhánh hành pháp liên bang)	MODEL_TRANSLATED	cybersecurity: federal agency
+6d2_sense:6978202cb017afa4	Số Chứng chỉ Thông minh Cơ quan Liên bang FASC-N (trường dữ liệu 25 byte trên thẻ PIV chuẩn FIPS 201 dùng cho kiểm soát truy cập vật lý)	MODEL_TRANSLATED	cybersecurity: FASC-N expanded
+6d2_sense:9a55addca97328a3	Ủy ban Liên bang về Phương pháp Thống kê FCSM (hội đồng liên ngành do OMB thành lập để tư vấn phương pháp nâng cao chất lượng thống kê liên bang)	MODEL_TRANSLATED	cybersecurity: FCSM expanded
+6d2_sense:bbfb66bd5095cd2e	mã số định danh thiết bị của Ủy ban Truyền thông Liên bang Mỹ FCC ID (mã cấp cho mọi điện thoại không dây được phép bán hợp pháp tại Hoa Kỳ)	MODEL_TRANSLATED	cybersecurity: FCC ID
+6d2_sense:58707576ff9cc5b0	Cơ quan Điều phối Liên bang về Lỗ hổng Bảo mật FCB (tổ chức đầu mối phối hợp tiếp nhận và công bố cảnh báo lỗ hổng an ninh mạng cấp liên bang)	MODEL_TRANSLATED	cybersecurity: FCB expanded
+6d2_sense:17ee0e15c5e926c3	Hệ thống Quản lý Khóa Mật mã Liên bang FCKMS (hệ thống CKMS đáp ứng đầy đủ các yêu cầu của tiêu chuẩn NIST SP 800-152)	MODEL_TRANSLATED	cybersecurity: FCKMS expanded
+6d2_sense:58b1488c5ad6e66e	Cấu hình Cốt lõi Máy trạm Liên bang FDCC (bộ cấu hình bảo mật bắt buộc theo quy định OMB cho máy trạm và laptop chính phủ chạy Windows XP/Vista)	MODEL_TRANSLATED	cybersecurity: FDCC
+6d2_sense:d78d88c57eb64a0b	Hiệp hội Giảng dạy An toàn Hệ thống Thông tin Liên bang FISSEA (tổ chức nâng cao nhận thức và kiến thức an ninh CNTT trong khu vực chính phủ)	MODEL_TRANSLATED	cybersecurity: FISSEA expanded
+6d2_sense:82b648cb0874eccc	danh tính liên kết Federated identity (hệ thống cho phép nhà cung cấp định danh IdP làm trung gian để người dùng đăng nhập nhiều dịch vụ chỉ với một bộ thông tin)	MODEL_TRANSLATED	programming: Federated identity
+6d2_sense:41198016f07c3584	học liên kết federated learning (phương pháp huấn luyện mô hình học máy phân tán trên dữ liệu cục bộ tại thiết bị người dùng mà không tải dữ liệu gốc lên máy chủ)	MODEL_TRANSLATED	ai_ml: federated learning
+6d2_sense:4f6e6f1157867162	liên kết mạng tương thông federation (tập hợp các nhà cung cấp mạng hoặc viễn thông phối hợp bảo đảm khả năng liên vận hành)	MODEL_TRANSLATED	computer_networks: network federation
+6d2_sense:6a35dce42324888e	Ban Quản trị Liên minh Định danh Federation Administrators (đơn vị chịu trách nhiệm quản lý và vận hành hệ thống liên kết định danh)	MODEL_TRANSLATED	cybersecurity: Federation Administrators
+6d2_sense:7f33e7ed5d558757	Cấp độ Đảm bảo Liên kết định danh FAL (mức độ bảo chứng quy trình truyền thông tin xác thực và thuộc tính thuê bao tới bên tin cậy)	MODEL_TRANSLATED	cybersecurity: FAL expanded
+6d2_sense:364be72668d9e744	Nhà cung cấp Dịch vụ Chứng thực Liên kết CSP (thực thể tin cậy đăng ký bộ xác thực và cấp phát thông tin định danh điện tử cho thuê bao)	MODEL_TRANSLATED	cybersecurity: Federation CSP
+6d2_sense:2c1d3245b285571b	mã hóa cấu trúc Feistel (cấu trúc đối xứng lặp qua nhiều vòng hàm xử lý dùng trong thiết kế mật mã khối)	MODEL_TRANSLATED	cybersecurity: Feistel cipher
+6d2_sense:e55b404bb98b1bdd	chỉ thị kiểm soát nguồn tải CSP Fetch directive (quy tắc trong tiêu đề Content-Security-Policy quy định nơi trình duyệt được phép tải tập lệnh, phông chữ hay tài nguyên)	MODEL_TRANSLATED	programming: CSP Fetch directive
+6d2_sense:158a9022db42faf9	tiêu đề yêu cầu siêu dữ liệu tải tài nguyên HTTP Fetch metadata (nhóm header cung cấp ngữ cảnh nguồn gốc yêu cầu để máy chủ áp dụng chính sách cách ly tài nguyên)	MODEL_TRANSLATED	computer_networks: Fetch metadata request header
+6d2_sense:a59562ffab41f691	học ít mẫu few-shot learning (hướng tiếp cận học máy huấn luyện mô hình phân loại hiệu quả chỉ từ một lượng rất nhỏ mẫu huấn luyện)	MODEL_TRANSLATED	ai_ml: few-shot learning
+6d2_sense:8e882a9ae645f964	gợi ý ít mẫu few-shot prompting (câu lệnh prompt kèm vài ví dụ minh họa mẫu cách phản hồi để định hướng câu trả lời của mô hình ngôn ngữ lớn)	MODEL_TRANSLATED	ai_ml: few-shot prompting
+6d2_sense:2d812f195ef416de	mật mã học trường hữu hạn FFC (nhóm phương pháp mật mã khóa công khai thực hiện phép toán trong nhóm nhân của một trường hữu hạn)	MODEL_TRANSLATED	cybersecurity: FFC
+6d2_sense:09662802ce189ed1	sợi thực thi nhẹ fiber (luồng điều phối thực thi siêu nhẹ do ứng dụng quản lý trong không gian người dùng)	MODEL_TRANSLATED	programming: fiber thread
+6d2_sense:f543aab124c80c27	thư viện cấu hình Fiddle (công cụ cấu hình viết bằng Python cho phép thiết lập tham số hàm và lớp mô hình học máy mà không xâm lấn mã nguồn)	MODEL_TRANSLATED	ai_ml: Fiddle library
+6d2_sense:0247236d96fb4d23	trường bộ nhớ được kiểm soát truy cập field (vùng bộ nhớ hoặc lưu trữ dành riêng cho một giá trị cụ thể chịu sự kiểm soát truy cập ảo)	MODEL_TRANSLATED	programming: memory field
+6d2_sense:4039f8313ab3a224	dạng chuẩn thứ năm 5NF (mức chuẩn hóa cơ sở dữ liệu quan hệ khi đã đạt chuẩn 4NF và mọi phụ thuộc kết nối đều suy ra từ khóa ứng viên)	MODEL_TRANSLATED	data_science: fifth normal form
+6d2_sense:42e38bc0f25dabc5	nhóm tệp dữ liệu filegroup (tập hợp các tệp tin cơ sở dữ liệu được quản trị thống nhất như một đơn vị)	MODEL_TRANSLATED	data_science: filegroup
+6d2_sense:8c88b5c99069bfd7	trình quản lý tệp tin filer (phần mềm dùng để sắp xếp và thao tác với tệp dữ liệu)	MODEL_TRANSLATED	programming: filer
+6d2_sense:28d7b971296cdb4e	Danh mục Danh sách Kiểm tra Hoàn chỉnh FCL (danh sách tổng hợp mọi bảng kiểm bảo mật hoàn chỉnh trên kho lưu trữ NIST)	MODEL_TRANSLATED	cybersecurity: Final Checklist List
+6d2_sense:65a1ca4654d7bc65	tinh chỉnh mô hình fine-tuning (lượt huấn luyện bổ sung theo tác vụ cụ thể trên mô hình tiền huấn luyện để điều chỉnh tham số cho bài toán riêng)	MODEL_TRANSLATED	ai_ml: fine-tuning
+6d2_sense:42b56d6436f6914f	dấu vân tay khóa mật mã fingerprint (chuỗi định danh rút gọn duy nhất của một khóa công khai trong mật mã bất đối xứng)	MODEL_TRANSLATED	cybersecurity: key fingerprint
+6d2_sense:8bb963de789cc73a	kỹ thuật lấy dấu vân tay trình duyệt Fingerprinting (thu thập và kết hợp thông tin phiên bản trình duyệt, múi giờ, phông chữ, bộ giải mã để nhận diện người dùng)	MODEL_TRANSLATED	programming: browser Fingerprinting
+6d2_sense:f1a68e1dc6e56ad1	mật mã học trường hữu hạn FFC (hệ phương pháp mật mã khóa công khai dựa trên phép toán nhóm nhân của trường hữu hạn)	MODEL_TRANSLATED	cybersecurity: Finite Field Cryptography
+6d2_sense:8f214e48527e0e8f	Bộ nguyên tắc Thực hành Thông tin Công bằng FIPPs (các nguyên tắc hướng dẫn tổ chức xử lý dữ liệu cá nhân hình thành từ thập niên 1970)	MODEL_TRANSLATED	cybersecurity: FIPPs
+6d2_sense:cc4395d3e339224b	Tiêu chuẩn Xử lý Thông tin Liên bang FIPS (bộ chuẩn kỹ thuật và bảo mật máy tính cho cơ quan chính phủ Hoa Kỳ)	MODEL_TRANSLATED	cybersecurity: FIPS
+6d2_sense:773042bb543d2399	Ấn phẩm Tiêu chuẩn Xử lý Thông tin Liên bang FIPS PUB (tài liệu công bố chính thức các chuẩn FIPS)	MODEL_TRANSLATED	cybersecurity: FIPS PUB
+6d2_sense:b586f279ad3fc1b7	mật mã đạt chuẩn kiểm định FIPS (mô-đun mật mã được chương trình CMVP xác nhận đáp ứng yêu cầu chuẩn FIPS 140-2 và thuật toán qua kiểm thử CAVP)	MODEL_TRANSLATED	cybersecurity: FIPS-validated cryptography
+6d2_sense:f4e8175d9bea2860	hệ điều hành di động mã nguồn mở Firefox OS (nền tảng di động cũ do Mozilla phát triển, trước khi ra mắt có tên gọi Boot2Gecko)	MODEL_TRANSLATED	software_engineering: Firefox OS
+6d2_sense:2688bd6bb0abe77d	tường lửa Firewall (hệ thống phần cứng, phần mềm hoặc kết hợp dùng để lọc lưu lượng mạng dựa trên các quy tắc định sẵn)	MODEL_TRANSLATED	cybersecurity: Firewall rules
+6d2_sense:59bebd1df849fc78	tường lửa kiểm soát lưu lượng mạng Firewall (hệ thống cho phép hoặc chặn kết nối theo cổng, địa chỉ IP và luật bảo mật từ phần mềm đơn giản tới thiết bị chuyên dụng)	MODEL_TRANSLATED	cybersecurity: Firewall filtering
+6d2_sense:4313714db247c559	chỉ số Vẽ Nội dung Đầu tiên FCP (mốc thời gian đo lúc trình duyệt kết xuất phần tử DOM đầu tiên như chữ, ảnh hoặc SVG lên màn hình)	MODEL_TRANSLATED	programming: First Contentful Paint
+6d2_sense:7e17d264046e9e37	chỉ số CPU Rảnh Đầu tiên First CPU Idle (thước đo hiệu năng web cũ đánh dấu thời điểm trang phản hồi được phần lớn thao tác đầu vào trong khoảng 50 ms)	MODEL_TRANSLATED	programming: First CPU idle
+6d2_sense:0a081179c8518dcc	Độ trễ Tương tác Đầu tiên FID (thời gian tính bằng mili-giây từ lúc người dùng nhấp hay chạm lần đầu tới khi trình duyệt kịp phản hồi)	MODEL_TRANSLATED	programming: First Input Delay
+6d2_sense:bb80d3743eee0f92	chỉ số Vẽ Có Ý nghĩa Đầu tiên FMP (mốc thời gian sau biến đổi bố cục lớn nhất phía trên màn hình đầu tiên và phông chữ web đã tải xong)	MODEL_TRANSLATED	programming: First Meaningful Paint
+6d2_sense:86cd98ade5f189db	chỉ số Vẽ Đầu tiên First Paint (thời điểm đầu tiên trình duyệt kết xuất điểm ảnh khác màu nền mặc định sau khi điều hướng trang)	MODEL_TRANSLATED	programming: First Paint
+6d2_sense:98b7d215f61fb98e	ngoại lệ cơ hội đầu tiên first-chance exception (ngoại lệ lỗi được trình gỡ lỗi chặn bắt trước tiên để lập trình viên kiểm tra trước khi chuyển tới bộ xử lý lỗi)	MODEL_TRANSLATED	software_engineering: first-chance exception
+6d2_sense:8073235cf38b86e0	hàm công dân hạng nhất First-class function (đặc tính ngôn ngữ cho phép gán hàm vào biến, truyền hàm làm đối số và trả về hàm như giá trị thông thường)	MODEL_TRANSLATED	programming: First-class function
+6d2_sense:b75d62c4a78c864c	Hiệp hội Giảng dạy An toàn Hệ thống Thông tin Liên bang FISSEA (tổ chức nâng cao kiến thức an ninh CNTT cho đội ngũ chính phủ và đối tác)	MODEL_TRANSLATED	cybersecurity: FISSEA
+6d2_sense:6328163fd5b19fd0	vị trí cú pháp của toán tử fixity (cách đặt toán tử so với toán hạng dưới dạng tiền tố, hậu tố hay trung tố)	MODEL_TRANSLATED	programming: operator fixity
+6d2_sense:25b044ec0305ddbd	cờ tham số dòng lệnh flag (tham số bổ sung trong giao diện dòng lệnh để bật tùy chọn hoặc điều chỉnh hành vi lệnh thực thi)	MODEL_TRANSLATED	programming: CLI flag
+6d2_sense:ccb379174a03bbd0	[Cần rà soát nguồn] Định nghĩa dạng tỉnh lược "Ellipsis of hook flash." không có giải thích nghĩa độc lập	HUMAN_REVIEW_REQUIRED	ellipsis_definition_stub
+6d2_sense:ac8d12b7cadb7752	nạp bộ nhớ flash (ghi dữ liệu hoặc phần mềm điều khiển mới vào bộ nhớ của linh kiện nâng cấp được như chip BIOS hay băng trò chơi)	MODEL_TRANSLATED	programming: flash memory verb
+6d2_sense:d7c59569446a124a	dòng mô hình Flash (nhóm mô hình Gemini gọn nhẹ tối ưu hóa cho tốc độ phản hồi nhanh, độ trễ thấp và thông lượng cao)	MODEL_TRANSLATED	computer_networks: Flash model
+6d2_sense:e09452cfeed269ae	truy vấn ngược thời gian flashback (truy vấn đọc trạng thái dữ liệu tại một thời điểm trong quá khứ trước khi bị thay đổi)	MODEL_TRANSLATED	data_science: flashback query
+6d2_sense:d16cecc04214a077	thư viện học sâu Flax (thư viện mã nguồn mở hiệu năng cao xây dựng trên nền JAX phục vụ huấn luyện và đánh giá mạng nơ-ron)	MODEL_TRANSLATED	ai_ml: Flax
+6d2_sense:2aae07ad6325b73b	thư viện Flaxformer (thư viện mô hình Transformer mã nguồn mở xây dựng trên Flax phục vụ xử lý ngôn ngữ tự nhiên và nghiên cứu đa phương thức)	MODEL_TRANSLATED	ai_ml: Flaxformer
+6d2_sense:c5c67667bb88e51e	phần mềm moi tiền đăng ký fleeceware (ứng dụng vẫn chạy đúng quảng cáo nhưng gài người dùng đăng ký gói cước đắt đỏ thay vì dùng giải pháp miễn phí)	MODEL_TRANSLATED	cybersecurity: fleeceware
+6d2_sense:69e153ecfb3b643b	lưới mật mã xoay Fleissner (dạng mặt nạ lưới lỗ dùng để mã hóa văn bản có thể xoay nhiều góc nhằm tăng độ phức tạp)	MODEL_TRANSLATED	cybersecurity: Fleissner grille
+6d2_sense:2e2f9f7f1a3f9f3a	thuộc tính bố cục co giãn CSS Flex (giá trị display biến phần tử thành hộp chứa co giãn hoặc thuộc tính viết tắt của flex-grow, flex-shrink và flex-basis)	MODEL_TRANSLATED	cloud_computing: CSS Flex
+6d2_sense:00a0f9bf35b447db	vùng chứa bố cục co giãn Flex container (phần tử cha đặt display là flex hoặc inline-flex tạo ngữ cảnh sắp xếp linh hoạt cho các phần tử con)	MODEL_TRANSLATED	cloud_computing: Flex container
+6d2_sense:765e5e50995e4d59	phần tử con bố cục co giãn Flex item (các thành phần con trực tiếp hoặc đoạn chữ liên tục nằm bên trong một Flex container)	MODEL_TRANSLATED	cloud_computing: Flex item
+6d2_sense:0c58d50776bb2bf9	mô hình bố cục hộp co giãn Flexbox (mô-đun CSS bố trí phần tử theo một chiều hàng hoặc cột cho phép tự co giãn và phân bổ khoảng trống)	MODEL_TRANSLATED	software_engineering: Flexbox
+6d2_sense:1dc15546ca2a533d	đơn vị phép tính dấu phẩy động mỗi giây FLOP (đơn vị đo tốc độ xử lý tính toán của bộ vi xử lý)	MODEL_TRANSLATED	programming: flop speed unit
+6d2_sense:6cb8c1fd4069ec37	đội hình phi thuyền cân bằng flotilla (cấu trúc mẫu trong ô-tô-mát tế bào gồm phi thuyền trung tâm được các phi thuyền nhỏ hai bên ổn định tránh phát sinh nhiễu)	MODEL_TRANSLATED	programming: cellular automaton flotilla
+6d2_sense:7fe581d82505d317	giá trị định hướng theo luồng văn bản Flow relative values (từ khóa CSS như block-start, inline-end phụ thuộc trục khối và trục dòng thay vì trái phải cố định)	MODEL_TRANSLATED	programming: CSS Flow relative values
+6d2_sense:2cff15d8a6aca92d	khung chú thích đầu đoạn mã flower box (đoạn bình luận nhiều dòng có viền dấu hoa thị giới thiệu phần mã nguồn bên dưới)	MODEL_TRANSLATED	software_engineering: flower box comment
+6d2_sense:2dd60ec353cf8c50	thuộc phong cách giao diện nối chuỗi fluent (liên quan đến thiết kế API gọi xâu chuỗi nhiều phương thức liên tiếp)	MODEL_TRANSLATED	programming: fluent adj
+6d2_sense:0548e927c785494b	giao diện lập trình nối chuỗi fluent interface (thiết kế API hướng đối tượng liên kết chuỗi phương thức giúp mã nguồn đọc trôi chảy hơn)	MODEL_TRANSLATED	software_engineering: fluent interface
+6d2_sense:27a07ec5c7472cde	tỷ lệ khớp nhầm FMR (tỷ lệ xác nhận sai tính trên từng phép so sánh đơn lẻ)	MODEL_TRANSLATED	cybersecurity: FMR
+6d2_sense:dc62eb073d48e237	tỷ lệ không khớp nhầm FNMR (tỷ lệ bác bỏ sai tính trên từng phép so sánh đơn lẻ)	MODEL_TRANSLATED	cybersecurity: FNMR
+6d2_sense:aa5dab3652bf956c	kiểm thử tập trung có hiểu biết nội bộ focused testing (phương pháp kiểm thử dựa trên một phần tri thức về cấu trúc và chi tiết cài đặt bên trong hệ thống)	MODEL_TRANSLATED	cybersecurity: focused testing
+6d2_sense:82c1256cc10cba60	khối mã có thể thu gọn code fold (đoạn mã nguồn cho phép ẩn bớt trong trình soạn thảo để tăng khả năng đọc hiểu)	MODEL_TRANSLATED	software_engineering: code fold
+6d2_sense:53a701fd682e8fc2	kỹ thuật thu gọn mã nguồn code folding (tính năng trình soạn thảo giúp ẩn nội dung phương thức hay lớp để điều hướng dễ dàng hơn)	MODEL_TRANSLATED	software_engineering: code folding
+6d2_sense:21f4f0e286f390a1	biến giả định minh họa foo (tên biến quy ước đại diện cho thực thể bất kỳ trong ví dụ lập trình, thường đi kèm theo sau là bar)	MODEL_TRANSLATED	programming: foo metasyntactic variable
+6d2_sense:a8d548012e366e47	khoảng băng thông dự phòng phía dưới footroom (phần băng thông dư dành cho các giá trị lưu lượng thấp hơn dự kiến)	MODEL_TRANSLATED	computer_networks: footroom
+6d2_sense:6cbca8324af56973	tiêu đề yêu cầu bị cấm can thiệp trong HTTP (trường header do trình duyệt kiểm soát hoàn toàn nên mã lập trình không được tự sửa đổi)	MODEL_TRANSLATED	computer_networks: Forbidden request header
+6d2_sense:f96296f338f46c30	tên tiêu đề phản hồi bị cấm chỉnh sửa trong HTTP (trường header như Set-Cookie không thể thay đổi bằng mã phía máy khách)	MODEL_TRANSLATED	computer_networks: Forbidden response header name
+6d2_sense:6b878e6553e95a7c	nền tảng lưu trữ và hợp tác mã nguồn trực tuyến forge (hệ thống web phục vụ phát triển và chia sẻ phần mềm)	MODEL_TRANSLATED	programming: software forge
+6d2_sense:23509c1cead65d40	cổng quên forget gate (thành phần trong tế bào mạng LSTM quyết định loại bỏ thông tin nào khỏi trạng thái ô nhớ để duy trì ngữ cảnh phù hợp)	MODEL_TRANSLATED	ai_ml: forget gate
+6d2_sense:6e18008f73186607	nhánh rẽ sao chép dự án phần mềm Fork (bản sao mã nguồn từ dự án có sẵn để tự phát triển thêm tính năng theo giấy phép, rất phổ biến trên Git và GitHub)	MODEL_TRANSLATED	software_engineering: Fork project copy
+6d2_sense:ebd9240fa652f8d6	dự án phần mềm tách nhánh (sản phẩm phát triển riêng rẽ được khởi tạo từ bản sao mã nguồn của dự án gốc)	MODEL_TRANSLATED	software_engineering: Fork resulting project
+6d2_sense:ca66a8ae5c56137a	sự tách nhánh phát triển phần mềm Fork (hành động khởi phát một hoặc nhiều hướng phát triển độc lập từ bản sao chỉnh sửa của dự án gốc)	MODEL_TRANSLATED	software_engineering: Fork launch
+6d2_sense:6045677842a50bf1	tách nhánh phát triển phần mềm (khởi tạo hướng phát triển riêng dựa trên bản sao mã nguồn đã sửa đổi của một dự án nguồn mở có sẵn)	MODEL_TRANSLATED	software_engineering: fork verb project
+6d2_sense:69c23a298ec3946f	tạo bản sao nhánh độc lập của kho mã nguồn (tạo bản sao kho lưu trữ trong hệ thống quản lý phiên bản phân tán)	MODEL_TRANSLATED	software_engineering: fork verb repo
+6d2_sense:539ea8a14a27bcb3	văn phạm hình thức formalism (bộ quy tắc cú pháp xác định chuỗi ký hiệu hợp lệ của ngôn ngữ hình thức mà không xét đến ngữ nghĩa)	MODEL_TRANSLATED	programming: grammar formalism
+6d2_sense:b78a4beb7165a6d6	định dạng thiết bị lưu trữ format (chuẩn bị ổ lưu trữ khối lượng lớn cho lần sử dụng đầu tiên, đồng thời xóa sạch dữ liệu cũ)	MODEL_TRANSLATED	programming: format storage
+6d2_sense:aeb836ae29f5391b	người dùng hoặc người ủng hộ phần mềm tự do nguồn mở FOSS	MODEL_TRANSLATED	software_engineering: FOSSer
+6d2_sense:934331d1247263f4	người cổ vũ phong trào phần mềm tự do nguồn mở FOSS	MODEL_TRANSLATED	software_engineering: FOSSie
+6d2_sense:0bcd51f2964b682c	mô hình nền tảng foundation model (mô hình tiền huấn luyện quy mô rất lớn trên dữ liệu đa dạng có thể đáp ứng nhiều tác vụ hoặc làm gốc tinh chỉnh)	MODEL_TRANSLATED	ai_ml: foundation model pre-trained
+6d2_sense:c196dcb080279130	mô hình AI nền tảng (mô hình trí tuệ nhân tạo huấn luyện trên dữ liệu tổng quát phục vụ nhiều ứng dụng như chatbot và AI tạo sinh)	MODEL_TRANSLATED	ai_ml: foundation model AI
+6d2_sense:481188a0c17ab461	thuộc về mật mã bốn ô vuông (liên quan đến hệ mã hóa thay thế bốn ma trận chữ cái four-square cipher)	MODEL_TRANSLATED	cybersecurity: foursquare cipher
+6d2_sense:be008dc4bd3f4ec0	tên miền đầy đủ điều kiện FQDN (định danh miền không nhập nhằng chứa mọi cấp tên miền bao gồm cả tên miền cấp cao nhất)	MODEL_TRANSLATED	cybersecurity: FQDN
+6d2_sense:f1b9bdaaec840136	tỷ lệ sinh văn bản thành công fraction of successes (tỷ lệ phần trăm đầu ra do LLM tạo ra đạt yêu cầu trên tổng số mẫu sinh ra)	MODEL_TRANSLATED	ai_ml: fraction of successes
+6d2_sense:183c75d311bb2ad8	phân mảnh ký hiệu bản rõ (chia mỗi ký hiệu bản rõ thành nhiều ký hiệu bản mã ở bước tiền xử lý mã hóa)	MODEL_TRANSLATED	cybersecurity: fractionate verb
+6d2_sense:e71fb52ed8838b43	sự phân đoạn ký hiệu tiền mã hóa (giai đoạn đầu của thuật toán mã hóa nhằm tách từng ký hiệu bản rõ thành nhiều ký hiệu bản mã)	MODEL_TRANSLATED	cybersecurity: fractionation
+6d2_sense:3be741d2404ea6e9	hộp chứa phân mảnh bố cục Fragmentainer (hộp trang in hoặc hộp cột đa cột chứa phần nội dung bị tách mảnh theo đặc tả CSS Fragmentation)	MODEL_TRANSLATED	cloud_computing: CSS Fragmentainer
+6d2_sense:ed2b3e2b4306d8c4	sự phân mảnh gói tin fragmentation (quá trình chia nhỏ gói dữ liệu khi kích thước vượt quá đơn vị truyền tối đa MTU của mạng)	MODEL_TRANSLATED	computer_networks: packet fragmentation
+6d2_sense:8d878eb5ca7d3797	khung biểu diễn tri thức frame (cấu trúc dữ liệu đại diện cho tri thức về đối tượng hoặc tình huống trong trí tuệ nhân tạo)	MODEL_TRANSLATED	ai_ml: AI frame representation
+6d2_sense:9c78f321ff3fe74b	bài toán khung tham chiếu frame problem (vấn đề tìm tập tiên đề đầy đủ mô tả biến đổi trạng thái thế giới cho robot hoặc hệ thống AI)	MODEL_TRANSLATED	ai_ml: frame problem
+6d2_sense:867ea936efa41eb3	thời gian khôi phục đồng bộ khung (khoảng thời gian từ khi tín hiệu đồng bộ khung hợp lệ tới thiết bị đầu cuối đến khi thiết lập lại đồng bộ thành công)	MODEL_TRANSLATED	computer_networks: frame-alignment recovery time
+6d2_sense:b1d08ccdaa8062a5	bộ khung phần mềm framework (nền tảng mã nguồn tái sử dụng cung cấp môi trường chuẩn để xây dựng và triển khai ứng dụng)	MODEL_TRANSLATED	software_engineering: software framework
+6d2_sense:2b34a5b1c9313738	tự do mã nguồn mở (phần mềm không bị hạn chế quyền phân phối, chỉnh sửa ngoài các điều khoản bảo vệ quyền tự do người dùng)	MODEL_TRANSLATED	programming: free software
+6d2_sense:7542192e635fc006	phần mềm tự do kèm mã nguồn freedomware (phần mềm mở toàn bộ mã nguồn để tự do sửa đổi, phân biệt với phần mềm miễn phí freeware)	MODEL_TRANSLATED	software_engineering: freedomware
+6d2_sense:4ea287815eaea322	treo máy, đứng hình (tình trạng thiết bị hoặc hệ thống đột ngột ngừng phản hồi và ngừng hoạt động)	MODEL_TRANSLATED	programming: freeze verb
+6d2_sense:c5903f5890fc7f6e	điện thoại kiểu Pháp có tay cầm nghe nói rời kết nối dây (máy điện thoại dùng tổ hợp tay nghe cầm tay)	MODEL_TRANSLATED	computer_networks: French telephone
+6d2_sense:1cf45f896fcb377c	dải tần số sóng vô tuyến (khoảng bước sóng điện từ dùng cho truyền thông không dây trên radio, truyền hình và điện thoại di động)	MODEL_TRANSLATED	computer_networks: radio frequency
+6d2_sense:e5e6634726357bf5	quy trình ấn định tần số vô tuyến (việc cấp phép tần số, nhóm tần số hoặc băng tần dùng tại địa điểm cụ thể kèm điều kiện băng thông và công suất)	MODEL_TRANSLATED	computer_networks: frequency assignment process
+6d2_sense:d44ae8c301995702	giấy phép phân bổ tần số vô tuyến (sự cho phép của cơ quan quản lý để đài phát sử dụng một kênh hay tần số vô tuyến theo điều kiện quy định)	MODEL_TRANSLATED	cybersecurity: frequency assignment authorization
+6d2_sense:3a1b72dba41c62cc	lực cản trải nghiệm hệ thống (mọi trở ngại hoặc bất tiện khiến hệ thống khó sử dụng hoặc kém hấp dẫn hơn)	MODEL_TRANSLATED	programming: UX friction
+6d2_sense:1a4ba36d7a9632bc	mẫu thiết kế bộ điều khiển trung tâm front controller (mẫu cấu trúc mở rộng MVC cung cấp một điểm tiếp nhận tập trung để điều phối mọi yêu cầu)	MODEL_TRANSLATED	software_engineering: front controller pattern
+6d2_sense:4c38fa110f2981d4	bộ xử lý tiền trạm front-end processor (máy tính phụ giao tiếp với máy chủ chính để đảm nhiệm truy cập mạng hoặc điều khiển thiết bị ngoại vi)	MODEL_TRANSLATED	computer_networks: front-end processor
+6d2_sense:cdad902d35366dc0	tỷ lệ từ chối sai FRR (tỷ lệ bác bỏ nhầm người dùng hợp lệ tính trên một phiên giao dịch xác thực)	MODEL_TRANSLATED	cybersecurity: FRR
+6d2_sense:6e55a15967a4866b	giao thức truyền tệp FTP (giao thức truyền tệp giữa máy chủ qua Internet không mã hóa, nay thường được thay thế bằng SFTP hoặc Rsync qua SSH)	MODEL_TRANSLATED	computer_networks: FTP insecure warning
+6d2_sense:9b4682fbad4d14f8	giao thức truyền tệp chuẩn Internet FTP (chuẩn cho phép tải lên và tải xuống trang web, đồ họa cùng tệp tin giữa máy khách và máy chủ)	MODEL_TRANSLATED	cybersecurity: FTP standard
+6d2_sense:356b68e77ce662f6	truyền tệp qua giao thức FTP (tải lên hoặc tải xuống dữ liệu bằng File Transfer Protocol)	MODEL_TRANSLATED	computer_networks: FTP verb
+6d2_sense:83406fd0dc4ea216	trình thiết lập lần đầu FTU (ứng dụng khởi chạy khi cài mới Gecko trên Firefox OS để cấu hình múi giờ, Wi-Fi, ngôn ngữ và nhập danh bạ)	MODEL_TRANSLATED	programming: FTU Firefox OS
+6d2_sense:20b7df9f83ec844c	hàm softmax đầy đủ (cách gọi đầy đủ của hàm softmax chuẩn hóa xác suất trên toàn bộ các lớp trong học máy)	MODEL_TRANSLATED	ai_ml: full softmax
+6d2_sense:3a473fbef40bae3c	tầng kết nối đầy đủ fully connected layer (tầng ẩn mạng nơ-ron mà mỗi nút đều nối tới toàn bộ các nút ở tầng ẩn kế tiếp)	MODEL_TRANSLATED	ai_ml: fully connected layer
+6d2_sense:dba1b54a2e5bb30f	Tên miền Đầy đủ Điều kiện FQDN (định danh miền hoàn chỉnh chứa mọi cấp tên miền bao gồm cả tên miền cấp cao nhất)	MODEL_TRANSLATED	cybersecurity: FQDN expanded
+6d2_sense:12d4c3f28749ab2d	hàm Function trong lập trình (đoạn mã có thể được gọi thực thi nhiều lần với tham số đầu vào và tùy chọn trả về giá trị, đồng thời là đối tượng trong JavaScript)	MODEL_TRANSLATED	programming: Function JS
+6d2_sense:5c814ec30a69d3de	Hàm dưới dạng Dịch vụ FaaS (mô hình điện toán đám mây thực thi từng hàm theo sự kiện và tự động co giãn không cần quản lý máy chủ)	MODEL_TRANSLATED	cloud_computing: Function as a Service
+6d2_sense:611e6b08a18af393	phép biến đổi hàm function transformation (hàm nhận một hàm khác làm đầu vào và trả về một hàm đã biến đổi làm đầu ra, đặc trưng của thư viện JAX)	MODEL_TRANSLATED	ai_ml: function transformation
+6d2_sense:da6b4cd5426eb7ad	kiểm thử làm mờ Fuzz testing (kỹ thuật tự động đưa dữ liệu sai lệch hoặc bất ngờ vào chương trình để phát hiện lỗi sập và lỗ hổng bảo mật)	MODEL_TRANSLATED	programming: Fuzz testing
+6d2_sense:1c374710988afb71	tìm kiếm mờ fuzzy search (thuật toán tìm kiếm trả về cả các kết quả gần giống từ khóa như gần chính tả, cùng gốc từ, phát âm hoặc chuỗi con)	MODEL_TRANSLATED	data_science: fuzzy search
+6d2_sense:bd289918ae420d3b	cấu kiện quy giảm gadget (kỹ thuật chuyển đổi một phần bài toán này sang phần tương đương của bài toán khác trong chứng minh quy giảm thuật toán)	MODEL_TRANSLATED	programming: complexity gadget
+6d2_sense:e2604f5bc5fb3cb3	bộ sưu tập trực quan gallery (kho hiển thị cho phép duyệt xem các mẫu hình ảnh, kiểu chữ hoặc thành phần giao diện)	MODEL_TRANSLATED	programming: UI gallery
+6d2_sense:a41571d7accda210	dải màu hiển thị Gamut (tập hợp con các màu sắc mà màn hình hoặc máy in có thể tái tạo được so với phổ thị giác người như sRGB hay P3)	MODEL_TRANSLATED	programming: color Gamut
+6d2_sense:f36bb3db561a76bc	mạng đối sinh GAN (mạng nơ-ron cạnh tranh gồm bộ sinh và bộ phân biệt để tạo dữ liệu tổng hợp mới)	MODEL_TRANSLATED	computer_networks: GAN abbreviation
+6d2_sense:9ace1d0c404230b3	mạng đối sinh GAN (khung học máy gồm hai mạng nơ-ron đấu đối kháng kiểu trò chơi tổng bằng không nhằm sinh dữ liệu có thống kê giống tập huấn luyện)	MODEL_TRANSLATED	ai_ml: GAN framework
+6d2_sense:925a34f2206ac07f	bộ máy kết xuất trình duyệt Gecko (lõi bố cục mã nguồn mở của Mozilla dùng để thông dịch HTML, CSS, JavaScript và vẽ giao diện trên Firefox)	MODEL_TRANSLATED	programming: Gecko engine
+6d2_sense:b5363a5a8d463484	hệ sinh thái AI Gemini (hệ thống trí tuệ nhân tạo tiên tiến của Google gồm các mô hình Gemini, giao diện hội thoại, Gemini API và sản phẩm cho doanh nghiệp)	MODEL_TRANSLATED	ai_ml: Gemini ecosystem
+6d2_sense:038c93fe49634e38	các mô hình Gemini (dòng mô hình đa phương thức dựa trên kiến trúc Transformer của Google được thiết kế chuyên biệt để tích hợp tác tử AI)	MODEL_TRANSLATED	ai_ml: Gemini models
+6d2_sense:2eb69559919b5596	dòng mô hình mở gọn nhẹ Gemma (tập hợp các mô hình mở phát triển từ cùng công nghệ Gemini hỗ trợ thị giác máy tính, mã nguồn và làm theo chỉ dẫn)	MODEL_TRANSLATED	data_science: Gemma
+6d2_sense:98677427b6191987	trí tuệ nhân tạo tạo sinh GenAI (lớp mô hình AI mô phỏng cấu trúc và đặc tính dữ liệu đầu vào để sinh nội dung mới như ảnh, video, âm thanh và văn bản)	MODEL_TRANSLATED	cybersecurity: GenAI NIST
+6d2_sense:73fa96c9aa387f28	trí tuệ nhân tạo tạo sinh GenAI (tên gọi rút gọn của generative AI)	MODEL_TRANSLATED	ai_ml: GenAI short
+6d2_sense:1979b26d9467691b	tiêu đề chung HTTP General header (thuật ngữ cũ chỉ các trường header dùng được cho cả yêu cầu lẫn phản hồi nhưng không gắn riêng với phần thân nội dung)	MODEL_TRANSLATED	computer_networks: HTTP General header
+6d2_sense:285d239cea47c720	dịch vụ vô tuyến gói chung GPRS (bản nâng cấp chuyển mạch gói giúp tăng tốc độ truyền dữ liệu trên mạng không dây GSM và TDMA)	MODEL_TRANSLATED	computer_networks: GPRS
+6d2_sense:883508471c03385d	dịch vụ liên miền đa năng cấp doanh nghiệp (dịch vụ trao đổi xuyên miền dành cho người dùng được ủy quyền hỗ trợ đa dạng kiểu dữ liệu)	MODEL_TRANSLATED	cybersecurity: GPECDS
+6d2_sense:e07b16a6f27f489b	khả năng tổng quát hóa generalization (năng lực của mô hình học máy đưa ra dự đoán chính xác trên dữ liệu mới chưa từng gặp, đối lập với quá khớp)	MODEL_TRANSLATED	ai_ml: generalization
+6d2_sense:019a4f4984b3530c	đường cong tổng quát hóa generalization curve (đồ thị biểu diễn đồng thời tổn thất huấn luyện và tổn thất kiểm định theo số vòng lặp)	MODEL_TRANSLATED	ai_ml: generalization curve
+6d2_sense:778a4bce66585d9e	mô hình tuyến tính tổng quát GLM (sự mở rộng hồi quy bình phương tối thiểu sang các phân phối nhiễu khác như hồi quy logistic hay Poisson)	MODEL_TRANSLATED	data_science: generalized linear model
+6d2_sense:afb1e918d1c425e5	cây tìm kiếm tổng quát GiST (cấu trúc cây chỉ mục cơ sở dữ liệu cho phép mở rộng linh hoạt cả kiểu dữ liệu lẫn loại truy vấn)	MODEL_TRANSLATED	data_science: generalized search tree
+6d2_sense:5757ab524b4b9b34	cơ chế bảo mật TTL tổng quát GTSM (cấu hình BGP đặt giá trị TTL bằng 255 để ngăn kẻ tấn công từ xa giả mạo gói tin)	MODEL_TRANSLATED	computer_networks: GTSM
+6d2_sense:82f22fdfdf363743	văn bản do mô hình sinh ra generated text (chuỗi đầu ra từ LLM dùng để đối chiếu với văn bản tham chiếu chuẩn khi chấm điểm chất lượng)	MODEL_TRANSLATED	ai_ml: generated text
+6d2_sense:d3db6ea52fb77529	một thế hệ bước lặp generation (một vòng áp dụng quy tắc ô-tô-mát tế bào lên mẫu lưới)	MODEL_TRANSLATED	programming: cellular automaton generation
+6d2_sense:74e8748eecdc5a5a	tác tử tạo sinh mô phỏng hành vi người (các tác tử AI được gán nhân cách, ký ức và thói quen sinh hoạt để mô phỏng tương tác xã hội chân thực)	MODEL_TRANSLATED	ai_ml: generative agents
+6d2_sense:df9b78b8bc97391e	trí tuệ nhân tạo tạo sinh generative AI (lĩnh vực AI có khả năng tạo mới nội dung phức tạp, mạch lạc và nguyên bản)	MODEL_TRANSLATED	ai_ml: generative AI characteristics
+6d2_sense:9a639b9523b58edf	trí tuệ nhân tạo tạo sinh (lớp mô hình mô phỏng cấu trúc và đặc trưng dữ liệu đầu vào để tạo nội dung tổng hợp như ảnh, video, âm thanh và văn bản)	MODEL_TRANSLATED	ai_ml: generative artificial intelligence
+6d2_sense:c470da288ff31100	lý thuyết từ vựng tạo sinh generative lexicon (lý thuyết ngữ nghĩa ngôn ngữ thách thức các cách tiếp cận hợp nghĩa chỉ xoay quanh động từ)	MODEL_TRANSLATED	ai_ml: generative lexicon
+6d2_sense:8eb5f65f1e01b6a6	bộ sinh dữ liệu generator (phân hệ trong mạng đối sinh GAN chịu trách nhiệm tạo ra các mẫu dữ liệu giả lập mới)	MODEL_TRANSLATED	computer_networks: GAN generator
+6d2_sense:e7fe4f5ce4de9be9	hàm sinh generator (đoạn mã con nhận tham số khởi đầu và lần lượt sinh ra nhiều giá trị đầu ra theo từng yêu cầu)	MODEL_TRANSLATED	programming: code generator
+6d2_sense:d817c774d73b9639	lập trình tổng quát hóa kiểu generics (kỹ thuật dùng khuôn mẫu tham số kiểu để viết mã nguồn tái sử dụng linh hoạt cho nhiều tình huống)	MODEL_TRANSLATED	software_engineering: generics
+6d2_sense:e22cb665fdfa2f57	bộ nhớ di truyền genetic memory (sự kết hợp giữa mạng nơ-ron nhân tạo, thuật toán di truyền và mô hình toán học của bộ nhớ phân tán thưa)	MODEL_TRANSLATED	ai_ml: genetic memory
+6d2_sense:cb743cb2b05fefe9	cơ sở dữ liệu địa lý geodatabase (hệ cơ sở dữ liệu lưu trữ dữ liệu địa lý và thông tin không gian)	MODEL_TRANSLATED	data_science: geodatabase
+6d2_sense:1b08e989a6c4e028	ký tự ma ghost character (ký tự vốn không tồn tại nhưng bị mã hóa nhầm vào bộ chuẩn ký tự và đôi khi sau đó được tận dụng cho mục đích thực tế)	MODEL_TRANSLATED	programming: ghost character
+6d2_sense:fdfb3307846a6e5c	cuộc gọi ma ghost call (cuộc gọi điện thoại mà khi người nhận bắt máy thì không có ai ở đầu dây bên kia)	MODEL_TRANSLATED	computer_networks: ghost call
+6d2_sense:73ca4d4315d4e20a	gói tin khổng lồ Ethernet giant packet (gói Ethernet vượt quá kích thước khung tối đa 1.518 byte của đường truyền)	MODEL_TRANSLATED	computer_networks: giant packet
+6d2_sense:a041335fafd57b46	định dạng ảnh động nén không mất dữ liệu GIF (hỗ trợ ảnh động và dùng tối đa 8 bit mỗi điểm ảnh với bảng màu tối đa 256 màu)	MODEL_TRANSLATED	programming: GIF
+6d2_sense:af984a1cf8826176	gigabyte (đơn vị lưu trữ bằng một tỷ 10⁹ byte hoặc 1.000 megabyte)	MODEL_TRANSLATED	programming: gigabyte
+6d2_sense:fcee20ec14ea5aab	độ bất thuần Gini (thước đo phân tách nút trong cây quyết định phân loại tương tự entropy dùng để chọn điều kiện chia nhánh tối ưu)	MODEL_TRANSLATED	ai_ml: gini impurity
+6d2_sense:01d88a7621914af6	đoạn mã chia sẻ nhanh gist (mẩu mã nguồn có thể chia sẻ kèm kiểm soát phiên bản, đặc biệt trên dịch vụ GitHub Gist)	MODEL_TRANSLATED	software_engineering: gist
+6d2_sense:6880ea53d922e72b	hệ thống quản lý mã nguồn phân tán Git (công cụ nguồn mở cho phép phân nhánh và lưu thay đổi cục bộ linh hoạt trong phát triển phần mềm nhóm)	MODEL_TRANSLATED	software_engineering: Git
+6d2_sense:9785fcd5cc7f8ae9	phương pháp vận hành hạ tầng theo Git GitOps (quy trình đối chiếu và tự động đồng bộ trạng thái thực tế của ứng dụng/hạ tầng với cấu hình khai báo trong Git)	MODEL_TRANSLATED	devops: GitOps
+6d2_sense:4a2d5e28256c9bdd	toàn cục global (chỉ biến hoặc tài nguyên có thể được truy cập bởi mọi thành phần trong chương trình)	MODEL_TRANSLATED	programming: global variable scope
+6d2_sense:e682b5c2221a56bd	Mạng lưới Thông tin Toàn cầu GIG (tổ hợp hạ tầng truyền thông, máy tính, phần mềm, dữ liệu và bảo mật liên kết đầu cuối phục vụ quốc phòng Hoa Kỳ)	MODEL_TRANSLATED	cybersecurity: Global Information Grid
+6d2_sense:c88899afbf729801	Hệ thống Vệ tinh Định vị Toàn cầu GNSS (hệ thống xác định vị trí, dẫn đường và thời gian PNT toàn cầu dựa trên chùm vệ tinh và trạm mặt đất)	MODEL_TRANSLATED	devops: GNSS expanded
+6d2_sense:18281896389295ed	đối tượng toàn cục Global object (đối tượng đại diện cho phạm vi toàn cục luôn tồn tại sẵn trong môi trường JavaScript như Window trên trình duyệt)	MODEL_TRANSLATED	programming: JS Global object
+6d2_sense:a395114ddeb3f850	Hệ thống Định vị Toàn cầu GPS (hệ thống xác định tọa độ vị trí bằng cách đối chiếu tín hiệu vô tuyến từ nhiều vệ tinh)	MODEL_TRANSLATED	cybersecurity: GPS expanded
+6d2_sense:3dd76e7d6e9b1198	phạm vi toàn cục Global scope (phạm vi bao trùm toàn bộ các phạm vi con khác trong môi trường chạy như trang web chứa mã JavaScript phía khách)	MODEL_TRANSLATED	programming: Global scope
+6d2_sense:4ee9787d47fc69fd	Hệ thống Thông tin Di động Toàn cầu GSM (bộ chuẩn mạng di động thế hệ thứ hai do tổ chức 3GPP duy trì)	MODEL_TRANSLATED	cybersecurity: GSM
+6d2_sense:9f60f017ab40bbd7	Mã Định danh Duy nhất Toàn cầu GUID (chuỗi định danh theo quy chuẩn bảo đảm tính duy nhất bên trong và giữa mọi tổ chức tạo mã)	MODEL_TRANSLATED	cybersecurity: GUID
+6d2_sense:64fdc906b5cf6db8	mạng nơ-ron đồ thị GNN (kiến trúc mạng nơ-ron xử lý dữ liệu cấu trúc đồ thị, biến đổi thuộc tính nút và cạnh mà vẫn bảo toàn tính đối xứng đồ thị)	MODEL_TRANSLATED	ai_ml: GNN
+6d2_sense:45620ded53552ddd	Hệ thống Vệ tinh Định vị Toàn cầu GNSS (năng lực định vị, dẫn đường và đồng bộ thời gian PNT toàn cầu từ các chùm vệ tinh và trạm kiểm soát)	MODEL_TRANSLATED	devops: GNSS
+6d2_sense:8ef4b90fa18b4bd0	hộp chuyển hướng cuộc gọi gold box (thiết bị dùng trong kỹ thuật phreaking để chuyển tiếp cuộc gọi đến sang một đường dây điện thoại khác)	MODEL_TRANSLATED	computer_networks: gold box phreaking
+6d2_sense:85039602ccab6511	tập dữ liệu chuẩn vàng golden dataset (bộ dữ liệu được tuyển chọn thủ công phản ánh đúng sự thật gốc dùng để đánh giá chất lượng mô hình)	MODEL_TRANSLATED	data_science: golden dataset
+6d2_sense:70f04478d312ca83	câu trả lời chuẩn mẫu golden response (phản hồi đã được kiểm chứng đạt chất lượng chuẩn)	MODEL_TRANSLATED	ai_ml: golden response
+6d2_sense:75918ab40e82f587	nền tảng Google AI Studio (công cụ của Google cung cấp giao diện trực quan để thử nghiệm và xây dựng ứng dụng với các mô hình ngôn ngữ lớn của Google)	MODEL_TRANSLATED	ai_ml: Google AI Studio
+6d2_sense:37c796188b76afe2	trình duyệt Google Chrome (trình duyệt web miễn phí của Google phát triển từ dự án nguồn mở Chromium dùng nhân Blink hoặc WebKit trên iOS)	MODEL_TRANSLATED	programming: Google Chrome
+6d2_sense:c13eade29a642988	trao đổi lan truyền trạng thái qua giao thức gossip (truyền thông tin đồng bộ giữa các nút mạng phân tán theo cơ chế lan truyền ngang hàng)	MODEL_TRANSLATED	computer_networks: gossip verb
+6d2_sense:4206fe7bb2d02191	nhóm chức năng Quản trị Rủi ro Riêng tư Govern-P (xây dựng và vận hành cơ cấu quản trị để hiểu và ưu tiên xử lý rủi ro quyền riêng tư trong tổ chức)	MODEL_TRANSLATED	cybersecurity: Govern-P
+6d2_sense:16f23ea5d02ac900	sản phẩm phần mềm/phần cứng đặt hàng riêng cho Chính phủ Mỹ GOTS (giải pháp phát triển theo đặc tả cơ quan nhà nước để dùng nội bộ và không bán đại trà)	MODEL_TRANSLATED	software_engineering: GOTS
+6d2_sense:3c9f4e52f85e2578	Giấy phép Công cộng GNU (GPL) (giấy phép phần mềm tự do copyleft của Quỹ Phần mềm Tự do yêu cầu mã phái sinh phân phối lại cũng phải giữ nguyên giấy phép này)	MODEL_TRANSLATED	software_engineering: GPL
+6d2_sense:9448b8e2dc85f1e4	hệ thống định vị toàn cầu GPS (công nghệ xác định vị trí dựa trên so sánh tín hiệu vô tuyến từ nhiều vệ tinh)	MODEL_TRANSLATED	cybersecurity: GPS
+6d2_sense:cc7065867a93d83e	dòng mô hình Transformer tạo sinh tiền huấn luyện GPT (kiến trúc mô hình ngôn ngữ lớn chủ đạo huấn luyện tự giám sát trên kho văn bản khổng lồ không gán nhãn)	MODEL_TRANSLATED	ai_ml: GPT architecture
+6d2_sense:d477c15d92d4f987	dòng mô hình ngôn ngữ lớn GPT của OpenAI (hệ các mô hình ngôn ngữ lớn xây dựng trên kiến trúc Transformer do OpenAI phát triển)	MODEL_TRANSLATED	ai_ml: GPT OpenAI
+6d2_sense:0b2e54cfe7b111fe	bộ xử lý đồ họa GPU (linh kiện phần cứng máy tính tương tự CPU nhưng chuyên trách tính toán song song và kết xuất đồ họa 2D/3D)	MODEL_TRANSLATED	programming: GPU
+6d2_sense:7867d9fa2e7730ef	sự suy giảm duyên dáng Graceful degradation (triết lý thiết kế web/ứng dụng cho trình duyệt mới nhất nhưng vẫn duy trì chức năng thiết yếu trên trình duyệt cũ)	MODEL_TRANSLATED	programming: Graceful degradation
+6d2_sense:d8c5da8e10ff6c31	nhãn phân cấp độ an toàn graded label (biểu thị mức độ đáp ứng tiêu chuẩn của sản phẩm theo bậc màu sắc, số sao hay cấp độ kim loại)	MODEL_TRANSLATED	cybersecurity: graded label
+6d2_sense:f085d38421c632d4	véc-tơ độ dốc gradient (véc-tơ gồm các đạo hàm riêng theo mọi biến độc lập của hàm mô hình, chỉ hướng tăng dốc nhất)	MODEL_TRANSLATED	ai_ml: gradient
+6d2_sense:bf8cc85ee22e4373	tích lũy gradient (kỹ thuật lan truyền ngược cộng dồn đạo hàm qua các mini-batch và chỉ cập nhật tham số một lần cuối mỗi epoch)	MODEL_TRANSLATED	ai_ml: gradient accumulation
+6d2_sense:319b225d5ee893c9	cây quyết định tăng cường gradient GBDT (loại rừng cây quyết định huấn luyện theo thuật toán gradient boosting trên các mô hình yếu là cây quyết định)	MODEL_TRANSLATED	ai_ml: GBDT
+6d2_sense:6bc0cf26657a5cff	tăng cường gradient gradient boosting (thuật toán huấn luyện tuần tự các mô hình yếu cộng dồn để giảm dần sai số mất mát của mô hình mạnh)	MODEL_TRANSLATED	ai_ml: gradient boosting
+6d2_sense:00c8a7959ca439f6	cắt ngưỡng gradient gradient clipping (cơ chế giới hạn biên độ tối đa của gradient trong hạ gradient nhằm ngăn hiện tượng bùng nổ gradient)	MODEL_TRANSLATED	ai_ml: gradient clipping
+6d2_sense:7cbffe98b319d40e	phê duyệt phát hành chính thức tính năng (đưa một tính năng thử nghiệm lên trạng thái phát hành rộng rãi)	MODEL_TRANSLATED	programming: graduate feature
+6d2_sense:2ae40e1bfbbc3dab	quy nạp văn phạm grammar induction (quá trình xây dựng mô hình nắm bắt đặc trưng đối tượng quan sát bằng cách học một văn phạm hình thức)	MODEL_TRANSLATED	ai_ml: grammar induction
+6d2_sense:01d4417cdc859e01	lập trình hướng văn phạm (mô hình phát triển phần mềm thiết kế ngôn ngữ chuyên miền DSL riêng để biểu diễn logic nghiệp vụ đặc thù)	MODEL_TRANSLATED	software_engineering: grammar-oriented programming
+6d2_sense:3ed93559edc014ee	đồ thị tính toán trong TensorFlow (đặc tả tính toán nơi nút là phép toán và cạnh có hướng truyền kết quả Tensor giữa các phép toán)	MODEL_TRANSLATED	ai_ml: TensorFlow graph
+6d2_sense:8a5a78086b635f1f	chế độ thực thi theo đồ thị graph execution (chế độ mặc định ở TensorFlow 1.x xây dựng trước toàn bộ đồ thị tính toán rồi mới thực thi)	MODEL_TRANSLATED	ai_ml: graph execution
+6d2_sense:090a461cfc0d8cbf	chính sách tham lam greedy policy (chiến lược học tăng cường luôn chọn hành động có kỳ vọng phần thưởng cao nhất tại thời điểm hiện tại)	MODEL_TRANSLATED	ai_ml: greedy policy
+6d2_sense:fdc93959610bfb30	thay chữ nhỏ bằng ký tự giữ chỗ greek (hiển thị khối giữ chỗ thay cho văn bản thật để tăng tốc độ vẽ các đoạn chữ quá nhỏ không đọc được)	MODEL_TRANSLATED	programming: greek text placeholder
+6d2_sense:9c61ca0ac8b037f2	luồng xanh do máy ảo điều phối green thread (luồng thực thi được máy ảo lập lịch thay vì hệ điều hành gốc quản lý trực tiếp)	MODEL_TRANSLATED	cloud_computing: green thread
+6d2_sense:d9dc625d2d10dda9	lưới bố cục hai chiều CSS Grid (hệ thống chia hàng và cột tường minh hoặc ngầm định bằng thuộc tính display: grid để sắp xếp giao diện)	MODEL_TRANSLATED	programming: CSS Grid
+6d2_sense:fac60baad247764a	vùng lưới hình chữ nhật Grid areas (tập hợp một hoặc nhiều ô lưới hợp thành vùng chữ nhật trên bố cục CSS Grid)	MODEL_TRANSLATED	programming: Grid areas
+6d2_sense:b530e8dcce5e8815	trục tọa độ lưới CSS Grid Axis (trục hàng ngang inline và trục cột dọc block dùng để căn chỉnh phần tử trong bố cục hai chiều Grid)	MODEL_TRANSLATED	software_engineering: Grid Axis
+6d2_sense:1ba7246b35abdacb	cột lưới Grid Column (rãnh dọc nằm giữa hai đường kẻ dọc trong bố cục CSS Grid, định nghĩa bằng grid-template-columns hoặc tự động sinh ở lưới ẩn)	MODEL_TRANSLATED	programming: Grid Column
+6d2_sense:f2b1e171c9452d76	vùng chứa lưới Grid container (phần tử cha dùng display: grid hoặc inline-grid thiết lập ngữ cảnh lưới cho các phần tử con trực tiếp)	MODEL_TRANSLATED	cloud_computing: Grid container
+6d2_sense:9b8cbef59819074a	đường kẻ phân chia lưới Grid lines (các đường ranh giới ngang dọc tự động hình thành khi sử dụng bố cục CSS Grid)	MODEL_TRANSLATED	programming: Grid lines
+6d2_sense:bea9fd7e49e34cc0	hàng lưới Grid Row (rãnh ngang nằm giữa hai đường kẻ ngang trong bố cục CSS Grid, định nghĩa bằng grid-template-rows hoặc tự sinh ở lưới ẩn)	MODEL_TRANSLATED	programming: Grid Row
+6d2_sense:dea57490995fb62b	rãnh lưới Grid Tracks (khoảng không gian giữa hai đường kẻ lưới liền kề tạo thành hàng hoặc cột trong CSS Grid)	MODEL_TRANSLATED	programming: Grid Tracks
+6d2_sense:380632b712cf5790	rà soát và sắp xếp thứ tự ưu tiên danh sách công việc tồn đọng (trong quy trình phát triển phần mềm linh hoạt Agile)	MODEL_TRANSLATED	software_engineering: backlog groom verb
+6d2_sense:d127d705d3f5bf7b	hoạt động rà soát và sắp xếp ưu tiên danh sách tồn đọng backlog (nghi thức điều chỉnh backlog trong phát triển Agile)	MODEL_TRANSLATED	software_engineering: backlog grooming
+6d2_sense:a258eed29a5b4fcc	dữ liệu thực tế đối chứng ground truth (sự thật khách quan thực sự đã xảy ra dùng làm chuẩn so sánh cho mô hình)	MODEL_TRANSLATED	ai_ml: ground truth
+6d2_sense:410c59d1455e1874	thu thập dữ liệu chuẩn thực tế ground truthing (quá trình thu thập dữ liệu khách quan kiểm chứng được để kiểm thử hệ thống học máy)	MODEL_TRANSLATED	ai_ml: ground truthing
+6d2_sense:d0e75c65d812cd1b	tính bám sát nguồn dẫn groundedness (đặc tính đầu ra của mô hình luôn dựa trên tài liệu nguồn cụ thể được cung cấp trong ngữ cảnh)	MODEL_TRANSLATED	ai_ml: groundedness
+6d2_sense:c0544ea919943f9a	kỹ thuật neo dữ liệu tin cậy grounding (gắn kết phản hồi của mô hình ngôn ngữ lớn vào thông tin truy xuất từ một hoặc nhiều nguồn đáng tin cậy)	MODEL_TRANSLATED	ai_ml: grounding
+6d2_sense:2560c92f5dcb940d	thiên kiến quy chụp theo nhóm group attribution bias (mắc lỗi suy diễn rằng điều đúng với một cá nhân cũng đúng với cả tập thể, trầm trọng hơn khi lấy mẫu tiện lợi)	MODEL_TRANSLATED	ai_ml: group attribution bias
+6d2_sense:3f98579daa7c1b67	phần mềm làm việc nhóm qua mạng groupware (ứng dụng hỗ trợ nhiều người dùng cùng cộng tác đồng thời trên hệ thống mạng)	MODEL_TRANSLATED	computer_networks: groupware
+6d2_sense:723be33d4f867363	khung gọi thủ tục từ xa hiệu năng cao gRPC (cơ chế giúp các chương trình giao tiếp qua mạng bằng định dạng nhị phân gọn nhẹ thay vì văn bản truyền thống)	MODEL_TRANSLATED	computer_networks: gRPC
+6d2_sense:03949689593218a2	hệ thống hỗ trợ chung GSS (tập hợp tài nguyên thông tin liên kết dưới cùng một quyền quản lý trực tiếp và dùng chung chức năng như phần cứng, phần mềm và dữ liệu)	MODEL_TRANSLATED	cybersecurity: GSS
+6d2_sense:5dbba12e48198527	giá trị bảo đảm không hợp lệ trong CSS (giá trị initial khiến hàm var không thể thay thế nếu thiếu giá trị dự phòng hợp lệ)	MODEL_TRANSLATED	programming: Guaranteed-invalid value
+6d2_sense:35850dedf5d23f14	được rào chắn kiểm soát giới hạn guardrailed (chỉ quy trình tự động hay ứng dụng LLM bị ràng buộc nghiêm ngặt trong phạm vi chính sách định sẵn để tránh sự cố)	MODEL_TRANSLATED	ai_ml: guardrailed
+6d2_sense:dd6522e1fdae4a14	rào chắn an toàn AI guardrails (bất kỳ phần mềm hay quy trình nào ngăn ngừa tác hại, rò rỉ dữ liệu, truy cập trái phép hoặc nội dung phản cảm từ LLM)	MODEL_TRANSLATED	ai_ml: guardrails
+6d2_sense:80e357431a09e2dc	hệ điều hành khách Guest OS (máy ảo chạy một thực thể hệ điều hành và ứng dụng riêng bên trên máy chủ ảo hóa)	MODEL_TRANSLATED	cloud_computing: Guest operating system
+6d2_sense:36e6c63f4627bdad	khoảng rãnh đệm giữa các rãnh lưới Gutters (khoảng trống ngăn cách các hàng hoặc cột trong CSS Grid, Flexbox hay bố cục nhiều cột qua column-gap và row-gap)	MODEL_TRANSLATED	programming: CSS Gutters
+6d2_sense:9d216b68d028cc79	cổng chuyển tiếp mạng GW (hệ thống trung gian kết nối hai hoặc nhiều mạng có chức năng tương tự nhưng kiến trúc khác biệt để truyền thông một chiều hoặc hai chiều)	MODEL_TRANSLATED	cybersecurity: GW
+6d2_sense:650644b97768679a	nén dữ liệu HTTP gzip (thuật toán nén dựa trên Deflate giúp giảm dung lượng tệp trước khi máy chủ gửi qua mạng và trình duyệt tự giải nén khi nhận)	MODEL_TRANSLATED	computer_networks: gzip compression
+6d2_sense:d78b3029f50b57bf	tính sẵn sàng cao HA (cơ chế dự phòng chuyển mạch lỗi nhằm duy trì dịch vụ liên tục khi thiết bị hoặc linh kiện gặp sự cố)	MODEL_TRANSLATED	cybersecurity: HA
+6d2_sense:b3d93630a81b4caa	hành vi xâm nhập trái phép mạng máy tính (truy cập bất hợp pháp vào hệ thống mạng)	MODEL_TRANSLATED	computer_networks: hack noun
+6d2_sense:b3c9bcf919c8e8ef	tấn công xâm nhập trái phép vào hệ thống máy tính hoặc website bằng cách can thiệp mã nguồn	MODEL_TRANSLATED	computer_networks: hack verb intrusion
+6d2_sense:6134a38d619771fa	vá lỗi tạm bằng đoạn mã nhanh gọn (sửa nhanh chương trình cho chạy được dù giải pháp thiếu chỉn chu hoặc làm mã khó bảo trì về sau)	MODEL_TRANSLATED	programming: hack verb quick patch
+6d2_sense:f1707402ce9d0bb6	sự kiện lập trình chạy nước rút hackathon (cuộc thi hoặc buổi gặp gỡ lập trình viên hợp tác phát triển phần mềm liên tục trong vài ngày)	MODEL_TRANSLATED	software_engineering: hackathon
+6d2_sense:a1e3b3b7fed96942	chuyên gia lập trình giỏi và giải quyết vấn đề máy tính sáng tạo (nghĩa gốc tích cực của hacker)	MODEL_TRANSLATED	programming: hacker expert
+6d2_sense:a81cc76574af91fe	trí tuệ nhân tạo sát nhân kiểu HAL 9000 (nhân vật máy tính phản diện giết người tương tự HAL 9000 trong tác phẩm 2001: A Space Odyssey)	MODEL_TRANSLATED	ai_ml: HAL
+6d2_sense:f59b193769e877af	ảo giác thông tin của AI hallucination (hiện tượng mô hình tạo sinh bịa ra khẳng định nghe hợp lý nhưng sai sự thật về thế giới thực)	MODEL_TRANSLATED	ai_ml: AI hallucination
+6d2_sense:59c2867d9df7a241	tạo tải dồn dập lên hệ thống hoặc dịch vụ (gây áp lực yêu cầu xử lý cực lớn lên máy chủ)	MODEL_TRANSLATED	programming: hammer verb load
+6d2_sense:ca5f8e0158c164d6	người ký nhận quản lý vật tư mật mã COMSEC (người dùng được cấp phát tài liệu bảo mật qua biên nhận bàn giao, gọi là Local Element trong EKMS/KMI)	MODEL_TRANSLATED	cybersecurity: hand receipt holder
+6d2_sense:27e0866bd8dbf9fd	viết mã nguồn thủ công trực tiếp (tự gõ code hoặc thẻ đánh dấu mà không dùng công cụ kéo thả hay sinh mã mức cao)	MODEL_TRANSLATED	software_engineering: hand-code
+6d2_sense:b456b1957932fb3d	tay cầm tham chiếu đối tượng handle (giá trị định danh trỏ gián tiếp tới đối tượng hoặc cấu trúc hệ thống có thể lưu trong biến)	MODEL_TRANSLATED	programming: handle reference
+6d2_sense:0a1842bd348a618d	hàm xử lý sự kiện hoặc ngoại lệ handler (chương trình con chuyên đảm nhiệm phản ứng trước một tình huống cụ thể)	MODEL_TRANSLATED	programming: handler subroutine
+6d2_sense:2d40863df7b6022b	bước bắt tay thiết lập kết nối handshaking (giai đoạn trao đổi thông số ban đầu giữa các bộ xử lý truyền thông trước khi truyền dữ liệu)	MODEL_TRANSLATED	computer_networks: handshaking
+6d2_sense:b62fa44de3ab8a96	bị treo, ngừng phản hồi (tình trạng máy hoặc hệ thống không tiếp nhận tín hiệu chuột hay bàn phím)	MODEL_TRANSLATED	programming: hang intransitive
+6d2_sense:626d478dc3531a68	làm treo máy hoặc đơ chương trình (khiến phần mềm hay máy tính ngừng phản hồi)	MODEL_TRANSLATED	programming: hang transitive
+6d2_sense:0c8555d113b40fcb	công nghệ giao diện xúc giác haptics (ngành nghiên cứu giao diện người dùng khai thác cảm giác chạm và phản hồi rung)	MODEL_TRANSLATED	programming: haptics
+6d2_sense:4cb8e9fa61c6cf3c	gắn cứng giá trị bất biến trong mã nguồn hard code (cài đặt trực tiếp thông số cố định khiến chỉ có thể thay đổi bằng cách sửa lại code)	MODEL_TRANSLATED	software_engineering: hard code
+6d2_sense:612bade17c1ebd26	xóa cứng vĩnh viễn dữ liệu (thao tác xóa hẳn bản ghi khỏi cơ sở dữ liệu thay vì chỉ đánh dấu ẩn)	MODEL_TRANSLATED	data_science: hard deletion
+6d2_sense:c5d67af268d6f146	quản lý tài sản phần cứng mạng HWAM (năng lực giám sát liên tục giúp phát hiện thiết bị chưa được quản lý dễ bị tin tặc lợi dụng mở rộng xâm nhập)	MODEL_TRANSLATED	computer_networks: Hardware Asset Management
+6d2_sense:24ae75c5cadc23fe	mô-đun bảo mật phần cứng HSM (thiết bị vật lý chống giả mạo và xâm nhập chuyên bảo vệ khóa số, bí mật mật mã và xử lý mã hóa theo chuẩn FIPS 140-2)	MODEL_TRANSLATED	cybersecurity: Hardware Security Module
+6d2_sense:f6ad79d0da29c2ec	khung điều phối tác tử AI harness (hệ thống thiết kế để quản lý và vận hành các tác tử trí tuệ nhân tạo, đặc biệt trong phát triển phần mềm)	MODEL_TRANSLATED	software_engineering: AI agent harness
+6d2_sense:ad3aab1a836ca4c4	quan hệ sở hữu thành phần has-a (mối liên kết cấu thành giữa một lớp với các đối tượng thành viên trong lập trình hướng đối tượng)	MODEL_TRANSLATED	software_engineering: has-a relationship
+6d2_sense:05574b73f1f9fd4d	thuật toán băm Hash algorithm (thuật toán tạo ra giá trị băm đại diện từ một thông điệp đầu vào)	MODEL_TRANSLATED	cybersecurity: Hash algorithm
+6d2_sense:e5e4a1ac58026d14	mã băm hash code (giá trị mã hóa đầu ra do hàm băm sinh ra để đại diện gọn cho một khối dữ liệu)	MODEL_TRANSLATED	cybersecurity: hash code
+6d2_sense:9df971f09c007935	xung đột băm hash collision (tình huống hai hay nhiều dữ liệu đầu vào khác nhau lại tạo ra cùng một giá trị băm giống hệt nhau)	MODEL_TRANSLATED	cybersecurity: hash collision
+6d2_sense:94429808d7c8d139	bản tóm tắt băm hash digest (chuỗi kết quả đầu ra sau khi áp dụng hàm băm lên dữ liệu thông tin)	MODEL_TRANSLATED	cybersecurity: hash digest
+6d2_sense:501aebb61b02645d	Mã Xác thực Thông điệp Băm HMAC (mã xác thực thông điệp dùng hàm băm có khóa bí mật theo chuẩn FIPS 198-1)	MODEL_TRANSLATED	cybersecurity: HMAC expanded
+6d2_sense:3b5ff614c5f98dfd	đầu ra hàm băm hash output (kết quả thu được khi chạy hàm băm trên một thông điệp)	MODEL_TRANSLATED	cybersecurity: hash output
+6d2_sense:731ddbfb2c67a4d9	định tuyến theo đoạn băm URL Hash routing (kỹ thuật điều hướng phía khách trong ứng dụng trang đơn SPA giúp đổi trạng thái trang mà không tải lại toàn trang)	MODEL_TRANSLATED	computer_networks: Hash routing
+6d2_sense:7c9a34107b63f6aa	giá trị/kết quả băm (đầu ra thu được sau khi áp dụng hàm băm lên khối thông tin)	MODEL_TRANSLATED	cybersecurity: hash value/result
+6d2_sense:9640054ca3c64a74	Mã Xác thực Thông điệp Băm có khóa HMAC (cơ chế xác thực toàn vẹn thông điệp bằng hàm băm kết hợp khóa theo chuẩn FIPS 198-1)	MODEL_TRANSLATED	cybersecurity: HMAC hyphenated
+6d2_sense:bcf18f38fe3526c2	kỹ thuật băm gom nhóm đặc trưng hashing (cơ chế học máy dùng hàm băm gộp các giá trị phân loại vào các ngăn cố định khi tập hạng mục rất lớn nhưng dữ liệu xuất hiện ít)	MODEL_TRANSLATED	ai_ml: feature hashing
+6d2_sense:e34cf8243c4162ed	thuật toán băm mật mã Hashing algorithm (trình tự các bước thực thi một hàm băm mật mã an toàn)	MODEL_TRANSLATED	cybersecurity: Hashing algorithm
+6d2_sense:67072d63a485d23e	mang tính chất giống giá trị băm (có đặc điểm tương đồng với chuỗi đầu ra của hàm băm)	MODEL_TRANSLATED	cybersecurity: hashlike

@@ -1,0 +1,301 @@
+sense_id	meaningVi	translationStatus	note
+6d2_sense:6fde5d24d82eafb7	Tổng đài chăm sóc và tiếp nhận cuộc gọi khách hàng (call center)	MODEL_TRANSLATED	
+6d2_sense:265cd67345b6c004	Ngăn xếp lời gọi hàm (Call stack — cơ chế giúp trình thông dịch theo dõi thứ tự các hàm đang thực thi)	MODEL_TRANSLATED	
+6d2_sense:824bb5e60f4902e6	Cây thông báo liên lạc phân cấp (cấu trúc truyền tin nhanh cho một nhóm người khi xảy ra sự cố khẩn cấp)	MODEL_TRANSLATED	
+6d2_sense:05711d4eaed38ee5	Cuộc gọi lại xác thực (cơ chế gọi lại tự động để xác thực truy cập vào mạng máy tính)	MODEL_TRANSLATED	
+6d2_sense:6d0820bd034f7556	Hàm gọi lại (Callback function — hàm được truyền làm đối số cho hàm khác để thực thi vào thời điểm thích hợp)	MODEL_TRANSLATED	
+6d2_sense:3345656a2dcd91e5	Bên được gọi (người nhận cuộc gọi trong phiên liên lạc điện thoại)	MODEL_TRANSLATED	
+6d2_sense:2a480e743d0c7dc7	Bên gọi (người thực hiện cuộc gọi điện thoại)	MODEL_TRANSLATED	
+6d2_sense:0fe63dc1c4039f36	Quy ước viết hoa kiểu lạc đà (Camel case — viết liền không dấu cách, viết hoa chữ cái đầu mỗi từ trừ từ đầu tiên, như camelCase)	MODEL_TRANSLATED	
+6d2_sense:ddebb197f67a9427	Góc nhìn camera ảo (điểm quan sát khung cảnh trong trò chơi hoặc mô phỏng 3D)	MODEL_TRANSLATED	
+6d2_sense:e16e91f28f0c4425	Giá trị cảnh báo tràn bộ đệm (canary — giá trị đặt trong bộ nhớ để phát hiện sớm hành vi ghi đè bộ đệm)	MODEL_TRANSLATED	
+6d2_sense:10208ed967a4a92d	Bản cập nhật thử nghiệm canary (thay đổi được triển khai trước cho một nhóm nhỏ máy chủ hoặc người dùng)	MODEL_TRANSLATED	
+6d2_sense:53e7d8e87b316346	Chiến lược triển khai Canary (Canary Deployment — chuyển dần lưu lượng truy cập từng bước từ phiên bản cũ sang phiên bản mới để kiểm thử an toàn)	MODEL_TRANSLATED	
+6d2_sense:3e0b7f551d8123a8	Phát hành thử nghiệm Canary (triển khai dần bản phần mềm mới cho một tỷ lệ nhỏ người dùng thực tế nhằm giảm rủi ro)	MODEL_TRANSLATED	
+6d2_sense:1704729fafaf81ee	Giai đoạn tạo danh sách ứng viên (candidate generation — bước lọc ban đầu của hệ thống gợi ý nhằm thu hẹp hàng trăm nghìn mục xuống vài trăm ứng viên)	MODEL_TRANSLATED	
+6d2_sense:53031ddf6a58b122	Khóa ứng viên (candidate key — cột hoặc tập cột tối thiểu có giá trị duy nhất xác định từng hàng trong bảng cơ sở dữ liệu)	MODEL_TRANSLATED	
+6d2_sense:733a893e3cfb311b	Kỹ thuật lấy mẫu ứng viên (candidate sampling — tối ưu hóa huấn luyện chỉ tính xác suất cho nhãn dương và một mẫu ngẫu nhiên nhãn âm)	MODEL_TRANSLATED	
+6d2_sense:a416d0a34a89d032	Thứ tự chuẩn tắc trong CSS (Canonical order — quy định thứ tự tuần tự các giá trị thành phần khi viết thuộc tính gộp shorthand)	MODEL_TRANSLATED	
+6d2_sense:25f9c3c7ba988962	Phần tử đồ họa Canvas trong HTML5 (vùng vẽ bitmap động điều khiển bằng JavaScript API như Canvas 2D hoặc WebGL)	MODEL_TRANSLATED	
+6d2_sense:34a206940eb38239	Năng lực bảo mật tổng hợp (tổ hợp các biện pháp kiểm soát kỹ thuật, vật lý và quy trình bổ trợ nhau để đạt mục tiêu an toàn thông tin)	MODEL_TRANSLATED	
+6d2_sense:cbfd5a20576ff6ab	Thẻ quyền truy cập số (digital capability token cho phép người dùng hoặc tiến trình thao tác theo quyền hạn định trước trên đối tượng)	MODEL_TRANSLATED	
+6d2_sense:f25ae7c46aacf97b	Yêu cầu năng lực hệ thống (mô tả khả năng bảo mật và quyền riêng tư mà tổ chức hoặc hệ thống phải đáp ứng cho các bên liên quan)	MODEL_TRANSLATED	
+6d2_sense:ecaea89662a19a65	Năng lực quản lý ứng phó và khôi phục sự cố bất thường ISCM (phản ứng kịp thời với sự cố thường nhật và bất ngờ để giảm thiểu tác động)	MODEL_TRANSLATED	
+6d2_sense:46f6c157d5bcd953	Năng lực quản lý nhận thức và hành vi an toàn thông tin ISCM (bảo đảm nhân sự hiểu và tuân thủ hành vi bảo mật)	MODEL_TRANSLATED	
+6d2_sense:9911cc42f35b1e92	Năng lực quản lý ranh giới vật lý và ranh giới mạng ISCM (kiểm soát ra vào thiết bị và lọc lưu lượng mạng tại các vùng biên)	MODEL_TRANSLATED	
+6d2_sense:a60439f1aa6ebc8f	Năng lực quản lý cấu hình thiết bị ISCM (phát hiện các thiết lập cấu hình yếu theo chuẩn CCE mà kẻ tấn công có thể lợi dụng)	MODEL_TRANSLATED	
+6d2_sense:ee27ac05d29c10ae	Năng lực quản lý thông tin định danh và xác thực ISCM (bảo đảm cấp đúng phương thức xác thực và đặc quyền tối thiểu cần thiết)	MODEL_TRANSLATED	
+6d2_sense:61c784487188c526	Năng lực chuẩn bị ứng phó sự cố ISCM (duy trì quy trình và nguồn lực ứng phó cả tấn công mạng lẫn thiên tai)	MODEL_TRANSLATED	
+6d2_sense:92e2eb40de8629a7	Năng lực quản lý tài sản phần cứng ISCM (phát hiện các thiết bị không được quản lý có nguy cơ làm bàn đạp xâm nhập mạng)	MODEL_TRANSLATED	
+6d2_sense:a794ffab61840849	Năng lực giám sát bảo mật liên tục ISCM (khả năng bảo vệ tự động hóa nhằm chống lại các kịch bản tấn công và lỗ hổng cụ thể)	MODEL_TRANSLATED	
+6d2_sense:a17fb12038b823f6	Năng lực quản lý và đánh giá rủi ro bảo mật (quy trình nhận diện, thẩm định và ứng phó rủi ro)	MODEL_TRANSLATED	
+6d2_sense:5a317e0c1bbfa66c	Năng lực quản lý đặc quyền và tài khoản ISCM (giới hạn quyền hạn tài khoản đúng mức tối thiểu cần thiết để thực hiện nhiệm vụ)	MODEL_TRANSLATED	
+6d2_sense:3a4eaab9048ef1ec	Năng lực bảo mật (tập hợp các biện pháp kiểm soát an ninh kỹ thuật, vật lý và quy trình phối hợp đạt mục tiêu an toàn thông tin)	MODEL_TRANSLATED	
+6d2_sense:c1f9716266832014	Năng lực quản lý tài sản phần mềm ISCM (phát hiện phần mềm trái phép trên thiết bị có nguy cơ gây mất an toàn mạng)	MODEL_TRANSLATED	
+6d2_sense:65072850e012b468	Năng lực quản lý độ tin cậy (mức độ tin tưởng của một thành phần hệ thống rằng thành phần khác sẽ vận hành đúng dự kiến)	MODEL_TRANSLATED	
+6d2_sense:92a30edcb6f571a6	Năng lực quản lý lỗ hổng bảo mật ISCM (phát hiện các lỗ hổng CVE trên thiết bị mà kẻ tấn công có thể khai thác để xâm nhập mạng)	MODEL_TRANSLATED	
+6d2_sense:8432cfacf0e7e101	Mã địa chỉ máy nhắn tin trong mạng nhắn tin vô tuyến (capcode)	MODEL_TRANSLATED	
+6d2_sense:b9cf2dcaa5b44f18	Giao diện lập trình ứng dụng mật mã CryptoAPI của Windows (CAPI — hỗ trợ nhà phát triển tích hợp mã hóa và mô-đun phần cứng HSM)	MODEL_TRANSLATED	
+6d2_sense:84a9b47bcd6ca5df	Thẻ mạch mở rộng (thiết bị điện tử rời gắn vào thiết bị chính để bổ sung chức năng)	MODEL_TRANSLATED	
+6d2_sense:753c94635b3f9aa5	Thiết bị giao tiếp đầu đọc thẻ thông minh (kết nối thẻ vi mạch tích hợp và ứng dụng trên thẻ với ứng dụng máy khách)	MODEL_TRANSLATED	
+6d2_sense:145cc42b9d44015e	Kỹ thuật phân loại thẻ (Card sorting — phương pháp thiết kế kiến trúc thông tin nhờ người tham gia nhóm các mục nội dung thành cấu trúc hợp lý)	MODEL_TRANSLATED	
+6d2_sense:8cf4db0013ea3f09	Chứng thư số xác thực trên thẻ thông minh (CVC — chứa khóa công khai, chữ ký của tổ chức cấp và thông tin xác minh thẻ)	MODEL_TRANSLATED	
+6d2_sense:4b6c4dba96534463	Giao thức CardDAV (chuẩn mở rộng từ WebDAV do IETF ban hành để đồng bộ và chia sẻ danh bạ qua máy chủ)	MODEL_TRANSLATED	
+6d2_sense:fae0594270af08af	Bản số quan hệ cơ sở dữ liệu (cardinality — xác định mối quan hệ một-một, một-nhiều, nhiều-một hoặc nhiều-nhiều giữa các bảng)	MODEL_TRANSLATED	
+6d2_sense:d6ffeda1e92e1859	Con trỏ văn bản (Caret — vạch nhấp nháy trên màn hình đánh dấu vị trí chèn ký tự khi nhập liệu, khác với con trỏ chuột)	MODEL_TRANSLATED	
+6d2_sense:0d603a7dde48a128	Nhánh trường hợp lệnh (case — đoạn mã xử lý một nhánh điều kiện cụ thể trong câu lệnh rẽ nhánh switch)	MODEL_TRANSLATED	
+6d2_sense:8f8e0e3b135fc3c5	Cáp mạng xoắn đôi chuẩn Cat 5 (dùng truyền tín hiệu trong mạng Ethernet)	MODEL_TRANSLATED	
+6d2_sense:d44095ae3b1600cc	Dữ liệu phân loại rời rạc (categorical data — đặc trưng chỉ nhận một tập giá trị hữu hạn xác định trước, như đỏ, vàng, xanh)	MODEL_TRANSLATED	
+6d2_sense:bcba25374b832f6a	Quy trình phân loại cấp độ bảo mật (xác định mức độ an toàn cần thiết cho thông tin hoặc hệ thống theo chuẩn FIPS 199 / CNSS 1253)	MODEL_TRANSLATED	
+6d2_sense:577ea1ec452cea09	Mạng liên kết chuyển mạch gói qua các cổng kết nối (catenet)	MODEL_TRANSLATED	
+6d2_sense:de542896472d881c	Mô hình ngôn ngữ nhân quả (causal language model — từ đồng nghĩa với mô hình ngôn ngữ một chiều dự đoán từ tiếp theo)	MODEL_TRANSLATED	
+6d2_sense:9f9822d0bf88b7f1	Chữ viết tắt của tập dữ liệu đánh giá suy luận CommitmentBank (CB)	MODEL_TRANSLATED	
+6d2_sense:148256033876dde3	Tiêu chuẩn Chung đánh giá an toàn sản phẩm CNTT (Common Criteria — CC)	MODEL_TRANSLATED	
+6d2_sense:95f10c67c56077c5	Ban Kiểm soát Thay đổi (CCB — nhóm chuyên trách thẩm định và phê duyệt mọi thay đổi phần cứng, phần mềm và tài liệu hệ thống)	MODEL_TRANSLATED	
+6d2_sense:5afb400e10ede53e	Đĩa quang Compact Disc (CD — phương tiện lưu trữ đọc dữ liệu bằng tia quang học)	MODEL_TRANSLATED	
+6d2_sense:9cf92dcd1dc8060e	Đĩa quang chỉ ghi một lần CD-R (Compact Disc Recordable — ghi dữ liệu một lần, đọc nhiều lần)	MODEL_TRANSLATED	
+6d2_sense:ec37a06fed355e6e	Đĩa quang ghi một lần CD-R (Compact Disc Recordable — còn gọi là WORM)	MODEL_TRANSLATED	
+6d2_sense:ea78528441ceee26	Đĩa quang ghi xóa nhiều lần CD-RW (Compact Disc Rewritable)	MODEL_TRANSLATED	
+6d2_sense:8fd3f073be1dbb28	Đĩa quang ghi lại nhiều lần (viết tắt của Compact Disc Read/Write — CD-RW)	MODEL_TRANSLATED	
+6d2_sense:ebeeb0a734aadd02	Hàm nguyên thủy thỏa thuận khóa Diffie-Hellman đường cong elliptic có nhân tử phụ (CDH — cofactor ECC Diffie-Hellman)	MODEL_TRANSLATED	
+6d2_sense:1a5b946fd8946232	Công nghệ đa truy nhập phân chia theo mã trong mạng di động (CDMA — chuẩn phổ trải dựa trên IS-95)	MODEL_TRANSLATED	
+6d2_sense:3b8003c9effcb583	Mô-đun định danh thuê bao CDMA (CSIM — ứng dụng chạy trên thẻ UICC hỗ trợ mạng điện thoại CDMA2000)	MODEL_TRANSLATED	
+6d2_sense:d28e3fcb8785b73b	Mạng phân phối nội dung (CDN — hệ thống máy chủ phân tán địa lý lưu bản sao tài nguyên tĩnh để phục vụ người dùng gần nhất với tốc độ cao)	MODEL_TRANSLATED	
+6d2_sense:b04fbc7481b5fef8	Giải pháp truyền dữ liệu liên miền bảo mật (CDS — Cross Domain Solution cho phép trao đổi thông tin có kiểm soát giữa các miền bảo mật khác nhau)	MODEL_TRANSLATED	
+6d2_sense:5af3ef1eedcafda2	Phương pháp làm sạch dữ liệu bằng hủy khóa mã hóa (CE — Cryptographic Erasure làm mất khả năng giải mã dữ liệu mục tiêu)	MODEL_TRANSLATED	
+6d2_sense:bba146a444af73b3	Tốc độ truyền ký hiệu trên kênh truyền (celerity — nay thường gọi là tốc độ baud)	MODEL_TRANSLATED	
+6d2_sense:38cf20cd3c1b47fb	Ô phủ sóng vô tuyến (cell — vùng thu phát sóng hoặc cụm thiết bị dùng chung trạm thu phát trong mạng lớn)	MODEL_TRANSLATED	
+6d2_sense:08f7fe5f9017b45c	Ô trạng thái trong ô tô mát tế bào (đơn vị tối thiểu có thể biến đổi trạng thái theo quy tắc)	MODEL_TRANSLATED	
+6d2_sense:536ae908cfd43d38	Thuộc mạng tế bào / dùng cấu trúc ô phát sóng (các nhóm thiết bị cục bộ dùng chung bộ thu phát)	MODEL_TRANSLATED	
+6d2_sense:5cfb275ade869821	Thẻ SIM cô lập mạng di động (thẻ chặn thiết bị kết nối tới trạm thu phát sóng di động)	MODEL_TRANSLATED	
+6d2_sense:ee2e2c23e3adf292	Thuật toán kiểm duyệt nội dung (bộ lọc tự động phê duyệt hoặc loại bỏ nội dung theo tiêu chuẩn quy định)	MODEL_TRANSLATED	
+6d2_sense:124776e209a8ebef	Cơ quan lưu trữ hồ sơ trung tâm (COR — đơn vị lưu giữ sổ sách theo dõi tài liệu bảo mật thông tin COMSEC)	MODEL_TRANSLATED	
+6d2_sense:9857356cfeffe00f	Cơ quan Giám sát Trung tâm (thực thể trong hạ tầng quản lý khóa KMI điều phối đồng bộ dữ liệu và giám sát an ninh hệ thống)	MODEL_TRANSLATED	
+6d2_sense:3974828c90334f1a	Nút dịch vụ trung tâm (nút lõi trong hạ tầng quản lý khóa KMI cung cấp dịch vụ quản lý bảo mật và dữ liệu tập trung)	MODEL_TRANSLATED	
+6d2_sense:afff2685782be3ff	Tâm cụm (centroid — điểm trung tâm của một cụm dữ liệu được tính bằng thuật toán phân cụm k-means hoặc k-median)	MODEL_TRANSLATED	
+6d2_sense:fcc22bbbc6021235	Phân cụm dựa trên tâm cụm (nhóm thuật toán phân chia dữ liệu thành các cụm không phân cấp như k-means)	MODEL_TRANSLATED	
+6d2_sense:9ada18884cc9d3ef	Bằng chứng xác minh (trong lý thuyết độ phức tạp tính toán: thông tin dùng để kiểm chứng lời giải đúng cho một bài toán)	MODEL_TRANSLATED	
+6d2_sense:13519f39ed83125d	Chứng thư số khóa công khai (dạng viết tắt của public key certificate)	MODEL_TRANSLATED	
+6d2_sense:379851905d04faaf	Bản ghi ủy quyền nhà cung cấp chứng thư DNS (CAA — bản ghi DNS chỉ định các CA được phép cấp chứng thư SSL/TLS cho tên miền)	MODEL_TRANSLATED	
+6d2_sense:79c36a40ae2a98da	Danh sách chứng thư bị thu hồi (CRL — danh sách các chứng thư khóa công khai đã bị hủy hiệu lực do CA ký số ban hành)	MODEL_TRANSLATED	
+6d2_sense:d80393bd946835e4	Yêu cầu ký chứng thư số (CSR — tệp yêu cầu chứa khóa công khai và thông tin định danh được ký bằng khóa bí mật gửi tới CA)	MODEL_TRANSLATED	
+6d2_sense:a1e358f163a95793	Cơ quan xác thực trạng thái chứng thư (CSA — thực thể tin cậy kiểm tra trực tuyến độ tin cậy và thuộc tính của chứng thư số)	MODEL_TRANSLATED	
+6d2_sense:2b6069a184520669	Máy chủ trạng thái chứng thư (máy chủ cung cấp trạng thái chứng thư trực tuyến thay mặt CA, như máy chủ OCSP)	MODEL_TRANSLATED	
+6d2_sense:941b4baf15b49160	Minh bạch Chứng thư (Certificate Transparency — khung công khai nhật ký cấp phát chứng thư TLS để phát hiện chứng thư đáng ngờ theo RFC 6962)	MODEL_TRANSLATED	
+6d2_sense:cc223edad7add635	Quá trình chứng nhận, cấp chứng chỉ kiểm định tính đúng đắn và an toàn của tuyên bố hoặc hệ thống	MODEL_TRANSLATED	
+6d2_sense:23ec912b06e89654	Trạm làm việc của Cơ quan Cấp Chứng thư (máy trạm chuyên dụng cài hệ điều hành tin cậy dùng để phát hành chứng thư số)	MODEL_TRANSLATED	
+6d2_sense:8556336e59cd8ef9	Kiểm thử và đánh giá chứng nhận bảo mật (CT&E — thử nghiệm bảo mật phần mềm, phần cứng và firmware trong quá trình phát triển)	MODEL_TRANSLATED	
+6d2_sense:e92ba0c82801336c	Đã được chứng nhận đạt chuẩn (ứng dụng, nội dung hoặc đường truyền đã qua thẩm định chuyên môn về tính toàn vẹn, bảo mật và tin cậy)	MODEL_TRANSLATED	
+6d2_sense:ca9beacba5bede0b	Chuyên gia kỹ thuật TEMPEST được chứng nhận (CTTA — chuyên viên chính phủ Mỹ đủ chuẩn phê duyệt chống rò rỉ bức xạ điện từ)	MODEL_TRANSLATED	
+6d2_sense:4a6903efba9aa989	Giám đốc Tài chính (CFO — lãnh đạo cấp cao phụ trách quản lý hoạt động tài chính của cơ quan hoặc tổ chức)	MODEL_TRANSLATED	
+6d2_sense:934c8bee444a21b2	[Cần rà soát nguồn] Định nghĩa NIST CSRC của "chain of trust" bị ghép nhầm sang định dạng dữ liệu đăng ký thẻ PIV	HUMAN_REVIEW_REQUIRED	nist_csrc_definition_mismatch_piv_enrollment_format
+6d2_sense:895c3cab1a07d17f	Mẫu thiết kế Chuỗi trách nhiệm (Chain-of-responsibility pattern — mẫu hành vi gồm nguồn phát lệnh và chuỗi các đối tượng xử lý nối tiếp)	MODEL_TRANSLATED	
+6d2_sense:32f4437c641414ef	Kỹ thuật gợi nhắc theo chuỗi tư duy (Chain-of-thought prompting — khuyến khích mô hình ngôn ngữ lớn giải thích suy luận từng bước)	MODEL_TRANSLATED	
+6d2_sense:06b3ec9a94b21284	Lược đồ tắc kè hoa (chameleon schema — lược đồ XML không khai báo không gian tên mục tiêu)	MODEL_TRANSLATED	
+6d2_sense:f664fc7a137d92b4	Quản lý thay đổi hệ thống (quy trình kiểm soát chặt chẽ thay đổi phần mềm/hạ tầng, gồm quản lý phiên bản và phương án khôi phục)	MODEL_TRANSLATED	
+6d2_sense:f03cb813ab4a77cb	Kỹ thuật hỗn loạn (Chaos Engineering — phương pháp chủ động thử nghiệm sự cố trên hệ thống phân tán thực tế để kiểm chứng khả năng chịu lỗi)	MODEL_TRANSLATED	
+6d2_sense:30ab840ed36cc96b	Kiểu dữ liệu ký tự (char — phần tử văn bản đơn lẻ như chữ cái, chữ số hoặc ký hiệu)	MODEL_TRANSLATED	
+6d2_sense:d005f2aa6b3f5afc	Ký tự (Character — ký hiệu hiển thị hoặc ký tự điều khiển không in được trong bảng mã như Unicode)	MODEL_TRANSLATED	
+6d2_sense:37643a50ba757455	Điểm F chuỗi N-gram ký tự (chrF — chỉ số đánh giá mô hình dịch máy dựa trên độ trùng khớp chuỗi ký tự N-gram với bản dịch tham chiếu)	MODEL_TRANSLATED	
+6d2_sense:ed719b466d39ecbd	Tham chiếu ký tự HTML (Character reference — chuỗi thoát dùng biểu diễn ký tự đặc biệt hoặc ký tự dành riêng trong HTML để trình duyệt hiển thị đúng)	MODEL_TRANSLATED	
+6d2_sense:5d5a72f6d4938ac3	Hội thoại tương tác với mô hình AI (chat — chuỗi hỏi đáp liên tiếp đóng vai trò ngữ cảnh cho các lượt phản hồi tiếp theo của LLM)	MODEL_TRANSLATED	
+6d2_sense:d76d10a813f06d50	Ít tốn kém tài nguyên (tiêu thụ ít thời gian xử lý CPU hoặc bộ nhớ hệ thống)	MODEL_TRANSLATED	
+6d2_sense:204dc578fbeb7054	Điểm lưu trạng thái mô hình (checkpoint — tệp lưu trọng số và tham số của mô hình học máy trong hoặc sau huấn luyện để phục hồi huấn luyện tiếp)	MODEL_TRANSLATED	
+6d2_sense:b14f5ec603f456f0	Điểm kiểm tra phục hồi cơ sở dữ liệu (checkpoint — mốc thời gian đồng bộ trạng thái hợp lệ của hệ quản trị CSDL bằng sao lưu và nhật ký)	MODEL_TRANSLATED	
+6d2_sense:a30faebe12458a9a	Giám đốc Tài chính (Chief Financial Officer — lãnh đạo cấp cao quản lý hoạt động tài chính trong tổ chức)	MODEL_TRANSLATED	
+6d2_sense:0da138b33765a40b	Giám đốc An toàn Thông tin (CISO — cán bộ chịu trách nhiệm chính về an ninh hệ thống thông tin và phối hợp triển khai chuẩn FISMA)	MODEL_TRANSLATED	
+6d2_sense:b4f181068dd5dac6	Giám đốc Đào tạo và Phát triển (Chief Learning Officer — lãnh đạo phụ trách chương trình học tập và nâng cao năng lực nhân sự)	MODEL_TRANSLATED	
+6d2_sense:95efd6d20eab1c4b	Giám đốc Bảo vệ Quyền riêng tư (Chief Privacy Officer — lãnh đạo cấp cao chịu trách nhiệm toàn tổ chức về bảo vệ dữ liệu và quyền riêng tư)	MODEL_TRANSLATED	
+6d2_sense:4da5473de32b0e3f	Bộ dữ liệu đánh giá suy luận nhân quả COPA (Choice of Plausible Alternatives — kiểm tra khả năng LLM chọn phương án hợp lý hơn từ hai lựa chọn)	MODEL_TRANSLATED	
+6d2_sense:5ef066243118fff1	Đơn vị lưu trữ 16 bit (chomp — tương đương 2 byte, biểu diễn tối đa 65.536 giá trị phân biệt)	MODEL_TRANSLATED	
+6d2_sense:6ee001fa01e42e77	Thành phần giao diện chọn mục (chooser — phần tử UI cho phép người dùng chọn từ danh sách hoặc nhóm tùy chọn)	MODEL_TRANSLATED	
+6d2_sense:66322f6009308a14	Tổ hợp phím tắt nối tiếp (chord — phím tắt gồm hai hoặc nhiều lần bấm phím liên tiếp như Ctrl+M rồi P)	MODEL_TRANSLATED	
+6d2_sense:e1e5eba18192ed5a	Tấn công chọn bản mã (chosen-ciphertext attack — kẻ tấn công tự chọn bản mã bất kỳ để giải mã sang bản rõ nhằm phá hệ mật)	MODEL_TRANSLATED	
+6d2_sense:079e8f2b78b70ef3	Tấn công chọn bản rõ (chosen-plaintext attack — kẻ tấn công tự chọn bản rõ bất kỳ và thu bản mã tương ứng để phân tích khóa mật)	MODEL_TRANSLATED	
+6d2_sense:0f037db86b442524	Khung giao diện trình duyệt (chrome — toàn bộ thành phần hiển thị xung quanh trang web như thanh công cụ, menu, thẻ tab)	MODEL_TRANSLATED	
+6d2_sense:31f6b0e0f664e237	Máy tính để bàn mini chạy hệ điều hành ChromeOS (Chromebox)	MODEL_TRANSLATED	
+6d2_sense:fce2cb7776248e0f	Công cụ tách đoạn văn bản (chunker — phần mềm chia văn bản lớn thành các đoạn nhỏ hơn để xử lý ngôn ngữ tự nhiên hoặc RAG)	MODEL_TRANSLATED	
+6d2_sense:6350ea21764b3d06	Cơ sở hạ tầng trọng yếu quốc gia (CI — Critical Infrastructure gồm dịch vụ và tài sản thiết yếu bảo đảm kinh tế, an ninh và y tế)	MODEL_TRANSLATED	
+6d2_sense:f76c349b526d9172	Bộ ba an toàn thông tin CIA (Bảo mật - Toàn vẹn - Sẵn sàng làm kim chỉ nam cho chính sách an ninh thông tin)	MODEL_TRANSLATED	
+6d2_sense:ae5297f1e81b2e80	Ba trụ cột bảo đảm an toàn thông tin CIA (Confidentiality, Integrity, Availability)	MODEL_TRANSLATED	
+6d2_sense:fada84dd6fc26cea	Lỗi lặp khóa dễ đoán trên máy mật mã Enigma (cilly — sơ hở bảo mật phát sinh do thói quen chủ quan của nhân viên vận hành)	MODEL_TRANSLATED	
+6d2_sense:1c857d0428044a05	Giám đốc Công nghệ Thông tin (CIO — lãnh đạo cấp cao quản trị tài nguyên thông tin, chiến lược CNTT và tuân thủ quy định số)	MODEL_TRANSLATED	
+6d2_sense:ea9ccd2615a33b78	Thuật toán mật mã (Cipher — thuật toán chuyển đổi bản rõ thành bản mã khó đọc và giải mã ngược lại như AES, RSA, Blowfish)	MODEL_TRANSLATED	
+6d2_sense:6a6cb0359a818b94	Hệ mật mã sử dụng thuật toán biến đổi ký tự hoặc chuỗi bit thành bản mã (Cipher)	MODEL_TRANSLATED	
+6d2_sense:ae950e7087dfd3d0	Bộ thuật toán mật mã (Cipher suite — tổ hợp thuật toán trao đổi khóa, xác thực, mã hóa khối và mã xác thực thông điệp dùng trong TLS)	MODEL_TRANSLATED	
+6d2_sense:6348b1bed6877df5	Văn bản mã hóa; dữ liệu ở dạng đã được mã hóa (cipher text)	MODEL_TRANSLATED	
+6d2_sense:48af900e3c504be2	Logic mật mã tự khóa bằng bản mã (CTAK — dùng bản mã trước đó để tạo dòng khóa mã hóa tiếp theo)	MODEL_TRANSLATED	
+6d2_sense:9d1443e39ec47161	Mã xác thực thông điệp dựa trên mật mã khối (CMAC theo chuẩn NIST SP 800-38B)	MODEL_TRANSLATED	
+6d2_sense:fb316f84a91c04c3	Bản mã (Ciphertext — thông điệp đã được xáo trộn bằng thuật toán mã hóa, không thể đọc nếu không giải mã bằng đúng khóa bí mật)	MODEL_TRANSLATED	
+6d2_sense:3bdd6373578a3a82	Bản mã (dạng đã mã hóa của bản rõ plaintext)	MODEL_TRANSLATED	
+6d2_sense:8b9bc0fcc34d3abb	Tấn công chỉ biết bản mã (ciphertext-only attack — kẻ tấn công chỉ có bản mã thu được mà không biết bản rõ gốc)	MODEL_TRANSLATED	
+6d2_sense:a756ecd60aa6de7a	[Cần rà soát nguồn] Định nghĩa ML glossary của "citation precision" bị cắt cụt mất câu hỏi mô tả	HUMAN_REVIEW_REQUIRED	truncated_ml_glossary_stub_missing_question
+6d2_sense:92986f865b481559	[Cần rà soát nguồn] Định nghĩa ML glossary của "citation recall" bị cắt cụt mất câu hỏi mô tả	HUMAN_REVIEW_REQUIRED	truncated_ml_glossary_stub_missing_question
+6d2_sense:13347657f127da94	Thành phần chủ thể trong hệ thống phần mềm (đối tượng hoặc ứng dụng hoạt động bên trong hệ thống)	MODEL_TRANSLATED	
+6d2_sense:19dcbd5e81869113	Công nghệ mã hóa tín hiệu phát sóng truyền hình (civision)	MODEL_TRANSLATED	
+6d2_sense:154b4e22d18c1ce2	Tiến trình đóng gói và chuyển tiếp nội dung kiểm lọc liên miền CJD (nhận dữ liệu qua CDS để lưu trữ, truyền đi xa hoặc chuyển dữ liệu cách ly)	MODEL_TRANSLATED	
+6d2_sense:776b1f4449b88b2b	Hệ thống Quản lý Khóa Mật mã tuân thủ chuẩn NIST SP 800-130 (CKMS)	MODEL_TRANSLATED	
+6d2_sense:3583be74d56817cc	Tập dữ liệu cân bằng lớp (class-balanced dataset — số lượng mẫu giữa các nhãn phân loại xấp xỉ bằng nhau)	MODEL_TRANSLATED	
+6d2_sense:79ebf5bdd0f1d1ca	Tập dữ liệu mất cân bằng lớp (class-imbalanced dataset — số lượng mẫu giữa các nhãn chênh lệch rất lớn, như 1 triệu mẫu âm và 10 mẫu dương)	MODEL_TRANSLATED	
+6d2_sense:a97187090363a034	Phân lớp địa chỉ mạng (kiến trúc định địa chỉ IP chia không gian địa chỉ thành các lớp cố định A, B, C)	MODEL_TRANSLATED	
+6d2_sense:5300b113145186da	Mô hình phân loại (classification model — mô hình học máy dự đoán nhãn lớp rời rạc cho dữ liệu đầu vào)	MODEL_TRANSLATED	
+6d2_sense:87f2bbae915c8185	Ngưỡng phân loại (classification threshold — giá trị từ 0 đến 1 do con người chọn để chuyển xác suất hồi quy logistic thành lớp dương hoặc âm)	MODEL_TRANSLATED	
+6d2_sense:a6f5f6da953c23b2	Thông tin mật an ninh quốc gia được phân loại bảo vệ (theo Sắc lệnh Hành pháp E.O. 13526 của Hoa Kỳ)	MODEL_TRANSLATED	
+6d2_sense:1b755be02fc8fde2	Bộ phân loại (classifier — cách gọi ngắn gọn cho mô hình phân loại)	MODEL_TRANSLATED	
+6d2_sense:dc902ca087f47cdd	Trình nạp lớp động (classloader — cơ chế nạp các lớp mã chương trình vào máy ảo khi đang chạy)	MODEL_TRANSLATED	
+6d2_sense:6a6c06ee8c6b9fad	Quá trình nạp lớp động vào máy ảo bởi trình nạp lớp (classloading)	MODEL_TRANSLATED	
+6d2_sense:c3934f2824f9c083	Mệnh đề truy vấn (clause — thành phần cấu thành trong câu lệnh SQL hoặc truy vấn cơ sở dữ liệu)	MODEL_TRANSLATED	
+6d2_sense:4eb9dc2e91246214	Đường dẫn URL thân thiện, dễ đọc (clean URL — thiết kế URL ngắn gọn, giàu ngữ nghĩa giúp người dùng thông thường dễ hiểu)	MODEL_TRANSLATED	
+6d2_sense:edf95f9976f6393b	Danh sách từ hợp lệ ngoại lệ bộ lọc (clean word list — các từ hợp lệ dễ bị lọc nhầm vì chứa chuỗi trùng từ cấm)	MODEL_TRANSLATED	
+6d2_sense:2468515fde34b448	Kỹ nghệ phần mềm phòng sạch (cleanroom — quy trình phát triển phần mềm có kiểm chứng chặt chẽ nhằm đạt độ tin cậy chứng nhận được)	MODEL_TRANSLATED	
+6d2_sense:68c51e5de62fb3d6	Dữ liệu rõ đầu vào trước khi mã hóa (cleartext)	MODEL_TRANSLATED	
+6d2_sense:ec0283ceef7e9f9b	Có thể nhấp chọn được (kích hoạt hành động khi bấm chuột hoặc chạm vào phần tử giao diện)	MODEL_TRANSLATED	
+6d2_sense:8bcf053da35e026c	Kết xuất phía máy khách (CSR — kỹ thuật dùng JavaScript trên trình duyệt để dựng nội dung trang HTML thay vì kết xuất hoàn toàn trên máy chủ)	MODEL_TRANSLATED	
+6d2_sense:bb2b1d842cf03024	Vi mạch mã hóa Clipper (chip mã hóa viễn thông do chính phủ Mỹ đề xuất thập niên 1990 có cửa hậu cho cơ quan chức năng giải mã)	MODEL_TRANSLATED	
+6d2_sense:861aacaa3fdcbe6b	Kỹ thuật cắt ngưỡng giá trị ngoại lai (clipping — giới hạn các giá trị đặc trưng vượt quá ngưỡng trên hoặc dưới về mức ngưỡng cho phép)	MODEL_TRANSLATED	
+6d2_sense:09765724df29dcd4	Giám đốc Đào tạo (CLO — lãnh đạo cấp cao phụ trách các chương trình học tập và phát triển nhân viên)	MODEL_TRANSLATED	
+6d2_sense:4aaaed6f5c52866b	Đóng, ngắt kết nối (kết thúc cửa sổ ứng dụng, tệp tin hoặc phiên kết nối cơ sở dữ liệu)	MODEL_TRANSLATED	
+6d2_sense:ed03861d5bcc5be9	Đã đóng; không còn hoạt động hoặc đã ngắt kết nối tới tài nguyên	MODEL_TRANSLATED	
+6d2_sense:0f2fc59053fa8457	Mã nguồn đóng (closed-source — phần mềm không công khai mã nguồn cấu thành ra bên ngoài)	MODEL_TRANSLATED	
+6d2_sense:cd2d1d305aa0c527	Bao đóng từ vựng (Closure — kỹ thuật lập trình cho phép hàm lồng bên trong tiếp tục truy cập biến ở phạm vi hàm ngoài ngay cả sau khi hàm ngoài kết thúc)	MODEL_TRANSLATED	
+6d2_sense:68fbacd8266d5495	Điện toán đám mây (The Cloud — hệ thống máy chủ, phần mềm và cơ sở dữ liệu truy cập từ xa qua Internet với khả năng mở rộng linh hoạt)	MODEL_TRANSLATED	
+6d2_sense:f3c941332962361e	Đám mây mạng viễn thông (ký hiệu hình đám mây đại diện cho mạng truyền thông trong bản vẽ kỹ thuật)	MODEL_TRANSLATED	
+6d2_sense:e204afda81673c0f	Bảo mật đám mây gốc (Cloud Native Security — tích hợp bảo mật xuyên suốt vòng đời ứng dụng trong môi trường thay đổi nhanh và hạ tầng ngắn hạn)	MODEL_TRANSLATED	
+6d2_sense:6d770ec4fe648b92	Lưu trữ đám mây gốc (Cloud Native Storage — công nghệ lưu trữ bền vững tối ưu cho ứng dụng container trên Kubernetes)	MODEL_TRANSLATED	
+6d2_sense:ca78e4026789b879	Công nghệ đám mây gốc (Cloud Native Technology — ngăn xếp công nghệ khai thác container và điện toán đám mây để vận hành ứng dụng có khả năng mở rộng)	MODEL_TRANSLATED	
+6d2_sense:fcec05c138a76b5a	Bộ xử lý tăng tốc học máy chuyên dụng trên đám mây của Google (Cloud TPU)	MODEL_TRANSLATED	
+6d2_sense:1554d47b813cb635	Thiết kế tối ưu cho môi trường đám mây (cloud-native — khai thác trọn vẹn hạ tầng đám mây công cộng, riêng tư hoặc lai)	MODEL_TRANSLATED	
+6d2_sense:ef19a39b3007028c	Quá trình đám mây hóa (chuyển đổi và di trú dữ liệu, ứng dụng lên môi trường điện toán đám mây)	MODEL_TRANSLATED	
+6d2_sense:93242132e9e08db7	Đám mây hóa (chuyển đổi hoặc di chuyển dữ liệu và chương trình ứng dụng lên vận hành trên đám mây)	MODEL_TRANSLATED	
+6d2_sense:4fcda3cc5b1370df	Liên quan đến hoặc hoạt động dựa trên điện toán đám mây	MODEL_TRANSLATED	
+6d2_sense:1b8988f2329441a8	Được phân cụm hoặc dùng làm khóa gom cụm của chỉ mục phân cụm (clustered)	MODEL_TRANSLATED	
+6d2_sense:e4bb5d7c086d2d6b	Chỉ mục phân cụm (clustered index — loại chỉ mục sắp xếp vật lý các bản ghi dữ liệu của bảng ngay trên đĩa theo thứ tự khóa chỉ mục)	MODEL_TRANSLATED	
+6d2_sense:d836221a90758821	Phân cụm dữ liệu (clustering — nhóm các mẫu dữ liệu tương đồng trong học không giám sát để con người hoặc hệ thống diễn giải)	MODEL_TRANSLATED	
+6d2_sense:cf908fe28a93a64b	Hiện tượng co cụm xung đột trong bảng băm (clustering — các phần tử dồn thành dải liền kề gây giảm hiệu năng tra cứu)	MODEL_TRANSLATED	
+6d2_sense:e32a1cecaa577946	Khóa phân cụm (clustering key — trường dữ liệu làm khóa sắp xếp vật lý cho chỉ mục phân cụm)	MODEL_TRANSLATED	
+6d2_sense:ef44e1b5d07a2469	Quản lý cấu hình hệ thống CNTT (CM — Configuration Management kiểm soát thay đổi và duy trì tính toàn vẹn sản phẩm xuyên suốt vòng đời)	MODEL_TRANSLATED	
+6d2_sense:e49292ebdee472da	Mã xác thực thông điệp dựa trên mật mã khối (CMAC theo chuẩn NIST SP 800-38B)	MODEL_TRANSLATED	
+6d2_sense:2f2b1291680ca8f1	Sáng kiến Hiện đại hóa Mật mã của Bộ Quốc phòng Hoa Kỳ (CMI — hiện đại hóa danh mục sản phẩm mật mã đạt chuẩn NSA)	MODEL_TRANSLATED	
+6d2_sense:4d4aad6838d60da7	Hệ thống quản trị nội dung (CMS — phần mềm cho phép xuất bản, sắp xếp, chỉnh sửa nội dung văn bản, đa phương tiện và mã tương tác)	MODEL_TRANSLATED	
+6d2_sense:b1e6c58e3d8583ef	Tên chung định danh máy chủ/chủ thể chứng thư X.500 (CN — thường chứa tên miền đầy đủ FQDN hoặc địa chỉ IP)	MODEL_TRANSLATED	
+6d2_sense:5c3b46f7f3d645f0	Mạng nơ-ron tích chập (CNN — mạng nơ-ron có tầng tích chập dùng bộ lọc trích xuất đặc trưng trên dữ liệu dạng lưới như ảnh)	MODEL_TRANSLATED	
+6d2_sense:6451b65ed24aface	Sự đồng thích nghi lệch lạc giữa các nơ-ron (co-adaptation — nơ-ron phụ thuộc cứng vào vài nơ-ron khác gây quá khớp; khắc phục bằng dropout)	MODEL_TRANSLATED	
+6d2_sense:a9cc8c8d56c93cac	Huấn luyện phối hợp hai góc nhìn (co-training — học bán giám sát tận dụng hai tập đặc trưng bổ trợ độc lập khi dữ liệu không nhãn nhiều)	MODEL_TRANSLATED	
+6d2_sense:834a0b43b7982b8b	Phương án hành động ứng phó rủi ro phân kỳ theo thời gian hoặc tình huống (COA)	MODEL_TRANSLATED	
+6d2_sense:fc39a4c5a6616258	Chuyển đổi giá trị rỗng (null) thành giá trị xác định mặc định (coalesce)	MODEL_TRANSLATED	
+6d2_sense:187d54c452ff9825	Khối mã nguồn (code block — đoạn mã được phân giới bằng dấu ngoặc nhọn hoặc thụt lề tùy ngôn ngữ lập trình)	MODEL_TRANSLATED	
+6d2_sense:661f3eccd36dde78	Tự động hoàn thành mã nguồn (code completion)	MODEL_TRANSLATED	
+6d2_sense:677ba518a8374eb3	Độ phủ mã nguồn kiểm thử (code coverage — tỷ lệ mã nguồn chương trình được thực thi khi chạy bộ kiểm thử)	MODEL_TRANSLATED	
+6d2_sense:18f4e84ac5fd1e58	Tuyến đầu lập trình (nơi lập trình viên trực tiếp viết mã nguồn, đối lập với bộ phận thiết kế hay tiếp thị)	MODEL_TRANSLATED	
+6d2_sense:eacfa380345f645b	Cuộc thi viết mã ngắn nhất (code golf — thi đấu giải thuật bằng số lượng ký tự mã nguồn ít nhất có thể)	MODEL_TRANSLATED	
+6d2_sense:d40a0b07f1e05582	Đánh giá và soát xét mã nguồn (code review — kiểm tra giải thuật, phong cách lập trình và mức độ tuân thủ thiết kế phần mềm)	MODEL_TRANSLATED	
+6d2_sense:5f4b9ea69346ba98	Thực hiện soát xét, kiểm tra mã nguồn (code review)	MODEL_TRANSLATED	
+6d2_sense:bae719b2aec1b6b3	Ký số mã nguồn thực thi (code signing — gắn chứng thư số của tổ chức chứng thực vào chương trình để bảo đảm tính hợp pháp và nguyên vẹn)	MODEL_TRANSLATED	
+6d2_sense:b1d23fa3e0ce4a0d	Dấu hiệu thiết kế mã nguồn kém (code smell — chỉ dấu trong mã cho thấy nguy cơ tồn tại vấn đề kiến trúc hoặc bảo trì)	MODEL_TRANSLATED	
+6d2_sense:7424ead0018b7d7e	Tách gói mã nguồn tải theo nhu cầu (Code splitting — chia mã ứng dụng web thành nhiều gói nhỏ nạp độc lập để tăng tốc độ tải ban đầu)	MODEL_TRANSLATED	
+6d2_sense:61fe0e3d8aa75f7f	Đơn vị mã hóa ký tự (Code unit — thành phần cơ bản 8-bit trong UTF-8 hoặc 16-bit trong UTF-16 dùng để mã hóa điểm mã Unicode)	MODEL_TRANSLATED	
+6d2_sense:f1ad8ea9b0c08651	Kỹ thuật tách tệp mã giao diện và mã xử lý hậu đài (code-behind trong ASP.NET, XAML nhờ lớp từng phần)	MODEL_TRANSLATED	
+6d2_sense:9a5f2e2434b30bcb	Phương pháp phát triển ưu tiên mã nguồn trước (code-first — tự sinh lược đồ cơ sở dữ liệu từ các lớp mã nguồn thay vì thiết kế bảng trước)	MODEL_TRANSLATED	
+6d2_sense:b9fcec88b2d1df1e	Toàn bộ kho mã nguồn dùng để xây dựng một chương trình hoặc thành phần phần mềm (codebase)	MODEL_TRANSLATED	
+6d2_sense:22b3488a3d61af35	Bảng tra mã (codebook — bảng hoặc cơ sở dữ liệu ánh xạ giữa từ/cụm từ gốc và mã quy ước tương ứng)	MODEL_TRANSLATED	
+6d2_sense:7c124107d2278392	Bộ mã hóa và giải mã luồng dữ liệu đa phương tiện (Codec)	MODEL_TRANSLATED	
+6d2_sense:841b493ddcb914a7	Bộ mã hóa/giải mã chuyển đổi âm thanh tương tự sang số và nén truyền tải hiệu quả (Codec)	MODEL_TRANSLATED	
+6d2_sense:ebf67bb91d78d02c	Bộ chuyển đổi mã hóa - giải mã âm thanh số và nén dữ liệu (Coder-Decoder)	MODEL_TRANSLATED	
+6d2_sense:f745467e40892095	Thông điệp ở dạng đã mã hóa (codetext — đối lập với văn bản rõ plaintext)	MODEL_TRANSLATED	
+6d2_sense:e891a3b03c261a20	Từ mã (codeword — chuỗi ký hiệu đại diện cho một đơn vị văn bản đã được mã hóa)	MODEL_TRANSLATED	
+6d2_sense:d52d91bd57c8baca	Giao thức thỏa thuận khóa Diffie-Hellman đường cong elliptic có nhân tử phụ (Cofactor Diffie-Hellman)	MODEL_TRANSLATED	
+6d2_sense:be52c415a770243b	Độ gắn kết nội bộ mô-đun (cohesion — mức độ các thành phần có liên quan chức năng gắn bó chặt chẽ trong cùng một mô-đun)	MODEL_TRANSLATED	
+6d2_sense:3157c76e737ceb32	Tấn công khởi động nguội (cold boot attack — trích xuất khóa mã hóa còn lưu trong RAM ngay sau khi cắt nguồn và khởi động lại máy)	MODEL_TRANSLATED	
+6d2_sense:adbb2e45a99e9ca2	Lọc cộng tác (collaborative filtering — dự đoán sở thích của một người dùng dựa trên dữ liệu sở thích của nhiều người dùng tương tự)	MODEL_TRANSLATED	
+6d2_sense:fc1b77869fa97c2a	Quy tắc đối chiếu và sắp xếp ký tự (collation — quy định cách lưu trữ, so sánh và sắp xếp chuỗi ký tự trong CSDL)	MODEL_TRANSLATED	
+6d2_sense:93d4c0fe57544d93	Đụng độ băm (collision — hiện tượng hai hay nhiều đầu vào khác nhau cho ra cùng một giá trị đầu ra của hàm băm)	MODEL_TRANSLATED	
+6d2_sense:c00c869111a26e84	Tấn công tìm đụng độ hàm băm (collision attack — tìm hai đầu vào khác nhau có cùng mã băm nhanh hơn vét cạn)	MODEL_TRANSLATED	
+6d2_sense:068b615862620125	Cơ chế phát hiện xung đột khung truyền Ethernet (collision detection — nhận biết hai máy truyền đồng thời để xử lý phát lại)	MODEL_TRANSLATED	
+6d2_sense:a885e5198ed5a0ab	Khả năng kháng đụng độ của hàm băm (tính chất bảo đảm không thể tìm ra hai đầu vào trùng giá trị băm trong thực tế tính toán)	MODEL_TRANSLATED	
+6d2_sense:db91b3292a602b25	Không xảy ra xung đột gói tin trên mạng truyền dẫn (collisionless)	MODEL_TRANSLATED	
+6d2_sense:8cf24b2e32aaeeb5	Dịch vụ thuê chỗ đặt máy chủ và thiết bị mạng dùng chung hạ tầng trung tâm dữ liệu (collocation/colocation)	MODEL_TRANSLATED	
+6d2_sense:a789ae5515e0cbb7	Trích xuất cụm từ kết hợp thường gặp (collocation extraction — tự động tìm các tổ hợp từ hay đi cùng nhau trong kho ngữ liệu)	MODEL_TRANSLATED	
+6d2_sense:f5b55fcf02fdb22d	Lưu trữ cơ sở dữ liệu hướng cột (columnstore — tổ chức bảng theo cột để tối ưu tốc độ truy vấn phân tích)	MODEL_TRANSLATED	
+6d2_sense:1f4e7f0bcaa5535e	Thẩm quyền Chỉ huy quản lý khóa mật mã (chịu trách nhiệm bổ nhiệm đại diện người dùng và cấp quyền đặt khóa điện tử)	MODEL_TRANSLATED	
+6d2_sense:4cd7257dd8fe6d8d	Mẫu thiết kế Mệnh lệnh (command pattern — mẫu hành vi đóng gói yêu cầu gọi phương thức thành một đối tượng độc lập)	MODEL_TRANSLATED	
+6d2_sense:9b7f4b9becd5270e	Chú thích trong mã nguồn (comment — ghi chú giải thích cho lập trình viên, được trình biên dịch hoặc thông dịch bỏ qua)	MODEL_TRANSLATED	
+6d2_sense:150172bd6d8a5bcb	Thêm chú thích giải thích vào mã nguồn chương trình	MODEL_TRANSLATED	
+6d2_sense:db9d11b74a52f096	Việc sử dụng và trình bày chú thích trong mã nguồn (commentation)	MODEL_TRANSLATED	
+6d2_sense:66dcb375f68f059f	Giải pháp thương mại bảo vệ thông tin mật (CSfC — kết hợp hai hay nhiều sản phẩm thương mại sẵn có COTS thành giải pháp đạt chuẩn bảo mật)	MODEL_TRANSLATED	
+6d2_sense:dab9e05cd676a616	Điểm xác nhận ghi bền vững (commit point — thời điểm mọi cập nhật và nhật ký giao dịch CSDL chắc chắn đã được ghi xuống đĩa)	MODEL_TRANSLATED	
+6d2_sense:784cfb5646a5769f	Tập dữ liệu CommitmentBank (bộ dữ liệu đánh giá khả năng LLM xác định tác giả đoạn văn có tin mệnh đề mục tiêu là đúng hay không)	MODEL_TRANSLATED	
+6d2_sense:df85a90248fa3b9b	[Cần rà soát nguồn] Định nghĩa NIST CSRC của "Committee Draft" bị ghép nhầm sang định nghĩa Compact Disc (CD)	HUMAN_REVIEW_REQUIRED	nist_csrc_definition_mismatch_compact_disc_collision
+6d2_sense:7e3c6ab9e59650e2	Người có quyền ghi thay đổi lên kho mã nguồn (committer)	MODEL_TRANSLATED	
+6d2_sense:0e6ecb74cd003edf	Chuẩn định danh cấu hình chung (CCE — đặc tả SCAP cấp mã định danh duy nhất cho các thiết lập cấu hình bảo mật hệ thống)	MODEL_TRANSLATED	
+6d2_sense:85b2c507feab2bf8	Hệ thống chấm điểm cấu hình chung (CCSS — đặc tả SCAP đo lường mức độ nghiêm trọng của lỗi cấu hình bảo mật phần mềm)	MODEL_TRANSLATED	
+6d2_sense:f099da25720f8fc8	Biện pháp kiểm soát bảo mật dùng chung (common control — kiểm soát được kế thừa bởi một hoặc nhiều hệ thống thông tin trong tổ chức)	MODEL_TRANSLATED	
+6d2_sense:7e3dfffeddd45abd	Đơn vị cung cấp và duy trì biện pháp kiểm soát bảo mật dùng chung (common control provider)	MODEL_TRANSLATED	
+6d2_sense:ad5911e123402d5f	Bộ Tiêu chuẩn Chung đánh giá an toàn thông tin (Common Criteria — đặc tả yêu cầu chức năng và mức độ bảo đảm an ninh cho sản phẩm)	MODEL_TRANSLATED	
+6d2_sense:93fbe865ca05e73e	Thiết bị nạp khóa mật mã cầm tay (common fill device — thiết bị COMSEC dùng để lưu trữ, truyền hoặc nạp khóa điện tử)	MODEL_TRANSLATED	
+6d2_sense:eff8c23c79fc7e42	Tên chung (Common Name — thuộc tính trong cây thư mục X.500 thường chứa tên miền đầy đủ hoặc IP của máy đích)	MODEL_TRANSLATED	
+6d2_sense:2a1ba7e390d3e52f	Chuẩn định danh nền tảng chung (CPE — hệ thống danh pháp và từ điển mã định danh phần cứng, hệ điều hành và ứng dụng)	MODEL_TRANSLATED	
+6d2_sense:f561ba5941e4091d	Mã định danh lỗ hổng bảo mật CVE (Common Vulnerabilities and Exposures — mã duy nhất cho từng khiếm khuyết phần mềm đã công bố)	MODEL_TRANSLATED	
+6d2_sense:5cec999b6e5f25c6	Hệ thống chấm điểm mức độ nghiêm trọng lỗ hổng (CVSS — đặc tả SCAP mô tả đặc điểm và đánh giá mức độ nguy hiểm lỗ hổng)	MODEL_TRANSLATED	
+6d2_sense:f1bbb2b08ad52527	Bảng phân loại điểm yếu phần mềm phổ biến (CWE — hệ thống phân loại nguyên nhân gốc của lỗi lập trình như tràn bộ đệm)	MODEL_TRANSLATED	
+6d2_sense:d21a728ffee57965	Chức năng truyền thông về quyền riêng tư (Communicate-P — giúp tổ chức và cá nhân đối thoại minh bạch về cách xử lý dữ liệu và rủi ro riêng tư)	MODEL_TRANSLATED	
+6d2_sense:41305983ae96eabf	Biện pháp ngụy trang thông tin liên lạc (làm nhiễu hoặc che giấu đặc điểm bên ngoài bản tin để chống phân tích lưu lượng)	MODEL_TRANSLATED	
+6d2_sense:0a0e395de0892f4a	An ninh thông tin liên lạc (COMSEC — bao gồm bảo mật mật mã, bảo mật đường truyền, kiểm soát bức xạ và bảo vệ vật lý thiết bị)	MODEL_TRANSLATED	
+6d2_sense:a07e3da6dab62a97	Đĩa quang ghi một lần (Compact Disc-Recordable — CD-R, chỉ ghi dữ liệu một lần và đọc lại nhiều lần)	MODEL_TRANSLATED	
+6d2_sense:dac258206b5b1739	Mô hình AI gọn nhẹ (compact model — mô hình kích thước nhỏ tối ưu chạy trên điện thoại, máy tính bảng và thiết bị nhúng)	MODEL_TRANSLATED	
+6d2_sense:cb6c94f76c9cb0f1	Lệnh so sánh (lệnh máy hoặc chỉ thị lập trình đối chiếu hai giá trị hay trạng thái)	MODEL_TRANSLATED	
+6d2_sense:d4a6de6394d7c0e8	Phép đối sánh sinh trắc học (ước tính hoặc đo độ tương đồng giữa mẫu sinh trắc học thu thập và mẫu tham chiếu lưu sẵn)	MODEL_TRANSLATED	
+6d2_sense:4c49218294f104f2	Tính tương thích hệ thống (khả năng hai hay nhiều thiết bị, phần mềm cùng tồn tại và vận hành trong một môi trường mà không xung đột)	MODEL_TRANSLATED	
+6d2_sense:317a7fade20677b5	Các biện pháp kiểm soát bù đắp (compensating controls — biện pháp bảo mật thay thế mang lại mức bảo vệ tương đương theo NIST SP 800-53B)	MODEL_TRANSLATED	
+6d2_sense:58b55e1b760744fe	Đơn vị mã nguồn có thể biên dịch độc lập (compiland)	MODEL_TRANSLATED	
+6d2_sense:59842e4c03057f70	Biên dịch mã nguồn bằng trình biên dịch để tạo mã thực thi (dạng ít dùng của compile)	MODEL_TRANSLATED	
+6d2_sense:cd30599d0454e471	Biên dịch (dùng trình biên dịch chuyển đổi mã nguồn thành mã máy hoặc mã thực thi)	MODEL_TRANSLATED	
+6d2_sense:e562573c052fb14b	Tại thời điểm biên dịch (compile-time — yêu cầu cú pháp và kiểu dữ liệu mà mã nguồn phải thỏa mãn để biên dịch thành công)	MODEL_TRANSLATED	
+6d2_sense:4b34b952b983810f	Phần bù cơ số giảm (diminished radix complement — như phần bù chín trong hệ thập phân hoặc phần bù một trong hệ nhị phân)	MODEL_TRANSLATED	
+6d2_sense:fcfea11189bb3e3b	Phần bù cơ số (radix complement — như phần bù hai trong biểu diễn số nhị phân)	MODEL_TRANSLATED	
+6d2_sense:24d3147f01866047	Phần bù số học của một giá trị nhị phân hoặc số nguyên trong máy tính	MODEL_TRANSLATED	
+6d2_sense:b860aa2321966009	Hàm sai số bù erfc(z) (liên quan tới hàm phân phối tích lũy chuẩn dùng trong kiểm thử ngẫu nhiên mật mã)	MODEL_TRANSLATED	
+6d2_sense:a60911014b070cf1	Mối đe dọa phức hợp (hai hay nhiều cuộc tấn công riêng lẻ cùng nhắm vào một mục tiêu chung)	MODEL_TRANSLATED	
+6d2_sense:567f98478f391e47	Hướng thành phần (component-oriented — phương pháp phát triển tập trung vào các thành phần phần mềm liên kết lỏng và tái sử dụng cao)	MODEL_TRANSLATED	
+6d2_sense:10c6632718e7e9db	Phép kết hợp giá trị khung hình hoạt ảnh CSS (Composite operation — xác định cách kết hợp giá trị hiệu ứng với giá trị nền như replace, add, accumulate)	MODEL_TRANSLATED	
+6d2_sense:cbcdcdef115b6a89	Mẫu thiết kế Kết cấu cây / Tổng hợp (composite pattern — mẫu cấu trúc cho phép xử lý nhóm đối tượng đồng nhất như một đối tượng đơn lẻ)	MODEL_TRANSLATED	
+6d2_sense:b819326814be71ed	Mẫu thiết kế kết hợp (compound pattern — kết hợp tối thiểu hai mẫu thiết kế thành một giải pháp chung cho bài toán lặp lại)	MODEL_TRANSLATED	
+6d2_sense:b26261926e98a8f0	Kiểm thử toàn diện hộp trắng (white box testing — kiểm thử đánh giá dựa trên hiểu biết đầy đủ cấu trúc bên trong đối tượng)	MODEL_TRANSLATED	
+6d2_sense:4bb2437b4f14ac2a	Nén dữ liệu số (mã hóa thông tin dùng ít bit hơn để giảm dung lượng lưu trữ hoặc băng thông truyền tải)	MODEL_TRANSLATED	
+6d2_sense:9b28cfbaca3a0a94	Truyền tải dùng từ điển nén chia sẻ (Compression Dictionary Transport — dùng tệp phiên bản cũ làm từ điển tham chiếu cho Brotli/Zstandard để chỉ tải phần sai khác HTTP)	MODEL_TRANSLATED	
+6d2_sense:99a1f1d699bde6a8	Hài hước tính toán (ngành nghiên cứu ứng dụng máy tính và trí tuệ nhân tạo để phân tích và tạo nội dung hài hước)	MODEL_TRANSLATED	
+6d2_sense:0fee0a5e3175eab5	Trí tuệ tính toán (computational intelligence — lĩnh vực bao gồm AI truyền thống cùng mạng nơ-ron, logic mờ và tính toán tiến hóa)	MODEL_TRANSLATED	
+6d2_sense:7065202116e19ba0	Từ vựng học tính toán (ứng dụng máy tính phân tích kho từ vựng và từ điển đọc được bằng máy)	MODEL_TRANSLATED	
+6d2_sense:668b17bc1d261986	Ngữ nghĩa học tính toán (nghiên cứu tự động hóa việc biểu diễn và diễn giải ý nghĩa biểu thức ngôn ngữ tự nhiên)	MODEL_TRANSLATED	
+6d2_sense:767db69e127dddc5	Tấn công mạng máy tính (CNA — hành động qua không gian mạng nhằm phá hoại, vô hiệu hóa, chiếm quyền điều khiển hạ tầng hoặc đánh cắp dữ liệu)	MODEL_TRANSLATED	
+6d2_sense:574e0d3a543e6294	Phòng thủ mạng máy tính (CND — hành động phát hiện, phân tích, ngăn chặn mã độc hoặc truy cập trái phép và khôi phục cấu hình an toàn)	MODEL_TRANSLATED	
+6d2_sense:41bc85a0ba06e7e8	Khai thác mạng máy tính (CNE — hoạt động thu thập tình báo, thông tin và chuẩn bị địa bàn trên không gian mạng)	MODEL_TRANSLATED	
+6d2_sense:1515413dc79343c7	Tác chiến mạng máy tính (CNO — sử dụng năng lực không gian mạng để đạt mục tiêu chiến lược qua mạng)	MODEL_TRANSLATED	
+6d2_sense:dabdd85b109f52ec	Sự cố an ninh máy tính (tình huống hoặc chuỗi sự kiện bất thường ngoài dự kiến trong vòng đời dự án, sản phẩm hoặc hệ thống)	MODEL_TRANSLATED	
+6d2_sense:0f81e4fc0426eb20	Đối tượng bảo mật máy tính (tài nguyên hoặc cơ chế duy trì an toàn thông tin được định nghĩa qua thuộc tính, thao tác và quan hệ)	MODEL_TRANSLATED	
+6d2_sense:12a24a265cf335b9	Hệ thống điện thoại vi tính hóa (hệ thống tổng đài sử dụng máy tính lưu chương trình tập trung để cung cấp chuyển mạch hoặc VoIP)	MODEL_TRANSLATED	
+6d2_sense:86fa6383a539a6b1	Cụm lắp ráp COMSEC (tập hợp linh kiện, bảng mạch tháo rời thuộc thiết bị an ninh liên lạc COMSEC)	MODEL_TRANSLATED	
+6d2_sense:e02a680d3fd5d8bc	Ranh giới bảo mật COMSEC (chu vi xác định bao gồm toàn bộ phần cứng, firmware và phần mềm thực hiện chức năng tạo, quản lý và lưu khóa)	MODEL_TRANSLATED	
+6d2_sense:01207af378c6aee6	Bộ vi mạch COMSEC (tập hợp vi mạch mật mã đã được Cơ quan An ninh Quốc gia NSA phê duyệt)	MODEL_TRANSLATED	
+6d2_sense:de00c19209e855a6	Chương trình điều khiển COMSEC (tập lệnh điều khiển chức năng tạo khóa, phân phối khóa, mã hóa/giải mã hoặc xác thực)	MODEL_TRANSLATED	
+6d2_sense:86f0cfd9da6fcbd2	Nhân viên quản thủ tài sản COMSEC (cá nhân được giao trách nhiệm tiếp nhận, bảo quản, kiểm kê và tiêu hủy tài liệu COMSEC)	MODEL_TRANSLATED	
+6d2_sense:e003a51c595e68a0	Giải giới và thanh lý thiết bị COMSEC (tháo gỡ tiêu hủy an toàn toàn bộ linh kiện mật CCI/CRYPTO trước khi xóa dấu và hủy vỏ máy)	MODEL_TRANSLATED	
+6d2_sense:edd539c9ae6ccfd9	Phần tử thiết bị COMSEC tháo rời (bộ phận hoặc cụm linh kiện có thể thay thế trong thiết bị an ninh liên lạc)	MODEL_TRANSLATED	
+6d2_sense:cc010b0201d8d8ce	Đơn vị Theo dõi Sự cố COMSEC (văn phòng trong bộ/ngành lưu hồ sơ sự cố an ninh liên lạc và đôn đốc hoàn tất khắc phục)	MODEL_TRANSLATED	
+6d2_sense:76c915fd4363e81d	Người quản lý tài nguyên COMSEC (cán bộ quản trị tài sản và vật tư an ninh thông tin liên lạc của tổ chức)	MODEL_TRANSLATED	
+6d2_sense:62624fec7bb85431	Vật tư và trang thiết bị an ninh thông tin liên lạc COMSEC (bao gồm khóa mật mã, thiết bị, mô-đun, tài liệu, phần mềm và sản phẩm CCI/CNSA)	MODEL_TRANSLATED	
+6d2_sense:fc099388301d40f5	Hệ thống kiểm soát và phân phối vật tư COMSEC (CMCS — hệ thống hậu cần kiểm kê tài sản gắn nhãn CRYPTO như EKMS và KMI)	MODEL_TRANSLATED	
+6d2_sense:0b1bfe5ebcc77204	Mô-đun bảo mật liên lạc COMSEC (thành phần tháo lắp thực hiện chức năng bảo mật trong thiết bị viễn thông)	MODEL_TRANSLATED	
+6d2_sense:12c33f5ad5a20daa	Nối chuỗi (ghép nối liên tiếp hai hay nhiều chuỗi văn bản lại với nhau thành một chuỗi)	MODEL_TRANSLATED	
+6d2_sense:09e75f39f2832255	Sự trôi dạt khái niệm (concept drift — hiện tượng mối quan hệ giữa đặc trưng đầu vào và nhãn đầu ra biến đổi theo thời gian làm suy giảm mô hình)	MODEL_TRANSLATED	
+6d2_sense:963eca2751fa7ee2	Ánh xạ khái niệm (biểu diễn cách dữ liệu từ một nguồn thông tin tương ứng với dữ liệu ở nguồn thông tin khác)	MODEL_TRANSLATED	
+6d2_sense:f09d17ad21cb692b	Khái niệm vận hành hệ thống (CONOPS — bản mô tả tổng quan bằng lời và sơ đồ về giả định, ý định vận hành hệ thống của tổ chức)	MODEL_TRANSLATED	
+6d2_sense:3aa902f69d8bdab1	Kiểu quan hệ ánh xạ khái niệm (quy ước xác định cách liên kết khái niệm trong chuẩn OLIR như đối chiếu chéo hoặc lý thuyết tập hợp)	MODEL_TRANSLATED	
+6d2_sense:928ed6e01c935711	Mối quan tâm đối với hệ thống (vấn đề về hệ thống có ảnh hưởng liên quan đến một hoặc nhiều bên liên quan)	MODEL_TRANSLATED	
+6d2_sense:145ee8e91e523c19	Bảng tra ngữ cảnh từ vựng (concordance — danh sách liệt kê mọi từ/cụm từ trong kho ngữ liệu kèm ngữ cảnh xuất hiện trực tiếp)	MODEL_TRANSLATED	
+6d2_sense:76a595a19d12821c	Mẫu thiết kế xử lý đồng thời (concurrency pattern — nhóm mẫu thiết kế dành cho mô hình lập trình đa luồng)	MODEL_TRANSLATED	
+6d2_sense:75d706e907bfcff3	Nút điều kiện trong cây quyết định (bất kỳ nút nào thực hiện phép kiểm tra nhánh dữ liệu)	MODEL_TRANSLATED	
+6d2_sense:29790cd5eda951f5	Câu lệnh điều kiện (Conditional — tập quy tắc rẽ nhánh hoặc lặp điều khiển luồng thực thi mã nguồn dựa trên biểu thức đúng/sai)	MODEL_TRANSLATED	
+6d2_sense:943cc302df109224	Chú thích điều kiện (conditional comment — chú thích trong mã nguồn được một số trình duyệt cũ hiểu như chỉ thị tương thích)	MODEL_TRANSLATED	
+6d2_sense:44c4f840a844e0f5	Sự bịa đặt thông tin sai thực tế (confabulation — từ đồng nghĩa với hiện tượng ảo giác hallucination của AI)	MODEL_TRANSLATED	
+6d2_sense:25cde050e6ffe861	Bộ ba thuộc tính bảo mật: Tính bí mật, Tính toàn vẹn, Tính sẵn sàng (CIA)	MODEL_TRANSLATED	
+6d2_sense:9576839ab8ebb0b5	Cấu hình huấn luyện mô hình (configuration — thiết lập các giá trị ban đầu như các tầng mạng, đường dẫn dữ liệu, tốc độ học và số vòng lặp)	MODEL_TRANSLATED	

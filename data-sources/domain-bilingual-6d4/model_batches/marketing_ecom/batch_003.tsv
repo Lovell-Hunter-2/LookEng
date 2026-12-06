@@ -1,0 +1,301 @@
+sense_id	meaningVi	translationStatus	note
+6d3_sense:bfdbbba1f9b5cf9b	khoảng số lượng đặt hàng hợp lệ / eligibleQuantity (giới hạn và đơn vị tính của số lượng đặt hàng để ưu đãi hoặc biểu giá có hiệu lực, như cước vận chuyển)	MODEL_TRANSLATED	
+6d3_sense:8591eed2c28f4f3f	khu vực địa lý đủ điều kiện áp dụng / eligibleRegion (mã ISO 3166 hoặc vùng địa lý nơi ưu đãi hay biểu phí giao hàng có hiệu lực)	MODEL_TRANSLATED	
+6d3_sense:3025452e2b15d8c7	giá trị giao dịch hợp lệ / eligibleTransactionVolume (mức giá trị đơn hàng tối thiểu hoặc ngưỡng chi tiêu để được hưởng ưu đãi, miễn phí vận chuyển hay thanh toán thẻ)	MODEL_TRANSLATED	
+6d3_sense:71eb56e45edeac59	nhà cung cấp áp dụng ưu đãi / eligibleWithSupplier (đơn vị cung cấp hàng hóa hoặc dịch vụ được khuyến mãi như công ty điện lực, nhà bán hàng hay nhà thầu)	MODEL_TRANSLATED	
+6d3_sense:51fb3d184a4a922e	cấu trúc xoay chuyển cảm xúc thương hiệu (kịch bản quảng cáo cố ý tạo căng thẳng cảm xúc tiêu cực ở phần đầu rồi để thương hiệu giải quyết và tỏa sáng ở cuối)	MODEL_TRANSLATED	
+6d3_sense:52a8828327f3c80b	cấu trúc kịch bản xoay chuyển cảm xúc trong tiếp thị số (cấu trúc tự sự trong quảng cáo thương mại kiểu "thương hiệu ngôi sao")	MODEL_TRANSLATED	
+6d3_sense:0400f9fc828e8733	cấu trúc tự sự xoay chuyển cảm xúc trong quảng cáo (cấu trúc kể chuyện dùng trong quảng cáo dạng "ngôi sao giải cứu tình huống")	MODEL_TRANSLATED	
+6d3_sense:cd287ec118b506fc	bản đồ thấu cảm người tiêu dùng / empathy map (sơ đồ tóm tắt cảm xúc, suy nghĩ và thái độ của khách hàng đối với sản phẩm hay dịch vụ)	MODEL_TRANSLATED	
+6d3_sense:bbd690eb354e9df6	nội tiết học / Endocrine (thuật ngữ chuyên ngành y học bị lọt từ Schema.org sang thương mại điện tử)	HUMAN_REVIEW_REQUIRED	off-domain medical term leaked from Schema.org into ecommerce
+6d3_sense:cabfeb8dd22af030	chi tiết mức tiêu thụ năng lượng sản phẩm / EnergyConsumptionDetails (thông tin hiệu suất năng lượng theo quy định dán nhãn như chỉ thị EU 2017/1369 hoặc luật EPCA Hoa Kỳ)	MODEL_TRANSLATED	
+6d3_sense:3c288da569a00562	mức hiệu suất năng lượng tối đa trên thang đo / energyEfficiencyScaleMax (hạng tiết kiệm năng lượng cao nhất như A+++ trên thang nhãn năng lượng của nhóm sản phẩm)	MODEL_TRANSLATED	
+6d3_sense:098526c176ee7a0d	mức hiệu suất năng lượng tối thiểu trên thang đo / energyEfficiencyScaleMin (hạng tiết kiệm năng lượng thấp nhất như D trên thang nhãn năng lượng quy định)	MODEL_TRANSLATED	
+6d3_sense:cfaa95ea87d7d8fb	chỉ báo chứng nhận tiết kiệm năng lượng Energy Star (giá trị liệt kê cho biết sản phẩm có đạt chuẩn Energy Star hay không)	MODEL_TRANSLATED	
+6d3_sense:25fad15e28596c2b	tỷ lệ tương tác (cần rà soát: định nghĩa nguồn gắn nhầm nội dung Social Media Optimization thay cho engagement rate)	HUMAN_REVIEW_REQUIRED	upstream definition mismatch: defines SMO instead of engagement rate
+6d3_sense:1e27a7e02d05112e	điểm thu hút ánh nhìn đầu tiên (tiếp thị số) (vị trí đầu tiên trên ấn phẩm quảng cáo thu hút sự chú ý của người xem)	MODEL_TRANSLATED	
+6d3_sense:9a8bb36a2a69b506	điểm thu hút ánh nhìn đầu tiên trên quảng cáo in (vị trí đầu tiên trên mẫu quảng cáo in khiến độc giả chú ý ngay khi nhìn vào)	MODEL_TRANSLATED	
+6d3_sense:e846ef135e581486	Tuyên bố Môi trường Sản phẩm / EPD (tài liệu lượng hóa thông tin tác động môi trường trong suốt vòng đời của sản phẩm)	MODEL_TRANSLATED	
+6d3_sense:664b86d2cc4731cd	số thứ tự tập / episodeNumber (vị trí thứ tự của một tập trong chuỗi danh sách tập phát sóng hoặc nội dung số)	MODEL_TRANSLATED	
+6d3_sense:2e7af1195cdb9267	quan hệ ngang bằng / equal (quan hệ so sánh thứ tự cho giá trị định tính chỉ chủ thể bằng đối tượng)	MODEL_TRANSLATED	
+6d3_sense:7f108d8150859a49	sự kiện / Event (sự kiện diễn ra tại thời gian và địa điểm cụ thể như hòa nhạc, tọa đàm hay lễ hội, có thể gắn thông tin vé bán qua thuộc tính offers)	MODEL_TRANSLATED	
+6d3_sense:b5eaed3c6118e869	thông tin đặt chỗ sự kiện / EventReservation (bản ghi xác nhận đặt chỗ thực tế cho buổi hòa nhạc, sự kiện thể thao hoặc hội thảo)	MODEL_TRANSLATED	
+6d3_sense:45c0a3894fba68ef	tập thương hiệu được gợi nhớ cân nhắc / evoked set (nhóm nhỏ các thương hiệu mà người tiêu dùng xem xét lựa chọn trước khi quyết định mua hàng)	MODEL_TRANSLATED	
+6d3_sense:0602b8015f221a2e	chênh lệch tỷ giá hối đoái / exchangeRateSpread (khoảng chênh lệch giữa giá mua và giá bán ngoại tệ của đơn vị trung gian hay nhà môi giới)	MODEL_TRANSLATED	
+6d3_sense:40cfbe1b33f7a898	hoàn trả bằng cách đổi sản phẩm cùng loại / ExchangeRefund (chỉ rõ chính sách hoàn trả được thực hiện qua hình thức đổi sản phẩm tương đương)	MODEL_TRANSLATED	
+6d3_sense:00bad70c585fca2b	điều kiện chấp nhận chào bán trước khi thực hiện / expectsAcceptanceOf (chào bán bắt buộc người dùng phải chấp nhận mua trước khi thực hiện hành động, như mua phim trước khi xem)	MODEL_TRANSLATED	
+6d3_sense:0b05b0a1f1d5ace4	quảng cáo khơi gợi trải nghiệm giác quan (tiếp thị số) (quảng cáo thiết kế để đánh thức phản ứng cảm giác mạnh thay vì thuyết phục lý tính)	MODEL_TRANSLATED	
+6d3_sense:3960983fc3b57433	quảng cáo trải nghiệm giác quan (mẫu quảng cáo tập trung gợi phản ứng cảm xúc và giác quan mạnh mẽ ở khán giả thay cho thông điệp bán hàng thuần lý tính)	MODEL_TRANSLATED	
+6d3_sense:b0db19df7a2778cc	hành vi giải quyết vấn đề mở rộng (tình huống khách hàng tiềm năng nghiên cứu kỹ lưỡng để tìm sản phẩm tốt nhất ở ngành hàng đắt đỏ, lạ lẫm hoặc ít mua)	MODEL_TRANSLATED	
+6d3_sense:bc84c3401da1e6b9	lượt người xem / lượng độc giả tiếp cận (eyeball) (tập khán giả hoặc độc giả tiếp xúc với nội dung hoặc quảng cáo)	MODEL_TRANSLATED	
+6d3_sense:a26f03272dceec0e	bán nợ cho đơn vị bao thanh toán / factor (bán các khoản phải thu cho bên trung gian để thu hồi tiền trước)	MODEL_TRANSLATED	
+6d3_sense:7039df3a70a4179b	quy cách đóng gói cỡ gia đình (bao bì dung tích lớn thuộc nhóm kích cỡ lớn nhất bán cho người tiêu dùng hộ gia đình)	MODEL_TRANSLATED	
+6d3_sense:f6b932fd6ab4a86f	người theo sau nhanh / fast follower (người tiêu dùng tuy không tiên phong sớm nhưng nhanh chóng sử dụng sản phẩm ngay sau khi ra mắt)	MODEL_TRANSLATED	
+6d3_sense:036fd24fdcdf63e0	tiêu dùng nhanh / bán chạy xoay vòng nhanh (thuộc loại hàng hóa được tiêu thụ và bán hết nhanh chóng)	MODEL_TRANSLATED	
+6d3_sense:8e66b78f45d212ef	phân loại thai kỳ FDA nhóm B (thuật ngữ phân loại thuốc y tế của FDA Hoa Kỳ bị lọt từ Schema.org sang thương mại điện tử)	HUMAN_REVIEW_REQUIRED	off-domain medical/FDA term leaked from Schema.org into ecommerce
+6d3_sense:5c217c1914546ca2	phân loại thai kỳ FDA nhóm C (thuật ngữ phân loại thuốc y tế của FDA Hoa Kỳ bị lọt từ Schema.org sang thương mại điện tử)	HUMAN_REVIEW_REQUIRED	off-domain medical/FDA term leaked from Schema.org into ecommerce
+6d3_sense:2e16226685cc728c	đặc tả biểu phí và hoa hồng / feesAndCommissionsSpecification (mô tả các khoản phí, hoa hồng và điều kiện áp dụng cho sản phẩm hay dịch vụ tài chính)	MODEL_TRANSLATED	
+6d3_sense:2861c48494a32e60	quy tắc hoa hồng 15 và 2 (tiếp thị số) (mức phí đại lý 15% trên tổng chi phí vị trí quảng cáo trừ đi 2% chiết khấu thanh toán sớm)	MODEL_TRANSLATED	
+6d3_sense:a6f6100cda5f6529	cơ chế hoa hồng đại lý 15 và 2 (khoản hoa hồng 15% tính trên giá gộp không gian/thời lượng quảng cáo trừ chiết khấu 2% khi thanh toán đúng hạn)	MODEL_TRANSLATED	
+6d3_sense:542d1274cec07c63	tiêu dùng cuối cùng (giá trị hàng hóa và dịch vụ được sử dụng để trực tiếp thỏa mãn nhu cầu của con người)	MODEL_TRANSLATED	
+6d3_sense:05e98629a4cfdb52	hạn chót chốt đơn đặt hàng / FOC (ngày cuối cùng nhà bán lẻ gửi đơn đặt hàng cố định trước khi nhà xuất bản ấn định số lượng in)	MODEL_TRANSLATED	
+6d3_sense:511ee68663866b4b	ưu đãi tài chính khuyến khích mua hàng / financial incentive (thực thể mô tả khoản ưu đãi tiền tệ cho hàng hóa/dịch vụ kèm giá trị, loại ưu đãi và điều kiện áp dụng)	MODEL_TRANSLATED	
+6d3_sense:05e6750386331c4c	sản phẩm tài chính tiêu dùng / FinancialProduct (sản phẩm do ngân hàng, công ty bảo hiểm, môi giới hay tài chính tiêu dùng cung cấp cho cá nhân và doanh nghiệp)	MODEL_TRANSLATED	
+6d3_sense:fe5d8ec266d5915e	độ phù hợp với bản sắc thương hiệu / brand fit (mức độ một chiến dịch hoặc mẫu quảng cáo thể hiện chuẩn xác cá tính và giá trị cốt lõi của thương hiệu)	MODEL_TRANSLATED	
+6d3_sense:07ad6fc7aaddd56e	thương hiệu hoặc sản phẩm hộ tống / flanker (dòng sản phẩm thường ở phân khúc thấp hơn được tung ra nhằm cạnh tranh trực diện và bảo vệ thị phần sản phẩm chủ lực)	MODEL_TRANSLATED	
+6d3_sense:819570bc54ef3367	gói khuyến mãi nổi bật / flash pack (bao bì sản phẩm có in nhãn ưu đãi giảm giá đặc biệt)	MODEL_TRANSLATED	
+6d3_sense:85b57d0744ea77d4	thông tin đặt vé máy bay / FlightReservation (bản ghi đặt chỗ hành khách hàng không thực tế trong email xác nhận hoặc trang xác nhận đặt vé)	MODEL_TRANSLATED	
+6d3_sense:68d2efbdf4e8eae7	tầng lầu của chỗ ở / floorLevel (số tầng của cơ sở lưu trú trong tòa nhà nhiều tầng theo hệ đếm địa phương)	MODEL_TRANSLATED	
+6d3_sense:bfe19c767973dafd	sơ đồ mặt bằng căn hộ / FloorPlan (biểu diễn cấu trúc mặt bằng, số phòng và diện tích của nhóm căn hộ hoặc đơn vị lưu trú cho thuê hay bán)	MODEL_TRANSLATED	
+6d3_sense:9ec62e01322131b4	thời gian giao hàng dự báo / forecast lead time (số ngày dự kiến từ lúc đặt mua sản phẩm từ nhà cung cấp đến khi hàng sẵn sàng bán ra)	MODEL_TRANSLATED	
+6d3_sense:11842ced7b6049eb	áp-phích khổ bốn tờ / four-sheet (tiếp thị số) (tấm áp-phích quảng cáo kích thước chuẩn 40 × 60 inch)	MODEL_TRANSLATED	
+6d3_sense:7b48e3b487bd9c63	áp-phích quảng cáo khổ bốn tờ / four-sheet (biển áp-phích ngoài trời kích thước rộng 40 inch, cao 60 inch)	MODEL_TRANSLATED	
+6d3_sense:0dd28177f5304b93	bìa bốn / trang bìa sau (tiếp thị số) (mặt bìa ngoài cùng phía sau của một ấn phẩm dùng đặt quảng cáo)	MODEL_TRANSLATED	
+6d3_sense:0a9d33b81a42f7a1	trang bìa bốn / bìa sau ấn phẩm (vị trí trang bìa cuối cùng của tạp chí hoặc ấn phẩm in, có giá quảng cáo cao)	MODEL_TRANSLATED	
+6d3_sense:36af395a0433eb1b	uy tín thương hiệu / sức mạnh nhượng quyền thương hiệu (ảnh hưởng tích cực đến hành vi mua hàng nhờ danh tiếng của doanh nghiệp hay nhãn hiệu)	MODEL_TRANSLATED	
+6d3_sense:dd217c6da98252d8	miễn phí đổi trả hàng / FreeReturn (chỉ rõ khách hàng được trả lại sản phẩm hoàn toàn miễn phí)	MODEL_TRANSLATED	
+6d3_sense:2733fac8ac758c16	ngưỡng miễn phí vận chuyển / freeShippingThreshold (mức giá trị đơn hàng tối thiểu để khách hàng được hưởng cước vận chuyển bằng không)	MODEL_TRANSLATED	
+6d3_sense:a3e127a1a3b740c4	không chứa thành phần gây dị ứng hoặc thành phần tránh dùng (nhãn hàng thực phẩm, mỹ phẩm loại bỏ chất gây dị ứng hoặc nguyên liệu động vật theo thị hiếu khách hàng)	MODEL_TRANSLATED	
+6d3_sense:4fa5312c44bf6708	ướp đá lỏng cho cá tươi (nghĩa ngành thủy sản lọt nhầm vào lĩnh vực quảng cáo)	HUMAN_REVIEW_REQUIRED	off-domain fishery sense leaked into advertising
+6d3_sense:34478222d1a08a7b	hình thức hoàn tất đơn hàng / fulfillmentType (loại phương thức giao nhận đơn hàng áp dụng cho dịch vụ vận chuyển)	MODEL_TRANSLATED	
+6d3_sense:502cfd24a4bcab04	giao hàng tận địa chỉ khách chọn / FulfillmentTypeDelivery (hình thức hoàn tất đơn hàng bằng cách giao tới địa chỉ do khách hàng chỉ định)	MODEL_TRANSLATED	
+6d3_sense:f32ec80256b6ea2f	danh mục hình thức hoàn tất đơn hàng / FulfillmentTypeEnumeration (tập giá trị liệt kê các phương thức giao nhận đơn hàng sản phẩm)	MODEL_TRANSLATED	
+6d3_sense:04ae6d72d61dd499	nhận hàng tại cửa hàng / FulfillmentTypePickupInStore (hình thức hoàn tất đơn hàng bằng việc khách tự đến lấy hàng tại cửa hàng)	MODEL_TRANSLATED	
+6d3_sense:0212042ec950dee2	giao hàng hẹn giờ theo lịch / FulfillmentTypeScheduledDelivery (hình thức giao tới địa chỉ khách hàng sau khi đã hẹn trước khung thời gian giao nhận)	MODEL_TRANSLATED	
+6d3_sense:6c22fdd1a07d26bd	hoàn tiền toàn bộ / FullRefund (chỉ rõ khoản hoàn tiền có thể được chi trả đủ 100% số tiền khách đã thanh toán)	MODEL_TRANSLATED	
+6d3_sense:3e3f0e324da0d944	gói đồ ăn vặt cỡ nhỏ / fun pack (bao bì cỡ nhỏ dùng làm quà hoặc ăn nhẹ)	MODEL_TRANSLATED	
+6d3_sense:6c66dea6569fc357	danh mục hình thức khả dụng trò chơi / GameAvailabilityEnumeration (liệt kê các dạng thức cung cấp trò chơi điện tử áp dụng cho hành động chơi game)	MODEL_TRANSLATED	
+6d3_sense:6f32bfe8b842cea1	tiêu hóa học / Gastroenterologic (thuật ngữ chuyên ngành y học bị lọt từ Schema.org sang thương mại điện tử)	HUMAN_REVIEW_REQUIRED	off-domain medical term leaked from Schema.org into ecommerce
+6d3_sense:ced2e0cbece8c945	di truyền học / Genetic (thuật ngữ chuyên ngành y học bị lọt từ Schema.org sang thương mại điện tử)	HUMAN_REVIEW_REQUIRED	off-domain medical term leaked from Schema.org into ecommerce
+6d3_sense:92bb17883d450fc1	địa bàn thị trường / vùng phủ địa lý (khu vực địa lý được xác định như một phân khúc hoặc lĩnh vực kinh doanh)	MODEL_TRANSLATED	
+6d3_sense:e69afcfaab159b12	tiếp thị theo địa lý / geomarketing (việc tích hợp các tham số địa lý vào hoạt động tiếp thị, bán hàng và phân phối)	MODEL_TRANSLATED	
+6d3_sense:4cf2e562cefe4982	nhắm mục tiêu theo vị trí địa lý / geotarget (hướng nội dung quảng cáo hoặc thông điệp riêng tới người dùng Internet tại một vùng địa lý cụ thể)	MODEL_TRANSLATED	
+6d3_sense:57bff16837754b43	thương hiệu bóng ma / ghost brand (thương hiệu không còn thịnh hành trên thị trường đại chúng nhưng vẫn giữ được lượng khách hàng trung thành cũ)	MODEL_TRANSLATED	
+6d3_sense:6a84ad80f436d3ae	Thứ Ba Sẻ Chia / Giving Tuesday (ngày thứ Ba sau lễ Tạ Ơn được quảng bá làm ngày quyên góp thiện nguyện sau đợt mua sắm Black Friday và Cyber Monday)	MODEL_TRANSLATED	
+6d3_sense:2970388140a7ee0b	mạ vàng tính năng thừa / gold plating (hành vi cố ý bổ sung thêm các tính năng, chi tiết hoặc dịch vụ đắt đỏ không cần thiết vào dự án)	MODEL_TRANSLATED	
+6d3_sense:cb73487cbf994351	lợi thế thương mại / uy tín thương hiệu / goodwill (tài sản vô hình phản ánh danh tiếng và lòng trung thành của khách hàng khi định giá doanh nghiệp)	MODEL_TRANSLATED	
+6d3_sense:145f000074166ce6	nền tảng quảng cáo Google Ads (hệ thống đấu giá quảng cáo trực tuyến của Google hiển thị quảng cáo trên tìm kiếm, web, ứng dụng di động và YouTube)	MODEL_TRANSLATED	
+6d3_sense:99b135ef31c14a89	loại hình trợ cấp chính phủ / GovernmentBenefitsType (phân loại các gói hỗ trợ tài chính của chính phủ trong bối cảnh ứng phó dịch bệnh)	MODEL_TRANSLATED	
+6d3_sense:ce045c08fc4c696f	hương vị nho kết hợp táo / grapple (sự kết hợp giữa hương vị nho và táo trong thực phẩm)	MODEL_TRANSLATED	
+6d3_sense:e4f0f2ae7821ff30	quan hệ lớn hơn hoặc bằng / greaterOrEqual (quan hệ so sánh thứ tự cho giá trị định tính chỉ chủ thể lớn hơn hoặc bằng đối tượng)	MODEL_TRANSLATED	
+6d3_sense:5404659806069ab0	tiếp thị xanh (hoạt động phát triển và quảng bá sản phẩm dựa trên tính bền vững môi trường thực tế hoặc được truyền thông)	MODEL_TRANSLATED	
+6d3_sense:5287fa7968c96593	Thứ Hai Xanh / Green Monday (ngày thứ Hai trước Giáng Sinh được tận dụng làm sự kiện kích cầu mua sắm quà trực tuyến kịp giao trước lễ)	MODEL_TRANSLATED	
+6d3_sense:deea212766840b89	người tiêu dùng xanh chú trọng bền vững / greenovator (khách hàng ưu tiên yếu tố môi trường và bền vững hơn là hào nhoáng xa xỉ)	MODEL_TRANSLATED	
+6d3_sense:075d4f5fb14c6d47	tẩy xanh thương hiệu / greenwashing (thông tin sai lệch hoặc đánh bóng hình ảnh thân thiện môi trường một cách vô căn cứ nhằm đánh lừa công chúng)	MODEL_TRANSLATED	
+6d3_sense:f6faa213ca8b4323	chuyên gia tăng trưởng đột phá / growth hacker (người am hiểu cả tiếp thị lẫn lập trình, dùng kỹ thuật số để mở rộng nhanh tập người dùng cho startup)	MODEL_TRANSLATED	
+6d3_sense:3a59bc0493f7e24f	mã định danh sản phẩm thương mại toàn cầu / GTIN (chuỗi số 8, 12, 13 hoặc 14 chữ số chuẩn GS1 kèm chữ số kiểm tra dùng nhận diện hàng hóa và dịch vụ)	MODEL_TRANSLATED	
+6d3_sense:144f7ed2fc946723	mã GTIN 12 chữ số (mã định danh GS1 12 chữ số gồm tiền tố công ty UPC, mã sản phẩm và chữ số kiểm tra)	MODEL_TRANSLATED	
+6d3_sense:daf173f5a3dc33d6	mã GTIN 13 chữ số (mã sản phẩm chuẩn GS1 13 chữ số tương đương mã EAN-13 hoặc ISBN-13)	MODEL_TRANSLATED	
+6d3_sense:af5b5b591f36b567	mã GTIN 14 chữ số (mã định danh thùng hàng hoặc đơn vị đóng gói thương mại chuẩn GS1 14 chữ số)	MODEL_TRANSLATED	
+6d3_sense:64ffd636556b7dba	mã GTIN 8 chữ số (mã định danh sản phẩm nhỏ gọn chuẩn GS1 8 chữ số, tương đương EAN-8)	MODEL_TRANSLATED	
+6d3_sense:720d2d46b33c7657	hồ sơ lưu trữ mẫu quảng cáo khách hàng (tiếp thị số) (kho lưu trữ nội bộ của công ty quảng cáo ghi lại các chiến dịch đã thực hiện cho một khách hàng)	MODEL_TRANSLATED	
+6d3_sense:eca6e418ce82788d	sổ lưu trữ chiến dịch quảng cáo / guard book (kho lưu giữ các ấn phẩm và sản phẩm quảng cáo đã thực hiện cho một khách hàng cụ thể)	MODEL_TRANSLATED	
+6d3_sense:ab1c89948f8658da	trang hướng dẫn mua sắm hoặc đánh giá xếp hạng / Guide (trang hoặc bài viết gợi ý sản phẩm, dịch vụ hay tiêu chí lựa chọn theo danh sách xếp hạng cho người mua)	MODEL_TRANSLATED	
+6d3_sense:f035d9687865b069	phụ khoa học / Gynecologic (thuật ngữ chuyên ngành y học bị lọt từ Schema.org sang thương mại điện tử)	HUMAN_REVIEW_REQUIRED	off-domain medical term leaked from Schema.org into ecommerce
+6d3_sense:1bd5036f9602ab75	thử nghiệm thị trường tập trung tại hội trường / hall test (hình thức nghiên cứu thị trường mời người tiêu dùng đến một địa điểm tập trung để lấy phản hồi)	MODEL_TRANSLATED	
+6d3_sense:97cc3ec6f6d6f2ff	thời gian xử lý chuẩn bị đơn hàng / handlingTime (khoảng thời gian ngày làm việc thông thường từ lúc nhận đơn tới khi hàng rời kho hoặc sẵn sàng cho khách lấy)	MODEL_TRANSLATED	
+6d3_sense:510251a332407afd	nhà giảm giá cần sửa chữa lớn (tiếp thị số) (bất động sản rao bán với giá thấp do đòi hỏi sửa chữa cải tạo đáng kể)	MODEL_TRANSLATED	
+6d3_sense:88f1aa4ee2298328	bất động sản rao bán giá rẻ cần tu sửa (nhà được rao bán với mức giá chiết khấu vì cần sửa chữa nhiều)	MODEL_TRANSLATED	
+6d3_sense:8d5d4184b0a5be31	ra mắt chính thức toàn thị trường / hard launch (đợt phát hành chính thức sản phẩm hoặc phần mềm rộng rãi ra công chúng)	MODEL_TRANSLATED	
+6d3_sense:89ac8322cc5b4440	phát hành chính thức rộng rãi (tung một sản phẩm hoặc dịch vụ ra công chúng đại trà)	MODEL_TRANSLATED	
+6d3_sense:fae63b60e307dcba	thông tin chứng nhận đạt chuẩn / hasCertification (thuộc tính chứa thông tin chứng chỉ chất lượng của sản phẩm, tổ chức hoặc dịch vụ)	MODEL_TRANSLATED	
+6d3_sense:4579b9b3c159bb37	lượt mở lớp khóa học cụ thể / hasCourseInstance (đợt triển khai khóa học tại thời gian, địa điểm, hình thức hay phân lớp học viên cụ thể)	MODEL_TRANSLATED	
+6d3_sense:5f162b317fa799d8	phương thức giao vận / hasDeliveryMethod (cách thức vận chuyển hoặc giao nhận hàng hóa được sử dụng)	MODEL_TRANSLATED	
+6d3_sense:6660485d230c5e26	hộ chiếu sản phẩm số / hasDigitalProductPassport (liên kết tới hồ sơ số chứa dữ liệu vòng đời, tính bền vững và tuân thủ của sản phẩm theo chuẩn GS1/IANA)	MODEL_TRANSLATED	
+6d3_sense:6c53b56935bce391	có dịch vụ mua hàng trên xe / hasDriveThroughService (chỉ báo cơ sở có cung cấp dịch vụ phục vụ trực tiếp khi khách ngồi trên ô tô hay không)	MODEL_TRANSLATED	
+6d3_sense:5b62deafb49c90b4	thuộc tính chi tiết tiêu thụ năng lượng / hasEnergyConsumptionDetails (xác định cấp hiệu suất năng lượng của sản phẩm theo chuẩn nhãn năng lượng quốc tế)	MODEL_TRANSLATED	
+6d3_sense:6286cd6bbb7aceea	phân hạng hiệu suất năng lượng / hasEnergyEfficiencyCategory (xác định hạng tiết kiệm năng lượng dạng thang bậc hoặc chứng nhận có/không của sản phẩm)	MODEL_TRANSLATED	
+6d3_sense:2105d0a09b69bf5b	liên kết số GS1 / hasGS1DigitalLink (URL liên kết số chuẩn GS1 chứa các mã định danh ứng dụng AI gắn với sản phẩm hoặc tổ chức)	MODEL_TRANSLATED	
+6d3_sense:140a404c4ef46d42	thông số đo lường sản phẩm / hasMeasurement (số đo kích thước, cỡ hàng hóa hoặc dấu chân carbon được chứng nhận của sản phẩm)	MODEL_TRANSLATED	
+6d3_sense:ba5c89dfc6dddf5a	chương trình thành viên áp dụng / hasMemberProgram (chương trình khách hàng thân thiết do doanh nghiệp bán lẻ hoặc hãng hàng không cung cấp)	MODEL_TRANSLATED	
+6d3_sense:ae7e07d64b241084	chính sách đổi trả của người bán / hasMerchantReturnPolicy (chỉ rõ chính sách đổi trả hàng hóa áp dụng cho doanh nghiệp, sản phẩm hoặc chào bán)	MODEL_TRANSLATED	
+6d3_sense:32ec9505f108ee3b	danh mục chào bán / hasOfferCatalog (liên kết tới danh mục sản phẩm, dịch vụ đang được chào bán bởi tổ chức hoặc cá nhân)	MODEL_TRANSLATED	
+6d3_sense:0b78b11b1ced75ae	lời mời tham gia sự kiện / hasParticipationOffer (chào mời tham gia đóng góp cho sự kiện như kêu gọi bài tham luận, diễn giả hay nghệ sĩ biểu diễn)	MODEL_TRANSLATED	
+6d3_sense:0e4d9df7a307fe6e	chính sách trả hàng sản phẩm / hasProductReturnPolicy (chỉ rõ chính sách hoàn trả hàng hóa có thể áp dụng cho sản phẩm)	MODEL_TRANSLATED	
+6d3_sense:ed29ed12fee293ed	dịch vụ vận chuyển cung cấp / hasShippingService (đặc tả dịch vụ giao hàng do tổ chức cung cấp cho đơn hàng)	MODEL_TRANSLATED	
+6d3_sense:b7ab01c5879361d7	gói chào tài trợ sự kiện / hasSponsorshipOffer (lời mời và hồ sơ các gói tài trợ thương hiệu dành cho sự kiện)	MODEL_TRANSLATED	
+6d3_sense:361f3040065540e1	gian hàng trực tuyến trên sàn / hasStore (cửa hàng thương mại điện tử thuộc một sàn giao dịch trực tuyến)	MODEL_TRANSLATED	
+6d3_sense:5bd618eee7c6b918	quyền lợi theo hạng thành viên / hasTierBenefit (ưu đãi dành riêng cho một hạng thành viên trong chương trình khách hàng thân thiết)	MODEL_TRANSLATED	
+6d3_sense:f06c77a7e4960e1f	điều kiện đạt hạng thành viên / hasTierRequirement (yêu cầu như thẻ tín dụng, mức phí định kỳ hoặc hạn mức chi tiêu tối thiểu để gia nhập hạng thành viên)	MODEL_TRANSLATED	
+6d3_sense:25d47a3fba1ff4e0	biến thể sản phẩm thuộc nhóm / hasVariant (chỉ ra một sản phẩm cụ thể là biến thể nằm trong nhóm ProductGroup hoặc ProductModel)	MODEL_TRANSLATED	
+6d3_sense:a1b5c72d7ec2343b	nhóm bậc thuốc trong gói bảo hiểm / healthPlanDrugTier (các bậc danh mục thuốc thuộc phạm vi chi trả của chương trình bảo hiểm y tế)	MODEL_TRANSLATED	
+6d3_sense:8be334b1a3d87afc	huyết học / Hematologic (thuật ngữ chuyên ngành y học bị lọt từ Schema.org sang thương mại điện tử)	HUMAN_REVIEW_REQUIRED	off-domain medical term leaked from Schema.org into ecommerce
+6d3_sense:32a012a9cde662f8	tờ rơi quảng cáo phát tay (tiếp thị số) (ấn phẩm tờ rời in nội dung quảng cáo phát cho công chúng)	MODEL_TRANSLATED	
+6d3_sense:5694d9c5e0378fa0	tờ bướm quảng cáo / tờ rơi quảng bá (tờ giấy nhỏ chứa thông điệp quảng cáo sản phẩm hay sự kiện)	MODEL_TRANSLATED	
+6d3_sense:aad8ab5c764ce323	mô hình phân tầng hiệu ứng tiếp thị (các mô hình mô tả hành trình khách hàng tiến triển từng nấc từ lúc nhận biết thương hiệu đến khi mua hàng)	MODEL_TRANSLATED	
+6d3_sense:d1774dfd6f04d81b	mức giá cao nhất trong nhóm chào bán / highPrice (giá bán cao nhất trong tất cả các chào giá hiện có, định dạng số thập phân chuẩn dấu chấm)	MODEL_TRANSLATED	
+6d3_sense:9e3385287fd22c81	tổ chức tuyển dụng / hiringOrganization (doanh nghiệp hoặc cá nhân đăng tuyển vị trí việc làm)	MODEL_TRANSLATED	
+6d3_sense:954f1df2bf796ffd	quảng cáo nối đuôi cuối chương trình (tiếp thị số) (đoạn quảng cáo phát thêm vào phần kết thúc một chương trình phát sóng)	MODEL_TRANSLATED	
+6d3_sense:818db492cc38d404	mẩu quảng cáo gắn cuối chương trình / hitchhiker (quảng cáo ngắn phát ngay sau phần kết của một chương trình truyền hình hoặc phát thanh)	MODEL_TRANSLATED	
+6d3_sense:09581d69ea0f0ee4	cửa hàng đồ sưu tầm và sở thích / HobbyShop (cửa hàng bán dụng cụ, vật liệu phục vụ các thú vui sưu tầm và thủ công)	MODEL_TRANSLATED	
+6d3_sense:8f1a122097db2586	trải rộng đa ngành / thị trường ngang (liên quan đến thị trường bao phủ nhiều ngành nghề khác nhau)	MODEL_TRANSLATED	
+6d3_sense:90fb568f6e4a7b31	thị trường theo chiều ngang / horizontal market (thị trường phục vụ khách hàng thuộc nhiều ngành công nghiệp đa dạng thay vì một ngách hẹp)	MODEL_TRANSLATED	
+6d3_sense:edcaeb3459a7980f	mở rộng sang thị trường đa ngành (điều chỉnh sản phẩm hoặc chiến lược để đáp ứng thị trường ngang rộng lớn)	MODEL_TRANSLATED	
+6d3_sense:ad59365b1e2e472a	tổ chức chủ quản chương trình hội viên / hostingOrganization (doanh nghiệp như hãng bay, nhà bán lẻ cung cấp chương trình thành viên)	MODEL_TRANSLATED	
+6d3_sense:4978935920b0a4eb	điểm chạm kích thích mua hàng / nút bấm tâm lý khách hàng (khao khát cốt lõi của khách hàng mà người bán cần đánh trúng để chốt đơn)	MODEL_TRANSLATED	
+6d3_sense:2c87190cbc86b817	bước hướng dẫn thực hiện / HowToStep (một bước trong danh sách có thứ tự các chỉ dẫn và mẹo nhỏ để đạt kết quả)	MODEL_TRANSLATED	
+6d3_sense:8d74ae65e41134dd	người cầm biển quảng cáo chỉ đường (người đứng cầm hoặc mặc biển hiệu mũi tên dẫn khách tới cơ sở kinh doanh gần đó)	MODEL_TRANSLATED	
+6d3_sense:8b3bce47c4777ed6	chiến dịch thổi phồng truyền thông / hype (hoạt động quảng bá cường điệu, thường dùng tuyên bố phóng đại quá mức)	MODEL_TRANSLATED	
+6d3_sense:9e0f1bec975f46fa	chu kỳ thổi phồng công nghệ / hype cycle (các giai đoạn kỳ vọng và tiếp nhận của thị trường đối với một công nghệ hay sản phẩm mới)	MODEL_TRANSLATED	
+6d3_sense:38d159da1fcdbaa0	siêu cá nhân hóa trải nghiệm khách hàng (tùy biến sát sao thông điệp hoặc sản phẩm cho từng cá nhân dựa trên dữ liệu hành vi, sở thích và ngữ cảnh)	MODEL_TRANSLATED	
+6d3_sense:2bd9fd02da0848f5	kích thích đa giác quan cường độ cao (gây ấn tượng thị giác, xúc giác hoặc giác quan dồi dào, mạnh mẽ)	MODEL_TRANSLATED	
+6d3_sense:9da0a2ffb54341aa	nhà nhập khẩu / importer (tổ chức hoặc cá nhân nhập khẩu sản phẩm vào một thị trường hoặc khu vực cụ thể)	MODEL_TRANSLATED	
+6d3_sense:6537ef6f45dc70d6	vết lõm do tác động vật lý (mục Wiktionary nghĩa vết ấn vật lý lạc khỏi khái niệm lượt hiển thị quảng cáo SEM)	HUMAN_REVIEW_REQUIRED	wrong sense: physical indentation instead of ad/SEM impression
+6d3_sense:45c4b104913db2e7	nằm trong gói kênh phát sóng / inBroadcastLineup (dịch vụ truyền hình cáp hoặc vệ tinh đang phát sóng kênh tương ứng)	MODEL_TRANSLATED	
+6d3_sense:0a9dc8e53e4f56e7	thuộc mã nhóm sản phẩm / inProductGroupWithID (chỉ định mã productGroupID của nhóm ProductGroup mà sản phẩm biến thể này trực thuộc)	MODEL_TRANSLATED	
+6d3_sense:1c7d001b127b9c85	chỉ bán tại cửa hàng vật lý / InStoreOnly (chỉ rõ mặt hàng chỉ có sẵn tại các điểm bán trực tiếp chứ không giao trực tuyến)	MODEL_TRANSLATED	
+6d3_sense:12ea981114794262	thanh toán trả trước tại cửa hàng / InStorePrepay (hình thức đặt mua trực tuyến nhưng trả tiền trước tại cửa hàng hoặc ki-ốt)	MODEL_TRANSLATED	
+6d3_sense:f40d69ae9e05cf59	có hỗ trợ trả hàng tại cửa hàng / inStoreReturnsOffered (cho biết khách hàng có thể trả lại hàng trực tiếp tại cửa hàng hay không)	MODEL_TRANSLATED	
+6d3_sense:b11ebca3fc42095f	mức ưu đãi được quy đổi / incentiveAmount (mô tả số tiền hoặc tỷ lệ phần trăm ưu đãi mà khách hàng nhận được từ chương trình khuyến khích)	MODEL_TRANSLATED	
+6d3_sense:78f223f16ae6c9da	danh mục loại hình ưu đãi tài chính / IncentiveType (liệt kê các hình thức ưu đãi phổ biến như tín dụng thuế, khấu trừ thuế, hoàn tiền hay trợ giá)	MODEL_TRANSLATED	
+6d3_sense:aa3012b2d1c76fd7	loại hình ưu đãi áp dụng (dạng khuyến khích tài chính được cung cấp như miễn giảm thuế, hoàn tiền hoặc trợ cấp)	MODEL_TRANSLATED	
+6d3_sense:b0093d5722fbd396	mặt hàng hoặc dịch vụ được hưởng ưu đãi / incentivizedItem (loại sản phẩm hoặc dịch vụ cụ thể áp dụng ưu đãi theo phân loại UNSPSC hoặc Product)	MODEL_TRANSLATED	
+6d3_sense:449be02385d9237d	bao gồm sản phẩm thành phần / includesObject (liên kết tới các nút dữ liệu cho biết số lượng chính xác sản phẩm nằm trong gói chào bán hoặc bộ sưu tập)	MODEL_TRANSLATED	
+6d3_sense:83613f57aae3177c	sản phẩm đơn chiếc định danh riêng / IndividualProduct (một đơn vị sản phẩm cụ thể có thể nhận diện riêng biệt như laptop mang số sê-ri duy nhất)	MODEL_TRANSLATED	
+6d3_sense:f6fbccddfac42df7	khu vực không áp dụng ưu đãi / ineligibleRegion (mã vùng ISO 3166 hoặc khu vực địa lý nơi ưu đãi hay giao hàng không hợp lệ)	MODEL_TRANSLATED	
+6d3_sense:a2973be614746c5e	người có sức ảnh hưởng / influencer (người tạo nội dung mạng xã hội có khả năng định hướng tiêu dùng, lối sống hoặc quan điểm công chúng trong chiến dịch tiếp thị)	MODEL_TRANSLATED	
+6d3_sense:05f2686b1f900bfc	tiếp thị qua người ảnh hưởng / influencer marketing (hình thức tiếp thị tập trung vào các cá nhân dẫn dắt sức ảnh hưởng tới người mua tiềm năng thay vì đại trà)	MODEL_TRANSLATED	
+6d3_sense:ccef18097470db86	tốc độ lan truyền thông tin sản phẩm (tốc độ luân chuyển và lan tỏa thông tin về sản phẩm trên thị trường)	MODEL_TRANSLATED	
+6d3_sense:7139d758b33355fe	khuyết tật nội tại của hàng hóa / inherent vice (đặc tính dễ hư hỏng tự nhiên của vật phẩm làm giảm giá trị bảo quản, bảo hiểm và giới hạn trách nhiệm bên vận chuyển)	MODEL_TRANSLATED	
+6d3_sense:1e66c4778ceb299f	phi tự nhiên / trả phí quảng bá (không phát sinh từ thuật toán xếp hạng tự nhiên của công cụ tìm kiếm mà do chiến dịch quảng cáo có chủ đích)	MODEL_TRANSLATED	
+6d3_sense:b7fd0b70e1cbe3e6	hành động chèn vào vị trí chỉ định / InsertAction (thao tác thêm phần tử vào một vị trí cụ thể trong tập hợp có thứ tự)	MODEL_TRANSLATED	
+6d3_sense:b279923c56560970	lệnh đặt chỗ quảng cáo / insertion order (chứng từ quy định ngày phát hành, phạm vi và ngân sách mua vị trí quảng cáo trên báo in, trực tuyến hoặc phát thanh)	MODEL_TRANSLATED	
+6d3_sense:6dd8aae85c821406	thấu hiểu khách hàng / insight (tri thức sâu sắc về người tiêu dùng giúp doanh nghiệp tối ưu hóa sản phẩm và tăng sức hấp dẫn thương hiệu)	MODEL_TRANSLATED	
+6d3_sense:e8d5e10554f45553	cấu phần trả góp / installment (phần biểu diễn phương thức định giá trả góp trong tổng giá bán sản phẩm chào bán)	MODEL_TRANSLATED	
+6d3_sense:274d84105fad80fa	quảng cáo định vị doanh nghiệp / institutional advertising (quảng cáo nhằm xây dựng hình ảnh toàn công ty thay vì quảng bá từng sản phẩm cụ thể)	MODEL_TRANSLATED	
+6d3_sense:e51f708015aac885	phỏng vấn chặn khảo sát tại điểm bán / intercept interview (phương pháp nghiên cứu thị trường tiếp cận và phỏng vấn trực tiếp người mua tại cửa hàng hay trung tâm thương mại)	MODEL_TRANSLATED	
+6d3_sense:cddb4d1b0fa31d00	sản phẩm đầu tư hoặc tiền gửi / InvestmentOrDeposit (loại sản phẩm tài chính yêu cầu khách hàng chuyển tiền để tìm kiếm lợi nhuận tiềm năng)	MODEL_TRANSLATED	
+6d3_sense:6853086cce40ad6c	hóa đơn thanh toán / Invoice (chứng từ kê khai số tiền cần thanh toán cho hàng hóa hoặc dịch vụ đã cung cấp)	MODEL_TRANSLATED	
+6d3_sense:aff5d5bbf94c6926	giá xuất hóa đơn / invoice price (biểu thị mức giá ghi trên hóa đơn của sản phẩm được chào bán)	MODEL_TRANSLATED	
+6d3_sense:d1f5bfdbc09a5db0	là phụ kiện hoặc linh kiện thay thế cho / isAccessoryOrSparePartFor (liên kết tới sản phẩm mà mặt hàng này đóng vai trò phụ kiện hoặc phụ tùng)	MODEL_TRANSLATED	
+6d3_sense:47cb55722aef943c	là vật tư tiêu hao cho / isConsumableFor (liên kết tới sản phẩm chính mà mặt hàng này đóng vai trò vật tư tiêu hao đi kèm)	MODEL_TRANSLATED	
+6d3_sense:36c09cd9e634be09	được mua làm quà tặng / isGift (chỉ báo ưu đãi hoặc đơn hàng được chấp nhận dưới dạng quà tặng cho người khác ngoài người mua)	MODEL_TRANSLATED	
+6d3_sense:7e343ec99873a331	thường được mua kèm với / isOftenBoughtWith (chỉ ra sản phẩm khác thường xuyên được khách hàng mua chung cùng sản phẩm đang mô tả)	MODEL_TRANSLATED	
+6d3_sense:59381063d2f5f72e	là tên độc quyền thương hiệu / isProprietary (giá trị đúng nếu tên sản phẩm là tên thương hiệu độc quyền thay vì tên thông thường)	MODEL_TRANSLATED	
+6d3_sense:bcb6adacc0181c19	có liên quan tới sản phẩm / isRelatedTo (con trỏ tham chiếu tới một hoặc nhiều sản phẩm có mối liên hệ với sản phẩm hiện tại)	MODEL_TRANSLATED	
+6d3_sense:aeda9951132918d0	tương đồng chức năng với / isSimilarTo (con trỏ tham chiếu tới sản phẩm khác có công năng tương tự)	MODEL_TRANSLATED	
+6d3_sense:2437fbcd0be85f6f	đang hoạt động trên sàn / isStoreOn (sàn thương mại điện tử nơi gian hàng trực tuyến này đang mở bán)	MODEL_TRANSLATED	
+6d3_sense:1c68e96aa860e66d	thiết lập mặc định không nhãn / isUnlabelledFallback (đánh dấu áp dụng mặc định cấu hình giao vận của cùng người bán khi không gắn nhãn riêng)	MODEL_TRANSLATED	
+6d3_sense:d93dcb850e3eab98	là biến thể của mẫu sản phẩm / isVariantOf (trỏ từ biến thể sản phẩm tới sản phẩm gốc hoặc nhóm ProductGroup để kế thừa đặc tính chung)	MODEL_TRANSLATED	
+6d3_sense:ac7a90130dc37ea7	vị trí quảng cáo đảo (tiếp thị số) (không gian đặt quảng cáo được bao bọc phần lớn hoặc hoàn toàn bởi nội dung bài viết biên tập)	MODEL_TRANSLATED	
+6d3_sense:a7bbb82ed39a9b56	vị trí quảng cáo đảo giữa trang biên tập / island site (khoảng trống quảng cáo nằm gọn giữa phần nội dung tin bài biên tập)	MODEL_TRANSLATED	
+6d3_sense:4109018d22d354aa	trạng thái còn hàng của sản phẩm / ItemAvailability (danh sách các tùy chọn tình trạng sẵn có của sản phẩm trên kho hoặc cửa hàng)	MODEL_TRANSLATED	
+6d3_sense:38a49ddfbb499c33	tình trạng hàng hóa / itemCondition (giá trị chuẩn hóa chỉ trạng thái mới, đã qua sử dụng hoặc tân trang trong chào bán và chính sách đổi trả)	MODEL_TRANSLATED	
+6d3_sense:b54e6b2405a3bc0b	loại phí trả hàng lỗi / itemDefectReturnFees (loại biểu phí áp dụng khi khách hàng hoàn trả sản phẩm bị lỗi)	MODEL_TRANSLATED	
+6d3_sense:2ea4480cd529e9ff	nguồn lấy nhãn hoàn trả hàng lỗi / itemDefectReturnLabelSource (phương thức để khách hàng nhận nhãn vận chuyển trả lại sản phẩm lỗi)	MODEL_TRANSLATED	
+6d3_sense:809e27be9bc590ab	phí vận chuyển hoàn trả hàng lỗi / itemDefectReturnShippingFeesAmount (số tiền cước gửi trả khi hoàn hàng lỗi theo chính sách phí vận chuyển)	MODEL_TRANSLATED	
+6d3_sense:c86dbeb664f2fc03	phần tử trong danh sách mặt hàng / itemListElement (mỗi mục thuộc danh sách sản phẩm hay bảng xếp hạng có thể là chuỗi văn bản, thực thể hoặc ListItem)	MODEL_TRANSLATED	
+6d3_sense:c63d4b20f5e95de7	kiểu sắp xếp danh sách / itemListOrder (kiểu thứ tự danh sách như tăng dần, giảm dần hoặc không sắp xếp)	MODEL_TRANSLATED	
+6d3_sense:bb350439e34b564b	sắp xếp danh sách tăng dần / ItemListOrderAscending (danh sách ItemList xếp các giá trị nhỏ hơn đứng trước)	MODEL_TRANSLATED	
+6d3_sense:63691e300cc1c783	sắp xếp danh sách giảm dần / ItemListOrderDescending (danh sách ItemList xếp các giá trị cao hơn đứng trước)	MODEL_TRANSLATED	
+6d3_sense:753e5f64607bb1cb	loại thứ tự danh sách / ItemListOrderType (tập giá trị liệt kê biểu thị cách tổ chức thứ tự của một ItemList)	MODEL_TRANSLATED	
+6d3_sense:3018ea15780a7cd5	danh sách không sắp thứ tự / ItemListUnordered (danh sách ItemList không quy định thứ tự rõ ràng)	MODEL_TRANSLATED	
+6d3_sense:7e07be474f708016	mặt hàng được chào bán / itemOffered (sản phẩm hoặc dịch vụ được đưa ra chào bán hay cho thuê gắn với chức năng kinh doanh)	MODEL_TRANSLATED	
+6d3_sense:ff6225b3a17affa6	trang chi tiết sản phẩm đơn lẻ / ItemPage (trang web dành riêng cho một mục duy nhất như một sản phẩm hay một khách sạn cụ thể)	MODEL_TRANSLATED	
+6d3_sense:776b112382c32327	mức độ phổ biến của sản phẩm / itemPopularity (thước đo thứ hạng bán chạy tương đối của chào bán trên toàn sàn hoặc danh mục nền tảng)	MODEL_TRANSLATED	
+6d3_sense:0124be7f7c9b3292	lịch trình điểm đến / itinerary (các địa điểm cấu thành một chuyến đi, có thể dùng ItemList để giữ đúng thứ tự hành trình)	MODEL_TRANSLATED	
+6d3_sense:c7a33c790840d43d	tổ chức xúc tiến xã hội Ý / ITSocialPromotionCharity (phân loại tổ chức phi lợi nhuận tại Ý theo Bộ luật Khu vực Thứ ba)	MODEL_TRANSLATED	
+6d3_sense:8660e92d7084a066	đoạn nhạc quảng cáo bắt tai / jingle (đoạn ca khúc ngắn hoặc câu vần dễ nhớ dùng để quảng bá sản phẩm trên truyền hình và phát thanh)	MODEL_TRANSLATED	
+6d3_sense:61da22f8c9d09f84	thời hạn hợp đồng công việc / jobDuration (thời gian làm việc dự kiến trong tin tuyển dụng đối với việc làm thời vụ hoặc tạm thời)	MODEL_TRANSLATED	
+6d3_sense:72a994575d0516be	thị trường việc làm (thị trường nơi nhà tuyển dụng tìm kiếm ứng viên và người lao động tìm kiếm cơ hội việc làm)	MODEL_TRANSLATED	
+6d3_sense:691465ed62f536e6	hệ số lan truyền K-factor (thước đo tốc độ tăng trưởng lan truyền dựa trên số lời mời người dùng gửi đi và số lượt chuyển đổi thành công)	MODEL_TRANSLATED	
+6d3_sense:5d768cc77f190d79	cách viết cách điệu "kar" thay cho "car" (lối viết sai chính tả cố ý trong tiếp thị hoặc tên thương hiệu)	MODEL_TRANSLATED	
+6d3_sense:2dde52b6822c9e6b	cho phép khách giữ lại sản phẩm / KeepProduct (chính sách người tiêu dùng vẫn được giữ hàng ngay cả khi nhận hoàn tiền hoặc điểm mua hàng)	MODEL_TRANSLATED	
+6d3_sense:b7e015b10a4a221e	điều chỉnh quảng cáo nhắm nhóm mục tiêu (tiếp thị số) (sửa đổi mẫu quảng cáo để hướng vào một nhóm khách hàng hoặc nhân khẩu học riêng)	MODEL_TRANSLATED	
+6d3_sense:b9f940ada4c56762	tùy biến quảng cáo theo đối tượng mục tiêu (điều chỉnh nội dung quảng cáo để phù hợp và nhắm trúng một phân khúc nhân khẩu học cụ thể)	MODEL_TRANSLATED	
+6d3_sense:8858d1e9770d5cd1	định giá gấp đôi theo kênh / keystone pricing (phương pháp định giá bán lẻ bằng cách nhân đôi giá vốn qua từng nấc phân phối)	MODEL_TRANSLATED	
+6d3_sense:df3382a4c0d8fefb	mật độ từ khóa / keyword density (tỷ lệ phần trăm số lần một từ khóa hoặc cụm từ xuất hiện so với tổng số từ trên trang web trong SEO)	MODEL_TRANSLATED	
+6d3_sense:8bb23461c00422ab	nhồi nhét từ khóa / keyword stuffing (hành vi lạm dụng chèn quá nhiều từ khóa vào trang web nhằm thao túng thứ hạng tìm kiếm)	MODEL_TRANSLATED	
+6d3_sense:ca0d0a55d3991873	ảnh hưởng tiêu dùng của trẻ nhỏ lên cha mẹ / kidfluence (sức tác động trực tiếp hoặc gián tiếp của trẻ em tới quyết định mua sắm của phụ huynh)	MODEL_TRANSLATED	
+6d3_sense:2e54eb28d8bc8968	trang đích chiến dịch / landing page (trang web đầu tiên người dùng truy cập khi nhấn vào liên kết, được tối ưu cho quảng cáo hoặc thu thập khách hàng tiềm năng)	MODEL_TRANSLATED	
+6d3_sense:898a67450146beb0	trang đích tìm kiếm / landing page (trang web tối ưu hóa để đón lưu lượng truy cập từ quảng cáo tìm kiếm nhằm thúc đẩy chuyển đổi)	MODEL_TRANSLATED	
+6d3_sense:ef432b524e9d5eb3	khách hàng tiềm năng / lead (cơ hội bán hàng tiềm năng hoặc thông tin người mua có nhu cầu đối với sản phẩm, dịch vụ)	MODEL_TRANSLATED	
+6d3_sense:45b8464381fa2716	người dẫn dắt / đơn vị dẫn đầu (cá nhân hoặc yếu tố giữ vai trò dẫn đầu, định hướng)	MODEL_TRANSLATED	
+6d3_sense:c4e5e9ed586cc1ee	tờ đôi hai trang trong ấn phẩm (tiếp thị số) (một tờ giấy trong sách hoặc tạp chí gồm hai mặt trang đối diện nhau)	MODEL_TRANSLATED	
+6d3_sense:f5ff11705cf21e70	tờ lá hai trang in quảng cáo / leaf (một tờ giấy gồm hai trang mặt trước và mặt sau trong tạp chí hoặc sách)	MODEL_TRANSLATED	
+6d3_sense:3b23397813115c4e	tài nguyên học tập / LearningResource (tác phẩm vật lý hoặc số phục vụ mục đích học tập, giáo dục và rèn luyện kỹ năng)	MODEL_TRANSLATED	
+6d3_sense:4aba21d384da4a2b	thời hạn thuê chỗ ở / leaseLength (độ dài hợp đồng thuê áp dụng cho một bất động sản hoặc gói chào thuê lưu trú)	MODEL_TRANSLATED	
+6d3_sense:058e8de6e6873c1f	văn bản pháp luật hợp nhất từ / legislationConsolidates (chỉ ra các văn bản luật gốc và văn bản sửa đổi được gộp trong văn bản hợp nhất)	MODEL_TRANSLATED	
+6d3_sense:edb03bd07a091889	quan hệ nhỏ hơn hoặc bằng / lesserOrEqual (quan hệ so sánh thứ tự cho giá trị định tính chỉ chủ thể nhỏ hơn hoặc bằng đối tượng)	MODEL_TRANSLATED	
+6d3_sense:b5736b887681f718	thư thông báo giao dịch thương mại / letter of advice (thư báo cho người nhận chi tiết giao dịch thương mại như thông báo đã xuất kho giao hàng)	MODEL_TRANSLATED	
+6d3_sense:72c8701d27f7d9b8	biểu trưng chữ cái viết tắt / lettermark (logo chỉ dùng chữ cấu thành từ các chữ cái đầu của tên thương hiệu hay doanh nghiệp)	MODEL_TRANSLATED	
+6d3_sense:669f10f9de5567a9	lối sống tiêu dùng / lifestyle (tập hợp thị hiếu mua sắm của một phân khúc khách hàng và chiến lược tiếp thị bám theo hình ảnh bản thân của nhóm đó)	MODEL_TRANSLATED	
+6d3_sense:1f1edde652832abf	ngành hàng phong cách sống (lĩnh vực kinh doanh tập trung vào cá nhân hóa, kết nối cảm xúc qua trang phục, phụ kiện và đồ gia dụng thể hiện phong cách sống)	MODEL_TRANSLATED	
+6d3_sense:317263456a23258a	tờ giới thiệu danh mục nhãn hàng / line card (tài liệu tiếp thị liệt kê các nhà sản xuất và thương hiệu mà một nhà cung ứng làm đại diện)	MODEL_TRANSLATED	
+6d3_sense:7a088ba7ae79ceb6	dòng sản phẩm / lineup (tập hợp các mẫu mã sản phẩm hiện có thuộc một hãng sản xuất hay một tên thương hiệu cụ thể)	MODEL_TRANSLATED	
+6d3_sense:36dced4ce6b7c2a4	nội dung câu liên kết lan truyền / link bait (bài viết, đồ họa hay video thiết kế riêng để thu hút liên kết ngược và lan truyền mạnh trên mạng xã hội)	MODEL_TRANSLATED	
+6d3_sense:84028010af78b4e7	tiêu đề giật tít câu nhấp chuột / clickbait (tiêu đề khiêu khích dùng từ ngữ giật gân hoặc câu hỏi gây tò mò nhằm lôi kéo lượt nhấp và chia sẻ)	MODEL_TRANSLATED	
+6d3_sense:c31f94f93271b06e	xây dựng liên kết ngược / link building (quá trình tạo các liên kết liên quan từ website bên ngoài trỏ về trang web của mình để tối ưu SEO)	MODEL_TRANSLATED	
+6d3_sense:3a3802fdd2a75e39	trang trại liên kết / link farm (trang web chứa dày đặc siêu liên kết nhằm thao túng thứ hạng lập chỉ mục cho các trang khác trên công cụ tìm kiếm)	MODEL_TRANSLATED	
+6d3_sense:1e6331c992fa35e4	thanh toán tất toán khoản nợ (trả hết khoản nợ còn tồn đọng để kết thúc nghĩa vụ tài chính)	MODEL_TRANSLATED	
+6d3_sense:3a9f1954e9f58ef1	thanh lý giải thể doanh nghiệp (chủ động xử lý công nợ và phân chia tài sản còn lại để chấm dứt hoạt động doanh nghiệp)	MODEL_TRANSLATED	
+6d3_sense:31f1fa63b79c7f19	đi vào giải thể thanh lý (tình trạng doanh nghiệp tất toán các vấn đề tài chính để đóng cửa ngừng hoạt động)	MODEL_TRANSLATED	
+6d3_sense:1dcd0b10cc1bc27d	giá niêm yết đề xuất / ListPrice (mức giá niêm yết chính thức của sản phẩm chào bán, thường tương đương giá bán lẻ đề xuất của hãng)	MODEL_TRANSLATED	
+6d3_sense:d5d60254c60b24f4	phim quảng cáo thử nghiệm diễn viên thật (tiếp thị số) (bản dựng quảng cáo mẫu có diễn viên thật đóng để thử nghiệm trước khi sản xuất chính thức)	MODEL_TRANSLATED	
+6d3_sense:44c6b3868608f8e4	bản quay thử quảng cáo bằng người thật / liveamatic (mẫu thử nghiệm phim quảng cáo quay với diễn viên thật để đánh giá ý tưởng)	MODEL_TRANSLATED	
+6d3_sense:60b29f84c3700c09	phát sóng trực tiếp / livestreaming (hoạt động truyền phát trực tuyến sự kiện hoặc bán hàng theo thời gian thực qua Internet)	MODEL_TRANSLATED	
+6d3_sense:e77a7688720af59f	sản phẩm vay hoặc tín dụng / LoanOrCredit (sản phẩm tài chính cung cấp khoản vay hoặc hạn mức tín dụng theo điều khoản và lãi phí thỏa thuận)	MODEL_TRANSLATED	
+6d3_sense:16fe2d08b03b74d0	số tiền thanh toán mỗi kỳ vay / loanPaymentAmount (khoản tiền phải trả trong một kỳ thanh toán khoản vay)	MODEL_TRANSLATED	
+6d3_sense:297a8b7c80ae56c5	tần suất kỳ trả nợ vay / loanPaymentFrequency (tần suất giữa các lần trả nợ đến hạn, nghịch đảo của chu kỳ số tháng giữa các kỳ thanh toán)	MODEL_TRANSLATED	
+6d3_sense:97a0843b3e0229d3	hình thức hoàn trả khoản vay / loanRepaymentForm (phương thức hoàn trả tiền vay theo định kỳ thường gồm cả tiền gốc lẫn tiền lãi mỗi kỳ)	MODEL_TRANSLATED	
+6d3_sense:4534fac4bcf50165	bản địa hóa nội dung (quá trình điều chỉnh văn bản dịch và thông điệp tiếp thị sao cho phù hợp văn hóa thị trường địa phương)	MODEL_TRANSLATED	
+6d3_sense:d10052cf58960f1f	bản địa hóa sản phẩm và dịch vụ (tùy chỉnh sản phẩm, ngôn ngữ, tiền tệ và định dạng ngày tháng để phù hợp một quốc gia hay khu vực)	MODEL_TRANSLATED	
+6d3_sense:2dc177deea7ae679	bản địa hóa thông điệp (chuyển hóa văn bản dịch cho tự nhiên, hợp ngữ cảnh văn hóa địa phương)	MODEL_TRANSLATED	
+6d3_sense:d3747d724716494f	giao nhận qua tủ khóa tự động / LockerDelivery (phương thức giao hàng cho phép khách nhận bưu kiện từ tủ khóa thông minh)	MODEL_TRANSLATED	
+6d3_sense:649f685ac2179636	cụm khóa bố cục nhận diện thương hiệu / lockup (bố cục cố định kết hợp giữa một hay nhiều logo cùng phần chữ thương hiệu đi kèm)	MODEL_TRANSLATED	
+6d3_sense:28ac4861bd27c148	biểu trưng chữ viết / logotype (logo hoặc biểu tượng nhận diện doanh nghiệp thiết kế từ kiểu chữ tên thương hiệu)	MODEL_TRANSLATED	
+6d3_sense:ba88a9c64b00b599	thị trường ngách đuôi dài / long tail (doanh số tích lũy từ rất nhiều mặt hàng ít phổ biến nhưng mang lại lợi nhuận nhờ giảm chi phí tiếp thị và phân phối)	MODEL_TRANSLATED	
+6d3_sense:99a9a40d96253622	dạng thời lượng dài (tiếp thị số) (nội dung hoặc video quảng bá có thời lượng kéo dài tương đối lâu, thường trên hai phút)	MODEL_TRANSLATED	
+6d3_sense:5b055d8876d5917a	quảng cáo định dạng dài / long-form (video hoặc bài quảng cáo có thời lượng dài hơn mức chuẩn ngắn, thường từ hai phút trở lên)	MODEL_TRANSLATED	
+6d3_sense:de73d0bbc479314c	thương hiệu được yêu mến / lovemark (thương hiệu vượt trên mức nhận diện thông thường để khơi dậy tình cảm yêu mến và tôn trọng sâu sắc từ người tiêu dùng)	MODEL_TRANSLATED	
+6d3_sense:559526f6f79efaf4	mức giá thấp nhất trong nhóm chào bán / lowPrice (giá bán thấp nhất trong toàn bộ các chào giá hiện có, định dạng số thập phân chuẩn dấu chấm)	MODEL_TRANSLATED	
+6d3_sense:a55e48ac92647646	tiếp thị vĩ mô / macromarketing (chiến lược tiếp thị tập trung vào các phân khúc thị trường quy mô lớn thay vì từng cá nhân đơn lẻ)	MODEL_TRANSLATED	
+6d3_sense:1880814035553fc8	phân khúc thị trường vĩ mô / macrosegment (mảng phân chia thị trường rộng lớn bao gồm đông đảo khách hàng tiềm năng)	MODEL_TRANSLATED	
+6d3_sense:a07436f87345df17	sản xuất theo đơn đặt hàng riêng / MadeToOrder (chỉ rõ sản phẩm được chế tác hoặc may đo theo yêu cầu đặt trước của khách)	MODEL_TRANSLATED	
+6d3_sense:69d6b880b71ed7de	khoảnh khắc kỳ diệu trải nghiệm đầu / magic moment (trải nghiệm ban đầu khi khách hàng đánh giá sản phẩm và nhận ra giá trị thiết thực của nó)	MODEL_TRANSLATED	
+6d3_sense:128cf09f9740e7fd	mã định danh quảng cáo di động / MAID (từ viết tắt của mobile advertising ID dùng trong tiếp thị số)	MODEL_TRANSLATED	
+6d3_sense:bce7dded85ebcba3	mã định danh thiết bị quảng cáo di động / MAID (mã nhận diện ẩn danh dùng theo dõi phân bổ và nhắm mục tiêu quảng cáo trên thiết bị di động)	MODEL_TRANSLATED	
+6d3_sense:72e8e3561dea32d6	bộ ấn phẩm tiếp thị gửi qua bưu điện / mailpack (tập hợp tài liệu quảng cáo in ấn đóng phong bì gửi trực tiếp qua bưu điện tới một người nhận)	MODEL_TRANSLATED	
+6d3_sense:76bf5d6ad3a46867	suất phát bù quảng cáo (tiếp thị số) (lần phát lại quảng cáo để bù cho sự cố hủy phát sóng hoặc sai sót của đài)	MODEL_TRANSLATED	
+6d3_sense:978b6222caac2312	suất phát bù quảng cáo / makegood (lượt quảng cáo bổ sung miễn phí nhằm đền bù cho lỗi kỹ thuật hoặc hủy phát sóng trước đó của bên phát hành)	MODEL_TRANSLATED	
+6d3_sense:a1622710b0fcd62a	đưa ra chào bán / makesOffer (thuộc tính liên kết tới các sản phẩm hoặc dịch vụ do tổ chức hay cá nhân chào bán)	MODEL_TRANSLATED	
+6d3_sense:2d9a94e379f5631a	nhà sản xuất / manufacturer (đơn vị sản xuất ra sản phẩm)	MODEL_TRANSLATED	
+6d3_sense:bf5c0c34ee251dac	đại diện bán hàng cho nhà sản xuất (tổ chức bán hàng độc lập hưởng hoa hồng, thường đại diện nhiều dòng sản phẩm không cạnh tranh trực tiếp)	MODEL_TRANSLATED	
+6d3_sense:94cb1f2032adb360	mức độ thâm nhập thị trường (tỷ lệ doanh số sản phẩm đạt được so với tổng quy mô thị trường mục tiêu của mặt hàng đó)	MODEL_TRANSLATED	
+6d3_sense:6d4d83c4cc03a2fc	phân khúc thị trường (nhóm khách hàng chia sẻ ít nhất một đặc điểm chung trong một thị trường đồng nhất)	MODEL_TRANSLATED	
+6d3_sense:5031a53f7cced876	mô hình hóa tiếp thị hỗn hợp / MMM (phương pháp suy luận nhân quả thống kê và dự báo trên chuỗi thời gian nhằm ước lượng tác động của từng kênh tiếp thị lên doanh số)	MODEL_TRANSLATED	
+6d3_sense:2119bb3fb0258f69	không gian thị trường số / marketspace (chợ giao dịch ảo trên mạng Internet nơi diễn ra mua bán không phụ thuộc địa điểm vật lý)	MODEL_TRANSLATED	
+6d3_sense:93201b4bcbe2b5b9	hàng xa xỉ đại chúng / masstige (nhóm sản phẩm định vị cao cấp như hàng xa xỉ nhưng có mức giá vừa túi tiền với số đông người tiêu dùng)	MODEL_TRANSLATED	
+6d3_sense:ae9dcecce245af07	thương hiệu mẹ / thương hiệu chủ quản / masterbrand (thương hiệu bao trùm làm nền tảng cho nhiều dòng sản phẩm hoặc dịch vụ con trực thuộc)	MODEL_TRANSLATED	
+6d3_sense:00710019d1e159b9	giá trần trong khoảng giá / maxPrice (mức giá cao nhất nếu giá bán được niêm yết theo một khoảng từ thấp đến cao)	MODEL_TRANSLATED	
+6d3_sense:65de0fdcee86a6d4	giá bán lẻ tối đa tại Ấn Độ / MRP (mức giá bán lẻ cao nhất được phép thu theo quy định đối với sản phẩm bán tại Ấn Độ)	MODEL_TRANSLATED	
+6d3_sense:4cac2caf9a14a6fa	gói xét nghiệm y khoa / MedicalTestPanel (thuật ngữ y tế bị lọt từ Schema.org sang thương mại điện tử)	HUMAN_REVIEW_REQUIRED	off-domain medical term leaked from Schema.org into ecommerce
+6d3_sense:3e43060be21245dd	tiền tố mega- hệ nhị phân-thập phân (tiền tố nhân đơn vị với 2¹⁰ × 10³ = 1.024.000)	MODEL_TRANSLATED	
+6d3_sense:fb79c66325ff07f6	chương trình khách hàng thân thiết / MemberProgram (chương trình hội viên mang lại ưu đãi giá, miễn phí vận chuyển hay tích điểm với nhiều cấp bậc như bạc, vàng)	MODEL_TRANSLATED	
+6d3_sense:ab097c023c5c3754	hạng thành viên hội viên / MemberProgramTier (một cấp bậc cụ thể trong chương trình khách hàng thân thiết, ví dụ hạng vàng)	MODEL_TRANSLATED	
+6d3_sense:e52bcae073fc745c	tiếp thị gắn kết hội viên / membership marketing (quy trình thu hút, tương tác, nâng hạng và gia hạn thành viên cho tổ chức định hướng quan hệ)	MODEL_TRANSLATED	
+6d3_sense:d21ea61845a34dbe	cửa hàng thời trang nam / MensClothingStore (cửa hàng kinh doanh quần áo dành cho nam giới)	MODEL_TRANSLATED	
+6d3_sense:b3577137a4016530	món ăn kèm bổ sung trong thực đơn / menuAddOn (món ăn phụ hoặc nhóm món chọn thêm đi kèm món chính trên thực đơn)	MODEL_TRANSLATED	
+6d3_sense:141a0037ad9b519d	người bán hàng / merchant (thuật ngữ Schema.org cũ thay thế dần bởi 'seller' để chỉ bên bán hàng)	MODEL_TRANSLATED	
+6d3_sense:c44e7cbcb75a6ac9	số ngày cho phép đổi trả hàng / merchantReturnDays (ngày chốt cố định hoặc số ngày kể từ lúc nhận hàng mà người mua được phép trả lại sản phẩm)	MODEL_TRANSLATED	
+6d3_sense:93d39c42c0877cc0	danh mục loại chính sách trả hàng / MerchantReturnEnumeration (liệt kê các hình thức chính sách cho phép hoặc không cho phép hoàn trả sản phẩm)	MODEL_TRANSLATED	
+6d3_sense:8a482ed2cf895b35	chính sách đổi trả có thời hạn xác định / MerchantReturnFiniteReturnWindow (chỉ rõ sản phẩm chỉ được hoàn trả trong một khoảng thời gian giới hạn)	MODEL_TRANSLATED	
+6d3_sense:54b8b0fbfd7da7c6	đường dẫn trang đổi trả hàng / merchantReturnLink (URL tới trang web hoặc dịch vụ xử lý yêu cầu trả hàng của nhà bán hàng)	MODEL_TRANSLATED	
+6d3_sense:932a07162d52f9d2	không hỗ trợ trả hàng / MerchantReturnNotPermitted (chỉ rõ sản phẩm không được phép hoàn trả sau khi mua)	MODEL_TRANSLATED	
+6d3_sense:6048378caf94a640	chính sách đổi trả của nhà bán hàng / MerchantReturnPolicy (tập thông tin quy định điều kiện hoàn trả sản phẩm gắn với doanh nghiệp, mặt hàng hoặc chào bán)	MODEL_TRANSLATED	
+6d3_sense:7cda6ab9472244ce	quy định đổi trả riêng theo mùa / MerchantReturnPolicySeasonalOverride (quy tắc ngoại lệ tạm thời về đổi trả áp dụng cho các dịp cao điểm như lễ Tết)	MODEL_TRANSLATED	
+6d3_sense:4f53314bda09c706	chính sách đổi trả không giới hạn thời gian / MerchantReturnUnlimitedWindow (chỉ rõ người mua có thể trả lại sản phẩm bất cứ lúc nào không giới hạn hạn chót)	MODEL_TRANSLATED	
+6d3_sense:6c11d6b090bf4c95	chính sách đổi trả chưa nêu rõ / MerchantReturnUnspecified (chỉ rõ nhà bán hàng chưa cung cấp thông tin về chính sách hoàn trả sản phẩm)	MODEL_TRANSLATED	
+6d3_sense:11c3df4ba42e6f26	kiểm soát thông điệp truyền thông / message control (việc tổ chức chủ động điều phối thông điệp và chương trình truyền thông trước công chúng, báo chí và khách hàng)	MODEL_TRANSLATED	
+6d3_sense:6b03522e2ea85abd	suất phát sóng quảng cáo đơn lẻ (tiếp thị số) (một khung phát sóng quảng cáo riêng lẻ như một đoạn quảng cáo truyền hình)	MODEL_TRANSLATED	
+6d3_sense:9cfb0c81d878f646	suất quảng cáo phát sóng đơn lẻ / message unit (một lượt phát sóng độc lập dành cho một mẫu quảng cáo truyền hình hoặc phát thanh)	MODEL_TRANSLATED	
+6d3_sense:470a56f4526d12b5	thẻ siêu dữ liệu meta / meta element (thẻ đặt trong phần head của HTML/XHTML cung cấp siêu dữ liệu có cấu trúc phục vụ trình duyệt và SEO)	MODEL_TRANSLATED	
+6d3_sense:39d1a3004ac18ace	mô hình bán lẻ quy mô siêu nhỏ / micro-retailing (mô hình bán lẻ linh hoạt như cửa hàng pop-up hoặc ki-ốt boutique tinh gọn)	MODEL_TRANSLATED	
+6d3_sense:043d33252d62b61a	cửa hàng bán lẻ ngách quy mô nhỏ (cửa hàng nhỏ nhắm tới nhóm nhân khẩu học hẹp với danh mục sản phẩm chọn lọc bán chạy)	MODEL_TRANSLATED	
+6d3_sense:c7a1386eabd37f8b	cơ sở bán lẻ gia đình siêu nhỏ (hộ kinh doanh bán lẻ độc lập quy mô nhỏ của gia đình tại nước đang phát triển)	MODEL_TRANSLATED	
+6d3_sense:1f9b142106c27636	lan truyền mạnh trong phân khúc ngách / micro-viral (thuộc chiến dịch đạt hiệu ứng lan truyền cao trong một cộng đồng hẹp cụ thể)	MODEL_TRANSLATED	
+6d3_sense:2cb133ca96916af2	tính lan truyền theo phân khúc ngách / micro-virality (chiến lược tiếp thị sản phẩm tới nhóm khán giả ngách và tạo xu hướng nổi bật trong nhóm đó)	MODEL_TRANSLATED	
+6d3_sense:ff92ae0f4adef4b5	tiểu blog / microblog (nền tảng nhật ký điện tử giới hạn độ dài từng bài đăng ngắn)	MODEL_TRANSLATED	
+6d3_sense:e166772203ff1d61	hoạt động đăng bài tiểu blog / microblogging (việc xuất bản các mẩu nội dung ngắn trên nền tảng tiểu blog mạng xã hội)	MODEL_TRANSLATED	
+6d3_sense:7afc2000b13990c6	phần nội dung hoặc dịch vụ tách lẻ / microchunk (một phần nhỏ của sản phẩm hoặc dịch vụ được cung cấp tách riêng khỏi gói trọn bộ truyền thống)	MODEL_TRANSLATED	
+6d3_sense:176c1811c6becb8b	chia nhỏ bán lẻ từng phần / microchunk (tách nhỏ một sản phẩm hoặc dịch vụ vốn bán trọn gói thành các phần nhỏ hơn để bán riêng)	MODEL_TRANSLATED	

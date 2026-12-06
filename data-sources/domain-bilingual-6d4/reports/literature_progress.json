@@ -1,93 +1,85 @@
 {
   "schemaVersion": "lookeng-6d4-domain-progress.v1",
-  "generatedAt": "2026-12-05T16:01:22Z",
+  "generatedAt": "2026-12-06T10:01:14Z",
   "domainId": "literature",
-  "batchesProcessed": 14,
+  "batchSize": 450,
+  "batchesProcessed": 5,
   "entriesTotal": 1575,
   "sensesTotal": 2018,
-  "translatedTotal": 615,
-  "translationCoverageRate": 0.3048,
+  "translatedTotal": 2018,
+  "translationCoverageRate": 1.0,
   "statusCounts": {
-    "HUMAN_REVIEW_REQUIRED": 22,
-    "MODEL_TRANSLATED": 322,
-    "SOURCE_VERIFIED": 271,
-    "PENDING": 1403
+    "HUMAN_REVIEW_REQUIRED": 58,
+    "MODEL_TRANSLATED": 1689,
+    "SOURCE_VERIFIED": 271
   },
   "sourceCounts": {
-    "llm_context_translation": 304,
+    "llm_context_translation": 1707,
     "kaikki_vi_domain_marker": 33,
     "upstream_6d2_6d3": 155,
     "wikipedia_wikidata_verified": 56,
     "core_definition_aligned_curated": 7,
     "core_definition_aligned_llm": 40,
     "kaikki_vi_multiword_pos": 13,
-    "pending_translation": 1403,
     "skypedia_multiword_pos": 7
   },
   "subdomainBreakdown": {
     "archaic_classical_vocabulary": {
       "total": 66,
-      "MODEL_TRANSLATED": 27,
-      "PENDING": 35,
+      "MODEL_TRANSLATED": 60,
+      "HUMAN_REVIEW_REQUIRED": 2,
       "SOURCE_VERIFIED": 4
     },
     "drama": {
       "total": 88,
-      "MODEL_TRANSLATED": 13,
+      "MODEL_TRANSLATED": 67,
       "SOURCE_VERIFIED": 20,
-      "PENDING": 54,
       "HUMAN_REVIEW_REQUIRED": 1
     },
     "literary_devices": {
       "total": 17,
       "SOURCE_VERIFIED": 5,
-      "MODEL_TRANSLATED": 4,
-      "PENDING": 8
+      "MODEL_TRANSLATED": 12
     },
     "literary_genres": {
       "total": 48,
-      "MODEL_TRANSLATED": 10,
-      "HUMAN_REVIEW_REQUIRED": 3,
-      "PENDING": 29,
+      "MODEL_TRANSLATED": 38,
+      "HUMAN_REVIEW_REQUIRED": 4,
       "SOURCE_VERIFIED": 6
     },
     "literary_terminology": {
       "total": 904,
-      "HUMAN_REVIEW_REQUIRED": 10,
-      "MODEL_TRANSLATED": 125,
-      "SOURCE_VERIFIED": 133,
-      "PENDING": 636
+      "HUMAN_REVIEW_REQUIRED": 28,
+      "MODEL_TRANSLATED": 743,
+      "SOURCE_VERIFIED": 133
     },
     "narrative_techniques": {
       "total": 83,
-      "MODEL_TRANSLATED": 13,
-      "PENDING": 54,
+      "MODEL_TRANSLATED": 67,
       "SOURCE_VERIFIED": 16
     },
     "poetry": {
       "total": 276,
-      "MODEL_TRANSLATED": 53,
+      "MODEL_TRANSLATED": 250,
       "SOURCE_VERIFIED": 23,
-      "PENDING": 200
+      "HUMAN_REVIEW_REQUIRED": 3
     },
     "prose": {
       "total": 505,
-      "HUMAN_REVIEW_REQUIRED": 8,
-      "MODEL_TRANSLATED": 68,
-      "SOURCE_VERIFIED": 57,
-      "PENDING": 372
+      "HUMAN_REVIEW_REQUIRED": 20,
+      "MODEL_TRANSLATED": 428,
+      "SOURCE_VERIFIED": 57
     },
     "rhetoric": {
       "total": 31,
-      "MODEL_TRANSLATED": 9,
-      "SOURCE_VERIFIED": 7,
-      "PENDING": 15
+      "MODEL_TRANSLATED": 24,
+      "SOURCE_VERIFIED": 7
     }
   },
-  "pendingBatchesExported": 10,
+  "pendingBatchesExported": 0,
   "outputArtifact": {
     "relativePath": "data-sources/domain-bilingual-6d4/translated/literature.jsonl",
-    "bytes": 8305421,
-    "sha256": "cf29c53c5a9733722040ad6540cb64d4dd8a3b53858c746a07d433e615ba5ab1"
+    "bytes": 9250134,
+    "sha256": "2b5d0ed716d2ef3a5f54335cc679a7c9107808aded18cb0c0fb032d0ad7b1084"
   }
 }

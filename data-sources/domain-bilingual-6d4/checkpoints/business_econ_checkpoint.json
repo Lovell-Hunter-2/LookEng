@@ -1,26 +1,25 @@
 {
   "domainId": "business_econ",
-  "updatedAt": "2026-12-05T16:01:20Z",
-  "lastBatchCompleted": 17,
+  "updatedAt": "2026-12-06T10:01:11Z",
+  "batchSize": 450,
+  "lastBatchCompleted": 6,
   "entriesProcessed": 2229,
   "sensesProcessed": 2525,
   "statusCounts": {
-    "MODEL_TRANSLATED": 189,
+    "MODEL_TRANSLATED": 1267,
     "SOURCE_VERIFIED": 578,
-    "HUMAN_REVIEW_REQUIRED": 125,
-    "PENDING": 1633
+    "HUMAN_REVIEW_REQUIRED": 680
   },
   "sourceCounts": {
-    "llm_context_translation": 305,
+    "llm_context_translation": 1938,
     "upstream_6d2_6d3": 328,
     "kaikki_vi_multiword_pos": 89,
     "wikipedia_wikidata_verified": 145,
     "core_definition_aligned_llm": 9,
-    "pending_translation": 1633,
     "kaikki_vi_domain_marker": 2,
     "core_definition_aligned_curated": 4,
     "skypedia_multiword_pos": 10
   },
-  "outputSha256": "bfd4d8f3a2b34a44147d51415017676950d1291ab339df28ae39f18029731fb5",
+  "outputSha256": "be47ab18152769b7c44d5c484a6a592b1a5fceb2f6a8052e581d339e1d3ff262",
   "completed": true
 }

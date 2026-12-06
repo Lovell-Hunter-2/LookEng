@@ -1,0 +1,206 @@
+sense_id	meaningVi	translationStatus	note
+6d3_sense:f81d380271e088d6	quyền đăng quảng cáo tùy vị trí trong tuần (quyền của nhà xuất bản đặt mẫu quảng cáo tại bất kỳ trang nào trong tuần phát hành)	MODEL_TRANSLATED	
+6d3_sense:dd1b650acc2df6fb	quyền đăng quảng cáo tùy vị trí trong năm (quyền đặt quảng cáo ở bất kỳ vị trí nào trên ấn phẩm trong phạm vi một năm)	MODEL_TRANSLATED	
+6d3_sense:3e8d3763f2bc7853	quyền xếp chỗ quảng cáo linh hoạt theo năm (quyền nhà xuất bản bố trí quảng cáo ở vị trí bất kỳ trên ấn phẩm trong năm đó)	MODEL_TRANSLATED	
+6d3_sense:b78b3d351161f969	bãi đỗ xe dã ngoại RV (khu vực cung cấp chỗ đỗ và dịch vụ cho xe nhà lưu động, xe caravan)	MODEL_TRANSLATED	
+6d3_sense:cb719502ab22a11f	danh sách địa chỉ email đồng ý nhận tin quảng cáo (tập hợp email của người dùng đã xác nhận nhận thư tiếp thị)	MODEL_TRANSLATED	
+6d3_sense:3a74bb123d983f2f	đưa vào danh sách nhận email tiếp thị an toàn (đánh dấu địa chỉ email hoặc tên miền đã đồng ý nhận thư quảng cáo)	MODEL_TRANSLATED	
+6d3_sense:9a65ea4b3aca0427	cờ phướn quảng cáo cánh buồm (biển quảng cáo hình chữ nhật đứng cao gắn một cạnh vào cột dựng ngoài trời)	MODEL_TRANSLATED	
+6d3_sense:14b348267b5e9a66	biển quảng cáo dáng cánh buồm ngoài trời (bảng hiệu chữ nhật cao mô phỏng cánh buồm gắn dọc theo trụ cột)	MODEL_TRANSLATED	
+6d3_sense:955643261052fd76	giá khuyến mãi có thời hạn (mức giá giảm áp dụng trong khoảng thời gian giới hạn của sản phẩm chào bán)	MODEL_TRANSLATED	
+6d3_sense:d161168eed8d9129	tâm lý ngại mua hàng chung (sự do dự tổng quát của khách hàng tiềm năng khi mua sản phẩm, khác với phản đối cụ thể hợp lý)	MODEL_TRANSLATED	
+6d3_sense:21af2bf62961402d	cương vị nhân viên bán hàng (chức danh hoặc vị trí công việc của người làm nghề bán hàng)	MODEL_TRANSLATED	
+6d3_sense:d2236777dcdaa09e	bản phác thảo thiết kế quảng cáo sơ bộ (bản vẽ ý tưởng ban đầu cho bố cục chiến dịch tiếp thị số)	MODEL_TRANSLATED	
+6d3_sense:d9cd73e75a66e911	bản phác thảo ý tưởng bố cục quảng cáo (bản vẽ nháp ban đầu thể hiện bố cục hình ảnh quảng cáo)	MODEL_TRANSLATED	
+6d3_sense:6c99502fbe1967b8	ngày dự kiến thanh toán hóa đơn (ngày hóa đơn được lên lịch thanh toán trong thương mại điện tử)	MODEL_TRANSLATED	
+6d3_sense:127d10a6ef21aeef	số thứ tự mùa phát hành (vị trí thứ tự của một mùa nội dung trong chuỗi các mùa sản phẩm số)	MODEL_TRANSLATED	
+6d3_sense:178edd44a43b3382	điều kiện giao hàng áp dụng theo mùa (khoảng thời gian giới hạn mà các quy tắc vận chuyển đặc biệt theo mùa có hiệu lực)	MODEL_TRANSLATED	
+6d3_sense:8af7d9517c67873d	điểm khởi đầu chuỗi tiếp thị lan truyền (trạng thái, điều kiện hoặc hạt giống ban đầu mở màn cho một chuỗi phát triển)	MODEL_TRANSLATED	
+6d3_sense:5bba4c9124ba7fea	nhu cầu sản phẩm hoặc dịch vụ đang tìm kiếm (trường dữ liệu chỉ sản phẩm/dịch vụ mà cá nhân hay tổ chức có nhu cầu mua)	MODEL_TRANSLATED	
+6d3_sense:fd61d406ee9ca8f8	ưu đãi tự trang trải chi phí khuyến mãi (chương trình giới thiệu giảm giá nhưng doanh thu vẫn đủ bù đắp chi phí của đơn vị tổ chức)	MODEL_TRANSLATED	
+6d3_sense:c08dc953bfdd8d73	thư quảng cáo tự gập không cần phong bì (ấn phẩm gửi bưu điện tự gập dán kín thay vì bỏ trong phong bì riêng)	MODEL_TRANSLATED	
+6d3_sense:7e3f469e3b88329c	được thiết kế dạng thư quảng cáo tự gập (dùng để gửi trực tiếp qua bưu điện mà không cần bao thư rời)	MODEL_TRANSLATED	
+6d3_sense:d52e43e332c0b697	tự phân khúc lựa chọn sản phẩm (khách hàng tự chọn sản phẩm dựa trên giá và chất lượng thay vì chịu tác động quảng cáo nhắm mục tiêu)	MODEL_TRANSLATED	
+6d3_sense:d3c7f044b0a471ec	hành vi bán hàng thu tiền (hành động bên bán nhận tiền từ người mua để giao hàng hóa hoặc dịch vụ, đối ứng với hành vi mua BuyAction)	MODEL_TRANSLATED	
+6d3_sense:80f277ac5ce81d4c	bên bán hàng / nhà cung cấp (chủ thể chào bán, cho thuê hoặc cho vay hàng hóa và dịch vụ trong thương mại điện tử)	MODEL_TRANSLATED	
+6d3_sense:589a2af869727138	phân tích mạng lưới liên tưởng ngữ nghĩa quảng cáo (kỹ thuật nghiên cứu định lượng đối chiếu nhóm thử nghiệm và đối chứng để đo tác động gắn kết thương hiệu)	MODEL_TRANSLATED	
+6d3_sense:67dc9673faff7f60	kỹ thuật xây dựng lộ trình dẫn dắt bán hàng theo ngữ nghĩa (phương pháp phân tích định lượng nhằm hình thành lối dẫn mua hàng thúc đẩy doanh số)	MODEL_TRANSLATED	
+6d3_sense:7a1e149390c51c7c	nghiên cứu định lượng liên kết ý tưởng sau xem quảng cáo (kỹ thuật đo lường mức độ quảng cáo củng cố mối liên hệ giữa các khái niệm trong ngành hàng)	MODEL_TRANSLATED	
+6d3_sense:8270e39f8b45cde5	bố trí bán độc lập trên trang báo (xuất hiện cùng trang với quảng cáo khác nhưng tách biệt khoảng cách, không đứng kề sát nhau)	MODEL_TRANSLATED	
+6d3_sense:8ba414a6e954db27	nằm tách biệt trên cùng trang quảng cáo (đăng trên cùng trang ấn phẩm với quảng cáo khác nhưng không xếp cạnh nhau)	MODEL_TRANSLATED	
+6d3_sense:6c5dca02ccb829db	nghệ thuật kể chuyện bằng chuỗi hình ảnh (loại hình nghệ thuật sắp xếp hình ảnh theo trình tự như truyện tranh Mỹ, Pháp-Bỉ hay Manga)	MODEL_TRANSLATED	
+6d3_sense:f77ae7b1736c33a4	số sê-ri định danh sản phẩm (mã chữ số nhận dạng riêng từng sản phẩm gắn trực tiếp vào chào bán thương mại điện tử)	MODEL_TRANSLATED	
+6d3_sense:8cf77e4a71f9c7ca	dịch vụ do tổ chức cung ứng (dịch vụ giao hàng, in ấn hoặc tiện ích khác phục vụ thương mại)	MODEL_TRANSLATED	
+6d3_sense:be6ac549efca9df9	dịch vụ do con người thực hiện (hoạt động phục vụ được cung cấp bởi người khác cho khách hàng)	MODEL_TRANSLATED	
+6d3_sense:f21c0b9dbf8320c4	khoảng thời gian xử lý hoặc vận chuyển dịch vụ (thời lượng kèm ràng buộc giờ chốt đơn và ngày làm việc trong giao nhận)	MODEL_TRANSLATED	
+6d3_sense:d4a55be836dd6fab	loại hình dịch vụ chào cung ứng (nhóm dịch vụ cụ thể đang cung cấp như cứu trợ, trợ cấp hoặc hỗ trợ khách hàng)	MODEL_TRANSLATED	
+6d3_sense:f89a8c47e006db7d	dịch vụ công ích thiết yếu (dịch vụ thị trường hoặc phi thị trường được nhà chức trách xếp loại lợi ích chung gắn nghĩa vụ phục vụ công)	MODEL_TRANSLATED	
+6d3_sense:591855c30a354251	thẻ quảng cáo nhô khỏi kệ hàng (biển quảng cáo nhỏ rung lắc gắn trên kệ siêu thị thu hút người mua)	MODEL_TRANSLATED	
+6d3_sense:4392bde12c6ab7a4	biển kẹp kệ thu hút chú ý tại điểm bán (thẻ quảng cáo nhỏ gắn nhô ra ở kệ bán lẻ)	MODEL_TRANSLATED	
+6d3_sense:fdca574069780043	điều kiện vận chuyển hàng hóa (tập hợp điều kiện về giá, trọng lượng, kích thước và điểm đến áp dụng cho việc giao một nhóm sản phẩm)	MODEL_TRANSLATED	
+6d3_sense:82505d814b79f653	điều khoản ràng buộc của dịch vụ giao hàng (các quy định về chi phí và giới hạn áp dụng cho dịch vụ vận chuyển)	MODEL_TRANSLATED	
+6d3_sense:c4a12872bcb961d6	thời gian giao hàng dự kiến (cấu trúc thông tin mô tả các mốc thời gian chuẩn bị và vận chuyển đơn hàng)	MODEL_TRANSLATED	
+6d3_sense:2fa98a05f5b1f434	điểm đến giao hàng được hỗ trợ (khu vực hoặc dải mã bưu chính áp dụng dịch vụ vận chuyển)	MODEL_TRANSLATED	
+6d3_sense:9b678ca4c4a5ea55	chi tiết chính sách giao hàng của chào bán (thông tin về điều khoản và lựa chọn vận chuyển đi kèm một Offer)	MODEL_TRANSLATED	
+6d3_sense:3f5eeed420fe852e	nhãn đối chiếu biểu phí vận chuyển (mã nhãn ghép chi tiết giao hàng OfferShippingDetails với cấu hình giá vận chuyển tương ứng)	MODEL_TRANSLATED	
+6d3_sense:af8c6c0d47a8e83b	điểm xuất phát lô hàng (nơi hàng hóa được gửi đi trong thông tin vận chuyển thương mại điện tử)	MODEL_TRANSLATED	
+6d3_sense:a8a4a13559a5c17d	mức phí vận chuyển tới điểm đến (chi phí giao hàng đến địa chỉ chỉ định, thường kèm giá trị tối đa và đơn vị tiền tệ)	MODEL_TRANSLATED	
+6d3_sense:603fa6650e9fa5a9	cấu hình biểu phí vận chuyển tái sử dụng (bộ thông số phí giao hàng xuất bản qua URL để tham chiếu chung cho nhiều sản phẩm qua shippingLabel)	MODEL_TRANSLATED	
+6d3_sense:a05a5c59376dca61	dịch vụ giao nhận hàng hóa (tiêu chí xác định phương thức và khả năng giao hàng của một chào bán tới khách hàng)	MODEL_TRANSLATED	
+6d3_sense:289e5ff2de6c2a7f	liên kết trang cấu hình phí và thời gian giao hàng (đường dẫn trỏ tới trang chứa ShippingRateSettings và DeliveryTimeSettings)	MODEL_TRANSLATED	
+6d3_sense:f37ccff8fb04cbd8	xe đẩy mua sắm tại cửa hàng (xe đẩy tay đựng thực phẩm hoặc hàng hóa khi mua sắm)	MODEL_TRANSLATED	
+6d3_sense:74f2d7bc2b9b264a	cửa hàng thực phẩm thủ công cao cấp độc lập (tiệm tạp hóa boutique chuyên bán đồ ăn tuyển chọn độc đáo)	MODEL_TRANSLATED	
+6d3_sense:4811b8e922fa10c8	nội dung thời lượng ngắn (video hoặc nội dung quảng cáo số có thời lượng ngắn, thường không quá hai phút)	MODEL_TRANSLATED	
+6d3_sense:b730f67df264ffd6	quảng cáo định dạng ngắn (mẫu quảng cáo chạy trong thời gian rất ngắn, thường dưới hai phút)	MODEL_TRANSLATED	
+6d3_sense:449f85f52f486c83	dòng tiêu đề nổi bật gây chú ý mạnh (dòng chữ được trình bày đặc biệt bắt mắt trong nội dung tiếp thị số)	MODEL_TRANSLATED	
+6d3_sense:9cd41972f19228ac	dòng chữ giật tít bắt mắt trên mẫu quảng cáo (câu chữ trình bày cỡ lớn hoặc nổi bật thu hút ánh nhìn ngay lập tức)	MODEL_TRANSLATED	
+6d3_sense:5bfb0c9d8df6ad3d	tiếp thị ảnh hưởng mạng xã hội SIM (chữ viết tắt của social influence marketing)	MODEL_TRANSLATED	
+6d3_sense:95a9a44b3f9df55d	khoảnh khắc tập trung thuần túy vào thương hiệu (thời điểm trong phim quảng cáo khi người xem chỉ chú ý duy nhất vào thương hiệu được quảng bá)	MODEL_TRANSLATED	
+6d3_sense:02c524ba5e132db0	sơ đồ cấu trúc trang web (trang liệt kê nội dung và bố cục website giúp người dùng và công cụ tìm kiếm điều hướng)	MODEL_TRANSLATED	
+6d3_sense:3adc8a4353d5fd97	kích cỡ tiêu chuẩn của sản phẩm (kích thước biểu diễn bằng chuỗi ký tự như XL, giá trị định lượng kèm đơn vị hoặc cấu trúc SizeSpecification)	MODEL_TRANSLATED	
+6d3_sense:f695bd36a6d54280	nhóm kích cỡ sản phẩm thời trang (phân nhóm size phục vụ định hướng đối tượng mặc như big and tall, petite maternity hoặc regular)	MODEL_TRANSLATED	
+6d3_sense:fa8a3facd7a6213c	bảng liệt kê các nhóm kích cỡ chuẩn (tập giá trị chuẩn phân loại nhóm kích cỡ cho nhiều ngành hàng)	MODEL_TRANSLATED	
+6d3_sense:24c5ece116099c86	bộ đặc tả chi tiết kích cỡ sản phẩm (thông số gồm mã kích cỡ, hệ đo lường, nhóm cỡ và số đo cơ thể gợi ý cho người dùng)	MODEL_TRANSLATED	
+6d3_sense:5fa2ea3f5fd60bb4	hệ thống đo kích cỡ sản phẩm (chuẩn quy đổi kích thước theo tiêu chuẩn GS1, ISO-EN13402, mã quốc gia US/JP hoặc hệ mét/Anh)	MODEL_TRANSLATED	
+6d3_sense:5bee2b754c80baf2	bảng liệt kê các hệ thống chuẩn kích cỡ (tập giá trị chuẩn như EN-13402, UK cho trang phục hoặc Imperial cho phụ kiện)	MODEL_TRANSLATED	
+6d3_sense:ec3231f3a5b5ba66	mã đơn vị lưu kho SKU (mã định danh riêng do người bán đặt cho từng biến thể sản phẩm hoặc dịch vụ)	MODEL_TRANSLATED	
+6d3_sense:5f2619e36bdd702a	Ngày thứ Bảy Ủng hộ Doanh nghiệp Nhỏ (ngày thứ Bảy sau Lễ Tạ ơn được quảng bá nhằm khuyến khích mua sắm tại cửa hàng địa phương nhỏ)	MODEL_TRANSLATED	
+6d3_sense:343cae1384ab7560	nội dung nhỏ gọn dễ xem nhanh (phù hợp để tiêu thụ hoặc lướt xem từng phần ngắn trên nền tảng số)	MODEL_TRANSLATED	
+6d3_sense:61195089892099a2	thương mại xã hội (nhánh thương mại điện tử tận dụng mạng xã hội và đóng góp cộng đồng để hỗ trợ mua bán trực tuyến)	MODEL_TRANSLATED	
+6d3_sense:c96caea4e0b0d960	lắng nghe mạng xã hội (việc theo dõi và phân tích thảo luận trên các kênh mạng xã hội để đo lường mức độ yêu thích thương hiệu)	MODEL_TRANSLATED	
+6d3_sense:2d13fa2812bfb583	mạng xã hội truyền thông tương tác (các nền tảng truyền thông trực tuyến cho phép người dùng tương tác và đăng tải nội dung với nhau)	MODEL_TRANSLATED	
+6d3_sense:e8ce35df13740db6	ra mắt thử nghiệm giới hạn (việc phát hành sản phẩm, đặc biệt là phần mềm, tới nhóm khách hàng hẹp để thu thập dữ liệu sử dụng trước khi tung rộng rãi)	MODEL_TRANSLATED	
+6d3_sense:bbab33879a98abb6	bán hàng thuyết phục mềm mỏng (kỹ thuật bán hàng nhẹ nhàng, tinh tế giúp khách tự nguyện mua mà không tạo cảm giác ép buộc)	MODEL_TRANSLATED	
+6d3_sense:53d76e684bf859e2	quảng cáo đứng riêng một trang độc lập (xuất hiện đơn độc trên trang web hoặc ấn phẩm không chung trang với quảng cáo khác)	MODEL_TRANSLATED	
+6d3_sense:19132c03a4386433	quảng cáo độc quyền toàn trang riêng biệt (hiển thị tách riêng một trang không đặt cùng mẫu quảng cáo khác)	MODEL_TRANSLATED	
+6d3_sense:dccb7b7b177f3c86	giải pháp sản phẩm hoặc phần mềm trọn bộ (sản phẩm, dịch vụ hoặc bộ công cụ tích hợp giải quyết nhu cầu doanh nghiệp)	MODEL_TRANSLATED	
+6d3_sense:364b9d54ec2f2af5	nhóm nhiều sản phẩm tương tự (mục đại diện gộp chung nhiều sản phẩm cùng chủng loại trong dữ liệu danh mục)	MODEL_TRANSLATED	
+6d3_sense:43b2a7c54c514f50	thư rác quảng cáo hàng loạt không mong muốn (email tiếp thị gửi tràn lan khi người nhận chưa đồng ý)	MODEL_TRANSLATED	
+6d3_sense:23233050a5b4e0ef	thông số kỹ thuật chi tiết của sản phẩm (đặc tả sản phẩm phân nhóm theo mục riêng thay cho thuộc tính tự do trong bán lẻ)	MODEL_TRANSLATED	
+6d3_sense:a222f571b4ddd11a	ấn phẩm bưu chính gấp nổi bật dạng pop-up (chi tiết giấy gấp bung nổi sáng tạo trong thư tiếp thị trực tiếp gửi bưu điện)	MODEL_TRANSLATED	
+6d3_sense:bece886c87ca364e	chi tiết giấy gập bung nổi trong thư quảng cáo (phần tử giấy gấp tạo hiệu ứng nổi trong ấn phẩm tiếp thị qua bưu điện)	MODEL_TRANSLATED	
+6d3_sense:14cee1cc16fee700	[Cần rà soát nguồn] Nghĩa y khoa bệnh lý ngôn ngữ (Speech Pathology) bị gắn nhầm vào lĩnh vực marketing_ecom	HUMAN_REVIEW_REQUIRED	off_domain_medical_sense
+6d3_sense:ffbced707268048b	liên kết tài trợ trả tiền theo lượt nhấp PPC (mô hình quảng cáo trực tuyến trong đó nhà quảng cáo chỉ trả tiền khi người dùng nhấp vào quảng cáo)	MODEL_TRANSLATED	
+6d3_sense:4af74e854956d4e0	hành động tài trợ chính thức hoặc tài chính (việc đứng ra bảo trợ danh nghĩa hoặc hỗ trợ kinh phí cho sự kiện, chương trình)	MODEL_TRANSLATED	
+6d3_sense:78ef4d192fa26c7c	hoạt động tài trợ trực tiếp hoặc gián tiếp (việc cá nhân hoặc tổ chức cấp vốn cho sự kiện xã hội, văn hóa, thể thao hoặc chương trình phát sóng)	MODEL_TRANSLATED	
+6d3_sense:60ddd871c94ac2ec	cửa hàng dụng cụ thể thao (cửa hàng bán lẻ trang thiết bị và dụng cụ thể thao)	MODEL_TRANSLATED	
+6d3_sense:b7b532b78676c5f0	quảng cáo truyền hình thời lượng ngắn (đoạn phim quảng cáo ngắn phát sóng trên truyền hình hoặc nền tảng video)	MODEL_TRANSLATED	
+6d3_sense:965b449e59aa81c2	mẩu quảng cáo ngắn trên truyền hình (suất phát sóng quảng cáo ngắn chen giữa các chương trình TV)	MODEL_TRANSLATED	
+6d3_sense:89c1d1e69405e340	giá bán lẻ đề xuất SRP (mức giá bán lẻ do nhà sản xuất khuyến nghị cho sản phẩm chào bán)	MODEL_TRANSLATED	
+6d3_sense:8fc9a6230e105313	biển quảng cáo tấm lớn ghép nhiều tờ (áp phích khổ lớn phủ kín toàn bộ bảng pano ngoài trời)	MODEL_TRANSLATED	
+6d3_sense:abbd1fffd72c39df	giá niêm yết trên nhãn hàng hóa (mức giá dán trực tiếp trên hoặc cạnh món hàng tại điểm bán)	MODEL_TRANSLATED	
+6d3_sense:1149dcba96fa28e3	độ gắn bó giữ chân khách hàng của sản phẩm (những đặc tính độc đáo khiến sản phẩm trở nên khó thay thế và có giá trị cao với người dùng)	MODEL_TRANSLATED	
+6d3_sense:cce7734d0d3dc41b	chỉ số mức độ níu giữ người xem quảng cáo số (thước đo nghiên cứu mức độ người xem muốn dành thêm thời gian xem kỹ quảng cáo)	MODEL_TRANSLATED	
+6d3_sense:5b8235e5157e467b	sức hút níu mắt người đọc quảng cáo in (chỉ số đo lường thời lượng người xem nán lại đọc một mẫu quảng cáo báo in)	MODEL_TRANSLATED	
+6d3_sense:bcf5a4fe83686a39	khả năng dừng ánh nhìn thu hút chú ý (chỉ số nghiên cứu đo năng lực của mẫu quảng cáo trong việc kéo sự tập trung ban đầu của độc giả)	MODEL_TRANSLATED	
+6d3_sense:226ac92dfabc0ffb	chỉ số thu hút sự chú ý ngay lập tức (thước đo năng lực gây chú ý của quảng cáo in, còn gọi là chỉ số mức độ chú ý)	MODEL_TRANSLATED	
+6d3_sense:5655eb4bfb08cb1c	cửa hàng bán lẻ hàng hóa (cơ sở kinh doanh bán hàng hóa trực tiếp cho người tiêu dùng)	MODEL_TRANSLATED	
+6d3_sense:6d1e3a5da18eab94	hoàn tiền bằng phiếu mua hàng tại cửa hàng (chính sách khách hàng nhận tín dụng mua sắm thay vì tiền mặt khi trả lại hàng)	MODEL_TRANSLATED	
+6d3_sense:4b8eeab3d020234a	người tiêu dùng nội dung phát trực tuyến thường xuyên (người dùng thường xuyên nghe, xem và tương tác với nội dung streaming trên Internet)	MODEL_TRANSLATED	
+6d3_sense:04bbe6273e95652d	đội ngũ tiếp thị trực tiếp đường phố (nhóm nhân sự tiếp thị hoạt động tại các điểm công cộng ngoài trời linh hoạt để quảng bá thương hiệu)	MODEL_TRANSLATED	
+6d3_sense:72cdc953d25103f1	giá gốc gạch ngang trước giảm giá (mức giá niêm yết cũ bị gạch bỏ để làm nổi bật giá khuyến mãi mới)	MODEL_TRANSLATED	
+6d3_sense:a7bf0a6e64b42284	thời gian cảm nhận chủ quan trong quảng cáo (cách đo khoảng thời gian dựa trên cảm xúc và hành động diễn ra trong phim quảng cáo để nghiên cứu)	MODEL_TRANSLATED	
+6d3_sense:a190e315ce642e7f	cấu phần giá thuê bao định kỳ (phần chi phí trả định kỳ nằm trong tổng cơ cấu giá của sản phẩm chào bán)	MODEL_TRANSLATED	
+6d3_sense:4fa5b9dc9e28837c	chất đáng lo ngại nằm trong sản phẩm (hóa chất hoặc thành phần thuộc danh mục kiểm soát an toàn như REACH hoặc RoHS)	MODEL_TRANSLATED	
+6d3_sense:44fea73f93b1702a	sản phẩm kế nhiệm của mẫu tiền nhiệm (trường liên kết từ phiên bản sản phẩm mới sang mẫu cũ đã ngừng sản xuất)	MODEL_TRANSLATED	
+6d3_sense:4ed3b1b06f06ee21	dải số đo cơ thể khuyến nghị chọn cỡ (khoảng số đo gợi ý trên bảng size trang phục như chiều dài ống quần hay chiều cao phù hợp)	MODEL_TRANSLATED	
+6d3_sense:a66d96ea32a1d44b	định dạng quảng cáo trực tuyến tương tác Superstitial (chuẩn quảng cáo động có tính tương tác do Unicast phát triển)	MODEL_TRANSLATED	
+6d3_sense:4bd8e970d7af524b	quảng cáo đa phương tiện tương tác chuẩn Superstitial (mẫu quảng cáo trực tuyến sinh động chạy theo tiêu chuẩn độc quyền của Unicast)	MODEL_TRANSLATED	
+6d3_sense:09b86c05feecd333	mang tính đồng thuận quyết định chung (chỉ quyết định mua sắm hoặc chiến lược được đưa ra chung thay vì từng cá nhân đơn lẻ)	MODEL_TRANSLATED	
+6d3_sense:80e818c9ac3c0f2d	ảnh chụp sản phẩm bày trên mặt bàn (bức ảnh quảng cáo chụp đồ vật hoặc món hàng đặt trên bề mặt bàn)	MODEL_TRANSLATED	
+6d3_sense:b822e5efbfed89d6	ảnh chụp quảng cáo sản phẩm đặt trên bàn (ảnh thương mại dàn dựng sản phẩm trên mặt bàn để giới thiệu công năng và hình dáng)	MODEL_TRANSLATED	
+6d3_sense:c04ddd8d69804d3e	bảng quảng cáo mini đặt bàn hoặc gắn kệ (thẻ trưng bày thông điệp khuyến mãi đặt tại bàn hoặc kẹp trên kệ bán lẻ)	MODEL_TRANSLATED	
+6d3_sense:a143e0ef557bb8b2	nhóm khách hàng mục tiêu (tập khách hàng chính mà chiến dịch quảng cáo hướng tới thuyết phục)	MODEL_TRANSLATED	
+6d3_sense:8cb991f488d86c56	tiếp thị nhắm đúng nhóm khách hàng mục tiêu (chiến lược ghép khớp đúng phân khúc khách hàng với danh mục sản phẩm doanh nghiệp)	MODEL_TRANSLATED	
+6d3_sense:9814bedba2615666	sản phẩm hoặc hệ điều hành đích áp dụng (nền tảng hay sản phẩm mục tiêu mà phần mềm hoặc mã ưu đãi tương thích)	MODEL_TRANSLATED	
+6d3_sense:2bfcc14cef976ffd	khả năng nhắm chọn phân khúc thị trường mục tiêu (mức độ sẵn sàng tùy biến chiến dịch để hướng trúng nhóm khách hàng cụ thể)	MODEL_TRANSLATED	
+6d3_sense:f2b92732e07b17c9	thông tin xác nhận đặt xe taxi (dữ liệu đặt xe thực tế trong email xác nhận hoặc trang HTML xác nhận đặt chỗ)	MODEL_TRANSLATED	
+6d3_sense:43d64f89890542e4	đoạn giới thiệu nhá hàng trước chiến dịch (mẫu trích đoạn phim, nhạc hoặc câu thoại tung ra trước nhằm tạo tò mò cho chiến dịch quảng cáo chính)	MODEL_TRANSLATED	
+6d3_sense:af5135c5a8e05621	số kỳ học mở mỗi năm trong dữ liệu chương trình (số học kỳ hoặc quý đào tạo tổ chức trong một năm)	MODEL_TRANSLATED	
+6d3_sense:f5df0c9ac0756c4f	lý thuyết quản trị tiếp thị theo cầu thị trường (tập hợp biện pháp phát hiện, dự báo, kích cầu tiêu dùng để điều chỉnh sản xuất và tiếp thị)	MODEL_TRANSLATED	
+6d3_sense:4805abab9f0eaa0d	bìa ba / mặt trong của bìa sau ấn phẩm (vị trí trang quảng cáo nằm ở mặt trong bìa sau tạp chí)	MODEL_TRANSLATED	
+6d3_sense:92d05b0f39002224	trang trong bìa sau ấn phẩm (vị trí quảng cáo đắt giá nằm ở mặt trong bìa cuối báo hoặc tạp chí)	MODEL_TRANSLATED	
+6d3_sense:428edcf95160d178	màn hình thứ ba trên thiết bị di động (màn hình điện thoại thông minh dùng làm kênh truyền tải quảng cáo tiếp nối tivi và máy tính)	MODEL_TRANSLATED	
+6d3_sense:dc8d272d646ca3a6	bảng liệt kê quyền lợi hạng thành viên (tập hợp các ưu đãi có thể áp dụng trong chương trình khách hàng thân thiết)	MODEL_TRANSLATED	
+6d3_sense:031435139314ae99	quyền lợi tích điểm thành viên thân thiết (ưu đãi của hạng thẻ cho phép khách hàng tích lũy điểm thưởng khi mua sắm)	MODEL_TRANSLATED	
+6d3_sense:f90d4edc3cad2c90	quyền lợi mức giá ưu đãi riêng cho hội viên (ưu đãi của hạng thẻ chỉ áp dụng mức giá đặc biệt cho thành viên đăng ký)	MODEL_TRANSLATED	
+6d3_sense:66464159cd88f697	quyền lợi đổi trả hàng ưu đãi cho hội viên (ưu đãi dành riêng cho thành viên như miễn phí hoàn trả không giới hạn)	MODEL_TRANSLATED	
+6d3_sense:9bbc0bd62101e601	quyền lợi cước hoặc tốc độ giao hàng cho hội viên (ưu đãi hạng thẻ về miễn phí vận chuyển hoặc giao nhanh 1 ngày)	MODEL_TRANSLATED	
+6d3_sense:d4c488f28c53ed66	tiếp thị đúng thời điểm vàng (chiến lược lựa chọn thời điểm tung sản phẩm hoặc quảng cáo tiếp cận người tiêu dùng đúng lúc)	MODEL_TRANSLATED	
+6d3_sense:e09f9212926618df	thời gian đưa sản phẩm ra thị trường (khoảng thời gian từ lúc hình thành ý tưởng sản phẩm đến khi chính thức mở bán)	MODEL_TRANSLATED	
+6d3_sense:45d30659ac4ed3c4	thuộc về tốc độ đưa sản phẩm ra thị trường (liên quan đến khoảng thời gian từ khâu thai nghén sản phẩm tới khi sẵn sàng bán ra)	MODEL_TRANSLATED	
+6d3_sense:a06b314add1a57cf	mức độ nhận biết thương hiệu đầu tiên trong tâm trí (chỉ số người tiêu dùng tự nhiên gọi tên thương hiệu đầu tiên khi nhớ lại quảng cáo ngành hàng trong 30 ngày qua)	MODEL_TRANSLATED	
+6d3_sense:b2aff34f893d3739	tổng số tiền đến hạn phải thanh toán (tổng giá trị hóa đơn khách hàng cần thanh toán)	MODEL_TRANSLATED	
+6d3_sense:db6de4df752f4463	tổng giá thanh toán bao gồm thuế và phí vận chuyển (tổng chi phí cho vé, đặt chỗ hoặc đơn hàng đã tính đủ thuế phí liên quan)	MODEL_TRANSLATED	
+6d3_sense:458f7dc4190c51dc	đường dẫn theo dõi vận đơn giao hàng (URL tra cứu trạng thái chuyển phát bưu kiện thương mại điện tử)	MODEL_TRANSLATED	
+6d3_sense:498cd14764df0ca8	hành vi trao đổi thương mại hàng hóa lấy tiền (giao dịch một bên trao đổi sản phẩm hoặc dịch vụ với đối tác để nhận thanh toán một lần hoặc định kỳ)	MODEL_TRANSLATED	
+6d3_sense:73254e63e546e35c	dấu ấn đặc trưng thương hiệu (đặc điểm riêng biệt giúp phân biệt thương hiệu hoặc sản phẩm của một chủ thể)	MODEL_TRANSLATED	
+6d3_sense:1c258297203676a9	thông tin xác nhận đặt vé tàu hỏa (dữ liệu đặt chỗ tàu thực tế dùng trong email xác nhận hoặc trang xác nhận vé)	MODEL_TRANSLATED	
+6d3_sense:96d106583304a756	lợi ích tâm lý khi mua được món hời (giá trị cảm nhận của khách hàng từ mức chênh lệch giữa giá thực trả và giá tham chiếu kỳ vọng)	MODEL_TRANSLATED	
+6d3_sense:644c38b99d457399	thời gian vận chuyển từ lúc gửi tới khi nhận hàng (khoảng thời gian tiêu chuẩn kể từ khi xuất kho đến khi hàng tới tay người mua)	MODEL_TRANSLATED	
+6d3_sense:28d3c9243944367b	nhãn đối chiếu cấu hình thời gian giao hàng (mã nhãn ghép chi tiết giao hàng với biểu thời gian giao hàng trong thương mại điện tử)	MODEL_TRANSLATED	
+6d3_sense:a5651585ab14d0d5	đang thịnh hành / lên xu hướng (nội dung hoặc sản phẩm đang thu hút sự chú ý và lan tỏa mạnh trên thị trường số)	MODEL_TRANSLATED	
+6d3_sense:862c0d7e5e2c3478	lan tỏa từ tầng lớp trên xuống dưới (mô hình tiếp nhận sản phẩm mới truyền dần từ nhóm thu nhập cao xuống đại chúng)	MODEL_TRANSLATED	
+6d3_sense:78f5ea0b77ca5a51	[Cần rà soát nguồn] Địa danh địa lý Thổ Nhĩ Kỳ (Turkish Riviera) bị gắn nhầm vào lĩnh vực digital_marketing	HUMAN_REVIEW_REQUIRED	off_domain_geography_proper_noun
+6d3_sense:97fde613b7846ae8	thời gian hoàn thành quy trình hoặc xử lý đơn (lượng thời gian cần thiết để hoàn tất một yêu cầu dịch vụ hoặc chiến dịch)	MODEL_TRANSLATED	
+6d3_sense:5f6548a20cda2a52	mùa phát sóng chương trình truyền hình trực tuyến (phân loại mùa nội dung TV phát sóng và phân phối online trên nền tảng thương mại)	MODEL_TRANSLATED	
+6d3_sense:f2e31e82b02eef12	loạt phim truyền hình phát trực tuyến và truyền thống (chuỗi tác phẩm truyền hình phân phối qua phát sóng và thương mại số)	MODEL_TRANSLATED	
+6d3_sense:4c0d4a5a0f61348a	cụm thông số loại hình và số lượng hàng trong gói combo (dữ liệu cấu trúc mô tả số lượng, đơn vị và mục đích giao dịch của sản phẩm bán kèm)	MODEL_TRANSLATED	
+6d3_sense:dc30d3ea6bf9a0f4	chủng loại hàng hóa tham chiếu trong gói bán (sản phẩm cụ thể được mô tả trong cụm cấu trúc số lượng và loại hàng)	MODEL_TRANSLATED	
+6d3_sense:1b13c82f7e819c53	mô hình trang trại tự hái trả tiền (thuộc mô hình bán lẻ nông sản cho phép khách trực tiếp thu hoạch sản phẩm muốn mua)	MODEL_TRANSLATED	
+6d3_sense:3dc16bee12af8d51	nông trại cho khách tự hái nông sản mua mang về (cơ sở kinh doanh bán lẻ nông sản theo mô hình tự thu hoạch)	MODEL_TRANSLATED	
+6d3_sense:0f13eb0bedca9e4a	nhận biết thương hiệu không cần gợi ý (trong nghiên cứu quảng cáo, việc người tiêu dùng tự nhớ ra thương hiệu mà không cần nhắc tên)	MODEL_TRANSLATED	
+6d3_sense:eedd00bb8cc2a02e	đơn giá theo đơn vị chuẩn (giá tính trên một đơn vị khối lượng hoặc thể tích chuẩn như giá mỗi ki-lô-gam)	MODEL_TRANSLATED	
+6d3_sense:3a5ea82881f6fed8	đặc tả đơn giá chào bán (mức giá do cá nhân hoặc tổ chức đưa ra cho một chào bán cụ thể)	MODEL_TRANSLATED	
+6d3_sense:2da52373da43311a	chính sách niêm yết theo đơn giá chuẩn (việc áp dụng và hiển thị giá tính theo đơn vị đo chuẩn cho hàng hóa)	MODEL_TRANSLATED	
+6d3_sense:e9305e75f129c6c9	dịch vụ phổ cập thiết yếu giá phải chăng (dịch vụ tối thiểu đạt chất lượng quy định cung cấp cho mọi người tiêu dùng trong Liên minh)	MODEL_TRANSLATED	
+6d3_sense:522e49ea187f343d	quảng cáo điện tử gửi khi chưa có sự đồng ý (tin nhắn tiếp thị trực tiếp gửi qua phương tiện điện tử mà người nhận không yêu cầu)	MODEL_TRANSLATED	
+6d3_sense:eaba94da4ce13220	tuyến trên trong tiếp thị đa cấp (thành viên đã tuyển dụng tuyến dưới và hưởng hoa hồng từ doanh thu của họ)	MODEL_TRANSLATED	
+6d3_sense:21d97ed2573fd90a	hội nghị giới thiệu mùa quảng cáo mới với báo chí và nhãn hàng (buổi họp mặt lãnh đạo đài truyền hình đánh dấu mở bán quảng cáo mùa mới)	MODEL_TRANSLATED	
+6d3_sense:e81bb2ecb5efaeed	hội nghị mở bán ngân sách quảng cáo mùa mới upfront (cuộc gặp giữa lãnh đạo mạng truyền thông, báo chí và nhà quảng cáo lớn)	MODEL_TRANSLATED	
+6d3_sense:c3ac3d22fee46396	phiên bản nâng cấp cao hơn (có năng lực mạnh hơn hoặc số hiệu phiên bản mới hơn)	MODEL_TRANSLATED	
+6d3_sense:a1767d8def6f5604	thông tin hướng dẫn sử dụng và cấp phép tác phẩm (thuộc tính Schema.org chỉ dẫn quy tắc trích dẫn, liên kết và điều khoản mua bản quyền)	MODEL_TRANSLATED	
+6d3_sense:feb16903d920a0f6	chương trình thưởng khách hàng giới thiệu người dùng mới (khuyến mãi tặng thưởng thêm cho khách hàng giới thiệu thành công khách mới)	MODEL_TRANSLATED	
+6d3_sense:e813755ab5f46a94	chiến dịch khuyến khích người dùng kéo thêm người dùng (ưu đãi tặng quà cho khách cũ khi giới thiệu bạn bè tham gia mua sắm)	MODEL_TRANSLATED	
+6d3_sense:13dd3d30e886602d	hạng thành viên được áp dụng ưu đãi (các cấp bậc hội viên hợp lệ với chào bán, mức giá, vận chuyển hoặc chính sách đổi trả)	MODEL_TRANSLATED	
+6d3_sense:02bdbbd6fdb782db	ngày hết hiệu lực áp dụng (mốc thời gian mà sau đó ưu đãi, kỳ lương hoặc khung giờ không còn hiệu lực)	MODEL_TRANSLATED	
+6d3_sense:07bbaf8961896ec5	trạng thái đã bao gồm thuế giá trị gia tăng VAT (xác định mức giá niêm yết đã gồm thuế GTGT hay chưa)	MODEL_TRANSLATED	
+6d3_sense:8214f5b07da15a19	thuộc tính phân biệt biến thể sản phẩm (chỉ tiêu như kích cỡ, màu sắc tạo nên các phiên bản khác nhau trong nhóm sản phẩm)	MODEL_TRANSLATED	
+6d3_sense:841dc66fd5b58438	chế độ ăn thuần chay (chế độ ăn loại bỏ hoàn toàn các sản phẩm có nguồn gốc từ động vật trong phân loại thực phẩm)	MODEL_TRANSLATED	
+6d3_sense:533c08405024f432	mục đích sử dụng đặc biệt trước đây của xe rao bán (thông tin luật buộc công bố khi bán xe từng dùng làm xe thuê, tập lái hoặc taxi)	MODEL_TRANSLATED	
+6d3_sense:1f143ca17b296899	nhà cung cấp / bên bán hàng (thuật ngữ cũ tương đương với bên bán seller trong thương mại điện tử)	MODEL_TRANSLATED	
+6d3_sense:83dd17fd74ff4b35	thuộc thị trường ngách chuyên biệt theo ngành dọc (liên quan đến thị trường tập trung vào một ngành hàng cụ thể)	MODEL_TRANSLATED	
+6d3_sense:71cf7cab0e61d807	thị trường theo ngành dọc chuyên biệt (thị trường gồm các doanh nghiệp và khách hàng cùng chia sẻ nhu cầu chuyên môn đặc thù)	MODEL_TRANSLATED	
+6d3_sense:a4d5e5d98876b38a	chuyên biệt hóa theo thị trường ngành dọc (tùy chỉnh sản phẩm và chiến lược tiếp thị phù hợp với một thị trường ngách chuyên ngành)	MODEL_TRANSLATED	
+6d3_sense:2876c4b2127c24e2	lan truyền chóng mặt theo hiệu ứng truyền miệng (nội dung lan tỏa nhanh tự nhiên với ít can thiệp nhằm tạo tiếng vang và chú ý)	MODEL_TRANSLATED	
+6d3_sense:3bca3cb3e7a5fb27	nội dung lan truyền mạnh trên mạng (video, hình ảnh hoặc văn bản phát tán rộng rãi qua truyền miệng trực tuyến cho mục đích tiếp thị hoặc giải trí)	MODEL_TRANSLATED	
+6d3_sense:017bee02725c8414	tiếp thị lan truyền (kỹ thuật tiếp thị tái tạo hiệu ứng truyền miệng trên Internet hoặc email để khuếch tán thông điệp thương hiệu)	MODEL_TRANSLATED	
+6d3_sense:3a11092379f40243	tính chất dễ lan truyền (mức độ và xu hướng nội dung tự nhân rộng nhanh qua chia sẻ truyền miệng hoặc meme)	MODEL_TRANSLATED	
+6d3_sense:298168f3a95c69f1	trải nghiệm tiêu dùng ảo từ quảng cáo (những ký ức giả lập được hình thành trong tâm trí khách hàng nhờ quảng cáo trải nghiệm)	MODEL_TRANSLATED	
+6d3_sense:277ccc1d4a816bfb	cảm nhận tiêu dùng giả lập qua quảng cáo trải nghiệm (ký ức nhân tạo do quảng cáo giàu tính trải nghiệm gợi lên cho người xem)	MODEL_TRANSLATED	
+6d3_sense:125ec3c1f8a0496f	bản sao chứng từ xác nhận đã đăng quảng cáo (bản mẫu ấn phẩm chứa quảng cáo đã phát hành do agency gửi cho khách hàng đối soát)	MODEL_TRANSLATED	
+6d3_sense:0e7fb03eb8a6a31a	bằng chứng đăng tải quảng cáo gửi khách hàng (bản sao ấn phẩm thực tế chứng minh quảng cáo đã được xuất bản đúng hợp đồng)	MODEL_TRANSLATED	
+6d3_sense:c056bb6b5894fec2	cam kết bảo hành đi kèm chào bán (các điều khoản bảo hành sản phẩm bao gồm trong gói chào hàng)	MODEL_TRANSLATED	
+6d3_sense:e898f70f974241ec	cam kết bảo hành miễn phí theo thời hạn và phạm vi (cấu trúc dữ liệu mô tả thời gian và phạm vi sửa chữa miễn phí khi sản phẩm lỗi)	MODEL_TRANSLATED	
+6d3_sense:9093871225a54a64	nội dung cam kết bảo hành sản phẩm (các điều khoản bảo đảm sửa chữa hoặc đổi trả nằm trong chào bán thương mại)	MODEL_TRANSLATED	
+6d3_sense:4a430c49e6dddf66	phạm vi dịch vụ bảo hành sản phẩm (các hạng mục sửa chữa miễn phí như công thợ, linh kiện mang tới nơi hoặc đến lấy tận nhà)	MODEL_TRANSLATED	
+6d3_sense:9de1015309b76790	bảng liệt kê loại số đo trang phục thiết bị đeo (tập các kiểu kích thước chuẩn dùng đo sản phẩm may mặc)	MODEL_TRANSLATED	
+6d3_sense:490aeb24cfff8e42	bảng liệt kê nhóm kích cỡ trang phục (tập các phân nhóm size chuẩn dành cho sản phẩm may mặc bán trực tuyến)	MODEL_TRANSLATED	
+6d3_sense:3d472f07d5732912	bảng liệt kê hệ đo kích cỡ riêng cho trang phục (tập chuẩn quy đổi size áp dụng riêng cho quần áo và phụ kiện đeo)	MODEL_TRANSLATED	
+6d3_sense:5724c96ce7e8d82d	bọ theo dõi web dạng ảnh siêu nhỏ trong suốt (ảnh 1x1 điểm ảnh nhúng vào trang web hoặc email để đếm lượt xem và theo dõi thời điểm mở thư)	MODEL_TRANSLATED	
+6d3_sense:2ff525caa5cf6d45	trình thu thập dữ liệu web (phần mềm tự động quét và lập chỉ mục nội dung trang web cho công cụ tìm kiếm)	MODEL_TRANSLATED	
+6d3_sense:6f0e4072912c8f9d	trọng lượng sản phẩm hoặc người dùng (thông số khối lượng dùng trong đặc tả sản phẩm thương mại điện tử)	MODEL_TRANSLATED	
+6d3_sense:1c7970f2a6f535be	tỷ lệ phần trăm phụ phí tính theo trọng lượng (hệ số phần trăm nhân với trọng lượng vận chuyển để cộng thêm vào cước đơn hàng)	MODEL_TRANSLATED	
+6d3_sense:56e33a99333f55ca	khách hàng cá voi chi tiêu cực lớn (người tiêu dùng sẵn sàng bỏ ra khoản tiền rất lớn cho sản phẩm được tiếp thị tới họ)	MODEL_TRANSLATED	
+6d3_sense:17346f2dba75a716	thương hiệu thắng đua Chủ nhật bán chạy ngày Thứ hai (quy luật thương hiệu xe đạt thành tích cao trên đường đua sẽ thu hút mạnh khách mua bán lẻ)	MODEL_TRANSLATED	
+6d3_sense:d81f4bb0243acb8a	hiệu ứng thành tích sự kiện cuối tuần thúc đẩy doanh số bán lẻ (thiết bị thi đấu nổi bật trong sự kiện đông người xem cuối tuần sẽ bán chạy sau đó)	MODEL_TRANSLATED	
+6d3_sense:98f5850e2e556793	quy tắc cấm giả danh bác sĩ trong quảng cáo (quy định cấm dùng diễn viên mặc áo blouse y tế để gây hiểu nhầm về công dụng chữa bệnh của sản phẩm)	MODEL_TRANSLATED	
+6d3_sense:50bb02c0d66d21f5	[Cần rà soát nguồn] Nghĩa phổ thông ("người tốt, anh hùng") của từ "white hat" bị gắn nhầm vào lĩnh vực SEO thay vì kỹ thuật SEO mũ trắng	HUMAN_REVIEW_REQUIRED	off_domain_generic_sense
+6d3_sense:78e0557ae84ae320	sản phẩm nhãn trắng gia công gắn thương hiệu riêng (hàng hóa sản xuất đại trà rồi dán nhãn và nhận diện thương hiệu của nhà bán lẻ)	MODEL_TRANSLATED	
+6d3_sense:f0ebc6db0704963f	sách trắng chuyên sâu kết hợp tiếp thị nội dung (tài liệu nghiên cứu cung cấp tri thức chuyên ngành giúp giáo dục người đọc đồng thời quảng bá giải pháp)	MODEL_TRANSLATED	
+6d3_sense:aa3095dec4b6c7be	tuần thấp điểm vắng khách du lịch (tuần có nhu cầu tiêu dùng thấp do rơi vào mùa thấp điểm nghỉ lễ, đặc biệt trong kinh doanh kỳ nghỉ chia sẻ)	MODEL_TRANSLATED	
+6d3_sense:a38150d192dfb73f	trung tâm giao dịch bán buôn tập trung (chợ đầu mối tập trung giúp tinh giản kênh phân phối bằng cách giảm khâu trung gian giữa nhà sản xuất và người mua)	MODEL_TRANSLATED	
+6d3_sense:bce7ab01a8806ba0	thẻ quảng cáo lắc lư gắn tầm mắt (mẫu quảng cáo nhỏ gắn bằng tay đàn hồi khiến thông điệp rung nhẹ ngang tầm mắt tại cửa hàng)	MODEL_TRANSLATED	
+6d3_sense:db820a67ffdd0727	biển quảng cáo nhô ngang tầm mắt wobbler (tấm biển quảng cáo nhỏ gắn trên giá đỡ mềm nổi bật tại kệ bán hàng)	MODEL_TRANSLATED	
+6d3_sense:c8da359d9448dede	biểu trưng chữ viết chuẩn hóa của thương hiệu wordmark (logotype thiết kế tên doanh nghiệp hoặc sản phẩm bằng kiểu chữ và đồ họa đặc trưng)	MODEL_TRANSLATED	
+6d3_sense:ba14dda5a3bedeb7	khối hiển thị quảng cáo trên trang web (vùng bố cục trang web dành riêng để chèn nội dung quảng cáo trực tuyến)	MODEL_TRANSLATED	

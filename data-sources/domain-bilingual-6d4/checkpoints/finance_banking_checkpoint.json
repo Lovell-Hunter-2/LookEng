@@ -1,26 +1,25 @@
 {
   "domainId": "finance_banking",
-  "updatedAt": "2026-12-05T16:01:21Z",
-  "lastBatchCompleted": 24,
+  "updatedAt": "2026-12-06T10:01:12Z",
+  "batchSize": 450,
+  "lastBatchCompleted": 8,
   "entriesProcessed": 2777,
   "sensesProcessed": 3459,
   "statusCounts": {
-    "MODEL_TRANSLATED": 332,
+    "MODEL_TRANSLATED": 2808,
     "SOURCE_VERIFIED": 552,
-    "HUMAN_REVIEW_REQUIRED": 12,
-    "PENDING": 2563
+    "HUMAN_REVIEW_REQUIRED": 99
   },
   "sourceCounts": {
-    "llm_context_translation": 320,
+    "llm_context_translation": 2883,
     "upstream_6d2_6d3": 208,
     "wikipedia_wikidata_verified": 171,
     "kaikki_vi_multiword_pos": 124,
     "kaikki_vi_domain_marker": 21,
     "core_definition_aligned_llm": 24,
-    "pending_translation": 2563,
     "skypedia_multiword_pos": 26,
     "core_definition_aligned_curated": 2
   },
-  "outputSha256": "852829f9da842682cd28bdab62ba0996d96b305092e8b9292f614777c7861e6f",
+  "outputSha256": "3c2ab477635cc047879f1318f872873759a61cafa0bc172093ec877379e0dbcf",
   "completed": true
 }

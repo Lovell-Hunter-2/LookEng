@@ -1,92 +1,87 @@
 {
   "schemaVersion": "lookeng-6d4-domain-progress.v1",
-  "generatedAt": "2026-12-05T16:01:24Z",
+  "generatedAt": "2026-12-06T10:01:16Z",
   "domainId": "linguistics",
-  "batchesProcessed": 23,
+  "batchSize": 450,
+  "batchesProcessed": 8,
   "entriesTotal": 2433,
   "sensesTotal": 3323,
-  "translatedTotal": 969,
-  "translationCoverageRate": 0.2916,
+  "translatedTotal": 3323,
+  "translationCoverageRate": 1.0,
   "statusCounts": {
-    "MODEL_TRANSLATED": 344,
+    "MODEL_TRANSLATED": 2651,
     "SOURCE_VERIFIED": 619,
-    "HUMAN_REVIEW_REQUIRED": 6,
-    "PENDING": 2354
+    "HUMAN_REVIEW_REQUIRED": 53
   },
   "sourceCounts": {
-    "llm_context_translation": 310,
+    "llm_context_translation": 2664,
     "kaikki_vi_multiword_pos": 13,
     "upstream_6d2_6d3": 508,
     "wikipedia_wikidata_verified": 77,
     "kaikki_vi_domain_marker": 14,
     "core_definition_aligned_curated": 6,
     "core_definition_aligned_llm": 40,
-    "pending_translation": 2354,
     "skypedia_multiword_pos": 1
   },
   "subdomainBreakdown": {
     "discourse_analysis": {
       "total": 23,
-      "MODEL_TRANSLATED": 7,
-      "PENDING": 12,
+      "MODEL_TRANSLATED": 18,
+      "HUMAN_REVIEW_REQUIRED": 1,
       "SOURCE_VERIFIED": 4
     },
     "morphology": {
       "total": 931,
-      "MODEL_TRANSLATED": 92,
+      "MODEL_TRANSLATED": 666,
       "SOURCE_VERIFIED": 234,
-      "PENDING": 604,
-      "HUMAN_REVIEW_REQUIRED": 1
+      "HUMAN_REVIEW_REQUIRED": 31
     },
     "phonetics": {
       "total": 591,
-      "MODEL_TRANSLATED": 63,
+      "MODEL_TRANSLATED": 518,
       "SOURCE_VERIFIED": 70,
-      "PENDING": 457,
-      "HUMAN_REVIEW_REQUIRED": 1
+      "HUMAN_REVIEW_REQUIRED": 3
     },
     "phonology": {
       "total": 547,
-      "MODEL_TRANSLATED": 57,
+      "MODEL_TRANSLATED": 487,
       "SOURCE_VERIFIED": 55,
-      "PENDING": 434,
-      "HUMAN_REVIEW_REQUIRED": 1
+      "HUMAN_REVIEW_REQUIRED": 5
     },
     "pragmatics": {
       "total": 26,
-      "PENDING": 25,
+      "MODEL_TRANSLATED": 25,
       "SOURCE_VERIFIED": 1
     },
     "psycholinguistics": {
       "total": 24,
-      "MODEL_TRANSLATED": 3,
+      "MODEL_TRANSLATED": 14,
       "SOURCE_VERIFIED": 8,
-      "PENDING": 13
+      "HUMAN_REVIEW_REQUIRED": 2
     },
     "semantics": {
       "total": 148,
-      "MODEL_TRANSLATED": 12,
+      "MODEL_TRANSLATED": 117,
       "SOURCE_VERIFIED": 30,
-      "PENDING": 106
+      "HUMAN_REVIEW_REQUIRED": 1
     },
     "sociolinguistics": {
       "total": 63,
-      "MODEL_TRANSLATED": 4,
-      "PENDING": 45,
-      "SOURCE_VERIFIED": 14
+      "MODEL_TRANSLATED": 47,
+      "SOURCE_VERIFIED": 14,
+      "HUMAN_REVIEW_REQUIRED": 2
     },
     "syntax": {
       "total": 970,
-      "MODEL_TRANSLATED": 106,
+      "MODEL_TRANSLATED": 759,
       "SOURCE_VERIFIED": 203,
-      "HUMAN_REVIEW_REQUIRED": 3,
-      "PENDING": 658
+      "HUMAN_REVIEW_REQUIRED": 8
     }
   },
-  "pendingBatchesExported": 16,
+  "pendingBatchesExported": 0,
   "outputArtifact": {
     "relativePath": "data-sources/domain-bilingual-6d4/translated/linguistics.jsonl",
-    "bytes": 12522296,
-    "sha256": "567728345c3520a1956bee3e9783f32762d225da67838284333450b4c139a9c5"
+    "bytes": 14118839,
+    "sha256": "bd2162243f7deeeb1ace1fc79c5ec1cae7c4ef39e0f74081c10d8d5b0e433745"
   }
 }

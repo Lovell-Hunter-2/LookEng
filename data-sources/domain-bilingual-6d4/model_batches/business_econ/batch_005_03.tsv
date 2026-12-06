@@ -1,0 +1,134 @@
+sense_id	meaningVi	translationStatus	note
+6d3_sense:b02ba3c33bfe8fd5	thuốc lá vụn cấp thấp (lá thuốc lá rời chất lượng thấp có giá trị thương mại kém hơn nhiều so với các hạng chính)	MODEL_TRANSLATED	
+6d3_sense:81ce2a2ed631a289	[Cần rà soát nguồn] Nghĩa kỹ thuật điện ("dây nối liên kết cặp công tắc ba chiều") của "traveller" bị gắn nhầm vào business_econ	HUMAN_REVIEW_REQUIRED	off_domain_electrical_sense
+6d3_sense:146b698e893d94a2	[Cần rà soát nguồn] Nghĩa công nghệ dệt sợi ("con chạy/khuyên chạy trong máy kéo sợi") của "traveller" bị gắn nhầm vào business_econ	HUMAN_REVIEW_REQUIRED	off_domain_textile_sense
+6d3_sense:6b310b1ab352ed34	đóng gói khay sỉ / hàng tray (hình thức đóng gói bán buôn hoặc bán lẻ bộ vi xử lý theo khay số lượng lớn với bao bì tối giản)	MODEL_TRANSLATED	
+6d3_sense:412134e4d9594c57	[Cần rà soát nguồn] Nghĩa kiến trúc xây dựng ("mặt bậc cầu thang") của "tread" bị gắn nhầm vào business_econ	HUMAN_REVIEW_REQUIRED	off_domain_architecture_sense
+6d3_sense:6e23f017a30cbdf0	khoản khấu trừ hao hụt tạp chất / tret (mức trừ cho người mua 4 pound trên mỗi 104 pound trọng lượng hàng sau khi đã trừ bì)	MODEL_TRANSLATED	
+6d3_sense:e71ec12d90687e45	[Cần rà soát nguồn] Nghĩa kỹ thuật hiển thị điện tử ("bộ ba điểm phốt-pho màu trên màn hình CRT") của "triad" bị gắn nhầm vào business_econ	HUMAN_REVIEW_REQUIRED	off_domain_electronics_sense
+6d3_sense:515165b471c7f734	kinh tế học nhỏ giọt (thuộc học thuyết cho rằng lợi ích tài chính dành cho giới giàu sẽ dần lan tỏa xuống người nghèo)	MODEL_TRANSLATED	
+6d3_sense:8e6255a68f3931ff	giả thuyết lan tỏa từ trên xuống (quan điểm cho rằng các chính sách có lợi cho nhóm giàu có cuối cùng sẽ mang lại lợi ích cho toàn xã hội)	MODEL_TRANSLATED	
+6d3_sense:3e098557dd9a1403	định giá kích hoạt theo chỉ số (chiến lược định giá gắn với giá trị tham chiếu cho phép mua ở mức định sẵn khi chỉ số chạm ngưỡng hợp lệ)	MODEL_TRANSLATED	
+6d3_sense:20b5a982b4e55ff8	công nhân san hàng hầm tàu (người được thuê dàn đều than hoặc hàng rời trong khoang tàu để chất đầy mà không bị dồn đống)	MODEL_TRANSLATED	
+6d3_sense:55b33e746f804a5c	thế độc quyền nhóm ba doanh nghiệp (tình trạng thị trường do ba công ty thống lĩnh cung cấp một sản phẩm hoặc dịch vụ cụ thể)	MODEL_TRANSLATED	
+6d3_sense:b828adefab58bac0	chế độ ba bên / hợp tác ba bên (hệ thống kinh tế – xã hội trong đó công đoàn, giới chủ và chính phủ cùng phối hợp hoạch định chính sách kinh tế)	MODEL_TRANSLATED	
+6d3_sense:b587dc79c95b37c3	[Cần rà soát nguồn] Nghĩa địa chất/khai mỏ ("đứt gãy hoặc gián đoạn trong địa tầng") của "trouble" bị gắn nhầm vào business_econ	HUMAN_REVIEW_REQUIRED	off_domain_mining_geology_sense
+6d3_sense:916aff8d717492b5	đáy chu kỳ kinh tế (điểm ngoặt thấp nhất hoặc cực tiểu cục bộ của một chu kỳ kinh doanh)	MODEL_TRANSLATED	
+6d3_sense:1b26f950661ddbfc	[Cần rà soát nguồn] Định nghĩa chung mơ hồ ("A channel for flow of some kind") thiếu ngữ cảnh kinh tế của "trunk"	HUMAN_REVIEW_REQUIRED	vague_generic_sense
+6d3_sense:4652a852ada949ee	[Cần rà soát nguồn] Nghĩa khai thác mỏ ("chiết tách quặng từ bùn khoáng") của "trunk" bị gắn nhầm vào business_econ	HUMAN_REVIEW_REQUIRED	off_domain_mining_sense
+6d3_sense:e7e7fd6adeb7aef3	chính sách kinh tế Trussonomics (các học thuyết và chính sách kinh tế gắn với cựu Thủ tướng Anh Liz Truss)	MODEL_TRANSLATED	
+6d3_sense:34bbc76f21e32d47	nghịch lý Tullock (nghịch lý cho thấy kẻ trục lợi chính sách có thể hối lộ để giành đặc quyền với chi phí thấp hơn nhiều giá trị đặc quyền thu được)	MODEL_TRANSLATED	
+6d3_sense:2fd4e28168a23e63	sa thải / đuổi việc (cho thôi việc hoặc gạt bỏ nhân sự khỏi một vị trí công việc hay nhiệm vụ)	MODEL_TRANSLATED	
+6d3_sense:598150011478bf3b	hủy bỏ dự án / khai tử sản phẩm (chấm dứt hoặc hủy triển khai một dự án kinh doanh hay dòng sản phẩm)	MODEL_TRANSLATED	
+6d3_sense:107b4aa8fab02dc4	thời gian quay đầu phục vụ chuyến bay (công tác chuẩn bị chất xếp hàng hóa, bảo dưỡng cho tàu bay sẵn sàng cất cánh trở lại)	MODEL_TRANSLATED	
+6d3_sense:63ce80634e0fe656	ngành công nghiệp suy tàn / hoàng hôn (ngành kinh tế đang thu hẹp dần do bị công nghệ mới thay thế hoặc thiếu hụt nguồn lực, nhu cầu)	MODEL_TRANSLATED	
+6d3_sense:360f50c62ff9841a	[Cần rà soát nguồn] Nghĩa dệt may chỉ là dạng rút gọn ("Clipping of twitter") về nút thắt sợi bị gắn nhầm vào business_econ	HUMAN_REVIEW_REQUIRED	off_domain_textile_clipping_stub
+6d3_sense:579c9156e565f161	xe đẩy hàng bán lẻ chữ U (xe đẩy hàng hẹp có tay cầm cao hai đầu hình chữ U dùng vận chuyển hàng hóa bày bán trong siêu thị)	MODEL_TRANSLATED	
+6d3_sense:d1090b2ae37b57e2	[Cần rà soát nguồn] Thuật ngữ phần cứng điện tử/CNTT ("UART - bộ thu phát bất đồng bộ vạn năng") bị gắn nhầm vào business_econ	HUMAN_REVIEW_REQUIRED	off_domain_tech_it_sense
+6d3_sense:87c2dacf5877cc72	nền tảng hóa kiểu Uber / Uber hóa (áp dụng nền tảng công nghệ di động kết nối giao dịch trực tiếp giữa người bán và người mua vào ngành truyền thống)	MODEL_TRANSLATED	
+6d3_sense:e080cbd69546503e	trò chơi tối hậu thư (thí nghiệm kinh tế học hành vi về chia sẻ tài sản nhằm chỉ ra tính phi duy lý trong quyết định kinh tế)	MODEL_TRANSLATED	
+6d3_sense:d3703e7f964aab0d	[Cần rà soát nguồn] Nghĩa hàng hải ("không chất tải dằn giữ thăng bằng tàu") của "unballasted" bị gắn nhầm vào business_econ	HUMAN_REVIEW_REQUIRED	off_domain_maritime_sense
+6d3_sense:e5fb0366c5069c7c	thiếu hụt công suất cung ứng (tình trạng nguồn cung của doanh nghiệp không đáp ứng đủ mức cầu của khách hàng)	MODEL_TRANSLATED	
+6d3_sense:87909658560cd2ed	cấp vốn thiếu hụt (cung cấp nguồn vốn hoạt động không đủ so với quy mô nhu cầu của doanh nghiệp)	MODEL_TRANSLATED	
+6d3_sense:99bed4dbaf558ab0	tiêu dùng dưới mức cần thiết (mức độ tiêu dùng xã hội không đủ lớn để duy trì ổn định tăng trưởng tài chính)	MODEL_TRANSLATED	
+6d3_sense:ab498898e454f79a	trưng bày thiếu số lượng hàng trên kệ (xếp số lượng mặt hàng lên quầy kệ bán lẻ ít hơn mức phân bổ chuẩn)	MODEL_TRANSLATED	
+6d3_sense:2d03ecfda0c78073	trưng bày thiếu số lượng hàng trên kệ (xếp số lượng mặt hàng lên quầy kệ bán lẻ ít hơn mức phân bổ chuẩn)	MODEL_TRANSLATED	
+6d3_sense:1cbdfd256bf30d12	kinh tế ngầm (khu vực kinh tế dựa trên lao động chui hoặc hoạt động phi pháp không được ghi nhận trong thống kê quốc gia)	MODEL_TRANSLATED	
+6d3_sense:ca34724f71645c5e	[Cần rà soát nguồn] Nghĩa khai khoáng/địa chất ("nghiêng lệch khỏi phương thẳng đứng của mạch quặng") của "underlay" bị gắn nhầm vào business_econ	HUMAN_REVIEW_REQUIRED	off_domain_mining_geology_sense
+6d3_sense:6460cfb667bc1783	chọn lựa ghép cặp dưới chuẩn tối ưu (thực hành chấp nhận vị trí thấp hơn mức tốt nhất sẵn có trong cơ chế phân bổ thị trường hay tuyển sinh)	MODEL_TRANSLATED	
+6d3_sense:2f228fd0959cce14	chuyển thuế chưa toàn phần vào giá (tăng giá bán cho người tiêu dùng thấp hơn mức tăng chi phí gốc phát sinh do tăng thuế)	MODEL_TRANSLATED	
+6d3_sense:5373712ff29c7253	tỷ lệ thất nghiệp (tỷ lệ phần trăm người trong lực lượng lao động hiện không có việc làm nhưng sẵn sàng làm việc và tích cực tìm việc)	MODEL_TRANSLATED	
+6d3_sense:e8f8146b85c464ad	công ty kỳ lân / nhân tố hiếm có (tổ chức, doanh nghiệp hoặc nhân vật đặc biệt hiếm gặp trên thị trường)	MODEL_TRANSLATED	
+6d3_sense:fa1ffcfdf1f8a570	quá cảnh hải quan Liên minh châu Âu (thủ tục quá cảnh hàng hóa hải quan áp dụng trong phạm vi Liên minh châu Âu)	MODEL_TRANSLATED	
+6d3_sense:8b2c7a3406e0fc91	phần chênh lệch lương công đoàn (mức thu nhập trả thêm có được nhờ tham gia tổ chức công đoàn lao động)	MODEL_TRANSLATED	
+6d3_sense:8edc455ce480a80c	đơn vị sản phẩm bán lẻ (một mặt hàng riêng lẻ có thể được bán tách rời từng chiếc)	MODEL_TRANSLATED	
+6d3_sense:debd468e6d232b66	kệ quầy trưng bày hàng hóa (cấu trúc giá kệ có móc treo hoặc ngăn để trưng bày sản phẩm bán tại cửa hàng)	MODEL_TRANSLATED	
+6d3_sense:e676892e63f7de65	kệ quầy trưng bày hàng hóa (cấu trúc giá kệ có móc treo hoặc ngăn để trưng bày sản phẩm bán tại cửa hàng)	MODEL_TRANSLATED	
+6d3_sense:312751cfaacb80c3	đơn vị điện năng tiêu thụ (một kilôoát giờ điện năng được ghi nhận trên công tơ đo đếm tính tiền điện)	MODEL_TRANSLATED	
+6d3_sense:d4135ed39072e9ca	không thể áp đặt trừng phạt kinh tế (có tính chất hoặc vị thế miễn nhiễm trước các biện pháp cấm vận, trừng phạt kinh tế)	MODEL_TRANSLATED	
+6d3_sense:0f4bc4cf07d87a8f	dữ kiện thực nghiệm thô (sự kiện được quan sát trực tiếp từ thực nghiệm thay vì một quy luật kinh tế đã khái quát hóa)	MODEL_TRANSLATED	
+6d3_sense:30308e19a66bc68b	[Cần rà soát nguồn] Nghĩa khai thác mỏ ("giếng thoát khí thông gió trong hầm lò") của "upcast" bị gắn nhầm vào business_econ	HUMAN_REVIEW_REQUIRED	off_domain_mining_sense
+6d3_sense:9ccf5fefdd749bcf	[Cần rà soát nguồn] Nghĩa khai thác mỏ ("luồng khí lưu thông đi lên qua giếng thông gió hầm mỏ") của "upcast" bị gắn nhầm vào business_econ	HUMAN_REVIEW_REQUIRED	off_domain_mining_sense
+6d3_sense:7d25c29061873c49	đào tạo cập nhật kỹ năng (hoạt động đào tạo bổ sung cho người lao động chưa bắt kịp tiến bộ kỹ thuật mới)	MODEL_TRANSLATED	
+6d3_sense:6d4c6034fa9511a4	phân khúc cao cấp (được thiết kế và định vị nhắm tới nhóm khách hàng có mức thu nhập cao)	MODEL_TRANSLATED	
+6d3_sense:f8657eb30b556a07	kết nối qua bộ lưu điện UPS (đấu nối thiết bị văn phòng vào hệ thống nguồn cấp điện liên tục không ngắt quãng)	MODEL_TRANSLATED	
+6d3_sense:fd859524aad3c125	[Cần rà soát nguồn] Nghĩa hàng không ("trạng thái máy bay mất cân bằng tư thế/tốc độ ngoài giới hạn thiết kế") của "upset" bị gắn nhầm vào business_econ	HUMAN_REVIEW_REQUIRED	off_domain_aviation_sense
+6d3_sense:cfeffe3861a5355e	phí dịch vụ công thu trực tiếp người dùng (khoản phí thu từ người sử dụng đối với hàng hóa hoặc dịch vụ do nhà nước cung cấp)	MODEL_TRANSLATED	
+6d3_sense:b6523a0ace5e5d32	đơn vị thỏa dụng util (đơn vị đo lường giả định biểu thị mức độ hài lòng của người tiêu dùng)	MODEL_TRANSLATED	
+6d3_sense:26c0de3a2d62cda1	đơn vị hữu dụng utile (đơn vị lý thuyết đo lường độ thỏa mãn thu được từ một giao dịch kinh tế)	MODEL_TRANSLATED	
+6d3_sense:94066008f9524a51	thuế đánh vào doanh nghiệp dịch vụ công ích (loại thuế áp lên các doanh nghiệp vận tải, viễn thông, cung cấp điện, khí đốt và nước sạch)	MODEL_TRANSLATED	
+6d3_sense:75662b8c4ce27d7a	tỷ lệ hiệu suất sử dụng công suất (tỷ lệ phần trăm công suất thiết bị hoặc hệ thống được khai thác tạo giá trị thực tế)	MODEL_TRANSLATED	
+6d3_sense:01f3046b2a02b2cb	kiểm soát sử dụng dịch vụ y tế (hoạt động rà soát việc sử dụng nguồn lực y tế tại cơ sở khám chữa bệnh nhằm kiểm soát chi phí)	MODEL_TRANSLATED	
+6d3_sense:ceecb2d6bfca6d6c	đơn vị thỏa dụng utilon (đơn vị đo lường giả định dùng để lượng hóa mức độ thỏa mãn tiêu dùng)	MODEL_TRANSLATED	
+6d3_sense:68cbd6ba211e3575	giá trị gia tăng (được bổ sung thêm tính năng hay dịch vụ nâng cao mà người mua sẵn sàng trả thêm tiền)	MODEL_TRANSLATED	
+6d3_sense:03f3b0b890adc18b	tuyên ngôn giá trị cốt lõi / value proposition (lợi ích thiết thực như lợi nhuận hay tiện ích mà sản phẩm, dịch vụ của tổ chức mang lại)	MODEL_TRANSLATED	
+6d3_sense:280c590160fcd9ab	khung bản vẽ giá trị sản phẩm (sơ đồ đối chiếu lợi ích từ sản phẩm hay dịch vụ của doanh nghiệp với nhu cầu khách hàng mục tiêu)	MODEL_TRANSLATED	
+6d3_sense:c27d456377a8f474	phần giá trị cộng thêm (yếu tố tăng thêm giá trị, lợi ích hoặc sự cải tiến cho sản phẩm và dịch vụ)	MODEL_TRANSLATED	
+6d3_sense:5ecc56495ef7655f	[Cần rà soát nguồn] Nghĩa khai thác mỏ ("xẻng đãi rửa quặng") của "van" bị gắn nhầm vào business_econ	HUMAN_REVIEW_REQUIRED	off_domain_mining_sense
+6d3_sense:f4934ecc0b7cc9a9	[Cần rà soát nguồn] Nghĩa khai thác mỏ ("rửa tuyển mẫu quặng bằng xẻng") của "van" bị gắn nhầm vào business_econ	HUMAN_REVIEW_REQUIRED	off_domain_mining_sense
+6d3_sense:90de86c4d9f8e303	[Cần rà soát nguồn] Nghĩa triết học chính trị ("chủ nghĩa vô chính phủ thuần chay bảo vệ quyền động vật") của "veganarchism" bị gắn nhầm vào business_econ	HUMAN_REVIEW_REQUIRED	off_domain_politics_sense
+6d3_sense:b6cea9f9597c7d58	vốn đầu tư mạo hiểm (nguồn vốn rót vào doanh nghiệp đổi mới sáng tạo có tiềm năng sinh lời cao song song với rủi ro thua lỗ lớn)	MODEL_TRANSLATED	
+6d3_sense:b67977a25df633c9	theo ngành dọc (thuộc về hoặc liên quan đến các thị trường ngành dọc chuyên biệt)	MODEL_TRANSLATED	
+6d3_sense:5df3b89d914a27e4	[Cần rà soát nguồn] Nghĩa toán học/logic ("gạch ngang trên ký hiệu biểu thị phép phủ định") của "vinculum" bị gắn nhầm vào business_econ	HUMAN_REVIEW_REQUIRED	off_domain_math_logic_sense
+6d3_sense:0b64dee312565f67	vòng tròn cộng hưởng tích cực (tình huống trong đó giải pháp cho một vấn đề giúp các vấn đề tiếp theo trở nên dễ giải quyết hơn)	MODEL_TRANSLATED	
+6d3_sense:c37fd3df2671938c	hàng hóa hữu hình lưu kho vận chuyển (hàng hóa vật chất đang bảo quản hoặc trung chuyển và sẵn sàng phục vụ mua bán)	MODEL_TRANSLATED	
+6d3_sense:7f70a0642cdd9b5d	đào tạo lại nghề nghiệp (hoạt động đào tạo trang bị kỹ năng và kiến thức để người lao động đảm nhận công việc mới khác trước)	MODEL_TRANSLATED	
+6d3_sense:a75a6e6f7ee29161	đào tạo nghề (các hoạt động nhằm cung cấp kỹ năng và kiến thức phục vụ việc làm trong một nghề hay nhóm nghề kinh tế)	MODEL_TRANSLATED	
+6d3_sense:204b3b1c9d7d52ac	[Cần rà soát nguồn] Nghĩa kiến trúc/xây dựng ("khoảng trống kỹ thuật giữa các sàn hoặc tường") của "void" bị gắn nhầm vào business_econ	HUMAN_REVIEW_REQUIRED	off_domain_construction_sense
+6d3_sense:0d69a83be427e5ee	khối lượng cung tiền / tổng tín dụng (tổng lượng tiền lưu thông hoặc tổng hạn mức tín dụng cấp trong một thị trường quốc gia hay toàn cầu)	MODEL_TRANSLATED	
+6d3_sense:13166a9b255d4656	[Cần rà soát nguồn] Nghĩa kết cấu xây dựng ("tấm sàn bê tông ô cờ") của "waffle" bị gắn nhầm vào business_econ	HUMAN_REVIEW_REQUIRED	off_domain_construction_sense
+6d3_sense:1b6b25cb636ad71a	[Cần rà soát nguồn] Nghĩa dệt may ("loại vải dệt hoa văn tổ ong") của "waffle" bị gắn nhầm vào business_econ	HUMAN_REVIEW_REQUIRED	off_domain_textile_sense
+6d3_sense:1f399ed72a83a640	[Cần rà soát nguồn] Nghĩa hàng không/giao thông ("di chuyển chậm chạp không vội vã của tàu bay/xe") của "waffle" bị gắn nhầm vào business_econ	HUMAN_REVIEW_REQUIRED	off_domain_transport_sense
+6d3_sense:9e9ae28452fbe10b	hiện tượng trôi dạt tiền lương (xu hướng tiền lương thực tế tăng nhanh hơn mức điều chỉnh khuyến nghị định kỳ của chính phủ)	MODEL_TRANSLATED	
+6d3_sense:fa2e5b13d4045251	người lao động hưởng lương (người làm việc cho đơn vị sử dụng lao động công hoặc tư để nhận tiền công, tiền lương và phúc lợi)	MODEL_TRANSLATED	
+6d3_sense:5ba7e4f4bfec370f	phần bù chênh lệch tiền lương (mức tiền lương bình quân của một nhóm lao động cao hơn so với mặt bằng chung toàn dân số)	MODEL_TRANSLATED	
+6d3_sense:cd716974a71702aa	tỷ trọng tiền lương trong thu nhập (phần thu nhập quốc dân hoặc thu nhập ngành kinh tế được phân bổ để trả lương cho lao động)	MODEL_TRANSLATED	
+6d3_sense:fa1833adb4008b9d	mức trần trợ cấp theo lương (giới hạn mức trợ cấp thất nghiệp nhà nước nhằm không vượt quá thu nhập kỳ vọng khi có việc làm)	MODEL_TRANSLATED	
+6d3_sense:55af3d720a3ae7c3	học thuyết quỹ lương (lý thuyết kinh tế cổ điển cho rằng tổng quỹ vốn trả lương tại mỗi thời điểm là cố định nên lương bình quân phụ thuộc số lao động)	MODEL_TRANSLATED	
+6d3_sense:db77bf19bbc5549d	lạm phát do lương đẩy (tình trạng tiền lương tăng cao kéo theo chi phí sản xuất và giá bán hàng hóa tăng theo)	MODEL_TRANSLATED	
+6d3_sense:482956190454b75f	[Cần rà soát nguồn] Nghĩa hàng không ("luồng khí nhiễu động phía sau máy bay") của "wake" bị gắn nhầm vào business_econ	HUMAN_REVIEW_REQUIRED	off_domain_aviation_sense
+6d3_sense:73d8ecea899ac51f	[Cần rà soát nguồn] Nghĩa hàng không ("điều khiển cần ga trái phải luân phiên của máy bay") của "walk" bị gắn nhầm vào business_econ	HUMAN_REVIEW_REQUIRED	off_domain_aviation_sense
+6d3_sense:5f11c4e3e1178653	[Cần rà soát nguồn] Nghĩa khai thác mỏ ("vách đá bao quanh mạch quặng") của "wall" bị gắn nhầm vào business_econ	HUMAN_REVIEW_REQUIRED	off_domain_mining_sense
+6d3_sense:fb1d66af1bcbd61b	thuộc kinh tế học Walras (thuộc về hoặc liên quan đến lý thuyết cân bằng tổng quát của nhà kinh tế học Pháp thế kỷ 19 Léon Walras)	MODEL_TRANSLATED	
+6d3_sense:3b496a818015bc02	theo cơ chế dò tìm cân bằng Walras (liên quan đến quá trình điều chỉnh giá thử nghiệm nhằm đạt trạng thái cân bằng trao đổi)	MODEL_TRANSLATED	
+6d3_sense:558e07137aae5807	[Cần rà soát nguồn] Nghĩa khai thác mỏ ("hố lõm khuyết trong vỉa than") của "want" bị gắn nhầm vào business_econ	HUMAN_REVIEW_REQUIRED	off_domain_mining_sense
+6d3_sense:5404fc66b442abcd	mua gom cất kho chặn đối thủ (mua lại rồi cất giữ tài sản hay quyền khai thác chỉ để ngăn đối thủ cạnh tranh tiếp cận)	MODEL_TRANSLATED	
+6d3_sense:9ec688c947d65d48	[Cần rà soát nguồn] Nghĩa khai thác mỏ ("đãi rửa tách vàng khỏi đất đá tạp bằng dòng nước") của "wash" bị gắn nhầm vào business_econ	HUMAN_REVIEW_REQUIRED	off_domain_mining_sense
+6d3_sense:c5b4484a2884e1c5	cước vận tải đường thủy (phí dịch vụ chi trả cho việc chuyên chở hàng hóa bằng đường thủy)	MODEL_TRANSLATED	
+6d3_sense:ac05c0f4d059801e	sự bất lực có chủ đích / né trách nhiệm nơi công sở (hành vi cố tình giả vờ kém cỏi hoặc làm ẩu để né trách nhiệm và đẩy việc sang đồng nghiệp)	MODEL_TRANSLATED	
+6d3_sense:3f84aeec8b069f1f	tăng trọng lượng hàng (bổ sung khối lượng vào vật phẩm để làm hàng nặng hơn)	MODEL_TRANSLATED	
+6d3_sense:885250568c0e4c76	đã qua sử dụng nhiều / còn dấu vết hao mòn (chỉ hàng hóa đã sử dụng nhiều, mang rõ dấu tích hao mòn theo thời gian)	MODEL_TRANSLATED	
+6d3_sense:74c9723b66c6d530	đã qua sử dụng nhiều / còn dấu vết hao mòn (chỉ hàng hóa đã sử dụng nhiều, mang rõ dấu tích hao mòn theo thời gian)	MODEL_TRANSLATED	
+6d3_sense:a804cad875ea94e6	[Cần rà soát nguồn] Nghĩa kỹ thuật hàng không ("sử dụng buồng đốt tăng lực hoặc phun nước tăng lực đẩy động cơ") của "wet" bị gắn nhầm vào business_econ	HUMAN_REVIEW_REQUIRED	off_domain_aviation_sense
+6d3_sense:d5a43790c9dd5baf	khách hàng chi tiêu cực mạnh / "cá voi" (người tiêu dùng chi rất nhiều tiền cho các sản phẩm hoặc dịch vụ được tiếp thị)	MODEL_TRANSLATED	
+6d3_sense:92adf5ddf762a5e1	thị trường chính thống hợp pháp (thị trường mua bán hàng hóa và dịch vụ hợp pháp, đối lập với chợ đen và thị trường xám)	MODEL_TRANSLATED	
+6d3_sense:9dd063f5fc71181e	sách trắng / báo cáo chuyên đề doanh nghiệp (tài liệu nghiên cứu cung cấp thông tin chuyên sâu về một vấn đề nhằm giới thiệu giải pháp hay sản phẩm)	MODEL_TRANSLATED	
+6d3_sense:57b3138e2aec0fc4	sự xóa sạch nợ nần qua tuyên bố phá sản (hành động thanh lý xóa nợ cho cá nhân thông qua phán quyết phá sản của tòa án)	MODEL_TRANSLATED	
+6d3_sense:eff1570f9dff4c07	xóa nợ theo thủ tục phá sản (xóa bỏ khoản nợ cho cá nhân qua phán quyết phá sản của tòa án hoặc gạch xóa một khoản nợ)	MODEL_TRANSLATED	
+6d3_sense:64fabf1f95b83407	được xóa nợ qua phán quyết phá sản (được tòa án tuyên bố phá sản để xóa bỏ các nghĩa vụ nợ tồn đọng)	MODEL_TRANSLATED	
+6d3_sense:05e07dad97a38331	[Cần rà soát nguồn] Nghĩa xây dựng/vật liệu ("gạch bị kết tinh muối trắng bề mặt") của "whitewash" bị gắn nhầm vào business_econ	HUMAN_REVIEW_REQUIRED	off_domain_construction_sense
+6d3_sense:458e904800283c27	thị trường kẻ thắng hưởng trọn (chỉ thị trường nơi sản phẩm dẫn đầu chỉ nhỉnh hơn đối thủ một chút nhưng chiếm phần doanh thu vượt trội)	MODEL_TRANSLATED	
+6d3_sense:af3600f0b2791583	[Cần rà soát nguồn] Nghĩa thợ ống nước/cơ khí ("miết thiếc hàn nối ống chì bằng giẻ") của "wipe" bị gắn nhầm vào business_econ	HUMAN_REVIEW_REQUIRED	off_domain_construction_craft_sense
+6d3_sense:94ff34b560fe1f2a	thẻ quảng cáo gắn lơ lửng trên kệ (tấm biển quảng cáo nhỏ gắn tay đòn đàn hồi tạo hiệu ứng nổi ngang tầm mắt tại quầy bán hàng)	MODEL_TRANSLATED	
+6d3_sense:ab54f4a76e855f9c	thẻ quảng cáo gắn lơ lửng trên kệ (tấm biển quảng cáo nhỏ gắn tay đòn đàn hồi tạo hiệu ứng nổi ngang tầm mắt tại quầy bán hàng)	MODEL_TRANSLATED	
+6d3_sense:059672fa0bcaadd0	[Cần rà soát nguồn] Nghĩa khai thác mỏ ("quặng thô trước khi tuyển luyện") của "work" bị gắn nhầm vào business_econ	HUMAN_REVIEW_REQUIRED	off_domain_mining_sense
+6d3_sense:a72b65bb91b2b516	[Cần rà soát nguồn] Ghi chú hướng dẫn lập chỉ mục từ khóa Eurovoc ("Only to be used for documents of a very general nature...") thay vì định nghĩa cho "work"	HUMAN_REVIEW_REQUIRED	indexing_instruction_not_definition
+6d3_sense:8d46eb6ba41bdc15	hợp đồng lao động (hợp đồng giao kết giữa người sử dụng lao động và từng người lao động cá nhân)	MODEL_TRANSLATED	
+6d3_sense:57969fc0c652fab8	lệnh công tác / phiếu yêu cầu thực hiện (văn bản phê duyệt cho phép chi dùng nguồn lực để triển khai một nhiệm vụ)	MODEL_TRANSLATED	
+6d3_sense:19032708228fa668	điều kiện làm việc (các yếu tố vật chất, xã hội và quản lý tác động trực tiếp đến công việc của người lao động)	MODEL_TRANSLATED	
+6d3_sense:feecdb5c7b20c963	dân số đang hoạt động kinh tế (toàn bộ những người hiện có việc làm sinh lợi hoặc tự khai báo đang tìm kiếm việc làm)	MODEL_TRANSLATED	
+6d3_sense:5cc6f9b5389d3627	hợp đồng thi công xây dựng công trình (hợp đồng có đối tượng là thiết kế hoặc thi công xây lắp công trình xây dựng)	MODEL_TRANSLATED	
+6d3_sense:98402d2769043eea	luồng công việc dự án / workstrand (nhóm các hạng mục công việc có liên kết tuần tự trong một dự án)	MODEL_TRANSLATED	
+6d3_sense:42f2b2ac01c6b2d4	[Cần rà soát nguồn] Nghĩa sản xuất bia rượu ("dịch hèm nha chiết từ mạch nha") của "wort" bị gắn nhầm vào business_econ	HUMAN_REVIEW_REQUIRED	off_domain_brewing_sense
+6d3_sense:c004a5d3d018faf5	[Cần rà soát nguồn] Nghĩa nông nghiệp ("bộ phận gạt rãnh dưới lưỡi cày") của "wrest" bị gắn nhầm vào business_econ	HUMAN_REVIEW_REQUIRED	off_domain_agriculture_sense
+6d3_sense:ca17a83c3a6df60e	[Cần rà soát nguồn] Ghi chú hướng dẫn lập chỉ mục từ khóa Eurovoc ("Use for the drafting of administrative documents.") thay vì định nghĩa cho "writing skills"	HUMAN_REVIEW_REQUIRED	indexing_instruction_not_definition
+6d3_sense:df5286f7eea49b1a	phân định vai trò cơ bản / sơ đồ X-O (sự phân chia rõ ràng các vai trò và vị trí trách nhiệm cốt lõi trong một dự án)	MODEL_TRANSLATED	
+6d3_sense:accbd3d191ff35a0	[Cần rà soát nguồn] Nghĩa lâm nghiệp khai thác gỗ ("máy tời kéo gỗ chạy động cơ") của "yarder" bị gắn nhầm vào business_econ	HUMAN_REVIEW_REQUIRED	off_domain_forestry_sense
+6d3_sense:dbbe2bd83dc8f20f	[Cần rà soát nguồn] Nghĩa hàng không/hàng hải ("quay lệch quanh trục thẳng đứng") của "yaw" bị gắn nhầm vào business_econ	HUMAN_REVIEW_REQUIRED	off_domain_aviation_sense
+6d3_sense:7ec6484f50b43d21	hàng hóa giá trị lớn ít thay mới (những mặt hàng đắt tiền hiếm khi mua sắm và không thay thế định kỳ như máy móc, thiết bị bền)	MODEL_TRANSLATED	
+6d3_sense:d929dd6697ea8982	hàng hóa giá trị lớn ít thay mới (những mặt hàng đắt tiền hiếm khi mua sắm và không thay thế định kỳ như máy móc, thiết bị bền)	MODEL_TRANSLATED	
+6d3_sense:46d65d47d39459f7	[Cần rà soát nguồn] Định nghĩa nhóm chung mơ hồ ("Senses relating to a frame around the neck.") không thuộc business_econ	HUMAN_REVIEW_REQUIRED	vague_umbrella_definition
+6d3_sense:20c66c131dd5c02f	[Cần rà soát nguồn] Nghĩa đan len thủ công ("mũi vắt sợi qua kim đan - yon") bị gắn nhầm vào business_econ	HUMAN_REVIEW_REQUIRED	off_domain_textile_sense
+6d3_sense:ac523623e5b1da4e	ngưỡng giới hạn dưới bằng không (tình huống kinh tế vĩ mô khi lãi suất danh nghĩa tiến sát hoặc bằng 0%)	MODEL_TRANSLATED	
+6d3_sense:5823afe8e15a0b21	ngân sách từ gốc số không / zero-based budget (ngân sách lập mới hoàn toàn không dựa trên chi phí năm trước mà đòi hỏi giải trình mọi khoản chi)	MODEL_TRANSLATED	
+6d3_sense:6c7947e14de6cb2c	quốc gia phụ thuộc hoàn toàn viện trợ (quốc gia tồn tại hoàn toàn dựa vào nguồn viện trợ hoặc hỗ trợ kinh tế từ nước ngoài)	MODEL_TRANSLATED	

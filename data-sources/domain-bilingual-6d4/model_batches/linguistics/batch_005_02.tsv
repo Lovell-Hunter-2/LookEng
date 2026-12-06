@@ -1,0 +1,451 @@
+sense_id	meaningVi	translationStatus	note
+6d3_sense:d85bbbce09e03c9d	sự môi - răng hóa (sự biến đổi ngữ âm khiến một âm trở thành âm môi - răng)	MODEL_TRANSLATED	
+6d3_sense:1ff5ced67761dc23	cấu âm lưỡi - môi dưới (được phát âm bằng đầu lưỡi tiếp xúc với môi dưới)	MODEL_TRANSLATED	
+6d3_sense:807d4ccd91f0625b	thuộc cấu âm lưỡi - môi dưới (liên quan đến âm phát âm bằng lưỡi và môi dưới)	MODEL_TRANSLATED	
+6d3_sense:722f1e185fe85f58	phụ âm lưỡi - môi dưới (phụ âm được phát âm bằng cách đặt lưỡi tiếp xúc với môi dưới)	MODEL_TRANSLATED	
+6d3_sense:22c26418279fa7e3	đồng cấu âm môi - lưỡi gà (được phát âm đồng thời tại vị trí lưỡi gà và hai môi)	MODEL_TRANSLATED	
+6d3_sense:7f41992f60887b0e	thuộc đồng cấu âm môi - lưỡi gà (liên quan đến âm có điểm cấu âm kép tại lưỡi gà và môi)	MODEL_TRANSLATED	
+6d3_sense:7d8d8d1b780019ea	đồng cấu âm môi - ngạc mềm (được phát âm đồng thời ở ngạc mềm và hai môi)	MODEL_TRANSLATED	
+6d3_sense:9f9c4f1919627cfc	thuộc đồng cấu âm môi - ngạc mềm (chỉ âm vị có cấu âm kép tại ngạc mềm và môi)	MODEL_TRANSLATED	
+6d3_sense:bb4d1c0c4e37e062	môi - ngạc mềm hóa (trở thành hoặc làm cho một âm mang tính chất môi - ngạc mềm)	MODEL_TRANSLATED	
+6d3_sense:81676b2bf354047f	biến đổi thành âm môi - ngạc mềm (chuyển hóa hoặc tác động để âm mang đặc trưng môi - ngạc mềm)	MODEL_TRANSLATED	
+6d3_sense:a324e7dfeb7ea709	khoảng trống từ vựng (ô trống hoặc khoảng khuyết thiếu trong hệ thống từ vựng hay cấu trúc ngữ pháp của ngôn ngữ)	MODEL_TRANSLATED	
+6d3_sense:9e6297e0c88cbce2	hiện tượng âm hóa /l/ (sự biến âm thay thế âm /l/ cho các âm gần gũi khác như /r/, ví dụ đổi 'Sarah' thành 'Sally')	MODEL_TRANSLATED	
+6d3_sense:3305515d2394280b	cấu âm bằng phiến lưỡi (được phát âm nhờ phần phiến lưỡi trước)	MODEL_TRANSLATED	
+6d3_sense:90ba3fa553719602	thuộc âm phiến lưỡi (liên quan đến âm tạo ra bằng chuyển động của phiến lưỡi)	MODEL_TRANSLATED	
+6d3_sense:384e03abbe1adfc6	thuộc thanh quản / giọng kẹt thanh quản (âm tạo ra bằng cách thắt thanh quản khiến dây thanh rung chậm tạo tiếng kẹt trầm)	MODEL_TRANSLATED	
+6d3_sense:9ad29c9646057027	âm vị thanh quản hóa (âm vị được phát âm với sự co thắt thanh quản tạo âm sắc giọng kẹt tần số thấp)	MODEL_TRANSLATED	
+6d3_sense:deb6fff9912d562c	mang đặc trưng thanh quản (liên quan đến biến đổi cấu âm thanh quản tạo hiệu ứng giọng kẹt)	MODEL_TRANSLATED	
+6d3_sense:eab68d1d86276879	thanh quản hóa khi phát âm (phát âm thành âm thanh quản hoặc tạo âm nhờ tác động của thanh quản)	MODEL_TRANSLATED	
+6d3_sense:091c91e3acc830bb	biến âm bằng thắt thanh quản (biến đổi cách phát âm hay một âm thanh bằng cách co thắt thanh quản)	MODEL_TRANSLATED	
+6d3_sense:6fcc776db1f3c4ce	cấu âm theo lối thanh quản hóa (tạo âm thông qua hoạt động thắt của thanh quản trong hệ thống âm vị)	MODEL_TRANSLATED	
+6d3_sense:978c6def35c9ff01	làm mang nét thanh quản hóa (bổ sung đặc trưng co thắt thanh quản vào một âm tố hoặc âm vị)	MODEL_TRANSLATED	
+6d3_sense:a77c0fcc4dcea6c1	được thanh quản hóa / có giọng kẹt (phát âm kèm theo sự co thắt hay tác động thanh quản)	MODEL_TRANSLATED	
+6d3_sense:5c00e1745e0beed8	thuộc trạng thái thanh quản hóa (được phát âm với sự thắt thanh quản tạo âm vị giọng kẹt)	MODEL_TRANSLATED	
+6d3_sense:3223d91ea9c0d1e6	cạnh lưỡi / âm biên (chỉ phụ âm như /l/ tạo ra khi lưỡi chặn luồng hơi chính và để hơi thoát ra hai bên cạnh lưỡi)	MODEL_TRANSLATED	
+6d3_sense:f6610bc8287f2871	âm biên / phụ âm cạnh lưỡi (âm được phát âm theo cơ chế luồng hơi thoát qua cạnh lưỡi như âm /l/)	MODEL_TRANSLATED	
+6d3_sense:31d2aa427fb14484	âm xát cạnh lưỡi (phụ âm xát được phát âm bằng cách dẫn luồng khí thoát qua hai bên cạnh lưỡi)	MODEL_TRANSLATED	
+6d3_sense:47b955ee58c4ae01	cách chuyển động hướng tới lative (cách ngữ pháp trong ngôn ngữ Ural và Bắc Kavkaz chỉ hướng di chuyển tới một địa điểm)	MODEL_TRANSLATED	
+6d3_sense:6d5283f58c479ddf	nguyên âm lơi (nguyên âm được phát âm với sự căng cơ và co thắt đường thanh quản tương đối ít)	MODEL_TRANSLATED	
+6d3_sense:b4e18f0416443918	sự lơi hóa nguyên âm (quá trình một nguyên âm căng biến đổi thành nguyên âm lơi)	MODEL_TRANSLATED	
+6d3_sense:df8b953fb46182f6	chuỗi vần luật thơ Skeltonics leash (một kiểu cấu trúc vần nhịp trong thể thơ Skeltonics)	MODEL_TRANSLATED	
+6d3_sense:958f1ecbdb2378c6	đơn vị cấu trúc nhịp Skeltonics leash (cấu trúc câu vần đặc thù trong nghiên cứu thi luật học)	MODEL_TRANSLATED	
+6d3_sense:4718d66e56838037	biến thể ngôn ngữ / ngữ thể lect (một hình thái cụ thể của ngôn ngữ hoặc cụm ngôn ngữ, bao gồm ngôn ngữ hay phương ngữ)	MODEL_TRANSLATED	
+6d3_sense:9af1cfbb1e7e67ad	ở phía bên trái cụm từ (liên quan đến phần đầu hoặc phần đứng trước trong cấu trúc một cụm từ)	MODEL_TRANSLATED	
+6d3_sense:dfb8f95443674e9c	thuộc vị trí đầu / bên trái thành tố (liên quan đến phần mở đầu hoặc phần đứng trước của cụm từ hay từ phức)	MODEL_TRANSLATED	
+6d3_sense:09790f1c372bf1f8	từ vị gốc / từ điển mẫu lemma (hình thức khái niệm trừu tượng của từ đại diện cho một nghĩa trước khi hiện thực hóa thành biến thể âm và chữ)	MODEL_TRANSLATED	
+6d3_sense:06818e67cc089506	âm thở nhẹ không bật hơi (ký hiệu hay hiện tượng khởi âm êm nhẹ spiritus lenis trong tiếng Hy Lạp cổ)	MODEL_TRANSLATED	
+6d3_sense:96d421004ae0dd9f	phụ âm tắc vô thanh không bật hơi (phụ âm tắc không hữu thanh và không bật hơi như pi, kappa, tau trong tiếng Hy Lạp)	MODEL_TRANSLATED	
+6d3_sense:7e74db065ff64329	đặc trưng khởi âm êm nhẹ lene (hiện tượng thiếu bật hơi thanh môn trong âm vị học lịch sử Hy Lạp)	MODEL_TRANSLATED	
+6d3_sense:41d1331cf90e535b	sự trường âm hóa (một kiểu biến đổi ngữ âm khi một âm, đặc biệt là nguyên âm, kéo dài thời lượng hơn)	MODEL_TRANSLATED	
+6d3_sense:e450690ba8c8380a	âm yếu / lơi lenis (cấu âm tương đối nhẹ, không bật hơi và có thể hữu thanh khi đối lập với âm mạnh đồng vị trí)	MODEL_TRANSLATED	
+6d3_sense:b27c6c5258e33faa	thuộc âm yếu lenis (có cấu âm nhẹ, thường không bật hơi trong đối lập âm vị học với âm mạnh fortis)	MODEL_TRANSLATED	
+6d3_sense:d184aa514c5bec2f	nhược hóa phụ âm (khiến một phụ âm trải qua quá trình suy yếu cấu âm lenition)	MODEL_TRANSLATED	
+6d3_sense:2169d55a5e30c4a5	thanh bằng / ngang đều (có cao độ đồng đều, không lên giọng hay xuống giọng; đơn điệu)	MODEL_TRANSLATED	
+6d3_sense:5e8869f4c34bf07d	san bằng biến thể quy tắc hóa (thay thế hình thái bất quy tắc bằng hình thái phổ biến hơn để loại bỏ ngoại lệ trong hệ biến cách)	MODEL_TRANSLATED	
+6d3_sense:012bc4b985c77d57	thanh ngang / thanh bằng (thanh điệu có cao độ ổn định đồng nhất xuyên suốt cả âm tiết)	MODEL_TRANSLATED	
+6d3_sense:5d33cb25696bf0c0	hình thái từ cụ thể lex (một hình thức hoặc trường hợp xuất hiện cụ thể của từ, phân biệt với từ vị lexeme)	MODEL_TRANSLATED	
+6d3_sense:281290297bd9d229	thuộc từ vựng (liên quan đến vốn từ vựng, từ ngữ, câu hoặc hình vị của một ngôn ngữ)	MODEL_TRANSLATED	
+6d3_sense:12e69087624894f4	thuộc từ điển học (liên quan đến ngành biên soạn từ điển hay kho từ vựng của ngôn ngữ)	MODEL_TRANSLATED	
+6d3_sense:4984a7fbad87e340	thuộc thực từ (biểu thị từ mang nghĩa nội dung thực chất đối lập với hư từ chức năng)	MODEL_TRANSLATED	
+6d3_sense:ed9a91039d97cd5a	nhiệm vụ quyết định từ vựng LDT (quy trình thí nghiệm tâm lý ngôn ngữ đo tốc độ người tham gia phân biệt từ có nghĩa và chuỗi phi từ)	MODEL_TRANSLATED	
+6d3_sense:0aa2a582a32b4094	tập hợp từ vựng cùng khuôn âm (nhóm các từ cùng chia sẻ một đặc trưng âm vị học nhất định)	MODEL_TRANSLATED	
+6d3_sense:732a9630f5a8a33c	đơn vị từ vựng - ngữ nghĩa (sự kết cặp giữa một từ hay cụm từ với một nghĩa xác định của nó)	MODEL_TRANSLATED	
+6d3_sense:cb3e0e24b412fa21	được từ vựng hóa (biểu đạt một khái niệm bằng một từ độc lập riêng thay vì dùng biến tố hay từ phái sinh)	MODEL_TRANSLATED	
+6d3_sense:346919557a80477c	từ điển học / từ vựng học ứng dụng (ngành học thuật phân tích quan hệ ngữ nghĩa, kết hợp và hệ hình trong vốn từ và xây dựng lý thuyết cấu trúc từ điển)	MODEL_TRANSLATED	
+6d3_sense:5b14f34ac0463ecd	ký hiệu phiên âm âm xát cạnh lưỡi hữu thanh lezh (ký hiệu ngữ âm quốc tế ɮ)	MODEL_TRANSLATED	
+6d3_sense:2cd0c52e19ba733b	hiện tượng nối âm giữa hai từ (sự hòa nối ngữ âm giữa âm cuối từ trước và âm đầu từ liền sau cùng phương thức xảy ra)	MODEL_TRANSLATED	
+6d3_sense:ef0c4d1d8ed10118	liên kết nối âm hình thái - âm vị (sự nối tiếp hai từ liền kề tạo biến đổi tại ranh giới từ)	MODEL_TRANSLATED	
+6d3_sense:8012ddbec0a40ba2	cấp phép cấu trúc ngữ pháp (cho phép một hình thức hay kết hợp được chấp nhận đúng về mặt ngữ pháp)	MODEL_TRANSLATED	
+6d3_sense:ba5da66aa74716ce	từ nối liên kết ligature (từ liên kết xếp thành từ loại riêng, thường gặp trong các ngôn ngữ Philippines)	MODEL_TRANSLATED	
+6d3_sense:4db13584d74170e4	thuộc cách giới hạn thời điểm (liên quan đến cách ngữ pháp quy định hạn chót hoặc mốc thời gian việc gì phải hoàn tất)	MODEL_TRANSLATED	
+6d3_sense:721acd432c3b87dd	hiện tượng nhập nguyên âm đôi line-loin (sự hợp nhất hai nguyên âm đôi /aɪ/ và /ɔɪ/ ở một số phương ngữ Anh khiến 'line' và 'loin' đồng âm)	MODEL_TRANSLATED	
+6d3_sense:a1a61cdddaeec407	cấu âm lưỡi - răng (được tạo thành hoặc phát âm nhờ sự phối hợp giữa lưỡi và răng)	MODEL_TRANSLATED	
+6d3_sense:3ea3298bd2cbdf1c	thuộc âm lưỡi - răng (chỉ âm vị hình thành bởi sự kết hợp giữa lưỡi và răng)	MODEL_TRANSLATED	
+6d3_sense:b4a73ef4f68a78d1	âm tố lưỡi - răng (âm thanh lời nói phát âm nhờ sự tiếp xúc giữa lưỡi và răng)	MODEL_TRANSLATED	
+6d3_sense:ec941ad437b867b4	âm vị lưỡi - răng (đơn vị âm thanh được phát âm bằng cơ chế phối hợp lưỡi và răng)	MODEL_TRANSLATED	
+6d3_sense:38abc21e828a0e9f	thuộc lưỡi / hướng về phía lưỡi (liên quan đến lưỡi, gần lưỡi hoặc nằm ở phía hướng vào lưỡi)	MODEL_TRANSLATED	
+6d3_sense:3b809ec7827a7de2	mang nét cấu âm lưỡi (liên quan đến vị trí hoặc đặc trưng cấu âm của bộ phận lưỡi)	MODEL_TRANSLATED	
+6d3_sense:662461b973496626	thuộc cấu âm lưỡi (liên quan đến phía hay hoạt động của lưỡi trong hệ thống cấu âm)	MODEL_TRANSLATED	
+6d3_sense:a21fbcf938129305	âm lưỡi (âm thanh lời nói được cấu âm chủ yếu bằng lưỡi)	MODEL_TRANSLATED	
+6d3_sense:904291d3ad8bdab2	âm vị lưỡi (đơn vị âm thanh được tạo ra nhờ hoạt động cấu âm của lưỡi)	MODEL_TRANSLATED	
+6d3_sense:c1b4b4ad54a3743f	âm tố cấu âm lưỡi (âm lời nói phát ra với tác nhân cấu âm chính là lưỡi)	MODEL_TRANSLATED	
+6d3_sense:24d5083bce640d9b	quá trình lưỡi hóa âm (quá trình một âm thanh biến đổi trở thành âm cấu âm bằng lưỡi)	MODEL_TRANSLATED	
+6d3_sense:9c1b74d7cdc92a08	sự lưỡi hóa âm vị (biến đổi âm vị học làm âm mang đặc trưng cấu âm lưỡi)	MODEL_TRANSLATED	
+6d3_sense:d696995a296880ba	cấu âm đầu lưỡi - răng (về âm: tạo ra khi đầu lưỡi đưa ra giữa hoặc ngoài răng cửa trên và dưới)	MODEL_TRANSLATED	
+6d3_sense:1c612c56787ea15f	thuộc âm đầu lưỡi - răng (về âm vị: phát âm khi đầu lưỡi vươn ra phía răng cửa trên dưới)	MODEL_TRANSLATED	
+6d3_sense:309481abf07cc7f0	cấu âm lưỡi - mũi (về âm: được lưỡi cấu âm trong khi luồng hơi thoát qua khoang mũi)	MODEL_TRANSLATED	
+6d3_sense:740ac729dab14865	cấu âm lưỡi - ngạc cứng (về âm: được tạo ra bởi sự phối hợp giữa lưỡi và vòm ngạc)	MODEL_TRANSLATED	
+6d3_sense:2921a90e9295e38d	thuộc âm lưỡi - ngạc cứng (liên quan đến âm hình thành từ lưỡi và vòm ngạc cứng)	MODEL_TRANSLATED	
+6d3_sense:831242e965659142	cấu âm lưỡi - môi trên (được phát âm bằng cách đưa lưỡi chạm môi trên)	MODEL_TRANSLATED	
+6d3_sense:12f8332602588919	thuộc âm lưỡi - môi trên (liên quan đến âm vị cấu âm tại lưỡi và môi trên)	MODEL_TRANSLATED	
+6d3_sense:8c4297f12eb0e389	có điểm cấu âm lưỡi - môi trên (tạo âm nhờ tiếp xúc giữa lưỡi và môi trên)	MODEL_TRANSLATED	
+6d3_sense:e988038b7877506e	phụ âm lưỡi - môi trên (phụ âm được phát âm bằng lưỡi kết hợp với môi trên)	MODEL_TRANSLATED	
+6d3_sense:5bc101fc1c7dc693	cấu âm lưỡi - vòm miệng (được phát âm khi lưỡi chạm hoặc tiến sát một điểm nào đó trên vòm miệng)	MODEL_TRANSLATED	
+6d3_sense:378d494ea31bb172	thuộc âm lưỡi - vòm miệng (liên quan đến âm tạo bởi lưỡi hướng lên vòm miệng)	MODEL_TRANSLATED	
+6d3_sense:aaf73d99845ecf68	phụ âm lưỡi - vòm miệng (phụ âm đầu lưỡi hoặc lưng lưỡi cấu âm khi lưỡi tiếp cận vòm miệng, trừ âm lưỡi-môi trên)	MODEL_TRANSLATED	
+6d3_sense:d34cc98e86f3d6f9	từ liên kết cú pháp linker (từ hoặc cụm ngắn dùng kết nối các mệnh đề hay thành tố cú pháp)	MODEL_TRANSLATED	
+6d3_sense:005869028c8f5396	âm /r/ nối chữ (âm 'r' chỉ được phát âm trong tiếng Anh phi rhotic khi ngay sau nó là hình vị bắt đầu bằng nguyên âm, như trong 'water ice')	MODEL_TRANSLATED	
+6d3_sense:6f027dec51055afa	thuộc nhóm âm lỏng (chỉ lớp phụ âm gồm âm biên và âm rung thường hành xử tương đồng trong nhiều ngôn ngữ)	MODEL_TRANSLATED	
+6d3_sense:fbf687793b1f5908	mang tính âm lỏng (thuộc nhóm phụ âm lỏng gồm âm cạnh lưỡi /l/ và âm /r/)	MODEL_TRANSLATED	
+6d3_sense:d26a8652dfbc5dc2	phụ âm lỏng (bất kỳ âm nào thuộc nhóm phụ âm vang không mũi bao gồm âm l và r)	MODEL_TRANSLATED	
+6d3_sense:06a42b4ca422859d	đơn vị ghi nhớ cố định listeme (đơn vị từ ngữ được ghi nhớ nguyên khối trong từ điển tinh thần thay vì tạo sinh theo quy tắc)	MODEL_TRANSLATED	
+6d3_sense:c4207cbaad461869	âm tiết mở vang kết thúc êm (về âm tiết trong tiếng Thái, Miến Điện: ngân vang và không khép tắc đột ngột)	MODEL_TRANSLATED	
+6d3_sense:581f6006876e095b	ký hiệu chú giải Leipzig LOC cho định vị cách (chữ viết tắt chuẩn hóa biểu thị cách định vị locative trong phân tích hình vị)	MODEL_TRANSLATED	
+6d3_sense:fb2f3a7a055a4559	sự bản địa hóa dịch thuật (hành động hoặc kết quả điều chỉnh văn bản dịch cho phù hợp với văn hóa bản địa)	MODEL_TRANSLATED	
+6d3_sense:e1295c36afdf7018	bản địa hóa bản dịch (điều chỉnh văn bản dịch để thích ứng tự nhiên với văn hóa địa phương của ngôn ngữ đích)	MODEL_TRANSLATED	
+6d3_sense:c8ee780c43eef259	thuộc định vị cách / chỉ nơi chốn (biểu thị địa điểm hoặc vị trí nơi sự việc xảy ra)	MODEL_TRANSLATED	
+6d3_sense:7ee184b95d8f79a2	chỉ định vị nơi chốn (biểu thị vị trí không gian hoặc cách định vị trong biến hình từ)	MODEL_TRANSLATED	
+6d3_sense:e6b8560a2d3b558e	phát ngôn hành ngôn (thốt ra một câu có nghĩa; thực hiện hành vi tạo ngôn)	MODEL_TRANSLATED	
+6d3_sense:ee702b0ab983ae3b	âm i dài /aɪ/ trong tiếng Anh (nguyên âm đôi /aɪ/ như trong 'fine', 'like', thường ký hiệu ⟨ī⟩ và hay đi sau bởi 'e' câm hoặc phụ âm đơn)	MODEL_TRANSLATED	
+6d3_sense:9214b3c20518b588	cấu trúc bị động đầy đủ tác thể (câu bị động có nêu rõ tác thể thực hiện hành động)	MODEL_TRANSLATED	
+6d3_sense:3ef968416bda7123	cấu trúc phân từ quá khứ độc lập cách ly thoát (kết cấu cú pháp dùng phân từ quá khứ ở cách ly thoát không có trợ động từ đi kèm nhưng ngầm hiểu phụ thuộc động từ)	MODEL_TRANSLATED	
+6d3_sense:2305bfa85102a129	sự tách nguyên âm lot-cloth (hiện tượng tách âm vị khiến nguyên âm trong 'cloth', 'off' đọc giống 'thought' thay vì giống 'lot' ở phương ngữ chưa gộp cot-caught)	MODEL_TRANSLATED	
+6d3_sense:0718e43c8cc58b5b	sự hạ thấp vị trí cấu âm (biến đổi ngữ âm khiến một nguyên âm hoặc phụ âm chuyển xuống vị trí cấu âm thấp hơn)	MODEL_TRANSLATED	
+6d3_sense:7816da7a1226a055	từ ghép lujvo trong tiếng Lojban (từ ghép được tạo bằng cách nối các dạng rút gọn rafsi của nhiều từ gốc gismu)	MODEL_TRANSLATED	
+6d3_sense:0ae31053620a2d49	người theo xu hướng gộp nhóm phân loại (nhà khoa học hoặc ngôn ngữ học thiên về gộp các loài hay phương ngữ vào các nhóm lớn hơn)	MODEL_TRANSLATED	
+6d3_sense:d6d5df77749718a7	ký hiệu chú giải Leipzig M cho giống đực (chữ viết tắt chuẩn hóa biểu thị giống đực masculine trong phân tích hình vị)	MODEL_TRANSLATED	
+6d3_sense:1f5e28b65eed3d23	động từ chính trong mệnh đề (động từ mang hàm lượng ngữ nghĩa cao nhất trong mệnh đề, đối lập với trợ động từ)	MODEL_TRANSLATED	
+6d3_sense:fdc4396e976ca451	động từ chính của câu (động từ thuộc mệnh đề chính mang nội dung ngữ nghĩa trọng tâm cao nhất)	MODEL_TRANSLATED	
+6d3_sense:8115867e016e7244	tạo âm tiết trường độ theo vị trí phụ âm (làm cho âm tiết chứa nguyên âm ngắn được tính là âm tiết nặng trong thi luật do phụ âm theo sau mà không đổi độ dài nguyên âm)	MODEL_TRANSLATED	
+6d3_sense:90216f9dc495249c	có đánh dấu khu biệt (được phân biệt bằng một nét đặc trưng dương tính rõ rệt trong đối lập ngôn ngữ học)	MODEL_TRANSLATED	
+6d3_sense:c37d5625f02ab087	ràng buộc đánh dấu trong Lý thuyết Tối ưu (những đặc trưng phổ quát mà các ngôn ngữ ưu tiên giữ không bị vi phạm)	MODEL_TRANSLATED	
+6d3_sense:4056c115af9298ed	hiện tượng nhập nguyên âm Mary-marry-merry (sự hợp nhất âm trước /r/ khiến 'Mary', 'marry' và 'merry' phát âm đồng âm với nhau)	MODEL_TRANSLATED	
+6d3_sense:63b0356646989148	[Cần rà soát nguồn] Mục định nghĩa biến thể chính tả cổ ("Obsolete form of masculine") cho "masculin"	HUMAN_REVIEW_REQUIRED	obsolete_spelling_form_stub
+6d3_sense:54e0d03f8839f2b0	[Cần rà soát nguồn] Mục định nghĩa biến thể chính tả cổ ("Obsolete form of masculine") cho "masculin"	HUMAN_REVIEW_REQUIRED	obsolete_spelling_form_stub
+6d3_sense:ec8740893ad2a49d	kết thúc bằng âm tiết nhấn trọng âm (đi theo hoặc kết thúc ngay trên một âm tiết mang trọng âm trong thi luật)	MODEL_TRANSLATED	
+6d3_sense:821b3f667b725f2e	mang hòa âm nguyên âm dòng sau (có sự hài hòa nguyên âm thuộc nhóm nguyên âm sau)	MODEL_TRANSLATED	
+6d3_sense:5d16f165f2f1af1b	chỗ ngắt nhịp sau âm tiết có trọng âm (điểm ngắt dòng thơ nằm ngay sau một âm tiết được nhấn trọng âm)	MODEL_TRANSLATED	
+6d3_sense:4ff58657c914558d	danh động từ masdar (loại danh từ động lực học trong ngữ pháp tiếng Ả Rập và cũng dùng trong ngữ pháp tiếng Georgia)	MODEL_TRANSLATED	
+6d3_sense:d43fbf7ffe14d55d	chữ phụ âm chỉ nguyên âm mater lectionis (chữ cái phụ âm dùng để biểu thị âm nguyên âm trong hệ chữ viết Semit)	MODEL_TRANSLATED	
+6d3_sense:8724b51c2f9b729a	mệnh đề chính bao chứa (mệnh đề có chứa một mệnh đề phụ thuộc khác được nhúng bên trong nó)	MODEL_TRANSLATED	
+6d3_sense:cf4d79883cc0febc	hiện tượng mazurzenie trong tiếng Ba Lan (sự thay thế loạt âm quặt lưỡi /ʂ, ʐ, t͡ʂ, d͡ʐ/ bằng loạt âm lợi /s, z, t͡s, d͡z/ ở một số phương ngữ Ba Lan)	MODEL_TRANSLATED	
+6d3_sense:91f1af4392cbe4e8	hiệu ứng McGurk (hiện tượng tri giác âm thanh thứ ba khác hẳn khi tín hiệu thính giác của âm này ghép với khẩu hình thị giác của âm khác)	MODEL_TRANSLATED	
+6d3_sense:4401cacd3bc5a525	hiệu ứng tri giác McGurk (ảo giác thính giác xảy ra khi thông tin âm thanh kết hợp với hình ảnh khẩu hình không tương khớp)	MODEL_TRANSLATED	
+6d3_sense:fc2b86b8d27b019e	phụ âm tắc hữu thanh trung tính media (phụ âm tắc phát âm có rung dây thanh trong ngữ âm học cổ điển)	MODEL_TRANSLATED	
+6d3_sense:c2ef95d8b39effca	ở vị trí giữa (nằm tại hoặc gần phần giữa của từ hay âm tiết, không nằm ở hai đầu)	MODEL_TRANSLATED	
+6d3_sense:409a82a318dfb3db	thuộc vị trí giữa âm tiết/từ (nằm ở phần giữa chứ không ở đầu hay cuối đơn vị âm vị học)	MODEL_TRANSLATED	
+6d3_sense:5dd556d98a3b5086	thuộc vị trí trung tâm từ (nằm ở khoảng giữa của từ chứ không ở vị trí đầu hay cuối)	MODEL_TRANSLATED	
+6d3_sense:40d74dc5c38b5a23	cấu âm vùng giữa ngạc cứng (liên quan đến âm được phát âm tại phần giữa của vòm ngạc)	MODEL_TRANSLATED	
+6d3_sense:09fb20e1a0c93db2	thuộc âm giữa ngạc cứng (liên quan đến vị trí cấu âm tại khu vực giữa của vòm ngạc)	MODEL_TRANSLATED	
+6d3_sense:2eef29026e4b6253	thuộc thái trung - bị động (chỉ dạng động từ ngoại động vừa mang tính chất thái giữa vừa mang tính thái bị động hoặc phản thân)	MODEL_TRANSLATED	
+6d3_sense:2746b41c875236d3	mang đặc trưng thái trung - bị động (thuộc hệ thái động từ kết hợp nghĩa tự thân/phản thân và bị động)	MODEL_TRANSLATED	
+6d3_sense:1bad5ab1d9389d70	cấu trúc thái trung - bị động (cụm từ hoặc kết cấu cú pháp sử dụng thái trung - bị động)	MODEL_TRANSLATED	
+6d3_sense:fe7f518a3e2fb54b	hình thái thái trung - bị động (cấu trúc hình thái học sử dụng thái động từ trung - bị động)	MODEL_TRANSLATED	
+6d3_sense:c074e736cac942dd	ngôn ngữ giảng dạy (ngôn ngữ được sử dụng chính thức để truyền đạt kiến thức trong dạy học)	MODEL_TRANSLATED	
+6d3_sense:de95c84341bf3ea2	sự hợp nhất nguyên âm meet-meat (hiện tượng nhập nguyên âm /eː/ trong 'meat' thời Anh sơ kỳ cận đại vào âm /iː/ như trong 'meet')	MODEL_TRANSLATED	
+6d3_sense:90a1526776b8e0e8	quy tắc giáng thanh Meeussen (quy tắc giảm thanh điệu trong các ngôn ngữ Bantu khi thanh cao đứng liền sau một thanh cao khác bị hạ thấp)	MODEL_TRANSLATED	
+6d3_sense:fba9fb9983ae715b	định luật trọng âm Meillet (quy luật trọng âm Slav chung khiến âm tiết gốc nhận dấu mũ vòng nếu có mô thức trọng âm di động thời Tiền Slav)	MODEL_TRANSLATED	
+6d3_sense:df7c2b06faa721e6	từ điển tinh thần / vốn từ nội tâm (bộ phận trong năng lực ngôn ngữ lưu giữ thông tin về nghĩa, cách phát âm và cú pháp của từ nơi mỗi người nói)	MODEL_TRANSLATED	
+6d3_sense:cc1126213ab010bf	nhắc chiếu chính từ ngữ đó (phát ngôn một từ hoặc cụm từ để quy chiếu vào chính biểu thức đó thay vì sự vật nó biểu thị)	MODEL_TRANSLATED	
+6d3_sense:e9b7aab7df9a9a7b	sự hợp nhất âm vị (kiểu biến đổi ngữ âm khi hai hay nhiều âm khác nhau nhập lại thành một âm duy nhất)	MODEL_TRANSLATED	
+6d3_sense:e4d38cc0085b8b8f	hiện tượng nhập âm (quá trình biến đổi đồng nhất hóa khiến hai âm tách biệt sáp nhập thành một)	MODEL_TRANSLATED	
+6d3_sense:3522975145617563	quan hệ bộ phận - toàn thể (mối quan hệ ngữ nghĩa giữa từ chỉ bộ phận cấu thành với từ chỉ chỉnh thể; hệ thống bộ phận từ)	MODEL_TRANSLATED	
+6d3_sense:16693ba9696cfc83	xen giữa khổ chuyển điệu (liên quan đến một đoạn thể thức khác xen vào giữa đoạn chính và đoạn đối đáp trong thơ ca cổ)	MODEL_TRANSLATED	
+6d3_sense:676a59f44cf6d8e1	phương ngữ trung gian mesolect (biến thể lời nói nằm ở khoảng giữa ngôn ngữ chuẩn mực cao cấp và phương ngữ bình dân địa phương)	MODEL_TRANSLATED	
+6d3_sense:ca1042ec72fd6ae1	biến đổi nguyên âm lây âm metaphony (sự biến âm trong đó cách phát âm của một nguyên âm chịu ảnh hưởng từ một nguyên âm khác)	MODEL_TRANSLATED	
+6d3_sense:7e736c2985478096	thuộc siêu cú pháp (dùng để mô tả cấu trúc cú pháp; liên quan đến siêu cú pháp)	MODEL_TRANSLATED	
+6d3_sense:05d44807c4591ef8	hiện tượng đảo âm / đổi chỗ âm vị (sự hoán đổi vị trí của chữ cái, âm tiết hoặc âm tố trong nội bộ một từ)	MODEL_TRANSLATED	
+6d3_sense:86273a9298fb588d	phép hoán vị âm tiết trong từ (sự đảo trật tự chữ cái, âm tiết hay âm thanh bên trong từ)	MODEL_TRANSLATED	
+6d3_sense:873537bc7ba9b762	bước chân thi luật / âm bộ thơ (đơn vị nhịp điệu cơ bản cấu thành tiết tấu nền của một câu thơ)	MODEL_TRANSLATED	
+6d3_sense:937d4f8368ee8970	nguyên âm độ mở trung bình (được phát âm với vị trí lưỡi hơi nâng giữa âm cao và âm thấp đối với ngạc, như [e o ɛ ɔ])	MODEL_TRANSLATED	
+6d3_sense:dbccbec6188a8498	nguyên âm giữa-trung tâm (được phát âm với vị trí lưỡi nằm xấp xỉ giữa âm mở - âm khép và giữa nguyên âm dòng trước - dòng sau)	MODEL_TRANSLATED	
+6d3_sense:840b830f7a991fa5	thuộc thái trung dung (liên quan đến thái động từ giữa chủ động và bị động)	MODEL_TRANSLATED	
+6d3_sense:71bc094fbd612117	mang tính thái trung dung (thuộc hình thái động từ diễn đạt thái trung dung trong biến hình từ)	MODEL_TRANSLATED	
+6d3_sense:692114e03fef1b85	thái trung dung (thái động từ không hẳn chủ động hay bị động vì chủ ngữ vừa mang nét tác thể vừa mang nét đối thể)	MODEL_TRANSLATED	
+6d3_sense:aa1497cc74ca0a70	cặp tối thiểu (cặp từ chỉ khác nhau đúng một âm đoạn hay siêu âm đoạn, dùng để chứng minh tư cách âm vị, thanh vị hay trường vị)	MODEL_TRANSLATED	
+6d3_sense:1ec7840166f26948	hiện tượng nhập nguyên âm mirror-nearer (sự hợp nhất âm vị khiến nguyên âm trong 'bit' và 'beer' đọc giống nhau trước /r/, làm 'mirror' và 'nearer' đồng vần)	MODEL_TRANSLATED	
+6d3_sense:cdc381e46a703652	sự hiểu nhầm / diễn giải sai cú pháp (cách cấu tạo hoặc phân tích cấu trúc câu bị sai lệch và từng trường hợp như vậy)	MODEL_TRANSLATED	
+6d3_sense:d6b3b25be1ae2788	kỹ thuật giọng pha mix belt (kỹ thuật thanh nhạc hòa trộn giọng ngực và giọng đầu giúp lên nốt cao nội lực mà vẫn thoát âm nhẹ)	MODEL_TRANSLATED	
+6d3_sense:be0bae3aa7352553	lối hát pha giọng ngực - đầu mix belting (kỹ thuật hát phối hợp sức mạnh giọng ngực với độ linh hoạt giọng đầu để lên nốt cao an toàn)	MODEL_TRANSLATED	
+6d3_sense:5069e74ee825559b	biến cách hỗn hợp của tính từ định ngữ (mô thức biến cách tính từ đi sau mạo từ bất định ein, phủ định kein và đại từ sở hữu mein, dein trong tiếng Đức)	MODEL_TRANSLATED	
+6d3_sense:459daeff84072486	biến cách hỗn hợp của danh từ giống đực và trung (kiểu biến cách danh từ có đuôi -en ở số nhiều nhưng -s, -es hoặc -ens ở sinh cách số ít)	MODEL_TRANSLATED	
+6d3_sense:1a1504ba1932a7f1	tiểu loại biến cách hỗn hợp nhóm ba (phân nhóm thuộc hệ biến cách thứ ba trong tiếng Latin có đuôi -ium ở sinh cách số nhiều)	MODEL_TRANSLATED	
+6d3_sense:7ef3bd5ab105e0a5	thuộc thức tình thái (thuộc về, liên quan đến hoặc mô tả thức ngữ pháp của một mệnh đề)	MODEL_TRANSLATED	
+6d3_sense:9e966ddb9d3f7bc4	trợ động từ tình thái (động từ dùng để biểu thị thức tình thái hoặc thời của một động từ khác)	MODEL_TRANSLATED	
+6d3_sense:1df93abcaa218155	động từ tình thái / khiếm khuyết (động từ có chức năng chính là biểu đạt thức tình thái ngữ pháp như khả năng, nghĩa vụ hay suy đoán)	MODEL_TRANSLATED	
+6d3_sense:b1c7ce972a2d9851	tính tình thái biến tố động từ (sự biến hình của động từ thể hiện thái độ hay cách nhìn nhận của người nói đối với hành động)	MODEL_TRANSLATED	
+6d3_sense:9ddbb8c238cd59f2	[Cần rà soát nguồn] Nghĩa chung không chuyên ngữ pháp ("A particular means of accomplishing something") của "mode" bị gắn nhầm vào linguistics/syntax	HUMAN_REVIEW_REQUIRED	off_domain_general_sense
+6d3_sense:d829afc5ebb1f9e4	[Cần rà soát nguồn] Nghĩa chung không chuyên hình thái học ("A particular means of accomplishing something") của "mode" bị gắn nhầm vào linguistics/morphology	HUMAN_REVIEW_REQUIRED	off_domain_general_sense
+6d3_sense:7592fe82510b11f8	thành tố được bổ nghĩa (từ, cụm từ hoặc mệnh đề nhận sự bổ sung ý nghĩa từ một định ngữ hay trạng ngữ)	MODEL_TRANSLATED	
+6d3_sense:ca4083ca78655cdd	sự biến đổi hình thái kết hợp (sự thay đổi mà một từ trải qua khi được đặt vào một kết cấu cú pháp cụ thể)	MODEL_TRANSLATED	
+6d3_sense:5cd104b5b614cc8b	sự biến đổi từ vay mượn (sự thay đổi hình thức của một từ khi được ngôn ngữ khác tiếp nhận vay mượn)	MODEL_TRANSLATED	
+6d3_sense:6a3f6b03a8b159be	thành tố bổ nghĩa (từ, cụm từ hoặc mệnh đề giới hạn hay làm rõ nghĩa cho từ hoặc cụm từ khác như tính ngữ, trạng ngữ, giới ngữ)	MODEL_TRANSLATED	
+6d3_sense:96129cd83fa182b2	bổ nghĩa / hạn định nghĩa (làm rõ, giới hạn hoặc bổ sung sắc thái ý nghĩa cho từ hay cụm từ khác)	MODEL_TRANSLATED	
+6d3_sense:846f8150be052325	thể tức thời momentane (thể động từ trong tiếng Phần Lan và Navajo biểu thị hành động xảy ra đột ngột và ngắn ngủi)	MODEL_TRANSLATED	
+6d3_sense:ac6ab616504b8ba4	lỗi nghe nhầm thành câu khác mondegreen (lỗi nghe nhầm lời nói hoặc lời hát thành cụm từ khác nghĩa, đôi khi tạo ra có chủ ý)	MODEL_TRANSLATED	
+6d3_sense:e85d8485b337dc51	thuyết đơn nguồn ngôn ngữ (giả thuyết cho rằng mọi ngôn ngữ hoặc một nhóm ngôn ngữ đều bắt nguồn từ một ngôn ngữ tổ tiên duy nhất)	MODEL_TRANSLATED	
+6d3_sense:a65bc6a874914d5c	tính chất đơn phách (đặc tính có độ dài bằng đúng một đơn vị trường lượng mora)	MODEL_TRANSLATED	
+6d3_sense:595880801a317ddb	đơn ngôi (chỉ động từ hoặc cấu trúc chỉ có duy nhất một ngôi ngữ pháp)	MODEL_TRANSLATED	
+6d3_sense:a9fbd66cf504f130	đơn âm tố (một âm tố đơn lẻ được xử lý như một đơn vị ngữ âm độc lập)	MODEL_TRANSLATED	
+6d3_sense:01925931e64a2035	đơn âm vị tố (một âm tố riêng lẻ được xem như một đơn vị trong chuỗi âm thanh)	MODEL_TRANSLATED	
+6d3_sense:a8feb56498a7dfca	sự đơn âm hóa nguyên âm (quá trình một nguyên âm đôi hoặc nguyên âm ba biến đổi thành nguyên âm đơn)	MODEL_TRANSLATED	
+6d3_sense:a941848c0bd9471d	quá trình đơn nguyên âm hóa (hiện tượng nguyên âm đôi hay nguyên âm ba rút gọn thành một nguyên âm đơn trong hệ thống âm vị)	MODEL_TRANSLATED	
+6d3_sense:84925399d92008ba	đơn nguyên âm hóa (chuyển hóa nguyên âm đôi hoặc ba thành nguyên âm đơn, chẳng hạn bằng cách lược bỏ một yếu tố nguyên âm)	MODEL_TRANSLATED	
+6d3_sense:20b3d4fdc25c5565	chuyển thành nguyên âm đơn (trở thành một nguyên âm đơn từ nguyên âm đôi hoặc nguyên âm ba)	MODEL_TRANSLATED	
+6d3_sense:528af8fbf10309f1	biến đổi thành nguyên âm đơn (đơn giản hóa thành nguyên âm đơn trong tiến trình âm vị học)	MODEL_TRANSLATED	
+6d3_sense:41639f173062d8be	đơn vị nhịp tối giản đơn phách (một đơn vị nhịp semeion hay mora duy nhất trong thi luật cổ)	MODEL_TRANSLATED	
+6d3_sense:eef7805edbb63130	từ đơn nghĩa (một thuật ngữ hoặc từ vựng chỉ có duy nhất một nghĩa)	MODEL_TRANSLATED	
+6d3_sense:20e8ebccbc076bfa	nghĩa đơn cốt lõi (ý nghĩa nền tảng của một từ ở mức độ khái quát hơn nghĩa vị sememe)	MODEL_TRANSLATED	
+6d3_sense:9b943d9e482b6676	gồm một đơn vị nhịp đơn nhất (gồm có hoặc có giá trị bằng đúng một đơn vị semeion)	MODEL_TRANSLATED	
+6d3_sense:3399f6efba38c554	đơn ngoại động (chỉ ngoại động từ chỉ nhận duy nhất một bổ ngữ bắt buộc là tân ngữ trực tiếp hoặc tân ngữ sơ cấp)	MODEL_TRANSLATED	
+6d3_sense:fe6a57cac459160c	có một tân ngữ bắt buộc (thuộc ngoại động từ chỉ yêu cầu một bổ ngữ duy nhất tùy theo loại hình ngôn ngữ)	MODEL_TRANSLATED	
+6d3_sense:a53dbba7dae5da68	tính đơn ngoại động (trạng thái hoặc đặc tính chỉ nhận một tân ngữ bắt buộc của động từ)	MODEL_TRANSLATED	
+6d3_sense:759c4ab032a4dc4b	thức ngữ pháp của động từ (hình thái động từ tùy thuộc quan hệ của mệnh đề với mong muốn, ý định hay khẳng định thực tại của người nói)	MODEL_TRANSLATED	
+6d3_sense:2dd4656ddc2de6ad	đơn vị trường lượng âm tiết mora (đơn vị trọng lượng âm tiết dùng để xác định trọng âm, âm bộ hay tiết tấu lời nói trong các ngôn ngữ như tiếng Nhật)	MODEL_TRANSLATED	
+6d3_sense:35fcddcd1a83ab7e	thuộc đơn vị trường lượng mora (liên quan đến hoặc cấu thành từ một hay nhiều mora trong thi luật và ngôn ngữ học)	MODEL_TRANSLATED	
+6d3_sense:bcfa511e520a376b	sự ngạc cứng hóa nhẹ chữ cái kép (hành động phát âm âm lướt ngạc cứng đối với âm tiết mouillé)	MODEL_TRANSLATED	
+6d3_sense:afa74b01eeacf9f7	hiện tượng phát âm âm ngạc hóa mouillé (cách phát âm biến mềm hướng ngạc đối với phụ âm hay nhóm âm mouillé)	MODEL_TRANSLATED	
+6d3_sense:f0f0773b666ebf5e	phép di chuyển cú pháp Move (phép toán xây dựng cú pháp nền tảng trong Chương trình Tối giản của Chomsky)	MODEL_TRANSLATED	
+6d3_sense:d5211b970baf6545	phương tiện giảng dạy bằng tiếng mẹ đẻ MTM (viết tắt của mother tongue medium dùng ngôn ngữ bản địa trong giáo dục hoặc văn bản)	MODEL_TRANSLATED	
+6d3_sense:39721eee97470ddf	đa âm tố liên tiếp (một nhóm gồm các âm tố đứng liền kề nhau trong chuỗi lời nói)	MODEL_TRANSLATED	
+6d3_sense:9fcda3290fd1e20d	cụm âm tố kề nhau (một tổ hợp các âm tố nằm liên tiếp nhau trong hệ thống âm vị)	MODEL_TRANSLATED	
+6d3_sense:ac74cfe61c7d1d88	từ định lượng số lần nhân (tính từ biểu thị số lần nhân gấp lên của một sự vật hay hành động)	MODEL_TRANSLATED	
+6d3_sense:ae0de2e59cd4efb6	đa trị kết hợp từ loại (có khả năng kết hợp gắn với nhiều từ loại khác nhau trong câu)	MODEL_TRANSLATED	
+6d3_sense:034eabfd20752085	nguyên âm đôi lướt yếu cuối âm (nguyên âm đôi kết thúc bằng một nguyên âm bị rút gọn nhược hóa)	MODEL_TRANSLATED	
+6d3_sense:a852b4c469ee8771	âm câm / phụ âm tắc ngậm hơi (một phụ âm tắc phát âm bằng cách chặn hoàn toàn luồng khí)	MODEL_TRANSLATED	
+6d3_sense:88428b1f31761f4b	chữ e câm cuối từ (chữ cái e không được phát âm ở cuối từ tiếng Anh như trong 'excite' hay 'glue')	MODEL_TRANSLATED	
+6d3_sense:7ddcf69cc23fdcbf	chữ h câm không bật hơi (trạng thái không bật hơi của một phụ âm thanh hầu trong ngữ âm)	MODEL_TRANSLATED	
+6d3_sense:3b5cece8cab8fc64	âm h câm cho phép nối âm trong tiếng Pháp (chữ h đầu từ tiếng Pháp cho phép đọc nối với phụ âm đứng liền trước)	MODEL_TRANSLATED	
+6d3_sense:f311290e982ab3c9	ký hiệu chú giải Leipzig N cho giống trung (chữ viết tắt chuẩn hóa biểu thị giống trung neuter trong phân tích hình vị)	MODEL_TRANSLATED	
+6d3_sense:c780a56d1cd7e429	ký hiệu chú giải Leipzig N- cho tiền tố phi (chữ viết tắt biểu thị 'non-' như NSG phi số ít, NPST phi quá khứ)	MODEL_TRANSLATED	
+6d3_sense:7b2969dc4630159c	từ phủ định bắt đầu bằng n (từ mang nghĩa phủ định như 'not', 'nobody' hay 'nothing')	MODEL_TRANSLATED	
+6d3_sense:a73af5e55963680b	danh từ nhóm mạo từ n trong ngôn ngữ Bắc Âu (danh từ giống chung dùng mạo từ 'en' ở tiếng Đan Mạch, Thụy Điển, Na Uy đối lập danh từ nhóm 't')	MODEL_TRANSLATED	
+6d3_sense:8159d68a82278533	cách đọc tên riêng nanori của chữ Kanji (cách đọc tiếng Nhật dùng riêng cho tên người hoặc địa danh ngoài các âm đọc chuẩn)	MODEL_TRANSLATED	
+6d3_sense:be3839c0dba9b8df	thuần mũi / thoát hơi qua hai lỗ mũi (đặc trưng bởi luồng khí chỉ đi hoàn toàn qua đường mũi)	MODEL_TRANSLATED	
+6d3_sense:e4ce090c428417d1	thuộc luồng hơi thuần mũi (có luồng khí cấu âm thoát ra hoàn toàn qua mũi trong âm vị học)	MODEL_TRANSLATED	
+6d3_sense:523fee1af0a77df1	hẹp / căng (về nguyên âm: phát âm khi phần lưỡi ở vị trí sát vòm miệng hoặc thành họng căng, phân biệt với nguyên âm rộng wide)	MODEL_TRANSLATED	
+6d3_sense:1627dbef2ab15683	âm mũi / mang tính mũi (có âm sắc tạo qua khoang mũi khi hạ ngạc mềm cho hơi thoát qua mũi như m, n, ng)	MODEL_TRANSLATED	
+6d3_sense:2bc7365c0ae44de2	có cộng hưởng đường mũi (đặc trưng bởi sự cộng hưởng âm thanh trong khoang mũi)	MODEL_TRANSLATED	
+6d3_sense:14f5105832836973	[Cần rà soát nguồn] Định nghĩa dạng tỉnh lược ("Ellipsis of nasal consonant.") thiếu giải thích trực tiếp cho "nasal"	HUMAN_REVIEW_REQUIRED	ellipsis_definition_stub
+6d3_sense:f6109d5fa2d9c8e4	[Cần rà soát nguồn] Định nghĩa dạng tỉnh lược ("Ellipsis of nasal vowel.") thiếu giải thích trực tiếp cho "nasal"	HUMAN_REVIEW_REQUIRED	ellipsis_definition_stub
+6d3_sense:b7494451abb3e833	nguyên âm mũi (nguyên âm phát âm khi ngạc mềm hạ xuống khiến luồng hơi thoát qua cả mũi lẫn miệng)	MODEL_TRANSLATED	
+6d3_sense:6ece2e4530fdb801	hút hơi vào qua mũi (phát âm bằng cách hít luồng không khí đi vào qua đường mũi)	MODEL_TRANSLATED	
+6d3_sense:49901e95f79a15b3	âm hít vào qua mũi (âm lời nói trong đó luồng khí được tạo ra bằng cách kéo hơi vào trong qua mũi)	MODEL_TRANSLATED	
+6d3_sense:43fb144230e7b5e8	[Cần rà soát nguồn] Nghĩa chính trị học thực dụng quốc gia của "nationism" không thuộc ngữ cảnh ngôn ngữ học xã hội	HUMAN_REVIEW_REQUIRED	off_domain_politics_sense
+6d3_sense:6f19f0e5b440d9ea	ngôn ngữ hành chính công vụ thực dụng (ngôn ngữ dùng cho hoạt động điều hành hằng ngày của nhà nước như biểu mẫu và văn bản công vụ)	MODEL_TRANSLATED	
+6d3_sense:21d2edd58c46a336	thuộc chủ nghĩa điều hành ngôn ngữ thực dụng (thuộc về hoặc liên quan đến chính sách ngôn ngữ công vụ nationism)	MODEL_TRANSLATED	
+6d3_sense:52e9e352961ce991	sự bản địa hóa ngữ âm từ vay mượn (quá trình cách phát âm của một từ mượn được điều chỉnh cho thích nghi với hệ thống âm vị bản ngữ)	MODEL_TRANSLATED	
+6d3_sense:a53b2e9f3b88df16	từ gần trái nghĩa (từ gần như trái nghĩa khi định nghĩa từ trái nghĩa một cách nghiêm ngặt theo tính phủ định hoàn toàn hoặc đối cực)	MODEL_TRANSLATED	
+6d3_sense:9012863275474796	cặp cận tối thiểu (cặp từ khác nhau ở vài âm đoạn nhưng nhiều hơn một, dùng gợi ý tính hợp lệ của một âm vị hay thanh vị giả định)	MODEL_TRANSLATED	
+6d3_sense:b9247caecc9cb948	ký hiệu chú giải Leipzig NEG cho phủ định (chữ viết tắt chuẩn hóa biểu thị phủ định negation trong phân tích hình vị)	MODEL_TRANSLATED	
+6d3_sense:4a029f0c01676983	từ phủ định (một từ dùng để biểu thị sự phủ định trong câu)	MODEL_TRANSLATED	
+6d3_sense:f8228fcf611362d2	hình thái từ phủ định (từ ngữ biểu thị ý nghĩa phủ định trong cấu tạo từ)	MODEL_TRANSLATED	
+6d3_sense:50b8d4f431839060	mệnh đề phủ định (một mệnh đề phát biểu nội dung mang nghĩa phủ định)	MODEL_TRANSLATED	
+6d3_sense:5fb631d932c6934f	yếu tố phủ định (từ ngữ hoặc thành tố thực hiện chức năng phủ định)	MODEL_TRANSLATED	
+6d3_sense:96b849330372c989	danh từ giống trung (danh từ thuộc giống trung mang các hậu tố đặc trưng của giống trung)	MODEL_TRANSLATED	
+6d3_sense:018b1649cef514ef	động từ trung tính / nội động từ (nội động từ hoặc động từ chỉ trạng thái tồn tại)	MODEL_TRANSLATED	
+6d3_sense:41abd2aafd03a450	từ thuộc giống trung (danh từ giống trung hoặc từ mang đuôi biến hình điển hình của giống trung)	MODEL_TRANSLATED	
+6d3_sense:ccd1d3a529043291	động từ trạng thái / nội động (nội động từ hay động từ biểu thị trạng thái không chuyển tác)	MODEL_TRANSLATED	
+6d3_sense:4125e995813e8466	khinh thanh / thanh nhẹ trung hòa (sự vắng mặt bốn thanh điệu chính trong tiếng Hoa, không đánh dấu thanh trên Bính âm)	MODEL_TRANSLATED	
+6d3_sense:6b18a3d18aa8b8ca	tiếng Ngan'gityemerri (ngôn ngữ bản địa thuộc ngữ hệ Nam Daly nói tại vùng sông Daly, Lãnh thổ Bắc Úc)	MODEL_TRANSLATED	
+6d3_sense:04a710e90fcd7ec9	từ vay tiếng Nhật dùng trong tiếng Anh (một từ hoặc cụm từ tiếng Nhật được dùng trong tiếng Anh)	MODEL_TRANSLATED	
+6d3_sense:472c041e104d4004	lối dùng từ tiếng Anh kiểu Nhật (cách người Nhật sử dụng các từ tiếng Anh mang sắc thái riêng biệt)	MODEL_TRANSLATED	
+6d3_sense:bfd2fcd08cbced6a	ký hiệu chú giải Leipzig NMLZ cho danh từ hóa (chữ viết tắt chuẩn hóa biểu thị yếu tố danh từ hóa nominalizer trong phân tích hình vị)	MODEL_TRANSLATED	
+6d3_sense:d2565bef53dc2180	từ bất biến hình thái (từ giữ nguyên hình thức không biến đổi theo số ít/nhiều ở danh từ hay theo ngôi ở động từ)	MODEL_TRANSLATED	
+6d3_sense:cdf90f411ed34d3f	tiểu từ chỉ tước hiệu quý tộc (giới từ xuất hiện trong họ tên biểu thị xuất thân quý tộc như 'von', 'de')	MODEL_TRANSLATED	
+6d3_sense:b08cf5f57d8c3de2	nút cú pháp trên cây phân tích (điểm nút trong cây cú pháp có thể gán nhãn phạm trù ngữ pháp)	MODEL_TRANSLATED	
+6d3_sense:a245e2e391c4f600	từ khóa trung tâm trong ngữ cảnh KWIC (từ được khảo sát đứng giữa ngữ cảnh bên trái và bên phải trong bảng tra ngữ cảnh)	MODEL_TRANSLATED	
+6d3_sense:9ad91e5dba0c07b5	ký hiệu chú giải Leipzig NOM cho danh cách (chữ viết tắt chuẩn hóa biểu thị danh cách nominative trong phân tích hình vị)	MODEL_TRANSLATED	
+6d3_sense:592f6883d40799f4	thuộc danh từ / mang chức năng danh ngữ (thuộc về hoặc có chức năng cú pháp như một danh từ)	MODEL_TRANSLATED	
+6d3_sense:677da7480fa26885	thuộc phạm trù danh từ (liên quan đến danh từ hoặc nhóm từ vận hành như danh từ trong hình thái học)	MODEL_TRANSLATED	
+6d3_sense:471919e27df60d91	thành tố danh tính (danh từ hoặc nhóm từ đóng vai trò cấu thành một cụm danh từ)	MODEL_TRANSLATED	
+6d3_sense:d6aec4e89cceffc7	từ loại danh tính rộng (phạm trù từ loại chia sẻ đặc trưng với danh từ và tính từ, có thể gồm số từ, đại từ, phân từ)	MODEL_TRANSLATED	
+6d3_sense:afdbcc93570c9f7a	đơn vị danh ngữ (danh từ hoặc tổ hợp từ hoạt động như bộ phận trong ngữ danh từ)	MODEL_TRANSLATED	
+6d3_sense:d59633e7e81ed99c	phạm trù từ loại danh - tính từ (nhóm từ loại chung đặc trưng danh từ và tính từ như danh từ, tính từ, số từ, đại từ và phân từ)	MODEL_TRANSLATED	
+6d3_sense:d041d0578f43daa0	thuộc danh cách (thuộc về hoặc mang tính chất của danh cách trong ngữ pháp)	MODEL_TRANSLATED	
+6d3_sense:fa63bd96f7993456	ở danh cách chủ ngữ (nằm ở cách hoặc hình thái danh từ đóng vai trò chủ ngữ của động từ chia ngôi)	MODEL_TRANSLATED	
+6d3_sense:f5510b0ffe8601e3	[Cần rà soát nguồn] Định nghĩa cho "nominative absolute" bị cắt cụt ở cuối ("; present.")	HUMAN_REVIEW_REQUIRED	truncated_definition_source
+6d3_sense:7af193082b7dd3da	thuyết tất định theo tên gọi (giả thuyết cho rằng con người có xu hướng chọn nghề nghiệp liên quan hoặc trùng hợp với tên của mình)	MODEL_TRANSLATED	
+6d3_sense:7d5b2c7a915a35e3	danh ngữ treo đầu câu (một cụm danh từ được đưa ra mở đầu câu như thể làm chủ ngữ nhưng thực tế không giữ vai trò đó)	MODEL_TRANSLATED	
+6d3_sense:6aaf1c4059e19016	đối tượng được gọi tên (sự vật được đặt tên; vật quy chiếu của một tên gọi hay danh từ)	MODEL_TRANSLATED	
+6d3_sense:706e4b319ece5fda	tiền tố chỉ danh cách (yếu tố cấu tạo từ mang ý nghĩa liên quan đến danh cách ngữ pháp)	MODEL_TRANSLATED	
+6d3_sense:af717b94ce5c22f2	kiêm danh cách và đối cách (liên quan đến cả danh cách lẫn đối cách, có thể biểu thị cả chủ ngữ hoặc tân ngữ trực tiếp)	MODEL_TRANSLATED	
+6d3_sense:17a3e85052a2b1e0	động từ không chia ngôi (hình thái động từ không có chủ ngữ, không biến đổi theo thì, thể, thức, số, giống hay ngôi và không làm vị ngữ chính)	MODEL_TRANSLATED	
+6d3_sense:acb5ab4712077238	phi quá khứ (chỉ thì ngữ pháp không gắn với quá khứ mà áp dụng cho cả hiện tại lẫn tương lai)	MODEL_TRANSLATED	
+6d3_sense:ba0436c46e88969c	không xuýt / phi xuýt âm (không có tính chất rít ma sát cao của phụ âm xuýt sibilant)	MODEL_TRANSLATED	
+6d3_sense:9813167b67fbaced	âm không tắc xát (bất kỳ âm lời nói nào không phải là phụ âm tắc xát affricate)	MODEL_TRANSLATED	
+6d3_sense:b838d423888d18d6	âm vị phi tắc xát (bất kỳ âm nào không thuộc nhóm phụ âm tắc xát trong hệ thống âm vị)	MODEL_TRANSLATED	
+6d3_sense:297f6855f8accd95	âm không bật hơi (một âm thanh lời nói không phát âm kèm luồng hơi bật mạnh)	MODEL_TRANSLATED	
+6d3_sense:6293fbd5f75fdbae	âm vị không bật hơi (âm vị không mang đặc trưng bật hơi)	MODEL_TRANSLATED	
+6d3_sense:56dd387ad9b07956	không thuộc dòng sau (không phát âm ở vùng phía sau khoang miệng)	MODEL_TRANSLATED	
+6d3_sense:a2567474b6fcde7d	phi dòng sau (không cấu âm tại phần sau của khoang miệng trong âm vị học)	MODEL_TRANSLATED	
+6d3_sense:e58e58a26f360320	từ tạo tức thời cho một ngữ cảnh (từ được đặt ra dùng riêng cho một dịp cụ thể, thường để tạo điệp âm hoặc hiệp vần)	MODEL_TRANSLATED	
+6d3_sense:ae5ecb2764cc6975	âm không xát (bất kỳ âm thanh lời nói nào không phải là phụ âm xát fricative)	MODEL_TRANSLATED	
+6d3_sense:bc114847bf999f0e	âm phi môi (bất kỳ âm lời nói nào không cấu âm bằng môi)	MODEL_TRANSLATED	
+6d3_sense:c9f12ded470766ec	âm phi mũi (một âm thanh lời nói không có luồng hơi thoát qua khoang mũi)	MODEL_TRANSLATED	
+6d3_sense:ba45c372b68fe6d4	âm phi ngạc cứng (bất kỳ âm lời nói nào không phải là âm ngạc cứng palatal)	MODEL_TRANSLATED	
+6d3_sense:b01854c28335f9e0	âm vị phi ngạc cứng (bất kỳ âm nào không cấu âm tại ngạc cứng trong hệ thống âm vị)	MODEL_TRANSLATED	
+6d3_sense:a9029cb5306f8578	trạng thái không bị ngạc cứng hóa (tính chất một âm không được phát âm bằng cách nâng lưỡi áp sát ngạc cứng)	MODEL_TRANSLATED	
+6d3_sense:c3c92e154925917e	hiện tượng phát âm không ngạc cứng hóa (trường hợp phát âm trong đó một âm không trải qua quá trình ngạc cứng hóa)	MODEL_TRANSLATED	
+6d3_sense:8928f8c1b5014c71	phi vị ngữ (không thuộc về hoặc không đóng vai trò thành phần vị ngữ trong câu)	MODEL_TRANSLATED	
+6d3_sense:ec6c7cc25ab78f0f	phi hiện tại (không thuộc về hoặc không liên quan đến thì hiện tại)	MODEL_TRANSLATED	
+6d3_sense:b69390b2bde58dae	nguyên âm không tròn môi (có đặc trưng đối lập với nguyên âm tròn môi)	MODEL_TRANSLATED	
+6d3_sense:4d36a4b98a1e52f7	phát ngôn phi câu (một phát ngôn giao tiếp không cấu tạo thành một câu hoàn chỉnh)	MODEL_TRANSLATED	
+6d3_sense:2769d58c1b6c39b4	phương ngữ phi chuẩn (bất kỳ biến thể nói nào của ngôn ngữ khác với phương ngữ chuẩn mực có uy thế xã hội)	MODEL_TRANSLATED	
+6d3_sense:2078649aa4a27134	biến thể ngôn ngữ phi chuẩn (bất kỳ hình thức hay phương ngữ nào lệch khỏi chuẩn mực ngôn ngữ đã xác lập)	MODEL_TRANSLATED	
+6d3_sense:359ee86e6894115e	cấu trúc phi tĩnh (một kết cấu ngữ pháp không mang tính chất động từ hay vị ngữ tĩnh)	MODEL_TRANSLATED	
+6d3_sense:15764d97e3fbbb7b	âm phi âm tiết (một âm lời nói không giữ vai trò làm đỉnh âm tiết)	MODEL_TRANSLATED	
+6d3_sense:f2963cd99ae00dbe	âm vị phi âm tiết (âm thanh không tự tạo thành hạt nhân của một âm tiết)	MODEL_TRANSLATED	
+6d3_sense:3a2a668ce6205c05	tính phi đồng nghĩa (trạng thái hoặc đặc tính không đồng nghĩa giữa các từ hay biểu thức)	MODEL_TRANSLATED	
+6d3_sense:abb0f587c68164ac	phi nam tính nhân xưng (chỉ giống ngữ pháp số nhiều trong một số ngôn ngữ Slav áp dụng cho nhóm không bao gồm nam giới)	MODEL_TRANSLATED	
+6d3_sense:a39f936efb8cd3bb	mệnh đề danh ngữ (mệnh đề giữ chức năng làm chủ ngữ hoặc tân ngữ trong câu)	MODEL_TRANSLATED	
+6d3_sense:56a235881dd8879f	hạt nhân / đỉnh âm tiết (bộ phận trung tâm của một âm tiết, phổ biến nhất là một nguyên âm)	MODEL_TRANSLATED	
+6d3_sense:8200dfc2bafb6c94	chỉ số không / vô số (thuộc hình thức ngôn ngữ quy chiếu tới số lượng bằng không, đối chiếu với số ít và số nhiều)	MODEL_TRANSLATED	
+6d3_sense:21d4fdf8fb527f0c	hiện tượng nhập nguyên âm nurse (sự hợp nhất âm vị trong đa số giọng tiếng Anh hiện đại khiến /ɛr/, /ɪr/, /ʊr~ʌr/ đọc giống nhau)	MODEL_TRANSLATED	
+6d3_sense:b0e6a218365f5ee8	ký hiệu chú giải Leipzig OBJ cho tân ngữ (chữ viết tắt chuẩn hóa biểu thị tân ngữ object trong phân tích hình vị)	MODEL_TRANSLATED	
+6d3_sense:31ded679e6b3a0d9	bổ ngữ của tân ngữ (thành phần bổ ngữ gắn với tân ngữ để hoàn chỉnh ý nghĩa vị ngữ)	MODEL_TRANSLATED	
+6d3_sense:30c47af9c529a34c	đại từ tân ngữ (đại từ đóng vai trò tân ngữ trong câu, như 'me', 'him' hoặc 'us' trong tiếng Anh)	MODEL_TRANSLATED	
+6d3_sense:a480d602616c0496	tư cách tân ngữ (tình trạng hoặc thuộc tính đóng vai trò tân ngữ ngữ pháp)	MODEL_TRANSLATED	
+6d3_sense:fb8e18c11351df94	thuộc tân ngữ / đối cách (của hoặc liên quan đến danh từ hay đại từ làm tân ngữ của động từ)	MODEL_TRANSLATED	
+6d3_sense:27f86c18ee441ca9	chỉ dấu tân ngữ trên chia động từ (liên quan đến phép chia động từ biểu thị đối tượng chịu tác động như trong tiếng Nenets Tundra)	MODEL_TRANSLATED	
+6d3_sense:2cd5de95907ab785	liên quan đến tân ngữ động từ (thuộc danh từ hoặc đại từ giữ vai trò tân ngữ của động từ)	MODEL_TRANSLATED	
+6d3_sense:0789fbd86b3a5e98	biểu thị tân ngữ trong biến tố động từ (thuộc hình thái chia động từ chỉ rõ đối thể chịu tác động của hành động)	MODEL_TRANSLATED	
+6d3_sense:d792ee6103fe3dac	từ ở đối cách / tân ngữ cách (danh từ hoặc đại từ mang hình thái biến cách tân ngữ)	MODEL_TRANSLATED	
+6d3_sense:2027ae9e70ece775	đối cách / cách tân ngữ (hình thái của danh từ hoặc đại từ dùng làm tân ngữ cho động từ hoặc giới từ)	MODEL_TRANSLATED	
+6d3_sense:ede583894235717d	mệnh đề tân ngữ trực tiếp (mệnh đề phụ đảm nhiệm vị trí của tân ngữ trực tiếp cho động từ)	MODEL_TRANSLATED	
+6d3_sense:20557d5230a798e3	không có tân ngữ (không đi kèm hoặc không mang tân ngữ ngữ pháp)	MODEL_TRANSLATED	
+6d3_sense:054c125761085529	ký hiệu chú giải Leipzig OBL cho cách gián tiếp (chữ viết tắt chuẩn hóa biểu thị cách gián tiếp oblique trong phân tích hình vị)	MODEL_TRANSLATED	
+6d3_sense:50795463bd37fa6d	thuộc cách gián tiếp (liên quan đến nhóm cách ngữ pháp ngoài danh cách)	MODEL_TRANSLATED	
+6d3_sense:6d88c35830190853	gián tiếp / lời thuật gián tiếp (trần thuật lại lời người nói qua ngôi thứ ba kèm chuyển đổi đại từ và thì động từ về quá khứ)	MODEL_TRANSLATED	
+6d3_sense:7766ddd85b9d3b31	mang hình thái thuật gián tiếp (biến đổi đại từ và thì thời theo lối tường thuật gián tiếp qua người thứ ba)	MODEL_TRANSLATED	
+6d3_sense:63b4712be3f67301	thanh điệu biến đổi / thanh trắc (thanh điệu có cao độ lên xuống thay đổi chứ không giữ ngang bằng suốt âm tiết)	MODEL_TRANSLATED	
+6d3_sense:72f87af380f87299	sự tắc bít đường thanh quản (sự khép kín trong đường thanh quản tạo ra âm tắc miệng hoặc âm tắc mũi)	MODEL_TRANSLATED	
+6d3_sense:e27990b28b0c7399	âm tắc miệng (âm thanh lời nói tạo ra bằng cách cản trở luồng khí trong khoang miệng nhưng không nhất thiết chặn khoang mũi)	MODEL_TRANSLATED	
+6d3_sense:240b527d35d7d39c	thể biến chuyển xảy ra (thể từ vựng aktionsart của động từ hoặc vị từ biểu thị sự thay đổi diễn ra theo thời gian)	MODEL_TRANSLATED	
+6d3_sense:a056161f6c4a3378	tính biến cố theo thời gian (đặc tính thể từ vựng của vị từ cú pháp diễn tả sự biến chuyển qua thời gian)	MODEL_TRANSLATED	
+6d3_sense:c9e83199b881c75e	thể sự biến hình thái (đặc trưng thể hành động của động từ hay vị từ biến đổi trạng thái theo dòng thời gian)	MODEL_TRANSLATED	
+6d3_sense:c8049ef5494c957f	thơ tám âm bộ octapody (thể thơ hoặc câu thơ gồm có tám bước chân thi luật)	MODEL_TRANSLATED	
+6d3_sense:de15fd2e05ec9900	gồm tám âm bộ thơ (được cấu tạo từ tám bước chân thi luật trong thơ ca)	MODEL_TRANSLATED	
+6d3_sense:b22c3bd8211acc29	câu thơ tám âm bộ (dòng thơ gồm tám bước chân thi luật cổ điển)	MODEL_TRANSLATED	
+6d3_sense:52657b17f7053e26	hiện tượng giữ nguyên âm /o/ không nhược hóa okanye (sự vắng mặt hiện tượng biến âm akanye trong các ngôn ngữ Đông Slav)	MODEL_TRANSLATED	
+6d3_sense:d9a11b61b7715001	tiếng Anh cổ (ngôn ngữ tổ tiên của tiếng Anh hiện đại, còn gọi là Anglo-Saxon, được nói ở phần lớn nước Anh khoảng năm 400–1100)	MODEL_TRANSLATED	
+6d3_sense:b80c28540abe619d	sự lược âm chữ cái bằng dấu nháy đơn (việc rút gọn từ hoặc cụm từ dùng dấu nháy đơn thay chữ bị lược để mô phỏng khẩu ngữ hay phương ngữ)	MODEL_TRANSLATED	
+6d3_sense:ee0038010f303a99	âm lướt khởi phát (giai đoạn cơ quan cấu âm di chuyển vào vị trí để phát âm một âm thanh mới)	MODEL_TRANSLATED	
+6d3_sense:a4dd1e4759a567ed	yếu tố lướt mở đầu nguyên âm kép (phần đầu yếu hơn của nguyên âm phức như âm /j/ trong /juː/ của từ 'few')	MODEL_TRANSLATED	
+6d3_sense:830fe5c704ea0f8c	pha chuyển tiếp khởi âm (giai đoạn chuyển động chuẩn bị cấu âm trước khi vào trọng tâm âm vị)	MODEL_TRANSLATED	
+6d3_sense:dd63f54866e4c3e1	tạo âm lướt mở đầu (phát âm giai đoạn lướt chuyển tiếp khi khởi phát một âm phức)	MODEL_TRANSLATED	
+6d3_sense:f1c0df56f304c78a	phát âm phần lướt khởi phát (tạo ra âm chuyển tiếp mở đầu cho âm tiết hoặc nguyên âm đôi)	MODEL_TRANSLATED	
+6d3_sense:0dc8b86ce6f7c365	âm đầu của âm tiết (phần phụ âm mở đầu của âm tiết đứng trước vần và đỉnh âm tiết)	MODEL_TRANSLATED	
+6d3_sense:2ca01852203ab792	từ ghép tách khoảng trắng (từ ghép viết rời có dấu cách giữa các thành tố như 'high school', 'school bus' hay 'science fiction')	MODEL_TRANSLATED	
+6d3_sense:6241b1ee4f555ba7	âm tiết mở (âm tiết không có âm cuối theo sau hạt nhân nên kết thúc bằng một nguyên âm)	MODEL_TRANSLATED	
+6d3_sense:995eb9870f5bc910	nguyên âm mở vừa (được phát âm với vị trí lưỡi nằm khoảng một phần ba quãng đường từ nguyên âm mở lên nguyên âm khép)	MODEL_TRANSLATED	
+6d3_sense:8864702fd2cccf0d	thức cầu nguyện / ước muốn optative (thức động từ trong một số ngôn ngữ như Sanskrit, Hy Lạp cổ, Tamil biểu thị điều mong ước)	MODEL_TRANSLATED	
+6d3_sense:8c9d073c2cd57df2	biểu thức ở thức cầu ước (động từ hoặc cách diễn đạt chia ở thức cầu muốn optative)	MODEL_TRANSLATED	
+6d3_sense:ad165e42668b48b6	thuộc khẩu ngữ / truyền miệng (nói bằng lời hơn là viết ra chữ)	MODEL_TRANSLATED	
+6d3_sense:96bbfce563eb04f5	mang tính khẩu truyền / lời nói (biểu hiện qua phát ngôn nói trực tiếp thay vì văn bản viết)	MODEL_TRANSLATED	
+6d3_sense:b7ad2ece2ee19801	nguyên âm miệng thuần túy (nguyên âm phát âm hoàn toàn qua khoang miệng mà không bị mũi hóa)	MODEL_TRANSLATED	
+6d3_sense:3f2b84c185eff838	số thứ tự (từ biểu thị vị trí thứ bậc tương đối của một phần tử trong một dãy)	MODEL_TRANSLATED	
+6d3_sense:0c87db18fca43bd9	từ chỉ số thứ tự (từ vựng xác định thứ hạng tuần tự của đối tượng trong chuỗi)	MODEL_TRANSLATED	
+6d3_sense:eca7f656218c984b	mang tính định hướng tới đối tượng (truyền đạt ý nghĩa hướng về phía một thực thể xác định)	MODEL_TRANSLATED	
+6d3_sense:222acff974444c12	điểm gốc trực chỉ origo (tâm điểm tham chiếu làm cơ sở xác lập các quan hệ trực chỉ về không gian, thời gian và ngôi)	MODEL_TRANSLATED	
+6d3_sense:97c7b67708886970	âm miệng - mũi (âm thanh lời nói được phát âm sử dụng đồng thời cả khoang miệng lẫn khoang mũi)	MODEL_TRANSLATED	
+6d3_sense:9f8e7889e5606cfb	âm vị miệng - mũi (đơn vị âm thanh phát ra qua sự phối hợp cộng hưởng của cả miệng và mũi)	MODEL_TRANSLATED	
+6d3_sense:50daf6269e98106e	định nghĩa chỉ trỏ bằng ví dụ (cách xác định nghĩa thuật ngữ bằng cách chỉ ra các ví dụ và phản ví dụ cụ thể)	MODEL_TRANSLATED	
+6d3_sense:0ccb89c83f0d06fb	kiểu tròn môi chu ra ngoài (đặc trưng ngữ âm trong tiếng Thụy Điển khi hai môi nhô ra ngoài và giữ khá tách xa nhau)	MODEL_TRANSLATED	
+6d3_sense:fd7cb360ed9d1dcf	hội tụ điều chỉnh lời nói thái quá (tình huống người nói điều chỉnh cách nói theo đối phương một cách quá mức)	MODEL_TRANSLATED	
+6d3_sense:1ded7631c4c0e298	tròn môi quá mức (chu tròn môi hoặc phát âm nguyên âm với độ tròn môi nhiều hơn bình thường)	MODEL_TRANSLATED	
+6d3_sense:e84b7e368ef5df28	uy thế ngôn ngữ công khai (uy tín xã hội có được khi sử dụng biến thể ngôn ngữ chuẩn mực gắn với quyền lực và địa vị)	MODEL_TRANSLATED	
+6d3_sense:925d9ed10d44d8ac	sự chuyển trọng âm về âm tiết cuối (hiện tượng trọng âm dịch chuyển sang âm tiết tận cùng của từ)	MODEL_TRANSLATED	
+6d3_sense:a508e6c7c25d0301	mang trọng âm ở âm tiết cuối (có trọng âm từ rơi vào âm tiết sau cùng)	MODEL_TRANSLATED	
+6d3_sense:ae0454cb4c80162e	ký hiệu chú giải Leipzig P cho bị thể ngoại động (chữ viết tắt chuẩn hóa biểu thị tham thể giống bị thể trong câu ngoại động điển hình)	MODEL_TRANSLATED	
+6d3_sense:67ddce1a8b4c9816	từ ngữ điệu / từ âm vị học (đơn vị từ được xác định theo cấu trúc ngữ điệu và âm vị học)	MODEL_TRANSLATED	
+6d3_sense:11b4b3ea0e0b3aa5	tiểu từ cú pháp biến chức p-word (giới từ hay phó từ không còn chức năng gốc như tiểu từ cụm động từ, dấu nguyên thể hay bán tình thái)	MODEL_TRANSLATED	
+6d3_sense:676e4e5faaa4e5a0	đơn vị dòng thơ Vệ-đà pada (đơn vị thi luật cơ bản gồm một câu thơ tiếng Phạn trong khổ thơ bốn câu kinh Vệ-đà)	MODEL_TRANSLATED	
+6d3_sense:bb60fbd78c8f9f3a	cấu âm tại ngạc cứng (được phát âm bằng cách nâng lưỡi chạm hoặc tiến sát vùng ngạc cứng)	MODEL_TRANSLATED	
+6d3_sense:d9278eed5f87137e	cấu âm tại vòm ngạc / lưng lưỡi (được phát âm ở vòm miệng bằng phần lưng lưỡi)	MODEL_TRANSLATED	
+6d3_sense:ec072fab4a150a57	thuộc âm ngạc cứng (có vị trí cấu âm tại ngạc cứng trong hệ thống âm vị học)	MODEL_TRANSLATED	
+6d3_sense:c303e499294d8030	thuộc âm vòm ngạc - lưng lưỡi (có điểm cấu âm nằm trên vòm miệng cứng hoặc mềm)	MODEL_TRANSLATED	
+6d3_sense:16714e1b2fbf87e8	mang đặc trưng cấu âm ngạc cứng (biểu hiện tính chất âm cấu âm tại ngạc cứng trong biến đổi hình âm)	MODEL_TRANSLATED	
+6d3_sense:ae781bc0dfc6698d	liên quan cấu âm vòm ngạc (thuộc hệ phụ âm cấu âm bởi phần mặt hoặc lưng lưỡi hướng lên vòm ngạc)	MODEL_TRANSLATED	
+6d3_sense:ba3d1cb87a9f570a	tính chất ngạc cứng (đặc tính của một âm thanh có vị trí cấu âm tại ngạc cứng)	MODEL_TRANSLATED	
+6d3_sense:7b1bf4d0c869e8a6	đặc trưng âm ngạc cứng (chất lượng âm vị học của phụ âm cấu âm ở vùng ngạc cứng)	MODEL_TRANSLATED	
+6d3_sense:be6fea5d3cf93384	thuộc quá trình ngạc cứng hóa (có liên quan đến hiện tượng biến âm trở thành âm ngạc cứng)	MODEL_TRANSLATED	
+6d3_sense:2ffafcc809fb65fb	tiền tố chỉ ngạc cứng (thành tố cấu tạo thuật ngữ mang nghĩa liên quan đến vùng vòm ngạc)	MODEL_TRANSLATED	
+6d3_sense:8cc2d8879c938a59	yếu tố tiền tố thuộc vòm ngạc (thành tố thuật ngữ âm vị học chỉ vị trí ngạc cứng hoặc vòm miệng)	MODEL_TRANSLATED	
+6d3_sense:c2992d2230976eb4	kỹ thuật in dấu ngạc palatography (phương pháp quét chất chỉ thị màu lên lưỡi hoặc vòm miệng rồi chụp ảnh vết tiếp xúc khi phát âm)	MODEL_TRANSLATED	
+6d3_sense:1c71f1cbef5462c0	phép đo dấu tiếp xúc ngạc (kỹ thuật ghi nhận vùng tiếp xúc của lưỡi trên vòm miệng khi phát âm các âm vị)	MODEL_TRANSLATED	
+6d3_sense:70cba1f47c755887	phụ âm ngạc mềm tiền tiến / ngạc hóa (âm ngạc mềm phát âm lùi về trước tại vùng giáp ngạc cứng)	MODEL_TRANSLATED	
+6d3_sense:cb4c88267955fb98	ngữ hệ Pama-Nyungan (ngữ hệ được đề xuất bao trùm phần lớn ngôn ngữ thổ dân Úc trừ khu vực tây bắc)	MODEL_TRANSLATED	
+6d3_sense:4f0171d319599069	cấu trúc bán đẳng lập - chính phụ (chiến lược nối mệnh đề trung gian nối mệnh đề phụ đặt trước với mệnh đề chính bằng liên từ đẳng lập)	MODEL_TRANSLATED	
+6d3_sense:eeb88d946a8f6e5d	ký hiệu cận IPA (ký hiệu phiên âm thường dùng song song với Bảng IPA nhưng chưa được Hiệp hội Ngữ âm Quốc tế công nhận chính thức)	MODEL_TRANSLATED	
+6d3_sense:fe7b837667dee526	hệ hình biến tố từ (tập hợp toàn bộ các biến thể cùng chia sẻ một căn tố chung, đặc biệt là hệ thống dạng biến hình của một từ)	MODEL_TRANSLATED	
+6d3_sense:5830ecf3c01d2fec	sự thêm âm cuối từ paragoge (hiện tượng chêm thêm một âm, âm tiết hoặc chữ cái vào cuối từ theo diễn biến tự nhiên hay ngữ pháp)	MODEL_TRANSLATED	
+6d3_sense:ff11cca676df9f49	thuộc âm thêm cuối từ (liên quan đến hoặc đóng vai trò âm được chêm thêm vào cuối từ để kéo dài từ)	MODEL_TRANSLATED	
+6d3_sense:a52de8b0583c12e1	phép nói lảng nhưng cố ý nhắc tới paralipsis (biện pháp tu từ giả vờ bỏ qua hoặc không nhắc tới điều gì nhưng lại chính thức nêu ra nó)	MODEL_TRANSLATED	
+6d3_sense:d12ae64d8ba0b2f1	phép sóng đôi cú pháp (việc đặt kề hai hay nhiều cấu trúc cú pháp tương đồng nhau nhằm tạo hiệu ứng tu từ)	MODEL_TRANSLATED	
+6d3_sense:fea9235ab7d1da27	biến tố phân tích dùng trợ động từ sum (chỉ cách chia động từ Latin kết hợp động từ 'sum' với dạng phân từ như 'amaturus sum')	MODEL_TRANSLATED	
+6d3_sense:33592135e122e9c1	sự ghép hợp kèm phụ tố đồng thời (cấu tạo từ kết hợp giữa ghép từ và gắn phụ tố cùng lúc như trong 'brown-eyed')	MODEL_TRANSLATED	
+6d3_sense:386da80d8f5c122e	cấu tạo từ song phụ tố đồng thời (quá trình tạo từ ghép đồng thời cả tiền tố lẫn hậu tố như 'multifaceted')	MODEL_TRANSLATED	
+6d3_sense:d1d7d9976d996a00	tạo bởi ghép phụ tố đồng thời (chỉ từ ghép hình thành nhờ gắn nhiều phụ tố cùng lúc mà không qua hình thức trung gian)	MODEL_TRANSLATED	
+6d3_sense:2937c78f74c7dadf	phép đặt cạnh không liên từ parataxis (lối nói hoặc viết xếp các mệnh đề hay ngữ cạnh nhau mà không dùng liên từ kết nối)	MODEL_TRANSLATED	
+6d3_sense:d54f17d6189362b1	đẳng âm tiết qua mọi biến cách (có cùng số lượng âm tiết ở tất cả các hình thái biến cách của từ)	MODEL_TRANSLATED	
+6d3_sense:1dd356ecc843243d	lời nói hiện thực hóa parole (việc sử dụng ngôn ngữ trong thực tế giao tiếp, đối lập với hệ thống ngôn ngữ trừu tượng langue)	MODEL_TRANSLATED	
+6d3_sense:858e0d9ffbf6b923	từ đồng gốc / cận âm paronym (từ phát sinh từ cùng gốc hay thân từ với từ khác, gồm từ cùng nguồn gốc và từ ngoại lai đồng hóa)	MODEL_TRANSLATED	
+6d3_sense:f1a1293888c1d904	cùng gốc căn tố (có chung căn tố hoặc nguồn gốc phái sinh với từ khác)	MODEL_TRANSLATED	
+6d3_sense:b2ffe6220061d259	cận âm khác nghĩa (có âm đọc tương tự nhau nhưng khác chính tả và khác hẳn về ngữ nghĩa)	MODEL_TRANSLATED	
+6d3_sense:c986f40756f7e003	có trọng âm ở âm tiết áp chót (thuộc về hoặc liên quan đến từ có trọng âm rơi vào âm tiết kế cuối)	MODEL_TRANSLATED	
+6d3_sense:f4533b6fc95a48d4	phân tích cú pháp (phân tách câu thành các thành phần, chỉ rõ từ loại và quan hệ ngữ pháp giữa chúng)	MODEL_TRANSLATED	
+6d3_sense:9e780a8092bdbd67	được phân tích cú pháp hợp lệ (về chuỗi văn bản hay câu: tuân thủ đúng quy tắc ngữ pháp và hợp lệ về mặt cú pháp)	MODEL_TRANSLATED	
+6d3_sense:d0edb2c304834a74	thuộc phân từ (thuộc về, liên quan đến hoặc mang bản chất của phân từ)	MODEL_TRANSLATED	
+6d3_sense:dd10c85d8088afb7	theo chức năng phân từ (theo cách thức hoặc vai trò của một phân từ ngữ pháp)	MODEL_TRANSLATED	
+6d3_sense:31b8b007702b7db8	chỉ bộ phận / bộ phận cách (biểu thị một phần tách ra chứ không phải toàn bộ tổng thể của sự vật)	MODEL_TRANSLATED	
+6d3_sense:fae6688eaff0745e	ký hiệu chú giải Leipzig PASS cho bị động (chữ viết tắt chuẩn hóa biểu thị thái bị động passive trong phân tích hình vị)	MODEL_TRANSLATED	
+6d3_sense:90f5fe41584e61fc	ở thể bị động (theo thái bị động; sử dụng cấu trúc câu bị động)	MODEL_TRANSLATED	
+6d3_sense:78e0870b0292f565	có thể bị động hóa (có khả năng chuyển đổi từ cấu trúc chủ động sang thể bị động)	MODEL_TRANSLATED	
+6d3_sense:e523ae230109573e	quá trình bị động hóa (quá trình biến đổi một kết cấu hoặc động từ sang hình thái bị động)	MODEL_TRANSLATED	
+6d3_sense:3ef34ccc942fbaf6	chuyển sang thể bị động (biến đổi động từ hoặc câu từ thái chủ động sang thái bị động)	MODEL_TRANSLATED	
+6d3_sense:159edf6c502dad84	thuộc thì quá khứ (biểu thị hành động đã xảy ra rồi hoặc trạng thái từng tồn tại trước đây)	MODEL_TRANSLATED	
+6d3_sense:51df8885067aaf7b	mang nghĩa quá khứ (chỉ thì ngữ pháp biểu đạt sự việc đã hoàn thành hoặc trạng thái thuộc về quá khứ)	MODEL_TRANSLATED	
+6d3_sense:d185a2db2f944b82	thì quá khứ tiền hoàn thành (thì kép trong tiếng Pháp, Tây Ban Nha, Bồ Đào Nha, Ý ghép trợ động từ quá khứ đơn với quá khứ phân từ)	MODEL_TRANSLATED	
+6d3_sense:cc44bc8a52afed59	thì quá khứ trần thuật lịch sử (thì dùng trong văn viết hoặc kể chuyện ở tiếng Pháp, Ý chỉ hành động đã kết thúc hẳn trong quá khứ)	MODEL_TRANSLATED	
+6d3_sense:0699c8a91842c3f3	hình thái thì quá khứ lịch sử (biến tố động từ dùng trong tự sự văn học chỉ sự kiện đã khép lại trong quá khứ)	MODEL_TRANSLATED	
+6d3_sense:ce21a6fe28977a6d	thì quá khứ lặp lại (thì trong tiếng Litva diễn tả hành động lặp đi lặp lại trọn vẹn trong quá khứ và có thể vẫn tiếp diễn)	MODEL_TRANSLATED	
+6d3_sense:776af10d87571651	hình thái quá khứ thói quen sử thi (biến thể động từ thêm -σκ- trong tiếng Hy Lạp cổ thời Homeric biểu thị hành động thường xuyên lặp lại)	MODEL_TRANSLATED	
+6d3_sense:d6d3bab6ea025f2b	thuộc quá khứ phân từ (của hoặc liên quan đến hình thái quá khứ phân từ của động từ)	MODEL_TRANSLATED	
+6d3_sense:1d5ca5f152145ac5	thì quá khứ hoàn thành tiếp diễn (thì diễn tả hành động kéo dài liên tục tới một mốc trong quá khứ, cấu tạo trong tiếng Anh bằng 'had been + V-ing')	MODEL_TRANSLATED	
+6d3_sense:573637ecf4610aa6	chỉ dân tộc / xuất xứ quốc gia (phái sinh từ tên quốc gia để chỉ người dân hoặc cư dân nước đó)	MODEL_TRANSLATED	
+6d3_sense:6456106d346b8e0f	[Cần rà soát nguồn] Nghĩa thẩm mỹ/bố cục chung ("Coherent or decorative arrangement") của "pattern" bị gắn nhầm vào linguistics/morphology	HUMAN_REVIEW_REQUIRED	off_domain_general_sense
+6d3_sense:0659f20628622e3e	thuộc số ít vừa / số vài (chỉ hình thức ngữ pháp quy chiếu vài ba đến khoảng mười đối tượng, như một nhóm nhỏ)	MODEL_TRANSLATED	
+6d3_sense:e40b8ee9ccf3b1c6	mang nghĩa số vài (biểu thị hình thái biến đổi cho nhóm nhỏ khoảng ba đến mười sự vật hay người)	MODEL_TRANSLATED	
+6d3_sense:c8913493a9d7b092	chỉ số lượng ít nhỏ (diễn đạt mức độ hoặc số lượng tương đối ít ỏi)	MODEL_TRANSLATED	
+6d3_sense:a3c464c72e5e8795	phạm trù số vài paucal (hình thái số lượng ngữ pháp chỉ một vài sự vật khoảng ba đến mười, phân biệt với số ít, số đôi, số ba và số nhiều)	MODEL_TRANSLATED	
+6d3_sense:e9a2dde59a3243af	khoảng ngắt ngữ điệu cuối câu pausa (khoảng ngưng giữa các đơn vị ngữ điệu, chẳng hạn tại điểm kết thúc câu)	MODEL_TRANSLATED	
+6d3_sense:3934bfdcf97972c1	thành tố đối ứng trong dãy (một phần tử trong chuỗi hoặc phạm trù như từ cùng gốc, tha hình vị hay tha âm vị đối ứng)	MODEL_TRANSLATED	
+6d3_sense:ae4b6d43f033c29e	tổ hợp năm nguyên âm liên tiếp (chuỗi năm nguyên âm phát âm thành hoặc gần như trong cùng một âm tiết)	MODEL_TRANSLATED	
+6d3_sense:df6441a2a8ea20b9	nửa câu thơ ngũ bộ (đơn vị thi luật có độ dài bằng một nửa câu thơ năm bước chân)	MODEL_TRANSLATED	
+6d3_sense:dcac57f9463ec904	thuộc nửa câu thơ ngũ bộ (liên quan đến đơn vị nhịp điệu nửa dòng ngũ bộ penthemimer)	MODEL_TRANSLATED	
+6d3_sense:73f6edd12e43782f	ở vị trí áp chót (thuộc về hoặc liên quan đến âm tiết đứng ngay trước âm tiết cuối cùng của từ)	MODEL_TRANSLATED	
+6d3_sense:23c2fa288ae0ba9d	âm va chạm cơ quan cấu âm (được tạo ra bằng cách đập mạnh hai cơ quan cấu âm vào nhau như chép môi hay nghiến răng)	MODEL_TRANSLATED	
+6d3_sense:b482982763abcd66	thuộc âm gõ va chạm (liên quan đến âm tố tạo ra khi gõ chạm trực tiếp các cơ quan miệng với nhau)	MODEL_TRANSLATED	
+6d3_sense:ce224e8fa1b82434	thì hoàn thành / hình thái hoàn thành (thì hoàn thành trong hệ thống thời hoặc một hình thái chia ở thì đó)	MODEL_TRANSLATED	
+6d3_sense:941662379d459c0f	hình thái thì hoàn thành (thì hoàn thành hoặc biến thể hình thái động từ của thì hoàn thành)	MODEL_TRANSLATED	
+6d3_sense:469da25c1a0fb31e	quá khứ phân từ bị động hoàn thành (phân từ phổ biến trong tiếng Latin, Hy Lạp mô tả sự việc đã tác động lên chủ ngữ trong quá khứ)	MODEL_TRANSLATED	
+6d3_sense:16eb5671bdd03592	thuộc thể hoàn thành (thuộc về hoặc liên quan đến thể động từ biểu thị hành động trọn vẹn)	MODEL_TRANSLATED	
+6d3_sense:fa4b63430fe1cd7a	thuộc thì hoàn thành (thuộc về hoặc liên quan đến một thì hoàn thành trong ngữ pháp)	MODEL_TRANSLATED	
+6d3_sense:c22194d5dd240868	hình thái động từ thể hoàn thành (một dạng động từ biểu thị thể hoàn thành của hành động)	MODEL_TRANSLATED	
+6d3_sense:cf035c8d8955c576	tính hoàn thành thể (trạng thái hoặc đặc tính mang thể hoàn thành của động từ)	MODEL_TRANSLATED	
+6d3_sense:a617b0af73fe7283	quá trình chuyển sang thể hoàn thành (cách cấu tạo động từ thể hoàn thành từ thân động từ thể chưa hoàn thành)	MODEL_TRANSLATED	
+6d3_sense:82ba0c87830ae1eb	hành ngôn thực tế performance (việc người bản ngữ thực sự sử dụng ngôn ngữ trong tình huống cụ thể, đối lập với năng lực ngôn ngữ competence)	MODEL_TRANSLATED	
+6d3_sense:42233ce86288e35f	câu cấu trúc treo cuối periodic (câu có mệnh đề chính đặt ở phần cuối, sau các mệnh đề phụ thuộc đứng trước)	MODEL_TRANSLATED	
+6d3_sense:94186dd699634ae4	vùng ngoại biên cú pháp (những hiện tượng ngôn ngữ bất thường và ít gặp hơn, đối lập với vùng lõi phổ biến đều đặn)	MODEL_TRANSLATED	
+6d3_sense:e1b5a9d15685e47a	vùng ngoại vi hệ thống ngôn ngữ (các yếu tố hình thái bất quy tắc và hiếm gặp nằm ngoài phần lõi quy tắc chuẩn)	MODEL_TRANSLATED	
+6d3_sense:8e8422000af03c6d	cách chia động từ phân tích dùng trợ động từ (phép chia động từ được tạo bằng động từ đơn kết hợp một hay nhiều trợ động từ)	MODEL_TRANSLATED	
+6d3_sense:2e025a8c89a5a2fe	cách chuyển động xuyên dọc theo perlative (mô tả cách ngữ pháp biểu thị chuyển động xuyên qua hoặc dọc theo danh từ đối tượng)	MODEL_TRANSLATED	
+6d3_sense:70c81aa6d2e31aca	cách dọc theo perlative (cách ngữ pháp chỉ sự di chuyển đi qua hay dọc theo sự vật, còn gọi là cách pergressive)	MODEL_TRANSLATED	
+6d3_sense:2cfa613e03630794	gây tác động xuyên ngôn hành (tạo ra được hiệu quả tác động tâm lý hoặc hành vi ở người nghe thông qua phát ngôn)	MODEL_TRANSLATED	
+6d3_sense:30a89e3987aba3db	thức cho phép (hình thái ngữ pháp biểu thị hành động được người nói cho phép thực hiện)	MODEL_TRANSLATED	
+6d3_sense:0f44f774e22d5a87	chỉ nhân xưng có nhân cách (về danh từ hoặc đại từ: quy chiếu riêng tới con người và các thực thể có nhân tính như thần linh hay vật nhân hóa)	MODEL_TRANSLATED	
+6d3_sense:9110b7be51a3e156	thuộc ngôi ngữ pháp (liên quan đến phạm trù ngôi thứ nhất, ngôi thứ hai, ngôi thứ ba trong ngữ pháp)	MODEL_TRANSLATED	
+6d3_sense:98f6a42fb26c9bd1	liên quan đến ngôi biến tố (thuộc hệ thống đánh dấu ngôi thứ nhất, thứ hai hoặc thứ ba trên hình thái từ)	MODEL_TRANSLATED	
+6d3_sense:0adeeef297897751	ký hiệu chú giải Leipzig PFV cho thể hoàn thành (chữ viết tắt chuẩn hóa biểu thị thể hoàn thành perfective trong phân tích hình vị)	MODEL_TRANSLATED	
+6d3_sense:f1a867f5425b7885	cấu âm yết hầu (được phát âm bằng cách kéo gốc lưỡi về phía thành sau yết hầu dưới lưỡi gà, không áp dụng cho âm tắc)	MODEL_TRANSLATED	
+6d3_sense:a685a72076dd72c9	phụ âm yết hầu (âm thanh lời nói được cấu âm tại vùng yết hầu)	MODEL_TRANSLATED	
+6d3_sense:b819eeb99ab90995	sự yết hầu hóa (hành động hoặc quá trình khiến một âm bị co thắt yết hầu hóa khi phát âm)	MODEL_TRANSLATED	
+6d3_sense:b5f5a851b9d3a0d9	yết hầu hóa (thắt hẹp khoang yết hầu trong khi đang cấu âm một âm thanh khác)	MODEL_TRANSLATED	
+6d3_sense:5a6aff28969f6f91	mang tính kết giao xã hội phatic (liên quan đến từ ngữ dùng để duy trì quan hệ xã giao mà nội dung nghĩa từ vựng mờ nhạt hoặc vắng mặt)	MODEL_TRANSLATED	
+6d3_sense:2c5f0090ad004442	thuộc nhịp thơ Pherecratean (gồm ba âm bộ thi luật thường là âm bộ hai nặng, âm bộ một nặng hai nhẹ rồi hai nặng)	MODEL_TRANSLATED	
+6d3_sense:5f7475aa1c0da423	âm tố (đoạn âm thanh lời nói có đặc tính vật lý hay tri giác riêng biệt, xét như sự kiện vật lý độc lập với hệ thống âm vị)	MODEL_TRANSLATED	
+6d3_sense:71fae0c5e07b2e3e	âm tố vật lý trong ngữ âm (đơn vị âm lời nói cụ thể mang đặc trưng vật lý và thính giác tách biệt khỏi giá trị khu biệt âm vị)	MODEL_TRANSLATED	
+6d3_sense:86cceadc435d3cc8	đơn vị âm tố phát âm (đoạn âm thanh lời nói cụ thể có đặc trưng âm học riêng biệt)	MODEL_TRANSLATED	
+6d3_sense:8f1211376c610bf9	sự hợp nhất hai âm vị (hiện tượng hai âm vị vốn phân biệt gộp lại thành một âm vị duy nhất)	MODEL_TRANSLATED	

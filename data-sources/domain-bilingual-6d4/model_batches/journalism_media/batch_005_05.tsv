@@ -1,0 +1,261 @@
+sense_id	meaningVi	translationStatus	note
+6d3_sense:50527e3700295c5a	[Cần rà soát nguồn] Định nghĩa của "title EIDR" chứa mã đánh dấu wiki thô ([[identifier]], [[editEIDR]], [[Movie]]) và bị cắt cụt giữa chừng ("can be used for...")	HUMAN_REVIEW_REQUIRED	unclean_schema_markup_truncated
+6d3_sense:58377d7fb77b2d22	bản nhạc chủ đề cùng tên (bản thu âm có cùng tên với album, EP hoặc bộ phim mà nó trích ra)	MODEL_TRANSLATED	
+6d3_sense:0c398649683dc2f5	ký hiệu chờ bổ sung thông tin (ký hiệu đặt chỗ trước khi xuất bản cho thông tin chưa có sẵn và sẽ điền sau)	MODEL_TRANSLATED	
+6d3_sense:eaa9ffe11953f12c	còn tiếp ở kỳ sau (câu dùng ở cuối một kỳ ấn phẩm nhiều kỳ hoặc chương trình để báo câu chuyện tiếp tục ở tập sau)	MODEL_TRANSLATED	
+6d3_sense:b2a2116af900e64b	còn tiếp ở tập sau (lời dẫn cuối một tập chương trình phát sóng nhiều kỳ báo hiệu nội dung tiếp diễn ở tập kế tiếp)	MODEL_TRANSLATED	
+6d3_sense:7b201af40e949da1	nhấn mạnh quá mức thì chẳng có gì nổi bật (nguyên tắc biên tập khuyên không nên tô đậm hay nhấn mạnh quá nhiều yếu tố cùng lúc)	MODEL_TRANSLATED	
+6d3_sense:5dfc6145da255669	ô ký tự lỗi phông tofu (ô vuông trống hoặc chứa dấu chấm hỏi hay mã thập lục phân hiển thị thay thế cho ký tự không được phông chữ hỗ trợ)	MODEL_TRANSLATED	
+6d3_sense:032e20b1af34fb37	mẫu quảng cáo đóng khung tối giản (quảng cáo in trên báo hoặc tạp chí chỉ có chữ căn giữa đơn giản màu đen trắng trong khung viền gọn)	MODEL_TRANSLATED	
+6d3_sense:c3793aa8437e9b0c	lỗi xếp tít kề sát nhau (trong dàn trang báo, lỗi đặt các bài báo cạnh nhau khiến tít bài dính liền hoặc tít bài này áp sát ảnh bài kia)	MODEL_TRANSLATED	
+6d3_sense:73ed959623aac162	giọng văn và sắc thái biểu đạt (cách thức diễn đạt trong lời nói hay văn bản xét về lựa chọn từ ngữ, hàm ý, cảm xúc và ngữ vực)	MODEL_TRANSLATED	
+6d3_sense:dd31cd4a5c7783e6	giọng điệu truyền thông (cách thức diễn đạt qua ngôn từ, sắc thái biểu cảm và ngữ vực trong sản phẩm truyền thông)	MODEL_TRANSLATED	
+6d3_sense:9c6371aa4c844026	dấu trọng âm tiếng Hy Lạp hiện đại (ký hiệu dấu phụ ⟨ ΄ ⟩ đặt trên nguyên âm thuộc âm tiết mang trọng âm trong chữ Hy Lạp hiện đại)	MODEL_TRANSLATED	
+6d3_sense:20276b95f48ffa46	[Cần rà soát nguồn] Tên riêng nhân vật hư cấu ("cộng sự của Lone Ranger") của "Tonto" bị gắn nhầm vào journalism_media/publishing	HUMAN_REVIEW_REQUIRED	off_domain_fiction_character
+6d3_sense:4256692c57d143a8	định dạng phát thanh top 40 ca khúc (mô hình chương trình phát thanh âm nhạc thường phát 40 bài hát thịnh hành nhất tại thời điểm đó)	MODEL_TRANSLATED	
+6d3_sense:f16554766d644709	chủ đề tâm điểm thời sự (vấn đề chính đang được dư luận quan tâm nhất tại thời điểm hiện tại)	MODEL_TRANSLATED	
+6d3_sense:8c2db9539b52fea9	câu chủ đề đoạn văn (câu mở đầu đoạn văn nêu khái quát nội dung chính sẽ được triển khai tiếp theo trong đoạn)	MODEL_TRANSLATED	
+6d3_sense:838ad0db52d975eb	câu chủ đề mở đoạn (câu đầu đoạn nêu ý khái quát sẽ được trình bày trong phần còn lại của đoạn văn)	MODEL_TRANSLATED	
+6d3_sense:764b44c102bb9721	định dạng phát thanh trò chuyện nhạy cảm (mô hình chương trình phát thanh giao lưu thính giả thập niên 1970 chuyên bàn luận chủ đề tình dục thân mật)	MODEL_TRANSLATED	
+6d3_sense:a3d0cd8195f22dbb	nét cuốn hút gai góc giữ chân khán giả (chất sắc sảo, khác lạ hoặc lôi cuốn giúp chương trình duy trì sự chú ý của công chúng)	MODEL_TRANSLATED	
+6d3_sense:efad451a2b25f8a9	[Cần rà soát nguồn] Nghĩa khoa học viễn tưởng ("du hành bằng tàu vũ trụ động cơ nhiệt hạch") của "torch" bị gắn nhầm vào journalism_media/publishing	HUMAN_REVIEW_REQUIRED	off_domain_scifi_sense
+6d3_sense:7eedccf7e82a6014	[Cần rà soát nguồn] Nghĩa khoa học viễn tưởng ("du hành bằng tàu vũ trụ động cơ nhiệt hạch") của "torch" bị gắn nhầm vào journalism_media/media_studies	HUMAN_REVIEW_REQUIRED	off_domain_scifi_sense
+6d3_sense:2582875ef1680fbb	lời dẫn chuyển tiếp người dẫn (động tác bàn giao phần dẫn từ người dẫn chương trình này sang người dẫn kế tiếp trên sóng)	MODEL_TRANSLATED	
+6d3_sense:55fdc93d4e4c75ce	lời chuyển sóng giữa các người dẫn (sự chuyển giao lượt dẫn chương trình được người dẫn trước giới thiệu trực tiếp)	MODEL_TRANSLATED	
+6d3_sense:fb641d6b40fce8dc	câu hỏi bấm chuông giành quyền trả lời (dạng câu hỏi mở cho phép bất kỳ thí sinh của đội nào bấm chuông trước được quyền trả lời trong cuộc thi đố vui)	MODEL_TRANSLATED	
+6d3_sense:79b2ea8254ab12a2	tổng thời lượng phần băng ghi hình (tổng thời gian của phần tư liệu ghi âm hoặc ghi hình nằm trong toàn bộ thời lượng bản tin)	MODEL_TRANSLATED	
+6d3_sense:60b60f6a2211445a	tổng thời lượng bản tin (toàn bộ thời gian phát sóng một tin bài tính từ lúc phát thanh viên mở đầu đến khi kết thúc, gồm cả phần băng tư liệu)	MODEL_TRANSLATED	
+6d3_sense:168807cdaf4b0a27	thư viện đồ chơi cho gia đình (dịch vụ kiểu thư viện cho mượn hoặc cho thuê đồ chơi, trò chơi xếp hình và tổ chức chương trình cho các gia đình)	MODEL_TRANSLATED	
+6d3_sense:a5fb7b2cee6da39d	[Cần rà soát nguồn] Nghĩa khoa học viễn tưởng ("chùm tia kéo hút vật thể từ xa") của "tractor beam" bị gắn nhầm vào journalism_media/publishing	HUMAN_REVIEW_REQUIRED	off_domain_scifi_sense
+6d3_sense:866fe2a7c11beb88	[Cần rà soát nguồn] Nghĩa khoa học viễn tưởng ("chùm tia kéo hút vật thể từ xa") của "tractor beam" bị gắn nhầm vào journalism_media/media_studies	HUMAN_REVIEW_REQUIRED	off_domain_scifi_sense
+6d3_sense:be50880498cd7aca	tác phẩm hoặc nhà xuất bản truyền thống (ấn phẩm phát hành qua nhà xuất bản độc lập bên thứ ba hoặc bản thân nhà xuất bản theo mô hình truyền thống)	MODEL_TRANSLATED	
+6d3_sense:e1e13b5743f36587	người hùng bi kịch (nhân vật chính mang khuyết điểm bi kịch dẫn đến sự sụp đổ của chính bản thân trong tác phẩm)	MODEL_TRANSLATED	
+6d3_sense:2f751ffec95d2159	đoạn giới thiệu phim sắp chiếu trên truyền hình (đoạn trích quảng bá phát trên sóng truyền hình cho phim hoặc chương trình sắp phát)	MODEL_TRANSLATED	
+6d3_sense:1b4c0a9f1c3baa46	đoạn giới thiệu tác phẩm sắp ra mắt (bản xem trước quảng bá cho phim điện ảnh, trò chơi điện tử hoặc chương trình truyền hình)	MODEL_TRANSLATED	
+6d3_sense:728486fbfc3ca0d2	đoạn quảng bá phim hoặc loạt chương trình (clip giới thiệu cho một bộ phim, mùa phim hoặc tập phát sóng truyền hình/phát thanh)	MODEL_TRANSLATED	
+6d3_sense:b0b623f407506b63	[Cần rà soát nguồn] Thuộc tính lược đồ giao thông ("tên đoàn tàu") của "train Name" bị gắn nhầm vào journalism_media/publishing	HUMAN_REVIEW_REQUIRED	off_domain_schema_property
+6d3_sense:1fd829226d96ae05	vết xước dọc trên cuộn phim (vết trầy xước thẳng đứng kéo dài qua nhiều khung hình trên phim nhựa)	MODEL_TRANSLATED	
+6d3_sense:be93992e145f7c93	đã được ghi âm trước để phát sóng sau (trạng thái chương trình thu sẵn trước khi phát lên sóng)	MODEL_TRANSLATED	
+6d3_sense:ecd5553f01ee62c6	[Cần rà soát nguồn] Mục từ "transformer" chỉ là biến thể viết hoa/thường của "Transformer" thiếu định nghĩa độc lập	HUMAN_REVIEW_REQUIRED	form_of_case_variant_stub
+6d3_sense:6c9526e2cf994d7f	có thể truyền phát được (có khả năng truyền tải qua sóng phát thanh, truyền hình hoặc mạng truyền thông)	MODEL_TRANSLATED	
+6d3_sense:c0bacd68af27790f	[Cần rà soát nguồn] Nghĩa khoa học viễn tưởng ("tàu vũ trụ thương mại vận hành giữa các hành tinh") của "transorbital" bị gắn nhầm vào journalism_media/publishing	HUMAN_REVIEW_REQUIRED	off_domain_scifi_sense
+6d3_sense:1b81abd200f2c32d	[Cần rà soát nguồn] Nghĩa chung quá rộng ("người hoặc vật thực hiện việc vận chuyển") của "transporter" thiếu ngữ cảnh báo chí/xuất bản	HUMAN_REVIEW_REQUIRED	off_domain_general_sense
+6d3_sense:898281955666a395	dòng đính chính hoặc rút bài đầu bản tin (dòng văn bản gắn ở đầu bài báo giải thích lý do bài viết bị thu hồi hoặc sửa chữa)	MODEL_TRANSLATED	
+6d3_sense:c4be12808e6b3dc7	ray trượt phông màn trường quay (thanh ray dẫn hướng dùng để kéo mở phông màn trên sân khấu hoặc trường quay)	MODEL_TRANSLATED	
+6d3_sense:2507920e457da4b6	thanh ray kéo phông màn (đường ray trượt cho rèm hoặc phông nền trường quay)	MODEL_TRANSLATED	
+6d3_sense:5f818297bd453765	bản tóm tắt kịch bản đề xuất (bản tóm lược ngắn gọn ở ngôi thứ ba, thì hiện tại trình bày ý tưởng một bộ phim dự kiến)	MODEL_TRANSLATED	
+6d3_sense:c31f9a312f30cb7b	bài báo phân tích xu hướng (bài viết giải thích một xu hướng hoặc vấn đề thời sự, thường minh họa bằng giai thoại, số liệu và ý kiến chuyên gia)	MODEL_TRANSLATED	
+6d3_sense:efa2ac95c90e0aea	nhân vật kẻ lừa lọc xảo quyệt trong truyện dân gian (hình mẫu nhân vật thần thoại hoặc văn học dùng mưu mẹo thách thức quyền uy và chơi khăm kẻ khác)	MODEL_TRANSLATED	
+6d3_sense:577c8c603ce7f9b4	hình tượng nhân vật láu cá trong văn học và truyền thuyết (nhân vật dùng trí khôn và mánh khóe để đối đầu quyền lực hoặc trêu chọc người khác)	MODEL_TRANSLATED	
+6d3_sense:f463df2eef396df0	khổ sách gấp 32 trang (khổ giấy và kích thước sách in tương ứng khoảng 3,75–5 inch × 2,5–3,125 inch)	MODEL_TRANSLATED	
+6d3_sense:fe04426ccaae02ca	mép xén sách sau khi đóng gáy (bất kỳ cạnh nào trong ba mép trang sách được xén phẳng bằng dao cắt sau công đoạn đóng quyển)	MODEL_TRANSLATED	
+6d3_sense:c3fcd573c95e2e13	bài thơ tám câu thể triolet (thể thơ tám dòng nhịp bốn chữ iamb theo sơ đồ vần ABaAabAB)	MODEL_TRANSLATED	
+6d3_sense:32b6c1435d5bc61e	có ba bàn chân thơ (mang cấu trúc gồm ba âm tiết/nhịp thơ trong mỗi dòng)	MODEL_TRANSLATED	
+6d3_sense:a443bb9359752f5d	[Cần rà soát nguồn] Nghĩa chung phi báo chí ("công trình hoặc vật có ba tầng") của "triple-decker" bị gắn nhầm vào journalism_media/journalism	HUMAN_REVIEW_REQUIRED	off_domain_general_sense
+6d3_sense:ad7c2e82bd4e9a76	[Cần rà soát nguồn] Nghĩa khoa học viễn tưởng ("cỗ máy chiến tranh ba chân của người sao Hỏa") của "tripod" bị gắn nhầm vào journalism_media/publishing	HUMAN_REVIEW_REQUIRED	off_domain_scifi_sense
+6d3_sense:a5e4bc7d0b11d932	[Cần rà soát nguồn] Nghĩa khoa học viễn tưởng ("cỗ máy chiến tranh ba chân của người sao Hỏa") của "tripod" bị gắn nhầm vào journalism_media/media_studies	HUMAN_REVIEW_REQUIRED	off_domain_scifi_sense
+6d3_sense:0a4c978bc4d5a063	nhóm ba nhịp thơ (tập hợp ba bàn chân thơ gộp chung trong một trường đoạn nhịp điệu thi ca)	MODEL_TRANSLATED	
+6d3_sense:121e8e39d4dfa291	bộ ba tác phẩm hoặc nhân vật tiêu biểu (nhóm ba người hay ba tác phẩm cùng đại diện cho một chủ đề hoặc lĩnh vực cụ thể)	MODEL_TRANSLATED	
+6d3_sense:9ab764787f11401c	bộ ba chủ đề (tập hợp ba tác phẩm hoặc nhân vật được xem là tiêu biểu cho cùng một dòng chảy hay chủ đề)	MODEL_TRANSLATED	
+6d3_sense:f32941c53c9abed9	[Cần rà soát nguồn] Định nghĩa tiếng Anh của "trochaic" phụ thuộc ngữ cảnh hồi chỉ ("of this kind") mà thiếu tiền từ giải thích	HUMAN_REVIEW_REQUIRED	incomplete_anaphoric_definition
+6d3_sense:d1be8dba805b9f2c	giá treo đèn kéo giãn hình chữ U (bộ gá nối dài dạng ống lồng dùng treo đèn chiếu sáng trên trường quay)	MODEL_TRANSLATED	
+6d3_sense:106434f40d1a46c3	[Cần rà soát nguồn] Nghĩa tổng quát ("tập hợp đông người") của "troop" thiếu ngữ cảnh báo chí/phát thanh	HUMAN_REVIEW_REQUIRED	off_domain_general_sense
+6d3_sense:3eaf464507393786	[Cần rà soát nguồn] Nghĩa tổng quát ("tập hợp đông người") của "troop" thiếu ngữ cảnh media_studies	HUMAN_REVIEW_REQUIRED	off_domain_general_sense
+6d3_sense:ab4ad2570f752bd9	mô-típ lặp lại trong sáng tác (yếu tố, hình tượng hoặc tình tiết lặp đi lặp lại xuyên suốt một thể loại văn học nghệ thuật)	MODEL_TRANSLATED	
+6d3_sense:f3c6210fcdfadf5d	mô-típ quen thuộc trong truyền thông nghệ thuật (chủ đề hoặc tình tiết lặp lại đặc trưng của một thể loại văn học nghệ thuật)	MODEL_TRANSLATED	
+6d3_sense:9dc3d2fee23f43a2	cú máy đẩy ngang theo trục (chuyển động tịnh tiến ngang sang trái hoặc phải của máy quay khi ghi hình)	MODEL_TRANSLATED	
+6d3_sense:f87adb5e52fbb09c	máy in giấy nến trypograph (thiết bị in ấn sơ khai sử dụng khuôn giấy đục lỗ để sao chép bản in)	MODEL_TRANSLATED	
+6d3_sense:1bcf3b3fbbba3227	khoảng lặng sượng sùng mất phản hồi (khoảnh khắc im lặng ngượng ngùng, lạnh lẽo không ai hưởng ứng trên sóng hoặc sân khấu)	MODEL_TRANSLATED	
+6d3_sense:63cd1a5e58d957e2	con chữ lộn ngược thay thế tạm thời (chữ chì đúc đặt lộn đầu trong khay sắp chữ để thế tạm cho ký tự đang hết)	MODEL_TRANSLATED	
+6d3_sense:7dc34f77603997ea	ký tự lật ngược thế chỗ khi sắp chữ (con chữ đặt lộn ngược cùng kích thước làm dấu thay thế tạm khi thiếu mặt chữ)	MODEL_TRANSLATED	
+6d3_sense:709b8811ccfca05e	lật ngược con chữ thế tạm (đặt ngược một con chữ chì có cùng độ dày để thay thế tạm thời cho ký tự đã dùng hết)	MODEL_TRANSLATED	
+6d3_sense:e9e095b769c2b0aa	đặt ngược con chữ thế chỗ (lộn ngược con chữ cùng cỡ trong khuôn in để thay tạm cho chữ cái đang thiếu)	MODEL_TRANSLATED	
+6d3_sense:1fea4ebb3c8cffe8	điều khoản cho phép chào bán lại dự án phim (điều khoản hợp đồng cho phép nhà sản xuất tìm hãng khác mua lại dự án trong thời hạn nhất định nếu hãng phim ban đầu từ bỏ)	MODEL_TRANSLATED	
+6d3_sense:f48e5a7b7843ce8e	trạm chuyển tiếp tín hiệu vệ tinh (hoạt động thu và phát chuyển tiếp một tín hiệu truyền hình vệ tinh)	MODEL_TRANSLATED	
+6d3_sense:d8a33a678cefb7da	quyền chuyển nhượng dự án phim bị hủy (quy định hợp đồng cho nhà sản xuất thời hạn ngắn để chào bán dự án cho đơn vị khác khi hãng đầu tư rút lui)	MODEL_TRANSLATED	
+6d3_sense:c9008b9488b54541	chuyển tiếp tín hiệu vệ tinh (quá trình tiếp nhận và phát lại tín hiệu qua vệ tinh)	MODEL_TRANSLATED	
+6d3_sense:ce147c3092cdb5c9	máy in bản cong hình mai rùa (loại máy in cổ sử dụng bản khuôn in uốn cong gắn trên trục lăn)	MODEL_TRANSLATED	
+6d3_sense:6c13dd5fc1c557bf	mùa phát sóng truyền hình (một mùa chiếu phim hoặc chương trình truyền hình và phân phối trực tuyến đi kèm)	MODEL_TRANSLATED	
+6d3_sense:843daa3ebc6f57a7	loạt chương trình truyền hình dài tập (chuỗi tác phẩm sáng tạo truyền hình phát sóng và phân phối trực tuyến)	MODEL_TRANSLATED	
+6d3_sense:98813da023e68e77	tạo khung hình trung gian chuyển động mượt (sinh các khung hình xen giữa trong chuỗi hoạt hình để tạo cảm giác chuyển động trơn tru)	MODEL_TRANSLATED	
+6d3_sense:3726a025796170c0	bộ phận hoặc họa sĩ vẽ khung hình trung gian (người, thiết bị hoặc phần mềm thực hiện tạo các khung hình chuyển tiếp trong hoạt hình)	MODEL_TRANSLATED	
+6d3_sense:7d5671455339fd3a	[Cần rà soát nguồn] Định nghĩa tiếng Anh của "twelvemo" phụ thuộc ngữ cảnh hồi chỉ ("of that size") mà thiếu kích thước chuẩn	HUMAN_REVIEW_REQUIRED	incomplete_anaphoric_definition
+6d3_sense:844e962881d43257	tay sách in khổ hai mươi bốn tờ (khuôn chữ hoặc bản kẽm sắp sẵn gồm 24 tờ tương đương 48 trang để in và gấp)	MODEL_TRANSLATED	
+6d3_sense:48d7ce3171e72614	sách đóng theo khổ 24 trang mỗi tay sách (cuốn sách cấu tạo từ các tay sách gồm 24 trang in)	MODEL_TRANSLATED	
+6d3_sense:cf73e402b8815a38	[Cần rà soát nguồn] Mục từ chỉ là dạng tỉnh lược ("Ellipsis of two shot.") thiếu định nghĩa độc lập cho journalism_media/broadcasting	HUMAN_REVIEW_REQUIRED	form_of_ellipsis_stub
+6d3_sense:4d639f6714b1e9ec	[Cần rà soát nguồn] Mục từ chỉ là dạng tỉnh lược ("Ellipsis of two shot.") thiếu định nghĩa độc lập cho journalism_media/media_studies	HUMAN_REVIEW_REQUIRED	form_of_ellipsis_stub
+6d3_sense:004a244702d17ab3	cảnh quay hai nhân vật (cảnh quay đặt máy để thu trọn khung hình của hai diễn viên cùng lúc)	MODEL_TRANSLATED	
+6d3_sense:d9bea797b667f0b9	tác phẩm đối diễn hai nhân vật (vở kịch, bộ phim hoặc chương trình truyền hình chỉ có hai nhân vật chính)	MODEL_TRANSLATED	
+6d3_sense:bbdc99d2dfb5a131	có thân chữ cao gấp đôi cỡ chuẩn (chữ in có chiều cao thân chữ bằng hai lần cỡ chữ được chỉ định)	MODEL_TRANSLATED	
+6d3_sense:ea954c0d7a0638c7	cỡ chữ in hai dòng brevier 16 point (kích thước chữ in truyền thống nằm giữa cỡ English và great primer, chuẩn hóa ở mức 16 point)	MODEL_TRANSLATED	
+6d3_sense:dc5494133f0b0324	cỡ chữ in hai dòng double pica 44 point (kích thước chữ in giữa cỡ two-line great primer và canon, chuẩn hóa ở mức 44 point)	MODEL_TRANSLATED	
+6d3_sense:6f5ffe3111127891	cỡ chữ in hai dòng English 28 point (kích thước chữ in nằm giữa two-line pica và two-line great primer, chuẩn hóa ở mức 28 point)	MODEL_TRANSLATED	
+6d3_sense:6641c547819d1288	cỡ chữ in hai dòng great primer 36 point (kích thước chữ in nằm giữa two-line English và two-line double pica, chuẩn hóa ở mức 36 point)	MODEL_TRANSLATED	
+6d3_sense:a9e61fa0a8e498c3	cỡ chữ in hai dòng pica 24 point (kích thước chữ in cỡ lớn chuẩn hóa ở mức 24 point)	MODEL_TRANSLATED	
+6d3_sense:ce2f6388359a77e8	tấm lót phân tán lực ép bàn in (miếng vải đệm đặt dưới mâm ép của máy in chữ nổi để dàn đều áp lực lên tờ giấy)	MODEL_TRANSLATED	
+6d3_sense:2bf67a1e344db95e	vật liệu làm tấm đệm bàn ép in (chất liệu dùng chế tạo lớp lót dưới mâm ép của máy in letterpress)	MODEL_TRANSLATED	
+6d3_sense:d26c42c1e4235b35	vùng chữ khả dụng trên trang in (phần diện tích chứa nội dung in hữu ích trên trang sách không tính phần lề)	MODEL_TRANSLATED	
+6d3_sense:b98ef73611ad47e7	thanh chữ đúc nguyên dòng (một dòng chữ được đúc liền thành một khối duy nhất như trên máy sắp chữ linotype)	MODEL_TRANSLATED	
+6d3_sense:a12ae5cdd4df5f51	hộc đựng con chữ chì (khay chia ngăn chứa các ký tự chữ in rời của thợ sắp chữ)	MODEL_TRANSLATED	
+6d3_sense:5db03c6e2e7abe55	đóng khung diễn viên vào một dạng vai (liên tục phân cho một diễn viên cùng một kiểu nhân vật lặp đi lặp lại)	MODEL_TRANSLATED	
+6d3_sense:d960d37ca05ad56f	đúc con chữ chì trong khuôn (đổ kim loại nóng chảy vào khuôn để tạo các con chữ in)	MODEL_TRANSLATED	
+6d3_sense:2c7f1cbf92edbe80	thợ khắc khuôn đúc chữ (người chuyên chạm khắc khuôn âm bản dùng để đúc chữ trong ngành in truyền thống)	MODEL_TRANSLATED	
+6d3_sense:b8ed6854012ce10d	kiểu mặt chữ thiết kế (bộ thiết kế hình dáng đặc trưng của một loại chữ, phông chữ hoặc họ phông chữ)	MODEL_TRANSLATED	
+6d3_sense:437c95adc43e90d3	bề mặt lăn mực của con chữ (phần mặt nổi tiếp xúc mực trên con chữ in hoặc dấu chữ in để lại trên giấy)	MODEL_TRANSLATED	
+6d3_sense:8873806bdc5da792	thiết kế kiểu chữ (hình thức thiết kế đặc trưng của một bộ chữ hoặc họ phông chữ trong truyền thông thị giác)	MODEL_TRANSLATED	
+6d3_sense:92871a92ea93b2bd	bề mặt in của con chữ (mặt chữ tiếp xúc mực in hoặc vết in tạo ra trên trang giấy)	MODEL_TRANSLATED	
+6d3_sense:c8a7e60e49e07846	khung giữ khuôn chữ máy in (bộ phận của máy in giữ cố định khuôn chữ đối diện với mâm ép)	MODEL_TRANSLATED	
+6d3_sense:7d9f5f505b4e39d5	khay giữ con chữ in (vật chứa dùng để giữ các con chữ chì trong sắp chữ)	MODEL_TRANSLATED	
+6d3_sense:446beb97f99f149a	thước đo tỷ lệ cỡ chữ (dụng cụ thước chuyên dụng để đo kích thước và khoảng cách chữ in)	MODEL_TRANSLATED	
+6d3_sense:d4c75e21c93c467d	máy sắp và đúc dòng chữ typograph (thiết bị cơ khí dùng để sắp chữ hoặc đúc nguyên dòng chữ in rồi xếp thành trang)	MODEL_TRANSLATED	
+6d3_sense:9c80f0a0f534861e	thước đo đồ họa kiểu chữ typometer (thước đo truyền thống trong ngành đồ họa dùng kiểm tra kích thước các thành phần chữ in)	MODEL_TRANSLATED	
+6d3_sense:317c7252e3350ea9	kỹ thuật in bản đồ bằng chữ rời (phương pháp in bản đồ hoặc hình vẽ bằng các con chữ và ký hiệu kim loại rời)	MODEL_TRANSLATED	
+6d3_sense:e2686c7ee0c9b1b0	trào lưu thơ cực đoan Tây Ban Nha Ultraísmo (phong trào thi ca Tây Ban Nha đối lập với chủ nghĩa hiện đại đầu thế kỷ 20)	MODEL_TRANSLATED	
+6d3_sense:8dc5cd42699698b2	phong trào thi ca Ultraísmo (khuynh hướng thơ ca Tây Ban Nha chống lại chủ nghĩa hiện đại)	MODEL_TRANSLATED	
+6d3_sense:6cfd5db4d331a406	dù tản sáng hình ô (thiết bị phản quang hình chiếc ô có mặt trong màu trắng hoặc bạc dùng làm dịu luồng sáng đèn gần)	MODEL_TRANSLATED	
+6d3_sense:e1ed38d8c74832f4	ô phản quang tản sáng trường quay (phụ kiện hình chiếc dù phủ mặt trắng hoặc bạc giúp khuếch tán ánh sáng mềm hơn)	MODEL_TRANSLATED	
+6d3_sense:876bcaa9af8556ed	nguyên bản không rút gọn (chỉ sách hoặc tài liệu giữ nguyên toàn văn, không cắt gọt, lược bỏ hay cô đọng)	MODEL_TRANSLATED	
+6d3_sense:e23a3a1052beaf66	toàn vẹn không cắt lược (không bị rút gọn, biên tập cắt xén hay tóm tắt so với bản gốc)	MODEL_TRANSLATED	
+6d3_sense:333925e9977d7bbb	ấn bản đầy đủ không rút gọn (tài liệu xuất bản giữ nguyên toàn văn, đặc biệt là sách tra cứu hoặc từ điển)	MODEL_TRANSLATED	
+6d3_sense:2ef8f53edc8cdc12	ấn phẩm toàn văn không lược bỏ (tác phẩm xuất bản đầy đủ nội dung gốc, nhất là các bộ sách tham khảo)	MODEL_TRANSLATED	
+6d3_sense:9d1acb117fd062f1	quay chậm tốc độ khung hình để tua nhanh (kỹ thuật quay phim với tốc độ chậm hơn tốc độ chiếu nhằm tạo hiệu ứng chuyển động nhanh trên màn ảnh)	MODEL_TRANSLATED	
+6d3_sense:c883ee3ecbffb38c	được quay tua nhanh bằng cách hạ tốc độ khung hình (chỉ cảnh phim được ghi hình chậm hơn tốc độ phát lại khiến chuyển động tăng tốc khi chiếu)	MODEL_TRANSLATED	
+6d3_sense:b9c57af75a601727	tờ giấy kê nâng cao bản kẽm in (tờ giấy dán lót bên dưới bản khắc gỗ hoặc bản đúc trong khuôn in để nâng bề mặt lên đúng cao độ in)	MODEL_TRANSLATED	
+6d3_sense:530a77a7dd88d050	lớp giấy kê đệm mặt khuôn in (giấy dán dưới bản khắc hoặc khuôn in để cân bằng độ cao khi ép mực)	MODEL_TRANSLATED	
+6d3_sense:83c3103312e6ca30	in lót màu tăng độ sâu nền đen (thuộc kỹ thuật thêm lớp mực màu bên dưới mảng đen để tạo màu đen sâu mà không làm ướt nhòe giấy)	MODEL_TRANSLATED	
+6d3_sense:f3d7f6cf52062fdd	hiện tượng khung hình nhỏ hơn màn hình (tình trạng hình ảnh video không phủ kín toàn màn hình mà để lại đường viền đen xung quanh)	MODEL_TRANSLATED	
+6d3_sense:43fa0968b8926bf5	chưa qua khâu biên tập tại tòa soạn (chưa được biên tập viên tòa soạn kiểm tra, rà soát và hiệu đính trước khi đăng)	MODEL_TRANSLATED	
+6d3_sense:2c8b5d01b8975176	chưa chia nhịp âm luật (chưa được phân định hay gắn vào một đơn vị nhịp thơ cụ thể)	MODEL_TRANSLATED	
+6d3_sense:757a3ec4e25ba239	hệ chữ đơn kiểu không phân biệt hoa thường (hệ chữ viết hoặc kiểu chữ chỉ có một dạng ký tự duy nhất, không chia chữ hoa và chữ thường)	MODEL_TRANSLATED	
+6d3_sense:2ff1d947070c4323	dấu chứng nhận công đoàn ngành in (ký hiệu nhỏ in trên ấn phẩm chứng nhận sản phẩm được thực hiện bởi thợ in thuộc nghiệp đoàn)	MODEL_TRANSLATED	
+6d3_sense:51622c3ec224e4aa	quy tắc tam duy nhất trong kịch cổ điển (ba nguyên tắc kịch nghệ cổ điển gồm thống nhất hành động, thống nhất địa điểm và thống nhất thời gian)	MODEL_TRANSLATED	
+6d3_sense:e093b80c467d8224	vũ trụ hư cấu của tác phẩm (hệ thống thế giới tưởng tượng tổng thể làm bối cảnh chung cho một hay nhiều tác phẩm hư cấu)	MODEL_TRANSLATED	
+6d3_sense:4fd9b5fa4c5531ca	vũ trụ sáng tạo hư cấu (bối cảnh thế giới tưởng tượng bao quát nơi các câu chuyện trong một dòng tác phẩm diễn ra)	MODEL_TRANSLATED	
+6d3_sense:8395230ab9c394ff	thư viện đại học (không gian chuyên biệt trong trường đại học cung cấp cho sinh viên, giảng viên và nhà nghiên cứu quyền tiếp cận kho học liệu phong phú)	MODEL_TRANSLATED	
+6d3_sense:fd6cbff094189f65	rút thanh giãn dòng chì (tháo bỏ các thanh đệm khoảng cách giữa những dòng chữ đã sắp sẵn trong khuôn in)	MODEL_TRANSLATED	
+6d3_sense:a7e9b8d062837e7a	giá trị pháp lý không chính thức (chỉ trạng thái một văn bản quy phạm được nhà xuất bản tư nhân in lại mà không có hiệu lực pháp lý chính thống)	MODEL_TRANSLATED	
+6d3_sense:c1b5bef9a02b162c	lỗi cắt dựng hụt đầu cuối (đoạn cắt âm thanh hoặc hình ảnh quá sát khiến mất một phần ngắn nội dung hoặc bị chồng lấn sang mục kề bên)	MODEL_TRANSLATED	
+6d3_sense:2462d0227ce34a67	cắt dựng quá sát gây hụt tín hiệu (cắt đoạn âm thanh hoặc video quá ngắn làm mất phần đầu/đuôi hoặc đè lên đoạn liền kề)	MODEL_TRANSLATED	
+6d3_sense:0c619eda52a409cf	hội nghị giới thiệu lịch phát sóng mùa mới (buổi gặp giữa lãnh đạo đài truyền hình với báo chí và nhà quảng cáo để mở bán quảng cáo cho mùa phát sóng mới)	MODEL_TRANSLATED	
+6d3_sense:cfa10d0a060d821f	nâng tầm giá trị tinh thần và tri thức (nâng cao nhận thức xã hội, đạo đức, trí tuệ hoặc cảm xúc thông qua nội dung xuất bản)	MODEL_TRANSLATED	
+6d3_sense:f2d06a5085e257af	thợ lên trang từ bản in thử (người đảm nhiệm việc sắp xếp bản in thử dạng cuộn thành bố cục trang hoàn chỉnh)	MODEL_TRANSLATED	
+6d3_sense:05f48495124b21cd	công đoạn lên trang cột báo (quá trình sắp xếp các dòng văn bản đã sắp chữ thành từng cột hoặc trang báo hoàn chỉnh)	MODEL_TRANSLATED	
+6d3_sense:d31c1f7a498e6cc3	bài thơ nguyên mẫu tiền thân (tác phẩm thơ giả định được xem là hình mẫu gốc khai sinh ra một thể loại thơ về sau)	MODEL_TRANSLATED	
+6d3_sense:6d3f7e76ce0855c5	công nghệ chip kiểm duyệt nội dung V-chip (công nghệ ngăn chặn cho phép phụ huynh kiểm soát mức độ nội dung nhạy cảm trẻ em được xem trên truyền hình)	MODEL_TRANSLATED	
+6d3_sense:2d7b63ee7ad233c4	[Cần rà soát nguồn] Thuộc tính biểu mẫu HTML ("biểu thức chính quy kiểm tra giá trị literal") của "value Pattern" bị gắn nhầm vào journalism_media/publishing	HUMAN_REVIEW_REQUIRED	off_domain_schema_property
+6d3_sense:2fd1206793dac5c7	bìa biến thể ấn bản sưu tầm (mô tả thiết kế bìa khác biệt cho một lần in đặc biệt hoặc tái bản của ấn phẩm)	MODEL_TRANSLATED	
+6d3_sense:ec11246f05f6f7c0	chương trình tạp kỹ đa tiết mục (loại hình giải trí kết hợp chuỗi tiết mục ngắn độc lập như xiếc, hài kịch, ca múa nhạc và ảo thuật)	MODEL_TRANSLATED	
+6d3_sense:c795e70fc9aaeea2	nghệ thuật biểu diễn tạp kỹ (loại hình giải trí, hoạt động dàn dựng hoặc biểu diễn trong các chương trình tạp kỹ)	MODEL_TRANSLATED	
+6d3_sense:31a8a923a14e6eb0	máy đánh chữ đa kiểu phông Varitype (loại máy đánh chữ cải tiến cho phép thay đổi nhiều kiểu chữ khác nhau để chế bản)	MODEL_TRANSLATED	
+6d3_sense:1fcd7a2e9cee51f6	chế bản bằng máy đánh chữ đa kiểu chữ (soạn thảo và chuẩn bị tài liệu in ấn bằng máy đánh chữ Varitype)	MODEL_TRANSLATED	
+6d3_sense:ffbeb7798d9cf526	đơn vị giãn dòng theo chiều cao chữ (đơn vị đo khoảng cách dọc thường tương ứng với chiều cao một dòng văn bản chuẩn)	MODEL_TRANSLATED	
+6d3_sense:ec491e0eb8c2cb6a	đơn vị giãn dòng theo chiều cao dòng chữ (đơn vị khoảng cách dọc thường tương ứng với chiều cao một dòng văn bản bình thường)	MODEL_TRANSLATED	
+6d3_sense:31688f7cdf6ca89d	tổng hợp ngôn từ thị giác và âm thanh (kết hợp đồng bộ các yếu tố ngữ nghĩa ngôn ngữ, hình ảnh và âm thanh)	MODEL_TRANSLATED	
+6d3_sense:0220a668878b4e4a	nhất quán theo logic nội tại của tác phẩm (trung thành với hệ quy tắc riêng do tác phẩm đặt ra, tạo cảm giác hợp lý bên trong mạch truyện)	MODEL_TRANSLATED	
+6d3_sense:4a85ed3f27389985	thơ nhẹ nhàng thanh lịch chốn thượng lưu (thể loại thơ trào lộng nhẹ nhàng phục vụ giải trí cho giới thượng lưu)	MODEL_TRANSLATED	
+6d3_sense:07d0c3fe385e92d7	câu thơ ngắn trong thánh ca (một câu ngắn hơn dòng thơ chuẩn thường gặp trong các bài thánh ca hoặc kinh nguyện)	MODEL_TRANSLATED	
+6d3_sense:1557c520920058c6	nghệ thuật gieo vần và làm thơ (kỹ năng, phương pháp hoặc phép tắc cấu trúc vần luật và nhịp điệu khi sáng tác thơ ca)	MODEL_TRANSLATED	
+6d3_sense:aba9146ab4fd519a	mặt trái hoặc trang lẻ bên trái (mặt sau của vật phẳng dùng để đọc hay quan sát như tờ giấy, trang sách hoặc đồng xu)	MODEL_TRANSLATED	
+6d3_sense:c7345ff7ced7cccd	đỉnh nhọn hướng xuống của nét chữ (điểm nhọn quay xuống đối diện khe hở trên nét chữ như ở chữ cái V và W)	MODEL_TRANSLATED	
+6d3_sense:8c6b8ee7b962f2b9	đỉnh nhọn dưới thân chữ (góc nhọn hướng xuống dưới của kiểu chữ như trong chữ V và W)	MODEL_TRANSLATED	
+6d3_sense:5462714c73a4f1a0	chuyên trang chuyên đề chuyên sâu (một chuyên mục trên ấn phẩm báo chí tập trung các bài viết phân tích sâu về một chủ đề cụ thể)	MODEL_TRANSLATED	
+6d3_sense:7e144dd959fede38	chuyên mục nội dung theo chủ điểm (mảng nội dung chuyên sâu về một lĩnh vực nhất định trong cơ quan báo chí truyền thông)	MODEL_TRANSLATED	
+6d3_sense:32222174d492636b	tập phim đặc biệt bàn vấn đề xã hội nghiêm túc (tập phát sóng của phim giải trí chuyển hướng đề cập vấn đề thời sự nặng ký như lạm dụng chất kích thích)	MODEL_TRANSLATED	
+6d3_sense:00c002c43427fd7c	dải biên dư còn sót lại (phần còn lại của dải tần biên bị nén triệt tiêu một phần trong truyền dẫn phát sóng)	MODEL_TRANSLATED	
+6d3_sense:7d103ab2b22b185c	phần dải biên còn dư trong tín hiệu (phần phổ còn sót lại của dải biên đã bị lọc bớt một phần trong phát sóng truyền thông)	MODEL_TRANSLATED	
+6d3_sense:c6e130dacfbe4811	khổ sách gấp 24 tờ phần tư (khổ giấy và kích thước sách tương ứng khoảng 2,5–3,3 inch × 5–6,25 inch)	MODEL_TRANSLATED	
+6d3_sense:a53ef78811d10fc4	định dạng trình chiếu hoặc phát sóng video (kiểu định dạng video hoặc màn chiếu sử dụng như IMAX, 3D, SD hay HD)	MODEL_TRANSLATED	
+6d3_sense:f2d922d43b84c5a5	báo chí tác nghiệp video độc lập (loại hình báo chí trong đó phóng viên tự quay phim, dựng hình và thường tự dẫn tư liệu video của mình)	MODEL_TRANSLATED	
+6d3_sense:69c435970843a7d1	thư viện tư liệu video (thư viện chuyên thu thập, lưu trữ và cho mượn băng đĩa hoặc tệp video)	MODEL_TRANSLATED	
+6d3_sense:5e79927b5455128c	gấp thành tay sách 24 tờ (tạo thành từ các tờ giấy in được gấp sao cho tạo ra 24 tờ tương đương 48 trang)	MODEL_TRANSLATED	
+6d3_sense:a930bf67b298902d	thể hát dân gian và thơ điệp khúc Tây Ban Nha (dạng bài thơ hoặc dân ca truyền thống Tây Ban Nha và Bồ Đào Nha có các khổ ngắn kèm điệp khúc)	MODEL_TRANSLATED	
+6d3_sense:f8ad328ca8081343	thể thơ villanelle mười chín câu (thể thơ gồm năm khổ ba câu và một khổ bốn câu với chỉ hai vần xuyên suốt)	MODEL_TRANSLATED	
+6d3_sense:d256938d8c3a5dcc	thể thơ trung cổ virelai (thể thơ trung cổ gồm hai hoặc nhiều cụm ba dòng trong mỗi khổ theo sơ đồ vần AABAAB)	MODEL_TRANSLATED	
+6d3_sense:7753aefbb75101b5	dấu gạch xiên ngắt nhịp thời trung cổ (dấu chấm câu cổ dạng gạch chéo hoặc sổ đứng dùng làm dấu ngắt nhịp thơ hoặc dấu phẩy tạm)	MODEL_TRANSLATED	
+6d3_sense:6c694444b5605ff8	dấu gạch chéo phân cách (ký hiệu dấu gạch chéo ⟨/⟩ hoặc ⟨／⟩ dùng trong xuất bản và đánh dấu văn bản)	MODEL_TRANSLATED	
+6d3_sense:b251f32f066637bf	dấu gạch chéo ngắt nhịp cổ (dấu câu thời trung cổ tương tự dấu ⟨/⟩ hoặc ⟨|⟩ dùng đánh dấu chỗ nghỉ và ngắt nhịp)	MODEL_TRANSLATED	
+6d3_sense:9fa1b36d68976bc0	ký hiệu dấu gạch chéo (dấu gạch xiên ⟨/⟩ dùng phân tách thông tin trong truyền thông và xuất bản)	MODEL_TRANSLATED	
+6d3_sense:3051d844471b58fd	thư viện ảo trực tuyến (thư viện chỉ truy cập từ xa nhằm lưu trữ tài liệu số, chủ yếu là danh mục tra cứu và siêu dữ liệu)	MODEL_TRANSLATED	
+6d3_sense:3e62fe612127ebf1	bài thơ sắp xếp lại từ vựng tác phẩm có sẵn (thuộc dạng thơ được sáng tác bằng cách đảo trật tự các từ lấy từ một tác phẩm đã tồn tại)	MODEL_TRANSLATED	
+6d3_sense:b3c9df10f2c21d77	phần giọng hát thanh nhạc (phần ca từ được hát lên trong một tác phẩm âm nhạc hoặc bản thu phát sóng)	MODEL_TRANSLATED	
+6d3_sense:21fb031981e9b83e	phần trình bày bằng giọng hát (đoạn âm thanh có giọng ca sĩ hát trong bản nhạc hoặc sản phẩm truyền thông)	MODEL_TRANSLATED	
+6d3_sense:b12db2ec2f6aa5d7	hệ thống dấu phụ ghi nguyên âm (các ký hiệu nguyên âm phụ thêm trong chữ Do Thái hay Ả Rập dùng cho từ điển, sách thiếu nhi và sách học)	MODEL_TRANSLATED	
+6d3_sense:42055029a4c0e197	việc gắn dấu phụ nguyên âm và âm vị tương ứng (thao tác bổ sung dấu nguyên âm vào văn bản và hình thức đọc thành tiếng tương ứng của từ)	MODEL_TRANSLATED	
+6d3_sense:31b871e0c6b105af	giọng văn tác giả (phong cách hoặc cách hành văn đặc trưng thể hiện sắc thái và cảm xúc riêng trong tác phẩm viết)	MODEL_TRANSLATED	
+6d3_sense:58c45a440250dc99	tiếng nói và phong cách hành văn (lối diễn đạt đặc thù biểu lộ thái độ, sắc thái và cảm xúc trong văn bản truyền thông)	MODEL_TRANSLATED	
+6d3_sense:ac975e0dff2a2956	lồng tiếng cho nhân vật (đảm nhận vai trò diễn viên lồng tiếng để thể hiện lời thoại một nhân vật)	MODEL_TRANSLATED	
+6d3_sense:a1a94f07d6b7180c	diễn xuất lồng tiếng nhân vật (hóa thân bằng giọng nói để thể hiện một nhân vật trong sản phẩm truyền thông)	MODEL_TRANSLATED	
+6d3_sense:56e1e1c12a7d41e6	bài phát thanh giọng đọc dẫn nối băng tư liệu (đoạn tường thuật do một phát thanh viên đọc bao quanh các đoạn phỏng vấn hoặc âm thanh hiện trường)	MODEL_TRANSLATED	
+6d3_sense:9a0c835bf5fe1d25	bài tường thuật phát thanh bằng giọng đọc (bản tin ngắn chỉ có lời dẫn của phóng viên chuẩn bị để phát sóng)	MODEL_TRANSLATED	
+6d3_sense:ea93cf558f38d29a	[Cần rà soát nguồn] Nghĩa thể thao ngoài phạm vi ("nữ vận động viên bóng chuyền") của "volleybelle" bị gắn nhầm vào journalism_media/journalism	HUMAN_REVIEW_REQUIRED	off_domain_sports_sense
+6d3_sense:202063417f5c7012	bước ngoặt chuyển ý trong bài thơ sonnet (điểm chuyển hướng cảm xúc hoặc lập luận trong bài thơ, phổ biến nhất ở thể sonnet)	MODEL_TRANSLATED	
+6d3_sense:5e419f1e55bb375c	điểm chuyển mạch ý tứ trong thơ (chỗ rẽ bước ngoặt về nội dung hoặc giọng điệu trong một bài thơ)	MODEL_TRANSLATED	
+6d3_sense:d428b7089ef599c8	bước chuyển ý thi ca (điểm đổi hướng suy tưởng hoặc cảm xúc đặc trưng của bài thơ sonnet)	MODEL_TRANSLATED	
+6d3_sense:6b64d7fd4b7b0c55	trường quay ghi hình khối ba chiều phông xanh (phim trường kỹ xảo VFX phủ phông xanh bao quanh bởi dàn máy quay đa góc phục vụ thay đổi góc máy ảo khi dựng hậu kỳ)	MODEL_TRANSLATED	
+6d3_sense:ce928e2dc8f6e3f8	trường quay màn hình LED bao quanh (phim trường có các bức tường màn hình hiển thị phông nền kỹ thuật số thay cho cảnh trí vật lý hoặc phông chiếu sau)	MODEL_TRANSLATED	
+6d3_sense:25586ed9f46d8723	phim trường kỹ xảo thu khối 3D (trường quay phông xanh bố trí nhiều máy quay thu toàn bộ không gian 3D phục vụ xử lý máy quay ảo hậu kỳ)	MODEL_TRANSLATED	
+6d3_sense:bad5dade23b28464	phim trường ảo tường màn hình hiển thị (trường quay sử dụng các bức tường màn hình lớn thay thế bối cảnh thực và phông chiếu truyền thống)	MODEL_TRANSLATED	
+6d3_sense:4e000476aafb58fa	số thứ tự tập xuất bản (chỉ số xác định số tập của ấn phẩm hoặc tác phẩm nhiều kỳ, ví dụ tập iii hoặc tập 2)	MODEL_TRANSLATED	
+6d3_sense:ee5d8278092f9ab3	[Cần rà soát nguồn] Thuộc tính lược đồ hành động tương tác ("Vote Action" chọn từ tập phương án cố định) bị gắn nhầm vào journalism_media/publishing	HUMAN_REVIEW_REQUIRED	off_domain_schema_property
+6d3_sense:d991c59087d0c32a	phỏng vấn nhanh người dân ngẫu nhiên ngoài phố (cuộc phỏng vấn ngắn, thân mật không hẹn trước với người qua đường để thăm dò dư luận)	MODEL_TRANSLATED	
+6d3_sense:3c8e66df15781bed	kiểu chữ thư pháp trang trí đan xen Vyaz (phong cách viết chữ trang trí truyền thống mảnh, cầu kỳ và lồng nét dùng cho chữ Kirin và chữ Latinh vùng Slav)	MODEL_TRANSLATED	
+6d3_sense:72ca4c74ee77c15a	[Cần rà soát nguồn] Nghĩa lịch sử/tổng quát ("xe ngựa hoặc chiến xa trang trọng") của "wain" bị gắn nhầm vào journalism_media/journalism	HUMAN_REVIEW_REQUIRED	off_domain_general_sense
+6d3_sense:ed3b8dad67e62b29	thể thơ cổ điển Nhật Bản Waka (một loại hình thơ ca truyền thống cổ điển của Nhật Bản)	MODEL_TRANSLATED	
+6d3_sense:0bab7d96ca886da2	thơ cổ điển Waka của Nhật Bản (thể loại thơ truyền thống cổ điển Nhật Bản xuất bản trong thi tuyển)	MODEL_TRANSLATED	
+6d3_sense:01bf9f41d82ff337	[Cần rà soát nguồn] Nghĩa hàng hải ("lối đi trên cao nối mũi và lái từ đài chỉ huy tàu buôn") của "walkaway" bị gắn nhầm vào journalism_media/publishing	HUMAN_REVIEW_REQUIRED	off_domain_nautical_sense
+6d3_sense:0d49eb29252b1271	giờ nghỉ ăn tự túc ngoài trường quay (khoảng nghỉ giải lao không cung cấp suất ăn khiến ê-kíp phải tự rời địa điểm quay để đi ăn)	MODEL_TRANSLATED	
+6d3_sense:0df90b9ce732552f	[Cần rà soát nguồn] Nghĩa khoa học viễn tưởng ("người máy hoặc cỗ máy chiến đấu di chuyển bằng chân") của "walker" bị gắn nhầm vào journalism_media/publishing	HUMAN_REVIEW_REQUIRED	off_domain_scifi_sense
+6d3_sense:c73593f8ab71692a	lối nói lỡ lời đặc trưng kiểu Murray Walker (kiểu phát ngôn sai ngữ pháp hoặc nhầm từ hài hước gắn liền với phong cách bình luận của bình luận viên đua xe Murray Walker)	MODEL_TRANSLATED	
+6d3_sense:7a24010282664ca0	[Cần rà soát nguồn] Thuộc tính lược đồ hành động tương tác ("Want Action" biểu đạt mong muốn đối tượng) bị gắn nhầm vào journalism_media/publishing	HUMAN_REVIEW_REQUIRED	off_domain_schema_property
+6d3_sense:82a047fabea381d3	[Cần rà soát nguồn] Nghĩa khoa học viễn tưởng ("cơ chế bẻ cong không thời gian hoặc dịch chuyển tức thời") của "warp" bị gắn nhầm vào journalism_media/publishing	HUMAN_REVIEW_REQUIRED	off_domain_scifi_sense
+6d3_sense:571aa40abeb99daa	ánh sáng phủ màu toàn cảnh trường quay (hiệu ứng chiếu sáng phủ đều bối cảnh quay bằng một gam màu lựa chọn)	MODEL_TRANSLATED	
+6d3_sense:2f8db9fa198786bf	hiệu ứng ánh sáng nhuộm màu bối cảnh (kỹ thuật chiếu sáng phủ sắc màu đồng nhất lên không gian cảnh quay)	MODEL_TRANSLATED	
+6d3_sense:cd46bc4b446d83a5	khung giờ giới hạn độ tuổi phát sóng (mốc thời gian trong ngày sau đó mới được phép phát nội dung dành cho người lớn trên truyền hình hoặc phát thanh)	MODEL_TRANSLATED	
+6d3_sense:022565abecbf21ef	con lăn chà mực qua lại trên bàn mực máy in (trục lăn di chuyển qua lại để dàn đều mực trên bàn mực của máy in ấn)	MODEL_TRANSLATED	
+6d3_sense:a0abf7b5aaae61ed	phát triển và xuất bản trang web (công việc xây dựng, thiết kế và duy trì vận hành các trang web)	MODEL_TRANSLATED	
+6d3_sense:91539e49a630fa41	địa chỉ nguồn cấp tin tự động (đường dẫn URL cho nguồn cấp tin định dạng RSS hoặc Atom gắn với loạt podcast, blog hay bản tin cập nhật)	MODEL_TRANSLATED	
+6d3_sense:ca278ba570ffc43e	dải băng dẫn cuộn giấy trong máy in (các dải băng chạy dẫn dắt cuộn giấy in đi qua máy in công nghiệp)	MODEL_TRANSLATED	
+6d3_sense:78a118c3975ce2d1	độ đậm nét của phông chữ (độ dày tương đối của các nét chữ trong một kiểu chữ)	MODEL_TRANSLATED	
+6d3_sense:5206c780f4a57161	độ dày nét chữ (mức độ đậm nhạt của các nét cấu tạo phông chữ trong thiết kế truyền thông)	MODEL_TRANSLATED	
+6d3_sense:c3de88ea930edb17	phim cao bồi miền Tây (tác phẩm điện ảnh hoặc kịch lấy bối cảnh miền Tây Hoa Kỳ lịch sử giai đoạn khoảng 1850–1910)	MODEL_TRANSLATED	
+6d3_sense:f5d0fd809232d409	lỗi râu mực trong in ống đồng (khuyết tật in ống đồng khiến các tia mực mảnh giống sợi râu lan ra ngoài vùng không in)	MODEL_TRANSLATED	
+6d3_sense:704706ee577e613d	khoảng trắng không chứa ký tự (không mang ký tự in hiển thị, tương ứng với khoảng trắng trang in)	MODEL_TRANSLATED	
+6d3_sense:17223b11f1c50820	ký tự nét rỗng không tô đặc (chỉ biểu tượng hoặc chữ cái chỉ có đường viền, phần bên trong không tô màu đặc)	MODEL_TRANSLATED	
+6d3_sense:04fd1b2732ae5b5f	trống ký tự hoặc vùng trắng (không chứa ký tự chữ cái hay dấu câu trong trình bày trang)	MODEL_TRANSLATED	
+6d3_sense:b53097925a362f0a	chữ viền nét rỗng (chỉ ký hiệu hoặc ký tự chỉ thể hiện đường nét bao quanh mà không tô kín màu bên trong)	MODEL_TRANSLATED	
+6d3_sense:bcc44091da4de570	phim trinh thám truy tìm động cơ gây án (thể loại truyện hoặc phim trinh thám tập trung lý giải nguyên nhân, động cơ phạm tội thay vì chỉ tìm thủ phạm)	MODEL_TRANSLATED	
+6d3_sense:1b8832f36a8f08d9	cú máy toàn cảnh (cảnh quay phim hoặc video đặt góc máy rộng để bao quát toàn bộ hành động trong bối cảnh)	MODEL_TRANSLATED	
+6d3_sense:373688b9db483b3c	góc rộng (thuộc ống kính tiêu cự ngắn có góc nhìn lớn hơn khoảng 70 độ hoặc hình ảnh thu được từ ống kính đó)	MODEL_TRANSLATED	
+6d3_sense:04d4751402f4b412	màn ảnh rộng (được quay với tỷ lệ khung hình lớn hơn chuẩn 1,33:1 hoặc 1,37:1)	MODEL_TRANSLATED	
+6d3_sense:1580986a8b705c61	công nghệ kết nối không dây Wi-Fi (công nghệ cho phép máy tính, điện thoại và thiết bị số kết nối Internet hoặc trao đổi dữ liệu không dây phục vụ xuất bản số)	MODEL_TRANSLATED	
+6d3_sense:0f265a6b2195b0d4	nam diễn viên đóng thế cho nữ diễn viên (hình thức diễn viên đóng thế nam đội tóc giả và hóa trang đóng thay các cảnh nguy hiểm cho diễn viên nữ)	MODEL_TRANSLATED	
+6d3_sense:795f15e40161c7e3	cơ cấu báo hiệu dao động hai trạng thái (thiết bị cơ học hoặc điện tử khiến một bộ phận chuyển động lắc qua lại giữa hai trạng thái)	MODEL_TRANSLATED	
+6d3_sense:2db6bef340fc68da	nhịp thơ cổ điển wilamowitzianus (loại nhịp thơ gồm hai đơn vị choriamb dùng trong bi kịch Hy Lạp cổ đại và hài kịch La Mã)	MODEL_TRANSLATED	
+6d3_sense:86321cc7b545460f	đã rõ và sẽ thực hiện đúng (khẩu lệnh vô tuyến xác nhận đã tiếp nhận thông tin và đồng ý thi hành)	MODEL_TRANSLATED	
+6d3_sense:29e1d1c6d1cbe460	phát tín hiệu xác nhận sẽ thi hành (đưa ra khẩu lệnh "wilco" qua liên lạc vô tuyến)	MODEL_TRANSLATED	
+6d3_sense:2c6546e5362c13ec	phân kỳ cửa sổ phát hành phim (việc lên lịch trình phát hành tuần tự một bộ phim từ rạp chiếu sang băng đĩa và nền tảng trực tuyến)	MODEL_TRANSLATED	
+6d3_sense:19241ff4f06e885d	[Cần rà soát nguồn] Mục từ "Winter" chỉ là biến thể viết hoa/thường của "winter" thiếu định nghĩa độc lập	HUMAN_REVIEW_REQUIRED	form_of_case_variant_stub
+6d3_sense:6a38b43a48d95cd7	[Cần rà soát nguồn] Mục từ "Winter" chỉ là biến thể viết hoa/thường của "winter" thiếu định nghĩa độc lập	HUMAN_REVIEW_REQUIRED	form_of_case_variant_stub
+6d3_sense:dfce14eb78419fcc	chuyển cảnh theo hiệu ứng gạt ngang (thực hiện kỹ thuật chuyển cảnh trong đó khung hình hoặc trang trình chiếu mới gạt lớp cũ sang một bên)	MODEL_TRANSLATED	
+6d3_sense:2301f27ad0ceaa89	bản tin nhận từ hãng thông tấn (một bản tin tức do hãng thông tấn hoặc dịch vụ cung cấp tin phát hành cho các tòa soạn)	MODEL_TRANSLATED	
+6d3_sense:84876eab37964e51	hệ thống truyền hình cáp tiếp sóng vi ba (phương thức phân phối truyền hình cáp kết hợp thu tín hiệu vô tuyến trước qua ăng-ten vi ba)	MODEL_TRANSLATED	
+6d3_sense:4d8eba566259bfe7	kỹ thuật treo dây đóng cảnh bay lượn (sử dụng hệ thống dây cáp để treo diễn viên thực hiện các tư thế hoặc chuyển động phi thực tế trên phim)	MODEL_TRANSLATED	
+6d3_sense:6c8dddc361abccae	xuất bản có đặc quyền cấp phép hợp pháp (dùng để chỉ cuốn sách được ấn hành hợp pháp hoặc hưởng đặc quyền độc quyền hoàng gia)	MODEL_TRANSLATED	
+6d3_sense:8522f5babb52e460	[Cần rà soát nguồn] Thuật ngữ lịch sử học thuật ("lĩnh vực lịch sử thế giới nghiên cứu quá khứ nhân loại quy mô toàn cầu") của "world history" bị gắn nhầm vào journalism_media/media_studies	HUMAN_REVIEW_REQUIRED	off_domain_history_sense
+6d3_sense:9aef3a2df1f4abc0	phóng sự phát thanh hoàn chỉnh có lồng tư liệu (bản tin trọn vẹn sẵn sàng phát sóng kết hợp lời dẫn của phóng viên và đoạn ghi âm thực tế)	MODEL_TRANSLATED	
+6d3_sense:7277a887fe15770b	tiết mục có phần dẫn mở đầu và kết thúc riêng (phân đoạn chương trình nơi phần tư liệu của một phóng viên được người dẫn khác giới thiệu vào và chốt lại)	MODEL_TRANSLATED	
+6d3_sense:b56f13eecfb1546b	người dẫn đoạn mở và kết chương trình (MC chỉ xuất hiện trong những đoạn ngắn trước và sau một chương trình truyền hình)	MODEL_TRANSLATED	
+6d3_sense:3e8b07e8a4aecb15	tự động xuống dòng gói văn bản (việc ngắt một đoạn văn bản thành nhiều dòng để vừa khít chiều rộng vùng hiển thị hoặc cột báo)	MODEL_TRANSLATED	
+6d3_sense:bcaa3dc9aa3585c0	ngắt dòng tự động vừa khung trang (thao tác chia đoạn chữ thành các dòng phù hợp với bề rộng vùng trình bày)	MODEL_TRANSLATED	
+6d3_sense:1bf5d0e743060343	[Cần rà soát nguồn] Nghĩa sinh vật giả tưởng ("rồng hai chân có cánh wyvern") bị gắn nhầm vào journalism_media/publishing	HUMAN_REVIEW_REQUIRED	off_domain_fantasy_sense
+6d3_sense:fcd21b1e230e79ac	[Cần rà soát nguồn] Nghĩa sinh vật giả tưởng ("rồng hai chân có cánh wyvern") bị gắn nhầm vào journalism_media/media_studies	HUMAN_REVIEW_REQUIRED	off_domain_fantasy_sense
+6d3_sense:3408df372d616a06	xếp loại chỉ dành cho người lớn (thuộc tác phẩm phim ảnh hoặc ấn phẩm hạn chế hoàn toàn cho khán giả trưởng thành)	MODEL_TRANSLATED	
+6d3_sense:926fbf761c170a0a	[Cần rà soát nguồn] Nghĩa khoa học viễn tưởng ("diệt chủng toàn bộ chủng tộc ngoài hành tinh") của "xenocide" bị gắn nhầm vào journalism_media/publishing	HUMAN_REVIEW_REQUIRED	off_domain_scifi_sense
+6d3_sense:12f5f8396a3982a7	[Cần rà soát nguồn] Nghĩa khoa học viễn tưởng ("người bị hấp dẫn bởi sinh vật ngoài hành tinh") của "xenophile" bị gắn nhầm vào journalism_media/publishing	HUMAN_REVIEW_REQUIRED	off_domain_scifi_sense
+6d3_sense:02dfc8bf2f5e719c	[Cần rà soát nguồn] Nghĩa khoa học viễn tưởng ("tình cảm với sinh vật ngoài hành tinh") của "xenophilia" bị gắn nhầm vào journalism_media/publishing	HUMAN_REVIEW_REQUIRED	off_domain_scifi_sense
+6d3_sense:089539d1bb332496	ăng-ten định hướng Yagi-Uda (loại ăng-ten vô tuyến hoặc truyền hình có hướng gồm một chấn tử chủ động và nhiều chấn tử thụ động song song)	MODEL_TRANSLATED	
+6d3_sense:44ad884f992c0ef4	[Cần rà soát nguồn] Nghĩa chủng tộc giả tưởng ("chủng người thú Yahoo trong Gulliver du ký") bị gắn nhầm vào journalism_media/publishing	HUMAN_REVIEW_REQUIRED	off_domain_fantasy_sense
+6d3_sense:8d846c1409a7a702	báo chí giật gân lá cải (lối làm báo câu khách, thổi phồng thông tin và thiếu chuẩn mực chính xác, thẩm mỹ)	MODEL_TRANSLATED	
+6d3_sense:cff3f7e2fb0372be	dấu phụ iota viết dưới chữ Hy Lạp (ký hiệu iota đặt bên dưới nguyên âm tiếng Hy Lạp, ͺ hoặc ͅ)	MODEL_TRANSLATED	
+6d3_sense:a8927f6adbc666fd	[Cần rà soát nguồn] Nghĩa giả tưởng ("biến thành thây ma xác sống") của "zombify" bị gắn nhầm vào journalism_media/publishing	HUMAN_REVIEW_REQUIRED	off_domain_fantasy_sense
+6d3_sense:e25eea27859d6dac	định dạng phát thanh nhiều người dẫn tán gẫu tự nhiên (mô hình chương trình phát thanh có nhóm người dẫn trò chuyện thân mật, ngẫu hứng với nhau)	MODEL_TRANSLATED	

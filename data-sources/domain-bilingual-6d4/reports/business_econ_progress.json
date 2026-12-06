@@ -1,25 +1,24 @@
 {
   "schemaVersion": "lookeng-6d4-domain-progress.v1",
-  "generatedAt": "2026-12-05T16:01:20Z",
+  "generatedAt": "2026-12-06T10:01:11Z",
   "domainId": "business_econ",
-  "batchesProcessed": 17,
+  "batchSize": 450,
+  "batchesProcessed": 6,
   "entriesTotal": 2229,
   "sensesTotal": 2525,
-  "translatedTotal": 892,
-  "translationCoverageRate": 0.3533,
+  "translatedTotal": 2525,
+  "translationCoverageRate": 1.0,
   "statusCounts": {
-    "MODEL_TRANSLATED": 189,
+    "MODEL_TRANSLATED": 1267,
     "SOURCE_VERIFIED": 578,
-    "HUMAN_REVIEW_REQUIRED": 125,
-    "PENDING": 1633
+    "HUMAN_REVIEW_REQUIRED": 680
   },
   "sourceCounts": {
-    "llm_context_translation": 305,
+    "llm_context_translation": 1938,
     "upstream_6d2_6d3": 328,
     "kaikki_vi_multiword_pos": 89,
     "wikipedia_wikidata_verified": 145,
     "core_definition_aligned_llm": 9,
-    "pending_translation": 1633,
     "kaikki_vi_domain_marker": 2,
     "core_definition_aligned_curated": 4,
     "skypedia_multiword_pos": 10
@@ -27,52 +26,49 @@
   "subdomainBreakdown": {
     "business_administration": {
       "total": 1143,
-      "MODEL_TRANSLATED": 36,
+      "MODEL_TRANSLATED": 241,
       "SOURCE_VERIFIED": 242,
-      "HUMAN_REVIEW_REQUIRED": 125,
-      "PENDING": 740
+      "HUMAN_REVIEW_REQUIRED": 660
     },
     "economics": {
       "total": 1037,
-      "MODEL_TRANSLATED": 115,
+      "MODEL_TRANSLATED": 756,
       "SOURCE_VERIFIED": 265,
-      "PENDING": 657
+      "HUMAN_REVIEW_REQUIRED": 16
     },
     "entrepreneurship": {
       "total": 32,
-      "MODEL_TRANSLATED": 5,
-      "SOURCE_VERIFIED": 13,
-      "PENDING": 14
+      "MODEL_TRANSLATED": 19,
+      "SOURCE_VERIFIED": 13
     },
     "human_resources": {
       "total": 64,
-      "MODEL_TRANSLATED": 3,
-      "PENDING": 45,
-      "SOURCE_VERIFIED": 16
+      "MODEL_TRANSLATED": 47,
+      "SOURCE_VERIFIED": 16,
+      "HUMAN_REVIEW_REQUIRED": 1
     },
     "international_trade": {
       "total": 63,
       "SOURCE_VERIFIED": 12,
-      "MODEL_TRANSLATED": 2,
-      "PENDING": 49
+      "MODEL_TRANSLATED": 49,
+      "HUMAN_REVIEW_REQUIRED": 2
     },
     "management": {
       "total": 106,
-      "MODEL_TRANSLATED": 18,
+      "MODEL_TRANSLATED": 83,
       "SOURCE_VERIFIED": 22,
-      "PENDING": 66
+      "HUMAN_REVIEW_REQUIRED": 1
     },
     "operations_management": {
       "total": 80,
-      "MODEL_TRANSLATED": 10,
-      "SOURCE_VERIFIED": 8,
-      "PENDING": 62
+      "MODEL_TRANSLATED": 72,
+      "SOURCE_VERIFIED": 8
     }
   },
-  "pendingBatchesExported": 11,
+  "pendingBatchesExported": 0,
   "outputArtifact": {
     "relativePath": "data-sources/domain-bilingual-6d4/translated/business_econ.jsonl",
-    "bytes": 9784173,
-    "sha256": "bfd4d8f3a2b34a44147d51415017676950d1291ab339df28ae39f18029731fb5"
+    "bytes": 11034939,
+    "sha256": "be47ab18152769b7c44d5c484a6a592b1a5fceb2f6a8052e581d339e1d3ff262"
   }
 }

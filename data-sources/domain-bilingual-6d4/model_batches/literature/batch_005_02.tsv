@@ -1,0 +1,354 @@
+sense_id	meaningVi	translationStatus	note
+6d3_sense:d53a7bf1293d484b	cư dân của Mặt Trời (sinh vật hư cấu sống trên Mặt Trời)	MODEL_TRANSLATED	literary_terminology: Solarian sun inhabitant
+6d3_sense:3eca6c0435ca1384	cư dân thuộc Hệ Mặt Trời (sinh vật hư cấu sống ở bất kỳ nơi nào trong hệ Mặt Trời)	MODEL_TRANSLATED	literary_terminology: Solarian solar system inhabitant
+6d3_sense:fc66efa1e8611a15	nói độc thoại trên sân khấu (của nhân vật khi tự nói với chính mình)	MODEL_TRANSLATED	drama: soliloquize
+6d3_sense:3a62e1b66d9e43b2	bài độc thoại hoặc tác phẩm viết theo lối độc thoại	MODEL_TRANSLATED	drama: soliloquy speech or discourse
+6d3_sense:317c03488c541c6f	hành động tự độc thoại của nhân vật (nhân vật tự nói với mình để bộc lộ nội tâm cho khán giả)	MODEL_TRANSLATED	drama: act of soliloquy
+6d3_sense:beae9bd28630dac4	lời độc thoại nội tâm trên sân khấu (đoạn thoại kịch thường dài tạo ảo giác về dòng suy nghĩ thầm kín)	MODEL_TRANSLATED	drama: dramatic soliloquy
+6d3_sense:30efa5e79ba51885	lời tự nhủ một mình (bài nói tự bộc bạch với bản thân)	MODEL_TRANSLATED	drama: speech to oneself
+6d3_sense:8d982ee88b9a5ba6	trạng thái cô độc, cảnh một mình (tình trạng hoàn toàn vắng bóng người xung quanh)	MODEL_TRANSLATED	archaic_classical_vocabulary: solitude
+6d3_sense:2596efa6ca753d9d	thuốc gây say hoặc chất kích thích thần bí soma (bất kỳ loại dược chất gây say mê nào trong văn học)	MODEL_TRANSLATED	literary_terminology: soma intoxicating drug
+6d3_sense:f5bead5d8b70f3d6	công việc sáng tác ca khúc (nghề hoặc hoạt động viết lời và nhạc bài hát)	MODEL_TRANSLATED	literary_terminology: songwriting
+6d3_sense:a1719faece89c3a5	hoạt động viết nhạc và ca từ (công việc của người sáng tác ca khúc)	MODEL_TRANSLATED	prose: songwriting
+6d3_sense:52252b4fa103c88e	sinh thể có trí tuệ bậc cao sophont (thực thể có năng lực suy luận tương đương hoặc vượt con người, không chỉ máy xử lý thuần túy)	MODEL_TRANSLATED	literary_terminology: sci-fi sophont
+6d3_sense:023b8573b9081f75	bài thơ đối xứng xuôi ngược Sotadic (thể thơ có thể đọc thuận hay đảo ngược đều thành câu)	MODEL_TRANSLATED	poetry: Sotadic verse
+6d3_sense:1644c4bd8c238c82	tập trích đoạn văn chương sáo rỗng sottisier (tuyển tập các câu chữ tầm thường, sáo mòn hoặc đáng chê trách của nhiều tác giả)	MODEL_TRANSLATED	literary_terminology: sottisier
+6d3_sense:a67cb7822187f346	ma nữ hút máu lột da hóa cầu lửa soucouyant (yêu tinh ban đêm trong truyện dân gian Caribe)	MODEL_TRANSLATED	literary_terminology: folklore soucouyant
+6d3_sense:3b59d558d4ebcbc8	ném ra ngoài không gian vũ trụ cho chết (hành hình bằng cách đẩy ai đó ra khoảng không chân không không mặc đồ bảo hộ)	MODEL_TRANSLATED	literary_terminology: space sci-fi verb
+6d3_sense:c784b36876f10b3f	du hành vào và xuyên qua không gian vũ trụ	MODEL_TRANSLATED	literary_terminology: travel through space
+6d3_sense:643e139eb28698df	cú nhảy dù từ ngoài không gian xuống hành tinh (pha rơi tự do từ quỹ đạo kèm ma sát sinh nhiệt khi tái nhập khí quyển)	MODEL_TRANSLATED	prose: spacedive
+6d3_sense:218973fa924a9f1e	người du hành vũ trụ (nhà thám hiểm hoặc người di chuyển ngoài không gian)	MODEL_TRANSLATED	literary_terminology: spacefarer
+6d3_sense:47db6c8751c37642	thủy thủ cấp thấp trên phi thuyền vũ trụ (thành viên đoàn tàu không gian cấp cơ sở)	MODEL_TRANSLATED	literary_terminology: spacehand
+6d3_sense:31fef0f1a8c6bfa4	khả năng sinh hoạt vững vàng trong môi trường không trọng lực (sự quen nghiền với điều kiện ngoài không gian)	MODEL_TRANSLATED	literary_terminology: spacelegs
+6d3_sense:a6e2da093f408c61	người sống hoặc làm việc ngoài không gian vũ trụ	MODEL_TRANSLATED	literary_terminology: spacer
+6d3_sense:7b314acab4445c57	tuyến đường giao thông hoặc vận tải ngoài vũ trụ	MODEL_TRANSLATED	literary_terminology: spaceway
+6d3_sense:887ea560f351791d	hoạt động sinh sống và làm việc ngoài không gian (nghề nghiệp của người hoạt động vũ trụ)	MODEL_TRANSLATED	literary_terminology: spacing occupation
+6d3_sense:92ba698fb91cc748	chủ thể phát ngôn trong diễn ngôn hoặc văn bản (người hoặc tiếng nói tạo ra lời nói hay câu văn)	MODEL_TRANSLATED	literary_terminology: speaker
+6d3_sense:777b5616695c595d	chủ thể trữ tình hoặc tiếng nói phát ngôn trong bài thơ (người tạo ra lời nói hoặc dòng thơ)	MODEL_TRANSLATED	poetry: speaker
+6d3_sense:1b92880fa710b006	người phát ngôn trong văn bản văn xuôi (chủ thể tạo ra lời nói hay đoạn văn)	MODEL_TRANSLATED	prose: speaker
+6d3_sense:a478944d97ecd741	kịch bản viết sẵn theo ý tưởng riêng để chào bán (kịch bản phim tự sáng tác đưa ra thị trường chứ không theo đơn đặt hàng của hãng phim)	MODEL_TRANSLATED	literary_terminology: spec script
+6d3_sense:055a3b0a89189afc	văn học suy đoán mang chủ đề nhục cảm (tiểu thuyết giả tưởng kết hợp yếu tố tình ái)	MODEL_TRANSLATED	prose: speculative erotica
+6d3_sense:e1deccacf2d85057	bong bóng lời thoại trong truyện tranh (khung viền bo tròn chứa lời nói của nhân vật)	MODEL_TRANSLATED	literary_terminology: speech bubble
+6d3_sense:ff539fcc63577338	thể thơ sonnet Spenser (gồm ba khổ bốn câu nối vần abab bcbc cdcd và cặp câu kết ee)	MODEL_TRANSLATED	poetry: Spenserian sonnet
+6d3_sense:5afac7ad5048bc33	khổ thơ Spenser chín câu (gồm tám câu mười âm tiết và một câu mười hai âm tiết theo vần ababbcbcc)	MODEL_TRANSLATED	poetry: Spenserian stanza
+6d3_sense:afe3590c768900fb	nguệch ngoạc, mảnh gầy và khó đọc như chân nhện (chỉ nét chữ viết tay sít sao sắc nhọn)	MODEL_TRANSLATED	literary_terminology: spidery handwriting
+6d3_sense:6a543a5332c22121	có nét chữ mảnh sắc, sít rịt và khó đọc (chỉ kiểu chữ viết tay nguệch ngoạc)	MODEL_TRANSLATED	prose: spidery handwriting
+6d3_sense:0df0459d6f2737f4	theo hướng thuận chiều tự quay (trong hệ quy chiếu đang xoay như trạm vũ trụ)	MODEL_TRANSLATED	literary_terminology: spinward
+6d3_sense:f75144b1f701b980	nhân vật chỉ huy Spock trong Star Trek (sĩ quan khoa học tàu USS Enterprise nổi tiếng với lý trí Vulcan và đôi tai nhọn)	MODEL_TRANSLATED	literary_terminology: Spock proper_noun
+6d3_sense:6f5f4f795e06e8c1	dòng truyện và phim thể thao Nhật Bản spokon (thể loại tập trung vào ý chí kiên trì, khổ luyện và vượt nghịch cảnh)	MODEL_TRANSLATED	literary_genres: spokon
+6d3_sense:37ea45a55b7d5029	thuộc âm luật hai âm tiết nặng spondee (liên quan đến nhịp thơ gồm hai âm tiết đều nhấn mạnh)	MODEL_TRANSLATED	poetry: spondaical
+6d3_sense:2acecff02e2180b1	mang tính âm tiết nặng kép spondee (liên quan đến cách gieo nhịp spondee trong văn vần)	MODEL_TRANSLATED	prose: spondaical
+6d3_sense:0db58bd8d1cd932d	lối thư pháp Ả Rập Kufic vuông (phong cách chữ hình học góc cạnh thường sắp theo bố cục lưới)	MODEL_TRANSLATED	prose: square Kufic
+6d3_sense:c0eb8dca592fe33c	dòng văn phẩm khai thác đề tài trại giam Đức Quốc xã ở Israel thập niên 1950–1960 (hoặc một tác phẩm thuộc dòng stalag)	MODEL_TRANSLATED	literary_genres: stalag
+6d3_sense:61be82903a2631ce	ngôn ngữ Chuẩn giả tưởng Standard (tên gọi thứ tiếng phổ thông toàn vũ trụ trong nhiều tác phẩm viễn tưởng)	MODEL_TRANSLATED	literary_terminology: Standard constructed language
+6d3_sense:c2721780b8f84767	nhân vật khuôn mẫu lặp đi lặp lại (kiểu nhân vật quen thuộc bị lạm dụng quá mức trong tác phẩm)	MODEL_TRANSLATED	literary_terminology: staple character
+6d3_sense:30f022cbdabd6deb	kiểu nhân vật rập khuôn quá quen (nhân vật mẫu xuất hiện lặp lại đến mức nhàm chán)	MODEL_TRANSLATED	prose: staple character
+6d3_sense:85e8025d6f2b5224	du khách ngoài hành tinh đến từ hệ sao khác	MODEL_TRANSLATED	literary_terminology: star visitor
+6d3_sense:55d52291e573e091	ngày sao hư cấu (hệ thống đo thời gian giả tưởng được xây dựng cho loạt Star Trek)	MODEL_TRANSLATED	literary_terminology: stardate
+6d3_sense:d7d337c5948ec23a	du hành giữa các vì sao (thuộc việc chinh phục và di chuyển liên sao)	MODEL_TRANSLATED	literary_terminology: starfaring
+6d3_sense:4d4ba7e346af8972	cổng sao (thiết bị giả tưởng tạo cổng dịch chuyển qua lỗ sâu giúp đi hàng năm ánh sáng tức thời)	MODEL_TRANSLATED	literary_terminology: stargate
+6d3_sense:ac756c5a9fb5939c	ngôn ngữ Stark trong loạt truyện Ender's Game (thứ tiếng chung gần giống tiếng Anh Mỹ)	MODEL_TRANSLATED	prose: Stark language
+6d3_sense:c03290308351959d	người ngoài hành tinh đến từ một hệ sao khác	MODEL_TRANSLATED	literary_terminology: starman alien
+6d3_sense:f91af53e1122a7e9	cư dân sinh sống trên một ngôi sao	MODEL_TRANSLATED	literary_terminology: starman star dweller
+6d3_sense:a72dd497ef4bf472	cảng vũ trụ liên sao (trạm bến đón tàu không gian bay giữa các vì sao)	MODEL_TRANSLATED	literary_terminology: starport
+6d3_sense:f47e9c2f2bec1de7	khúc hợp xướng stasimon trong bi kịch Hy Lạp cổ (bài hát đồng ca trình diễn liền mạch không xen đối thoại hay nhịp anapaest)	MODEL_TRANSLATED	drama: stasimon
+6d3_sense:73a2e481985fedf4	công nghệ ngưng đọng thời gian (kỹ thuật giữ sự vật đứng yên trong thời gian để không bị già cỗi hay biến đổi)	MODEL_TRANSLATED	literary_terminology: stasis sci-fi
+6d3_sense:f50b5a6c477491fe	khổ thơ hoặc đoạn thơ chia theo nhịp (một phần câu thơ có cấu trúc nhịp điệu riêng)	MODEL_TRANSLATED	poetry: stave stanza
+6d3_sense:6c86984d8aab0ea0	âm đầu hiệp vần trong thơ cổ Bắc Âu (phụ âm, cụm phụ âm hoặc nguyên âm mở đầu từ bắt vần đầu)	MODEL_TRANSLATED	poetry: stave alliteration
+6d3_sense:0b65be76e3276666	mớ hỗn độn lộn xộn thiếu mạch lạc (tác phẩm hoặc lập luận chắp vá thiếu nhất quán trí tuệ)	MODEL_TRANSLATED	literary_terminology: stewpot figurative jumble
+6d3_sense:6a6c650f2dc8f05c	lối đối đáp từng dòng luân phiên stichomythia (kỹ thuật kịch hoặc thơ trong đó hai nhân vật đối đáp nhau từng dòng hoặc nửa dòng liên tiếp)	MODEL_TRANSLATED	poetry: stichomythia
+6d3_sense:8bc4d6d2a92210f8	thể thơ trữ tình hoặc dân ca Ý stornello (bài thơ ngắn truyền thống của Ý)	MODEL_TRANSLATED	poetry: stornello
+6d3_sense:0b0913b8b42afca4	đoạn thơ, khúc ca hoặc âm hưởng chủ đạo (một phần riêng biệt của bài tụng ca hay bài thơ; ý điệu xuyên suốt tác phẩm)	MODEL_TRANSLATED	poetry: strain poetic segment
+6d3_sense:b327bf785a4191d9	truyện tranh ngắn nhiều khung hình hài hước (chuỗi tranh minh họa kể một mẩu chuyện dí dỏm)	MODEL_TRANSLATED	literary_terminology: strip cartoon
+6d3_sense:cc9fab48f3f1d94c	chế độ làm choáng trên vũ khí năng lượng (mức công suất thấp chỉ gây bất tỉnh mục tiêu mà không làm bị thương nặng hay tử vong)	MODEL_TRANSLATED	literary_terminology: stun setting
+6d3_sense:bf86c3620447cd6b	súng phát tia gây choáng (vũ khí viễn tưởng bắn chùm năng lượng làm bất tỉnh đối phương)	MODEL_TRANSLATED	literary_terminology: stunner weapon
+6d3_sense:7e8d8c48dd2753ad	dưới vận tốc ánh sáng (di chuyển chậm hơn tốc độ ánh sáng)	MODEL_TRANSLATED	literary_terminology: sub-light
+6d3_sense:88b3281ce8eabe98	phương thức di chuyển hoặc liên lạc vượt tốc độ ánh sáng trong giả tưởng	MODEL_TRANSLATED	literary_terminology: subspace method
+6d3_sense:2d88eca0ff96c916	không gian phụ hoặc siêu không gian (chiều không gian khác cho phép du hành hay truyền tin nhanh hơn ánh sáng)	MODEL_TRANSLATED	literary_terminology: subspace dimension
+6d3_sense:f0dd2ed31e78b94f	hàm ý ngầm ẩn dưới bề mặt ngôn từ (ý nghĩa gián tiếp trong văn bản văn học hoặc lời thoại kịch)	MODEL_TRANSLATED	drama: subtext
+6d3_sense:0925d81e9c665e66	tiêu đề phụ (dòng đề mục đặt bên dưới hoặc ngay sau nhan đề chính)	MODEL_TRANSLATED	literary_terminology: subtitle heading
+6d3_sense:dcb2a2f627341559	tên phụ hoặc tiểu đề (dòng đầu đề bổ sung đứng sau hoặc dưới tiêu đề chính)	MODEL_TRANSLATED	prose: subtitle heading
+6d3_sense:e69af9c5752abf72	vũ trụ song song nhánh phụ (một dạng thế giới giả tưởng thay thế)	MODEL_TRANSLATED	literary_terminology: subverse
+6d3_sense:f72f53cb126e35ba	buồng tự sát tự động (khoang thiết bị hư cấu giúp người sử dụng kết thúc cuộc đời, thường vận hành tự động)	MODEL_TRANSLATED	literary_terminology: suicide booth
+6d3_sense:f757c1ddebf50042	buồng thiết bị tự tử trong tác phẩm viễn tưởng (phòng kín trang bị máy móc giúp người dùng tự kết liễu)	MODEL_TRANSLATED	prose: suicide booth
+6d3_sense:d3fbca0534f2f670	siêu nhà khoa học (nhà khoa học hư cấu sở hữu công nghệ vượt bậc phi thường)	MODEL_TRANSLATED	prose: super-scientist
+6d3_sense:846fde0c1789f2e4	siêu nam thần (vị thần nam có quyền năng đặc biệt vĩ đại hoặc tối thượng)	MODEL_TRANSLATED	prose: supergod
+6d3_sense:b0cf71d4c8c73348	siêu nữ thần (vị nữ thần có sức mạnh đặc biệt vĩ đại hoặc tối thượng)	MODEL_TRANSLATED	prose: supergoddess
+6d3_sense:2b772495f1467020	bảo hiểm siêu anh hùng giả định (loại bảo hiểm hư cấu giúp siêu anh hùng tránh gánh chi phí bồi thường hay kiện tụng do phá hoại tài sản)	MODEL_TRANSLATED	literary_terminology: superhero insurance
+6d3_sense:077cccb49b3cc36c	loại bảo hiểm giả tưởng dành cho siêu anh hùng (chi trả cho thiệt hại tài sản khổng lồ khi siêu anh hùng chiến đấu)	MODEL_TRANSLATED	prose: superhero insurance
+6d3_sense:314601c94a90818f	[Cần rà soát nguồn] Thuật ngữ đấu vật chuyên nghiệp ("đòn đá siêu mạnh superkick khác với biến thể thông thường trong đấu vật") bị gắn nhầm vào literature/literary_terminology	HUMAN_REVIEW_REQUIRED	out_of_domain: pro wrestling move
+6d3_sense:77d3be4b9bc25489	siêu ánh sáng, vượt tốc độ ánh sáng (có vận tốc lớn hơn tốc độ ánh sáng)	MODEL_TRANSLATED	literary_terminology: superluminal
+6d3_sense:1067862c09e7ee26	nhanh hơn tốc độ ánh sáng (đạt tốc độ vượt qua ánh sáng)	MODEL_TRANSLATED	prose: superluminal
+6d3_sense:1ed5c299487ac23d	đại trường thiên liên hoàn (tác phẩm văn học quy mô lớn hợp thành từ nhiều mạch truyện rời rạc)	MODEL_TRANSLATED	literary_terminology: supersaga
+6d3_sense:43d23a0d50e154e2	siêu chiến binh (người lính có sức mạnh và thể lực phi thường, thường được tăng cường bằng công nghệ hoặc di truyền học)	MODEL_TRANSLATED	literary_terminology: supersoldier
+6d3_sense:b3eca6904ad14927	trạng thái ngủ đông hoặc đình chỉ sinh học có chủ đích (làm chậm chức năng cơ thể, thường bằng kỹ thuật đông lạnh, trong các chuyến du hành liên sao dài ngày)	MODEL_TRANSLATED	literary_terminology: suspended animation
+6d3_sense:b121c78aec5265be	mang phong cách văn chương hoặc châm biếm kiểu Jonathan Swift (1667–1745)	MODEL_TRANSLATED	literary_terminology: Swiftian
+6d3_sense:c57b954c703bb132	quốc gia hư cấu Syldavia (đất nước tưởng tượng vùng Balkan đối địch với Borduria trong bộ truyện tranh Những cuộc phiêu lưu của Tintin)	MODEL_TRANSLATED	prose: Syldavia
+6d3_sense:87cc50c6998b7a26	bảng kê chữ cái âm tiết (bảng liệt kê các ký tự hoặc âm tiết của một hệ chữ âm tiết)	MODEL_TRANSLATED	literary_terminology: syllabary table
+6d3_sense:0759d3f0edc53e30	hệ chữ viết âm tiết (kiểu chữ viết trong đó mỗi ký tự biểu thị trọn vẹn một âm tiết)	MODEL_TRANSLATED	literary_terminology: syllabary script
+6d3_sense:c4311805c3b19df0	bảng chữ âm tiết (danh mục các chữ cái biểu âm tiết hoặc âm tiết)	MODEL_TRANSLATED	prose: syllabary table
+6d3_sense:937bddc787ae5136	hệ thống chữ viết biểu âm tiết (hệ văn tự mà từng ký tự đại diện cho cả một âm tiết)	MODEL_TRANSLATED	prose: syllabary script
+6d3_sense:7519512b944c8723	tam đoạn luận (lập luận logic gồm hai tiền đề có chung một trung từ không xuất hiện ở kết luận để rút ra hệ quả)	MODEL_TRANSLATED	rhetoric: syllogism
+6d3_sense:6424ac21c1f0f1ce	phép ghép âm tiết nguyên âm (sự rút gọn hai nguyên âm kề nhau thành một nguyên âm đôi hoặc nguyên âm dài)	MODEL_TRANSLATED	literary_terminology: synaeresis
+6d3_sense:24dbcd6e18babaaa	phép hợp nguyên âm trong thi ca (hòa hai nguyên âm liền nhau thành một nguyên âm đôi hay nguyên âm dài)	MODEL_TRANSLATED	poetry: synaeresis
+6d3_sense:6817bc05ed3be425	sự nhập nguyên âm thành một âm tiết (biến hai nguyên âm thành nguyên âm đôi hoặc nguyên âm dài)	MODEL_TRANSLATED	prose: synaeresis
+6d3_sense:a29340ca6c10a3d8	biện pháp ẩn dụ chuyển đổi cảm giác (thủ pháp nghệ thuật miêu tả một giác quan này bằng ngôn từ của giác quan khác)	MODEL_TRANSLATED	literary_terminology: synaesthesia
+6d3_sense:425bb23788c15b94	người hoặc thiết bị làm nhiệm vụ đồng bộ hóa	MODEL_TRANSLATED	literary_terminology: synchronizer
+6d3_sense:7e5000c0eb80e662	bộ đồng bộ hoặc người thực hiện đồng bộ hóa	MODEL_TRANSLATED	prose: synchronizer
+6d3_sense:d8d05f98e1aac19a	lối đảo trật tự từ đan xen synchysis (kiểu sắp xếp vị trí từ lồng ghép phức tạp trong thơ Latinh cổ như thơ Virgil)	MODEL_TRANSLATED	poetry: synchysis
+6d3_sense:200130f21bb5c5c7	phép gộp âm tiết theo luật thơ synizesis (nhập hai âm tiết thành một mà không tạo nguyên âm đôi chuẩn để hợp niêm luật)	MODEL_TRANSLATED	poetry: synizesis
+6d3_sense:6aaca7a310d1e5ca	người máy nhân tạo tổng hợp synth (android, robot hình người hoặc bản thể nhân bản trong viễn tưởng)	MODEL_TRANSLATED	literary_terminology: synth humanoid
+6d3_sense:4459a04668c430a8	cốt truyện kể hay nghệ thuật tổ chức tự sự syuzhet (cách thức câu chuyện được thuật lại và sắp xếp trong sách hoặc phim)	MODEL_TRANSLATED	narrative_techniques: syuzhet
+6d3_sense:bdaf3c4761c4a2f8	thể thơ bình minh ly biệt Tagelied (dòng thơ trữ tình Đức thời Trung cổ viết về nỗi đau chia ly của đôi tình nhân lúc rạng đông)	MODEL_TRANSLATED	literary_genres: Tagelied
+6d3_sense:3bbf53bc951e8711	linh hồn hoặc ma quỷ tambaran (thần linh hoặc hồn thiêng trong truyền thuyết một số dân tộc Papua New Guinea)	MODEL_TRANSLATED	literary_terminology: tambaran
+6d3_sense:cf62a89cf5ca0362	nhân vật anh hùng hư cấu Tarzan (cậu bé lớn lên thành người hùng trong rừng rậm châu Phi nhờ bầy vượn nuôi dưỡng)	MODEL_TRANSLATED	literary_terminology: Tarzan
+6d3_sense:7492541460019991	nhân vật Tarzan (người hùng tiểu thuyết lớn lên từ nhỏ giữa rừng châu Phi do loài vượn nuôi nấng)	MODEL_TRANSLATED	prose: Tarzan
+6d3_sense:5f4bfd5c0045ce98	dòng tiểu thuyết hình sự công nghệ tối tech noir (thể loại văn học có chủ đề tương đồng với dòng phim tech noir)	MODEL_TRANSLATED	literary_genres: tech noir
+6d3_sense:9ac2490a4a891717	ngôn từ khoa học kỹ thuật sáo rỗng giả tạo (cách dùng thuật ngữ chuyên môn để tạo ấn tượng giả về chiều sâu khoa học)	MODEL_TRANSLATED	literary_terminology: technobabble
+6d3_sense:c4586c63b5ec585c	lối nói pha thuật ngữ kỹ thuật rỗng tuếch (dùng từ ngữ khoa học cốt để tỏ vẻ chuyên sâu dù vô nghĩa)	MODEL_TRANSLATED	prose: technobabble
+6d3_sense:0056ab41e0013125	năng lực ngoại cảm điều khiển máy móc (khả năng tâm linh điều khiển thiết bị và đọc tín hiệu điện tử phần cứng)	MODEL_TRANSLATED	literary_terminology: technopathy
+6d3_sense:8255ee30a1fe1d97	người sở hữu năng lực dịch chuyển đồ vật bằng ý nghĩ (người có siêu năng lực telekinesis)	MODEL_TRANSLATED	literary_terminology: teek noun
+6d3_sense:1b0222a91e9aa97c	di chuyển đồ vật bằng ý niệm (tác động lên sự vật bằng sức mạnh tâm trí)	MODEL_TRANSLATED	literary_terminology: teek verb
+6d3_sense:135db196554b2cf5	báo điện tử tải về đọc (tờ báo phát hành dưới định dạng điện tử để người đọc tải xuống)	MODEL_TRANSLATED	literary_terminology: telepaper
+6d3_sense:c2cef270aca41877	người có khả năng thần giao cách cảm (người đọc được suy nghĩ của người khác và truyền ý nghĩ từ xa)	MODEL_TRANSLATED	literary_terminology: telepath noun
+6d3_sense:9d5bd844d3e11b37	giao tiếp bằng ý nghĩ (sử dụng năng lực thần giao cách cảm để trao đổi tư tưởng)	MODEL_TRANSLATED	literary_terminology: telepath verb
+6d3_sense:48e7397908a99c16	cổng dịch chuyển tức thời (thiết bị giả tưởng cho phép di chuyển ngay lập tức giữa hai điểm)	MODEL_TRANSLATED	literary_terminology: teleportal
+6d3_sense:214664872a66ae13	người có khả năng dịch chuyển tức thời	MODEL_TRANSLATED	literary_terminology: teleporter person
+6d3_sense:2fe4811e3a96f7a0	thiết bị dùng để dịch chuyển tức thời	MODEL_TRANSLATED	literary_terminology: teleporter device
+6d3_sense:01c305968c80a42f	người thực hiện dịch chuyển tức thời	MODEL_TRANSLATED	prose: teleporter person
+6d3_sense:b46250f5176013e0	màn hình giám sát truyền hình hai chiều telescreen (thiết bị vừa phát sóng tuyên truyền vừa theo dõi quay lén người xem)	MODEL_TRANSLATED	literary_terminology: telescreen
+6d3_sense:6a7cb75755b9b174	cư dân sinh sống trên hành tinh Trái Đất (biến thể viết chữ thường của Tellurian)	MODEL_TRANSLATED	literary_terminology: tellurian lowercase variant with gloss
+6d3_sense:a00ca1361ea67c22	văn chương khuynh hướng (tác phẩm viết nhằm cổ vũ một lý tưởng xã hội, chính trị hay đạo đức mà không nói thẳng mục đích tu từ)	MODEL_TRANSLATED	literary_terminology: tendency writing
+6d3_sense:f885136946130361	thể thơ tranh biện đối đáp tenson (thể loại trữ tình của thi nhân hát rong Provençal gồm hai giọng luân phiên tranh luận theo cấu trúc vần điệu đồng nhất)	MODEL_TRANSLATED	poetry: tenson
+6d3_sense:4164809ed035e98e	người máy sát thủ hủy diệt nhân loại (android thông minh được chế tạo để tiêu diệt con người)	MODEL_TRANSLATED	literary_terminology: terminator
+6d3_sense:5fe7daac4b608732	địa khai hóa hành tinh (biến đổi khí quyển hoặc sinh quyển của hành tinh khác thành môi trường giống Trái Đất)	MODEL_TRANSLATED	literary_terminology: terraform
+6d3_sense:8248aab8e6b631fe	máy móc thực hiện địa khai hóa hành tinh (cỗ máy cải tạo bầu khí quyển và môi trường sống trên hành tinh khác)	MODEL_TRANSLATED	literary_terminology: terraformer machine
+6d3_sense:6effb5a17c939fa8	người thực hiện địa khai hóa hành tinh (chuyên gia biến đổi môi trường hành tinh khác giống Trái Đất)	MODEL_TRANSLATED	literary_terminology: terraformer person
+6d3_sense:f8c4b24ceeb78aff	thuộc về Trái Đất (có nguồn gốc từ hành tinh Trái Đất trong văn học viễn tưởng)	MODEL_TRANSLATED	literary_terminology: Terran adj
+6d3_sense:7ad293342c52b91f	cư dân Trái Đất (người Địa Cầu, đặc biệt là con người trong bối cảnh khoa học viễn tưởng)	MODEL_TRANSLATED	literary_terminology: Terran noun
+6d3_sense:a173831b633a39e7	cấu tạo từ vật chất thông thường (đối lập với phản vật chất trong khoa học viễn tưởng)	MODEL_TRANSLATED	literary_terminology: terrene regular matter
+6d3_sense:a3e857652dc3f059	thể thơ liên vần ba câu terza rima (cách gieo vần ba câu theo chuỗi aba bcb cdc, thường dùng âm tiết năm nhịp iambic trong tiếng Anh)	MODEL_TRANSLATED	poetry: terza rima
+6d3_sense:5d3ef5440b74e528	thể thơ terzanelle (sự kết hợp cấu trúc giữa thể villanelle và thể thơ ba câu terza rima)	MODEL_TRANSLATED	poetry: terzanelle
+6d3_sense:f3c7c4053e190b23	khối tesseract dịch chuyển đa chiều (cơ chế giả tưởng giải thích sự di chuyển xuyên chiều không gian, vượt ánh sáng hoặc xuyên thời gian)	MODEL_TRANSLATED	literary_terminology: tesseract sci-fi
+6d3_sense:5c57e78f928cec4d	khổ thơ bốn câu tetracolon (một đoạn hoặc phần chia gồm bốn dòng trong thơ trữ tình)	MODEL_TRANSLATED	poetry: tetracolon
+6d3_sense:b5fc5b66c883ead2	tính chất văn bản học (những thuộc tính đặc trưng xác định một văn bản là đối tượng nghiên cứu)	MODEL_TRANSLATED	literary_terminology: textuality
+6d3_sense:025fd6671e4c2d3c	do đó, từ nguyên nhân đó (dùng để mở đầu một kết luận logic từ sự việc hoặc lý lẽ vừa nêu)	MODEL_TRANSLATED	archaic_classical_vocabulary: thence logical
+6d3_sense:b5295f5598a0439f	năng lực điều khiển nhiệt độ bằng ý nghĩ (khả năng tăng giảm chuyển động phân tử làm nóng hoặc lạnh môi trường lân cận, rộng hơn cả điều lửa hay điều băng)	MODEL_TRANSLATED	prose: thermokinesis
+6d3_sense:acd969c3511875c8	câu thơ mười ba âm tiết (dòng thơ hoặc chuỗi dòng thơ gồm mười ba âm tiết)	MODEL_TRANSLATED	poetry: thirteener
+6d3_sense:ab819d2a936b5f74	vũ khí động năng thả từ quỹ đạo Búa Thần Thor (khái niệm vũ khí siêu thanh thả từ không gian bắt nguồn từ nghiên cứu Dự án Thor thập niên 1950)	MODEL_TRANSLATED	literary_terminology: Thor's hammer
+6d3_sense:e6def5d5b73bc89c	[Cần rà soát nguồn] Nghĩa số đếm tiếng lóng ("một nghìn" = 10 × 100) của "thou" bị gắn nhầm từ đồng âm vào literature/archaic_classical_vocabulary thay vì đại từ cổ "thou"	HUMAN_REVIEW_REQUIRED	homograph_sense_mismatch
+6d3_sense:9ba4189082bc7819	phần thứ ba trong loạt tác phẩm (tác phẩm đứng thứ ba theo trình tự thời gian của một bộ truyện hoặc bộ ba phim)	MODEL_TRANSLATED	narrative_techniques: threequel
+6d3_sense:7a1c66f10d172b8b	thể loại giật gân hồi hộp thriller (dòng truyện, sách, kịch hoặc phim tạo cảm giác căng thẳng kích thích)	MODEL_TRANSLATED	literary_genres: thriller
+6d3_sense:edd2d644000826bc	sợi chỉ xuyên suốt mạch truyện (chủ đề cốt lõi chạy dọc toàn bộ cốt truyện sách, phim hoặc chuỗi tác phẩm liên quan)	MODEL_TRANSLATED	narrative_techniques: throughline
+6d3_sense:0ff66179d29fba18	[Cần rà soát nguồn] Định nghĩa dạng tỉnh lược "Ellipsis of throwaway panel" không có giải thích nghĩa đầy đủ	HUMAN_REVIEW_REQUIRED	ellipsis_definition_stub
+6d3_sense:5c9b4d23e513ed59	kiểu thư pháp Ả Rập Thuluth (một phong cách viết chữ Ả Rập cổ điển phóng khoáng)	MODEL_TRANSLATED	prose: Thuluth
+6d3_sense:19b0f1ccd2103771	thủ pháp đồng hồ đếm ngược (biện pháp tự sự đặt nhân vật chính trước giới hạn thời gian nghiêm ngặt nhằm đẩy cao kịch tính)	MODEL_TRANSLATED	drama: ticking clock
+6d3_sense:edfa1416a61bdb97	tin tức, tin báo mới (thông tin về những sự kiện quan trọng mới diễn ra)	MODEL_TRANSLATED	archaic_classical_vocabulary: tidings
+6d3_sense:c24f974448293ce5	khổ thơ ba câu tiercet (ba dòng thơ đi liền nhau hoặc cùng gieo một vần)	MODEL_TRANSLATED	literary_terminology: tiercet
+6d3_sense:3c5f51e030aeb979	nhóm ba câu thơ ghép nhịp tiercet (ba dòng thơ hoặc ba câu cùng vần)	MODEL_TRANSLATED	poetry: tiercet
+6d3_sense:e9ce211f49b7faa3	đoạn thơ ba dòng tiercet (ba câu thơ hợp thành một đơn vị hoặc bắt vần với nhau)	MODEL_TRANSLATED	prose: tiercet
+6d3_sense:95069d1760f1f975	đường hầm thời gian (lối đi cho phép du hành xuyên thời gian)	MODEL_TRANSLATED	literary_terminology: time tunnel
+6d3_sense:1122a3cb5991c5b1	sự bẻ cong dòng thời gian (gián đoạn giả định khiến sự kiện dịch chuyển phi nhân quả từ thời kỳ này sang thời kỳ khác)	MODEL_TRANSLATED	literary_terminology: time warp noun
+6d3_sense:90c06d3c76cacdd9	du hành xuyên thời gian qua bước nhảy bẻ cong (di chuyển xuyên thời gian bằng cách làm biến dạng dòng thời gian)	MODEL_TRANSLATED	literary_terminology: time warp verb
+6d3_sense:b72151a9c9aa2dc3	người du hành thời gian hoặc sinh vật thuộc một bình diện thời gian nhất định	MODEL_TRANSLATED	literary_terminology: timeling
+6d3_sense:81c3702e4723e7ee	bức tranh toàn cảnh thời gian đa chiều (cách nhìn nhiều chiều về thời gian, đặc biệt trong bối cảnh có du hành thời gian)	MODEL_TRANSLATED	literary_terminology: timescape
+6d3_sense:483589ea7247f892	hiện tượng trượt thời gian bất ngờ (biến cố vô tình đưa nhân vật đi xuyên thời gian)	MODEL_TRANSLATED	literary_terminology: timeslip
+6d3_sense:9baaeb1de3cfe74b	dòng chảy thời gian (hình tượng ẩn dụ ví thời gian như một dòng suối hay dòng sông trôi chảy)	MODEL_TRANSLATED	literary_terminology: timestream
+6d3_sense:06ee0cd15db25a73	tàu vũ trụ hoặc trạm không gian bằng kim loại (cách gọi bình dân hoặc mỉa mai con tàu kim loại)	MODEL_TRANSLATED	literary_terminology: tin can spaceship
+6d3_sense:a031523d1241668c	đầu ngòi kim loại của bút máy (phần chóp ngòi bút tiếp xúc với trang giấy)	MODEL_TRANSLATED	literary_terminology: tipping pen
+6d3_sense:dcfe3af43fffbcd8	phần đầu kim loại ở ngòi bút máy (đầu tiếp mực bằng kim loại của cây bút máy)	MODEL_TRANSLATED	prose: tipping pen
+6d3_sense:18794362c6298561	thuộc về nữ hoàng tiên Titania trong kịch Shakespeare	MODEL_TRANSLATED	literary_terminology: Titanian adj
+6d3_sense:559e79f6405bc7ff	cư dân của mặt trăng Titan (thuộc Sao Thổ) hoặc của vương quốc tiên Titania	MODEL_TRANSLATED	literary_terminology: Titanian noun
+6d3_sense:8f89f381bc1ebfb6	còn tiếp, mời đón xem kỳ sau (cụm từ đặt cuối kỳ ấn phẩm hoặc tập phim báo hiệu câu chuyện tiếp diễn ở phần kế tiếp)	MODEL_TRANSLATED	literary_terminology: to be continued
+6d3_sense:d71b20eda733f89b	hẹn kỳ sau còn tiếp (lời kết một kỳ đăng báo, truyện dài kỳ hay tập phát sóng báo hiệu mạch truyện chưa hết)	MODEL_TRANSLATED	prose: to be continued
+6d3_sense:bb6a98c7881fd255	nhấn mạnh mọi thứ thì chẳng thứ gì nổi bật (câu châm ngôn văn phong khuyên không nên dàn trải điểm nhấn)	MODEL_TRANSLATED	prose: to emphasize everything is to emphasize nothing
+6d3_sense:fa897796140e5720	yêu tinh đường hầm tommyknocker (sinh vật thần thoại sống trong hang hầm, sau gắn với hồn thợ mỏ qua đời)	MODEL_TRANSLATED	literary_terminology: tommyknocker
+6d3_sense:68c551544156b438	giọng điệu văn chương (cách biểu đạt trong lời nói hay bài viết qua chọn từ, sắc thái hàm ý, cảm xúc và ngữ vực)	MODEL_TRANSLATED	literary_terminology: tone
+6d3_sense:c669164f5ee2b106	dấu trọng âm tonos trong tiếng Hy Lạp hiện đại (dấu phẩy nhọn ⟨ ΄ ⟩ đặt trên nguyên âm của âm tiết mang trọng âm)	MODEL_TRANSLATED	literary_terminology: tonos
+6d3_sense:2c5430a02213a872	ký hiệu trọng âm tiếng Hy Lạp hiện đại tonos (dấu sắc ⟨ ΄ ⟩ ghi trên nguyên âm âm tiết nhấn mạnh)	MODEL_TRANSLATED	prose: tonos
+6d3_sense:0650e47c950515b2	nhân vật Tonto (người bạn đồng hành bản địa châu Mỹ của nhân vật Lone Ranger)	MODEL_TRANSLATED	literary_terminology: Tonto
+6d3_sense:00b7938598b3f0f6	nhân vật cộng sự Tonto (người bạn người Mỹ bản địa sát cánh cùng Kỵ sĩ Cô độc Lone Ranger)	MODEL_TRANSLATED	prose: Tonto
+6d3_sense:01212774125446c3	câu chủ đề của đoạn văn (câu đặt ở đầu đoạn nêu khái quát nội dung sẽ triển khai phía sau)	MODEL_TRANSLATED	prose: topic sentence
+6d3_sense:05a8386a53a81d49	lái phi thuyền chạy động cơ nhiệt hạch (di chuyển bằng tàu vũ trụ sử dụng động cơ phản lực hợp hạch)	MODEL_TRANSLATED	literary_terminology: torch verb
+6d3_sense:dd9f99301757f767	phi công điều khiển tàu vũ trụ động cơ nhiệt hạch (người lái phi thuyền đẩy bằng phản ứng hợp hạch)	MODEL_TRANSLATED	literary_terminology: torcher
+6d3_sense:6dca36ec1fb821d9	chùm tia kéo hút từ xa (tia năng lượng giả tưởng dùng để giữ hoặc kéo vật thể lại gần)	MODEL_TRANSLATED	literary_terminology: tractor beam
+6d3_sense:87a411529faaef2a	xuất bản truyền thống (tác phẩm phát hành qua nhà xuất bản độc lập bên thứ ba hoặc ấn phẩm chính thống)	MODEL_TRANSLATED	prose: trad-pub
+6d3_sense:30c5200fc49abe45	tập truyện tranh bìa mềm gộp bộ (ấn bản tổng hợp các kỳ truyện tranh đã phát hành định kỳ thành một cuốn hoàn chỉnh)	MODEL_TRANSLATED	literary_terminology: trade paperback
+6d3_sense:5983eb8d49bc5124	anh hùng bi kịch (nhân vật chính mang khuyết điểm bi kịch tất yếu dẫn đến sự sụp đổ của chính mình)	MODEL_TRANSLATED	drama: tragic hero
+6d3_sense:bb81e971a765e872	nữ anh hùng bi kịch (nhân vật nữ chính mắc sai lầm bi kịch dẫn tới kết cục bi thảm)	MODEL_TRANSLATED	drama: tragic heroine
+6d3_sense:4eb7a2783cff907a	xuyên chiều không gian (liên quan đến chiều không gian khác ngoài thế giới ba chiều thông thường)	MODEL_TRANSLATED	literary_terminology: transdimensional
+6d3_sense:bc771b9ad079b990	[Cần rà soát nguồn] Định nghĩa dạng biến thể chữ hoa/thường "Alternative letter-case form of Transformer." không có giải thích nghĩa độc lập	HUMAN_REVIEW_REQUIRED	form_of_definition
+6d3_sense:e47b9e46007acb4b	[Cần rà soát nguồn] Định nghĩa dạng biến thể chữ hoa/thường "Alternative letter-case form of Transformer." không có giải thích nghĩa độc lập	HUMAN_REVIEW_REQUIRED	form_of_definition
+6d3_sense:3744b3765f04bedd	máy dịch chuyển vật chất tức thời transmat (thiết bị giả tưởng truyền tải vật thể giữa hai địa điểm mà không đi qua khoảng không ở giữa)	MODEL_TRANSLATED	literary_terminology: transmat noun
+6d3_sense:7156fde6619f4750	dịch chuyển tức thời qua thiết bị truyền vật chất (di chuyển hoặc truyền gửi bằng máy transmat)	MODEL_TRANSLATED	literary_terminology: transmat verb
+6d3_sense:0591dd4a17634615	tàu vũ trụ thương mại liên hành tinh (phi thuyền vận chuyển hoạt động giữa các hành tinh trong Thái Dương Hệ)	MODEL_TRANSLATED	literary_terminology: transorbital
+6d3_sense:63801750066154b8	thiết bị hoặc người thực hiện dịch chuyển tức thời	MODEL_TRANSLATED	literary_terminology: transporter
+6d3_sense:15b48f74c8be536b	chủ nghĩa siêu thực tế xuyên biên (trào lưu văn học kết hợp yếu tố kỳ ảo của khoa học viễn tưởng với lối miêu tả cảm nhận trực tiếp của chủ nghĩa hiện thực tự nhiên)	MODEL_TRANSLATED	literary_genres: transrealism
+6d3_sense:c8c4c961d0c1a767	sự chuyển thể từ văn xuôi sang thơ hoặc ngược lại (quá trình biến đổi hình thức ngôn từ giữa thơ và văn xuôi)	MODEL_TRANSLATED	poetry: transversion
+6d3_sense:324513d74c33d610	phần thứ ba nối tiếp hậu truyện (tác phẩm tiếp theo phần hai, đứng vị trí thứ ba trong một loạt phim hoặc truyện)	MODEL_TRANSLATED	narrative_techniques: trequel
+6d3_sense:5d934b11f58617f9	nhân vật kẻ lừa đảo tinh quái trickster (hình tượng thần thoại và văn học dùng mưu mẹo, tri thức bí mật để thách thức quyền uy và chơi xỏ kẻ khác)	MODEL_TRANSLATED	literary_terminology: trickster
+6d3_sense:6994f43ac64dfcc6	máy quét đa năng cầm tay tricorder (thiết bị viễn tưởng dùng để quét phân tích y tế, kỹ thuật hoặc môi trường)	MODEL_TRANSLATED	literary_terminology: tricorder
+6d3_sense:761cbaa2aff9937d	thiết bị quét cảm biến cầm tay tricorder (máy viễn tưởng thu nhỏ chuyên phân tích dữ liệu y học hay kỹ thuật)	MODEL_TRANSLATED	prose: tricorder
+6d3_sense:31a505656b5c15f0	gồm ba bàn chân thơ (có cấu tạo ba đơn vị nhịp trong một câu thơ)	MODEL_TRANSLATED	literary_terminology: tripedal
+6d3_sense:308bd92aa55b6e64	mang nhịp ba bước thơ (gồm đúng ba âm tiết nhịp trong cấu trúc vận luật)	MODEL_TRANSLATED	poetry: tripedal
+6d3_sense:900afbf0a5d25a00	có ba nhịp chân thơ (thuộc câu thơ cấu thành từ ba bàn chân vận luật)	MODEL_TRANSLATED	prose: tripedal
+6d3_sense:f5c87f7537971b51	cỗ máy chiến đấu ba chân của người sao Hỏa (phương tiện cơ giới viễn tưởng trong tiểu thuyết Chiến tranh giữa các thế giới năm 1897 của H.G. Wells)	MODEL_TRANSLATED	prose: tripod
+6d3_sense:a0c34419efe0ea16	nhịp thơ ba bước hợp nhất (ba bàn chân thơ gộp thành một đơn vị tiết tấu hoặc câu thơ)	MODEL_TRANSLATED	literary_terminology: tripody
+6d3_sense:53fb5cc4f0a7d4a8	cụm ba bàn chân thơ trong một nhịp đo (đơn vị vận luật gồm ba bước nhịp liền nhau)	MODEL_TRANSLATED	poetry: tripody
+6d3_sense:09aa14d187273523	đơn vị ba chân nhịp thơ (ba bước nhịp gộp chung trong một vế đo thi ca)	MODEL_TRANSLATED	prose: tripody
+6d3_sense:1d7eae54110c17b6	bài thơ viết theo nhịp trọng–nhẹ trochee (tác phẩm thi ca sử dụng âm luật trochaic)	MODEL_TRANSLATED	literary_terminology: trochaic composition
+6d3_sense:031e9acf0490eb5d	thi phẩm theo âm luật trochee (tác phẩm thơ gieo nhịp một âm nhấn tiếp nối một âm lướt)	MODEL_TRANSLATED	poetry: trochaic composition
+6d3_sense:7058a125b43b1f67	tác phẩm thơ dùng nhịp bước trochee (văn vần viết theo vận luật nhấn–không nhấn)	MODEL_TRANSLATED	prose: trochaic composition
+6d3_sense:7ad2334217f876f1	mô-típ lặp lại quen thuộc trong thể loại trope (yếu tố, hình mẫu cốt truyện xuất hiện thường xuyên trong nghệ thuật hay văn chương)	MODEL_TRANSLATED	literary_devices: trope
+6d3_sense:57e29daa2d593a93	hình mẫu nhân vật ngoài lạnh trong ấm tsundere (kiểu nhân vật hư cấu ban đầu tỏ ra lạnh nhạt, gay gắt nhưng dần bộc lộ sự quan tâm dịu dàng)	MODEL_TRANSLATED	literary_terminology: tsundere
+6d3_sense:69dbab234c728b22	kiểu tính cách lạnh ngoài ấm trong tsundere (mẫu nhân vật tỏ thái độ xa cách hay cáu kỉnh trước khi dần trở nên ân cần)	MODEL_TRANSLATED	prose: tsundere
+6d3_sense:37ac3058f86e1ef9	đôi mắt xếch hướng lên ở khóe ngoài (đặc điểm tạo hình ánh mắt sắc sảo thường gặp trong truyện tranh Nhật Bản)	MODEL_TRANSLATED	prose: tsurime
+6d3_sense:652e5c0c1c6ebe0a	bản thể song hành hoặc người giống hệt người khác (nhân vật tương đồng hoặc đóng vai trò bản đối chiếu ở thế giới khác)	MODEL_TRANSLATED	literary_terminology: twinner
+6d3_sense:4ebb15771d7492a8	bản sao tương ứng của một người (người đồng dạng hoặc hiện thân đối ứng với một nhân vật khác)	MODEL_TRANSLATED	prose: twinner
+6d3_sense:7790c5a375cb6e01	nhân vật nam đóng vai thụ hoặc phục tùng trong truyện tình cảm đồng giới (thuật ngữ tiểu thuyết BL/yaoi)	MODEL_TRANSLATED	literary_terminology: uke
+6d3_sense:6bf0cbf07eba77fa	chủ nghĩa Cực đoan Tây Ban Nha trong thi ca (phong trào thơ ca tiên phong đối lập với chủ nghĩa hiện đại)	MODEL_TRANSLATED	literary_terminology: ultraism
+6d3_sense:0a4e5f6b6145d71a	trào lưu thơ Siêu hình Tây Ban Nha (khuynh hướng thi ca chống lại chủ nghĩa hiện đại truyền thống)	MODEL_TRANSLATED	poetry: ultraism
+6d3_sense:a40ad820415e534b	phong trào văn học Ultraismo Tây Ban Nha (trường phái thơ văn cách tân phản đối chủ nghĩa hiện đại)	MODEL_TRANSLATED	prose: ultraism
+6d3_sense:9e6477807970afe0	thuộc về nhân vật Umbriel trong thơ Alexander Pope	MODEL_TRANSLATED	literary_terminology: Umbrielian
+6d3_sense:02a4f42c3c440d70	nguyên bản đầy đủ, không cắt xén hay rút gọn (chỉ sách hoặc tài liệu giữ nguyên toàn bộ nội dung)	MODEL_TRANSLATED	literary_terminology: unabridged adj
+6d3_sense:ffc6e3073515ea58	ấn bản đầy đủ không rút gọn (sách xuất bản trọn vẹn nguyên bản, thường là từ điển hoặc sách tra cứu)	MODEL_TRANSLATED	literary_terminology: unabridged noun
+6d3_sense:a891b1787baebab8	tắt thiết bị tàng hình để hiện hình trở lại (lộ diện sau khi ngắt trường ẩn thân)	MODEL_TRANSLATED	literary_terminology: uncloak
+6d3_sense:4cb020155c7d59a7	không phân chia theo bàn chân nhịp thơ (câu thơ không gò vào đơn vị vận luật cố định)	MODEL_TRANSLATED	poetry: unfooted
+6d3_sense:a04426fa81e0a5a2	không có cấu trúc bàn chân thơ (chỉ câu văn vần không chia theo nhịp chân thơ đều đặn)	MODEL_TRANSLATED	prose: unfooted
+6d3_sense:a6f6666ba6dc9c0f	luật tam nhất trong kịch cổ điển (ba quy tắc thống nhất hành động, không gian và thời gian không quá một ngày)	MODEL_TRANSLATED	drama: unity classical rules
+6d3_sense:74b1d3bc3f59257b	quy tắc thống nhất thời gian trong kịch cổ điển (nguyên tắc sự kiện vở kịch chỉ diễn ra trong vòng hai mươi bốn giờ)	MODEL_TRANSLATED	literary_terminology: unity of time
+6d3_sense:7db18326c14ec336	vũ trụ giả tưởng của một hệ tác phẩm (tổng thể thế giới hư cấu bao trùm nhiều bối cảnh cụ thể của một dòng truyện)	MODEL_TRANSLATED	prose: fictional universe
+6d3_sense:bbed32cf47b4506a	người kể chuyện không đáng tin cậy (nhân vật thuật chuyện cung cấp thông tin mâu thuẫn, sai lệch hoặc đánh lừa độc giả, khán giả)	MODEL_TRANSLATED	narrative_techniques: unreliable narrator
+6d3_sense:a350ea185376fc17	nâng tầm phát triển lên trình độ cao hơn (cải biến sinh vật hay con người lên mức cao hơn về thể chất, trí tuệ, xã hội hoặc tinh thần)	MODEL_TRANSLATED	literary_terminology: uplift
+6d3_sense:394a8aa802af6fa3	bài thơ nguyên thủy giả định (thi phẩm khởi nguồn đóng vai trò tiền thân cho một thể loại thơ hiện đại hơn)	MODEL_TRANSLATED	poetry: ur-poem
+6d3_sense:c006f89810b7ddbb	cư dân của Sao Thiên Vương (sinh vật hư cấu sống trên hành tinh Uranus)	MODEL_TRANSLATED	literary_terminology: Uranian
+6d3_sense:1ad43efdd244697f	lối chữ viết Cyrillic cổ ustav (kiểu tự dạng trang trọng phát triển từ chữ uncial Hy Lạp cuối thế kỷ 9, thịnh hành thế kỷ 11–14)	MODEL_TRANSLATED	literary_terminology: ustav
+6d3_sense:c46e1207c5324a4e	cư dân của vùng đất không tưởng Utopia (người sống trên hòn đảo lý tưởng hoàn hảo trong tác phẩm năm 1516 của Thomas More)	MODEL_TRANSLATED	literary_genres: Utopian
+6d3_sense:ef37946964949f02	ký hiệu vacat báo phần để trống có chủ đích trên văn bia hoặc bản chép tay	MODEL_TRANSLATED	literary_terminology: vacat
+6d3_sense:a9a07191423cfbac	lòng dũng cảm anh hùng, khí phách hào hiệp (phẩm chất can trường phi thường khi đối mặt hiểm nguy, nhất là ngoài chiến trận)	MODEL_TRANSLATED	archaic_classical_vocabulary: valour
+6d3_sense:650631b2306cae29	biến ai đó thành ma cà rồng	MODEL_TRANSLATED	literary_terminology: vamp verb
+6d3_sense:43213130213fd595	đánh bại hoàn toàn, khuất phục (giành phần thắng áp đảo trong cuộc tranh tài hoặc giao tranh)	MODEL_TRANSLATED	archaic_classical_vocabulary: vanquish
+6d3_sense:3c1698daf30df44c	kết hợp đồng thời yếu tố ngữ nghĩa, thị giác và âm thanh (tính tổng hợp đa giác quan trong nghệ thuật ngôn từ)	MODEL_TRANSLATED	poetry: verbivocovisual
+6d3_sense:28d0df864eb3cd9c	tổng hợp ngôn ngữ, hình ảnh và âm thanh (tính chất hòa quyện cả ba chiều ngữ nghĩa, thị giác và thính giác)	MODEL_TRANSLATED	prose: verbivocovisual
+6d3_sense:528b847d17b98d34	có tính hợp lý nội tại theo đúng quy luật riêng của thế giới truyện (nhất quán bên trong mạch hư cấu)	MODEL_TRANSLATED	literary_terminology: verisimilar
+6d3_sense:215e026faaf4a271	nhất quán theo quy tắc nội tại (mang tính thuyết phục tự nhiên trong phạm vi hệ luật của tác phẩm)	MODEL_TRANSLATED	prose: verisimilar
+6d3_sense:31e2c14bdb8ee89b	chủ nghĩa tả thực đời thường verism (khuynh hướng khắc họa đề tài bình dị hằng ngày, tránh xa chất anh hùng ca hay truyền kỳ)	MODEL_TRANSLATED	literary_terminology: verism
+6d3_sense:324c145416c4ae42	thơ giao tế thượng lưu (dòng thơ nhẹ nhàng thanh nhã viết để tiêu khiển trong giới quý tộc lịch thiệp)	MODEL_TRANSLATED	poetry: vers de societe
+6d3_sense:97c98969bfbb4a45	câu thơ ngắn đối đáp trong thánh ca hoặc thi phẩm (một câu ngắn hơn nhịp chuẩn trong chuỗi câu thơ)	MODEL_TRANSLATED	poetry: versicle
+6d3_sense:6b6600fd582780f8	nghệ thuật làm thơ và phép gieo vần luật (kỹ thuật kiến tạo câu thơ, âm luật và bố cục thi ca)	MODEL_TRANSLATED	poetry: versification
+6d3_sense:90b4d49ba7a0d87e	bài hát dân gian hoặc ca khúc Giáng sinh Tây Ban Nha villancico (gồm các khổ ngắn xen điệp khúc truyền thống)	MODEL_TRANSLATED	poetry: villancico
+6d3_sense:39452c1ee2a171d6	thể thơ ca dân gian villancico (bài hát truyền thống Tây Ban Nha hoặc Bồ Đào Nha có khổ ngắn và điệp khúc)	MODEL_TRANSLATED	prose: villancico
+6d3_sense:b21138ca681fb637	thể thơ villanelle mười chín dòng (gồm năm khổ ba câu và một khổ bốn câu chỉ sử dụng hai vần cố định)	MODEL_TRANSLATED	poetry: villanelle
+6d3_sense:2a86c5717318d18d	thể thơ trung cổ virelai (mỗi khổ gồm hai hoặc nhiều cụm ba dòng theo mô hình vần AABAAB)	MODEL_TRANSLATED	poetry: virelai
+6d3_sense:af9dd43022c3cf5b	thuộc thể thơ tái sắp xếp từ vựng của tác phẩm sẵn có (tạo bài thơ mới bằng cách hoán vị toàn bộ chữ từ một văn bản gốc)	MODEL_TRANSLATED	poetry: vocabularyclept
+6d3_sense:8f0894168096123e	hệ thống ký hiệu nguyên âm trong chữ Do Thái hay Ả Rập (các dấu phụ không viết thường nhật nhưng dùng trong từ điển, sách thiếu nhi, kinh điển và giáo trình)	MODEL_TRANSLATED	literary_terminology: vocalization diacritics
+6d3_sense:57a2fb0bfd48bcf1	sự bổ sung dấu nguyên âm và âm vị tương ứng giúp xác định cách đọc hoàn chỉnh của từ	MODEL_TRANSLATED	literary_terminology: vocalization process
+6d3_sense:4fb88cea4cdde4f9	bộ dấu phụ nguyên âm trợ đọc trong văn tự Semit (dùng ở từ điển, kinh thánh và sách học tiếng để chỉ rõ âm nguyên âm)	MODEL_TRANSLATED	prose: vocalization diacritics
+6d3_sense:c4a927b9e8a5beb5	việc thêm dấu nguyên âm cùng âm vị vào chữ viết để ấn định hình thức phát âm chuẩn xác	MODEL_TRANSLATED	prose: vocalization process
+6d3_sense:f914f9fe54cfd470	giọng văn đặc trưng của tác giả hoặc người kể chuyện (phong cách hành văn riêng thể hiện sắc thái và cảm xúc)	MODEL_TRANSLATED	literary_terminology: voice style
+6d3_sense:77814ad12deee17c	bước ngoặt chuyển ý trong bài thơ volta (điểm xoay chuyển tư tưởng hoặc cảm xúc, thường thấy rõ nhất ở thơ sonnet)	MODEL_TRANSLATED	poetry: volta
+6d3_sense:28a9341379ccf276	cỗ máy tự nhân bản von Neumann (bất kỳ thiết bị nào có khả năng tự sao chép chính mình)	MODEL_TRANSLATED	literary_terminology: von Neumann machine
+6d3_sense:186c7005e4cc0e70	xác sống ăn thịt trong dân gian Hy Lạp vrykolakas (sinh vật bất tử độc hại giống ma cà rồng hay thây ma)	MODEL_TRANSLATED	literary_terminology: vrykolakas
+6d3_sense:1a9242f00a5c8f88	kiểu chữ trang trí cổ vyaz (lối viết mảnh dẻ, hoa mỹ và đan lồng chữ dùng cho chữ Cyrillic và chữ Latinh vùng Slav)	MODEL_TRANSLATED	prose: vyaz
+6d3_sense:1b04a974073f0e4a	cỗ xe ngựa lớn hoặc chiến xa trang nghiêm trong văn học cổ	MODEL_TRANSLATED	archaic_classical_vocabulary: wain
+6d3_sense:d5f5e3cc933f2972	người máy phục vụ bàn (bồi bàn cơ khí hoặc robot trong truyện khoa học viễn tưởng)	MODEL_TRANSLATED	archaic_classical_vocabulary: waitron
+6d3_sense:a2d90a42b925ad17	thể thơ cổ điển Nhật Bản waka (dòng thơ truyền thống cung đình Nhật)	MODEL_TRANSLATED	poetry: waka
+6d3_sense:d5d151645e54a9a1	[Cần rà soát nguồn] Thuật ngữ kiến trúc hàng hải ("lối đi kín trên cao nối mũi và đuôi tàu từ buồng lái tàu buôn") bị gắn nhầm vào literature/literary_terminology	HUMAN_REVIEW_REQUIRED	out_of_domain: maritime vessel walkway
+6d3_sense:217a33bc916cbdd7	chiến giáp đi bộ có chân walker (robot quân sự hoặc người máy cơ khí di chuyển bằng chân trong viễn tưởng)	MODEL_TRANSLATED	literary_terminology: walker mecha
+6d3_sense:38bfcd5e9c725f30	có khả năng bám bò trên bề mặt thẳng đứng (năng lực leo tường như nhện của nhân vật siêu anh hùng)	MODEL_TRANSLATED	literary_terminology: wallcrawling
+6d3_sense:e7ab1ffc8fa27b4d	cơ chế uốn không-thời gian warp (khái niệm giả tưởng cho phép vượt qua khoảng cách mà không đi theo lộ trình bình thường như siêu không gian hay nhảy thời gian)	MODEL_TRANSLATED	literary_terminology: warp
+6d3_sense:b02c3b165bf49561	bong bóng uốn cong không-thời gian (vùng không-thời gian tách biệt có khả năng di chuyển nhanh hơn tốc độ ánh sáng về mặt lý thuyết)	MODEL_TRANSLATED	literary_terminology: warp bubble
+6d3_sense:eb607841b8b543bd	cấp số bẻ cong không gian warp factor (chỉ số giả định biểu thị vận tốc phi thuyền vượt tốc độ ánh sáng)	MODEL_TRANSLATED	literary_terminology: warp factor
+6d3_sense:551dc175eb35cfe2	vận tốc siêu ánh sáng warp speed (tốc độ cực lớn giả định khi con tàu tiến vào siêu không gian nhanh hơn ánh sáng gấp nhiều lần)	MODEL_TRANSLATED	literary_terminology: warp speed
+6d3_sense:f22847b904b6fefe	[Cần rà soát nguồn] Thuật ngữ khí tài quân sự ("xe chiến đấu tương tự xe bọc thép chở quân") bị gắn nhầm vào literature/prose	HUMAN_REVIEW_REQUIRED	out_of_domain: military combat vehicle
+6d3_sense:b1e7a586d12a8da6	đồng hồ liên lạc tích hợp điện thoại (thiết bị đeo tay kiêm chức năng gọi điện trong truyện trinh thám và viễn tưởng)	MODEL_TRANSLATED	literary_terminology: watchphone
+6d3_sense:9a555c6a1eb03abc	họa sĩ sáng tác truyện tranh mạng webcomic (người vẽ và đăng tải truyện tranh trực tuyến)	MODEL_TRANSLATED	literary_terminology: webcartoonist
+6d3_sense:1493ce832a199280	người hóa voi (sinh vật biến hình có khả năng mang hình dạng loài voi)	MODEL_TRANSLATED	prose: were-elephant
+6d3_sense:238afc7a97b64702	người hóa tiên tộc elf (sinh vật biến hình có thể chuyển sang lốt yêu tinh rừng elf)	MODEL_TRANSLATED	prose: were-elf
+6d3_sense:083f1ce621174128	người hóa cá sấu mõm ngắn (sinh vật biến hình có thể chuyển sang dạng cá sấu Mỹ)	MODEL_TRANSLATED	prose: werealligator
+6d3_sense:d157548c1730890e	người thú biến hình (sinh vật có thể chuyển đổi qua lại giữa nhân dạng và một hình hài muông thú như người sói hay người gấu)	MODEL_TRANSLATED	prose: wereanimal
+6d3_sense:8f4c6dbf70b9e730	người hóa hải ly (sinh vật biến hình có thể chuyển đổi giữa dạng người và dạng hải ly)	MODEL_TRANSLATED	prose: werebeaver
+6d3_sense:a98bf9f870d02a1f	người hóa lợn rừng (sinh vật biến hình mang khả năng hóa thành lợn lòi)	MODEL_TRANSLATED	prose: wereboar
+6d3_sense:77041928b3b0d123	người hóa bò cái (nhân vật có khả năng biến thân thành bò tương tự người sói hóa sói)	MODEL_TRANSLATED	prose: werecow
+6d3_sense:3bb930be37fdc466	người hóa cua (sinh vật biến hình có thể chuyển sang hình dạng con cua)	MODEL_TRANSLATED	prose: werecrab
+6d3_sense:8a1ae882be8653e0	sinh vật biến hình người-thú (thực thể có thể đổi qua lại giữa dạng người và dạng động vật hoặc quái thú)	MODEL_TRANSLATED	literary_terminology: werecreature
+6d3_sense:903dcbfe026c47ed	người thú biến thân (sinh vật chuyển đổi giữa hình hài con người và hình dạng một loài vật như người sói)	MODEL_TRANSLATED	prose: werecreature
+6d3_sense:f505c9debd2a0275	người hóa cá sấu (sinh vật biến hình có khả năng mang lốt cá sấu)	MODEL_TRANSLATED	prose: werecrocodile
+6d3_sense:014bf603054db2e6	người hóa chó dingo (sinh vật biến hình có thể chuyển sang hình dạng chó hoang Úc)	MODEL_TRANSLATED	prose: weredingo
+6d3_sense:7c7594d4309b03f5	người hóa chó (sinh vật biến hình có thể chuyển đổi qua lại giữa dạng người và dạng chó)	MODEL_TRANSLATED	literary_terminology: weredog
+6d3_sense:562a31d086a5e861	người biến thành chó (sinh vật chuyển đổi hình dạng giữa con người và loài chó)	MODEL_TRANSLATED	prose: weredog
+6d3_sense:c4b8e0b52f846b43	người hóa lừa (sinh vật biến hình có thể chuyển sang hình dạng con lừa)	MODEL_TRANSLATED	prose: weredonkey
+6d3_sense:211fba621c69b6b3	người hóa người lùn dwarf (sinh vật biến hình có thể chuyển sang hình hài tộc người lùn)	MODEL_TRANSLATED	prose: weredwarf
+6d3_sense:1e5a74560b4ddb4a	người hóa ếch (sinh vật biến hình có thể chuyển sang hình dạng con ếch)	MODEL_TRANSLATED	prose: werefrog
+6d3_sense:63f6b21f7a24ed0b	người hóa hồn ma (sinh vật biến hình có thể chuyển sang hình hài ma quái)	MODEL_TRANSLATED	prose: wereghost
+6d3_sense:095024de3a59a2d9	người hóa dê (sinh vật biến hình có thể chuyển sang hình dạng con dê)	MODEL_TRANSLATED	prose: weregoat
+6d3_sense:50cdadcfc8bf4dbb	người hóa khỉ đột (sinh vật biến hình có thể chuyển sang hình dạng khỉ gorilla)	MODEL_TRANSLATED	prose: weregorilla
+6d3_sense:6afc054aa296dbf0	người hóa thỏ rừng (sinh vật biến hình có thể chuyển sang hình dạng thỏ rừng)	MODEL_TRANSLATED	prose: werehare
+6d3_sense:8ab6ba71df7c17e2	người hóa ngựa (sinh vật biến hình có thể chuyển sang hình dạng con ngựa)	MODEL_TRANSLATED	prose: werehorse
+6d3_sense:5661d3e350a01877	thú hóa người (sinh vật không phải người, thường là sói, có khả năng biến thân thành con người)	MODEL_TRANSLATED	prose: werehuman
+6d3_sense:854639c7ef3e4599	người hóa chó rừng (sinh vật biến hình có thể mang hình dạng loài chó rừng jackal)	MODEL_TRANSLATED	prose: werejackal
+6d3_sense:38805eb91b0efee3	người hóa báo đốm (sinh vật biến hình có thể mang hình dạng báo đốm Mỹ)	MODEL_TRANSLATED	prose: werejaguar
+6d3_sense:d8219f319128ecef	người hóa sư tử (sinh vật biến hình có thể chuyển đổi qua lại giữa dạng người và dạng sư tử)	MODEL_TRANSLATED	literary_terminology: werelion
+6d3_sense:b8b224d05dea1ee5	người mang lốt sư tử (sinh vật chuyển đổi hình dạng giữa con người và sư tử)	MODEL_TRANSLATED	prose: werelion
+6d3_sense:5607e7750cbb5aa4	người hóa sư tử cái (sinh vật biến hình có thể chuyển đổi qua lại giữa dạng người và dạng sư tử cái)	MODEL_TRANSLATED	prose: werelioness
+6d3_sense:a92226435dd4d233	người hóa voi ma mút (sinh vật biến hình có thể chuyển sang hình dạng voi ma mút)	MODEL_TRANSLATED	prose: weremammoth
+6d3_sense:0b534b01e50f6a46	thú hóa đàn ông (sinh vật không phải người, thường là sói, có khả năng biến hình thành người đàn ông)	MODEL_TRANSLATED	prose: wereman
+6d3_sense:1002b61d400e132d	người hóa khỉ (sinh vật biến hình có thể chuyển sang hình dạng con khỉ)	MODEL_TRANSLATED	prose: weremonkey
+6d3_sense:3b5f2882fc756ddb	người hóa quái nhân orc (sinh vật biến hình có thể chuyển sang hình dạng tộc orc)	MODEL_TRANSLATED	prose: wereorc
+6d3_sense:5091dcc8ad3a1700	người hóa cú (sinh vật biến hình có thể chuyển sang hình dạng chim cú)	MODEL_TRANSLATED	prose: wereowl
+6d3_sense:8ef5140bb65f2dc3	người hóa báo đen (sinh vật biến hình có thể chuyển đổi giữa dạng người và báo đen)	MODEL_TRANSLATED	prose: werepanther
+6d3_sense:7e783990c19a48cc	người hóa báo sư tử (sinh vật biến hình có thể chuyển đổi giữa dạng người và báo puma)	MODEL_TRANSLATED	prose: werepuma
+6d3_sense:d7d5fc5c3259af7c	người hóa thỏ (sinh vật biến hình có thể chuyển sang hình dạng con thỏ)	MODEL_TRANSLATED	prose: wererabbit
+6d3_sense:3952698bdbf9318a	người hóa chuột (sinh vật biến hình có khả năng mang hình dạng loài chuột)	MODEL_TRANSLATED	literary_terminology: wererat
+6d3_sense:9f3dd7c68b4a5e62	người mang lốt chuột (sinh vật chuyển đổi hình dạng sang loài chuột)	MODEL_TRANSLATED	prose: wererat
+6d3_sense:e49a4f627636c81a	người hóa hổ (sinh vật trong truyền thuyết Đông Nam Á có thể biến hình thành loài hổ)	MODEL_TRANSLATED	literary_terminology: weretiger
+6d3_sense:32bc457586ad98d0	ma hổ biến hình (sinh vật thần thoại Đông Nam Á mang lốt người lẫn hổ)	MODEL_TRANSLATED	prose: weretiger
+6d3_sense:8d6b633d66998618	người hóa quỷ khổng lồ troll (sinh vật biến hình có thể chuyển sang dạng quái vật troll)	MODEL_TRANSLATED	prose: weretroll
+6d3_sense:8feafc5b8b76e3c5	chất xám sinh học, bộ não con người (ví não bộ và tâm trí người như một linh kiện phần cứng máy tính trong thể loại cyberpunk)	MODEL_TRANSLATED	literary_terminology: wetware
+6d3_sense:3d1b374c9551a1ca	từ đâu, do đâu mà ra (từ nơi nào, nguồn gốc nào hoặc nguyên nhân nào)	MODEL_TRANSLATED	archaic_classical_vocabulary: whence
+6d3_sense:92a1dc6fd8f8cf56	anh hùng cứu thế chính nghĩa, hiệp sĩ bạch y (nhân vật hào hiệp, người giải cứu hoặc hình mẫu đạo đức ngay thẳng)	MODEL_TRANSLATED	literary_terminology: white knight
+6d3_sense:7df5df8942c651f8	hiệp sĩ chính nghĩa, người anh hùng cứu rỗi (nhân vật cao thượng ra tay giải cứu người khác trong văn xuôi)	MODEL_TRANSLATED	prose: white knight
+6d3_sense:3b60520c74ee1f07	bóng ma áo trắng (hồn ma nữ mặc váy trắng thường gắn với các truyền thuyết bi kịch địa phương)	MODEL_TRANSLATED	drama: white lady
+6d3_sense:8da6aed81e59bc55	truyện trinh thám truy tìm động cơ whydunit (tiểu thuyết hình sự tập trung khám phá nguyên nhân gây án thay vì chỉ tìm thủ phạm)	MODEL_TRANSLATED	literary_terminology: whydunit
+6d3_sense:8a7a8dca6c46fc22	thể thơ hai nhịp choriamb wilamowitzianus (nhịp thơ dùng trong bi kịch Attic và hài kịch La Mã của Plautus, Terence)	MODEL_TRANSLATED	poetry: wilamowitzianus
+6d3_sense:f356cb598d5ba4b8	cuộc đi săn hoang dã ma quái Wild Hunt (đoàn kỵ sĩ và chó săn âm binh lướt qua bầu trời hay đồng nội trong đêm giông bão, coi như điềm gở báo tử)	MODEL_TRANSLATED	literary_terminology: Wild Hunt
+6d3_sense:73854c61ab6fa821	người rừng hoang dã trong truyền thuyết (sinh vật thần thoại giống người đầy lông lá sống trần trụi giữa rừng sâu)	MODEL_TRANSLATED	literary_terminology: wild man
+6d3_sense:0d07b485831030f5	thị trấn hư cấu Winesburg (bối cảnh của tập tiểu thuyết Winesburg, Ohio lấy cảm hứng từ thị trấn Clyde, bang Ohio)	MODEL_TRANSLATED	prose: Winesburg
+6d3_sense:d9fa35efaac9d4e4	[Cần rà soát nguồn] Định nghĩa dạng biến thể chữ hoa/thường "Alternative letter-case form of winter." không có giải thích nghĩa độc lập	HUMAN_REVIEW_REQUIRED	form_of_definition
+6d3_sense:d5dfcad850cce617	[Cần rà soát nguồn] Định nghĩa dạng biến thể chữ hoa/thường "Alternative letter-case form of winter." không có giải thích nghĩa độc lập	HUMAN_REVIEW_REQUIRED	form_of_definition
+6d3_sense:0cfab61020b15687	[Cần rà soát nguồn] Định nghĩa dạng biến thể chữ hoa/thường "Alternative letter-case form of winter." không có giải thích nghĩa độc lập	HUMAN_REVIEW_REQUIRED	form_of_definition
+6d3_sense:0f333b620233da59	người gắn mô cấy điện tử vào não bộ (nhân vật mang thiết bị cấy ghép thần kinh trong truyện viễn tưởng)	MODEL_TRANSLATED	literary_terminology: wirehead implant
+6d3_sense:ef3376162c675331	người nghiện kích thích khoái cảm điện tử trực tiếp vào não	MODEL_TRANSLATED	literary_terminology: wirehead addict
+6d3_sense:e8154aaf78ac5b4a	kích thích não bằng xung điện để tạo cảm giác khoái lạc nhân tạo	MODEL_TRANSLATED	literary_terminology: wirehead verb
+6d3_sense:7bd72369d8905034	mũ ước nguyện thần kỳ (chiếc mũ phép thuật biến mọi điều ước của người đội thành hiện thực)	MODEL_TRANSLATED	prose: wishing cap
+6d3_sense:b218945506a69ce9	vua phù thủy (người đàn ông quyền năng tinh thông ma thuật hắc ám)	MODEL_TRANSLATED	prose: witchking
+6d3_sense:3eb3df73bcd128bc	kỳ diệu, phi thường, tuyệt mỹ (tuyệt vời đến mức lạ thường trong văn phong cổ điển)	MODEL_TRANSLATED	archaic_classical_vocabulary: wondrous
+6d3_sense:f2ce75cb2deec826	tiên rừng wood-elf (chủng tộc tiên sinh sống giữa rừng rậm trong tác phẩm kỳ ảo)	MODEL_TRANSLATED	literary_terminology: wood-elf
+6d3_sense:10d81bc1cd2e24a8	nghệ thuật kiến tạo thế giới giả tưởng (quá trình xây dựng và miêu tả vũ trụ hư cấu làm bối cảnh cho tác phẩm, đặc biệt trong văn học suy đoán)	MODEL_TRANSLATED	prose: worldbuilding
+6d3_sense:d7ccbd43a5b3a20c	sự ngắt xuống dòng văn bản (chia đoạn chữ thành nhiều dòng để vừa khít bề ngang vùng hiển thị)	MODEL_TRANSLATED	literary_terminology: text wrapping
+6d3_sense:79f4e95379f5aa55	phép xuống dòng trình bày chữ (bẻ dòng văn bản cho phù hợp chiều rộng khung trình bày)	MODEL_TRANSLATED	prose: text wrapping
+6d3_sense:689debe70b68e9cb	tự viết mình vào ngõ cụt (đẩy mạch truyện đến chỗ bế tắc không còn hướng giải quyết hợp lý)	MODEL_TRANSLATED	narrative_techniques: write oneself into a corner
+6d3_sense:4f172c0156b93416	linh thú hộ mệnh wyakin (vị thần bảo hộ cá nhân mang hình hài loài vật hoặc chim trong văn hóa dân gian Bắc Mỹ bản địa)	MODEL_TRANSLATED	literary_terminology: wyakin
+6d3_sense:0e015d7d95f00f08	rồng hai chân có cánh wyvern (loài rồng thần thoại chỉ có hai chân, đôi cánh và thường có đuôi ngạnh độc)	MODEL_TRANSLATED	literary_terminology: wyvern
+6d3_sense:48da959fe00e0286	siêu năng lực nhìn xuyên thấu tia X (khả năng nhìn thấu qua vật thể rắn như thể chúng trong suốt)	MODEL_TRANSLATED	literary_terminology: X-ray vision
+6d3_sense:36fd6ff154b442e1	thị lực nhìn xuyên vật cản (siêu năng lực quan sát xuyên qua các vật rắn)	MODEL_TRANSLATED	prose: X-ray vision
+6d3_sense:a77121253e9a2c8e	khảo cổ học ngoài hành tinh (ngành khoa học giả tưởng nghiên cứu di vật nền văn minh ngoài Trái Đất)	MODEL_TRANSLATED	literary_terminology: xenoarchaeology
+6d3_sense:76ccf74d0175602e	tội diệt chủng loài ngoài hành tinh (sự tiêu diệt hoàn toàn một giống loài ngoài Trái Đất)	MODEL_TRANSLATED	literary_terminology: xenocide
+6d3_sense:5d87d8110f1afaa5	ngôn ngữ học ngoài hành tinh (ngành nghiên cứu ngôn ngữ bắt nguồn từ các chủng tộc ngoài hành tinh)	MODEL_TRANSLATED	literary_terminology: xenolinguistics
+6d3_sense:db8703d83ee73d2b	ngoại sinh vật học nghiên cứu sự sống ngoài hành tinh (lĩnh vực khảo cứu sinh vật ngoài Trái Đất)	MODEL_TRANSLATED	literary_terminology: xenology
+6d3_sense:bcfe629d90e3ad48	mang đặc trưng của quái vật ngoài hành tinh xenomorph (có hình thái hoặc tính chất giống sinh vật dị hình)	MODEL_TRANSLATED	prose: xenomorphical
+6d3_sense:9d9d2fbca35bf133	người có cảm tình hoặc say mê sinh vật ngoài hành tinh	MODEL_TRANSLATED	literary_terminology: xenophile
+6d3_sense:7ade9b83c32f9dc5	tình cảm hoặc sự say mê ái tình giữa con người và sinh vật ngoài hành tinh	MODEL_TRANSLATED	literary_terminology: xenophilia
+6d3_sense:a79dbf865cdcd716	giống người thú man rợ Yahoo (chủng loài hình người thô lỗ sống cùng xứ với loài ngựa thông thái Houyhnhnm trong Gulliver du ký)	MODEL_TRANSLATED	drama: Yahoo Swift
+6d3_sense:ed4e2e7c8696d9a8	thể loại truyện hoặc tác phẩm tình cảm đồng giới nam yaoi (tập trung vào mối quan hệ lãng mạn hoặc tình dục giữa hai người đàn ông trở lên)	MODEL_TRANSLATED	literary_terminology: yaoi
+6d3_sense:ab404baad1a4dbdf	dòng truyện tranh và tiểu thuyết đam mỹ yaoi (khắc họa tình yêu hoặc quan hệ thân mật giữa các nhân vật nam)	MODEL_TRANSLATED	prose: yaoi
+6d3_sense:03ca8238339f0834	yêu quái Nhật Bản yokai (các sinh vật siêu nhiên, đôi khi biết biến hình, trong văn hóa dân gian Nhật Bản)	MODEL_TRANSLATED	literary_terminology: yokai
+6d3_sense:f3073b213bf5e101	đơn vị yottaton (thước đo sức công phá vụ nổ hoặc bom tương đương hàng triệu tỷ tỷ tấn thuốc nổ TNT)	MODEL_TRANSLATED	literary_terminology: yottaton
+6d3_sense:40d268422b530ead	dấu phụ iota viết dưới ypogegrammeni (ký hiệu chữ Hy Lạp cổ ͺ hoặc ͅ đặt bên dưới nguyên âm)	MODEL_TRANSLATED	prose: ypogegrammeni
+6d3_sense:2c7970736cb1b055	thể loại truyện hoặc tác phẩm tình cảm đồng giới nữ yuri (tập trung vào mối quan hệ lãng mạn hoặc tình dục giữa các nhân vật nữ)	MODEL_TRANSLATED	literary_terminology: yuri
+6d3_sense:12bc18c873c91c75	dòng truyện tranh và văn học bách hợp yuri (khắc họa tình yêu hoặc quan hệ gắn bó giữa phụ nữ)	MODEL_TRANSLATED	prose: yuri
+6d3_sense:2448403e59377214	trường phái ngôn ngữ siêu lý trí Zaum (thử nghiệm tượng trưng âm thanh và sáng tạo ngôn ngữ của các nhà thơ Vị lai Đế quốc Nga)	MODEL_TRANSLATED	literary_devices: Zaum
+6d3_sense:7a5759c64f084926	đơn vị zettaton (thước đo sức công phá vụ nổ hoặc bom tương đương hàng nghìn tỷ tỷ tấn thuốc nổ TNT)	MODEL_TRANSLATED	literary_terminology: zettaton
+6d3_sense:339b51bb1a369425	phép phối nghĩa dùng chung động từ hoặc tính từ zeugma (dùng một từ chi phối nhiều danh từ dù chỉ hợp nghĩa sát với một từ)	MODEL_TRANSLATED	rhetoric: zeugma
+6d3_sense:237749e85f8b5488	biến thành thây ma xác sống (chuyển hóa thành sinh vật bất tử zombie)	MODEL_TRANSLATED	literary_terminology: zombify
+6d3_sense:954c45c0793a4970	hóa thành xác sống zombie (biến đổi thành sinh vật thây ma)	MODEL_TRANSLATED	prose: zombify

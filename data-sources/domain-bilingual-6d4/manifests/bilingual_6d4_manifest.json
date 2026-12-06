@@ -1,6 +1,6 @@
 {
   "schemaVersion": "lookeng-phase6d4-bilingual-manifest.v1",
-  "generatedAt": "2026-12-05T16:01:28Z",
+  "generatedAt": "2026-12-06T10:01:19Z",
   "licenseBoundary": "PUBLIC-COMPATIBLE ONLY (CONDITIONAL/HOLD strictly excluded)",
   "inputChecksums": {
     "6d2_entries": {
@@ -19,7 +19,11 @@
       "path": "data-sources/domain-multidomain-6d3/staging/canonical_entries.jsonl",
       "sha256": "e222ae9c431881f73e15a48de7a4c14139d20745ab5cba3000e5203753129d3a",
       "lines": 15212,
-      "verified": true
+      "verified": false,
+      "snapshotOmitted": true,
+      "verifiedViaCache": true,
+      "verifiedEntries": 15212,
+      "verifiedSenses": 21027
     },
     "6d3_inflections": {
       "path": "data-sources/domain-multidomain-6d3/staging/canonical_inflections.jsonl",
@@ -32,20 +36,18 @@
     "entries": 21961,
     "senses": 26319,
     "statusCounts": {
-      "MODEL_TRANSLATED": 3322,
-      "HUMAN_REVIEW_REQUIRED": 251,
-      "SOURCE_VERIFIED": 4131,
-      "PENDING": 18615
+      "MODEL_TRANSLATED": 20792,
+      "HUMAN_REVIEW_REQUIRED": 1397,
+      "SOURCE_VERIFIED": 4130
     },
     "sourceTypeCounts": {
-      "llm_context_translation": 3201,
+      "llm_context_translation": 21817,
       "upstream_6d2_6d3": 2133,
       "kaikki_vi_multiword_pos": 406,
-      "wikipedia_wikidata_verified": 1094,
+      "wikipedia_wikidata_verified": 1093,
       "core_definition_aligned_curated": 195,
       "core_definition_aligned_llm": 372,
       "official_glossary_vi": 44,
-      "pending_translation": 18615,
       "skypedia_multiword_pos": 108,
       "kaikki_vi_domain_marker": 151
     }
@@ -54,8 +56,8 @@
     "tech_it": {
       "relativePath": "data-sources/domain-bilingual-6d4/translated/tech_it.jsonl",
       "lines": 4425,
-      "bytes": 17789450,
-      "sha256": "c91a456982ab8c1d41c4530ab02ff9af41a6ada182efa079437f63e117be4364"
+      "bytes": 20832589,
+      "sha256": "34e1dfd79dd51ca4bc30047e2ff6cc57b9d463b90616cdb1fe4903734833f487"
     },
     "science_edu": {
       "relativePath": "data-sources/domain-bilingual-6d4/translated/science_edu.jsonl",
@@ -66,62 +68,61 @@
     "business_econ": {
       "relativePath": "data-sources/domain-bilingual-6d4/translated/business_econ.jsonl",
       "lines": 2229,
-      "bytes": 9784173,
-      "sha256": "bfd4d8f3a2b34a44147d51415017676950d1291ab339df28ae39f18029731fb5"
+      "bytes": 11034939,
+      "sha256": "be47ab18152769b7c44d5c484a6a592b1a5fceb2f6a8052e581d339e1d3ff262"
     },
     "finance_banking": {
       "relativePath": "data-sources/domain-bilingual-6d4/translated/finance_banking.jsonl",
       "lines": 2777,
-      "bytes": 13074995,
-      "sha256": "852829f9da842682cd28bdab62ba0996d96b305092e8b9292f614777c7861e6f"
+      "bytes": 15043719,
+      "sha256": "3c2ab477635cc047879f1318f872873759a61cafa0bc172093ec877379e0dbcf"
     },
     "marketing_ecom": {
       "relativePath": "data-sources/domain-bilingual-6d4/translated/marketing_ecom.jsonl",
       "lines": 1074,
-      "bytes": 4604011,
-      "sha256": "7bb7c91491243e197abdbabd0daf0aa1557477ef669aacf220d744be0479db2d"
+      "bytes": 5192504,
+      "sha256": "3f187c050656da0260a52661cfd60844d26383899456aeb3a85130d005e2ee94"
     },
     "law": {
       "relativePath": "data-sources/domain-bilingual-6d4/translated/law.jsonl",
       "lines": 1864,
-      "bytes": 8441107,
-      "sha256": "a22f9d930faf7a7cca1192d2e12bbf18f1c332633fd71a9208d613df7cadf1bc"
+      "bytes": 9526432,
+      "sha256": "42dfaab56703b9a380c3e1d1ab1595669f5f17f3a4eb54f316052ac8eec22d64"
     },
     "literature": {
       "relativePath": "data-sources/domain-bilingual-6d4/translated/literature.jsonl",
       "lines": 1575,
-      "bytes": 8305421,
-      "sha256": "cf29c53c5a9733722040ad6540cb64d4dd8a3b53858c746a07d433e615ba5ab1"
+      "bytes": 9250134,
+      "sha256": "2b5d0ed716d2ef3a5f54335cc679a7c9107808aded18cb0c0fb032d0ad7b1084"
     },
     "journalism_media": {
       "relativePath": "data-sources/domain-bilingual-6d4/translated/journalism_media.jsonl",
       "lines": 2640,
-      "bytes": 14872339,
-      "sha256": "d02a4dbc3aae695fe7f867227c9a5495ca843dbc20c90696d3f0ace6a65fa56f"
+      "bytes": 16782696,
+      "sha256": "2edcee33eb13203d508995ce7e6d434c27f156491a6d6c80449e06aa3bbe7ad5"
     },
     "linguistics": {
       "relativePath": "data-sources/domain-bilingual-6d4/translated/linguistics.jsonl",
       "lines": 2433,
-      "bytes": 12522296,
-      "sha256": "567728345c3520a1956bee3e9783f32762d225da67838284333450b4c139a9c5"
+      "bytes": 14118839,
+      "sha256": "bd2162243f7deeeb1ace1fc79c5ec1cae7c4ef39e0f74081c10d8d5b0e433745"
     },
     "academic_english": {
       "relativePath": "data-sources/domain-bilingual-6d4/translated/academic_english.jsonl",
       "lines": 2471,
-      "bytes": 10176079,
-      "sha256": "9736a29fed652666c48795c3a794e6ad53d0d3cc91ae14ad1eca3d9dbacdd809"
+      "bytes": 11483532,
+      "sha256": "15e0d7128530012c2d5a207e265bf1ff9c3b34b4642a4023dd0dbd2c9fc64295"
     }
   },
   "domainSummaries": {
     "tech_it": {
       "sensesTotal": 4792,
-      "translatedTotal": 906,
-      "coverageRate": 0.1891,
+      "translatedTotal": 4792,
+      "coverageRate": 1.0,
       "statusCounts": {
-        "MODEL_TRANSLATED": 315,
-        "HUMAN_REVIEW_REQUIRED": 5,
-        "SOURCE_VERIFIED": 586,
-        "PENDING": 3886
+        "MODEL_TRANSLATED": 4151,
+        "HUMAN_REVIEW_REQUIRED": 55,
+        "SOURCE_VERIFIED": 586
       }
     },
     "science_edu": {
@@ -136,90 +137,82 @@
     },
     "business_econ": {
       "sensesTotal": 2525,
-      "translatedTotal": 892,
-      "coverageRate": 0.3533,
+      "translatedTotal": 2525,
+      "coverageRate": 1.0,
       "statusCounts": {
-        "MODEL_TRANSLATED": 189,
+        "MODEL_TRANSLATED": 1267,
         "SOURCE_VERIFIED": 578,
-        "HUMAN_REVIEW_REQUIRED": 125,
-        "PENDING": 1633
+        "HUMAN_REVIEW_REQUIRED": 680
       }
     },
     "finance_banking": {
       "sensesTotal": 3459,
-      "translatedTotal": 896,
-      "coverageRate": 0.259,
+      "translatedTotal": 3459,
+      "coverageRate": 1.0,
       "statusCounts": {
-        "MODEL_TRANSLATED": 332,
+        "MODEL_TRANSLATED": 2808,
         "SOURCE_VERIFIED": 552,
-        "HUMAN_REVIEW_REQUIRED": 12,
-        "PENDING": 2563
+        "HUMAN_REVIEW_REQUIRED": 99
       }
     },
     "marketing_ecom": {
       "sensesTotal": 1207,
-      "translatedTotal": 402,
-      "coverageRate": 0.3331,
+      "translatedTotal": 1207,
+      "coverageRate": 1.0,
       "statusCounts": {
-        "MODEL_TRANSLATED": 298,
+        "MODEL_TRANSLATED": 1076,
         "SOURCE_VERIFIED": 95,
-        "HUMAN_REVIEW_REQUIRED": 9,
-        "PENDING": 805
+        "HUMAN_REVIEW_REQUIRED": 36
       }
     },
     "law": {
       "sensesTotal": 2212,
-      "translatedTotal": 741,
-      "coverageRate": 0.335,
+      "translatedTotal": 2212,
+      "coverageRate": 1.0,
       "statusCounts": {
-        "MODEL_TRANSLATED": 363,
+        "MODEL_TRANSLATED": 1813,
         "SOURCE_VERIFIED": 368,
-        "HUMAN_REVIEW_REQUIRED": 10,
-        "PENDING": 1471
+        "HUMAN_REVIEW_REQUIRED": 31
       }
     },
     "literature": {
       "sensesTotal": 2018,
-      "translatedTotal": 615,
-      "coverageRate": 0.3048,
+      "translatedTotal": 2018,
+      "coverageRate": 1.0,
       "statusCounts": {
-        "HUMAN_REVIEW_REQUIRED": 22,
-        "MODEL_TRANSLATED": 322,
-        "SOURCE_VERIFIED": 271,
-        "PENDING": 1403
+        "HUMAN_REVIEW_REQUIRED": 58,
+        "MODEL_TRANSLATED": 1689,
+        "SOURCE_VERIFIED": 271
       }
     },
     "journalism_media": {
       "sensesTotal": 3671,
-      "translatedTotal": 1011,
-      "coverageRate": 0.2754,
+      "translatedTotal": 3671,
+      "coverageRate": 1.0,
       "statusCounts": {
-        "MODEL_TRANSLATED": 308,
-        "HUMAN_REVIEW_REQUIRED": 41,
-        "SOURCE_VERIFIED": 662,
-        "PENDING": 2660
+        "MODEL_TRANSLATED": 2673,
+        "HUMAN_REVIEW_REQUIRED": 336,
+        "SOURCE_VERIFIED": 662
       }
     },
     "linguistics": {
       "sensesTotal": 3323,
-      "translatedTotal": 969,
-      "coverageRate": 0.2916,
+      "translatedTotal": 3323,
+      "coverageRate": 1.0,
       "statusCounts": {
-        "MODEL_TRANSLATED": 344,
+        "MODEL_TRANSLATED": 2651,
         "SOURCE_VERIFIED": 619,
-        "HUMAN_REVIEW_REQUIRED": 6,
-        "PENDING": 2354
+        "HUMAN_REVIEW_REQUIRED": 53
       }
     },
     "academic_english": {
       "sensesTotal": 2612,
-      "translatedTotal": 772,
-      "coverageRate": 0.2956,
+      "translatedTotal": 2612,
+      "coverageRate": 1.0,
       "statusCounts": {
-        "MODEL_TRANSLATED": 457,
-        "SOURCE_VERIFIED": 298,
-        "HUMAN_REVIEW_REQUIRED": 17,
-        "PENDING": 1840
+        "MODEL_TRANSLATED": 2270,
+        "SOURCE_VERIFIED": 297,
+        "HUMAN_REVIEW_REQUIRED": 45
       }
     }
   }

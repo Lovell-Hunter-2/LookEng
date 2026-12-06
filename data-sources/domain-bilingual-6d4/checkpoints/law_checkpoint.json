@@ -1,26 +1,25 @@
 {
   "domainId": "law",
-  "updatedAt": "2026-12-05T16:01:22Z",
-  "lastBatchCompleted": 15,
+  "updatedAt": "2026-12-06T10:01:13Z",
+  "batchSize": 450,
+  "lastBatchCompleted": 5,
   "entriesProcessed": 1864,
   "sensesProcessed": 2212,
   "statusCounts": {
-    "MODEL_TRANSLATED": 363,
+    "MODEL_TRANSLATED": 1813,
     "SOURCE_VERIFIED": 368,
-    "HUMAN_REVIEW_REQUIRED": 10,
-    "PENDING": 1471
+    "HUMAN_REVIEW_REQUIRED": 31
   },
   "sourceCounts": {
-    "llm_context_translation": 337,
+    "llm_context_translation": 1808,
     "kaikki_vi_domain_marker": 26,
     "upstream_6d2_6d3": 211,
     "wikipedia_wikidata_verified": 110,
     "core_definition_aligned_llm": 36,
-    "pending_translation": 1471,
     "kaikki_vi_multiword_pos": 16,
     "skypedia_multiword_pos": 4,
     "core_definition_aligned_curated": 1
   },
-  "outputSha256": "a22f9d930faf7a7cca1192d2e12bbf18f1c332633fd71a9208d613df7cadf1bc",
+  "outputSha256": "42dfaab56703b9a380c3e1d1ab1595669f5f17f3a4eb54f316052ac8eec22d64",
   "completed": true
 }

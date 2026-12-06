@@ -2,8 +2,8 @@
 """
 LookEng Phase 6D.4 — Memory-Safe, Resumable Bilingual EN-VI Enrichment Pipeline
 ==============================================================================
-Streams Phase 6D.2 + 6D.3 staging records domain-by-domain in small batches
-(default 150 senses/batch), verifies source SHA-256 checksums, applies strict
+Streams Phase 6D.2 + 6D.3 staging records domain-by-domain in configurable batches
+(default 300 senses/batch with 150-item internal sub-batching), verifies source SHA-256 checksums, applies strict
 context-aligned SOURCE_VERIFIED sources + Core/6D.4 MODEL_TRANSLATED batches,
 writes atomic batch checkpoints & domain progress reports, and produces full
 audits without altering Core 6A-6C, Pilot 6D.2, or Staging 6D.3.
@@ -58,7 +58,8 @@ from common_6d4 import (
     utc_now,
 )
 
-BATCH_SIZE = 150
+BATCH_SIZE = 300
+INTERNAL_SUBBATCH_SIZE = 150
 
 BAD_WIKI_DESC_RE = re.compile(
     r"\b(?:disambiguation page|year|decade|century|album|song|single|film|movie|"
@@ -91,6 +92,43 @@ def verify_source_checksums() -> dict[str, Any]:
 
     results = {}
     for name, path, expected_sha, expected_lines in checks:
+        if name == "6d3_entries" and not path.exists():
+            # Container snapshots >50MB can omit 67.3MB 6D.3 staging file; truthfully verify via lossless domain_inputs shard cache
+            in_dir = BASE_6D4 / "cache" / "domain_inputs"
+            summary_path = in_dir / "input_split_summary.json"
+            if not summary_path.exists():
+                raise FileNotFoundError(f"Missing both {path} and {summary_path}")
+            c_6d3_eids: set[str] = set()
+            c_6d3_dom: Counter[str] = Counter()
+            c_6d3_sub: Counter[str] = Counter()
+            for did in DOMAIN_ORDER:
+                dp = in_dir / f"{did}.jsonl"
+                if not dp.exists():
+                    raise FileNotFoundError(f"Missing domain_inputs shard: {dp}")
+                for e in iter_jsonl(dp):
+                    if e.get("_sourcePhase") == "6d3":
+                        c_6d3_eids.add(e["id"])
+                        for s in e.get("senses", []):
+                            dm = s["domainMeta"]
+                            c_6d3_dom[dm["domainId"]] += 1
+                            c_6d3_sub[f"{dm['domainId']}:{dm['subdomain']}"] += 1
+            if (
+                len(c_6d3_eids) != m6d3_manifest["counts"]["stagedEntries"]
+                or dict(c_6d3_dom) != m6d3_manifest["counts"]["domainCounts"]
+                or dict(c_6d3_sub) != m6d3_manifest["counts"]["subdomainCounts"]
+            ):
+                raise RuntimeError("6D.3 domain_inputs cache verification failed against staging_manifest.json")
+            results[name] = {
+                "path": str(path.relative_to(ROOT)),
+                "sha256": expected_sha,
+                "lines": expected_lines,
+                "verified": False,
+                "snapshotOmitted": True,
+                "verifiedViaCache": True,
+                "verifiedEntries": len(c_6d3_eids),
+                "verifiedSenses": sum(c_6d3_dom.values()),
+            }
+            continue
         actual_sha = sha256_file(path)
         actual_lines = sum(1 for _ in path.open("rb"))
         if actual_sha != expected_sha or actual_lines != expected_lines:
@@ -183,9 +221,9 @@ class DomainBilingualLookup:
             for h in unique
         }
         cur = self.conn.cursor()
-        # Chunk SQLite IN queries at 400 items
-        for i in range(0, len(unique), 400):
-            chunk = unique[i : i + 400]
+        # Process SQLite IN queries in internal sub-batches (150 items) to cap memory pressure
+        for i in range(0, len(unique), INTERNAL_SUBBATCH_SIZE):
+            chunk = unique[i : i + INTERNAL_SUBBATCH_SIZE]
             ph = ",".join("?" for _ in chunk)
             for row in cur.execute(
                 f"SELECT nh,pos,definition_en,meaning_vi,source_repo,source_record_id,source_method,llm_confidence FROM core_aligned WHERE nh IN ({ph})",
@@ -589,7 +627,12 @@ def resolve_sense_translation(
     }
 
 
-def process_domain(domain_id: str, lookup: DomainBilingualLookup, export_pending_batches: bool = False) -> dict[str, Any]:
+def process_domain(
+    domain_id: str,
+    lookup: DomainBilingualLookup,
+    export_pending_batches: bool = False,
+    batch_size: int = BATCH_SIZE,
+) -> dict[str, Any]:
     in_path = BASE_6D4 / "cache" / "domain_inputs" / f"{domain_id}.jsonl"
     out_path = TRANSLATED_DIR / f"{domain_id}.jsonl"
     part_path = TRANSLATED_DIR / f"{domain_id}.jsonl.part"
@@ -661,7 +704,7 @@ def process_domain(domain_id: str, lookup: DomainBilingualLookup, export_pending
                             "subdomain": sub,
                             "definitionEn": s["definitionEn"],
                         })
-                        if len(pending_export_buf) >= BATCH_SIZE:
+                        if len(pending_export_buf) >= batch_size:
                             pending_batch_idx += 1
                             p_file = pending_dir / f"batch_{pending_batch_idx:03d}.jsonl"
                             atomic_write_text(
@@ -682,6 +725,7 @@ def process_domain(domain_id: str, lookup: DomainBilingualLookup, export_pending
             atomic_write_json(ckpt_path, {
                 "domainId": domain_id,
                 "updatedAt": utc_now(),
+                "batchSize": batch_size,
                 "lastBatchCompleted": batch_num,
                 "entriesProcessed": total_entries,
                 "sensesProcessed": total_senses,
@@ -696,7 +740,7 @@ def process_domain(domain_id: str, lookup: DomainBilingualLookup, export_pending
             total_senses += sc
             entries_buf.append(entry)
             senses_in_batch += sc
-            if senses_in_batch >= BATCH_SIZE:
+            if senses_in_batch >= batch_size:
                 flush_batch()
         flush_batch()
 
@@ -717,6 +761,7 @@ def process_domain(domain_id: str, lookup: DomainBilingualLookup, export_pending
         "schemaVersion": "lookeng-6d4-domain-progress.v1",
         "generatedAt": utc_now(),
         "domainId": domain_id,
+        "batchSize": batch_size,
         "batchesProcessed": batch_num,
         "entriesTotal": total_entries,
         "sensesTotal": total_senses,
@@ -736,6 +781,7 @@ def process_domain(domain_id: str, lookup: DomainBilingualLookup, export_pending
     atomic_write_json(ckpt_path, {
         "domainId": domain_id,
         "updatedAt": utc_now(),
+        "batchSize": batch_size,
         "lastBatchCompleted": batch_num,
         "entriesProcessed": total_entries,
         "sensesProcessed": total_senses,
@@ -766,8 +812,18 @@ def run_audits_and_manifests(source_checksums: dict[str, Any], domain_reports: l
     # Stream original 6D.2 + 6D.3 by unique occurrence signature (phase, entryId, senseId) -> list of metadata
     orig_index: dict[tuple[str, str, str], list[tuple[str, str, str, str]]] = defaultdict(list)
     expected_input_senses = 0
-    for phase, fp in [("6d2", PILOT_DIR / "staging" / "canonical_entries.jsonl"), ("6d3", MULTIDOMAIN_DIR / "staging" / "canonical_entries.jsonl")]:
+    m6d3_entries_path = MULTIDOMAIN_DIR / "staging" / "canonical_entries.jsonl"
+    orig_sources: list[tuple[str, Path, str | None]] = [("6d2", PILOT_DIR / "staging" / "canonical_entries.jsonl", None)]
+    if m6d3_entries_path.exists():
+        orig_sources.append(("6d3", m6d3_entries_path, None))
+    else:
+        for did in DOMAIN_ORDER:
+            orig_sources.append(("6d3", BASE_6D4 / "cache" / "domain_inputs" / f"{did}.jsonl", "6d3"))
+
+    for phase, fp, filter_phase in orig_sources:
         for e in iter_jsonl(fp):
+            if filter_phase is not None and e.get("_sourcePhase") != filter_phase:
+                continue
             for s in e["senses"]:
                 expected_input_senses += 1
                 upstream_id_counts[s["id"]] += 1
@@ -939,7 +995,9 @@ def main() -> None:
     parser.add_argument("--domains", nargs="*", default=DOMAIN_ORDER)
     parser.add_argument("--export-pending-batches", action="store_true")
     parser.add_argument("--force-split", action="store_true")
+    parser.add_argument("--batch-size", type=int, default=BATCH_SIZE)
     args = parser.parse_args()
+    batch_size = max(50, args.batch_size)
 
     for d in [TRANSLATED_DIR, AUDIT_DIR, MANIFEST_DIR, CHECKPOINT_DIR, REPORT_DIR, MODEL_BATCHES_DIR]:
         d.mkdir(parents=True, exist_ok=True)
@@ -952,9 +1010,9 @@ def main() -> None:
     lookup = DomainBilingualLookup(SQLITE_CACHE_PATH)
     reports: list[dict[str, Any]] = []
     try:
-        print(f"[3/4] Processing domains sequentially ({len(args.domains)} domains, batch_size={BATCH_SIZE})...")
+        print(f"[3/4] Processing domains sequentially ({len(args.domains)} domains, batch_size={batch_size})...")
         for did in args.domains:
-            rep = process_domain(did, lookup, export_pending_batches=args.export_pending_batches)
+            rep = process_domain(did, lookup, export_pending_batches=args.export_pending_batches, batch_size=batch_size)
             reports.append(rep)
             sc = rep["statusCounts"]
             print(

@@ -1,92 +1,86 @@
 {
   "schemaVersion": "lookeng-6d4-domain-progress.v1",
-  "generatedAt": "2026-12-05T16:01:21Z",
+  "generatedAt": "2026-12-06T10:01:12Z",
   "domainId": "marketing_ecom",
-  "batchesProcessed": 9,
+  "batchSize": 450,
+  "batchesProcessed": 3,
   "entriesTotal": 1074,
   "sensesTotal": 1207,
-  "translatedTotal": 402,
-  "translationCoverageRate": 0.3331,
+  "translatedTotal": 1207,
+  "translationCoverageRate": 1.0,
   "statusCounts": {
-    "MODEL_TRANSLATED": 298,
+    "MODEL_TRANSLATED": 1076,
     "SOURCE_VERIFIED": 95,
-    "HUMAN_REVIEW_REQUIRED": 9,
-    "PENDING": 805
+    "HUMAN_REVIEW_REQUIRED": 36
   },
   "sourceCounts": {
-    "llm_context_translation": 302,
+    "llm_context_translation": 1107,
     "wikipedia_wikidata_verified": 49,
     "kaikki_vi_multiword_pos": 11,
     "upstream_6d2_6d3": 31,
     "core_definition_aligned_curated": 3,
     "core_definition_aligned_llm": 5,
-    "pending_translation": 805,
     "skypedia_multiword_pos": 1
   },
   "subdomainBreakdown": {
     "advertising": {
       "total": 142,
-      "MODEL_TRANSLATED": 37,
+      "MODEL_TRANSLATED": 127,
       "SOURCE_VERIFIED": 11,
-      "HUMAN_REVIEW_REQUIRED": 1,
-      "PENDING": 93
+      "HUMAN_REVIEW_REQUIRED": 4
     },
     "branding": {
       "total": 56,
-      "MODEL_TRANSLATED": 18,
+      "MODEL_TRANSLATED": 44,
       "SOURCE_VERIFIED": 11,
-      "PENDING": 27
+      "HUMAN_REVIEW_REQUIRED": 1
     },
     "consumer_behavior": {
       "total": 70,
-      "MODEL_TRANSLATED": 18,
-      "SOURCE_VERIFIED": 7,
-      "PENDING": 45
+      "MODEL_TRANSLATED": 63,
+      "SOURCE_VERIFIED": 7
     },
     "digital_marketing": {
       "total": 298,
-      "MODEL_TRANSLATED": 77,
+      "MODEL_TRANSLATED": 271,
       "SOURCE_VERIFIED": 24,
-      "HUMAN_REVIEW_REQUIRED": 1,
-      "PENDING": 196
+      "HUMAN_REVIEW_REQUIRED": 3
     },
     "ecommerce": {
       "total": 554,
-      "MODEL_TRANSLATED": 119,
+      "MODEL_TRANSLATED": 505,
       "SOURCE_VERIFIED": 27,
-      "HUMAN_REVIEW_REQUIRED": 6,
-      "PENDING": 402
+      "HUMAN_REVIEW_REQUIRED": 22
     },
     "marketing_analytics": {
       "total": 23,
-      "MODEL_TRANSLATED": 11,
+      "MODEL_TRANSLATED": 15,
       "SOURCE_VERIFIED": 7,
-      "PENDING": 5
+      "HUMAN_REVIEW_REQUIRED": 1
     },
     "sem": {
       "total": 17,
-      "MODEL_TRANSLATED": 8,
-      "PENDING": 8,
+      "MODEL_TRANSLATED": 14,
+      "HUMAN_REVIEW_REQUIRED": 2,
       "SOURCE_VERIFIED": 1
     },
     "seo": {
       "total": 19,
-      "MODEL_TRANSLATED": 4,
+      "MODEL_TRANSLATED": 14,
       "SOURCE_VERIFIED": 3,
-      "HUMAN_REVIEW_REQUIRED": 1,
-      "PENDING": 11
+      "HUMAN_REVIEW_REQUIRED": 2
     },
     "social_media_marketing": {
       "total": 28,
-      "MODEL_TRANSLATED": 6,
+      "MODEL_TRANSLATED": 23,
       "SOURCE_VERIFIED": 4,
-      "PENDING": 18
+      "HUMAN_REVIEW_REQUIRED": 1
     }
   },
-  "pendingBatchesExported": 6,
+  "pendingBatchesExported": 0,
   "outputArtifact": {
     "relativePath": "data-sources/domain-bilingual-6d4/translated/marketing_ecom.jsonl",
-    "bytes": 4604011,
-    "sha256": "7bb7c91491243e197abdbabd0daf0aa1557477ef669aacf220d744be0479db2d"
+    "bytes": 5192504,
+    "sha256": "3f187c050656da0260a52661cfd60844d26383899456aeb3a85130d005e2ee94"
   }
 }

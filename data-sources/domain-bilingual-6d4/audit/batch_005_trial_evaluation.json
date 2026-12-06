@@ -1,0 +1,1240 @@
+{
+  "evaluatedAt": "2026-12-05T18:22:50Z",
+  "batchSizeTested": 450,
+  "subBatchPlan": "sequential 150 -> 150 -> 150",
+  "trialSummary": [
+    {
+      "batchId": "tech_it/batch_005_01",
+      "batchSize": 450,
+      "mtCount": 443,
+      "hrrCount": 7,
+      "mtRate": 0.9844,
+      "hrrRate": 0.0156,
+      "errors": []
+    },
+    {
+      "batchId": "finance_banking/batch_005_01",
+      "batchSize": 450,
+      "mtCount": 412,
+      "hrrCount": 38,
+      "mtRate": 0.9156,
+      "hrrRate": 0.0844,
+      "errors": []
+    },
+    {
+      "batchId": "law/batch_005_01",
+      "batchSize": 449,
+      "mtCount": 443,
+      "hrrCount": 6,
+      "mtRate": 0.9866,
+      "hrrRate": 0.0134,
+      "errors": []
+    }
+  ],
+  "globalStatusAfterTrials": {
+    "MODEL_TRANSLATED": 9682,
+    "HUMAN_REVIEW_REQUIRED": 642,
+    "SOURCE_VERIFIED": 4130,
+    "PENDING": 11865
+  },
+  "preservationAudit": "PASS",
+  "phase6d4IntroducedDuplicates": 0,
+  "polysemyStatus": {
+    "generatedAt": "2026-12-05T18:21:53Z",
+    "wordsChecked": 20,
+    "polysemyResults": {
+      "equity": [
+        {
+          "senseId": "6d3_sense:910bc5393768fc4e",
+          "pos": "noun",
+          "domainId": "finance_banking",
+          "subdomain": "financial_markets",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "giá trị tài sản ròng còn lại trong tài khoản giao dịch (vốn chủ sở hữu tài khoản ký quỹ)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "As used on a trading account statement, refers to the residual dollar value of a futures or option trading account, assu"
+        },
+        {
+          "senseId": "6d3_sense:c652ece9ce9296f9",
+          "pos": "noun",
+          "domainId": "law",
+          "subdomain": "commercial_law",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "quyền sở hữu cổ phần của cổ đông trong công ty (vốn cổ phần)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "the ownership interest of shareholders in a corporation"
+        },
+        {
+          "senseId": "6d3_sense:f90402e86506ba6c",
+          "pos": "noun",
+          "domainId": "law",
+          "subdomain": "commercial_law",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "giá trị ròng của tài sản sau khi trừ các nghĩa vụ nợ (vốn chủ sở hữu ròng)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "the difference between the market value of a property and the claims held against it"
+        },
+        {
+          "senseId": "6d3_sense:d655eda80b5671fb",
+          "pos": "noun",
+          "domainId": "law",
+          "subdomain": "legal_procedure",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "giá trị tài sản còn lại của con nợ sau khi trừ quyền cầm giữ và nghĩa vụ trả nợ",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "The value of a debtor's interest in property that remains after liens and other creditors' interests are considered. (Ex"
+        }
+      ],
+      "consideration": [
+        {
+          "senseId": "6d3_sense:b64dbd2b8a0687f8",
+          "pos": "noun",
+          "domainId": "law",
+          "subdomain": "contract_law",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "đối giá / nghĩa vụ đối ứng (giá trị trao đổi làm căn cứ xác lập hiệu lực hợp đồng)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "A matter of inducement for something promised; something valuable given as recompense for a promise, which causes the pr"
+        }
+      ],
+      "conversion": [
+        {
+          "senseId": "6d2_sense:b8a648c0ab3e8ec9",
+          "pos": "noun",
+          "domainId": "tech_it",
+          "subdomain": "software_engineering",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "sản phẩm phần mềm được chuyển đổi sang nền tảng khác (bản chuyển nền tảng)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "A software product converted from one platform to another."
+        },
+        {
+          "senseId": "6d3_sense:3cf188b0c1bb25b0",
+          "pos": "noun",
+          "domainId": "finance_banking",
+          "subdomain": "investment",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "quyền chuyển đổi hạng quỹ (chuyển đổi giữa các loại chứng chỉ quỹ trong cùng hệ thống)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "A feature some funds offer that allows investors to automatically switch from one fund class to another, typically one w"
+        },
+        {
+          "senseId": "6d3_sense:f826b216eaf39f10",
+          "pos": "noun",
+          "domainId": "finance_banking",
+          "subdomain": "financial_markets",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "chiến lược chuyển đổi vị thế quyền chọn (bán quyền chọn mua, mua quyền chọn bán kèm tài sản cơ sở)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "A position created by selling a call option, buying a put option, and buying the underlying instrument (for example, a f"
+        },
+        {
+          "senseId": "6d3_sense:a164412d1c676b21",
+          "pos": "noun",
+          "domainId": "marketing_ecom",
+          "subdomain": "marketing_analytics",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "chuyển đổi (chỉ số đo lường người truy cập thực hiện hành động mục tiêu của quảng cáo)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "An online advertising performance metric representing a visitor performing whatever the intended result of an ad is defi"
+        },
+        {
+          "senseId": "6d3_sense:f3d2b81ded1987ab",
+          "pos": "noun",
+          "domainId": "law",
+          "subdomain": "commercial_law",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "sự chuyển đổi tiền tệ hoặc chứng khoán sang loại khác",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "act of exchanging one type of money or security for another"
+        },
+        {
+          "senseId": "6d3_sense:2c89c76b3ee672b6",
+          "pos": "noun",
+          "domainId": "law",
+          "subdomain": "contract_law",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "hành vi chiếm đoạt tài sản động sản trái phép (sai phạm dân sự về chiếm giữ tài sản trong thông luật)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "Under the common law, the tort of the taking of someone's personal property with intent to permanently deprive them of i"
+        },
+        {
+          "senseId": "6d3_sense:911f759825ee5171",
+          "pos": "noun",
+          "domainId": "linguistics",
+          "subdomain": "morphology",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "phương thức chuyển loại từ (tạo từ mới bằng cách đổi từ loại mà giữ nguyên hình thức)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "The process whereby a new word is created without changing the form, often by allowing the word to function as a new par"
+        },
+        {
+          "senseId": "6d3_sense:cf81932420a1d3db",
+          "pos": "noun",
+          "domainId": "academic_english",
+          "subdomain": "argumentation",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "phép hoán vị mệnh đề (đổi chỗ chủ từ và vị từ trong logic học)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "The act of interchanging the terms of a proposition, as by putting the subject in the place of the predicate, or vice ve"
+        }
+      ],
+      "margin": [
+        {
+          "senseId": "6d2_sense:a3ba4cb0b1d7cc18",
+          "pos": "noun",
+          "domainId": "tech_it",
+          "subdomain": "cybersecurity",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "biên độ dự phòng thiết kế (mức dự trữ an toàn phân bổ cho các yếu tố bất định)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "The margin allocated during design based on assessments of uncertainty and unknowns. This margin is often consumed as th"
+        },
+        {
+          "senseId": "6d3_sense:072731648741d3c7",
+          "pos": "noun",
+          "domainId": "finance_banking",
+          "subdomain": "investment",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "biên lợi nhuận / phần lãi gộp (giá bán trừ chi phí sản xuất)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "The yield or profit; the selling price minus the cost of production."
+        },
+        {
+          "senseId": "6d3_sense:560692023b48b7e7",
+          "pos": "noun",
+          "domainId": "finance_banking",
+          "subdomain": "risk_management",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "tiền ký quỹ bảo đảm (tài sản thế chấp nộp cho công ty môi giới để bù đắp rủi ro)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "Collateral security deposited with a broker, to compensate the broker in the event of loss in the speculative buying and"
+        },
+        {
+          "senseId": "6d3_sense:2e40da6a8192d1ab",
+          "pos": "noun",
+          "domainId": "finance_banking",
+          "subdomain": "risk_management",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "tiền ký quỹ (khoản tiền hoặc tài sản bảo đảm nộp cho sàn giao dịch hoặc thành viên bù trừ)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "The amount of money or collateral deposited by a customer with his broker, by a broker with a clearing member, or by a c"
+        },
+        {
+          "senseId": "6d3_sense:3a6bd6280c7384a4",
+          "pos": "verb",
+          "domainId": "finance_banking",
+          "subdomain": "risk_management",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "giao dịch ký quỹ (mua bán chứng khoán bằng tiền vay ký quỹ)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "To trade (securities etc.) on margin (collateral)."
+        },
+        {
+          "senseId": "6d3_sense:4e45545bd68b51d8",
+          "pos": "noun",
+          "domainId": "journalism_media",
+          "subdomain": "publishing",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "lề trang in (phần mép giấy để trống quanh nội dung khi in ấn)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "The edge of the paper, typically left blank when printing but sometimes used for annotations etc."
+        },
+        {
+          "senseId": "6d3_sense:1ad2cb5b5f762762",
+          "pos": "noun",
+          "domainId": "academic_english",
+          "subdomain": "academic_vocabulary",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "biên độ cho phép (khoảng chênh lệch hợp lệ trong giới hạn)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "a permissible difference; allowing some freedom to move within limits"
+        }
+      ],
+      "bond": [
+        {
+          "senseId": "6d2_sense:a0fecc4589a0ed56",
+          "pos": "verb",
+          "domainId": "science_edu",
+          "subdomain": "physics",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "nối đẳng thế / đấu nối tiếp địa an toàn giữa hai vật dẫn điện",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "To make a reliable electrical connection between two conductors (or any pieces of metal that may potentially become cond"
+        },
+        {
+          "senseId": "6d3_sense:b095daaa66212e90",
+          "pos": "noun",
+          "domainId": "finance_banking",
+          "subdomain": "financial_markets",
+          "translationStatus": "SOURCE_VERIFIED",
+          "meaningVi": "trái phiếu",
+          "sourceType": "upstream_6d2_6d3",
+          "definitionEn": "A documentary obligation to pay a sum or to perform a contract; a debenture."
+        },
+        {
+          "senseId": "6d3_sense:fba6ef50b1e1dde4",
+          "pos": "noun",
+          "domainId": "law",
+          "subdomain": "legal_procedure",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "chứng thư nợ dài hạn / trái phiếu (văn bản xác nhận nghĩa vụ trả nợ gốc và lãi)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "A document constituting evidence of a long-term debt, by which the bond issuer (the borrower) is obliged to pay interest"
+        }
+      ],
+      "option": [
+        {
+          "senseId": "6d3_sense:5060b6b764d15ad6",
+          "pos": "noun",
+          "domainId": "finance_banking",
+          "subdomain": "financial_markets",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "hợp đồng quyền chọn (quyền mua hoặc bán tài sản ở mức giá thực hiện xác định)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "A contract giving the holder the right to buy or sell an asset at a set strike price; can apply to financial market tran"
+        },
+        {
+          "senseId": "6d3_sense:cbe39dca0162704c",
+          "pos": "noun",
+          "domainId": "finance_banking",
+          "subdomain": "financial_markets",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "quyền chọn (hợp đồng trao quyền nhưng không bắt buộc mua/bán hàng hóa hoặc công cụ tài chính)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "A contract that gives the buyer the right, but not the obligation, to buy or sell a specified quantity of a commodity or"
+        },
+        {
+          "senseId": "6d3_sense:8e787b66dc01143d",
+          "pos": "noun",
+          "domainId": "law",
+          "subdomain": "contract_law",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "quyền chọn trong hợp đồng (quyền mua hoặc bán tài sản theo mức giá thỏa thuận)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "A contract giving the holder the right to buy or sell an asset at a set strike price; can apply to financial market tran"
+        },
+        {
+          "senseId": "6d3_sense:529c6e079af2c7db",
+          "pos": "noun",
+          "domainId": "law",
+          "subdomain": "commercial_law",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "quyền lựa chọn quốc tịch theo nguyện vọng cá nhân",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "The acquiring or retention of a nationality through personal choice as a right, bypassing selective legal mechanisms for"
+        },
+        {
+          "senseId": "6d3_sense:dd178e401a729c88",
+          "pos": "noun",
+          "domainId": "academic_english",
+          "subdomain": "academic_vocabulary",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "sự lựa chọn; phương án chọn lựa",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "the act of choosing or selecting"
+        }
+      ],
+      "trust": [
+        {
+          "senseId": "6d2_sense:a5c6c2dcf915d7a8",
+          "pos": "noun",
+          "domainId": "tech_it",
+          "subdomain": "cybersecurity",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "độ tin cậy giữa các thực thể hệ thống (sự tin tưởng một thành phần sẽ hoạt động đúng kỳ vọng)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "The confidence one element has in another, that the second element will behave as expected."
+        },
+        {
+          "senseId": "6d3_sense:a225ac821cf77216",
+          "pos": "adjective",
+          "domainId": "law",
+          "subdomain": "corporate_law",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "(thuộc) quỹ tín thác; liên quan đến chế định ủy thác",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "of or relating to a trust."
+        },
+        {
+          "senseId": "6d3_sense:d9a36737a8a79f6f",
+          "pos": "noun",
+          "domainId": "law",
+          "subdomain": "corporate_law",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "tổ chức độc quyền / tập đoàn liên kết chi phối thị trường (trust)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "a consortium of independent organizations formed to limit competition by controlling the production and distribution of "
+        },
+        {
+          "senseId": "6d3_sense:aa8e831e370ea2bc",
+          "pos": "noun",
+          "domainId": "law",
+          "subdomain": "corporate_law",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "tài sản ủy thác / quỹ tín thác (tài sản do bên nhận ủy thác nắm giữ vì lợi ích của bên thụ hưởng)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "something (as property) held by one party (the trustee) for the benefit of another (the beneficiary)"
+        },
+        {
+          "senseId": "6d3_sense:3a2ce83f9794b063",
+          "pos": "noun",
+          "domainId": "law",
+          "subdomain": "corporate_law",
+          "translationStatus": "SOURCE_VERIFIED",
+          "meaningVi": "tín thác",
+          "sourceType": "upstream_6d2_6d3",
+          "definitionEn": "The confidence vested in a person who has legal ownership of a property to manage for the benefit of another."
+        }
+      ],
+      "default": [
+        {
+          "senseId": "6d3_sense:46719f1f4e045e3e",
+          "pos": "noun",
+          "domainId": "finance_banking",
+          "subdomain": "financial_markets",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "tình trạng vỡ nợ / không thực hiện đúng nghĩa vụ tài chính",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "The condition of failing to meet an obligation."
+        },
+        {
+          "senseId": "6d3_sense:c9724c65a5d61a72",
+          "pos": "noun",
+          "domainId": "finance_banking",
+          "subdomain": "financial_markets",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "tình trạng nghĩa vụ tài chính chưa được thanh toán đúng hạn",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "The condition of being an obligation that has not been met."
+        },
+        {
+          "senseId": "6d3_sense:d075dc12b77b3800",
+          "pos": "noun",
+          "domainId": "finance_banking",
+          "subdomain": "corporate_finance",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "tình trạng vỡ nợ / vi phạm nghĩa vụ thanh toán (doanh nghiệp)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "The condition of failing to meet an obligation."
+        },
+        {
+          "senseId": "6d3_sense:51d83a889c0cee95",
+          "pos": "noun",
+          "domainId": "finance_banking",
+          "subdomain": "corporate_finance",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "nghĩa vụ nợ bị vi phạm / không được thực hiện đúng hạn",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "The condition of being an obligation that has not been met."
+        },
+        {
+          "senseId": "6d3_sense:7f0044bedbbcda65",
+          "pos": "noun",
+          "domainId": "finance_banking",
+          "subdomain": "investment",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "vỡ nợ của tổ chức phát hành (không trả gốc, lãi đúng hạn hoặc vi phạm nghĩa vụ công bố thông tin)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "A failure by an issuer to pay principal or interest when due, or to fulfill other obligations, such as reporting require"
+        },
+        {
+          "senseId": "6d3_sense:d489887bd402fcb4",
+          "pos": "noun",
+          "domainId": "finance_banking",
+          "subdomain": "risk_management",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "vi phạm nghĩa vụ hợp đồng tương lai (không nộp đủ tiền ký quỹ bổ sung hoặc không thanh toán)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "Failure to perform on a futures contract as required by exchange rules, such as failure to meet a margin call, or to mak"
+        },
+        {
+          "senseId": "6d3_sense:cee55794a048f962",
+          "pos": "verb",
+          "domainId": "finance_banking",
+          "subdomain": "financial_markets",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "vỡ nợ; không thực hiện được nghĩa vụ thanh toán",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "To fail to meet an obligation."
+        },
+        {
+          "senseId": "6d3_sense:6e4da211a8295b74",
+          "pos": "verb",
+          "domainId": "finance_banking",
+          "subdomain": "corporate_finance",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "vỡ nợ; không hoàn thành nghĩa vụ tài chính đúng hạn",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "To fail to meet an obligation."
+        },
+        {
+          "senseId": "6d3_sense:40dc7d019d51e9d8",
+          "pos": "noun",
+          "domainId": "law",
+          "subdomain": "contract_law",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "hành vi vi phạm nghĩa vụ thanh toán theo hợp đồng",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "act of failing to meet a financial obligation"
+        },
+        {
+          "senseId": "6d3_sense:92cc4b744a769fd4",
+          "pos": "noun",
+          "domainId": "law",
+          "subdomain": "legal_procedure",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "sự vắng mặt tại phiên tòa (bị đơn không trình diện và không trả lời trát đòi hầu tòa)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "The failure of a defendant to appear and answer a summons and complaint."
+        },
+        {
+          "senseId": "6d3_sense:ff42f263a1e08acb",
+          "pos": "verb",
+          "domainId": "law",
+          "subdomain": "commercial_law",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "không thực hiện nghĩa vụ pháp lý hoặc tài chính đúng hạn",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "To fail to meet an obligation."
+        }
+      ],
+      "corpus": [
+        {
+          "senseId": "6d3_sense:30592842193f7065",
+          "pos": "noun",
+          "domainId": "linguistics",
+          "subdomain": "morphology",
+          "translationStatus": "SOURCE_VERIFIED",
+          "meaningVi": "ngữ liệu",
+          "sourceType": "upstream_6d2_6d3",
+          "definitionEn": "A collection of written or spoken texts."
+        },
+        {
+          "senseId": "6d3_sense:1b440426a4c43cbe",
+          "pos": "noun",
+          "domainId": "linguistics",
+          "subdomain": "discourse_analysis",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "kho ngữ liệu / tập hợp văn bản phục vụ phân tích ngôn ngữ",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "a collection of writings"
+        }
+      ],
+      "syntax": [
+        {
+          "senseId": "6d2_sense:9b938ad5203b86db",
+          "pos": "noun",
+          "domainId": "tech_it",
+          "subdomain": "programming",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "cú pháp lập trình (quy tắc kết hợp và trình tự ký tự hợp lệ của mã nguồn)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "Syntax specifies the required combination and sequence of characters making up correctly structured code. Syntax general"
+        },
+        {
+          "senseId": "6d3_sense:6878c17d32b9a904",
+          "pos": "noun",
+          "domainId": "linguistics",
+          "subdomain": "syntax",
+          "translationStatus": "SOURCE_VERIFIED",
+          "meaningVi": "cú pháp học",
+          "sourceType": "upstream_6d2_6d3",
+          "definitionEn": "The study of the structure of phrases, sentences, and language."
+        },
+        {
+          "senseId": "6d3_sense:7a71721f52c1e0e1",
+          "pos": "noun",
+          "domainId": "linguistics",
+          "subdomain": "syntax",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "cú pháp câu (cách sắp xếp ngữ pháp các từ trong câu)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "the grammatical arrangement of words in sentences"
+        },
+        {
+          "senseId": "6d3_sense:0416e8913d6b9b58",
+          "pos": "noun",
+          "domainId": "linguistics",
+          "subdomain": "syntax",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "cú pháp học (ngành nghiên cứu quy tắc cấu tạo câu hợp ngữ pháp)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "studies of the rules for forming admissible sentences"
+        }
+      ],
+      "irony": [
+        {
+          "senseId": "6d3_sense:1bf4f587fec45c56",
+          "pos": "noun",
+          "domainId": "literature",
+          "subdomain": "literary_devices",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "sự trớ trêu / nghịch lý tình huống (biện pháp tu từ tạo sự đối lập giữa kỳ vọng và thực tế)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "incongruity between what might be expected and what actually occurs"
+        },
+        {
+          "senseId": "6d3_sense:4947fd9a4258e495",
+          "pos": "noun",
+          "domainId": "literature",
+          "subdomain": "literary_devices",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "lời nói mỉa mai / châm biếm tinh tế (biện pháp tu từ)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "witty language used to convey insults or scorn"
+        }
+      ],
+      "meter": [
+        {
+          "senseId": "6d2_sense:8bbe8fa82cd3148b",
+          "pos": "noun",
+          "domainId": "tech_it",
+          "subdomain": "cybersecurity",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "tham số đếm khối dữ liệu trong gói tin bảo mật (meter)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "The number of blocks in the formatted payload."
+        },
+        {
+          "senseId": "6d3_sense:fa110f4b0432c09b",
+          "pos": "noun",
+          "domainId": "literature",
+          "subdomain": "poetry",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "nhịp thơ / thi luật (cấu trúc tiết tấu chia theo đơn vị âm tiết đều đặn trong thơ)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "rhythm as given by division into parts of equal duration"
+        },
+        {
+          "senseId": "6d3_sense:8c504d3f3f598aec",
+          "pos": "noun",
+          "domainId": "literature",
+          "subdomain": "poetry",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "trọng âm nhịp thơ (điểm nhấn trong một âm bộ của câu thơ)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "(prosody) the accent in a metrical foot of verse"
+        }
+      ],
+      "instrument": [
+        {
+          "senseId": "6d3_sense:fda98306c28a88d7",
+          "pos": "noun",
+          "domainId": "business_econ",
+          "subdomain": "business_administration",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "dụng cụ / công cụ kỹ thuật (công cụ dùng để thao tác hoặc đo lường)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "A tool, implement used for manipulation or measurement."
+        },
+        {
+          "senseId": "6d3_sense:bf3df7e616983664",
+          "pos": "noun",
+          "domainId": "finance_banking",
+          "subdomain": "financial_markets",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "công cụ tài chính (tài sản giao dịch như hàng hóa, chứng khoán, phái sinh hoặc chỉ số cơ sở)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "A tradable asset such as a commodity, security, or derivative, or an index or value that underlies a derivative or could"
+        },
+        {
+          "senseId": "6d3_sense:430f373804ad71d7",
+          "pos": "noun",
+          "domainId": "law",
+          "subdomain": "commercial_law",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "văn kiện pháp lý (tài liệu xác lập quan hệ hợp đồng hoặc trao quyền hợp pháp)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "(law) a document that states some contractual relationship or grants some right"
+        },
+        {
+          "senseId": "6d3_sense:581d69be91d3fd7c",
+          "pos": "noun",
+          "domainId": "law",
+          "subdomain": "contract_law",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "văn kiện pháp lý / chứng thư pháp lý (hợp đồng, khế ước, ủy thác, thế chấp, di chúc hoặc công cụ chuyển nhượng)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "A legal document, such as a contract, deed, trust, mortgage, power, indenture, or will, or any of a class of negotiable "
+        },
+        {
+          "senseId": "6d3_sense:ef5ebb63752b28ca",
+          "pos": "verb",
+          "domainId": "law",
+          "subdomain": "commercial_law",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "lập hoặc gửi văn kiện pháp lý cho bên liên quan",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "address a legal document to"
+        }
+      ],
+      "remedy": [
+        {
+          "senseId": "6d3_sense:0e47587d2af44cc6",
+          "pos": "noun",
+          "domainId": "law",
+          "subdomain": "contract_law",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "biện pháp khắc phục / chế tài pháp lý (phương thức khôi phục quyền lợi hoặc bồi thường thiệt hại)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "The legal means to recover a right or to prevent or obtain redress for a wrong."
+        },
+        {
+          "senseId": "6d3_sense:b90f45d73695e58b",
+          "pos": "verb",
+          "domainId": "law",
+          "subdomain": "legal_procedure",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "khắc phục vi phạm; sửa chữa sai sót pháp lý",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "set straight or right"
+        }
+      ],
+      "appeal": [
+        {
+          "senseId": "6d3_sense:77866a498d804e4c",
+          "pos": "noun",
+          "domainId": "law",
+          "subdomain": "legal_procedure",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "thủ tục kháng cáo / phúc thẩm (trình tự đề nghị tòa cấp trên xem xét lại bản án sơ thẩm)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "(law) a legal proceeding in which the appellant resorts to a higher court for the purpose of obtaining a review of a low"
+        },
+        {
+          "senseId": "6d3_sense:436c353306b0d707",
+          "pos": "noun",
+          "domainId": "law",
+          "subdomain": "legal_procedure",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "đơn kháng cáo lên tòa án hoặc thẩm phán cấp trên",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "An application to a superior court or judge for a decision or order by an inferior court or judge to be reviewed and ove"
+        },
+        {
+          "senseId": "6d3_sense:e5b3736c2562b2cb",
+          "pos": "noun",
+          "domainId": "law",
+          "subdomain": "legal_procedure",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "hồ sơ kháng cáo hoặc vụ án được xét xử phúc thẩm",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "The legal document or form by which such an application is made; also, the court case in which the application is argued"
+        },
+        {
+          "senseId": "6d3_sense:043c7aa5f48fb847",
+          "pos": "noun",
+          "domainId": "law",
+          "subdomain": "legal_procedure",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "quyền kháng cáo theo quy định pháp luật",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "A person's legal right to apply to court for such a review."
+        },
+        {
+          "senseId": "6d3_sense:b54296d38db6c556",
+          "pos": "noun",
+          "domainId": "law",
+          "subdomain": "legal_procedure",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "lời buộc tội / tố cáo chính thức hành vi phạm tội (đặc biệt tội phản quốc)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "An accusation or charge against someone for wrongdoing (especially treason)."
+        },
+        {
+          "senseId": "6d3_sense:86bac524c83f9c26",
+          "pos": "noun",
+          "domainId": "law",
+          "subdomain": "legal_procedure",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "yêu cầu kháng cáo bản án của bên thua kiện lên tòa phúc thẩm",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "A request challenging the decision of a court by a party that has lost on one or more issues and seeks a higher court (a"
+        },
+        {
+          "senseId": "6d3_sense:6786dffbebf02e0a",
+          "pos": "verb",
+          "domainId": "law",
+          "subdomain": "legal_procedure",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "kháng cáo bản án lên tòa án cấp trên để xem xét lại",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "take a court case to a higher court for review"
+        },
+        {
+          "senseId": "6d3_sense:6326f3aaedddf26a",
+          "pos": "verb",
+          "domainId": "law",
+          "subdomain": "legal_procedure",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "kháng cáo đối với phán quyết của tòa án cấp dưới lên tòa cấp trên",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "Often followed by against (the inferior court's decision) or to (the superior court): to apply to a superior court or ju"
+        },
+        {
+          "senseId": "6d3_sense:c9c0eeb3c270c786",
+          "pos": "verb",
+          "domainId": "law",
+          "subdomain": "legal_procedure",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "đề nghị tòa án cấp trên xem xét lại và hủy bỏ phán quyết của tòa cấp dưới",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "To apply to a superior court or judge to review and overturn (a decision or order by an inferior court or judge)."
+        },
+        {
+          "senseId": "6d3_sense:ea06eb26e4da6602",
+          "pos": "verb",
+          "domainId": "law",
+          "subdomain": "legal_procedure",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "buộc tội hoặc truy tố cá nhân về hành vi sai phạm nghiêm trọng",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "To accuse or charge (someone) with wrongdoing (especially treason)."
+        },
+        {
+          "senseId": "6d3_sense:1af3b8d39cc9fbe6",
+          "pos": "verb",
+          "domainId": "law",
+          "subdomain": "legal_procedure",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "khởi tố tư nhân đối với hành vi trọng tội để yêu cầu trừng phạt",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "Of a private person: to instituted legal proceedings (against another private person) for some heinous crime, demanding "
+        }
+      ],
+      "model": [
+        {
+          "senseId": "6d2_sense:e79b894d43eb2c77",
+          "pos": "noun",
+          "domainId": "tech_it",
+          "subdomain": "ai_ml",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "mô hình toán học / mô hình học máy (cấu trúc xử lý dữ liệu đầu vào và trả về kết quả dự đoán)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "In general, any mathematical construct that processes input data and returns output. Phrased differently, a model is the"
+        },
+        {
+          "senseId": "6d2_sense:0a0439010ea2f091",
+          "pos": "noun",
+          "domainId": "tech_it",
+          "subdomain": "software_engineering",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "tầng dữ liệu Model (thành phần quản lý dữ liệu và nghiệp vụ trong mô hình kiến trúc MVC)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "In software applications using the model-view-controller design pattern, the part or parts of the application that manag"
+        },
+        {
+          "senseId": "6d3_sense:80f132f8b0a42500",
+          "pos": "noun",
+          "domainId": "marketing_ecom",
+          "subdomain": "ecommerce",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "mẫu sản phẩm / mã dòng sản phẩm (thuộc tính định danh phiên bản sản phẩm trên thương mại điện tử)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "The model of the product. Use with the URL of a ProductModel or a textual representation of the model identifier. The UR"
+        },
+        {
+          "senseId": "6d3_sense:1b4346625bb8788c",
+          "pos": "noun",
+          "domainId": "academic_english",
+          "subdomain": "argumentation",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "mô hình diễn giải logic (hàm gán giá trị chân lý cho từng mệnh đề nguyên tử)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "An interpretation function which assigns a truth value to each atomic proposition."
+        },
+        {
+          "senseId": "6d3_sense:7c5c7d7b2c8f2b87",
+          "pos": "noun",
+          "domainId": "academic_english",
+          "subdomain": "argumentation",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "mô hình của tập công thức (cách diễn giải làm cho một tập hợp mệnh đề trở thành đúng)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "An interpretation which makes a set of sentences true, in which case that interpretation is called a model of that set."
+        },
+        {
+          "senseId": "6d3_sense:37273f996e19e52a",
+          "pos": "noun",
+          "domainId": "academic_english",
+          "subdomain": "academic_vocabulary",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "sự mô phỏng / xây dựng mô hình thu nhỏ đại diện cho đối tượng",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "the act of representing something (usually on a smaller scale)"
+        }
+      ],
+      "token": [
+        {
+          "senseId": "6d2_sense:0f08e09aa93aa790",
+          "pos": "noun",
+          "domainId": "tech_it",
+          "subdomain": "ai_ml",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "đơn vị mã hóa văn bản trong mô hình ngôn ngữ (token)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "In a language model, the atomic unit that the model is training on and making predictions on. A token is typically one o"
+        },
+        {
+          "senseId": "6d2_sense:6012b10fff7d778f",
+          "pos": "noun",
+          "domainId": "tech_it",
+          "subdomain": "cybersecurity",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "thiết bị hoặc mã xác thực (yếu tố sở hữu dùng để chứng thực danh tính người dùng)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "Something the claimant possesses and controls (typically a cryptographic module or password) that is used to authenticat"
+        },
+        {
+          "senseId": "6d2_sense:41733f390f4e8186",
+          "pos": "noun",
+          "domainId": "tech_it",
+          "subdomain": "ai_ml",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "đơn vị xử lý dữ liệu cơ bản trong AI tạo sinh (token, dùng làm đơn vị tính mức tiêu thụ)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "The basic unit of data processed by generative AI models during training and inference, often used as a consumption metr"
+        },
+        {
+          "senseId": "6d2_sense:9356c901d95632c6",
+          "pos": "noun",
+          "domainId": "tech_it",
+          "subdomain": "computer_networks",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "thẻ bài điều phối truy cập mạng (đối tượng logic điều tiết lượt truyền trong mạng vòng token)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "A conceptual object that can be possessed by a computer, process, etc. in order to regulate a turn-taking system such as"
+        },
+        {
+          "senseId": "6d3_sense:1e056a89a23265ad",
+          "pos": "noun",
+          "domainId": "business_econ",
+          "subdomain": "business_administration",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "thẻ đánh dấu của thợ mỏ (miếng da khắc dấu riêng gắn vào xe chở than)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "A bit of leather having a peculiar mark designating a particular miner. Each hewer sent one of these with each corf or t"
+        },
+        {
+          "senseId": "6d3_sense:4d853798734fc422",
+          "pos": "noun",
+          "domainId": "business_econ",
+          "subdomain": "business_administration",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "vỉa than mỏng chỉ thị (dấu hiệu cho thấy có vỉa than dày ở gần)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "A thin bed of coal indicating the existence of a thicker seam at no great distance."
+        },
+        {
+          "senseId": "6d3_sense:5b6da38a714b0a84",
+          "pos": "noun",
+          "domainId": "business_econ",
+          "subdomain": "business_administration",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "tín hiệu màu trên khung cửi (báo cho thợ dệt biết cần dùng con thoi nào)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "In a loom, a colored signal to show the weaver which shuttle to use."
+        },
+        {
+          "senseId": "6d3_sense:3d131da7651ab2a1",
+          "pos": "noun",
+          "domainId": "finance_banking",
+          "subdomain": "financial_markets",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "tài sản mã hóa / token trên chuỗi khối (tài sản số tạo lập và quản lý qua hợp đồng thông minh)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "A digital asset that is created and managed on an existing blockchain using a smart contract."
+        },
+        {
+          "senseId": "6d3_sense:2a3dbd7db8ce1da8",
+          "pos": "noun",
+          "domainId": "finance_banking",
+          "subdomain": "corporate_finance",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "token tài sản số trên blockchain (tài sản kỹ thuật số vận hành bằng hợp đồng thông minh)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "A digital asset that is created and managed on an existing blockchain using a smart contract."
+        },
+        {
+          "senseId": "6d3_sense:86adafea42826b7c",
+          "pos": "noun",
+          "domainId": "journalism_media",
+          "subdomain": "publishing",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "đơn vị 250 tờ giấy in hai mặt (10,5 thếp giấy trong ngành xuất bản)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "Ten and a half quires, or, commonly, 250 sheets, of paper printed on both sides; also, in some cases, the same number of"
+        },
+        {
+          "senseId": "6d3_sense:6b2fe36506268d87",
+          "pos": "noun",
+          "domainId": "journalism_media",
+          "subdomain": "media_studies",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "đơn vị đếm 250 tờ giấy in trong sản xuất xuất bản phẩm",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "Ten and a half quires, or, commonly, 250 sheets, of paper printed on both sides; also, in some cases, the same number of"
+        },
+        {
+          "senseId": "6d3_sense:9dc5423233c9dd5e",
+          "pos": "noun",
+          "domainId": "linguistics",
+          "subdomain": "morphology",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "từ tố / đơn vị từ vựng cơ bản không thể chia nhỏ hơn trong ngôn ngữ hoặc cú pháp",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "A lexeme; a basic, grammatically indivisible unit of a language such as a keyword, operator or identifier."
+        },
+        {
+          "senseId": "6d3_sense:5755178c6ca1d75b",
+          "pos": "noun",
+          "domainId": "linguistics",
+          "subdomain": "morphology",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "biểu hiện cụ thể của một từ hoặc đơn vị ngôn ngữ trong văn bản hay kho ngữ liệu (token)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "A single example of a certain word or other linguistic item in a text or corpus."
+        }
+      ],
+      "kernel": [],
+      "class": [
+        {
+          "senseId": "6d2_sense:defc504a1eff1b8e",
+          "pos": "noun",
+          "domainId": "tech_it",
+          "subdomain": "software_engineering",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "lớp trong lập trình hướng đối tượng (khuôn mẫu định nghĩa thuộc tính và hành vi của đối tượng)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "In object-oriented programming, a class defines an object characteristics. Class is a template definition of an object's"
+        },
+        {
+          "senseId": "6d2_sense:126515d10fce0461",
+          "pos": "noun",
+          "domainId": "tech_it",
+          "subdomain": "ai_ml",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "nhãn lớp phân loại (nhóm phân loại mục tiêu trong bài toán phân lớp học máy)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "A category that a label can belong to. For example: In a binary classification model that detects spam, the two classes "
+        },
+        {
+          "senseId": "6d2_sense:3648feb86a49fec9",
+          "pos": "noun",
+          "domainId": "science_edu",
+          "subdomain": "biology",
+          "translationStatus": "SOURCE_VERIFIED",
+          "meaningVi": "lớp",
+          "sourceType": "core_definition_aligned_curated",
+          "definitionEn": "A rank in the classification of organisms, below phylum and above order; a taxon of that rank."
+        },
+        {
+          "senseId": "6d2_sense:f525e639cf6c0b8f",
+          "pos": "noun",
+          "domainId": "science_edu",
+          "subdomain": "educational_terminology",
+          "translationStatus": "SOURCE_VERIFIED",
+          "meaningVi": "lớp",
+          "sourceType": "core_definition_aligned_curated",
+          "definitionEn": "A group of students in a regularly scheduled meeting with a teacher."
+        },
+        {
+          "senseId": "6d3_sense:b5ef9d62d5bb0b82",
+          "pos": "noun",
+          "domainId": "academic_english",
+          "subdomain": "research_methodology",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "nhóm khoảng dữ liệu (khoảng giá trị gom nhóm để lập phân bố tần suất trong thống kê)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "A grouping of data values in an interval, often used for computation of a frequency distribution."
+        },
+        {
+          "senseId": "6d3_sense:143767ff05385e17",
+          "pos": "noun",
+          "domainId": "academic_english",
+          "subdomain": "academic_writing",
+          "translationStatus": "SOURCE_VERIFIED",
+          "meaningVi": "lớp",
+          "sourceType": "upstream_6d2_6d3",
+          "definitionEn": "A group of students in a regularly scheduled meeting with a teacher."
+        }
+      ],
+      "thread": [
+        {
+          "senseId": "6d2_sense:84b72e793bea9f70",
+          "pos": "noun",
+          "domainId": "tech_it",
+          "subdomain": "programming",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "luồng thực thi (đơn vị xử lý độc lập chạy đồng thời nhiều tác vụ trong khoa học máy tính)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "Thread in computer science is the execution of running multiple tasks or programs at the same time. Each unit capable of"
+        },
+        {
+          "senseId": "6d3_sense:ea06778075cad261",
+          "pos": "noun",
+          "domainId": "business_econ",
+          "subdomain": "business_administration",
+          "translationStatus": "MODEL_TRANSLATED",
+          "meaningVi": "sợi chỉ / sợi dệt (sợi dọc hoặc sợi ngang trong vải dệt)",
+          "sourceType": "llm_context_translation",
+          "definitionEn": "A piece of yarn, especially said of warps and wefts in a woven fabric."
+        }
+      ]
+    }
+  },
+  "schemaErrorsCount": 0,
+  "remainingPendingTotal": 11865,
+  "remainingBatchesAt450": 30,
+  "remainingByDomain": {
+    "tech_it": {
+      "pending": 2836,
+      "batches": 7
+    },
+    "science_edu": {
+      "pending": 0,
+      "batches": 0
+    },
+    "business_econ": {
+      "pending": 1033,
+      "batches": 3
+    },
+    "finance_banking": {
+      "pending": 1513,
+      "batches": 4
+    },
+    "marketing_ecom": {
+      "pending": 205,
+      "batches": 1
+    },
+    "law": {
+      "pending": 421,
+      "batches": 1
+    },
+    "literature": {
+      "pending": 803,
+      "batches": 2
+    },
+    "journalism_media": {
+      "pending": 2060,
+      "batches": 5
+    },
+    "linguistics": {
+      "pending": 1754,
+      "batches": 4
+    },
+    "academic_english": {
+      "pending": 1240,
+      "batches": 3
+    }
+  },
+  "spotSamplesFromBatch005": {
+    "tech_it": [
+      {
+        "id": "6d2_sense:8e1cd4b2924f0e16",
+        "headword": "disable",
+        "meaningVi": "vô hiệu hóa (tắt hoặc làm ngừng hoạt động một chức năng của thiết bị hay phần mềm)",
+        "batchFile": "tech_it/batch_005_01.tsv"
+      },
+      {
+        "id": "6d2_sense:e7d9e866e5690c4c",
+        "headword": "cookieless",
+        "meaningVi": "không sử dụng cookie (vận hành web không lưu hay dùng HTTP cookie)",
+        "batchFile": "tech_it/batch_005_01.tsv"
+      },
+      {
+        "id": "6d2_sense:6bb3bb5e47385d11",
+        "headword": "constituency parsing",
+        "meaningVi": "phân tích cú pháp thành phần (tách câu thành các cấu trúc ngữ pháp nhỏ hơn để hệ thống NLP xử lý dễ dàng hơn)",
+        "batchFile": "tech_it/batch_005_01.tsv"
+      },
+      {
+        "id": "6d2_sense:14109b78ee24e7c4",
+        "headword": "DoS",
+        "meaningVi": "tấn công từ chối dịch vụ DoS (hành vi ngăn cản truy cập hợp pháp vào tài nguyên hoặc làm trễ các tác vụ nhạy cảm về thời gian)",
+        "batchFile": "tech_it/batch_005_01.tsv"
+      },
+      {
+        "id": "6d2_sense:dbb073afbedaf74b",
+        "headword": "CUI",
+        "meaningVi": "thông tin không mật được kiểm soát CUI (thông tin không thuộc diện tuyệt mật nhưng pháp luật hoặc chính sách yêu cầu kiểm soát bảo vệ, phổ biến)",
+        "batchFile": "tech_it/batch_005_01.tsv"
+      }
+    ],
+    "finance_banking": [
+      {
+        "id": "6d3_sense:55c9aaa9cbe2adc7",
+        "headword": "hidden tax",
+        "meaningVi": "thuế ẩn (loại thuế không hiện rõ cho người mua lẻ vì đã đánh ở khâu trung gian nguyên liệu hoặc sản xuất)",
+        "batchFile": "finance_banking/batch_005_01.tsv"
+      },
+      {
+        "id": "6d3_sense:fc7dbf8444b8f893",
+        "headword": "F.O.B. (Free On Board)",
+        "meaningVi": "điều kiện giao hàng trên tàu FOB (điều kiện thương mại xác nhận mọi chi phí giao, kiểm định và bốc hàng lên phương tiện vận tải đã được trả)",
+        "batchFile": "finance_banking/batch_005_01.tsv"
+      },
+      {
+        "id": "6d3_sense:63739197006fe9b6",
+        "headword": "European Semester",
+        "meaningVi": "Chu kỳ Học kỳ Châu Âu (chu kỳ 6 tháng điều phối chính sách kinh tế toàn EU do Ủy ban Châu Âu rà soát ngân sách và cơ cấu từng nước thành viên)",
+        "batchFile": "finance_banking/batch_005_01.tsv"
+      },
+      {
+        "id": "6d3_sense:b07a4c253097a34f",
+        "headword": "Individual Retirement Account (IRA)",
+        "meaningVi": "tài khoản hưu trí cá nhân IRA (tài khoản tiết kiệm hưu trí hưởng ưu đãi thuế tại Hoa Kỳ gồm IRA truyền thống, Roth, SEP và SIMPLE)",
+        "batchFile": "finance_banking/batch_005_01.tsv"
+      },
+      {
+        "id": "6d3_sense:6df6994aa9fbe1b7",
+        "headword": "flipper",
+        "meaningVi": "nhà đầu cơ lướt sóng tài sản (người mua nhà đất hoặc tài sản rồi bán lại nhanh chóng để kiếm chênh lệch)",
+        "batchFile": "finance_banking/batch_005_01.tsv"
+      }
+    ],
+    "law": [
+      {
+        "id": "6d3_sense:6e749b2def893892",
+        "headword": "positivism",
+        "meaningVi": "chủ nghĩa thực chứng pháp lý (trường phái luật học tách biệt pháp luật do nhà làm luật ban hành khỏi các giá trị đạo đức)",
+        "batchFile": "law/batch_005_01.tsv"
+      },
+      {
+        "id": "6d3_sense:8cc36af520d475a8",
+        "headword": "leapfrog",
+        "meaningVi": "cho phép kháng cáo vượt cấp (chuyển hoặc chấp thuận kháng cáo vụ án thẳng lên tòa tối cao mà không qua cấp phúc thẩm trung gian)",
+        "batchFile": "law/batch_005_01.tsv"
+      },
+      {
+        "id": "6d3_sense:1d322267477aa3b8",
+        "headword": "invocation",
+        "meaningVi": "viện dẫn quyền pháp lý (hành vi viện dẫn hoặc yêu cầu áp dụng một quyền hợp pháp)",
+        "batchFile": "law/batch_005_01.tsv"
+      },
+      {
+        "id": "6d3_sense:9a305a451e3c69ab",
+        "headword": "pro-choice",
+        "meaningVi": "ủng hộ quyền tự quyết an tử (ủng hộ quyền hợp pháp của cá nhân được lựa chọn kết thúc cuộc sống bằng biện pháp trợ tử)",
+        "batchFile": "law/batch_005_01.tsv"
+      },
+      {
+        "id": "6d3_sense:fb46c1b3e233c683",
+        "headword": "mischief",
+        "meaningVi": "tội hủy hoại hoặc gây rối tài sản (tội danh hình sự tại nhiều hệ thống luật bao gồm hành vi cố ý làm hư hại tài sản người khác)",
+        "batchFile": "law/batch_005_01.tsv"
+      }
+    ]
+  },
+  "decision": "PASS_CONTINUE_AT_450",
+  "legacyHrrStyleCount": 42,
+  "batch004BaselineOnSameDomains": {
+    "batchSize": 300,
+    "rows": 900,
+    "mt": 886,
+    "hrr": 14,
+    "mtRate": 0.9844,
+    "hrrRate": 0.0156
+  }
+}

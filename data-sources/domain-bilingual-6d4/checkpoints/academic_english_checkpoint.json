@@ -1,26 +1,25 @@
 {
   "domainId": "academic_english",
-  "updatedAt": "2026-12-05T16:01:25Z",
-  "lastBatchCompleted": 18,
+  "updatedAt": "2026-12-06T10:01:16Z",
+  "batchSize": 450,
+  "lastBatchCompleted": 6,
   "entriesProcessed": 2471,
   "sensesProcessed": 2612,
   "statusCounts": {
-    "MODEL_TRANSLATED": 457,
-    "SOURCE_VERIFIED": 298,
-    "HUMAN_REVIEW_REQUIRED": 17,
-    "PENDING": 1840
+    "MODEL_TRANSLATED": 2270,
+    "SOURCE_VERIFIED": 297,
+    "HUMAN_REVIEW_REQUIRED": 45
   },
   "sourceCounts": {
-    "llm_context_translation": 309,
+    "llm_context_translation": 2150,
     "kaikki_vi_multiword_pos": 43,
     "upstream_6d2_6d3": 125,
-    "wikipedia_wikidata_verified": 98,
+    "wikipedia_wikidata_verified": 97,
     "core_definition_aligned_llm": 165,
     "core_definition_aligned_curated": 19,
-    "pending_translation": 1840,
     "kaikki_vi_domain_marker": 8,
     "skypedia_multiword_pos": 5
   },
-  "outputSha256": "9736a29fed652666c48795c3a794e6ad53d0d3cc91ae14ad1eca3d9dbacdd809",
+  "outputSha256": "15e0d7128530012c2d5a207e265bf1ff9c3b34b4642a4023dd0dbd2c9fc64295",
   "completed": true
 }

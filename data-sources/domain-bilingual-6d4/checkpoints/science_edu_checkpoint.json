@@ -1,7 +1,8 @@
 {
   "domainId": "science_edu",
-  "updatedAt": "2026-12-05T16:01:19Z",
-  "lastBatchCompleted": 4,
+  "updatedAt": "2026-12-06T10:01:11Z",
+  "batchSize": 450,
+  "lastBatchCompleted": 2,
   "entriesProcessed": 473,
   "sensesProcessed": 500,
   "statusCounts": {
