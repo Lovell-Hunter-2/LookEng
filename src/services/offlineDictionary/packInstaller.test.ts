@@ -369,19 +369,15 @@ test('1. Production packs-manifest.json validates against schema, canonical disk
   const manifest = parsePacksManifestJson(rawManifest);
 
   assert.equal(manifest.schemaVersion, 'lookeng-offline-packs-4b3b.v1');
-  assert.equal(manifest.datasetVersion, '6C.1.0-personal-slanglane');
+  assert.equal(manifest.datasetVersion, '6D6.1.0-public-domain-integrated');
+  assert.equal(manifest.packVersion, '6D6.1.0');
   assert.equal(manifest.activePayloadFormat, 'canonical_entry_jsonl_gz');
   assert.equal(manifest.license, 'CC BY-SA 4.0');
-  assert.equal(manifest.privatePersonalUsePromotion?.authorizedByOwner, true);
-  assert.equal(manifest.privatePersonalUsePromotion?.scope, 'private_personal_use_only');
-  assert.equal(manifest.privatePersonalUsePromotion?.publicRedistributionApproved, false);
-  assert.equal(manifest.privatePersonalUsePromotion?.upstreamHoldStatus, 'hold_unresolved_license');
-  assert.ok(manifest.attribution.privateUsePromotedHolds?.includes('skypediacode-en-vi'));
-  const skypediaSource = manifest.attribution.sources.find((s) => s.repo === 'skypediacode-en-vi');
-  assert.ok(skypediaSource);
-  assert.equal(skypediaSource.legalHoldStatus, 'hold_unresolved_license');
-  assert.equal(skypediaSource.privateUseOverride, true);
-  assert.equal(skypediaSource.publicRedistributionApproved, false);
+  assert.equal(manifest.privatePersonalUsePromotion, undefined);
+  assert.ok(manifest.attribution.excludedSources.includes('skypediacode-en-vi'));
+  assert.ok(manifest.attribution.excludedSources.includes('leipzig-glossing-rules'));
+  assert.equal(manifest.attribution.sources.some((s) => s.repo === 'skypediacode-en-vi'), false);
+  assert.equal(manifest.attribution.sources.some((s) => s.repo === 'leipzig-glossing-rules'), false);
 
   const packIds = manifest.packs.map((p) => p.packId);
   assert.deepEqual(packIds, [
@@ -413,13 +409,13 @@ test('1. Production packs-manifest.json validates against schema, canonical disk
     } else {
       assert.equal(pack.packId, 'full-offline-dictionary');
       assert.equal(pack.shards.length, 0);
-      assert.equal(pack.entryCount, 260151);
-      assert.equal(pack.senseCount, 498967);
-      assert.equal(pack.inflectionCount, 212661);
-      assert.equal(pack.shardCount, 362);
+      assert.equal(pack.entryCount, 214730);
+      assert.equal(pack.senseCount, 358074);
+      assert.equal(pack.inflectionCount, 223795);
+      assert.equal(pack.shardCount, 333);
     }
   }
-  assert.equal(uniqueBaseShards, 362);
+  assert.equal(uniqueBaseShards, 333);
   assert.equal(manifest.deferredCategories.length, 2);
 
   // Parser rejects duplicate shardId, cyclic dependency, and bad schemaVersion
@@ -442,8 +438,8 @@ test('2. Pack dependency resolution & deduplication across overlapping/composite
     'extended-multiword',
     'full-offline-dictionary',
   ]);
-  assert.equal(resolvedFull.uniqueShards.length, 362);
-  assert.equal(new Set(resolvedFull.uniqueShardIds).size, 362);
+  assert.equal(resolvedFull.uniqueShards.length, 333);
+  assert.equal(new Set(resolvedFull.uniqueShardIds).size, 333);
 
   // Install expressions-koreader (2 shards) + phrasal-verbs-open (7 shards) from real disk pack
   const storage = createInMemoryOfflineDictStorage();
@@ -490,8 +486,11 @@ test('3. Real packaged pack install enables offline headword, inflection, and fa
     isOnlineFn: () => online,
   });
 
-  // Startup triggers zero requests; installing phrasal-verbs-open fetches only packs-manifest + 7 shards
+  // Startup triggers zero requests; installing phrasal-verbs-open fetches only packs-manifest + its shards
   assert.equal(requestedUrls.length, 0);
+  const manifestRaw = JSON.parse(fs.readFileSync(PACKS_MANIFEST_PATH, 'utf8')) as PacksManifest;
+  const pvShardCount = manifestRaw.packs.find((p) => p.packId === 'phrasal-verbs-open')!.shardCount;
+
   const [res1, res2] = await Promise.all([
     engine.installOfflinePack('phrasal-verbs-open', {
       onProgress: (ev) => progressEvents.push(ev),
@@ -502,14 +501,14 @@ test('3. Real packaged pack install enables offline headword, inflection, and fa
   assert.equal(res1.ok, true);
   assert.equal(res2.ok, true);
   assert.equal(res1.status, 'installed');
-  assert.equal(res1.installedShardIds.length, 7);
-  // Concurrent install calls deduplicated to 1 manifest fetch + 7 shard fetches
-  assert.equal(requestedUrls.length, 8);
+  assert.equal(res1.installedShardIds.length, pvShardCount);
+  // Concurrent install calls deduplicated to 1 manifest fetch + pvShardCount shard fetches
+  assert.equal(requestedUrls.length, pvShardCount + 1);
   assert.ok(!requestedUrls.some((u) => u.includes('shard-manifest.json')));
 
   const lastProgress = progressEvents[progressEvents.length - 1];
   assert.equal(lastProgress?.status, 'installed');
-  assert.equal(lastProgress?.completedShards, 7);
+  assert.equal(lastProgress?.completedShards, pvShardCount);
   assert.equal(lastProgress?.downloadedBytes, res1.totalCompressedBytes);
 
   // Install expressions-koreader too

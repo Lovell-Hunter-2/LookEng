@@ -306,12 +306,10 @@ test('3-4. Real packaged shard-manifest.json parsing & shard URL resolution', ()
   const rawManifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
   const manifest = parseManifestJson(rawManifest);
 
-  assert.equal(manifest.datasetVersion, '6C.1.0-personal-slanglane');
-  assert.equal(manifest.ownerPrivateUseOverride?.authorizedByOwner, true);
-  assert.equal(manifest.ownerPrivateUseOverride?.scope, 'private_personal_use_only');
-  assert.equal(manifest.ownerPrivateUseOverride?.publicRedistributionApproved, false);
-  assert.equal(manifest.entryShards.length, 201);
-  assert.equal(manifest.inflectionShards.length, 129);
+  assert.equal(manifest.datasetVersion, '6D6.1.0-public-domain-integrated');
+  assert.equal(manifest.ownerPrivateUseOverride, undefined);
+  assert.equal(manifest.entryShards.length, 169);
+  assert.equal(manifest.inflectionShards.length, 134);
   assert.equal(manifest.shardingStrategy.workboxPrecache, false);
 
   const acornShard = resolveManifestShard(manifest.entryShards, 'acorn');
@@ -320,7 +318,7 @@ test('3-4. Real packaged shard-manifest.json parsing & shard URL resolution', ()
   const zebraShard = resolveManifestShard(manifest.entryShards, 'zebra');
 
   assert.equal(acornShard?.shardId, 'e-ac');
-  assert.equal(bushShard?.shardId, 'e-bul-by');
+  assert.equal(bushShard?.shardId, 'e-bu-bz');
   assert.equal(symbolShard?.shardId, 'e-other');
   assert.equal(zebraShard?.shardId, 'e-z');
 
@@ -916,7 +914,7 @@ test('21. Query normalization, HTTP 500 error, AbortError, and recordCount misma
   assert.equal(mismatchRes.status, 'corrupted');
 });
 
-test('23. Phase 4D-2 promoted shards resolve SkyPedia-enriched Clean Core and SkyPedia-only entries offline and enrich online with provenance', async () => {
+test('23. Phase 6D.6 public shards resolve Core+OEWN entries without SkyPedia provenance and exclude SkyPedia-only entries', async () => {
   const storage = createInMemoryOfflineDictStorage();
   const { fetchFn } = createDiskPackFetch(DICT_PACK_DIR);
   let online = true;
@@ -930,7 +928,7 @@ test('23. Phase 4D-2 promoted shards resolve SkyPedia-enriched Clean Core and Sk
   const installed = await engine.ensureShardInstalled('e-ac');
   assert.equal(installed.ok, true);
 
-  // Switch offline -> verify Clean Core + SkyPedia enriched entry ("acacia")
+  // Switch offline -> verify Clean Core + OEWN entry ("acacia") without held SkyPedia provenance
   online = false;
   const acaciaOffline = await lookupDictionaryWithOfflineFallback('acacia', 'vi', {
     isOnlineFn: () => false,
@@ -942,35 +940,24 @@ test('23. Phase 4D-2 promoted shards resolve SkyPedia-enriched Clean Core and Sk
   assert.ok(acaciaOffline.viData);
   assert.ok(acaciaOffline.viData.senses.length >= 2);
   assert.equal(acaciaOffline.viData.senses[0].isSupplemental, undefined);
-  assert.equal(acaciaOffline.viData.senses.some((s) => s.isSupplemental === true), true);
-  assert.ok(
+  assert.equal(
     acaciaOffline.viData.senses.some((s) =>
       s.provenance?.some(
-        (p) =>
-          p.sourceRepo === 'skypediacode-en-vi' &&
-          p.legalHoldStatus === 'hold_unresolved_license' &&
-          p.ownerPrivateUseOverride === true
+        (p) => p.sourceRepo === 'skypediacode-en-vi' || p.sourceRepo === 'leipzig-glossing-rules'
       )
-    )
+    ),
+    false
   );
 
-  // Verify SkyPedia-only entry ("academese") resolves offline with IPA, example, and disclosure
+  // Verify SkyPedia-only entry ("academese") is cleanly excluded from public packs
   const academeseOffline = await lookupDictionaryWithOfflineFallback('academese', 'vi', {
     isOnlineFn: () => false,
     offlineEngine: engine,
     preferences: { autoDownloadWhenOnline: false, maxCacheBytes: null },
   });
-  assert.equal(academeseOffline.ok, true);
-  assert.equal(academeseOffline.sourceLayer, 'offline_dictionary');
-  assert.ok(academeseOffline.viData);
-  assert.equal(academeseOffline.viData.senses[0]?.meaningVi, 'Phong cách hàn lâm viện.');
-  assert.equal(academeseOffline.viData.senses[0]?.examples[0]?.en, 'The essay used too much academese.');
-  assert.ok(academeseOffline.enData?.entries[0]?.pronunciations.uk.ipa);
-  assert.ok(
-    academeseOffline.viData.sources.some((s) => s.name.includes('SkyPedia EN–VI'))
-  );
+  assert.equal(academeseOffline.ok, false);
 
-  // Verify online enrichment adds SkyPedia supplemental sense onto primary online result without overwriting
+  // Verify online enrichment adds public supplemental sense onto primary online result without overwriting
   online = true;
   const enrichedOnline = await lookupDictionaryWithOfflineFallback('acacia', 'vi', {
     isOnlineFn: () => true,

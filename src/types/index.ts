@@ -35,6 +35,26 @@ export interface SemanticRelations {
   related?: string[];
 }
 
+export type TranslationStatus =
+  | 'SOURCE_VERIFIED'
+  | 'MODEL_TRANSLATED'
+  | 'HUMAN_REVIEW_REQUIRED'
+  | 'PENDING';
+
+export interface DomainMetaSummary {
+  domainId: string;
+  domainLabelEn?: string;
+  domainLabelVi?: string;
+  subdomain?: string | null;
+  subdomainLabelEn?: string | null;
+  subdomainLabelVi?: string | null;
+  entryKind?: string | null;
+  licenseTier?: string | null;
+  abbreviationFor?: string | null;
+  sourceReliability?: string | null;
+  notationOrFormula?: string | null;
+}
+
 export interface EnExample {
   en: string;
   vi: string | null;
@@ -48,6 +68,9 @@ export interface EnSense {
   labels: string[];
   semanticRelations?: SemanticRelations;
   isSupplemental?: boolean;
+  domainMeta?: DomainMetaSummary;
+  translationStatus?: TranslationStatus;
+  reviewReasons?: string[];
   provenance?: SenseSourceProvenance[];
 }
 
@@ -84,6 +107,9 @@ export interface ViSense {
   semanticRelations?: SemanticRelations;
   labels?: string[];
   isSupplemental?: boolean;
+  domainMeta?: DomainMetaSummary;
+  translationStatus?: TranslationStatus;
+  reviewReasons?: string[];
   provenance?: SenseSourceProvenance[];
 }
 

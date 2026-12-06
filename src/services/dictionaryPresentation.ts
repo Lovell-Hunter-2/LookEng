@@ -1,10 +1,12 @@
 import type {
+  DomainMetaSummary,
   EnEntry,
   EnExample,
   EnLookupResponse,
   EnSense,
   SemanticRelations,
   SenseSourceProvenance,
+  TranslationStatus,
   ViExample,
   ViLookupResponse,
   ViSense,
@@ -43,6 +45,9 @@ export interface DisplayViSense {
   semanticRelations?: SemanticRelations;
   labels: string[];
   isSupplemental?: boolean;
+  domainMeta?: DomainMetaSummary;
+  translationStatus?: TranslationStatus;
+  reviewReasons?: string[];
   provenance?: SenseSourceProvenance[];
 }
 
@@ -70,6 +75,9 @@ export interface DisplayEnSense {
   semanticRelations?: SemanticRelations;
   labels: string[];
   isSupplemental?: boolean;
+  domainMeta?: DomainMetaSummary;
+  translationStatus?: TranslationStatus;
+  reviewReasons?: string[];
   provenance?: SenseSourceProvenance[];
 }
 
@@ -416,6 +424,9 @@ function cleanViSense(sense: ViSense & { labels?: string[] }): {
       ...(semanticRelations ? { semanticRelations } : {}),
       labels,
       ...(sense.isSupplemental ? { isSupplemental: true } : {}),
+      ...(sense.domainMeta ? { domainMeta: sense.domainMeta } : {}),
+      ...(sense.translationStatus ? { translationStatus: sense.translationStatus } : {}),
+      ...(sense.reviewReasons?.length ? { reviewReasons: [...sense.reviewReasons] } : {}),
       ...(sense.provenance && sense.provenance.length > 0
         ? { provenance: deduplicateProvenanceList(sense.provenance) }
         : {}),
@@ -577,6 +588,9 @@ function cleanEnSense(sense: EnSense): DisplayEnSense | null {
     ...(semanticRelations ? { semanticRelations } : {}),
     labels: deduplicateStringsCaseInsensitive(sense.labels || []),
     ...(sense.isSupplemental ? { isSupplemental: true } : {}),
+    ...(sense.domainMeta ? { domainMeta: sense.domainMeta } : {}),
+    ...(sense.translationStatus ? { translationStatus: sense.translationStatus } : {}),
+    ...(sense.reviewReasons?.length ? { reviewReasons: [...sense.reviewReasons] } : {}),
     ...(sense.provenance && sense.provenance.length > 0
       ? { provenance: deduplicateProvenanceList(sense.provenance) }
       : {}),

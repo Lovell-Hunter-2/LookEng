@@ -121,7 +121,7 @@ test('1. SlangLane raw snapshot, CC BY 4.0 attribution, audit report, and 6C pro
   assert.equal(promoReport.promotedTotals.inflectionsTotal, 212661);
 });
 
-test('2. Promoted public/dict-pack manifests declare 6C.1.0-personal-slanglane, SlangLane CC BY 4.0, and TraTuDB isolation', () => {
+test('2. Promoted public/dict-pack manifests declare 6D6.1.0-public-domain-integrated, SlangLane CC BY 4.0, and TraTuDB isolation', () => {
   const shardManifest = parseManifestJson(
     JSON.parse(fs.readFileSync(path.join(DICT_PACK_DIR, 'shard-manifest.json'), 'utf8'))
   );
@@ -129,9 +129,9 @@ test('2. Promoted public/dict-pack manifests declare 6C.1.0-personal-slanglane, 
     JSON.parse(fs.readFileSync(path.join(DICT_PACK_DIR, 'packs-manifest.json'), 'utf8'))
   );
 
-  assert.equal(shardManifest.datasetVersion, '6C.1.0-personal-slanglane');
-  assert.equal(packsManifest.datasetVersion, '6C.1.0-personal-slanglane');
-  assert.equal(packsManifest.packVersion, '6C.1.0');
+  assert.equal(shardManifest.datasetVersion, '6D6.1.0-public-domain-integrated');
+  assert.equal(packsManifest.datasetVersion, '6D6.1.0-public-domain-integrated');
+  assert.equal(packsManifest.packVersion, '6D6.1.0');
   assert.ok(
     packsManifest.attribution.sources.some(
       (s) =>

@@ -23,7 +23,8 @@ import type {
 
 export type SourceEligibilityStatus =
   | 'eligible_production'
-  | 'hold_unresolved_license';
+  | 'hold_unresolved_license'
+  | 'excluded_prohibited_hold';
 
 export interface SourceEligibilityRecord {
   sourceId: string;
@@ -35,6 +36,116 @@ export interface SourceEligibilityRecord {
   attributionRequired: boolean;
   shareAlikeRequired: boolean;
 }
+
+const DOMAIN_ELIGIBLE_SOURCE_SPECS: ReadonlyArray<{
+  sourceId: string;
+  repository: string;
+  declaredLicense: string;
+  datasetVersion?: string;
+  shareAlikeRequired?: boolean;
+}> = [
+  { sourceId: 'cftc-glossary', repository: 'cftc.gov/Glossary', declaredLicense: 'US Government Public Domain' },
+  { sourceId: 'cncf-glossary', repository: 'glossary.cncf.io', declaredLicense: 'CC BY 4.0' },
+  { sourceId: 'cncf-glossary-vi', repository: 'glossary.cncf.io/vi', declaredLicense: 'CC BY 4.0' },
+  { sourceId: 'codata-casrai-rdm', repository: 'github.com/CODATA/casrai-rdm', declaredLicense: 'CC BY 4.0 / CC0 1.0' },
+  { sourceId: 'eurovoc-econ-biz-fin', repository: 'eurovoc.europa.eu', declaredLicense: 'CC BY 4.0' },
+  { sourceId: 'eurovoc-media-academic', repository: 'eurovoc.europa.eu', declaredLicense: 'CC BY 4.0' },
+  { sourceId: 'eurovoc-mkt-law', repository: 'eurovoc.europa.eu', declaredLicense: 'CC BY 4.0' },
+  { sourceId: 'google-ml-glossary', repository: 'developers.google.com/machine-learning/glossary', declaredLicense: 'CC BY 4.0' },
+  { sourceId: 'iupac-goldbook-skos', repository: 'goldbook.iupac.org', declaredLicense: 'CC BY-SA 4.0', shareAlikeRequired: true },
+  { sourceId: 'kaikki-en-academic', repository: 'kaikki.org/dictionary/English', declaredLicense: 'CC BY-SA 4.0', shareAlikeRequired: true },
+  { sourceId: 'kaikki-en-business-econ', repository: 'kaikki.org/dictionary/English', declaredLicense: 'CC BY-SA 4.0', shareAlikeRequired: true },
+  { sourceId: 'kaikki-en-finance-banking', repository: 'kaikki.org/dictionary/English', declaredLicense: 'CC BY-SA 4.0', shareAlikeRequired: true },
+  { sourceId: 'kaikki-en-journalism-media', repository: 'kaikki.org/dictionary/English', declaredLicense: 'CC BY-SA 4.0', shareAlikeRequired: true },
+  { sourceId: 'kaikki-en-law', repository: 'kaikki.org/dictionary/English', declaredLicense: 'CC BY-SA 4.0', shareAlikeRequired: true },
+  { sourceId: 'kaikki-en-linguistics', repository: 'kaikki.org/dictionary/English', declaredLicense: 'CC BY-SA 4.0', shareAlikeRequired: true },
+  { sourceId: 'kaikki-en-literature', repository: 'kaikki.org/dictionary/English', declaredLicense: 'CC BY-SA 4.0', shareAlikeRequired: true },
+  { sourceId: 'kaikki-en-marketing-ecom', repository: 'kaikki.org/dictionary/English', declaredLicense: 'CC BY-SA 4.0', shareAlikeRequired: true },
+  { sourceId: 'kaikki-en-science-edu', repository: 'kaikki.org/dictionary/English', declaredLicense: 'CC BY-SA 4.0', shareAlikeRequired: true },
+  { sourceId: 'kaikki-en-tech-it', repository: 'kaikki.org/dictionary/English', declaredLicense: 'CC BY-SA 4.0', shareAlikeRequired: true },
+  { sourceId: 'kaikki-vi-wiktionary', repository: 'kaikki.org/dictionary/Vietnamese', declaredLicense: 'CC BY-SA 4.0', shareAlikeRequired: true },
+  { sourceId: 'kubernetes-glossary-vi', repository: 'kubernetes.io/vi/docs/reference/glossary', declaredLicense: 'CC BY 4.0' },
+  { sourceId: 'lookeng-6d4-context-llm', repository: 'lookeng.local/domain-bilingual-6d4', declaredLicense: 'CC BY-SA 4.0', shareAlikeRequired: true },
+  { sourceId: 'mdn-web-docs-glossary', repository: 'developer.mozilla.org/en-US/docs/Glossary', declaredLicense: 'CC BY-SA 2.5', shareAlikeRequired: true },
+  { sourceId: 'nist-csrc-glossary', repository: 'csrc.nist.gov/glossary', declaredLicense: 'Public Domain (U.S. Government / NIST)' },
+  { sourceId: 'oewn-2025-domain-filtered', repository: 'en-word.net', declaredLicense: 'CC BY 4.0' },
+  { sourceId: 'oewn-2025-journalism-media', repository: 'en-word.net', declaredLicense: 'CC BY 4.0' },
+  { sourceId: 'oewn-2025-linguistics', repository: 'en-word.net', declaredLicense: 'CC BY 4.0' },
+  { sourceId: 'oewn-2025-literary-terms', repository: 'en-word.net', declaredLicense: 'CC BY 4.0' },
+  { sourceId: 'oewn-2025-literary-vocab', repository: 'en-word.net', declaredLicense: 'CC BY 4.0' },
+  { sourceId: 'oewn-academic-awl-filtered', repository: 'en-word.net', declaredLicense: 'CC BY 4.0' },
+  { sourceId: 'schema-org-marketing', repository: 'schema.org', declaredLicense: 'CC BY-SA 3.0', shareAlikeRequired: true },
+  { sourceId: 'schema-org-media', repository: 'schema.org', declaredLicense: 'CC BY-SA 3.0', shareAlikeRequired: true },
+  { sourceId: 'sec-investor-glossary', repository: 'investor.gov/glossary', declaredLicense: 'US Government Public Domain' },
+  { sourceId: 'uscourts-glossary', repository: 'uscourts.gov/glossary', declaredLicense: 'US Government Public Domain' },
+  { sourceId: 'wikipedia-wikidata-en-vi', repository: 'wikidata.org / wikipedia.org', declaredLicense: 'CC0 1.0 / CC BY-SA 4.0' },
+  { sourceId: 'wiktionary-wikipedia-business', repository: 'en.wiktionary.org / en.wikipedia.org', declaredLicense: 'CC BY-SA 4.0', shareAlikeRequired: true },
+  { sourceId: 'wiktionary-wikipedia-ling-lit', repository: 'en.wiktionary.org / en.wikipedia.org', declaredLicense: 'CC BY-SA 4.0', shareAlikeRequired: true },
+  { sourceId: 'wiktionary-wikipedia-marketing', repository: 'en.wiktionary.org / en.wikipedia.org', declaredLicense: 'CC BY-SA 4.0', shareAlikeRequired: true },
+  { sourceId: 'wiktionary-wikipedia-media-acad', repository: 'en.wiktionary.org / en.wikipedia.org', declaredLicense: 'CC BY-SA 4.0', shareAlikeRequired: true },
+];
+
+const EXCLUDED_PROHIBITED_SOURCE_SPECS: ReadonlyArray<{
+  sourceId: string;
+  repository: string;
+  declaredLicense: string;
+  reason: string;
+}> = [
+  {
+    sourceId: 'microsoft',
+    repository: 'github.com/microsoft/Localization',
+    declaredLicense: 'CONDITIONAL (Excluded)',
+    reason: 'Phase 6D.2/6D.3 CONDITIONAL source excluded from Core integration.',
+  },
+  {
+    sourceId: 'microsoft-terminology',
+    repository: 'github.com/microsoft/Localization',
+    declaredLicense: 'CONDITIONAL (Excluded)',
+    reason: 'Phase 6D.2/6D.3 CONDITIONAL source excluded from Core integration.',
+  },
+  {
+    sourceId: 'microsoft-terminology-pilot-ref',
+    repository: 'github.com/microsoft/Localization',
+    declaredLicense: 'CONDITIONAL (Excluded)',
+    reason: 'Phase 6D.2/6D.3 CONDITIONAL source excluded from Core integration.',
+  },
+  {
+    sourceId: 'sil-glossary',
+    repository: 'glossary.sil.org',
+    declaredLicense: 'All Rights Reserved (HOLD)',
+    reason: 'Phase 6D.3 HOLD source prohibited from Core integration.',
+  },
+  {
+    sourceId: 'silva-rhetoricae',
+    repository: 'rhetoric.byu.edu',
+    declaredLicense: 'All Rights Reserved (HOLD)',
+    reason: 'Phase 6D.3 HOLD source prohibited from Core integration.',
+  },
+  {
+    sourceId: 'news-manual',
+    repository: 'thenewsmanual.net',
+    declaredLicense: 'Copyright / HOLD',
+    reason: 'Phase 6D.3 HOLD source prohibited from Core integration.',
+  },
+  {
+    sourceId: 'wipo-pearl',
+    repository: 'wipo.int/wipopearl',
+    declaredLicense: 'CONDITIONAL (Excluded)',
+    reason: 'Phase 6D.3 CONDITIONAL source prohibited from Core integration.',
+  },
+  {
+    sourceId: 'fasb-ifrs-taxonomy',
+    repository: 'fasb.org / ifrs.org',
+    declaredLicense: 'HOLD (Proprietary Copyright)',
+    reason: 'Phase 6D.3 HOLD source prohibited from Core integration.',
+  },
+  {
+    sourceId: 'oecd-glossary',
+    repository: 'stats.oecd.org/glossary',
+    declaredLicense: 'CONDITIONAL_UNAVAILABLE (Excluded)',
+    reason: 'Phase 6D.3 CONDITIONAL source excluded from Core integration.',
+  },
+];
 
 export const SOURCE_ELIGIBILITY_REGISTRY: Record<string, SourceEligibilityRecord> = {
   'thichhoc-dict': {
@@ -101,6 +212,48 @@ export const SOURCE_ELIGIBILITY_REGISTRY: Record<string, SourceEligibilityRecord
     attributionRequired: true,
     shareAlikeRequired: false,
   },
+  'leipzig-glossing-rules': {
+    sourceId: 'leipzig-glossing-rules',
+    repository: 'eva.mpg.de/lingua/resources/glossing-rules',
+    datasetVersion: 'phase6d3-2026',
+    declaredLicense: 'Open Academic Standard (Max Planck EVA · Unverified Redistribution)',
+    status: 'hold_unresolved_license',
+    blockingReasons: [
+      'Raw document at eva.mpg.de/lingua/resources/glossing-rules contains no explicit Creative Commons, SPDX, or public redistribution grant.',
+    ],
+    attributionRequired: true,
+    shareAlikeRequired: false,
+  },
+  ...Object.fromEntries(
+    DOMAIN_ELIGIBLE_SOURCE_SPECS.map((spec) => [
+      spec.sourceId,
+      {
+        sourceId: spec.sourceId,
+        repository: spec.repository,
+        datasetVersion: spec.datasetVersion ?? 'phase6d4-2026',
+        declaredLicense: spec.declaredLicense,
+        status: 'eligible_production' as const,
+        blockingReasons: [],
+        attributionRequired: true,
+        shareAlikeRequired: Boolean(spec.shareAlikeRequired),
+      },
+    ])
+  ),
+  ...Object.fromEntries(
+    EXCLUDED_PROHIBITED_SOURCE_SPECS.map((spec) => [
+      spec.sourceId,
+      {
+        sourceId: spec.sourceId,
+        repository: spec.repository,
+        datasetVersion: 'excluded',
+        declaredLicense: spec.declaredLicense,
+        status: 'excluded_prohibited_hold' as const,
+        blockingReasons: [spec.reason],
+        attributionRequired: true,
+        shareAlikeRequired: false,
+      },
+    ])
+  ),
 };
 
 export const PRIVATE_USE_PROMOTION_POLICY = {
@@ -241,13 +394,28 @@ export function isSourceEligibleForMode(
     allowPrivateUsePromotedSources?: boolean;
   }
 ): boolean {
-  const record = SOURCE_ELIGIBILITY_REGISTRY[sourceIdOrRepo];
+  const lowered = sourceIdOrRepo.trim().toLowerCase();
+  const record = SOURCE_ELIGIBILITY_REGISTRY[sourceIdOrRepo] ?? SOURCE_ELIGIBILITY_REGISTRY[lowered];
   if (!record) {
+    if (
+      lowered.includes('microsoft') ||
+      lowered.includes('sil-glossary') ||
+      lowered.includes('silva-rhetoricae') ||
+      lowered.includes('news-manual') ||
+      lowered.includes('wipo-pearl') ||
+      lowered.includes('fasb-ifrs') ||
+      lowered.includes('oecd-glossary')
+    ) {
+      return false;
+    }
     // Unknown external/online sources (e.g. online APIs, local curated expressions) pass unless explicitly on hold
     return true;
   }
   if (record.status === 'eligible_production') {
     return true;
+  }
+  if (record.status === 'excluded_prohibited_hold') {
+    return false;
   }
   if (mode === 'production' && options?.allowPrivateUsePromotedSources) {
     return true;
@@ -627,6 +795,9 @@ export function mergeViLookupWithLocalData(
       ...(newAnts.length > 0 ? { antonyms: newAnts } : {}),
       ...(newRel ? { semanticRelations: newRel } : {}),
       ...(newLabels.length > 0 ? { labels: newLabels } : {}),
+      ...(sec.domainMeta ? { domainMeta: sec.domainMeta } : {}),
+      ...(sec.translationStatus ? { translationStatus: sec.translationStatus } : {}),
+      ...(sec.reviewReasons?.length ? { reviewReasons: [...sec.reviewReasons] } : {}),
       isSupplemental: true,
       provenance: secProvenance,
     };
@@ -872,6 +1043,9 @@ export function mergeEnLookupWithLocalData(
         ...(newAnts.length > 0 ? { antonyms: newAnts } : {}),
         ...(newRel ? { semanticRelations: newRel } : {}),
         labels: mergeUniqueStrings(secSense.labels, [], 4),
+        ...(secSense.domainMeta ? { domainMeta: secSense.domainMeta } : {}),
+        ...(secSense.translationStatus ? { translationStatus: secSense.translationStatus } : {}),
+        ...(secSense.reviewReasons?.length ? { reviewReasons: [...secSense.reviewReasons] } : {}),
         isSupplemental: true,
         provenance: secProv,
       };

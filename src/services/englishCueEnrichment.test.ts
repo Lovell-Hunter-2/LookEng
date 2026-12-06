@@ -179,20 +179,21 @@ test('5. Headword collocations, confused word pairs/tips, and verb forms enrich 
   assert.equal(wroteEnrich?.verbForms?.verb, 'write');
 });
 
-test('6. Promoted offline dictionary pack includes EnglishCue CC BY 4.0 and preserves SkyPedia override', async () => {
+test('6. Public offline dictionary pack includes EnglishCue CC BY 4.0 and excludes held sources', async () => {
   const manifestPath = path.join(DICT_PACK_DIR, 'packs-manifest.json');
   const rawManifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
   const manifest = parsePacksManifestJson(rawManifest);
 
-  assert.equal(manifest.datasetVersion, '6C.1.0-personal-slanglane');
+  assert.equal(manifest.datasetVersion, '6D6.1.0-public-domain-integrated');
   assert.ok(
     manifest.attribution.sources.some(
       (s) => s.repo === 'englishcue' && s.url === 'https://englishcue.app/datasets'
     ),
     'packs-manifest.json must include EnglishCue CC BY 4.0 attribution'
   );
-  assert.ok(manifest.attribution.privateUsePromotedHolds?.includes('skypediacode-en-vi'));
-  assert.equal(manifest.privatePersonalUsePromotion?.publicRedistributionApproved, false);
+  assert.equal(manifest.privatePersonalUsePromotion, undefined);
+  assert.ok(manifest.attribution.excludedSources.includes('skypediacode-en-vi'));
+  assert.ok(manifest.attribution.excludedSources.includes('leipzig-glossing-rules'));
 
   const storage = createInMemoryOfflineDictStorage();
   let online = true;

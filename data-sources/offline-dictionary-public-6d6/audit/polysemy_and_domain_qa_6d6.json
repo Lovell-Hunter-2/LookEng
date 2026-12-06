@@ -1,0 +1,79 @@
+{
+  "equity": {
+    "entriesCount": 1,
+    "sensesCount": 8,
+    "corePrimarySenses": 4,
+    "domainSenses": 4,
+    "firstEntryFirstSenseIsNonDomainCore": true
+  },
+  "bond": {
+    "entriesCount": 3,
+    "sensesCount": 21,
+    "corePrimarySenses": 18,
+    "domainSenses": 3,
+    "firstEntryFirstSenseIsNonDomainCore": true
+  },
+  "token": {
+    "entriesCount": 2,
+    "sensesCount": 22,
+    "corePrimarySenses": 9,
+    "domainSenses": 13,
+    "firstEntryFirstSenseIsNonDomainCore": true
+  },
+  "model": {
+    "entriesCount": 3,
+    "sensesCount": 26,
+    "corePrimarySenses": 20,
+    "domainSenses": 6,
+    "firstEntryFirstSenseIsNonDomainCore": true
+  },
+  "instrument": {
+    "entriesCount": 2,
+    "sensesCount": 21,
+    "corePrimarySenses": 16,
+    "domainSenses": 5,
+    "firstEntryFirstSenseIsNonDomainCore": true
+  },
+  "container": {
+    "entriesCount": 1,
+    "sensesCount": 7,
+    "corePrimarySenses": 3,
+    "domainSenses": 4,
+    "firstEntryFirstSenseIsNonDomainCore": true
+  },
+  "algorithm": {
+    "entriesCount": 1,
+    "sensesCount": 7,
+    "corePrimarySenses": 3,
+    "domainSenses": 4,
+    "firstEntryFirstSenseIsNonDomainCore": true
+  },
+  "syntax": {
+    "entriesCount": 1,
+    "sensesCount": 9,
+    "corePrimarySenses": 5,
+    "domainSenses": 4,
+    "firstEntryFirstSenseIsNonDomainCore": true
+  },
+  "margin": {
+    "entriesCount": 2,
+    "sensesCount": 16,
+    "corePrimarySenses": 9,
+    "domainSenses": 7,
+    "firstEntryFirstSenseIsNonDomainCore": true
+  },
+  "class": {
+    "entriesCount": 2,
+    "sensesCount": 24,
+    "corePrimarySenses": 18,
+    "domainSenses": 6,
+    "firstEntryFirstSenseIsNonDomainCore": true
+  },
+  "thread": {
+    "entriesCount": 2,
+    "sensesCount": 14,
+    "corePrimarySenses": 12,
+    "domainSenses": 2,
+    "firstEntryFirstSenseIsNonDomainCore": true
+  }
+}

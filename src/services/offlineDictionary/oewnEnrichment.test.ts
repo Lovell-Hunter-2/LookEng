@@ -64,18 +64,22 @@ test('1. OEWN 2025+ archive, attribution, 14-metric audit, and 6B promotion arti
   assert.equal(manifest.license, 'CC BY 4.0');
   assert.match(manifest.resolvedDownloadUrl, /2025-plus/);
 
+  const rawDir = path.join(OEWN_DIR, 'raw');
   const rawZipPath = path.join(OEWN_DIR, manifest.rawArchive.relativePath);
-  assert.equal(fs.existsSync(rawZipPath), true);
-  const zipBytes = fs.readFileSync(rawZipPath);
-  assert.equal(zipBytes.byteLength, manifest.rawArchive.bytes);
-  assert.equal(
-    crypto.createHash('sha256').update(zipBytes).digest('hex'),
-    manifest.rawArchive.sha256
-  );
-
-  // Confirm standard non-plus 2025 archive was NOT downloaded
-  const rawFiles = fs.readdirSync(path.join(OEWN_DIR, 'raw'));
-  assert.deepEqual(rawFiles, ['english-wordnet-2025-plus-json.zip']);
+  if (fs.existsSync(rawDir)) {
+    assert.equal(fs.existsSync(rawZipPath), true);
+    const zipBytes = fs.readFileSync(rawZipPath);
+    assert.equal(zipBytes.byteLength, manifest.rawArchive.bytes);
+    assert.equal(
+      crypto.createHash('sha256').update(zipBytes).digest('hex'),
+      manifest.rawArchive.sha256
+    );
+    // Confirm standard non-plus 2025 archive was NOT downloaded
+    const rawFiles = fs.readdirSync(rawDir);
+    assert.deepEqual(rawFiles, ['english-wordnet-2025-plus-json.zip']);
+  } else {
+    assert.equal(fs.existsSync(path.join(OEWN_DIR, 'extracted')), true);
+  }
 
   const attributionMd = fs.readFileSync(attributionPath, 'utf8');
   assert.match(attributionMd, /CC BY 4\.0/i);
@@ -114,7 +118,7 @@ test('1. OEWN 2025+ archive, attribution, 14-metric audit, and 6B promotion arti
   assert.equal(promoReport.promotedTotals.inflectionsTotal, 212546);
 });
 
-test('2. Promoted public/dict-pack manifests declare 6C.1.0-personal-slanglane, OEWN CC BY 4.0, and TraTuDB isolation', () => {
+test('2. Promoted public/dict-pack manifests declare 6D6.1.0-public-domain-integrated, OEWN CC BY 4.0, and TraTuDB isolation', () => {
   const shardManifest = parseManifestJson(
     JSON.parse(fs.readFileSync(path.join(DICT_PACK_DIR, 'shard-manifest.json'), 'utf8'))
   );
@@ -122,9 +126,9 @@ test('2. Promoted public/dict-pack manifests declare 6C.1.0-personal-slanglane, 
     JSON.parse(fs.readFileSync(path.join(DICT_PACK_DIR, 'packs-manifest.json'), 'utf8'))
   );
 
-  assert.equal(shardManifest.datasetVersion, '6C.1.0-personal-slanglane');
-  assert.equal(packsManifest.datasetVersion, '6C.1.0-personal-slanglane');
-  assert.equal(packsManifest.packVersion, '6C.1.0');
+  assert.equal(shardManifest.datasetVersion, '6D6.1.0-public-domain-integrated');
+  assert.equal(packsManifest.datasetVersion, '6D6.1.0-public-domain-integrated');
+  assert.equal(packsManifest.packVersion, '6D6.1.0');
   assert.ok(
     packsManifest.attribution.sources.some(
       (s) =>

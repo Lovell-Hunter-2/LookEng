@@ -23,13 +23,15 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 SOURCE_DIRS = {
+    "public-6d6": ROOT / "data-sources" / "offline-dictionary-public-6d6" / "packages",
+    "personal-6d5": ROOT / "data-sources" / "offline-dictionary-personal-6d5" / "packages",
     "personal-6c": ROOT / "data-sources" / "offline-dictionary-personal-6c" / "packages",
     "personal-6b": ROOT / "data-sources" / "offline-dictionary-personal-6b" / "packages",
     "personal-6a": ROOT / "data-sources" / "offline-dictionary-personal-6a" / "packages",
     "personal-4d2": ROOT / "data-sources" / "offline-dictionary-personal-4d2" / "packages",
     "clean-core": ROOT / "data-sources" / "offline-dictionary-core" / "packages",
 }
-SRC_PKG_DIR = SOURCE_DIRS["personal-6c"]
+SRC_PKG_DIR = SOURCE_DIRS["public-6d6"]
 DEST_PACK_DIR = ROOT / "public" / "dict-pack"
 
 
@@ -126,8 +128,8 @@ if __name__ == "__main__":
     parser.add_argument(
         "--source",
         choices=sorted(SOURCE_DIRS.keys()),
-        default="personal-6c",
-        help="Dataset package directory to sync (default: personal-6c).",
+        default="public-6d6",
+        help="Dataset package directory to sync (default: public-6d6).",
     )
     args = parser.parse_args()
     try:

@@ -914,30 +914,35 @@ test('11. Online pack enrichment does not pollute TraTuDB personal cache', async
   assert.equal(traTuDb.tables.some((t) => t.name === 'entries'), false);
 });
 
-test('12. App initialization makes 0 dictionary pack fetch requests and retains private-use hold boundary', () => {
+test('12. App initialization makes 0 dictionary pack fetch requests and public packs exclude unverified/private-use sources', () => {
   const appSrc = fs.readFileSync(path.resolve('src/App.tsx'), 'utf8');
   const codecSrc = fs.readFileSync(path.resolve('src/services/offlineDictionary/codec.ts'), 'utf8');
   const packsManifest = JSON.parse(
     fs.readFileSync(path.resolve('public/dict-pack/packs-manifest.json'), 'utf8')
   ) as {
-    privatePersonalUsePromotion?: {
-      authorizedByOwner?: boolean;
-      scope?: string;
-      publicRedistributionApproved?: boolean;
-      upstreamHoldStatus?: string;
+    datasetVersion?: string;
+    privatePersonalUsePromotion?: unknown;
+    attribution?: {
+      excludedSources?: string[];
+      sources?: Array<{ repo: string }>;
     };
-    attribution?: { privateUsePromotedHolds?: string[] };
   };
 
   // App boot never triggers eager pack download
   assert.equal(appSrc.includes('installOfflinePack'), false);
   assert.equal(appSrc.includes('ensureShardInstalled'), false);
-  // codec enforces ownerPrivateUseOverride on skypediacode-en-vi, and manifest retains hold + private-use boundary
+  // codec enforces hold boundary on skypediacode-en-vi & leipzig-glossing-rules, and public manifest excludes both
   assert.equal(codecSrc.includes('skypediacode'), true);
+  assert.equal(codecSrc.includes('leipzig-glossing-rules'), true);
   assert.equal(codecSrc.includes('hasValidOwnerPrivateUseOverride'), true);
-  assert.ok(packsManifest.attribution?.privateUsePromotedHolds?.includes('skypediacode-en-vi'));
-  assert.equal(packsManifest.privatePersonalUsePromotion?.authorizedByOwner, true);
-  assert.equal(packsManifest.privatePersonalUsePromotion?.scope, 'private_personal_use_only');
-  assert.equal(packsManifest.privatePersonalUsePromotion?.publicRedistributionApproved, false);
-  assert.equal(packsManifest.privatePersonalUsePromotion?.upstreamHoldStatus, 'hold_unresolved_license');
+  assert.equal(packsManifest.datasetVersion, '6D6.1.0-public-domain-integrated');
+  assert.equal(packsManifest.privatePersonalUsePromotion, undefined);
+  assert.ok(packsManifest.attribution?.excludedSources?.includes('skypediacode-en-vi'));
+  assert.ok(packsManifest.attribution?.excludedSources?.includes('leipzig-glossing-rules'));
+  assert.equal(
+    packsManifest.attribution?.sources?.some(
+      (s) => s.repo === 'skypediacode-en-vi' || s.repo === 'leipzig-glossing-rules'
+    ),
+    false
+  );
 });

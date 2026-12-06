@@ -1,3 +1,4 @@
+import { SOURCE_ELIGIBILITY_REGISTRY } from './multiSourceMerge';
 import type {
   DeferredPackCategory,
   OfflinePackDefinition,
@@ -249,14 +250,10 @@ function assertValidPackAttribution(raw: unknown, context: string): PackAttribut
       hasValidOverride &&
       src.privateUseOverride === true &&
       src.publicRedistributionApproved === false;
-    if (
-      src.repo !== 'thichhoc-dict' &&
-      src.repo !== 'koreader-en-vi' &&
-      src.repo !== 'englishcue' &&
-      src.repo !== 'open-english-wordnet' &&
-      src.repo !== 'slanglane' &&
-      !isPromotedSky
-    ) {
+    const reg =
+      typeof src.repo === 'string' ? SOURCE_ELIGIBILITY_REGISTRY[src.repo] : undefined;
+    const isPublicEligible = reg?.status === 'eligible_production';
+    if (!isPublicEligible && !isPromotedSky) {
       throw new Error(`Disallowed attribution repo "${String(src.repo)}" on ${context}`);
     }
     if (

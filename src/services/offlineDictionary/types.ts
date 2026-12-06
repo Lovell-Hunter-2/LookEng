@@ -1,10 +1,53 @@
+export type OfflineDomainSourceRepoKey =
+  | 'cftc-glossary'
+  | 'cncf-glossary'
+  | 'cncf-glossary-vi'
+  | 'codata-casrai-rdm'
+  | 'eurovoc-econ-biz-fin'
+  | 'eurovoc-media-academic'
+  | 'eurovoc-mkt-law'
+  | 'google-ml-glossary'
+  | 'iupac-goldbook-skos'
+  | 'kaikki-en-academic'
+  | 'kaikki-en-business-econ'
+  | 'kaikki-en-finance-banking'
+  | 'kaikki-en-journalism-media'
+  | 'kaikki-en-law'
+  | 'kaikki-en-linguistics'
+  | 'kaikki-en-literature'
+  | 'kaikki-en-marketing-ecom'
+  | 'kaikki-en-science-edu'
+  | 'kaikki-en-tech-it'
+  | 'kaikki-vi-wiktionary'
+  | 'kubernetes-glossary-vi'
+  | 'leipzig-glossing-rules'
+  | 'lookeng-6d4-context-llm'
+  | 'mdn-web-docs-glossary'
+  | 'nist-csrc-glossary'
+  | 'oewn-2025-domain-filtered'
+  | 'oewn-2025-journalism-media'
+  | 'oewn-2025-linguistics'
+  | 'oewn-2025-literary-terms'
+  | 'oewn-2025-literary-vocab'
+  | 'oewn-academic-awl-filtered'
+  | 'schema-org-marketing'
+  | 'schema-org-media'
+  | 'sec-investor-glossary'
+  | 'uscourts-glossary'
+  | 'wikipedia-wikidata-en-vi'
+  | 'wiktionary-wikipedia-business'
+  | 'wiktionary-wikipedia-ling-lit'
+  | 'wiktionary-wikipedia-marketing'
+  | 'wiktionary-wikipedia-media-acad';
+
 export type OfflineSourceRepoKey =
   | 'koreader-en-vi'
   | 'thichhoc-dict'
   | 'skypediacode-en-vi'
   | 'englishcue'
   | 'open-english-wordnet'
-  | 'slanglane';
+  | 'slanglane'
+  | OfflineDomainSourceRepoKey;
 
 export type OfflineCanonicalPos =
   | 'noun'
@@ -117,6 +160,42 @@ export interface OfflineSemanticRelations {
   related?: string[];
 }
 
+export type OfflineTranslationStatus =
+  | 'SOURCE_VERIFIED'
+  | 'MODEL_TRANSLATED'
+  | 'HUMAN_REVIEW_REQUIRED'
+  | 'PENDING';
+
+export interface OfflineDomainMeta {
+  domainId: string;
+  domainLabelEn?: string;
+  domainLabelVi?: string;
+  subdomain?: string | null;
+  subdomainLabelEn?: string | null;
+  subdomainLabelVi?: string | null;
+  entryKind?: string | null;
+  licenseTier?: string | null;
+  abbreviationFor?: string | null;
+  sourceReliability?: string | null;
+  notationOrFormula?: string | null;
+}
+
+export interface OfflineTranslationProvenance {
+  status: OfflineTranslationStatus;
+  sourceType?: string;
+  strategy?: string;
+  sourceRepo?: OfflineSourceRepoKey | string;
+  sourceRecordId?: string;
+  license?: string;
+  batchFile?: string;
+  qualityScore?: number;
+  reviewedFromHumanQueue?: boolean;
+  reviewReasons?: string[];
+  sourcePhase?: '6d2' | '6d3' | string;
+  sourceEntryId?: string;
+  sourceSenseId?: string;
+}
+
 export interface OfflineCanonicalSense {
   id: string;
   meaningVi: string;
@@ -124,6 +203,7 @@ export interface OfflineCanonicalSense {
   definitionEn: string | null;
   englishDefinitions: OfflineEnglishDefinition[];
   unalignedDefinitionsEn: string[];
+  isPendingTranslation?: boolean;
   examples: OfflineExample[];
   agreementCount: number;
   trustTier: number;
@@ -146,6 +226,9 @@ export interface OfflineCanonicalSense {
     checkedAt?: string;
     canonicalUrl?: string;
   };
+  domainMeta?: OfflineDomainMeta;
+  translationStatus?: OfflineTranslationStatus;
+  translationProvenance?: OfflineTranslationProvenance;
 }
 
 export interface OfflineCanonicalEntry {

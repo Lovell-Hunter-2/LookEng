@@ -847,6 +847,14 @@ export function StoryWordPopover({
                                         · Bổ sung
                                       </span>
                                     )}
+                                    {sense.translationStatus === 'HUMAN_REVIEW_REQUIRED' && (
+                                      <span
+                                        data-review-required-sense="true"
+                                        className="ml-1 inline-block align-baseline text-[10px] font-medium text-[var(--text-muted)]"
+                                      >
+                                        · Cần đối chiếu
+                                      </span>
+                                    )}
                                   </p>
                                   {sense.definitionVi && (
                                     <p className="text-xs leading-snug text-[var(--text)] break-words">

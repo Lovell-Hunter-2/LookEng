@@ -84,7 +84,8 @@
         "name": { "type": "string", "minLength": 1 },
         "repo": {
           "type": "string",
-          "enum": ["thichhoc-dict", "koreader-en-vi", "skypediacode-en-vi"]
+          "pattern": "^[a-z0-9-]+$",
+          "minLength": 1
         },
         "url": { "type": "string", "minLength": 1 },
         "license": { "type": "string", "minLength": 1 },

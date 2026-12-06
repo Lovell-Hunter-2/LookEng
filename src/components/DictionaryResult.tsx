@@ -1454,6 +1454,14 @@ export function DictionaryResult({
                                         · Bổ sung
                                       </span>
                                     )}
+                                    {sense.translationStatus === 'HUMAN_REVIEW_REQUIRED' && (
+                                      <span
+                                        data-review-required-sense="true"
+                                        className="ml-1.5 inline-block align-baseline text-[11px] font-medium text-[var(--text-muted)]"
+                                      >
+                                        · Cần đối chiếu
+                                      </span>
+                                    )}
                                   </p>
                                   {sense.labels.length > 0 && (
                                     <div className="flex flex-wrap gap-1.5 text-xs text-[var(--text-muted)]">

@@ -146,6 +146,206 @@ const CLEAN_CORE_SOURCE_MAP: Record<OfflineSourceRepoKey, DictSource> = {
     url: 'https://slanglane.com/data',
     license: 'CC BY 4.0',
   },
+  'cftc-glossary': {
+    name: 'CFTC Glossary',
+    url: 'https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/CFTCGlossary/index.htm',
+    license: 'US Government Public Domain',
+  },
+  'cncf-glossary': {
+    name: 'CNCF Cloud Native Glossary',
+    url: 'https://glossary.cncf.io/',
+    license: 'CC BY 4.0',
+  },
+  'cncf-glossary-vi': {
+    name: 'CNCF Glossary (Vietnamese)',
+    url: 'https://glossary.cncf.io/vi/',
+    license: 'CC BY 4.0',
+  },
+  'codata-casrai-rdm': {
+    name: 'CODATA CASRAI RDM Terminology',
+    url: 'https://codata.org',
+    license: 'CC BY 4.0 / CC0 1.0',
+  },
+  'eurovoc-econ-biz-fin': {
+    name: 'EuroVoc (Economics & Finance)',
+    url: 'http://eurovoc.europa.eu',
+    license: 'CC BY 4.0',
+  },
+  'eurovoc-media-academic': {
+    name: 'EuroVoc (Media & Academic)',
+    url: 'http://eurovoc.europa.eu',
+    license: 'CC BY 4.0',
+  },
+  'eurovoc-mkt-law': {
+    name: 'EuroVoc (Marketing & Law)',
+    url: 'http://eurovoc.europa.eu',
+    license: 'CC BY 4.0',
+  },
+  'google-ml-glossary': {
+    name: 'Google Machine Learning Glossary',
+    url: 'https://developers.google.com/machine-learning/glossary',
+    license: 'CC BY 4.0',
+  },
+  'iupac-goldbook-skos': {
+    name: 'IUPAC Gold Book',
+    url: 'https://goldbook.iupac.org/',
+    license: 'CC BY-SA 4.0',
+  },
+  'kaikki-en-academic': {
+    name: 'Wiktionary / Kaikki (Academic)',
+    url: 'https://kaikki.org/dictionary/English/',
+    license: 'CC BY-SA 4.0',
+  },
+  'kaikki-en-business-econ': {
+    name: 'Wiktionary / Kaikki (Business & Econ)',
+    url: 'https://kaikki.org/dictionary/English/',
+    license: 'CC BY-SA 4.0',
+  },
+  'kaikki-en-finance-banking': {
+    name: 'Wiktionary / Kaikki (Finance & Banking)',
+    url: 'https://kaikki.org/dictionary/English/',
+    license: 'CC BY-SA 4.0',
+  },
+  'kaikki-en-journalism-media': {
+    name: 'Wiktionary / Kaikki (Journalism & Media)',
+    url: 'https://kaikki.org/dictionary/English/',
+    license: 'CC BY-SA 4.0',
+  },
+  'kaikki-en-law': {
+    name: 'Wiktionary / Kaikki (Law)',
+    url: 'https://kaikki.org/dictionary/English/',
+    license: 'CC BY-SA 4.0',
+  },
+  'kaikki-en-linguistics': {
+    name: 'Wiktionary / Kaikki (Linguistics)',
+    url: 'https://kaikki.org/dictionary/English/',
+    license: 'CC BY-SA 4.0',
+  },
+  'kaikki-en-literature': {
+    name: 'Wiktionary / Kaikki (Literature)',
+    url: 'https://kaikki.org/dictionary/English/',
+    license: 'CC BY-SA 4.0',
+  },
+  'kaikki-en-marketing-ecom': {
+    name: 'Wiktionary / Kaikki (Marketing & E-commerce)',
+    url: 'https://kaikki.org/dictionary/English/',
+    license: 'CC BY-SA 4.0',
+  },
+  'kaikki-en-science-edu': {
+    name: 'Wiktionary / Kaikki (Science & Education)',
+    url: 'https://kaikki.org/dictionary/English/',
+    license: 'CC BY-SA 4.0',
+  },
+  'kaikki-en-tech-it': {
+    name: 'Wiktionary / Kaikki (Tech & IT)',
+    url: 'https://kaikki.org/dictionary/English/',
+    license: 'CC BY-SA 4.0',
+  },
+  'kaikki-vi-wiktionary': {
+    name: 'Wiktionary / Kaikki (Vietnamese)',
+    url: 'https://kaikki.org/dictionary/Vietnamese/',
+    license: 'CC BY-SA 4.0',
+  },
+  'kubernetes-glossary-vi': {
+    name: 'Kubernetes Glossary (Vietnamese)',
+    url: 'https://kubernetes.io/vi/docs/reference/glossary/',
+    license: 'CC BY 4.0',
+  },
+  'leipzig-glossing-rules': {
+    name: 'Leipzig Glossing Rules',
+    url: 'https://www.eva.mpg.de/lingua/resources/glossing-rules.php',
+    license: 'Open Academic Standard (Max Planck EVA)',
+  },
+  'lookeng-6d4-context-llm': {
+    name: 'LookEng Domain EN–VI',
+    url: 'https://lookeng.local',
+    license: 'CC BY-SA 4.0',
+  },
+  'mdn-web-docs-glossary': {
+    name: 'MDN Web Docs Glossary',
+    url: 'https://developer.mozilla.org/en-US/docs/Glossary',
+    license: 'CC BY-SA 2.5',
+  },
+  'nist-csrc-glossary': {
+    name: 'NIST CSRC Glossary',
+    url: 'https://csrc.nist.gov/glossary',
+    license: 'Public Domain (U.S. Government / NIST)',
+  },
+  'oewn-2025-domain-filtered': {
+    name: 'Open English WordNet (Domain Filtered)',
+    url: 'https://en-word.net/',
+    license: 'CC BY 4.0',
+  },
+  'oewn-2025-journalism-media': {
+    name: 'Open English WordNet (Journalism & Media)',
+    url: 'https://en-word.net/',
+    license: 'CC BY 4.0',
+  },
+  'oewn-2025-linguistics': {
+    name: 'Open English WordNet (Linguistics)',
+    url: 'https://en-word.net/',
+    license: 'CC BY 4.0',
+  },
+  'oewn-2025-literary-terms': {
+    name: 'Open English WordNet (Literary Terms)',
+    url: 'https://en-word.net/',
+    license: 'CC BY 4.0',
+  },
+  'oewn-2025-literary-vocab': {
+    name: 'Open English WordNet (Literary Vocab)',
+    url: 'https://en-word.net/',
+    license: 'CC BY 4.0',
+  },
+  'oewn-academic-awl-filtered': {
+    name: 'Open English WordNet (Academic / AWL)',
+    url: 'https://en-word.net/',
+    license: 'CC BY 4.0',
+  },
+  'schema-org-marketing': {
+    name: 'Schema.org (Marketing)',
+    url: 'https://schema.org/',
+    license: 'CC BY-SA 3.0',
+  },
+  'schema-org-media': {
+    name: 'Schema.org (Media)',
+    url: 'https://schema.org/',
+    license: 'CC BY-SA 3.0',
+  },
+  'sec-investor-glossary': {
+    name: 'SEC Investor.gov Glossary',
+    url: 'https://www.investor.gov/introduction-investing/investing-basics/glossary',
+    license: 'US Government Public Domain',
+  },
+  'uscourts-glossary': {
+    name: 'US Courts Legal Glossary',
+    url: 'https://www.uscourts.gov/glossary',
+    license: 'US Government Public Domain',
+  },
+  'wikipedia-wikidata-en-vi': {
+    name: 'Wikipedia / Wikidata EN–VI',
+    url: 'https://www.wikidata.org/',
+    license: 'CC0 1.0 / CC BY-SA 4.0',
+  },
+  'wiktionary-wikipedia-business': {
+    name: 'Wiktionary & Wikipedia (Business)',
+    url: 'https://en.wiktionary.org/',
+    license: 'CC BY-SA 4.0',
+  },
+  'wiktionary-wikipedia-ling-lit': {
+    name: 'Wiktionary & Wikipedia (Linguistics & Literature)',
+    url: 'https://en.wiktionary.org/',
+    license: 'CC BY-SA 4.0',
+  },
+  'wiktionary-wikipedia-marketing': {
+    name: 'Wiktionary & Wikipedia (Marketing)',
+    url: 'https://en.wiktionary.org/',
+    license: 'CC BY-SA 4.0',
+  },
+  'wiktionary-wikipedia-media-acad': {
+    name: 'Wiktionary & Wikipedia (Media & Academic)',
+    url: 'https://en.wiktionary.org/',
+    license: 'CC BY-SA 4.0',
+  },
 };
 
 const EXTRA_POS_VI_MAP: Record<string, string> = {
@@ -169,14 +369,7 @@ function mapOfflinePosVietnamese(pos: OfflineCanonicalEntry['partOfSpeech']): st
 }
 
 function isSupportedOfflineSourceRepo(repo: OfflineSourceRepoKey): boolean {
-  return (
-    repo === 'thichhoc-dict' ||
-    repo === 'koreader-en-vi' ||
-    repo === 'skypediacode-en-vi' ||
-    repo === 'englishcue' ||
-    repo === 'open-english-wordnet' ||
-    repo === 'slanglane'
-  );
+  return Object.prototype.hasOwnProperty.call(CLEAN_CORE_SOURCE_MAP, repo);
 }
 
 function hasValidEntryPrivateUseOverride(entry: OfflineCanonicalEntry): boolean {
@@ -205,6 +398,17 @@ function extractOfflineSources(entries: OfflineCanonicalEntry[]): DictSource[] {
       for (const ref of sense.sourceRefs || []) {
         const repo = ref.sourceRepo;
         if (isSupportedOfflineSourceRepo(repo) && !seen.has(repo)) {
+          seen.add(repo);
+          sources.push(CLEAN_CORE_SOURCE_MAP[repo]);
+        }
+      }
+      for (const vm of sense.vietnameseMeanings || []) {
+        const repo = vm.sourceRepo;
+        if (
+          repo !== 'lookeng-6d4-context-llm' &&
+          isSupportedOfflineSourceRepo(repo) &&
+          !seen.has(repo)
+        ) {
           seen.add(repo);
           sources.push(CLEAN_CORE_SOURCE_MAP[repo]);
         }
@@ -323,7 +527,14 @@ export function convertOfflineEntriesToLookupData(
   enData: EnLookupResponse;
   viData: ViLookupResponse;
 } {
-  const validEntries = entries.filter((e) => e.recordType !== 'attribution_meta');
+  const validEntries = entries
+    .filter((e) => e.recordType !== 'attribution_meta')
+    .sort((a, b) => {
+      const aHasPrimary = (a.senses || []).some((s) => !s.isSupplemental);
+      const bHasPrimary = (b.senses || []).some((s) => !s.isSupplemental);
+      if (aHasPrimary === bHasPrimary) return 0;
+      return aHasPrimary ? -1 : 1;
+    });
   const headword = validEntries[0]?.headword || queryWord;
   const sources = extractOfflineSources(validEntries);
 
@@ -339,7 +550,10 @@ export function convertOfflineEntriesToLookupData(
     const entryHasPrivateUseOverride = hasValidEntryPrivateUseOverride(entry);
 
     const enSensesWithPriority: Array<{ sense: EnSense; hasEnglishDef: boolean }> = [];
-    for (const sense of entry.senses || []) {
+    const orderedEntrySenses = [...(entry.senses || [])].sort(
+      (a, b) => Number(Boolean(a?.isSupplemental)) - Number(Boolean(b?.isSupplemental))
+    );
+    for (const sense of orderedEntrySenses) {
       const defEn = (sense.definitionEn || sense.unalignedDefinitionsEn?.[0] || '').trim();
       const rawMeaningVi = (sense.meaningVi || '').trim();
       const meaningVi = isPlaceholderMeaningVi(rawMeaningVi) ? '' : rawMeaningVi;
@@ -356,6 +570,9 @@ export function convertOfflineEntriesToLookupData(
       const senseLabels = Array.isArray(sense.labels)
         ? Array.from(new Set(sense.labels.map((l) => (l || '').trim()).filter(Boolean)))
         : [];
+      const domainMeta = sense.domainMeta;
+      const translationStatus = sense.translationStatus;
+      const reviewReasons = sense.translationProvenance?.reviewReasons?.filter(Boolean);
 
       if (defEn || meaningVi) {
         const enText = defEn || meaningVi;
@@ -370,6 +587,9 @@ export function convertOfflineEntriesToLookupData(
             ...(senseAnts.length > 0 ? { antonyms: senseAnts } : {}),
             ...(senseRel ? { semanticRelations: senseRel } : {}),
             labels: senseLabels,
+            ...(domainMeta ? { domainMeta } : {}),
+            ...(translationStatus ? { translationStatus } : {}),
+            ...(reviewReasons?.length ? { reviewReasons } : {}),
             ...(isSupplemental ? { isSupplemental: true } : {}),
             provenance: buildSenseProvenanceFromRefs(
               effectiveRefs,
@@ -396,6 +616,17 @@ export function convertOfflineEntriesToLookupData(
           const prev = viSenses[existingIdx];
           if (!isSupplemental && prev.isSupplemental) {
             delete prev.isSupplemental;
+          }
+          if (!prev.domainMeta && domainMeta) {
+            prev.domainMeta = domainMeta;
+          }
+          if (!prev.translationStatus && translationStatus) {
+            prev.translationStatus = translationStatus;
+          }
+          if (reviewReasons?.length) {
+            prev.reviewReasons = Array.from(
+              new Set([...(prev.reviewReasons || []), ...reviewReasons])
+            );
           }
           prev.provenance = mergeProvenanceLists(prev.provenance, senseProvenance);
           if (senseLabels.length > 0) {
@@ -434,6 +665,9 @@ export function convertOfflineEntriesToLookupData(
             ...(senseAnts.length > 0 ? { antonyms: senseAnts } : {}),
             ...(senseRel ? { semanticRelations: senseRel } : {}),
             ...(senseLabels.length > 0 ? { labels: senseLabels } : {}),
+            ...(domainMeta ? { domainMeta } : {}),
+            ...(translationStatus ? { translationStatus } : {}),
+            ...(reviewReasons?.length ? { reviewReasons } : {}),
             ...(isSupplemental ? { isSupplemental: true } : {}),
             provenance: senseProvenance,
           });
@@ -442,8 +676,11 @@ export function convertOfflineEntriesToLookupData(
     }
 
     if (enSensesWithPriority.length > 0) {
-      // Prioritize senses that have genuine English definitions for Anh-Anh display
+      // Keep Core / primary senses before supplemental senses; prefer genuine English definitions within same tier
       enSensesWithPriority.sort((a, b) => {
+        const aSupp = Boolean(a.sense.isSupplemental);
+        const bSupp = Boolean(b.sense.isSupplemental);
+        if (aSupp !== bSupp) return aSupp ? 1 : -1;
         if (a.hasEnglishDef === b.hasEnglishDef) return 0;
         return a.hasEnglishDef ? -1 : 1;
       });

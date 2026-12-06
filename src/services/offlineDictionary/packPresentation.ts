@@ -108,7 +108,7 @@ export function getPackScopeNote(pack: OfflinePackDefinition): string {
   if (pack.packId === 'extended-multiword' || pack.classificationConfidence === 'high_mixed_domain') {
     return 'Gồm danh từ ghép thông dụng, thành ngữ/collocations EnglishCue (CC BY 4.0), danh từ riêng, thuật ngữ Open English WordNet 2025+ và cụm từ hiện đại SlangLane.';
   }
-  return 'Dữ liệu từ điển mở (bao gồm EnglishCue, Open English WordNet 2025+ & SlangLane CC BY 4.0) kết hợp bổ sung SkyPedia bản cá nhân.';
+  return 'Dữ liệu từ điển mở đa nguồn (bao gồm EnglishCue, Open English WordNet 2025+, SlangLane CC BY 4.0) và thuật ngữ chuyên ngành đã kiểm định giấy phép.';
 }
 
 export function getFriendlyPackDescription(pack: OfflinePackDefinition): string {

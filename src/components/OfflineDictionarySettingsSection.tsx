@@ -816,7 +816,7 @@ export function OfflineDictionarySettingsSection() {
             <p className="text-xs text-[var(--text-muted)]">
               {packsManifest?.privatePersonalUsePromotion?.authorizedByOwner
                 ? 'Tổng hợp từ Wiktionary tiếng Việt, Thichhoc Dictionary, KOReader English–Vietnamese, EnglishCue (CC BY 4.0), Open English WordNet 2025+ (CC BY 4.0), SlangLane (CC BY 4.0) & SkyPedia EN–VI (bản cá nhân) · Lưu tách biệt với từ vựng cá nhân'
-                : 'Từ điển mở đa nguồn (bao gồm EnglishCue, Open English WordNet & SlangLane CC BY 4.0) · Lưu tách biệt với dữ liệu học tập cá nhân'}
+                : 'Tổng hợp từ từ điển mở (Thichhoc, KOReader EN–VI, EnglishCue, Open English WordNet 2025+, SlangLane CC BY 4.0) & 10 lĩnh vực chuyên ngành · Lưu tách biệt với dữ liệu học tập cá nhân'}
             </p>
           </div>
         </div>

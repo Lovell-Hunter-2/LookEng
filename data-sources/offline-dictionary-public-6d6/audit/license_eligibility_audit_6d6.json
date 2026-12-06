@@ -1,0 +1,116 @@
+{
+  "phase": "6D.6",
+  "datasetVersion": "6D6.1.0-public-domain-integrated",
+  "packVersion": "6D6.1.0",
+  "publicRedistributionApproved": true,
+  "scope": "public_redistribution",
+  "excludedSources": [
+    "skypediacode-en-vi",
+    "leipzig-glossing-rules",
+    "microsoft",
+    "microsoft-terminology",
+    "microsoft-terminology-pilot-ref",
+    "sil-glossary",
+    "silva-rhetoricae",
+    "news-manual",
+    "wipo-pearl",
+    "fasb-ifrs-taxonomy",
+    "oecd-glossary"
+  ],
+  "heldSourcesSeparated": [
+    "skypediacode-en-vi",
+    "leipzig-glossing-rules"
+  ],
+  "inputDataset": {
+    "entries": 272134,
+    "senses": 525286,
+    "inflections": 223879
+  },
+  "publicOutput": {
+    "entries": 214730,
+    "senses": 358074,
+    "inflections": 223795,
+    "domainSenses": 26235,
+    "domainStatusCounts": {
+      "MODEL_TRANSLATED": 20709,
+      "HUMAN_REVIEW_REQUIRED": 1396,
+      "SOURCE_VERIFIED": 4022,
+      "PENDING": 108
+    },
+    "domainPerDomainCounts": {
+      "academic_english": 2612,
+      "business_econ": 2525,
+      "finance_banking": 3459,
+      "journalism_media": 3671,
+      "law": 2212,
+      "linguistics": 3239,
+      "literature": 2018,
+      "marketing_ecom": 1207,
+      "science_edu": 500,
+      "tech_it": 4792
+    }
+  },
+  "heldBackSummary": {
+    "entriesTotal": 57404,
+    "entriesByReason": {
+      "skypediacode-en-vi": 57321,
+      "leipzig-glossing-rules": 83
+    },
+    "inflectionsTotal": 84,
+    "counters": {
+      "unchanged_public_entries_kept": 160780,
+      "quarantined_senses_skypedia_core": 167128,
+      "quarantined_entries_skypedia_only": 57321,
+      "quarantined_senses_leipzig": 84,
+      "quarantined_entries_leipzig_only": 83,
+      "stripped_held_pronunciations": 53579,
+      "cleaned_mixed_entries_kept": 53950,
+      "cleaned_shared_pronunciations": 1573,
+      "cleaned_shared_core_skypedia_senses": 4215,
+      "stripped_skypedia_multiword_pos_glosses": 108,
+      "quarantined_inflections_held_source": 84
+    }
+  },
+  "verifiedEligibleRepos": [
+    "cftc-glossary",
+    "cncf-glossary",
+    "codata-casrai-rdm",
+    "englishcue",
+    "eurovoc-econ-biz-fin",
+    "eurovoc-media-academic",
+    "eurovoc-mkt-law",
+    "google-ml-glossary",
+    "iupac-goldbook-skos",
+    "kaikki-en-academic",
+    "kaikki-en-business-econ",
+    "kaikki-en-finance-banking",
+    "kaikki-en-journalism-media",
+    "kaikki-en-law",
+    "kaikki-en-linguistics",
+    "kaikki-en-literature",
+    "kaikki-en-marketing-ecom",
+    "kaikki-en-science-edu",
+    "kaikki-en-tech-it",
+    "koreader-en-vi",
+    "mdn-web-docs-glossary",
+    "nist-csrc-glossary",
+    "oewn-2025-domain-filtered",
+    "oewn-2025-journalism-media",
+    "oewn-2025-linguistics",
+    "oewn-2025-literary-terms",
+    "oewn-2025-literary-vocab",
+    "oewn-academic-awl-filtered",
+    "open-english-wordnet",
+    "schema-org-marketing",
+    "schema-org-media",
+    "sec-investor-glossary",
+    "slanglane",
+    "thichhoc-dict",
+    "uscourts-glossary",
+    "wiktionary-wikipedia-business",
+    "wiktionary-wikipedia-ling-lit",
+    "wiktionary-wikipedia-marketing",
+    "wiktionary-wikipedia-media-acad"
+  ],
+  "leakedHeldOrProhibitedCount": 0
+}

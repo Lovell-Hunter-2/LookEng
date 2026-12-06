@@ -478,7 +478,7 @@ test('Phase B, C, D: staging artifacts are consistent, deduplicated with full pr
     };
   };
 
-  // Clean Core canonical baseline SHA-256 unchanged; public/dict-pack holds promoted 6C.1.0-personal-slanglane
+  // Clean Core canonical baseline SHA-256 unchanged; public/dict-pack holds public 6D6.1.0-public-domain-integrated
   const sha = (p: string) => crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
   assert.equal(
     sha(path.join(cleanCoreDir, 'packs-manifest.json')),
@@ -491,7 +491,7 @@ test('Phase B, C, D: staging artifacts are consistent, deduplicated with full pr
   const promotedProdManifest = JSON.parse(
     fs.readFileSync(path.join(prodDir, 'packs-manifest.json'), 'utf8')
   ) as PacksManifest;
-  assert.equal(promotedProdManifest.datasetVersion, '6C.1.0-personal-slanglane');
+  assert.equal(promotedProdManifest.datasetVersion, '6D6.1.0-public-domain-integrated');
 
   assert.equal(corrManifest.appliedTransformations.phaseB_exactInflectionDeduplications, 12985);
   assert.equal(corrManifest.appliedTransformations.phaseB_variantNormFixes, 1);

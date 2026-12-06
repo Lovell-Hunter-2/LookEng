@@ -109,10 +109,11 @@ function assertCleanCoreEntry(raw: unknown, shardId: string, lineNum: number): O
     if (!ref || typeof ref !== 'object') {
       throw new ShardValidationError('corrupted', `Malformed sourceRef in ${obj.id} at ${shardId}:${lineNum}`);
     }
-    if ((ref as { sourceRepo?: string }).sourceRepo === 'skypediacode-en-vi' && !privateUseAuthorized) {
+    const repo = (ref as { sourceRepo?: string }).sourceRepo;
+    if ((repo === 'skypediacode-en-vi' || repo === 'leipzig-glossing-rules') && !privateUseAuthorized) {
       throw new ShardValidationError(
         'corrupted',
-        `Excluded source skypediacode-en-vi rejected (${obj.id})`
+        `Excluded source ${repo} rejected (${obj.id})`
       );
     }
   }
@@ -126,40 +127,39 @@ function assertCleanCoreEntry(raw: unknown, shardId: string, lineNum: number): O
         if (!ref || typeof ref !== 'object') {
           throw new ShardValidationError('corrupted', `Malformed sense sourceRef in ${obj.id} at ${shardId}:${lineNum}`);
         }
-        if ((ref as { sourceRepo?: string }).sourceRepo === 'skypediacode-en-vi' && !privateUseAuthorized) {
+        const repo = (ref as { sourceRepo?: string }).sourceRepo;
+        if ((repo === 'skypediacode-en-vi' || repo === 'leipzig-glossing-rules') && !privateUseAuthorized) {
           throw new ShardValidationError(
             'corrupted',
-            `Excluded source skypediacode-en-vi rejected (${obj.id})`
+            `Excluded source ${repo} rejected (${obj.id})`
           );
         }
       }
     }
     if (Array.isArray(sObj.vietnameseMeanings)) {
       for (const vm of sObj.vietnameseMeanings) {
+        const vmRepo = vm && typeof vm === 'object' ? (vm as { sourceRepo?: string }).sourceRepo : undefined;
         if (
-          vm &&
-          typeof vm === 'object' &&
-          (vm as { sourceRepo?: string }).sourceRepo === 'skypediacode-en-vi' &&
+          (vmRepo === 'skypediacode-en-vi' || vmRepo === 'leipzig-glossing-rules') &&
           !privateUseAuthorized
         ) {
           throw new ShardValidationError(
             'corrupted',
-            `Excluded source skypediacode-en-vi rejected (${obj.id})`
+            `Excluded source ${vmRepo} rejected (${obj.id})`
           );
         }
       }
     }
     if (Array.isArray(sObj.confidenceProvenance)) {
       for (const cp of sObj.confidenceProvenance) {
+        const cpRepo = cp && typeof cp === 'object' ? (cp as { sourceRepo?: string }).sourceRepo : undefined;
         if (
-          cp &&
-          typeof cp === 'object' &&
-          (cp as { sourceRepo?: string }).sourceRepo === 'skypediacode-en-vi' &&
+          (cpRepo === 'skypediacode-en-vi' || cpRepo === 'leipzig-glossing-rules') &&
           !privateUseAuthorized
         ) {
           throw new ShardValidationError(
             'corrupted',
-            `Excluded source skypediacode-en-vi rejected (${obj.id})`
+            `Excluded source ${cpRepo} rejected (${obj.id})`
           );
         }
       }
@@ -204,10 +204,11 @@ function assertCleanCoreInflection(
       `Incompatible legal hold status rejected (${obj.id})`
     );
   }
-  if ((obj.sourceRepo as string) === 'skypediacode-en-vi' && !privateUseAuthorized) {
+  const inflRepo = obj.sourceRepo as string;
+  if ((inflRepo === 'skypediacode-en-vi' || inflRepo === 'leipzig-glossing-rules') && !privateUseAuthorized) {
     throw new ShardValidationError(
       'corrupted',
-      `Excluded source skypediacode-en-vi rejected (${obj.id})`
+      `Excluded source ${inflRepo} rejected (${obj.id})`
     );
   }
   return obj as unknown as OfflineCanonicalInflection;

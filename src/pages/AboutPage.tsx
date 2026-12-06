@@ -91,15 +91,20 @@ export function AboutPage() {
           </div>
 
           <div className="p-3.5 rounded-[16px] app-surface-2 space-y-1.5" data-testid="about-offline-dict-source">
-            <p className="font-bold">Từ điển Anh–Việt offline (bản cá nhân)</p>
+            <p className="font-bold">Từ điển Anh–Việt offline (đa nguồn & chuyên ngành)</p>
             <p className="text-xs text-[var(--text-muted)] leading-relaxed">
-              Tổng hợp từ các nguồn từ điển mở: Wiktionary tiếng Việt, Thichhoc Dictionary,
-              KOReader English–Vietnamese, EnglishCue Datasets (CC BY 4.0), Open English WordNet
-              2025+ (CC BY 4.0), SlangLane (CC BY 4.0) và dữ liệu bổ sung SkyPedia English–Vietnamese (bản cá nhân).
+              Tổng hợp từ các nguồn từ điển mở đạt chuẩn phân phối công khai: Wiktionary / Kaikki
+              (CC BY-SA 4.0), Thichhoc Dictionary (CC BY-SA 4.0), KOReader English–Vietnamese
+              (CC BY-SA 4.0), EnglishCue Datasets (CC BY 4.0), Open English WordNet 2025+
+              (CC BY 4.0), SlangLane (CC BY 4.0) và 10 lĩnh vực chuyên ngành (Công nghệ & IT, Tài
+              chính – Ngân hàng, Kinh tế – Kinh doanh, Luật, Học thuật, Ngôn ngữ học, Văn học, Báo
+              chí – Truyền thông, Marketing, Khoa học – Giáo dục) từ MDN, IUPAC Gold Book, CNCF,
+              EuroVoc, Google ML, Schema.org, Wikipedia/Wikidata và NIST/SEC/CFTC/USCourts.
             </p>
             <p className="text-xs text-[var(--text-muted)] leading-relaxed">
-              Dữ liệu SkyPedia được kích hoạt riêng cho mục đích sử dụng cá nhân nhằm mở rộng vốn từ
-              và ví dụ tra cứu, không áp dụng cho phân phối công khai.
+              Toàn bộ gói từ điển offline công khai đều đã qua kiểm định bản quyền; các nguồn chưa
+              xác minh giấy phép phân phối công khai đều được tách riêng và loại trừ khỏi gói phát
+              hành.
             </p>
           </div>
 
