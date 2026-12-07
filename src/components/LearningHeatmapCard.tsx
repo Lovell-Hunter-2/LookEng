@@ -235,14 +235,14 @@ export function LearningHeatmapCard() {
     <section
       aria-label="Hành trình học tập"
       data-testid="learning-heatmap-card"
-      className="app-card px-3.5 py-3 sm:px-4 sm:py-3.5 space-y-2.5"
+      className="app-card px-3 py-2 sm:px-4 sm:py-3.5 space-y-1.5 sm:space-y-2.5"
     >
       {/* Compact Header + Month Navigation */}
       <div className="space-y-0.5">
         <div className="flex items-center justify-between gap-2">
           <div className="flex items-center gap-1.5 min-w-0">
-            <Calendar className="w-4 h-4 text-[var(--text-muted)] shrink-0" strokeWidth={1.85} />
-            <h2 className="font-display text-sm sm:text-[15px] font-extrabold text-[var(--text)] truncate">
+            <Calendar className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[var(--text-muted)] shrink-0" strokeWidth={1.85} />
+            <h2 className="font-display text-[13px] sm:text-[15px] font-extrabold text-[var(--text)] whitespace-nowrap truncate">
               Hành trình học tập
             </h2>
           </div>
@@ -264,7 +264,7 @@ export function LearningHeatmapCard() {
             </button>
             <span
               data-testid="heatmap-month-label"
-              className="px-1 text-[11px] sm:text-xs font-bold text-[var(--text)] tabular-nums min-w-[88px] sm:min-w-[100px] text-center select-none"
+              className="px-1 text-[11px] sm:text-xs font-bold text-[var(--text)] tabular-nums whitespace-nowrap sm:min-w-[100px] text-center select-none"
             >
               {formatVietnameseMonthYear(monthData.monthKey)}
             </span>
@@ -284,7 +284,7 @@ export function LearningHeatmapCard() {
         <p
           data-testid="heatmap-summary-text"
           aria-live="polite"
-          className="text-[11px] sm:text-xs font-medium text-[var(--text-muted)] tabular-nums"
+          className="text-[11px] sm:text-xs font-medium text-[var(--text-muted)] tabular-nums leading-snug"
         >
           <span className="font-bold text-[var(--text)]">
             {monthData.activeDaysCount} ngày hoạt động
@@ -305,7 +305,7 @@ export function LearningHeatmapCard() {
       <div
         role="grid"
         aria-label={`Lịch hoạt động ${formatVietnameseMonthYear(monthData.monthKey)}`}
-        className={`grid grid-cols-[repeat(16,minmax(0,1fr))] ${desktopColsClass} gap-[3px]`}
+        className={`grid grid-cols-[repeat(16,minmax(0,1fr))] ${desktopColsClass} gap-[2px] sm:gap-[3px]`}
       >
         {monthData.days.map((cell, idx) => {
           const isSelected = selectedCell?.day === cell.day;
@@ -317,7 +317,7 @@ export function LearningHeatmapCard() {
                 key={cell.day}
                 role="gridcell"
                 aria-hidden="true"
-                className="h-[25px] sm:h-[24px] rounded-[5px] bg-[#F5EFE6] border border-dashed border-[#E6DAC9] text-[#B8AC9E] opacity-70 flex items-center justify-center text-[10px] font-semibold tabular-nums select-none"
+                className="h-[20px] sm:h-[24px] rounded-[4px] sm:rounded-[5px] bg-[#F5EFE6] border border-dashed border-[#E6DAC9] text-[#B8AC9E] opacity-70 flex items-center justify-center text-[9.5px] sm:text-[10px] font-semibold tabular-nums select-none"
               >
                 {cell.dayOfMonth}
               </span>
@@ -347,7 +347,7 @@ export function LearningHeatmapCard() {
               title={statusLabel}
               onClick={(e) => handleCellClick(cell, e.currentTarget)}
               onKeyDown={(e) => handleCellKeyDown(e, idx)}
-              className={`h-[25px] sm:h-[24px] rounded-[5px] border flex items-center justify-center text-[10px] font-semibold tabular-nums leading-none transition-transform focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--text)] focus-visible:ring-offset-1 ${
+              className={`h-[20px] sm:h-[24px] rounded-[4px] sm:rounded-[5px] border flex items-center justify-center text-[9.5px] sm:text-[10px] font-semibold tabular-nums leading-none transition-transform focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--text)] focus-visible:ring-offset-1 ${
                 LEVEL_SWATCH_CLASSES[cell.level]
               } ${
                 isSelected
@@ -364,7 +364,7 @@ export function LearningHeatmapCard() {
       </div>
 
       {/* Compact Legend Footer */}
-      <div className="flex flex-wrap items-center justify-between gap-2 text-[11px] text-[var(--text-muted)]">
+      <div className="flex flex-wrap items-center justify-between gap-2 text-[10.5px] sm:text-[11px] leading-tight text-[var(--text-muted)]">
         <span>Chạm vào từng ô ngày để xem chi tiết</span>
         <div className="flex items-center gap-1" aria-label="Thang mức độ hoạt động">
           <span>Ít</span>

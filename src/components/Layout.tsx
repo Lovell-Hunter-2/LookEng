@@ -20,8 +20,11 @@ import {
   Star,
   WifiOff,
   ScrollText,
+  UserCircle2,
 } from 'lucide-react';
 import { useApp } from '../store/useApp';
+import { useAuth } from '../store/useAuth';
+import { useSync } from '../store/useSync';
 import { BrandLogo } from './BrandLogo';
 import { LookupModal } from './LookupModal';
 import { PWAInstallButton } from './PWAInstallButton';
@@ -50,6 +53,9 @@ const SECONDARY_NAV = [
 export function Layout({ children }: { children: React.ReactNode }) {
   const isOnline = useApp((s) => s.isOnline);
   const healthOk = useApp((s) => s.healthOk);
+  const authUser = useAuth((s) => s.user);
+  const isAdmin = useAuth((s) => s.isAdmin);
+  const syncStatus = useSync((s) => s.status);
   const location = useLocation();
   const navigate = useNavigate();
   const isOfflineMode = !isOnline || !healthOk;
@@ -57,6 +63,8 @@ export function Layout({ children }: { children: React.ReactNode }) {
   const isSecondaryRoute =
     SECONDARY_NAV.some((item) => location.pathname.startsWith(item.to)) ||
     location.pathname.startsWith('/settings') ||
+    location.pathname.startsWith('/privacy') ||
+    location.pathname.startsWith('/terms') ||
     location.pathname.startsWith('/about');
 
   const isMoreActive = location.pathname === '/more' || isSecondaryRoute;
@@ -91,7 +99,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
     <div className="min-h-screen flex flex-col lg:flex-row bg-[var(--bg)] text-[var(--text)]">
       {/* Desktop Sidebar (272px) */}
       <aside className="hidden lg:flex lg:flex-col lg:w-[272px] lg:fixed lg:inset-y-0 lg:left-0 bg-[var(--sidebar-bg)] border-r border-[var(--border)] z-30">
-        <div className="px-3.5 py-3.5 flex items-center justify-between gap-2 border-b border-[var(--border)]">
+        <div className="px-3 py-3.5 flex items-center justify-between gap-1.5 border-b border-[var(--border)]">
           <NavLink
             to="/"
             aria-label="LookEng Up - Trang chủ"
@@ -100,7 +108,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
             <img
               src="/icons/LookEng-192x192.png"
               alt=""
-              className="w-7 h-7 rounded-lg object-contain shrink-0"
+              className="w-8 h-8 rounded-lg object-contain shrink-0"
             />
             <BrandLogo className="h-[25px] w-auto shrink-0" />
           </NavLink>
@@ -169,6 +177,43 @@ export function Layout({ children }: { children: React.ReactNode }) {
         <div className="p-3 border-t border-[var(--border)] space-y-1">
           <NavLink
             to="/settings"
+            className="flex items-center gap-2.5 px-3 py-2 mb-1 rounded-[16px] app-surface-2 hover:bg-[var(--matcha)]/40 transition-colors"
+          >
+            {authUser?.photoURL ? (
+              <img
+                src={authUser.photoURL}
+                alt={authUser.displayName}
+                referrerPolicy="no-referrer"
+                className="w-7 h-7 rounded-full object-cover shrink-0"
+              />
+            ) : (
+              <UserCircle2 className="w-7 h-7 text-[var(--text-muted)] shrink-0" strokeWidth={1.75} />
+            )}
+            <div className="min-w-0 flex-1">
+              <p className="text-xs font-bold truncate">
+                {authUser ? authUser.displayName : 'Chế độ Khách'}
+              </p>
+              <p className="text-[11px] text-[var(--text-muted)] truncate">
+                {authUser
+                  ? isAdmin
+                    ? 'Admin • Đã đăng nhập'
+                    : authUser.isAnonymous
+                      ? syncStatus === 'synced'
+                        ? 'Ẩn danh • Đã đồng bộ'
+                        : 'Phiên ẩn danh'
+                      : syncStatus === 'synced'
+                        ? 'Đã đồng bộ'
+                        : syncStatus === 'syncing'
+                          ? 'Đang đồng bộ...'
+                          : authUser.provider === 'password'
+                            ? 'Tài khoản Email'
+                            : 'Tài khoản Google'
+                  : 'Đăng nhập để đồng bộ'}
+              </p>
+            </div>
+          </NavLink>
+          <NavLink
+            to="/settings"
             className={({ isActive }) =>
               `flex items-center gap-3 px-3.5 py-2 rounded-full text-sm transition-colors ${
                 isActive
@@ -197,7 +242,10 @@ export function Layout({ children }: { children: React.ReactNode }) {
       </aside>
 
       {/* Mobile Top Bar */}
-      <header className="lg:hidden sticky top-0 z-30 h-13 px-3 sm:px-4 flex items-center justify-between gap-2 bg-[var(--sidebar-bg)]/95 backdrop-blur-md border-b border-[var(--border)]">
+      <header
+        data-testid="mobile-top-header"
+        className="lg:hidden sticky top-0 z-30 h-14 px-3 sm:px-4 flex items-center justify-between gap-1.5 bg-[var(--sidebar-bg)]/95 backdrop-blur-md border-b border-[var(--border)]"
+      >
         <div className="flex items-center gap-1.5 sm:gap-2 min-w-0">
           {showBackButton && (
             <button
@@ -218,9 +266,9 @@ export function Layout({ children }: { children: React.ReactNode }) {
             <img
               src="/icons/LookEng-192x192.png"
               alt=""
-              className="w-6 h-6 min-[380px]:w-7 min-[380px]:h-7 rounded-lg object-contain shrink-0"
+              className="w-[27px] h-[27px] min-[380px]:w-8 min-[380px]:h-8 rounded-lg object-contain shrink-0"
             />
-            <BrandLogo className="h-[21px] min-[380px]:h-[24px] w-auto shrink-0" />
+            <BrandLogo className="h-[23px] min-[380px]:h-[27px] w-auto shrink-0" />
           </NavLink>
           <PWAInstallButton compact />
         </div>

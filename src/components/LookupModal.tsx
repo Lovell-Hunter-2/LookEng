@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'react';
-import { useLocation } from 'react-router-dom';
+import { useLocation, useNavigate } from 'react-router-dom';
 import { X } from 'lucide-react';
 import { useApp } from '../store/useApp';
 import { DictionaryResult } from './DictionaryResult';
@@ -7,6 +7,7 @@ import { StoryWordPopover } from './StoryWordPopover';
 
 export function LookupModal() {
   const location = useLocation();
+  const navigate = useNavigate();
   const lookupModalWord = useApp((s) => s.lookupModalWord);
   const lookupAnchorEl = useApp((s) => s.lookupAnchorEl);
   const lookupLocalTranslation = useApp((s) => s.lookupLocalTranslation);
@@ -58,6 +59,10 @@ export function LookupModal() {
             sourceRef: lookupSourceRef,
           })
         }
+        onOpenFullLookup={(nextWord) => {
+          openLookupModal(null);
+          navigate(`/?q=${encodeURIComponent(nextWord)}`);
+        }}
         onClose={() => openLookupModal(null)}
       />
     );

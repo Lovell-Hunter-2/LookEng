@@ -1,0 +1,800 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Pillar 0: Global Default-Deny Safety Net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // ---------------------------------------------------------
+    // Global Hardened Primitives
+    // ---------------------------------------------------------
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerifiedNonAnonymous() {
+      return isSignedIn() &&
+        request.auth.token.email_verified == true &&
+        request.auth.token.firebase.sign_in_provider != 'anonymous';
+    }
+
+    function isOwner(uid) {
+      return isSignedIn() && request.auth.uid == uid;
+    }
+
+    function isBootstrappedSuperAdmin() {
+      return isVerifiedNonAnonymous() &&
+        request.auth.token.email is string &&
+        request.auth.token.email in [
+          'ngominhthuanbg1612007@gmail.com',
+          'taikhoanphubg4@gmail.com'
+        ];
+    }
+
+    function isAdmin() {
+      return isVerifiedNonAnonymous() && (
+        isBootstrappedSuperAdmin() ||
+        exists(/databases/$(database)/documents/admins/$(request.auth.uid))
+      );
+    }
+
+    function isValidDayKey(day) {
+      return day is string && day.size() == 10 && day.matches('^\\d{4}-\\d{2}-\\d{2}$');
+    }
+
+    function isValidPlatform(p) {
+      return p is string && p in ['web', 'pwa', 'mobile_web'];
+    }
+
+    // ---------------------------------------------------------
+    // Entity Validation Blueprints (Pillar 2: Anti-Update-Gap)
+    // ---------------------------------------------------------
+    function isValidUserProfile(data, uid) {
+      return data.keys().hasAll([
+          'uid', 'displayName', 'photoURL', 'role', 'accountStatus',
+          'learningStreak', 'learningPoints', 'totalSavedWords',
+          'totalReviewedCards', 'activeDaysCount', 'revision',
+          'createdAt', 'updatedAt'
+        ]) &&
+        data.keys().hasOnly([
+          'uid', 'displayName', 'photoURL', 'role', 'accountStatus',
+          'learningStreak', 'learningPoints', 'totalSavedWords',
+          'totalReviewedCards', 'activeDaysCount', 'revision',
+          'lastSyncAt', 'createdAt', 'updatedAt'
+        ]) &&
+        data.uid == uid &&
+        isValidId(data.uid) &&
+        data.displayName is string && data.displayName.size() <= 120 &&
+        data.photoURL is string && data.photoURL.size() <= 512 &&
+        data.role in ['user', 'admin', 'super_admin'] &&
+        data.accountStatus in ['active', 'locked'] &&
+        data.learningStreak is number && data.learningStreak >= 0 && data.learningStreak <= 100000 &&
+        data.learningPoints is number && data.learningPoints >= 0 && data.learningPoints <= 100000000 &&
+        data.totalSavedWords is number && data.totalSavedWords >= 0 && data.totalSavedWords <= 1000000 &&
+        data.totalReviewedCards is number && data.totalReviewedCards >= 0 && data.totalReviewedCards <= 10000000 &&
+        data.activeDaysCount is number && data.activeDaysCount >= 0 && data.activeDaysCount <= 100000 &&
+        data.revision is number && data.revision >= 0 &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp &&
+        (!('lastSyncAt' in data) || data.lastSyncAt is timestamp);
+    }
+
+    function isValidUserPrivateInfo(data, uid) {
+      return data.keys().hasAll(['uid', 'email', 'lastPlatform', 'createdAt', 'updatedAt']) &&
+        data.keys().hasOnly(['uid', 'email', 'lastPlatform', 'lastSeenBucket', 'createdAt', 'updatedAt']) &&
+        data.uid == uid &&
+        isValidId(data.uid) &&
+        data.email is string && data.email.size() <= 254 &&
+        isValidPlatform(data.lastPlatform) &&
+        (!('lastSeenBucket' in data) || (data.lastSeenBucket is string && data.lastSeenBucket.size() <= 32)) &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    function isValidUserSettings(data, uid) {
+      return data.keys().hasAll([
+          'uid', 'theme', 'lastDictTab', 'defaultDictTab',
+          'fontSize', 'reduceMotion', 'aiOrder', 'revision',
+          'mutationId', 'createdAt', 'updatedAt'
+        ]) &&
+        data.keys().hasOnly([
+          'uid', 'theme', 'lastDictTab', 'defaultDictTab',
+          'fontSize', 'reduceMotion', 'aiOrder', 'revision',
+          'mutationId', 'createdAt', 'updatedAt'
+        ]) &&
+        data.uid == uid &&
+        data.theme in ['light', 'dark', 'system'] &&
+        data.lastDictTab in ['en', 'vi'] &&
+        data.defaultDictTab in ['en', 'vi'] &&
+        data.fontSize in ['S', 'M', 'L'] &&
+        data.reduceMotion is bool &&
+        data.aiOrder is list && data.aiOrder.size() >= 1 && data.aiOrder.size() <= 5 &&
+        data.aiOrder[0] is string && data.aiOrder[0].size() <= 32 &&
+        data.revision is number && data.revision >= 0 &&
+        data.mutationId is string && data.mutationId.size() >= 1 && data.mutationId.size() <= 128 &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    function isValidVocabItem(data, uid, docId) {
+      return data.keys().hasAll([
+          'uid', 'docId', 'entryId', 'term', 'normalizedTerm', 'entryType',
+          'meaningVi', 'isFavorite', 'learningStatus', 'ease', 'interval',
+          'reps', 'lapses', 'reviewCount', 'correctCount', 'incorrectCount',
+          'nextReviewAt', 'clientCreatedAt', 'clientUpdatedAt', 'deleted',
+          'revision', 'mutationId', 'createdAt', 'updatedAt'
+        ]) &&
+        data.keys().hasOnly([
+          'uid', 'docId', 'entryId', 'term', 'normalizedTerm', 'entryType',
+          'meaningVi', 'definitionEn', 'pronunciation', 'partOfSpeech',
+          'exampleEn', 'exampleVi', 'level', 'topic', 'notes', 'isFavorite',
+          'learningStatus', 'ease', 'interval', 'reps', 'lapses',
+          'reviewCount', 'correctCount', 'incorrectCount', 'nextReviewAt',
+          'lastReviewedAt', 'sourceRefs', 'clientCreatedAt', 'clientUpdatedAt',
+          'deleted', 'revision', 'mutationId', 'createdAt', 'updatedAt'
+        ]) &&
+        data.uid == uid &&
+        data.docId == docId &&
+        data.entryId is string && data.entryId.size() >= 1 && data.entryId.size() <= 200 &&
+        data.term is string && data.term.size() >= 1 && data.term.size() <= 200 &&
+        data.normalizedTerm is string && data.normalizedTerm.size() >= 1 && data.normalizedTerm.size() <= 200 &&
+        data.entryType in ['word', 'phrasal verb', 'collocation', 'expression'] &&
+        data.meaningVi is string && data.meaningVi.size() <= 2000 &&
+        (!('definitionEn' in data) || (data.definitionEn is string && data.definitionEn.size() <= 2000)) &&
+        (!('pronunciation' in data) || (data.pronunciation is string && data.pronunciation.size() <= 200)) &&
+        (!('partOfSpeech' in data) || (data.partOfSpeech is string && data.partOfSpeech.size() <= 120)) &&
+        (!('exampleEn' in data) || (data.exampleEn is string && data.exampleEn.size() <= 1000)) &&
+        (!('exampleVi' in data) || (data.exampleVi is string && data.exampleVi.size() <= 1000)) &&
+        (!('level' in data) || (data.level is string && data.level.size() <= 16)) &&
+        (!('topic' in data) || (data.topic is string && data.topic.size() <= 120)) &&
+        (!('notes' in data) || (data.notes is string && data.notes.size() <= 2000)) &&
+        (!('sourceRefs' in data) || (data.sourceRefs is list && data.sourceRefs.size() <= 20 && (data.sourceRefs.size() == 0 || data.sourceRefs[0] is map))) &&
+        data.isFavorite is bool &&
+        data.learningStatus in ['new', 'learning', 'reviewing', 'mastered'] &&
+        data.ease is number && data.interval is number &&
+        data.reps is number && data.lapses is number &&
+        data.reviewCount is number && data.correctCount is number && data.incorrectCount is number &&
+        data.nextReviewAt is number &&
+        (!('lastReviewedAt' in data) || data.lastReviewedAt is number) &&
+        data.clientCreatedAt is number && data.clientUpdatedAt is number &&
+        data.deleted is bool &&
+        data.revision is number && data.revision >= 0 &&
+        data.mutationId is string && data.mutationId.size() >= 1 && data.mutationId.size() <= 128 &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    function isValidFavoriteItem(data, uid, docId) {
+      return data.keys().hasAll([
+          'uid', 'docId', 'favId', 'favType', 'label', 'addedAt',
+          'clientUpdatedAt', 'deleted', 'revision', 'mutationId',
+          'createdAt', 'updatedAt'
+        ]) &&
+        data.keys().hasOnly([
+          'uid', 'docId', 'favId', 'favType', 'label', 'subLabel',
+          'category', 'addedAt', 'clientUpdatedAt', 'deleted',
+          'revision', 'mutationId', 'createdAt', 'updatedAt'
+        ]) &&
+        data.uid == uid &&
+        data.docId == docId &&
+        data.favId is string && data.favId.size() >= 1 && data.favId.size() <= 200 &&
+        data.favType in ['word', 'quote', 'story'] &&
+        data.label is string && data.label.size() <= 500 &&
+        (!('subLabel' in data) || (data.subLabel is string && data.subLabel.size() <= 1000)) &&
+        (!('category' in data) || (data.category is string && data.category.size() <= 120)) &&
+        data.addedAt is number &&
+        data.clientUpdatedAt is number &&
+        data.deleted is bool &&
+        data.revision is number &&
+        data.mutationId is string && data.mutationId.size() >= 1 && data.mutationId.size() <= 128 &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    function isValidHistoryItem(data, uid, docId) {
+      return data.keys().hasAll([
+          'uid', 'docId', 'word', 'lang', 'recordType', 'searchedAt',
+          'clientUpdatedAt', 'deleted', 'revision', 'mutationId',
+          'createdAt', 'updatedAt'
+        ]) &&
+        data.keys().hasOnly([
+          'uid', 'docId', 'word', 'lang', 'recordType', 'searchedAt',
+          'clientUpdatedAt', 'deleted', 'revision', 'mutationId',
+          'createdAt', 'updatedAt'
+        ]) &&
+        data.uid == uid &&
+        data.docId == docId &&
+        data.word is string && data.word.size() >= 1 && data.word.size() <= 300 &&
+        data.lang in ['en', 'vi', 'translate'] &&
+        data.recordType in ['lookup', 'translate'] &&
+        data.searchedAt is number &&
+        data.clientUpdatedAt is number &&
+        data.deleted is bool &&
+        data.revision is number &&
+        data.mutationId is string && data.mutationId.size() >= 1 && data.mutationId.size() <= 128 &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    function isValidProgressItem(data, uid, docId) {
+      return data.keys().hasAll([
+          'uid', 'docId', 'progressKey', 'kind', 'module', 'itemId',
+          'completed', 'clientUpdatedAt', 'deleted', 'revision',
+          'mutationId', 'createdAt', 'updatedAt'
+        ]) &&
+        data.keys().hasOnly([
+          'uid', 'docId', 'progressKey', 'kind', 'module', 'itemId',
+          'completed', 'score', 'paragraphIndex', 'clientUpdatedAt',
+          'deleted', 'revision', 'mutationId', 'createdAt', 'updatedAt'
+        ]) &&
+        data.uid == uid &&
+        data.docId == docId &&
+        data.progressKey is string && data.progressKey.size() >= 1 && data.progressKey.size() <= 200 &&
+        data.kind in ['module', 'grammar', 'story'] &&
+        data.module is string && data.module.size() >= 1 && data.module.size() <= 40 &&
+        data.itemId is string && data.itemId.size() >= 1 && data.itemId.size() <= 160 &&
+        data.completed is bool &&
+        (!('score' in data) || data.score is number) &&
+        (!('paragraphIndex' in data) || data.paragraphIndex is number) &&
+        data.clientUpdatedAt is number &&
+        data.deleted is bool &&
+        data.revision is number &&
+        data.mutationId is string && data.mutationId.size() >= 1 && data.mutationId.size() <= 128 &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    function isValidLearningDay(data, uid, day) {
+      return data.keys().hasAll([
+          'uid', 'day', 'reviewed', 'points', 'actionCount',
+          'categoryPoints', 'activities', 'clientUpdatedAt', 'revision',
+          'mutationId', 'createdAt', 'updatedAt'
+        ]) &&
+        data.keys().hasOnly([
+          'uid', 'day', 'reviewed', 'points', 'actionCount',
+          'categoryPoints', 'activities', 'clientUpdatedAt', 'revision',
+          'mutationId', 'createdAt', 'updatedAt'
+        ]) &&
+        data.uid == uid &&
+        data.day == day &&
+        isValidDayKey(data.day) &&
+        data.reviewed is number && data.reviewed >= 0 && data.reviewed <= 100000 &&
+        data.points is number && data.points >= 0 && data.points <= 100000 &&
+        data.actionCount is number && data.actionCount >= 0 && data.actionCount <= 100000 &&
+        data.categoryPoints is map && data.categoryPoints.keys().size() <= 10 &&
+        data.activities is list && data.activities.size() <= 250 &&
+        (data.activities.size() == 0 || data.activities[0] is map) &&
+        data.clientUpdatedAt is number &&
+        data.revision is number &&
+        data.mutationId is string && data.mutationId.size() >= 1 && data.mutationId.size() <= 128 &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    function isValidCustomList(data, uid, docId) {
+      return data.keys().hasAll([
+          'uid', 'docId', 'name', 'words', 'clientCreatedAt',
+          'clientUpdatedAt', 'deleted', 'revision', 'mutationId',
+          'createdAt', 'updatedAt'
+        ]) &&
+        data.keys().hasOnly([
+          'uid', 'docId', 'name', 'words', 'clientCreatedAt',
+          'clientUpdatedAt', 'deleted', 'revision', 'mutationId',
+          'createdAt', 'updatedAt'
+        ]) &&
+        data.uid == uid &&
+        data.docId == docId &&
+        data.name is string && data.name.size() >= 1 && data.name.size() <= 120 &&
+        data.words is list && data.words.size() <= 500 &&
+        (data.words.size() == 0 || data.words[0] is map) &&
+        data.clientCreatedAt is number &&
+        data.clientUpdatedAt is number &&
+        data.deleted is bool &&
+        data.revision is number &&
+        data.mutationId is string && data.mutationId.size() >= 1 && data.mutationId.size() <= 128 &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    function isValidSyncMeta(data, uid) {
+      return data.keys().hasAll([
+          'uid', 'deviceId', 'guestMerged', 'lastRevision',
+          'recentMutationIds', 'createdAt', 'updatedAt'
+        ]) &&
+        data.keys().hasOnly([
+          'uid', 'deviceId', 'guestMerged', 'lastRevision',
+          'recentMutationIds', 'createdAt', 'updatedAt'
+        ]) &&
+        data.uid == uid &&
+        data.deviceId is string && data.deviceId.size() >= 1 && data.deviceId.size() <= 128 &&
+        data.guestMerged is bool &&
+        data.lastRevision is number && data.lastRevision >= 0 &&
+        data.recentMutationIds is list && data.recentMutationIds.size() <= 20 &&
+        (data.recentMutationIds.size() == 0 || data.recentMutationIds[0] is string) &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    function isValidActivitySession(data, sessionId) {
+      return data.keys().hasAll([
+          'sessionId', 'uid', 'day', 'platform', 'status',
+          'activeSeconds', 'expiresAtMs', 'createdAt', 'updatedAt'
+        ]) &&
+        data.keys().hasOnly([
+          'sessionId', 'uid', 'day', 'platform', 'status',
+          'activeSeconds', 'expiresAtMs', 'createdAt', 'updatedAt'
+        ]) &&
+        data.sessionId == sessionId &&
+        isValidId(data.uid) &&
+        isValidDayKey(data.day) &&
+        isValidPlatform(data.platform) &&
+        data.status in ['online', 'offline'] &&
+        data.activeSeconds is number && data.activeSeconds >= 0 && data.activeSeconds <= 86400 &&
+        data.expiresAtMs is number &&
+        data.expiresAtMs >= 0 &&
+        data.expiresAtMs <= request.time.toMillis() + 604800000 + 60000 &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    function isValidDailyMetric(data, day) {
+      return data.keys().hasAll(['day', 'dauCount', 'totalSessions', 'totalActiveSeconds', 'updatedAt']) &&
+        data.keys().hasOnly([
+          'day', 'dauCount', 'newUsersCount', 'returningUsersCount',
+          'totalSessions', 'totalActiveSeconds', 'webCount', 'pwaCount',
+          'mobileWebCount', 'syncErrorsCount', 'updatedAt'
+        ]) &&
+        data.day == day &&
+        isValidDayKey(data.day) &&
+        data.dauCount is number && data.dauCount >= 0 && data.dauCount <= 100000000 &&
+        data.totalSessions is number && data.totalSessions >= 0 && data.totalSessions <= 100000000 &&
+        data.totalActiveSeconds is number && data.totalActiveSeconds >= 0 && data.totalActiveSeconds <= 100000000000 &&
+        (!('newUsersCount' in data) || (data.newUsersCount is number && data.newUsersCount >= 0)) &&
+        (!('returningUsersCount' in data) || (data.returningUsersCount is number && data.returningUsersCount >= 0)) &&
+        (!('webCount' in data) || (data.webCount is number && data.webCount >= 0)) &&
+        (!('pwaCount' in data) || (data.pwaCount is number && data.pwaCount >= 0)) &&
+        (!('mobileWebCount' in data) || (data.mobileWebCount is number && data.mobileWebCount >= 0)) &&
+        (!('syncErrorsCount' in data) || (data.syncErrorsCount is number && data.syncErrorsCount >= 0)) &&
+        data.updatedAt is timestamp;
+    }
+
+    function isValidAdminEntry(data, uid) {
+      return data.keys().hasAll(['uid', 'email', 'role', 'protected', 'grantedBy', 'createdAt', 'updatedAt']) &&
+        data.keys().hasOnly(['uid', 'email', 'role', 'protected', 'grantedBy', 'createdAt', 'updatedAt']) &&
+        data.uid == uid &&
+        isValidId(data.uid) &&
+        data.email is string && data.email.size() >= 3 && data.email.size() <= 254 &&
+        data.role in ['super_admin', 'admin'] &&
+        data.protected is bool &&
+        data.grantedBy is string && data.grantedBy.size() >= 1 && data.grantedBy.size() <= 254 &&
+        data.createdAt is timestamp &&
+        data.updatedAt is timestamp;
+    }
+
+    function isValidAdminLog(data, logId) {
+      return data.keys().hasAll(['logId', 'actorUid', 'actorEmail', 'action', 'targetUid', 'details', 'createdAt']) &&
+        data.keys().hasOnly(['logId', 'actorUid', 'actorEmail', 'action', 'targetUid', 'details', 'createdAt']) &&
+        data.logId == logId &&
+        isValidId(data.actorUid) &&
+        data.actorEmail is string && data.actorEmail.size() >= 3 && data.actorEmail.size() <= 254 &&
+        data.action is string && data.action.size() >= 1 && data.action.size() <= 100 &&
+        data.targetUid is string && data.targetUid.size() <= 128 &&
+        data.details is string && data.details.size() <= 1000 &&
+        data.createdAt is timestamp;
+    }
+
+    function isValidSyncError(data, errorId) {
+      return data.keys().hasAll(['errorId', 'uid', 'code', 'area', 'message', 'expiresAtMs', 'createdAt']) &&
+        data.keys().hasOnly(['errorId', 'uid', 'code', 'area', 'message', 'expiresAtMs', 'createdAt']) &&
+        data.errorId == errorId &&
+        isValidId(data.uid) &&
+        data.code is string && data.code.size() >= 1 && data.code.size() <= 64 &&
+        data.area is string && data.area.size() >= 1 && data.area.size() <= 64 &&
+        data.message is string && data.message.size() >= 1 && data.message.size() <= 300 &&
+        data.expiresAtMs is number &&
+        data.expiresAtMs >= 0 &&
+        data.expiresAtMs <= request.time.toMillis() + 604800000 + 60000 &&
+        data.createdAt is timestamp;
+    }
+
+    function isValidSystemHealth(data, docId) {
+      return data.keys().hasAll([
+          'docId', 'lastCleanupAtMs', 'deletedExpiredSessions',
+          'deletedExpiredErrors', 'clearedStaleLastSeen', 'status', 'updatedAt'
+        ]) &&
+        data.keys().hasOnly([
+          'docId', 'lastCleanupAtMs', 'deletedExpiredSessions',
+          'deletedExpiredErrors', 'clearedStaleLastSeen', 'status', 'updatedAt'
+        ]) &&
+        data.docId == docId &&
+        data.lastCleanupAtMs is number &&
+        data.deletedExpiredSessions is number &&
+        data.deletedExpiredErrors is number &&
+        data.clearedStaleLastSeen is number &&
+        data.status in ['ok', 'warning', 'idle'] &&
+        data.updatedAt is timestamp;
+    }
+
+    // ---------------------------------------------------------
+    // Connection Probe Document (read-only ping)
+    // ---------------------------------------------------------
+    match /test/connection {
+      allow get: if true;
+      allow list, write: if false;
+    }
+
+    // ---------------------------------------------------------
+    // Users Root Profile (Non-PII) & Split Private Subcollections
+    // ---------------------------------------------------------
+    match /users/{uid} {
+      allow get: if isValidId(uid) && (isOwner(uid) || isAdmin());
+      allow list: if isAdmin();
+
+      allow create: if isValidId(uid) &&
+        isOwner(uid) &&
+        isValidUserProfile(incoming(), uid) &&
+        incoming().uid == request.auth.uid &&
+        incoming().role == 'user' &&
+        incoming().accountStatus == 'active' &&
+        incoming().createdAt == request.time &&
+        incoming().updatedAt == request.time;
+
+      allow update: if isValidId(uid) &&
+        isValidUserProfile(incoming(), uid) &&
+        incoming().uid == existing().uid &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().updatedAt == request.time &&
+        (
+          (
+            isOwner(uid) &&
+            incoming().role == existing().role &&
+            incoming().accountStatus == existing().accountStatus &&
+            incoming().diff(existing()).affectedKeys().hasOnly([
+              'displayName', 'photoURL', 'learningStreak', 'learningPoints',
+              'totalSavedWords', 'totalReviewedCards', 'activeDaysCount',
+              'revision', 'lastSyncAt', 'updatedAt'
+            ])
+          ) ||
+          (
+            isAdmin() &&
+            !(existing().role == 'super_admin' && (incoming().role != 'super_admin' || incoming().accountStatus != 'active')) &&
+            incoming().diff(existing()).affectedKeys().hasOnly(['role', 'accountStatus', 'updatedAt'])
+          )
+        );
+
+      allow delete: if isValidId(uid) && (isOwner(uid) || (isAdmin() && existing().role != 'super_admin'));
+
+      // PII Isolation: private email & platform info
+      match /private/info {
+        allow get: if isValidId(uid) && (isOwner(uid) || isAdmin());
+        allow list: if false;
+
+        allow create: if isValidId(uid) &&
+          isOwner(uid) &&
+          isValidUserPrivateInfo(incoming(), uid) &&
+          incoming().createdAt == request.time &&
+          incoming().updatedAt == request.time;
+
+        allow update: if isValidId(uid) &&
+          isValidUserPrivateInfo(incoming(), uid) &&
+          incoming().uid == existing().uid &&
+          incoming().createdAt == existing().createdAt &&
+          incoming().updatedAt == request.time &&
+          (
+            (
+              isOwner(uid) &&
+              incoming().diff(existing()).affectedKeys().hasOnly(['email', 'lastPlatform', 'lastSeenBucket', 'updatedAt'])
+            ) ||
+            (
+              isAdmin() &&
+              incoming().diff(existing()).affectedKeys().hasOnly(['lastSeenBucket', 'updatedAt'])
+            )
+          );
+
+        allow delete: if isValidId(uid) && (isOwner(uid) || isAdmin());
+      }
+
+      // Synced Settings (Owner-only)
+      match /settings/preferences {
+        allow get: if isValidId(uid) && isOwner(uid);
+        allow list: if false;
+        allow create: if isValidId(uid) && isOwner(uid) &&
+          isValidUserSettings(incoming(), uid) &&
+          incoming().createdAt == request.time &&
+          incoming().updatedAt == request.time;
+        allow update: if isValidId(uid) && isOwner(uid) &&
+          isValidUserSettings(incoming(), uid) &&
+          incoming().uid == existing().uid &&
+          incoming().createdAt == existing().createdAt &&
+          incoming().updatedAt == request.time &&
+          incoming().diff(existing()).affectedKeys().hasOnly([
+            'theme', 'lastDictTab', 'defaultDictTab', 'fontSize',
+            'reduceMotion', 'aiOrder', 'revision', 'mutationId', 'updatedAt'
+          ]);
+        allow delete: if isValidId(uid) && (isOwner(uid) || isAdmin());
+      }
+
+      // Personal Vocabulary (Owner-only read/write, Admin can only delete on account deletion)
+      match /vocab/{docId} {
+        allow get: if isValidId(uid) && isValidId(docId) && isOwner(uid);
+        allow list: if isValidId(uid) && isOwner(uid) && resource.data.uid == request.auth.uid;
+        allow create: if isValidId(uid) && isValidId(docId) && isOwner(uid) &&
+          isValidVocabItem(incoming(), uid, docId) &&
+          incoming().createdAt == request.time &&
+          incoming().updatedAt == request.time;
+        allow update: if isValidId(uid) && isValidId(docId) && isOwner(uid) &&
+          isValidVocabItem(incoming(), uid, docId) &&
+          incoming().uid == existing().uid &&
+          incoming().docId == existing().docId &&
+          incoming().createdAt == existing().createdAt &&
+          incoming().updatedAt == request.time &&
+          incoming().diff(existing()).affectedKeys().hasOnly([
+            'term', 'normalizedTerm', 'entryType', 'meaningVi', 'definitionEn',
+            'pronunciation', 'partOfSpeech', 'exampleEn', 'exampleVi', 'level',
+            'topic', 'notes', 'isFavorite', 'learningStatus', 'ease', 'interval',
+            'reps', 'lapses', 'reviewCount', 'correctCount', 'incorrectCount',
+            'nextReviewAt', 'lastReviewedAt', 'sourceRefs', 'clientUpdatedAt',
+            'deleted', 'revision', 'mutationId', 'updatedAt'
+          ]);
+        allow delete: if isValidId(uid) && isValidId(docId) && (isOwner(uid) || isAdmin());
+      }
+
+      // Personal Favorites (Owner-only)
+      match /favorites/{docId} {
+        allow get: if isValidId(uid) && isValidId(docId) && isOwner(uid);
+        allow list: if isValidId(uid) && isOwner(uid) && resource.data.uid == request.auth.uid;
+        allow create: if isValidId(uid) && isValidId(docId) && isOwner(uid) &&
+          isValidFavoriteItem(incoming(), uid, docId) &&
+          incoming().createdAt == request.time &&
+          incoming().updatedAt == request.time;
+        allow update: if isValidId(uid) && isValidId(docId) && isOwner(uid) &&
+          isValidFavoriteItem(incoming(), uid, docId) &&
+          incoming().uid == existing().uid &&
+          incoming().docId == existing().docId &&
+          incoming().createdAt == existing().createdAt &&
+          incoming().updatedAt == request.time &&
+          incoming().diff(existing()).affectedKeys().hasOnly([
+            'label', 'subLabel', 'category', 'addedAt', 'clientUpdatedAt',
+            'deleted', 'revision', 'mutationId', 'updatedAt'
+          ]);
+        allow delete: if isValidId(uid) && isValidId(docId) && (isOwner(uid) || isAdmin());
+      }
+
+      // Personal Lookup & Translate History (Strictly Owner-only; Admin cannot read searched words)
+      match /history/{docId} {
+        allow get: if isValidId(uid) && isValidId(docId) && isOwner(uid);
+        allow list: if isValidId(uid) && isOwner(uid) && resource.data.uid == request.auth.uid;
+        allow create: if isValidId(uid) && isValidId(docId) && isOwner(uid) &&
+          isValidHistoryItem(incoming(), uid, docId) &&
+          incoming().createdAt == request.time &&
+          incoming().updatedAt == request.time;
+        allow update: if isValidId(uid) && isValidId(docId) && isOwner(uid) &&
+          isValidHistoryItem(incoming(), uid, docId) &&
+          incoming().uid == existing().uid &&
+          incoming().docId == existing().docId &&
+          incoming().createdAt == existing().createdAt &&
+          incoming().updatedAt == request.time &&
+          incoming().diff(existing()).affectedKeys().hasOnly([
+            'searchedAt', 'clientUpdatedAt', 'deleted', 'revision', 'mutationId', 'updatedAt'
+          ]);
+        allow delete: if isValidId(uid) && isValidId(docId) && (isOwner(uid) || isAdmin());
+      }
+
+      // Module / Grammar / Story Progress (Owner-only)
+      match /progress/{docId} {
+        allow get: if isValidId(uid) && isValidId(docId) && isOwner(uid);
+        allow list: if isValidId(uid) && isOwner(uid) && resource.data.uid == request.auth.uid;
+        allow create: if isValidId(uid) && isValidId(docId) && isOwner(uid) &&
+          isValidProgressItem(incoming(), uid, docId) &&
+          incoming().createdAt == request.time &&
+          incoming().updatedAt == request.time;
+        allow update: if isValidId(uid) && isValidId(docId) && isOwner(uid) &&
+          isValidProgressItem(incoming(), uid, docId) &&
+          incoming().uid == existing().uid &&
+          incoming().docId == existing().docId &&
+          incoming().createdAt == existing().createdAt &&
+          incoming().updatedAt == request.time &&
+          incoming().diff(existing()).affectedKeys().hasOnly([
+            'completed', 'score', 'paragraphIndex', 'clientUpdatedAt',
+            'deleted', 'revision', 'mutationId', 'updatedAt'
+          ]);
+        allow delete: if isValidId(uid) && isValidId(docId) && (isOwner(uid) || isAdmin());
+      }
+
+      // Learning Days Heatmap & Activity Breakdown (Owner-only)
+      match /learningDays/{day} {
+        allow get: if isValidId(uid) && isValidDayKey(day) && isOwner(uid);
+        allow list: if isValidId(uid) && isOwner(uid) && resource.data.uid == request.auth.uid;
+        allow create: if isValidId(uid) && isValidDayKey(day) && isOwner(uid) &&
+          isValidLearningDay(incoming(), uid, day) &&
+          incoming().createdAt == request.time &&
+          incoming().updatedAt == request.time;
+        allow update: if isValidId(uid) && isValidDayKey(day) && isOwner(uid) &&
+          isValidLearningDay(incoming(), uid, day) &&
+          incoming().uid == existing().uid &&
+          incoming().day == existing().day &&
+          incoming().createdAt == existing().createdAt &&
+          incoming().updatedAt == request.time &&
+          incoming().diff(existing()).affectedKeys().hasOnly([
+            'reviewed', 'points', 'actionCount', 'categoryPoints', 'activities',
+            'clientUpdatedAt', 'revision', 'mutationId', 'updatedAt'
+          ]);
+        allow delete: if isValidId(uid) && isValidDayKey(day) && (isOwner(uid) || isAdmin());
+      }
+
+      // Custom Vocabulary Lists (Owner-only)
+      match /lists/{docId} {
+        allow get: if isValidId(uid) && isValidId(docId) && isOwner(uid);
+        allow list: if isValidId(uid) && isOwner(uid) && resource.data.uid == request.auth.uid;
+        allow create: if isValidId(uid) && isValidId(docId) && isOwner(uid) &&
+          isValidCustomList(incoming(), uid, docId) &&
+          incoming().createdAt == request.time &&
+          incoming().updatedAt == request.time;
+        allow update: if isValidId(uid) && isValidId(docId) && isOwner(uid) &&
+          isValidCustomList(incoming(), uid, docId) &&
+          incoming().uid == existing().uid &&
+          incoming().docId == existing().docId &&
+          incoming().createdAt == existing().createdAt &&
+          incoming().updatedAt == request.time &&
+          incoming().diff(existing()).affectedKeys().hasOnly([
+            'name', 'words', 'clientUpdatedAt', 'deleted', 'revision', 'mutationId', 'updatedAt'
+          ]);
+        allow delete: if isValidId(uid) && isValidId(docId) && (isOwner(uid) || isAdmin());
+      }
+
+      // Sync Checkpoint State (Owner-only)
+      match /syncMeta/state {
+        allow get: if isValidId(uid) && isOwner(uid);
+        allow list: if false;
+        allow create: if isValidId(uid) && isOwner(uid) &&
+          isValidSyncMeta(incoming(), uid) &&
+          incoming().createdAt == request.time &&
+          incoming().updatedAt == request.time;
+        allow update: if isValidId(uid) && isOwner(uid) &&
+          isValidSyncMeta(incoming(), uid) &&
+          incoming().uid == existing().uid &&
+          incoming().createdAt == existing().createdAt &&
+          incoming().updatedAt == request.time &&
+          incoming().diff(existing()).affectedKeys().hasOnly([
+            'deviceId', 'guestMerged', 'lastRevision', 'recentMutationIds', 'updatedAt'
+          ]);
+        allow delete: if isValidId(uid) && (isOwner(uid) || isAdmin());
+      }
+    }
+
+    // ---------------------------------------------------------
+    // Privacy-Compliant Activity Sessions (7-Day Max Retention)
+    // ---------------------------------------------------------
+    match /activitySessions/{sessionId} {
+      allow get: if isValidId(sessionId) && (isOwner(resource.data.uid) || isAdmin());
+      allow list: if isAdmin() || (isSignedIn() && resource.data.uid == request.auth.uid);
+
+      allow create: if isValidId(sessionId) &&
+        isSignedIn() &&
+        isValidActivitySession(incoming(), sessionId) &&
+        incoming().uid == request.auth.uid &&
+        incoming().createdAt == request.time &&
+        incoming().updatedAt == request.time;
+
+      allow update: if isValidId(sessionId) &&
+        isValidActivitySession(incoming(), sessionId) &&
+        incoming().uid == existing().uid &&
+        incoming().sessionId == existing().sessionId &&
+        incoming().day == existing().day &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().updatedAt == request.time &&
+        (
+          (
+            isOwner(existing().uid) &&
+            incoming().diff(existing()).affectedKeys().hasOnly(['status', 'activeSeconds', 'expiresAtMs', 'updatedAt'])
+          ) ||
+          (
+            isAdmin() &&
+            incoming().diff(existing()).affectedKeys().hasOnly(['status', 'updatedAt'])
+          )
+        );
+
+      allow delete: if isValidId(sessionId) && (isOwner(resource.data.uid) || isAdmin());
+    }
+
+    // ---------------------------------------------------------
+    // Aggregate Daily Metrics (No individual UIDs stored)
+    // ---------------------------------------------------------
+    match /dailyMetrics/{day} {
+      allow get: if isValidDayKey(day) && isAdmin();
+      allow list: if isAdmin();
+      allow create: if isValidDayKey(day) && isSignedIn() &&
+        isValidDailyMetric(incoming(), day) &&
+        incoming().updatedAt == request.time;
+      allow update: if isValidDayKey(day) && isSignedIn() &&
+        isValidDailyMetric(incoming(), day) &&
+        incoming().day == existing().day &&
+        incoming().updatedAt == request.time &&
+        incoming().diff(existing()).affectedKeys().hasOnly([
+          'dauCount', 'newUsersCount', 'returningUsersCount',
+          'totalSessions', 'totalActiveSeconds', 'webCount',
+          'pwaCount', 'mobileWebCount', 'syncErrorsCount', 'updatedAt'
+        ]);
+      allow delete: if isValidDayKey(day) && isAdmin();
+    }
+
+    // ---------------------------------------------------------
+    // Admin Registry, Audit Logs, Sync Errors & System Health
+    // ---------------------------------------------------------
+    match /admins/{uid} {
+      allow get: if isValidId(uid) && (isOwner(uid) || isAdmin());
+      allow list: if isAdmin();
+      allow create: if isValidId(uid) &&
+        isValidAdminEntry(incoming(), uid) &&
+        incoming().createdAt == request.time &&
+        incoming().updatedAt == request.time &&
+        (
+          isAdmin() ||
+          (
+            isBootstrappedSuperAdmin() &&
+            isOwner(uid) &&
+            incoming().role == 'super_admin' &&
+            incoming().protected == true
+          )
+        );
+      allow update: if isValidId(uid) &&
+        isAdmin() &&
+        isValidAdminEntry(incoming(), uid) &&
+        incoming().uid == existing().uid &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().updatedAt == request.time &&
+        !(existing().protected == true && (incoming().role != 'super_admin' || incoming().protected != true)) &&
+        incoming().diff(existing()).affectedKeys().hasOnly(['role', 'protected', 'grantedBy', 'updatedAt']);
+      allow delete: if isValidId(uid) &&
+        isAdmin() &&
+        existing().protected != true;
+    }
+
+    match /adminLogs/{logId} {
+      allow get: if isValidId(logId) && isAdmin();
+      allow list: if isAdmin();
+      allow create: if isValidId(logId) &&
+        isAdmin() &&
+        isValidAdminLog(incoming(), logId) &&
+        incoming().actorUid == request.auth.uid &&
+        incoming().createdAt == request.time;
+      allow update, delete: if false;
+    }
+
+    match /syncErrors/{errorId} {
+      allow get: if isValidId(errorId) && (isAdmin() || (resource != null && isOwner(resource.data.uid)));
+      allow list: if isAdmin() || (isSignedIn() && resource.data.uid == request.auth.uid);
+      allow create: if isValidId(errorId) &&
+        isSignedIn() &&
+        isValidSyncError(incoming(), errorId) &&
+        incoming().uid == request.auth.uid &&
+        incoming().createdAt == request.time;
+      allow update: if false;
+      allow delete: if isValidId(errorId) && (isAdmin() || (resource != null && isOwner(resource.data.uid)));
+    }
+
+    match /systemMeta/{docId} {
+      allow get: if isValidId(docId) && isAdmin();
+      allow list: if isAdmin();
+      allow create, update: if isValidId(docId) &&
+        isAdmin() &&
+        isValidSystemHealth(incoming(), docId) &&
+        incoming().updatedAt == request.time;
+      allow delete: if false;
+    }
+  }
+}

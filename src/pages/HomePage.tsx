@@ -16,6 +16,7 @@ import { DictionaryResult } from '../components/DictionaryResult';
 import { LearningHeatmapCard } from '../components/LearningHeatmapCard';
 import { OfflineDictionaryHomeHint } from '../components/OfflineDictionaryDiscoverability';
 import { STATIC_QUOTES } from '../data/expressions';
+import { useMobileSearchViewport } from '../hooks/useMobileSearchViewport';
 import { db, markModuleItemLearned } from '../services/db';
 import { recordLearningActivity } from '../services/learningActivity';
 import {
@@ -79,9 +80,20 @@ export function HomePage() {
   const [discoverabilityDismissed, setDiscoverabilityDismissed] = useState<boolean>(() =>
     getOfflineDiscoverabilityDismissed()
   );
+  const [isSearchFocused, setIsSearchFocused] = useState(false);
 
   const inputRef = useRef<HTMLInputElement>(null);
+  const formRef = useRef<HTMLFormElement>(null);
   const dropdownRef = useRef<HTMLDivElement>(null);
+  const blurTimeoutRef = useRef<number | null>(null);
+
+  const mobileViewport = useMobileSearchViewport({
+    containerRef: dropdownRef,
+    formRef,
+    inputRef,
+    isFocused: isSearchFocused,
+    hasDropdown: showDropdown && suggestions.length > 0,
+  });
 
   const dailyQuote = useMemo(() => getDailyQuote(STATIC_QUOTES), []);
   const dailyQuoteVocabMap = useMemo(() => {
@@ -215,6 +227,23 @@ export function HomePage() {
     return () => window.removeEventListener('keydown', onKeyDown);
   }, [setSearchParams]);
 
+  // Dismiss suggestion dropdown on outside pointerdown & clean up blur timer on unmount
+  useEffect(() => {
+    const handleOutsidePointerDown = (e: PointerEvent) => {
+      const target = e.target as Node | null;
+      if (!target) return;
+      if (dropdownRef.current?.contains(target)) return;
+      setShowDropdown(false);
+    };
+    document.addEventListener('pointerdown', handleOutsidePointerDown);
+    return () => {
+      document.removeEventListener('pointerdown', handleOutsidePointerDown);
+      if (blurTimeoutRef.current !== null) {
+        window.clearTimeout(blurTimeoutRef.current);
+      }
+    };
+  }, []);
+
   const handleInputChange = (val: string) => {
     setInputValue(val);
     setDictInputDraft(val);
@@ -232,7 +261,15 @@ export function HomePage() {
   const executeSearch = (raw: string) => {
     const trimmed = raw.trim();
     if (!trimmed) return;
+    if (blurTimeoutRef.current !== null) {
+      window.clearTimeout(blurTimeoutRef.current);
+      blurTimeoutRef.current = null;
+    }
     setShowDropdown(false);
+    setIsSearchFocused(false);
+    if (typeof document !== 'undefined' && document.activeElement === inputRef.current) {
+      inputRef.current?.blur();
+    }
 
     const detection = detectInputType(trimmed);
     if (detection.inputType === 'sentence' || detection.inputType === 'paragraph') {
@@ -285,8 +322,44 @@ export function HomePage() {
     inputRef.current?.focus();
   };
 
+  const handleSearchFocus = () => {
+    if (blurTimeoutRef.current !== null) {
+      window.clearTimeout(blurTimeoutRef.current);
+      blurTimeoutRef.current = null;
+    }
+    setIsSearchFocused(true);
+    if (suggestions.length > 0) {
+      setShowDropdown(true);
+    }
+  };
+
+  const handleSearchBlur = (e: React.FocusEvent<HTMLInputElement>) => {
+    const nextFocused = e.relatedTarget as Node | null;
+    if (nextFocused && dropdownRef.current?.contains(nextFocused)) {
+      return;
+    }
+    if (blurTimeoutRef.current !== null) {
+      window.clearTimeout(blurTimeoutRef.current);
+    }
+    // Delay slightly so mobile tap on suggestion button executes before focus state clears
+    blurTimeoutRef.current = window.setTimeout(() => {
+      blurTimeoutRef.current = null;
+      if (document.activeElement !== inputRef.current) {
+        setIsSearchFocused(false);
+        setShowDropdown(false);
+      }
+    }, 150);
+  };
+
   return (
-    <div className="mx-auto w-full max-w-[1100px] space-y-6">
+    <div
+      className="mx-auto w-full max-w-[1100px] space-y-6"
+      style={
+        mobileViewport.bottomReservePx > 0
+          ? { paddingBottom: `${mobileViewport.bottomReservePx}px` }
+          : undefined
+      }
+    >
       {/* Hero / Search Column */}
       <section className="mx-auto w-full max-w-[720px] space-y-4">
         <div className="rounded-[16px] bg-[var(--peach)] border border-[var(--border)] shadow-[var(--shadow-card)] p-5 sm:p-6 home-pattern-card home-pattern-hero">
@@ -305,8 +378,13 @@ export function HomePage() {
         <LearningHeatmapCard />
 
         {/* Search Field + Autocomplete */}
-        <div className="relative" ref={dropdownRef}>
-          <form onSubmit={handleSubmit} className="relative">
+        <div
+          className="relative"
+          ref={dropdownRef}
+          data-testid="home-search-container"
+          data-mobile-keyboard-open={mobileViewport.isKeyboardOpen ? 'true' : 'false'}
+        >
+          <form ref={formRef} onSubmit={handleSubmit} className="relative">
             <Search
               className="w-5 h-5 text-[var(--text-muted)] absolute left-4 top-1/2 -translate-y-1/2 pointer-events-none"
               strokeWidth={1.75}
@@ -316,9 +394,8 @@ export function HomePage() {
               type="text"
               value={inputValue}
               onChange={(e) => handleInputChange(e.target.value)}
-              onFocus={() => {
-                if (suggestions.length > 0) setShowDropdown(true);
-              }}
+              onFocus={handleSearchFocus}
+              onBlur={handleSearchBlur}
               onKeyDown={handleKeyDown}
               placeholder="Nhập từ, cụm từ, thành ngữ hoặc câu..."
               aria-label="Nhập từ, cụm từ, thành ngữ hoặc câu cần tra"
@@ -330,6 +407,7 @@ export function HomePage() {
               {inputValue && (
                 <button
                   type="button"
+                  onMouseDown={(e) => e.preventDefault()}
                   onClick={handleClear}
                   aria-label="Xóa từ khóa"
                   className="min-w-[36px] min-h-[36px] flex items-center justify-center rounded-full hover:bg-[var(--surface-2)] text-[var(--text-muted)]"
@@ -350,12 +428,19 @@ export function HomePage() {
             <ul
               role="listbox"
               aria-label="Gợi ý từ vựng"
-              className="absolute left-0 right-0 mt-2 app-card p-1.5 z-40 max-h-72 overflow-y-auto"
+              data-testid="search-suggestions-listbox"
+              style={
+                mobileViewport.isMobile && isSearchFocused
+                  ? { maxHeight: `${mobileViewport.suggestionMaxHeight}px` }
+                  : undefined
+              }
+              className="absolute left-0 right-0 mt-2 app-card p-1.5 z-40 max-h-72 overflow-y-auto overscroll-contain shadow-[0_12px_28px_rgba(59,50,41,0.14)]"
             >
               {suggestions.map((item, idx) => (
                 <li key={item} role="option" aria-selected={idx === selectedIndex}>
                   <button
                     type="button"
+                    onMouseDown={(e) => e.preventDefault()}
                     onClick={() => executeSearch(item)}
                     className={`w-full flex items-center gap-3 px-3.5 py-2.5 rounded-[12px] text-left text-sm font-medium transition-colors ${
                       idx === selectedIndex

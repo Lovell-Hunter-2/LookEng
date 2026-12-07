@@ -1,5 +1,6 @@
 import { useRef, useState } from 'react';
-import { Download, Smartphone, Trash2, Upload } from 'lucide-react';
+import { Link } from 'react-router-dom';
+import { ChevronRight, Download, FileText, ShieldCheck, Smartphone, Trash2, Upload } from 'lucide-react';
 import { usePWAInstall } from '../hooks/usePWAInstall';
 import {
   DEFAULT_SETTINGS,
@@ -9,8 +10,12 @@ import {
 } from '../services/db';
 import { migrateLegacyVocabularyToUnified } from '../services/vocabFlow';
 import { backfillLegacyLearningActivities } from '../services/learningActivity';
+import { runWithSyncSuppressed } from '../services/cloudSync/syncManager';
+import { AccountCenterSection } from '../components/account/AccountCenterSection';
+import { AdminDashboardSection } from '../components/admin/AdminDashboardSection';
 import { OfflineDictionarySettingsSection } from '../components/OfflineDictionarySettingsSection';
 import { useApp } from '../store/useApp';
+import { useSync } from '../store/useSync';
 import type { DictTab, FontSizeMode } from '../types';
 
 export function SettingsPage() {
@@ -55,9 +60,13 @@ export function SettingsPage() {
       await backfillLegacyLearningActivities(true);
       useApp.getState().bumpActivityVersion();
       await useApp.getState().init();
+      void useSync.getState().syncNow();
       pushToast('Đã nhập dữ liệu thành công', 'success');
-    } catch {
-      pushToast('Tệp JSON không hợp lệ hoặc bị lỗi', 'danger');
+    } catch (err) {
+      pushToast(
+        err instanceof Error ? err.message : 'Tệp JSON không hợp lệ hoặc bị lỗi',
+        'danger'
+      );
     }
   };
 
@@ -77,11 +86,13 @@ export function SettingsPage() {
   };
 
   const handleDeleteAllData = async () => {
-    await db.transaction('rw', db.tables, async () => {
-      for (const table of db.tables) {
-        await table.clear();
-      }
-      await db.settings.put(DEFAULT_SETTINGS);
+    await runWithSyncSuppressed(async () => {
+      await db.transaction('rw', db.tables, async () => {
+        for (const table of db.tables) {
+          await table.clear();
+        }
+        await db.settings.put(DEFAULT_SETTINGS);
+      });
     });
     setDeleteAllStep(0);
     useApp.getState().bumpActivityVersion();
@@ -101,9 +112,12 @@ export function SettingsPage() {
       <div>
         <h1 className="font-display text-2xl sm:text-3xl font-extrabold">Cài đặt</h1>
         <p className="text-sm text-[var(--text-muted)]">
-          Tùy chỉnh giao diện, từ điển offline và sao lưu dữ liệu.
+          Quản lý tài khoản Google, đồng bộ đám mây, từ điển offline và sao lưu dữ liệu.
         </p>
       </div>
+
+      {/* Account Center & Cloud Sync */}
+      <AccountCenterSection />
 
       {/* PWA Install Card */}
       {(isInstallable || isInstalled) && (
@@ -338,6 +352,58 @@ export function SettingsPage() {
           </div>
         </div>
       </section>
+
+      {/* Legal & Privacy Links */}
+      <section id="legal-privacy" className="app-card p-5 space-y-3">
+        <div>
+          <h2 className="font-display font-bold text-lg">Pháp lý &amp; quyền riêng tư</h2>
+          <p className="text-xs text-[var(--text-muted)]">
+            Thông tin minh bạch về dữ liệu tài khoản Google, lưu giữ phiên 7 ngày và điều khoản sử
+            dụng dịch vụ LookEng Up.
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+          <Link
+            to="/privacy"
+            className="flex items-center justify-between gap-3 p-3.5 rounded-[16px] app-surface-2 hover:bg-[var(--mint)]/40 transition-colors"
+          >
+            <div className="flex items-center gap-3 min-w-0">
+              <div className="w-9 h-9 rounded-[12px] bg-[var(--mint)] flex items-center justify-center shrink-0">
+                <ShieldCheck className="w-4 h-4 text-[var(--primary-text)]" strokeWidth={1.75} />
+              </div>
+              <div className="min-w-0">
+                <p className="text-sm font-bold truncate">Chính sách bảo mật</p>
+                <p className="text-xs text-[var(--text-muted)] truncate">
+                  Privacy Policy (VI / EN)
+                </p>
+              </div>
+            </div>
+            <ChevronRight className="w-4 h-4 text-[var(--text-muted)] shrink-0" />
+          </Link>
+
+          <Link
+            to="/terms"
+            className="flex items-center justify-between gap-3 p-3.5 rounded-[16px] app-surface-2 hover:bg-[var(--butter)]/45 transition-colors"
+          >
+            <div className="flex items-center gap-3 min-w-0">
+              <div className="w-9 h-9 rounded-[12px] bg-[var(--butter)] flex items-center justify-center shrink-0">
+                <FileText className="w-4 h-4 text-[var(--text)]" strokeWidth={1.75} />
+              </div>
+              <div className="min-w-0">
+                <p className="text-sm font-bold truncate">Điều khoản sử dụng</p>
+                <p className="text-xs text-[var(--text-muted)] truncate">
+                  Terms of Service (VI / EN)
+                </p>
+              </div>
+            </div>
+            <ChevronRight className="w-4 h-4 text-[var(--text-muted)] shrink-0" />
+          </Link>
+        </div>
+      </section>
+
+      {/* Admin Dashboard (strictly visible only to verified Admin / Super Admin) */}
+      <AdminDashboardSection />
     </div>
   );
 }

@@ -1,4 +1,5 @@
 import React from 'react';
+import { tokenizeClickableEnglishText } from '../services/clickableWordTokenizer';
 import { findLocalExpressionSpanAtOffset } from '../services/smartDictionary';
 import { lookupLocalWordTranslation } from '../services/storyPopoverUtils';
 import type { VocabSourceRefInput } from '../services/vocabFlow';
@@ -56,26 +57,13 @@ export function ClickableEnglishText({
     return set;
   }, [boldWords]);
 
-  // Match an English word together with any immediately attached punctuation (no whitespace)
-  const segments = React.useMemo(() => {
-    const rawSegments = text.split(/([A-Za-z]+(?:['’-][A-Za-z]+)*[^\sA-Za-z]*)/g);
-    let cursor = 0;
-    return rawSegments.map((seg) => {
-      const startOffset = cursor;
-      cursor += seg.length;
-      return { seg, startOffset };
-    });
-  }, [text]);
+  const segments = React.useMemo(() => tokenizeClickableEnglishText(text), [text]);
 
   return (
     <span className={className}>
-      {segments.map(({ seg, startOffset }, idx) => {
-        const match = seg.match(/^([A-Za-z]+(?:['’-][A-Za-z]+)*)([^\sA-Za-z]*)$/);
-        if (match) {
-          const wordPart = match[1];
-          const punctPart = match[2];
-          const normalized = wordPart.replace(/’/g, "'").toLowerCase();
-          const isBold = boldSet?.has(normalized) ?? false;
+      {segments.map((seg, idx) => {
+        if (seg.type === 'word') {
+          const isBold = boldSet?.has(seg.normalized) ?? false;
           return (
             <span key={idx} className="whitespace-nowrap">
               <button
@@ -92,9 +80,12 @@ export function ClickableEnglishText({
                     return;
                   }
 
-                  const spanHit = findLocalExpressionSpanAtOffset(text, startOffset);
-                  const singleWordLocal = lookupLocalWordTranslation(localTranslations, normalized);
-                  let targetTerm = normalized;
+                  const spanHit = findLocalExpressionSpanAtOffset(text, seg.startOffset);
+                  const singleWordLocal = lookupLocalWordTranslation(
+                    localTranslations,
+                    seg.normalized
+                  );
+                  let targetTerm = seg.normalized;
                   let resolvedLocal: LocalWordTranslation | null = singleWordLocal;
 
                   if (spanHit) {
@@ -102,14 +93,14 @@ export function ClickableEnglishText({
                     const exprLocal = lookupLocalWordTranslation(localTranslations, exprTerm);
                     targetTerm = exprTerm;
                     resolvedLocal = exprLocal
-                      ? { ...exprLocal, fallbackWord: normalized }
+                      ? { ...exprLocal, fallbackWord: seg.normalized }
                       : {
                           word: spanHit.match.term,
                           meaningVi: spanHit.match.meaningVi,
                           ipa: spanHit.match.ipa,
                           pos: expressionKindLabel(spanHit.match.kind),
                           note: `Cụm từ trong câu: "${spanHit.match.matchedText}"`,
-                          fallbackWord: normalized,
+                          fallbackWord: seg.normalized,
                         };
                   }
 
@@ -141,15 +132,15 @@ export function ClickableEnglishText({
                     ? 'font-bold underline decoration-[var(--primary-hover)]/60 decoration-2 underline-offset-2'
                     : '[font-weight:inherit]'
                 }`}
-                title={`Tra từ "${normalized}"`}
+                title={`Tra từ "${seg.normalized}"`}
               >
-                {wordPart}
+                {seg.value}
               </button>
-              {punctPart}
+              {seg.trailingPunct}
             </span>
           );
         }
-        return <React.Fragment key={idx}>{seg}</React.Fragment>;
+        return <React.Fragment key={idx}>{seg.value}</React.Fragment>;
       })}
     </span>
   );

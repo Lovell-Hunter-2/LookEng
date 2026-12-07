@@ -77,11 +77,14 @@ import type {
   DictTab,
   EnLookupResponse,
   EnglishCueLexicalEnrichment,
+  LocalWordTranslation,
   SmartInputType,
   ViLookupResponse,
 } from '../types';
 import { AddToListModal } from './AddToListModal';
+import { ClickableEnglishText } from './ClickableEnglishText';
 import { OfflineDictionaryLookupHint } from './OfflineDictionaryDiscoverability';
+import { StoryWordPopover } from './StoryWordPopover';
 
 interface DictionaryResultProps {
   word: string;
@@ -204,6 +207,12 @@ export function DictionaryResult({
   const [viExpanded, setViExpanded] = useState(false);
   const [semanticExpanded, setSemanticExpanded] = useState(false);
   const [localEnrichmentMatchedCount, setLocalEnrichmentMatchedCount] = useState(0);
+  const [activeWordPopover, setActiveWordPopover] = useState<{
+    word: string;
+    anchorEl: HTMLButtonElement;
+    detectedLocal: LocalWordTranslation | null;
+    contextSnippet: string;
+  } | null>(null);
   const lazyEnrichAttemptedRef = useRef<string>('');
   const hydrationAttemptedRef = useRef<string>('');
 
@@ -277,6 +286,7 @@ export function DictionaryResult({
     setViExpanded(false);
     setSemanticExpanded(false);
     setLocalEnrichmentMatchedCount(0);
+    setActiveWordPopover(null);
     setOfflineAvailability('unknown');
     setLookupResolution(null);
     lazyEnrichAttemptedRef.current = '';
@@ -603,6 +613,30 @@ export function DictionaryResult({
     }
   };
 
+  const handleContextWordClick = (
+    clickedWord: string,
+    anchorEl: HTMLButtonElement,
+    detectedLocal?: LocalWordTranslation | null,
+    contextSnippet = ''
+  ) => {
+    setActiveWordPopover({
+      word: clickedWord,
+      anchorEl,
+      detectedLocal: detectedLocal ?? null,
+      contextSnippet,
+    });
+  };
+
+  const renderClickableEn = (text: string) => (
+    <ClickableEnglishText
+      text={text}
+      stopPropagation
+      onWordClick={(clickedWord, anchorEl, detectedLocal) =>
+        handleContextWordClick(clickedWord, anchorEl, detectedLocal, text.trim().slice(0, 180))
+      }
+    />
+  );
+
   if (loading) {
     return (
       <div className="app-card p-6 space-y-4 animate-pulse" aria-busy="true">
@@ -852,12 +886,12 @@ export function DictionaryResult({
             <p className="text-xs font-medium text-[var(--text-muted)]">
               Nội dung do AI tạo ({aiExplanations['global'].provider || 'AI'})
             </p>
-            <p className="text-sm font-semibold">{aiExplanations['global'].simple}</p>
+            <p className="text-sm font-semibold">{renderClickableEn(aiExplanations['global'].simple)}</p>
             <p className="text-sm">{aiExplanations['global'].vi}</p>
             <ul className="space-y-1.5 pt-1">
               {aiExplanations['global'].examples?.map((ex, i) => (
                 <li key={i} className="text-sm">
-                  <p className="italic">{ex.en}</p>
+                  <p className="italic">{renderClickableEn(ex.en)}</p>
                   <p className="text-[var(--text-muted)]">{ex.vi}</p>
                 </li>
               ))}
@@ -1226,7 +1260,7 @@ export function DictionaryResult({
                         </span>
                         <div className="flex-1 min-w-0 space-y-2">
                           <p className="text-base leading-relaxed break-words">
-                            {sense.definition}
+                            {renderClickableEn(sense.definition)}
                             {sense.isSupplemental && (
                               <span
                                 data-supplemental-sense="true"
@@ -1252,7 +1286,7 @@ export function DictionaryResult({
                             <div className="space-y-1.5 pl-3 border-l-2 border-[var(--primary)] bg-[var(--surface-2)]/60 rounded-r-xl py-2 pr-3">
                               {sense.examples.map((ex, exIdx) => (
                                 <p key={exIdx} className="text-sm italic text-[var(--text)] break-words">
-                                  &ldquo;{ex.en}&rdquo;
+                                  &ldquo;{renderClickableEn(ex.en)}&rdquo;
                                 </p>
                               ))}
                             </div>
@@ -1315,11 +1349,13 @@ export function DictionaryResult({
                               <p className="text-xs font-medium text-[var(--text-muted)]">
                                 Nội dung do AI tạo ({aiExplanations[aiKey].provider || 'AI'})
                               </p>
-                              <p className="font-semibold break-words">{aiExplanations[aiKey].simple}</p>
+                              <p className="font-semibold break-words">
+                                {renderClickableEn(aiExplanations[aiKey].simple)}
+                              </p>
                               <p className="break-words">{aiExplanations[aiKey].vi}</p>
                               {aiExplanations[aiKey].examples?.map((ex, i) => (
                                 <div key={i} className="pt-1">
-                                  <p className="italic break-words">{ex.en}</p>
+                                  <p className="italic break-words">{renderClickableEn(ex.en)}</p>
                                   <p className="text-xs text-[var(--text-muted)] break-words">{ex.vi}</p>
                                 </div>
                               ))}
@@ -1356,7 +1392,7 @@ export function DictionaryResult({
                 <p className="text-xs font-medium text-[var(--text-muted)]">Nội dung do AI tạo — Ví dụ mở rộng</p>
                 {extraExamples.map((ex, i) => (
                   <div key={i} className="text-sm">
-                    <p className="font-medium break-words">{ex.en}</p>
+                    <p className="font-medium break-words">{renderClickableEn(ex.en)}</p>
                     <p className="text-[var(--text-muted)] break-words">{ex.vi}</p>
                   </div>
                 ))}
@@ -1483,14 +1519,14 @@ export function DictionaryResult({
                                   )}
                                   {sense.definitionEn && (
                                     <p className="text-xs italic text-[var(--text-muted)] leading-relaxed break-words">
-                                      {sense.definitionEn}
+                                      {renderClickableEn(sense.definitionEn)}
                                     </p>
                                   )}
                                 </div>
                               ) : sense.definitionEn ? (
                                 <div className="space-y-1">
                                   <p className="text-base font-semibold leading-relaxed text-[var(--text)] break-words">
-                                    {sense.definitionEn}
+                                    {renderClickableEn(sense.definitionEn)}
                                     {sense.isSupplemental && (
                                       <span
                                         data-supplemental-sense="true"
@@ -1526,7 +1562,7 @@ export function DictionaryResult({
                                 <div className="space-y-2 pl-3 border-l-2 border-[var(--mint)] bg-[var(--surface-2)]/60 rounded-r-xl py-2 pr-3">
                                   {sense.examples.map((ex, exIdx) => (
                                     <div key={exIdx} className="text-sm space-y-0.5">
-                                      {ex.en && <p className="font-medium break-words">{ex.en}</p>}
+                                      {ex.en && <p className="font-medium break-words">{renderClickableEn(ex.en)}</p>}
                                       {ex.vi && (
                                         <p className="text-[var(--text-muted)] break-words">{ex.vi}</p>
                                       )}
@@ -1636,11 +1672,11 @@ export function DictionaryResult({
               <p className="text-xs font-medium text-[var(--text-muted)]">
                 Nội dung do AI tạo ({aiExplanations['global'].provider || 'AI'})
               </p>
-              <p className="font-semibold">{aiExplanations['global'].simple}</p>
+              <p className="font-semibold">{renderClickableEn(aiExplanations['global'].simple)}</p>
               <p>{aiExplanations['global'].vi}</p>
               {aiExplanations['global'].examples?.map((ex, i) => (
                 <div key={i} className="pt-1">
-                  <p className="italic">{ex.en}</p>
+                  <p className="italic">{renderClickableEn(ex.en)}</p>
                   <p className="text-xs text-[var(--text-muted)]">{ex.vi}</p>
                 </div>
               ))}
@@ -1652,7 +1688,7 @@ export function DictionaryResult({
               <p className="text-xs font-medium text-[var(--text-muted)]">Nội dung do AI tạo — Ví dụ mở rộng</p>
               {extraExamples.map((ex, i) => (
                 <div key={i} className="text-sm">
-                  <p className="font-medium">{ex.en}</p>
+                  <p className="font-medium">{renderClickableEn(ex.en)}</p>
                   <p className="text-[var(--text-muted)]">{ex.vi}</p>
                 </div>
               ))}
@@ -1860,11 +1896,13 @@ export function DictionaryResult({
                             )}
                           </div>
                           {item.meaning && (
-                            <p className="text-xs text-[var(--text)] break-words">{item.meaning}</p>
+                            <p className="text-xs text-[var(--text)] break-words">
+                              {renderClickableEn(item.meaning)}
+                            </p>
                           )}
                           {item.example && (
                             <p className="text-xs italic text-[var(--text-muted)] break-words">
-                              &ldquo;{item.example}&rdquo;
+                              &ldquo;{renderClickableEn(item.example)}&rdquo;
                             </p>
                           )}
                         </li>
@@ -1945,10 +1983,12 @@ export function DictionaryResult({
                                   </span>
                                 )}
                               </div>
-                              <p className="text-xs text-[var(--text)] break-words">{w.meaning}</p>
+                              <p className="text-xs text-[var(--text)] break-words">
+                                {renderClickableEn(w.meaning)}
+                              </p>
                               {w.example && (
                                 <p className="text-xs italic text-[var(--text-muted)] break-words">
-                                  &ldquo;{w.example}&rdquo;
+                                  &ldquo;{renderClickableEn(w.example)}&rdquo;
                                 </p>
                               )}
                             </div>
@@ -1959,7 +1999,7 @@ export function DictionaryResult({
                       {grp.tip && (
                         <div className="p-2.5 rounded-[10px] bg-[var(--butter)]/45 text-xs text-[var(--text)] leading-relaxed">
                           <span className="font-bold mr-1">Mẹo ghi nhớ:</span>
-                          {grp.tip}
+                          {renderClickableEn(grp.tip)}
                         </div>
                       )}
                     </div>
@@ -1975,6 +2015,30 @@ export function DictionaryResult({
           word={headword}
           defaultMeaningVi={defaultMeaning}
           onClose={() => setShowListModal(false)}
+        />
+      )}
+      {activeWordPopover && activeWordPopover.anchorEl.isConnected && (
+        <StoryWordPopover
+          word={activeWordPopover.word}
+          anchorEl={activeWordPopover.anchorEl}
+          localTranslation={activeWordPopover.detectedLocal}
+          sourceLabel={`Tra từ: ${headword}`}
+          sourceRef={{
+            kind: 'dictionary',
+            label: `Tra từ: ${headword}`,
+            route: `/?q=${encodeURIComponent(headword)}`,
+            contextSnippet: activeWordPopover.contextSnippet,
+          }}
+          onSelectWord={(nextWord) =>
+            setActiveWordPopover((prev) =>
+              prev ? { ...prev, word: nextWord, detectedLocal: null } : null
+            )
+          }
+          onOpenFullLookup={(nextWord) => {
+            setActiveWordPopover(null);
+            onSearchWord(nextWord);
+          }}
+          onClose={() => setActiveWordPopover(null)}
         />
       )}
     </article>

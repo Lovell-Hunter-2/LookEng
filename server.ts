@@ -7,6 +7,7 @@ import enHandler from './api/en/[word].js';
 import viHandler from './api/vi/[word].js';
 import aiHandler from './api/ai.js';
 import translateHandler from './api/translate.js';
+import { registerAccountAndAdminRoutes } from './server/adminRoutes.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const PORT = Number(process.env.PORT) || 3000;
@@ -32,6 +33,7 @@ async function startServer() {
   });
   app.all('/api/ai', (req, res) => aiHandler(req, res));
   app.all('/api/translate', (req, res) => translateHandler(req, res));
+  registerAccountAndAdminRoutes(app);
 
   if (!isProd) {
     const { createServer: createViteServer } = await import('vite');

@@ -1,0 +1,498 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "User non-PII cloud profile, sync summary, and aggregate learning counters.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "displayName": { "type": "string", "minLength": 0, "maxLength": 120 },
+        "photoURL": { "type": "string", "minLength": 0, "maxLength": 512 },
+        "role": { "type": "string", "enum": ["user", "admin", "super_admin"] },
+        "accountStatus": { "type": "string", "enum": ["active", "locked"] },
+        "learningStreak": { "type": "number" },
+        "learningPoints": { "type": "number" },
+        "totalSavedWords": { "type": "number" },
+        "totalReviewedCards": { "type": "number" },
+        "activeDaysCount": { "type": "number" },
+        "revision": { "type": "number" },
+        "lastSyncAt": { "type": "string", "format": "date-time" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "uid",
+        "displayName",
+        "photoURL",
+        "role",
+        "accountStatus",
+        "learningStreak",
+        "learningPoints",
+        "totalSavedWords",
+        "totalReviewedCards",
+        "activeDaysCount",
+        "revision",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "UserPrivateInfo": {
+      "title": "UserPrivateInfo",
+      "description": "PII-isolated private user metadata (email and platform), readable only by owner or verified Admin.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "email": { "type": "string", "minLength": 3, "maxLength": 254 },
+        "lastPlatform": { "type": "string", "enum": ["web", "pwa", "mobile_web"] },
+        "lastSeenBucket": { "type": "string", "minLength": 0, "maxLength": 32 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "email", "lastPlatform", "createdAt", "updatedAt"]
+    },
+    "UserSettings": {
+      "title": "UserSettings",
+      "description": "Synced application preferences for the user.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "theme": { "type": "string", "enum": ["light", "dark", "system"] },
+        "lastDictTab": { "type": "string", "enum": ["en", "vi"] },
+        "defaultDictTab": { "type": "string", "enum": ["en", "vi"] },
+        "fontSize": { "type": "string", "enum": ["S", "M", "L"] },
+        "reduceMotion": { "type": "boolean" },
+        "aiOrder": { "type": "array" },
+        "revision": { "type": "number" },
+        "mutationId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "uid",
+        "theme",
+        "lastDictTab",
+        "defaultDictTab",
+        "fontSize",
+        "reduceMotion",
+        "aiOrder",
+        "revision",
+        "mutationId",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "UserVocabItem": {
+      "title": "UserVocabItem",
+      "description": "Synced personal vocabulary and SM-2 card state.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "docId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "entryId": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "term": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "normalizedTerm": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "entryType": { "type": "string", "enum": ["word", "phrasal verb", "collocation", "expression"] },
+        "meaningVi": { "type": "string", "minLength": 0, "maxLength": 2000 },
+        "definitionEn": { "type": "string", "minLength": 0, "maxLength": 2000 },
+        "pronunciation": { "type": "string", "minLength": 0, "maxLength": 200 },
+        "partOfSpeech": { "type": "string", "minLength": 0, "maxLength": 120 },
+        "exampleEn": { "type": "string", "minLength": 0, "maxLength": 1000 },
+        "exampleVi": { "type": "string", "minLength": 0, "maxLength": 1000 },
+        "level": { "type": "string", "minLength": 0, "maxLength": 16 },
+        "topic": { "type": "string", "minLength": 0, "maxLength": 120 },
+        "notes": { "type": "string", "minLength": 0, "maxLength": 2000 },
+        "isFavorite": { "type": "boolean" },
+        "learningStatus": { "type": "string", "enum": ["new", "learning", "reviewing", "mastered"] },
+        "ease": { "type": "number" },
+        "interval": { "type": "number" },
+        "reps": { "type": "number" },
+        "lapses": { "type": "number" },
+        "reviewCount": { "type": "number" },
+        "correctCount": { "type": "number" },
+        "incorrectCount": { "type": "number" },
+        "nextReviewAt": { "type": "number" },
+        "lastReviewedAt": { "type": "number" },
+        "sourceRefs": { "type": "array" },
+        "clientCreatedAt": { "type": "number" },
+        "clientUpdatedAt": { "type": "number" },
+        "deleted": { "type": "boolean" },
+        "revision": { "type": "number" },
+        "mutationId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "uid",
+        "docId",
+        "entryId",
+        "term",
+        "normalizedTerm",
+        "entryType",
+        "meaningVi",
+        "isFavorite",
+        "learningStatus",
+        "ease",
+        "interval",
+        "reps",
+        "lapses",
+        "reviewCount",
+        "correctCount",
+        "incorrectCount",
+        "nextReviewAt",
+        "clientCreatedAt",
+        "clientUpdatedAt",
+        "deleted",
+        "revision",
+        "mutationId",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "UserFavoriteItem": {
+      "title": "UserFavoriteItem",
+      "description": "Synced favorite word, quote, or story reference.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "docId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "favId": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "favType": { "type": "string", "enum": ["word", "quote", "story"] },
+        "label": { "type": "string", "minLength": 0, "maxLength": 500 },
+        "subLabel": { "type": "string", "minLength": 0, "maxLength": 1000 },
+        "category": { "type": "string", "minLength": 0, "maxLength": 120 },
+        "addedAt": { "type": "number" },
+        "clientUpdatedAt": { "type": "number" },
+        "deleted": { "type": "boolean" },
+        "revision": { "type": "number" },
+        "mutationId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "uid",
+        "docId",
+        "favId",
+        "favType",
+        "label",
+        "addedAt",
+        "clientUpdatedAt",
+        "deleted",
+        "revision",
+        "mutationId",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "UserHistoryItem": {
+      "title": "UserHistoryItem",
+      "description": "Owner-only synced lookup/translate history item (strictly inaccessible to Admin).",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "docId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "word": { "type": "string", "minLength": 1, "maxLength": 300 },
+        "lang": { "type": "string", "enum": ["en", "vi", "translate"] },
+        "recordType": { "type": "string", "enum": ["lookup", "translate"] },
+        "searchedAt": { "type": "number" },
+        "clientUpdatedAt": { "type": "number" },
+        "deleted": { "type": "boolean" },
+        "revision": { "type": "number" },
+        "mutationId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "uid",
+        "docId",
+        "word",
+        "lang",
+        "recordType",
+        "searchedAt",
+        "clientUpdatedAt",
+        "deleted",
+        "revision",
+        "mutationId",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "UserProgressItem": {
+      "title": "UserProgressItem",
+      "description": "Synced grammar, story reading, or module progress record.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "docId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "progressKey": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "kind": { "type": "string", "enum": ["module", "grammar", "story"] },
+        "module": { "type": "string", "minLength": 1, "maxLength": 40 },
+        "itemId": { "type": "string", "minLength": 1, "maxLength": 160 },
+        "completed": { "type": "boolean" },
+        "score": { "type": "number" },
+        "paragraphIndex": { "type": "number" },
+        "clientUpdatedAt": { "type": "number" },
+        "deleted": { "type": "boolean" },
+        "revision": { "type": "number" },
+        "mutationId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "uid",
+        "docId",
+        "progressKey",
+        "kind",
+        "module",
+        "itemId",
+        "completed",
+        "clientUpdatedAt",
+        "deleted",
+        "revision",
+        "mutationId",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "UserLearningDay": {
+      "title": "UserLearningDay",
+      "description": "Synced per-day heatmap points, review count, and activity summary.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "day": { "type": "string", "minLength": 10, "maxLength": 10, "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+        "reviewed": { "type": "number" },
+        "points": { "type": "number" },
+        "actionCount": { "type": "number" },
+        "categoryPoints": { "type": "object" },
+        "activities": { "type": "array" },
+        "clientUpdatedAt": { "type": "number" },
+        "revision": { "type": "number" },
+        "mutationId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "uid",
+        "day",
+        "reviewed",
+        "points",
+        "actionCount",
+        "categoryPoints",
+        "activities",
+        "clientUpdatedAt",
+        "revision",
+        "mutationId",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "UserCustomList": {
+      "title": "UserCustomList",
+      "description": "Synced user-created custom vocabulary list.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "docId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "name": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "words": { "type": "array" },
+        "clientCreatedAt": { "type": "number" },
+        "clientUpdatedAt": { "type": "number" },
+        "deleted": { "type": "boolean" },
+        "revision": { "type": "number" },
+        "mutationId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "uid",
+        "docId",
+        "name",
+        "words",
+        "clientCreatedAt",
+        "clientUpdatedAt",
+        "deleted",
+        "revision",
+        "mutationId",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "UserSyncMeta": {
+      "title": "UserSyncMeta",
+      "description": "Sync checkpoint, guest merge state, and bounded recent mutation IDs.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "deviceId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "guestMerged": { "type": "boolean" },
+        "lastRevision": { "type": "number" },
+        "recentMutationIds": { "type": "array" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "deviceId", "guestMerged", "lastRevision", "recentMutationIds", "createdAt", "updatedAt"]
+    },
+    "ActivitySession": {
+      "title": "ActivitySession",
+      "description": "Privacy-compliant session record (7-day max retention, zero search/content fields).",
+      "type": "object",
+      "properties": {
+        "sessionId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "uid": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "day": { "type": "string", "minLength": 10, "maxLength": 10, "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+        "platform": { "type": "string", "enum": ["web", "pwa", "mobile_web"] },
+        "status": { "type": "string", "enum": ["online", "offline"] },
+        "activeSeconds": { "type": "number" },
+        "expiresAtMs": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["sessionId", "uid", "day", "platform", "status", "activeSeconds", "expiresAtMs", "createdAt", "updatedAt"]
+    },
+    "DailyMetric": {
+      "title": "DailyMetric",
+      "description": "Privacy-safe aggregate daily counters without individual user IDs or lookup content.",
+      "type": "object",
+      "properties": {
+        "day": { "type": "string", "minLength": 10, "maxLength": 10, "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+        "dauCount": { "type": "number" },
+        "newUsersCount": { "type": "number" },
+        "returningUsersCount": { "type": "number" },
+        "totalSessions": { "type": "number" },
+        "totalActiveSeconds": { "type": "number" },
+        "webCount": { "type": "number" },
+        "pwaCount": { "type": "number" },
+        "mobileWebCount": { "type": "number" },
+        "syncErrorsCount": { "type": "number" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["day", "dauCount", "totalSessions", "totalActiveSeconds", "updatedAt"]
+    },
+    "AdminRegistryEntry": {
+      "title": "AdminRegistryEntry",
+      "description": "Trusted Admin role assignment record.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "email": { "type": "string", "minLength": 3, "maxLength": 254 },
+        "role": { "type": "string", "enum": ["super_admin", "admin"] },
+        "protected": { "type": "boolean" },
+        "grantedBy": { "type": "string", "minLength": 1, "maxLength": 254 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "email", "role", "protected", "grantedBy", "createdAt", "updatedAt"]
+    },
+    "AdminLogEntry": {
+      "title": "AdminLogEntry",
+      "description": "Immutable administrative audit log entry.",
+      "type": "object",
+      "properties": {
+        "logId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "actorUid": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "actorEmail": { "type": "string", "minLength": 3, "maxLength": 254 },
+        "action": { "type": "string", "minLength": 1, "maxLength": 100 },
+        "targetUid": { "type": "string", "minLength": 0, "maxLength": 128 },
+        "details": { "type": "string", "minLength": 0, "maxLength": 1000 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["logId", "actorUid", "actorEmail", "action", "targetUid", "details", "createdAt"]
+    },
+    "SyncErrorEvent": {
+      "title": "SyncErrorEvent",
+      "description": "Bounded sync error log (7-day retention, no user content).",
+      "type": "object",
+      "properties": {
+        "errorId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "uid": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "code": { "type": "string", "minLength": 1, "maxLength": 64 },
+        "area": { "type": "string", "minLength": 1, "maxLength": 64 },
+        "message": { "type": "string", "minLength": 1, "maxLength": 300 },
+        "expiresAtMs": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["errorId", "uid", "code", "area", "message", "expiresAtMs", "createdAt"]
+    },
+    "SystemHealthMeta": {
+      "title": "SystemHealthMeta",
+      "description": "System cleanup status and runtime health snapshot.",
+      "type": "object",
+      "properties": {
+        "docId": { "type": "string", "minLength": 1, "maxLength": 64, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "lastCleanupAtMs": { "type": "number" },
+        "deletedExpiredSessions": { "type": "number" },
+        "deletedExpiredErrors": { "type": "number" },
+        "clearedStaleLastSeen": { "type": "number" },
+        "status": { "type": "string", "enum": ["ok", "warning", "idle"] },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["docId", "lastCleanupAtMs", "deletedExpiredSessions", "deletedExpiredErrors", "clearedStaleLastSeen", "status", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/users/{uid}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Non-PII synced user profile and learning counters."
+    },
+    "/users/{uid}/private/info": {
+      "schema": { "$ref": "#/entities/UserPrivateInfo" },
+      "description": "Isolated PII record containing verified email and platform."
+    },
+    "/users/{uid}/settings/preferences": {
+      "schema": { "$ref": "#/entities/UserSettings" },
+      "description": "Synced app display/AI/dictionary settings."
+    },
+    "/users/{uid}/vocab/{docId}": {
+      "schema": { "$ref": "#/entities/UserVocabItem" },
+      "description": "Personal vocabulary and SM-2 card state (strictly owner-only)."
+    },
+    "/users/{uid}/favorites/{docId}": {
+      "schema": { "$ref": "#/entities/UserFavoriteItem" },
+      "description": "Personal saved favorites (strictly owner-only)."
+    },
+    "/users/{uid}/history/{docId}": {
+      "schema": { "$ref": "#/entities/UserHistoryItem" },
+      "description": "Personal lookup and translation history (strictly owner-only, never admin-readable)."
+    },
+    "/users/{uid}/progress/{docId}": {
+      "schema": { "$ref": "#/entities/UserProgressItem" },
+      "description": "Grammar, reading, and module completion progress."
+    },
+    "/users/{uid}/learningDays/{day}": {
+      "schema": { "$ref": "#/entities/UserLearningDay" },
+      "description": "Daily heatmap points and activity breakdown."
+    },
+    "/users/{uid}/lists/{docId}": {
+      "schema": { "$ref": "#/entities/UserCustomList" },
+      "description": "Custom vocabulary lists."
+    },
+    "/users/{uid}/syncMeta/state": {
+      "schema": { "$ref": "#/entities/UserSyncMeta" },
+      "description": "Cloud sync checkpoints and mutation idempotency log."
+    },
+    "/activitySessions/{sessionId}": {
+      "schema": { "$ref": "#/entities/ActivitySession" },
+      "description": "7-day retention session metadata without search terms or read content."
+    },
+    "/dailyMetrics/{day}": {
+      "schema": { "$ref": "#/entities/DailyMetric" },
+      "description": "Aggregate daily platform and DAU analytics."
+    },
+    "/admins/{uid}": {
+      "schema": { "$ref": "#/entities/AdminRegistryEntry" },
+      "description": "Trusted admin role registry."
+    },
+    "/adminLogs/{logId}": {
+      "schema": { "$ref": "#/entities/AdminLogEntry" },
+      "description": "Immutable admin action audit trail."
+    },
+    "/syncErrors/{errorId}": {
+      "schema": { "$ref": "#/entities/SyncErrorEvent" },
+      "description": "7-day retention sync error events."
+    },
+    "/systemMeta/{docId}": {
+      "schema": { "$ref": "#/entities/SystemHealthMeta" },
+      "description": "Retention cleanup execution status."
+    }
+  }
+}

@@ -368,11 +368,10 @@ export async function exportAllDataJson(): Promise<string> {
   return JSON.stringify(payload, null, 2);
 }
 
-export async function importAllDataJson(rawJson: string): Promise<void> {
-  const data = JSON.parse(rawJson) as Record<string, unknown[]>;
-  if (!data || typeof data !== 'object') {
-    throw new Error('Dữ liệu JSON không hợp lệ');
-  }
+export async function importAllDataJson(rawJson: string): Promise<{ importedCounts: Record<string, number> }> {
+  const { parseAndValidateBackupJson } = await import('./exportImportSchema');
+  const data = parseAndValidateBackupJson(rawJson);
+  const importedCounts: Record<string, number> = {};
 
   await db.transaction(
     'rw',
@@ -402,49 +401,68 @@ export async function importAllDataJson(rawJson: string): Promise<void> {
     async () => {
       if (Array.isArray(data.vocabEntries)) {
         await db.vocabEntries.bulkPut(data.vocabEntries as VocabEntry[]);
+        importedCounts.vocabEntries = data.vocabEntries.length;
       }
       if (Array.isArray(data.learningActivities)) {
         await db.learningActivities.bulkPut(
           data.learningActivities as LearningActivityRecord[]
         );
+        importedCounts.learningActivities = data.learningActivities.length;
       }
       if (Array.isArray(data.definitionTranslations)) {
         await db.definitionTranslations.bulkPut(
-          data.definitionTranslations as DefinitionTranslationRecord[]
+          data.definitionTranslations as unknown as DefinitionTranslationRecord[]
         );
       }
       if (Array.isArray(data.moduleProgress)) {
         await db.moduleProgress.bulkPut(data.moduleProgress as ModuleProgressRecord[]);
+        importedCounts.moduleProgress = data.moduleProgress.length;
       }
       if (Array.isArray(data.wrongExercises)) {
-        for (const w of data.wrongExercises as WrongExerciseRecord[]) {
-          const { id: _ignored, ...rest } = w;
-          await db.wrongExercises.add(rest);
+        for (const w of data.wrongExercises as unknown as WrongExerciseRecord[]) {
+          const exists = await db.wrongExercises.where('exerciseId').equals(w.exerciseId).first();
+          if (!exists) {
+            const { id: _ignored, ...rest } = w;
+            await db.wrongExercises.add(rest);
+          }
         }
       }
-      if (Array.isArray(data.lookups)) await db.lookups.bulkPut(data.lookups as LookupRecord[]);
-      if (Array.isArray(data.favorites)) await db.favorites.bulkPut(data.favorites as FavoriteRecord[]);
+      if (Array.isArray(data.lookups)) {
+        await db.lookups.bulkPut(data.lookups as unknown as LookupRecord[]);
+      }
+      if (Array.isArray(data.favorites)) {
+        await db.favorites.bulkPut(data.favorites as unknown as FavoriteRecord[]);
+        importedCounts.favorites = data.favorites.length;
+      }
       if (Array.isArray(data.grammarCache)) {
-        await db.grammarCache.bulkPut(data.grammarCache as GrammarCacheRecord[]);
+        await db.grammarCache.bulkPut(data.grammarCache as unknown as GrammarCacheRecord[]);
       }
       if (Array.isArray(data.grammarRead)) {
         await db.grammarRead.bulkPut(data.grammarRead as GrammarReadRecord[]);
+        importedCounts.grammarRead = data.grammarRead.length;
       }
       if (Array.isArray(data.storyCache)) {
-        await db.storyCache.bulkPut(data.storyCache as StoryCacheRecord[]);
+        await db.storyCache.bulkPut(data.storyCache as unknown as StoryCacheRecord[]);
       }
-      if (Array.isArray(data.progress)) await db.progress.bulkPut(data.progress as ProgressRecord[]);
+      if (Array.isArray(data.progress)) {
+        await db.progress.bulkPut(data.progress as ProgressRecord[]);
+        importedCounts.progress = data.progress.length;
+      }
       if (Array.isArray(data.settings)) {
         await db.settings.bulkPut(data.settings as AppSettingsRecord[]);
       }
-      if (Array.isArray(data.stats)) await db.stats.bulkPut(data.stats as StatsRecord[]);
-      if (Array.isArray(data.quoteVocabCache)) {
-        await db.quoteVocabCache.bulkPut(data.quoteVocabCache as QuoteVocabCacheRecord[]);
+      if (Array.isArray(data.stats)) {
+        await db.stats.bulkPut(data.stats as StatsRecord[]);
       }
-      if (Array.isArray(data.aiQuotes)) await db.aiQuotes.bulkPut(data.aiQuotes as AiQuoteRecord[]);
+      if (Array.isArray(data.quoteVocabCache)) {
+        await db.quoteVocabCache.bulkPut(data.quoteVocabCache as unknown as QuoteVocabCacheRecord[]);
+      }
+      if (Array.isArray(data.aiQuotes)) {
+        await db.aiQuotes.bulkPut(data.aiQuotes as unknown as AiQuoteRecord[]);
+      }
 
       if (Array.isArray(data.cards)) {
-        for (const c of data.cards as CardRecord[]) {
+        for (const c of data.cards as unknown as CardRecord[]) {
           const exists = await db.cards.where('cardKey').equals(c.cardKey).first();
           if (!exists) {
             const { id: _ignored, ...rest } = c;
@@ -465,35 +483,57 @@ export async function importAllDataJson(rawJson: string): Promise<void> {
             if (oldId !== undefined) idMap.set(oldId, newId);
           }
         }
+        importedCounts.lists = data.lists.length;
         if (Array.isArray(data.listWords)) {
           for (const lw of data.listWords as ListWordRecord[]) {
             const targetListId = idMap.get(lw.listId) ?? lw.listId;
-            const { id: _ignored, ...rest } = lw;
-            await db.listWords.add({ ...rest, listId: targetListId });
+            const existingWords = await db.listWords.where('listId').equals(targetListId).toArray();
+            const duplicate = existingWords.some(
+              (ew) => ew.word.trim().toLowerCase() === lw.word.trim().toLowerCase()
+            );
+            if (!duplicate) {
+              const { id: _ignored, ...rest } = lw;
+              await db.listWords.add({ ...rest, listId: targetListId });
+            }
           }
         }
       }
 
       if (Array.isArray(data.history)) {
+        const existingHistory = await db.history.toArray();
+        const existingKeys = new Set(
+          existingHistory.map(
+            (h) => `${h.type || 'lookup'}:${h.lang}:${h.word.trim().toLowerCase()}:${h.searchedAt}`
+          )
+        );
+        let addedHistory = 0;
         for (const h of data.history as HistoryRecord[]) {
-          const { id: _ignored, ...rest } = h;
-          await db.history.add(rest);
+          const key = `${h.type || 'lookup'}:${h.lang}:${h.word.trim().toLowerCase()}:${h.searchedAt}`;
+          if (!existingKeys.has(key)) {
+            existingKeys.add(key);
+            const { id: _ignored, ...rest } = h;
+            await db.history.add(rest);
+            addedHistory += 1;
+          }
         }
+        importedCounts.history = addedHistory;
       }
 
       if (Array.isArray(data.translations)) {
-        for (const t of data.translations as TranslationRecord[]) {
+        for (const t of data.translations as unknown as TranslationRecord[]) {
           const { id: _ignored, ...rest } = t;
           await db.translations.add(rest);
         }
       }
 
       if (Array.isArray(data.feedback)) {
-        for (const f of data.feedback as FeedbackRecord[]) {
+        for (const f of data.feedback as unknown as FeedbackRecord[]) {
           const { id: _ignored, ...rest } = f;
           await db.feedback.add(rest);
         }
       }
     }
   );
+
+  return { importedCounts };
 }

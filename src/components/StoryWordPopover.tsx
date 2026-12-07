@@ -3,12 +3,14 @@ import { createPortal } from 'react-dom';
 import { useNavigate } from 'react-router-dom';
 import {
   AlertTriangle,
+  ArrowUpRight,
   Check,
   ChevronDown,
   ChevronUp,
   Copy,
   Layers,
   RefreshCw,
+  Search,
   Star,
   Volume2,
   WifiOff,
@@ -63,6 +65,7 @@ interface StoryWordPopoverProps {
   sourceLabel?: string;
   sourceRef?: VocabSourceRefInput | null;
   onSelectWord: (word: string) => void;
+  onOpenFullLookup?: (word: string) => void;
   onClose: () => void;
 }
 
@@ -75,6 +78,7 @@ export function StoryWordPopover({
   sourceLabel,
   sourceRef = null,
   onSelectWord,
+  onOpenFullLookup,
   onClose,
 }: StoryWordPopoverProps) {
   const navigate = useNavigate();
@@ -114,15 +118,19 @@ export function StoryWordPopover({
   const [position, setPosition] = useState<PopoverPositionResult>(() => {
     const rect = anchorEl.getBoundingClientRect();
     const vw = typeof window !== 'undefined' ? window.innerWidth : 1024;
-    const vh = typeof window !== 'undefined' ? window.innerHeight : 768;
+    const vh =
+      typeof window !== 'undefined'
+        ? Math.min(window.innerHeight, window.visualViewport?.height ?? window.innerHeight)
+        : 768;
     const isMobile = vw < 640;
     return computePopoverPosition({
       anchorRect: rect,
       popoverWidth: isMobile ? Math.min(358, vw - 20) : 360,
-      popoverHeight: 280,
+      popoverHeight: 300,
       viewportWidth: vw,
       viewportHeight: vh,
       isMobile,
+      topReserve: isMobile ? 60 : 12,
     });
   });
 
@@ -295,12 +303,12 @@ export function StoryWordPopover({
     }
 
     const vw = window.innerWidth;
-    const vh = window.innerHeight;
+    const vh = Math.min(window.innerHeight, window.visualViewport?.height ?? window.innerHeight);
     const isMobile = vw < 640;
     const popEl = popoverRef.current;
     const popRect = popEl?.getBoundingClientRect();
     const measuredWidth = popRect?.width && popRect.width > 0 ? popRect.width : isMobile ? Math.min(358, vw - 20) : 360;
-    const measuredHeight = popRect?.height && popRect.height > 0 ? popRect.height : 280;
+    const measuredHeight = popRect?.height && popRect.height > 0 ? popRect.height : 300;
 
     const next = computePopoverPosition({
       anchorRect,
@@ -309,6 +317,7 @@ export function StoryWordPopover({
       viewportWidth: vw,
       viewportHeight: vh,
       isMobile,
+      topReserve: isMobile ? 60 : 12,
     });
     setPosition(next);
   }, [anchorEl]);
@@ -637,7 +646,7 @@ export function StoryWordPopover({
             </button>
           </div>
 
-          {pronunciationItems.length > 0 && (
+          {pronunciationItems.length > 0 ? (
             <div className="flex flex-wrap items-center gap-1.5" data-testid="popover-pronunciation-row">
               {pronunciationItems.map((item) => (
                 <button
@@ -663,7 +672,18 @@ export function StoryWordPopover({
                 </button>
               ))}
             </div>
-          )}
+          ) : typeof window !== 'undefined' && 'speechSynthesis' in window ? (
+            <button
+              type="button"
+              data-testid="popover-tts-fallback-btn"
+              onClick={() => void playPronunciation(null, headword, 'us')}
+              aria-label={`Nghe phát âm từ ${headword}`}
+              className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full app-surface-2 hover:bg-[var(--peach)] text-[11px] font-semibold transition-colors"
+            >
+              <Volume2 className="w-3.5 h-3.5 shrink-0" strokeWidth={1.75} />
+              <span>Nghe</span>
+            </button>
+          ) : null}
         </div>
       </div>
 
@@ -1118,6 +1138,27 @@ export function StoryWordPopover({
             )}
           </button>
         )}
+      </div>
+
+      {/* Compact Action Footer: Open Full Lookup */}
+      <div className="px-3.5 py-2 border-t border-[var(--border)]/75 bg-[var(--surface)] rounded-b-[16px] shrink-0 flex items-center justify-between gap-2">
+        <button
+          type="button"
+          data-testid="popover-full-lookup-btn"
+          onClick={() => {
+            if (onOpenFullLookup) {
+              onOpenFullLookup(headword);
+            } else {
+              onClose();
+              navigate(`/?q=${encodeURIComponent(headword)}`);
+            }
+          }}
+          className="w-full py-1.5 px-3 rounded-full bg-[var(--matcha)] hover:bg-[var(--matcha-hover)] text-[var(--text)] text-xs font-bold inline-flex items-center justify-center gap-1.5 transition-colors"
+        >
+          <Search className="w-3.5 h-3.5 shrink-0" strokeWidth={2} />
+          <span>Mở tra từ đầy đủ</span>
+          <ArrowUpRight className="w-3.5 h-3.5 shrink-0" strokeWidth={2} />
+        </button>
       </div>
     </div>,
     document.body
