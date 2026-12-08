@@ -7,6 +7,8 @@ import {
   query,
   serverTimestamp,
   setDoc,
+  updateDoc,
+  where,
   writeBatch,
 } from 'firebase/firestore';
 import { db, type AppSettingsRecord, type ListRecord, type ListWordRecord } from '../db';
@@ -401,17 +403,35 @@ async function computeLearningAggregateCounters() {
 export async function updateUserAggregateProfile(uid: string, revision: number): Promise<void> {
   if (!dbFs || !auth?.currentUser || auth.currentUser.uid !== uid) return;
   const counters = await computeLearningAggregateCounters();
+  const userRef = doc(dbFs, 'users', uid);
   try {
-    await setDoc(
-      doc(dbFs, 'users', uid),
-      {
+    const snap = await getDoc(userRef);
+    if (!snap.exists()) {
+      const u = auth.currentUser;
+      const safeDisplayName = (
+        u.displayName ||
+        (u.isAnonymous ? 'Tài khoản ẩn danh' : u.email?.split('@')[0] || 'LookEng User')
+      ).slice(0, 120);
+      await setDoc(userRef, {
+        uid,
+        displayName: safeDisplayName,
+        photoURL: (u.photoURL || '').slice(0, 512),
+        role: 'user',
+        accountStatus: 'active',
+        ...counters,
+        revision,
+        lastSyncAt: serverTimestamp(),
+        createdAt: serverTimestamp(),
+        updatedAt: serverTimestamp(),
+      });
+    } else {
+      await updateDoc(userRef, {
         ...counters,
         revision,
         lastSyncAt: serverTimestamp(),
         updatedAt: serverTimestamp(),
-      },
-      { merge: true }
-    );
+      });
+    }
   } catch (err) {
     handleFirestoreError(err, OperationType.UPDATE, `users/${uid}`);
   }
@@ -832,7 +852,7 @@ export async function performGuestMergeAndCloudSync(uid: string): Promise<void> 
       progressCount: localGrammarRead.length + localStoryProgress.length + localModuleProgress.length,
     });
 
-    // 2. Pull cloud collections (bounded queries)
+    // 2. Pull cloud collections (bounded queries with explicit uid equality required by Firestore Rules)
     const [
       remoteVocabSnap,
       remoteFavSnap,
@@ -842,17 +862,17 @@ export async function performGuestMergeAndCloudSync(uid: string): Promise<void> 
       remoteListsSnap,
       remoteSettingsSnap,
     ] = await Promise.all([
-      getDocs(query(collection(dbFs, 'users', uid, 'vocab'), limit(500))),
-      getDocs(query(collection(dbFs, 'users', uid, 'favorites'), limit(500))),
-      getDocs(query(collection(dbFs, 'users', uid, 'history'), limit(500))),
-      getDocs(query(collection(dbFs, 'users', uid, 'progress'), limit(500))),
-      getDocs(query(collection(dbFs, 'users', uid, 'learningDays'), limit(500))),
-      getDocs(query(collection(dbFs, 'users', uid, 'lists'), limit(200))),
+      getDocs(query(collection(dbFs, 'users', uid, 'vocab'), where('uid', '==', uid), limit(500))),
+      getDocs(query(collection(dbFs, 'users', uid, 'favorites'), where('uid', '==', uid), limit(500))),
+      getDocs(query(collection(dbFs, 'users', uid, 'history'), where('uid', '==', uid), limit(500))),
+      getDocs(query(collection(dbFs, 'users', uid, 'progress'), where('uid', '==', uid), limit(500))),
+      getDocs(query(collection(dbFs, 'users', uid, 'learningDays'), where('uid', '==', uid), limit(500))),
+      getDocs(query(collection(dbFs, 'users', uid, 'lists'), where('uid', '==', uid), limit(200))),
       getDoc(doc(dbFs, 'users', uid, 'settings', 'preferences')),
     ]);
 
     let revision = Math.max(localMeta.lastRevision || 0, remoteMeta?.lastRevision || 0);
-    let recentIds = remoteMeta?.recentMutationIds || localMeta.recentMutationIds || [];
+    let recentIds = (remoteMeta?.recentMutationIds || localMeta.recentMutationIds || []).slice(-20);
 
     const remoteVocabMap = new Map<string, CloudVocabPayload & { createdAt?: unknown }>();
     remoteVocabSnap.forEach((d) => {
@@ -1036,6 +1056,7 @@ export async function performGuestMergeAndCloudSync(uid: string): Promise<void> 
     for (const s of localStats) daySet.add(s.day);
 
     for (const day of daySet) {
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(day)) continue;
       const remoteDay = remoteDaysMap.get(day);
       const localDayActs = actsByDay.get(day) || [];
       const payload = buildCloudLearningDayPayload(
