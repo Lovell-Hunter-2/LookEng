@@ -1,6 +1,16 @@
 import { useRef, useState } from 'react';
-import { Link } from 'react-router-dom';
-import { ChevronRight, Download, FileText, ShieldCheck, Smartphone, Trash2, Upload } from 'lucide-react';
+import { Link, useSearchParams } from 'react-router-dom';
+import {
+  ChevronRight,
+  Download,
+  FileText,
+  Shield,
+  ShieldCheck,
+  SlidersHorizontal,
+  Smartphone,
+  Trash2,
+  Upload,
+} from 'lucide-react';
 import { usePWAInstall } from '../hooks/usePWAInstall';
 import {
   DEFAULT_SETTINGS,
@@ -15,8 +25,14 @@ import { AccountCenterSection } from '../components/account/AccountCenterSection
 import { AdminDashboardSection } from '../components/admin/AdminDashboardSection';
 import { OfflineDictionarySettingsSection } from '../components/OfflineDictionarySettingsSection';
 import { useApp } from '../store/useApp';
+import { useAuth } from '../store/useAuth';
 import { useSync } from '../store/useSync';
 import type { DictTab, FontSizeMode } from '../types';
+import {
+  getAvailableSettingsTabs,
+  resolveActiveSettingsTab,
+  type SettingsMainTab,
+} from './settingsTabs';
 
 export function SettingsPage() {
   const defaultDictTab = useApp((s) => s.defaultDictTab);
@@ -24,6 +40,31 @@ export function SettingsPage() {
   const reduceMotion = useApp((s) => s.reduceMotion);
   const updateSettings = useApp((s) => s.updateSettings);
   const pushToast = useApp((s) => s.pushToast);
+
+  const authUser = useAuth((s) => s.user);
+  const isAdmin = useAuth((s) => s.isAdmin);
+  const canAccessAdmin = Boolean(authUser && isAdmin);
+
+  const [searchParams, setSearchParams] = useSearchParams();
+  const [selectedTab, setSelectedTab] = useState<SettingsMainTab>(() =>
+    resolveActiveSettingsTab(searchParams.get('tab'), canAccessAdmin)
+  );
+  const activeMainTab = resolveActiveSettingsTab(
+    searchParams.get('tab') || selectedTab,
+    canAccessAdmin
+  );
+  const availableTabs = getAvailableSettingsTabs(canAccessAdmin);
+
+  const handleSelectMainTab = (tab: SettingsMainTab) => {
+    setSelectedTab(tab);
+    const next = new URLSearchParams(searchParams);
+    if (tab === 'admin') {
+      next.set('tab', 'admin');
+    } else {
+      next.delete('tab');
+    }
+    setSearchParams(next, { replace: true });
+  };
 
   const { isInstallable, isInstalled, install } = usePWAInstall();
   const fileInputRef = useRef<HTMLInputElement | null>(null);
@@ -109,15 +150,54 @@ export function SettingsPage() {
 
   return (
     <div className="mx-auto w-full max-w-[780px] space-y-5">
-      <div>
-        <h1 className="font-display text-2xl sm:text-3xl font-extrabold">Cài đặt</h1>
-        <p className="text-sm text-[var(--text-muted)]">
-          Quản lý tài khoản Google, đồng bộ đám mây, từ điển offline và sao lưu dữ liệu.
-        </p>
+      <div className="space-y-3">
+        <div>
+          <h1 className="font-display text-2xl sm:text-3xl font-extrabold">Cài đặt</h1>
+          <p className="text-sm text-[var(--text-muted)]">
+            Quản lý tài khoản Google, đồng bộ đám mây, từ điển offline và sao lưu dữ liệu.
+          </p>
+        </div>
+
+        {canAccessAdmin && (
+          <div
+            role="tablist"
+            aria-label="Phân mục cài đặt"
+            data-testid="settings-main-tabs"
+            className="inline-flex flex-wrap items-center gap-1.5 p-1.5 rounded-full app-surface-2 border border-[var(--border)]"
+          >
+            {availableTabs.map((tab) => {
+              const Icon = tab.id === 'admin' ? Shield : SlidersHorizontal;
+              const isActive = activeMainTab === tab.id;
+              return (
+                <button
+                  key={tab.id}
+                  type="button"
+                  role="tab"
+                  aria-selected={isActive}
+                  onClick={() => handleSelectMainTab(tab.id)}
+                  className={`px-4 py-2 rounded-full text-xs sm:text-sm font-bold inline-flex items-center gap-1.5 transition-colors ${
+                    isActive
+                      ? 'bg-[var(--primary)] text-[var(--primary-text)] shadow-xs'
+                      : 'text-[var(--text-muted)] hover:text-[var(--text)]'
+                  }`}
+                >
+                  <Icon className="w-4 h-4 shrink-0" strokeWidth={1.85} />
+                  <span>{tab.label}</span>
+                </button>
+              );
+            })}
+          </div>
+        )}
       </div>
 
-      {/* Account Center & Cloud Sync */}
-      <AccountCenterSection />
+      {activeMainTab === 'admin' && canAccessAdmin ? (
+        <div role="tabpanel" aria-label="Admin Dashboard">
+          <AdminDashboardSection />
+        </div>
+      ) : (
+        <div role="tabpanel" aria-label="Cài đặt chung" className="space-y-5">
+          {/* Account Center & Cloud Sync */}
+          <AccountCenterSection />
 
       {/* PWA Install Card */}
       {(isInstallable || isInstalled) && (
@@ -401,9 +481,8 @@ export function SettingsPage() {
           </Link>
         </div>
       </section>
-
-      {/* Admin Dashboard (strictly visible only to verified Admin / Super Admin) */}
-      <AdminDashboardSection />
+        </div>
+      )}
     </div>
   );
 }

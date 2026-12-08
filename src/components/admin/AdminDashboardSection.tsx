@@ -480,8 +480,12 @@ export function AdminDashboardSection() {
       if (!handledServer && dbFs) {
         const subs = ['vocab', 'favorites', 'history', 'progress', 'learningDays', 'lists'];
         for (const sub of subs) {
-          const snap = await getDocs(query(collection(dbFs, 'users', target.uid, sub), limit(500)));
-          await Promise.all(snap.docs.map((d) => deleteDoc(d.ref)));
+          const snap = await getDocs(
+            query(collection(dbFs, 'users', target.uid, sub), where('uid', '==', target.uid), limit(500))
+          ).catch(() => null);
+          if (snap) {
+            await Promise.all(snap.docs.map((d) => deleteDoc(d.ref).catch(() => {})));
+          }
         }
         await deleteDoc(doc(dbFs, 'users', target.uid, 'settings', 'preferences')).catch(() => {});
         await deleteDoc(doc(dbFs, 'users', target.uid, 'syncMeta', 'state')).catch(() => {});
@@ -568,6 +572,24 @@ export function AdminDashboardSection() {
       pushToast(err instanceof Error ? err.message : 'Dọn dữ liệu 7 ngày thất bại', 'danger');
     } finally {
       setCleaningRetention(false);
+    }
+  };
+
+  const handleClearSyncErrors = async () => {
+    if (!dbFs || syncErrors.length === 0) return;
+    try {
+      await Promise.all(
+        syncErrors.map((errItem) => deleteDoc(doc(dbFs!, 'syncErrors', errItem.errorId)))
+      );
+      await writeClientAdminLog(
+        'clear_sync_errors',
+        '',
+        `Cleared ${syncErrors.length} resolved sync error logs`
+      );
+      pushToast(`Đã xóa ${syncErrors.length} log lỗi đồng bộ cũ`, 'success');
+      await loadAdminData();
+    } catch (err) {
+      pushToast(err instanceof Error ? err.message : 'Không xóa được log lỗi', 'danger');
     }
   };
 
@@ -1240,7 +1262,19 @@ export function AdminDashboardSection() {
           </div>
 
           <div className="space-y-2">
-            <p className="font-bold">Lỗi đồng bộ gần đây ({syncErrors.length})</p>
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <p className="font-bold">Lỗi đồng bộ gần đây ({syncErrors.length})</p>
+              {syncErrors.length > 0 && (
+                <button
+                  type="button"
+                  onClick={() => void handleClearSyncErrors()}
+                  className="px-3 py-1 rounded-full app-surface-2 hover:bg-[var(--danger)]/40 text-[11px] font-bold inline-flex items-center gap-1"
+                >
+                  <Trash2 className="w-3 h-3" />
+                  Xóa log lỗi cũ
+                </button>
+              )}
+            </div>
             {syncErrors.length === 0 ? (
               <p className="text-[var(--text-muted)]">Chưa có lỗi đồng bộ nào được ghi nhận.</p>
             ) : (

@@ -86,4 +86,18 @@ describe('Firestore Security Rules — Eight Pillars & Dirty Dozen Verification'
     }
     assert.ok(Object.keys(blueprint.firestore).length >= 16);
   });
+
+  it('ensures client subcollection list queries include where(uid, ==, uid) required by Pillar 8 allow list rules', () => {
+    const syncMgr = readFileSync('src/services/cloudSync/syncManager.ts', 'utf8');
+    const acctSec = readFileSync('src/components/account/AccountCenterSection.tsx', 'utf8');
+    for (const sub of ['vocab', 'favorites', 'history', 'progress', 'learningDays', 'lists']) {
+      const rx = new RegExp(`collection\\(dbFs,\\s*'users',\\s*uid,\\s*'${sub}'\\),\\s*where\\('uid',\\s*'==',\\s*uid\\)`);
+      assert.match(syncMgr, rx, `syncManager.ts query on ${sub} must filter by uid`);
+    }
+    assert.match(
+      acctSec,
+      /collection\(dbFs,\s*'users',\s*uid,\s*sub\),\s*where\('uid',\s*'==',\s*uid\)/,
+      'AccountCenterSection deletion query must filter by uid'
+    );
+  });
 });

@@ -38,6 +38,7 @@ export default function App() {
   const initAuth = useAuth((s) => s.initAuth);
   const authReady = useAuth((s) => s.authReady);
   const userUid = useAuth((s) => s.user?.uid ?? null);
+  const sessionReadyUid = useAuth((s) => s.sessionReadyUid);
   const isLocked = useAuth((s) => s.isLocked);
 
   const initSync = useSync((s) => s.initSync);
@@ -84,6 +85,7 @@ export default function App() {
   useEffect(() => {
     if (!authReady) return;
     if (userUid) {
+      if (sessionReadyUid !== userUid) return;
       void onSignedIn(userUid, isLocked);
       if (!isLocked) {
         void startPrivacySafeSessionTracking(userUid);
@@ -92,7 +94,7 @@ export default function App() {
       void stopPrivacySafeSessionTracking();
       void onSignedOut();
     }
-  }, [authReady, userUid, isLocked, onSignedIn, onSignedOut]);
+  }, [authReady, userUid, sessionReadyUid, isLocked, onSignedIn, onSignedOut]);
 
   return (
     <ErrorBoundary>

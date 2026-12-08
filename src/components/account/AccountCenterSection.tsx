@@ -22,7 +22,7 @@ import {
   WifiOff,
 } from 'lucide-react';
 import { deleteUser } from 'firebase/auth';
-import { collection, deleteDoc, doc, getDocs, limit, query } from 'firebase/firestore';
+import { collection, deleteDoc, doc, getDocs, limit, query, where } from 'firebase/firestore';
 import { auth, dbFs } from '../../services/firebase/config';
 import { removeRealtimePresence } from '../../services/firebase/presence';
 import { stopPrivacySafeSessionTracking } from '../../services/analytics/activityTracker';
@@ -255,7 +255,9 @@ export function AccountCenterSection() {
       if (!serverDone && dbFs && auth?.currentUser) {
         const subs = ['vocab', 'favorites', 'history', 'progress', 'learningDays', 'lists'];
         for (const sub of subs) {
-          const snap = await getDocs(query(collection(dbFs, 'users', uid, sub), limit(500)));
+          const snap = await getDocs(
+            query(collection(dbFs, 'users', uid, sub), where('uid', '==', uid), limit(500))
+          );
           await Promise.all(snap.docs.map((d) => deleteDoc(d.ref)));
         }
         await deleteDoc(doc(dbFs, 'users', uid, 'settings', 'preferences')).catch(() => {});

@@ -715,7 +715,7 @@ service cloud.firestore {
     // Aggregate Daily Metrics (No individual UIDs stored)
     // ---------------------------------------------------------
     match /dailyMetrics/{day} {
-      allow get: if isValidDayKey(day) && isAdmin();
+      allow get: if isValidDayKey(day) && isSignedIn();
       allow list: if isAdmin();
       allow create: if isValidDayKey(day) && isSignedIn() &&
         isValidDailyMetric(incoming(), day) &&

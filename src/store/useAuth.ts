@@ -57,6 +57,7 @@ export interface AuthUserSnapshot {
 
 interface AuthStoreState {
   authReady: boolean;
+  sessionReadyUid: string | null;
   isConfigured: boolean;
   connectionStatus: ConnectionCheckStatus;
   user: AuthUserSnapshot | null;
@@ -306,6 +307,7 @@ async function callAccountBootstrap(idToken: string): Promise<{
 
 export const useAuth = create<AuthStoreState>((set, get) => ({
   authReady: false,
+  sessionReadyUid: null,
   isConfigured: isFirebaseConfigured,
   connectionStatus: 'idle',
   user: null,
@@ -335,6 +337,7 @@ export const useAuth = create<AuthStoreState>((set, get) => ({
         stopRealtimePresence();
         set({
           authReady: true,
+          sessionReadyUid: null,
           user: null,
           role: 'guest',
           accountStatus: 'active',
@@ -348,7 +351,7 @@ export const useAuth = create<AuthStoreState>((set, get) => ({
       }
 
       const snapshot = toUserSnapshot(fbUser);
-      set({ user: snapshot, authError: null });
+      set({ user: snapshot, sessionReadyUid: null, authError: null });
 
       try {
         const token = await fbUser.getIdToken();
@@ -374,6 +377,7 @@ export const useAuth = create<AuthStoreState>((set, get) => ({
 
         set({
           authReady: true,
+          sessionReadyUid: fbUser.uid,
           user: snapshot,
           role: finalRole,
           accountStatus: finalStatus,
@@ -388,6 +392,7 @@ export const useAuth = create<AuthStoreState>((set, get) => ({
           !fbUser.isAnonymous && fbUser.emailVerified && isBootstrappedSuperAdminEmail(fbUser.email);
         set({
           authReady: true,
+          sessionReadyUid: fbUser.uid,
           user: snapshot,
           role: isBootSuper ? 'super_admin' : 'user',
           accountStatus: 'active',
@@ -601,6 +606,7 @@ export const useAuth = create<AuthStoreState>((set, get) => ({
       await signOut(auth);
     }
     set({
+      sessionReadyUid: null,
       user: null,
       role: 'guest',
       accountStatus: 'active',
