@@ -99,20 +99,20 @@ export function Layout({ children }: { children: React.ReactNode }) {
     <div className="min-h-screen flex flex-col lg:flex-row bg-[var(--bg)] text-[var(--text)]">
       {/* Desktop Sidebar (272px) */}
       <aside className="hidden lg:flex lg:flex-col lg:w-[272px] lg:fixed lg:inset-y-0 lg:left-0 bg-[var(--sidebar-bg)] border-r border-[var(--border)] z-30">
-        <div className="px-3 py-3.5 flex items-center justify-between gap-1.5 border-b border-[var(--border)]">
+        <div className="px-2.5 py-3 flex items-center justify-between gap-1 border-b border-[var(--border)]">
           <NavLink
             to="/"
             aria-label="LookEng Up - Trang chủ"
-            className="inline-flex items-center gap-1.5 min-w-0 shrink-0"
+            className="inline-flex items-center gap-1 min-w-0 shrink-0"
           >
             <img
               src="/icons/LookEng-192x192.png"
               alt=""
-              className="w-8 h-8 rounded-lg object-contain shrink-0"
+              className="w-[42px] h-[42px] rounded-xl object-contain shrink-0 scale-[1.08]"
             />
-            <BrandLogo className="h-[25px] w-auto shrink-0" />
+            <BrandLogo className="h-[24px] w-auto shrink-0" />
           </NavLink>
-          <div className="flex items-center gap-1.5 shrink-0">
+          <div className="flex items-center gap-1 shrink-0">
             <PWAInstallButton compact />
             <span
               title={isOfflineMode ? 'Chế độ offline' : 'Đang trực tuyến'}
@@ -244,7 +244,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
       {/* Mobile Top Bar */}
       <header
         data-testid="mobile-top-header"
-        className="lg:hidden sticky top-0 z-30 h-14 px-3 sm:px-4 flex items-center justify-between gap-1.5 bg-[var(--sidebar-bg)]/95 backdrop-blur-md border-b border-[var(--border)]"
+        className="lg:hidden sticky top-0 z-30 h-[60px] px-2.5 min-[380px]:px-3 sm:px-4 flex items-center justify-between gap-1.5 bg-[var(--sidebar-bg)]/95 backdrop-blur-md border-b border-[var(--border)]"
       >
         <div className="flex items-center gap-1.5 sm:gap-2 min-w-0">
           {showBackButton && (
@@ -253,7 +253,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
               onClick={handleBack}
               aria-label="Quay lại chức năng trước"
               title="Quay lại"
-              className="w-9 h-9 -ml-1 flex items-center justify-center rounded-full hover:bg-[var(--sidebar-active)]/60 active:bg-[var(--sidebar-active)] text-[var(--text)] shrink-0 transition-colors"
+              className="w-8 h-8 min-[380px]:w-9 min-[380px]:h-9 -ml-0.5 flex items-center justify-center rounded-full hover:bg-[var(--sidebar-active)]/60 active:bg-[var(--sidebar-active)] text-[var(--text)] shrink-0 transition-colors"
             >
               <ArrowLeft className="w-5 h-5" strokeWidth={2} />
             </button>
@@ -266,9 +266,9 @@ export function Layout({ children }: { children: React.ReactNode }) {
             <img
               src="/icons/LookEng-192x192.png"
               alt=""
-              className="w-[27px] h-[27px] min-[380px]:w-8 min-[380px]:h-8 rounded-lg object-contain shrink-0"
+              className="w-9 h-9 min-[380px]:w-[42px] min-[380px]:h-[42px] rounded-xl object-contain shrink-0 scale-[1.08]"
             />
-            <BrandLogo className="h-[23px] min-[380px]:h-[27px] w-auto shrink-0" />
+            <BrandLogo className="h-[25px] min-[380px]:h-[29px] w-auto shrink-0" />
           </NavLink>
           <PWAInstallButton compact />
         </div>
