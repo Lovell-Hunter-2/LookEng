@@ -500,7 +500,7 @@ export function toCloudHistoryPayload(
   return {
     uid,
     docId,
-    word: clip(h.word, 300),
+    word: clip((h.word || '').trim() || 'word', 300),
     lang: h.lang,
     recordType: h.type || 'lookup',
     searchedAt: h.searchedAt,
@@ -651,7 +651,7 @@ export function toCloudCustomListPayload(
   return {
     uid,
     docId,
-    name: clip(list.name, 120),
+    name: clip((list.name || '').trim() || 'Danh sách từ vựng', 120),
     words: Array.from(dedup.values()).slice(0, 500),
     clientCreatedAt: list.createdAt,
     clientUpdatedAt: Date.now(),
